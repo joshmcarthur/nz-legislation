@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2021-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 19 August 2000
 
@@ -2448,7 +2448,7 @@ The object of this Part is—
 
 (2) An employee whose employment agreement is terminated in accordance with subsection (1) may not bring a personal grievance or legal proceedings in respect of the dismissal.
 
-(3) Neither this section nor a trial provision prevents an employee from bringing a personal grievance or legal proceedings on any of the grounds specified in [section 103(1)(b) to (j)](#DLM60322).
+(3) Neither this section nor a trial provision prevents an employee from bringing a personal grievance or legal proceedings on any of the grounds specified in [section 103(1)(b) to (k)](#DLM60322).
 
 (4) An employee whose employment agreement contains a trial provision is, in all other respects (including access to mediation services), to be treated no differently from an employee whose employment agreement contains no trial provision or contains a trial provision that has ceased to have effect.
 
@@ -2461,6 +2461,7 @@ The object of this Part is—
 
 - Section 67B: inserted, on 1 March 2009, by [section 7](../2008/106-employment-relations-amendment-act-2008.md#DLM1765617) of the Employment Relations Amendment Act 2008 (2008 No 106).
 - Section 67B(1): amended, on 6 May 2019, by [section 37(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS72959) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 67B(3): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 67B(3): amended, on 31 March 2017, by [section 4](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM7148301) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 - Section 67B(5)(a): amended, on 6 May 2019, by [section 37(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS72959) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 67B(5)(b): amended, on 6 May 2019, by [section 37(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS72959) of the Employment Relations Amendment Act 2018 (2018 No 53).
@@ -6066,8 +6067,8 @@ A code of practice may be amended or revoked in the same manner as the code is a
 (2) The Minister must not make a recommendation under subsection (1) unless—
 
 - (a) requested to do so by—
-  - (i) not less than three-quarters of district health boards; and
-  - (ii) unions who represent not less than three-quarters of union members employed by district health boards; and
+  - (i) Health New Zealand; and
+  - (ii) unions who represent not less than three-quarters of union members employed by Health New Zealand; and
 - (b) the Minister has consulted the Minister of Health and such other persons and organisations as he or she considers appropriate.
 
 (3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
@@ -6085,6 +6086,8 @@ A code of practice may be amended or revoked in the same manner as the code is a
 <details><summary>Amendment history</summary>
 
 - Section 100E: inserted, on 1 December 2004, by [section 36](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316424) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 100E(2)(a)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 100E(2)(a)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 100E(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -6197,7 +6200,8 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (i) that the employee’s employer has contravened [section 67F](#DLM6803005) or [67G(3)](#DLM6803008); or
 - (j) that the employee’s employer has, in relation to the employee,—
   - (i) engaged in adverse conduct for a prohibited health and safety reason; or
-  - (ii) contravened [section 92](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977030) of the Health and Safety at Work Act 2015 (which prohibits coercion or inducement).
+  - (ii) contravened [section 92](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977030) of the Health and Safety at Work Act 2015 (which prohibits coercion or inducement); or
+- (k) that the employer has retaliated, or threatened to retaliate, against the employee in breach of [section 21](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301324) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (because the employee intends to make or has made a protected disclosure).
 
 (2) For the purposes of this Part, a **representative**, in relation to an employer and in relation to an alleged personal grievance, means a person—
 
@@ -6226,6 +6230,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - Section 103(1)(i): inserted, on 1 April 2016, by [section 10](../2016/9-employment-relations-amendment-act-2016.md#DLM6774138) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 103(1)(i): amended, on 17 December 2016, by [section 44](../2016/104-statutes-amendment-act-2016.md#DLM6875704) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 103(1)(j): inserted, on 4 April 2016, by [section 5](../2015/73-employment-relations-amendment-act-2015.md#DLM6565309) of the Employment Relations Amendment Act 2015 (2015 No 73).
+- Section 103(1)(k): inserted, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 103(4): inserted, on 27 June 2020, by [section 5](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS133075) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
 
 </details>
@@ -6525,16 +6530,33 @@ For the purposes of [sections 103(1)(e)](#DLM60322) and [123(d)](#DLM60364), an 
 
 </details>
 
+<a id="LMS718372"></a>
+
+#### 110B Retaliation against whistleblower
+
+(1) For the purposes of this Part, **retaliate** has the meaning given in [section 21](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301324) of the Protected Disclosures (Protection of Whistleblowers) Act 2022.
+
+(2) An employer may be found to have retaliated, or threatened to retaliate, only if the protected disclosure was a substantial reason for the employer’s relevant actions or omissions.
+
+(3) The burden of proof is on the employer to prove, on the balance of probabilities, that the disclosure was not a substantial reason for the employer’s actions or omissions.
+
+<details><summary>Amendment history</summary>
+
+- Section 110B: inserted, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
+
+</details>
+
 <a id="DLM60344"></a>
 
 #### 111 Definitions relating to personal grievances
 
-Each of the terms **personal grievance**, **discrimination**, **sexual harassment**, **adverse treatment in employment of people affected by family violence**, **racial harassment**, **duress**, and **adverse conduct for prohibited health and safety reason** have in any employment agreement the meanings given to those terms by [sections 103](#DLM60322), [104](#DLM60329), [105](#DLM60332), [106](#DLM60333), [107](#DLM60337), [108](#DLM60340), [108A](#LMS186703), [109](#DLM60341), [110](#DLM60342), and [110A](#DLM1602758) unless the employment agreement gives an extended meaning to the term.
+Each of the terms **personal grievance**, **discrimination**, **sexual harassment**, **adverse treatment in employment of people affected by family violence**, **racial harassment**, **duress**, **adverse conduct for prohibited health and safety reason**, and **retaliate** have in any employment agreement the meanings given to those terms by [sections 103](#DLM60322), [104](#DLM60329), [105](#DLM60332), [106](#DLM60333), [107](#DLM60337), [108](#DLM60340), [108A](#LMS186703), [109](#DLM60341), [110](#DLM60342), [110A](#DLM1602758), and [110B](#LMS718372) unless the employment agreement gives an extended meaning to the term.
 
 1991 No 22 s 31
 
 <details><summary>Amendment history</summary>
 
+- Section 111: amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 111: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 111: amended, on 1 April 2019, by [section 10(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50951) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 111: amended, on 1 April 2019, by [section 10(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50951) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
@@ -12034,11 +12056,12 @@ The manufacture or supply of surgical and dialysis solutions.
 
 #### 13
 
-The manufacture or supply of a pharmaceutical that is for the time being listed in the pharmaceutical schedule under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+The manufacture or supply of a pharmaceutical that is for the time being listed in the pharmaceutical schedule under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part A clause 13: substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Schedule 1 Part A clause 13: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -12159,21 +12182,28 @@ Employees who provide the following services in the specified sectors, facilitie
 
 (1) This code applies to the following parties to an employment relationship in the public health sector:
 
-- (a) district health boards:
-- (b) employees of district health boards:
-- (c) unions whose members are employees of district health boards:
-- (d) other employers to the extent that they provide services to district health boards or the New Zealand Blood Service:
-- (e) employees of the employers referred to in paragraph (d) to the extent that they are engaged in providing services to district health boards or the New Zealand Blood Service:
-- (f) unions whose members are employees referred to in paragraph (e):
-- (g) the New Zealand Blood Service:
-- (h) employees of the New Zealand Blood Service:
-- (i) unions whose members are employees of the New Zealand Blood Service.
+- (a) Health New Zealand and the Māori Health Authority:
+- (b) employees of Health New Zealand or the Māori Health Authority:
+- (c) unions whose members are employees of Health New Zealand or the Māori Health Authority:
+- (d) other employers to the extent that they provide services to Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service:
+- (e) employees of the employers referred to in paragraph (d) to the extent that they are engaged in providing services to Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service:
+- (f) the New Zealand Blood and Organ Service:
+- (g) employees of the New Zealand Blood and Organ Service:
+- (h) unions whose members are employees of the New Zealand Blood and Organ Service.
 
-(2) However, to avoid doubt, subclause (1)(d) and (e) applies in relation to the provision of services only if the services are provided to a district health board or the New Zealand Blood Service in its role as a provider of services.
+(2) However, to avoid doubt, subclause (1)(d) and (e) applies in relation to the provision of services only if the services are provided to Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service in its role as a provider of services.
 
-(3) Before a district health board or the New Zealand Blood Service enters into an agreement or arrangement with another employer for the provision of services to the district health board or the New Zealand Blood Service, the district health board or the New Zealand Blood Service must notify the employer that this code will apply to the employer in relation to the provision of those services.
+(3) Before Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service enters into an agreement or arrangement with another employer for the provision of services to it, it must notify the employer that this code will apply to the employer in relation to the provision of those services.
 
 (4) However, failure to comply with subclause (3) does not affect the validity of an agreement or arrangement referred to in that subclause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 1(1): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1B clause 1(2): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1B clause 1(3): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM61729"></a>
 
@@ -12196,7 +12226,7 @@ The purpose of this code is—
 
 In this code, unless the context otherwise requires,—
 
-**good employer** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**good employer** has the same meaning as in [section 118](../2004/115-crown-entities-act-2004.md#DLM330368) of the Crown Entities Act 2004
 
 **health professional** means—
 
@@ -12216,16 +12246,18 @@ In this code, unless the context otherwise requires,—
 
 **services**—
 
-- (a) has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000; and
+- (a) has the same meaning as in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022; and
 - (b) to avoid doubt,—
   - (i) includes cleaning services, food catering services, laundry services, and orderly services; but
   - (ii) does not include building construction services.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1B clause 3 **good employer**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1B clause 3 **life preserving services** paragraph (d): added, on 22 December 2006, by [clause 4](../../../secondary-legislation/pco-drafted/2006/395-employment-relations-code-of-good-faith-for-public-health-sector-order-2006.md#DLM423943) of the Employment Relations (Code of Good Faith for Public Health Sector) Order 2006 (SR 2006/395).
 - Schedule 1B clause 3 **life preserving services** paragraph (e): added, on 22 December 2006, by [clause 4](../../../secondary-legislation/pco-drafted/2006/395-employment-relations-code-of-good-faith-for-public-health-sector-order-2006.md#DLM423943) of the Employment Relations (Code of Good Faith for Public Health Sector) Order 2006 (SR 2006/395).
 - Schedule 1B clause 3 **life preserving services** paragraph (f): added, on 22 December 2006, by [clause 4](../../../secondary-legislation/pco-drafted/2006/395-employment-relations-code-of-good-faith-for-public-health-sector-order-2006.md#DLM423943) of the Employment Relations (Code of Good Faith for Public Health Sector) Order 2006 (SR 2006/395).
+- Schedule 1B clause 3 **services** paragraph (a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -12273,9 +12305,15 @@ Every employer must be a good employer.
 
 <a id="DLM61746"></a>
 
-#### 7 Principles of the Treaty of Waitangi
+#### 7 Health sector principles
 
-The parties must recognise and support [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 which, in order to recognise the principles of the Treaty of Waitangi and with a view to improving health outcomes for Maori, provides mechanisms to enable Maori to contribute to decision-making on, and to participate in the delivery of, health and disability services.
+The parties must recognise and support the health sector principles in [section 7(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575484) of the Pae Ora (Healthy Futures) Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 7: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 ### Collective bargaining
 
@@ -12413,7 +12451,7 @@ To avoid doubt, [clauses 14 to 16](#DLM61756) do not prevent a union from making
 
 (1) This clause applies if—
 
-- (a) an employer is a district health board or the New Zealand Blood Service; and
+- (a) an employer is Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service; and
 - (b) the employer obtains services from its employees; and
 - (c) the employer engages or arranges for another employer to provide some or all of those services—
   - (i) to the employer (**outsourcing**); or
@@ -12421,27 +12459,45 @@ To avoid doubt, [clauses 14 to 16](#DLM61756) do not prevent a union from making
 
 (2) The employees referred to in subclause (1)(b) who are affected by the outsourcing or direct provision are entitled to be employed by the other employer on the same terms and conditions as applied to the employees immediately before the outsourcing or direct provision took effect.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 19(1)(a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
+
 <a id="DLM61765"></a>
 
 #### 20 Change in provider of outsourced services
 
 (1) This clause applies if—
 
-- (a) a district health board or the New Zealand Blood Service has outsourced (within the meaning of [clause 19(1)(c)(i)](#DLM61762)) the provision of services to it by another employer; and
+- (a) Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service has outsourced (within the meaning of [clause 19(1)(c)(i)](#DLM61762)) the provision of services to it by another employer; and
 - (b) the agreement or arrangement under which the other employer provides those services comes to an end; and
-- (c) the district health board or the New Zealand Blood Service makes an agreement or arrangement with a new employer to provide some or all of those services to it.
+- (c) Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service makes an agreement or arrangement with a new employer to provide some or all of those services to it.
 
 (2) The employees of the employer referred to in subclause (1)(b) who are affected by the outsourcing are entitled to be employed by the other employer on the same terms and conditions as applied to the employees immediately before the agreement or arrangement referred to in subclause (1)(b) came to an end.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 20(1)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM61766"></a>
 
 #### 21 Obligation to notify provisions of clauses 19 and 20
 
-(1) Before a district health board or the New Zealand Blood Service enters into an agreement or arrangement with a new employer to which [clause 19](#DLM61762) or [clause 20](#DLM61765) applies, it must notify the employer of the provisions of clause 19 or clause 20, whichever applies in the circumstances.
+(1) Before Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service enters into an agreement or arrangement with a new employer to which [clause 19](#DLM61762) or [clause 20](#DLM61765) applies, it must notify the employer of the provisions of clause 19 or clause 20, whichever applies in the circumstances.
 
 (2) However, failure to comply with subclause (1) does not affect the validity of an agreement or arrangement referred to in that subclause.
 
 (3) This clause is in addition to [clause 1(3)](#DLM61728).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 21(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 ### Remedying breaches of good faith
 
@@ -14221,6 +14277,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
+Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207)
 
 COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51): [Part 2](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603445)
 
