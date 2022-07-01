@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -1270,6 +1270,7 @@ Any determination of the salaries and allowances of members of Parliament that i
 <details><summary>Amendment history</summary>
 
 - Schedule 4: replaced, on 1 April 1988, by section 14 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Schedule 4 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -1307,6 +1308,8 @@ The Controller and Auditor-General and the Deputy Controller and Auditor-General
 
 The Deputy Health and Disability Commissioners
 
+The Governor of the Reserve Bank of New Zealand
+
 The Health and Disability Commissioner
 
 The Inspector-General of Intelligence and Security and the Deputy Inspector-General of Intelligence and Security
@@ -1320,6 +1323,8 @@ The members and associate members of the Commerce Commission
 The members and associate members of the Financial Markets Authority
 
 The members of Drug Free Sport New Zealand
+
+The members of the board of the Reserve Bank of New Zealand
 
 The members of the Climate Change Commission
 
@@ -1363,7 +1368,7 @@ The Solicitor-General
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Schedule 4: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule 4: amended, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Schedule 4: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 4: amended, on 13 January 2020, by [section 10(2)](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83688) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
@@ -1547,6 +1552,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
