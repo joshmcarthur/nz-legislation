@@ -9,19 +9,25 @@ assent: "2010-10-23"
 
 # New Zealand Public Health and Disability Amendment Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/118/en/2011-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/118/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2011
+**Version as at:** 1 July 2022
 
 **Assent:** 23 October 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Public Health and Disability Amendment Act 2010: repealed, on 1 July 2022, pursuant to [section 103(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575631) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM2901007"></a>
 
@@ -39,8 +45,8 @@ This Act is the New Zealand Public Health and Disability Amendment Act 2010.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 1 to 3, 4(2), 5(2) and (3), 8(1), 9, 17 to 20, 24 to 26, and 28 to 30 brought into force, on 9 November 2010, by the [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/390-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) (SR 2010/390).
-- Section 2(1): sections 4(1), 5(1), 8(2) and (3), 10 to 15, 22, 23, and 27 brought into force, on 24 February 2011, by the [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/7-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) (SR 2011/7).
+- Section 2(1): sections 1 to 3, 4(2), 5(2) and (3), 8(1), 9, 17 to 20, 24 to 26, and 28 to 30 brought into force, on 9 November 2010, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/390-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) of the New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010 (SR 2010/390).
+- Section 2(1): sections 4(1), 5(1), 8(2) and (3), 10 to 15, 22, 23, and 27 brought into force, on 24 February 2011, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/7-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) of the New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011 (SR 2011/7).
 
 </details>
 
@@ -92,8 +98,6 @@ sections 4(1), 5(1), 8(2) and (3), 10 to 15, 22, 23, and 27
 
 > **HQSC** means the Health Quality and Safety Commission established by section 59A(1)
 
-.
-
 (3) The definition of **publicly-owned health and disability organisation** in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) is amended by omitting “and CHFA” and substituting “CHFA, and HQSC”.
 
 <a id="DLM3242701"></a>
@@ -118,8 +122,6 @@ sections 4(1), 5(1), 8(2) and (3), 10 to 15, 22, 23, and 27
 
 > - (ba) to seek the optimum arrangement for the most effective and efficient delivery of health services in order to meet local, regional, and national needs:
 
-.
-
 (2) [Section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) is amended by omitting “its district strategic plan, its annual plan” and substituting “any plan prepared under section 38”.
 
 (3) [Section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) is amended by omitting “section 33 of this Act” and substituting “section 33, 33A, or 33B of this Act,”.
@@ -131,8 +133,6 @@ sections 4(1), 5(1), 8(2) and (3), 10 to 15, 22, 23, and 27
 (1) [Section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) is amended by inserting the following paragraph after paragraph (b):
 
 > - (ba) to collaborate with relevant organisations to plan and co-ordinate at local, regional, and national levels for the most effective and efficient delivery of health services:
-
-.
 
 (2) [Section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) is amended by adding the following subsection:
 
@@ -231,8 +231,6 @@ The following sections and heading are inserted after [section 33](https://githu
 > (11) For the purposes of section 115(5) of the Crown Entities Act 2004, the procedure set out in this section is a procedure for giving directions.
 >
 > 2004 No 115 ss 107–111, 113
-
-.
 
 <a id="DLM2901024"></a>
 
@@ -429,8 +427,6 @@ The following heading and sections are inserted after [section 59](https://githu
 >   - (ii) imposing requirements relating to the content of the plan; and
 >   - (iii) imposing procedural requirements (such as a requirement for consultation) that must be complied with in the preparation of the plan:
 
-.
-
 (2) [Section 92(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) is amended by omitting “may be mediated or arbitrated with the agreement of the persons concerned” and substituting “are to be mediated or arbitrated”.
 
 <a id="DLM2901037"></a>
@@ -448,7 +444,7 @@ The following heading and sections are inserted after [section 59](https://githu
 
 #### 25 Schedule 5 heading amended
 
-The [Schedule 5 heading](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) is amended by omitting “s 18(5)” and substituting “s 59E”.
+The [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) heading is amended by omitting “s 18(5)” and substituting “s 59E”.
 
 <a id="DLM2901038"></a>
 
@@ -480,7 +476,7 @@ The [Schedule 5 heading](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (a) the expiry of the district annual plan:
 - (b) the commencement of the new plan.
 
-(3) While a plan that is continued in force by subsection (1) or (2) continues in force, the [principal Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) applies to it as if this Act had not been enacted.
+(3) While a plan that is continued in force by subsection (1) or (2) continues in force, the principal Act applies to it as if this Act had not been enacted.
 
 (4) In this section, unless the context otherwise requires,—
 
@@ -527,8 +523,6 @@ This Act comes into force on a date appointed by the Governor-General by Order i
 
 > **HQSC** means the Health Quality and Safety Commission established under section 59A of the New Zealand Public Health and Disability Act 2000
 
-.
-
 (3) The definition of **publicly-owned health and disability organisation** in [section 2(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) is amended by omitting “and Pharmac” and substituting “Pharmac, and HQSC”.
 
 OIC (SR 2010/390) 2010-11-09
@@ -557,46 +551,21 @@ This Act comes into force on a date appointed by the Governor-General by Order i
 
 ### 1 General
 
-This is a reprint of the New Zealand Public Health and Disability Amendment Act 2010. The reprint incorporates all the amendments to the Act as at 24 February 2011, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the New Zealand Public Health and Disability Amendment Act 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 103(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575631)
 
 [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/7-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) (SR 2011/7)
 
