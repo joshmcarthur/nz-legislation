@@ -9,9 +9,9 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 28 March 2017
 
@@ -386,7 +386,7 @@ The principal objectives of the intelligence and security agencies are to contri
 - (b) the act was carried out in a reasonable manner; and
 - (c) the act could have been lawfully carried out by the New Zealand Police or the New Zealand Defence Force, as the case may be.
 
-2003 No 9 s 8C
+2003 No 9 [s 8C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md)
 
 <a id="DLM6920934"></a>
 
@@ -3064,7 +3064,15 @@ There continues to be an advisory panel.
 
 (4) The Speaker of the House of Representatives on behalf of 1 or more members of Parliament may complain about any act, omission, practice, policy, or procedure of an intelligence and security agency.
 
+(5) The ability to complain under this section is in addition to the ability to make a protected disclosure under the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281).
+
 1996 No 47 [s 11(1)(b), (ba), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 171(5): inserted, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
+
+</details>
 
 <a id="DLM6921191"></a>
 
@@ -3243,7 +3251,7 @@ Any information, document, or thing produced by any person in the course of an i
 (2) Nothing in subsection (1) applies in respect of proceedings for—
 
 - (a) an offence against [section 219](#DLM6921244); or
-- (b) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), 78AA(1), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (b) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
 - (c) an offence of conspiring to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
 - (d) an offence of attempting to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
@@ -3414,7 +3422,7 @@ No proceeding, report, or finding of the Inspector-General may be challenged, re
 
 There continues to be an Intelligence and Security Committee.
 
-1996 No 46 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
+1996 No 46 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
 
 <a id="DLM6921217"></a>
 
@@ -4003,7 +4011,7 @@ A ministerial policy statement—
 
 (2) Subsection (1) is subject to [section 224](#DLM6921262).
 
-1996 No 46 [s 6(1)(e)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
+1996 No 46 [s 6(1)(e)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
 
 <a id="DLM6921262"></a>
 
@@ -6021,7 +6029,7 @@ A Commissioner must give written notice to the Prime Minister of all interests, 
 
 (7) A notice of resignation under subclause (6) must state the date on which the resignation takes effect.
 
-1996 No 47 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
+1996 No 47 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
 
 <a id="DLM6921513"></a>
 
@@ -6056,7 +6064,7 @@ A Commissioner must give written notice to the Prime Minister of all interests, 
 
 (2) If the Inspector-General or Deputy Inspector-General is suspended from office at any time when Parliament is not in session, the suspension does not continue in force beyond 2 months after the beginning of the next ensuing session of Parliament.
 
-1996 No 47 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
+1996 No 47 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
 
 <a id="DLM6921515"></a>
 
@@ -6069,7 +6077,7 @@ A Commissioner must give written notice to the Prime Minister of all interests, 
 
 (2) The Inspector-General and Deputy Inspector-General are entitled to receive from the funds of the Inspector-General’s office the actual and reasonable costs for travelling and other expenses that relate to the performance of their functions and duties.
 
-1996 No 47 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
+1996 No 47 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
 
 <a id="DLM6921516"></a>
 
@@ -6077,7 +6085,7 @@ A Commissioner must give written notice to the Prime Minister of all interests, 
 
 The Inspector-General and Deputy Inspector-General must each give written notice to the Prime Minister of all interests, pecuniary or otherwise, that they have or acquire and that could conflict with the proper performance of their functions and duties.
 
-1996 No 47 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
+1996 No 47 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
 
 <a id="DLM6921517"></a>
 
@@ -6093,7 +6101,7 @@ The Inspector-General and Deputy Inspector-General must each give written notice
 
 (5) Only a person who holds an appropriate security clearance may be appointed as an employee.
 
-1996 No 47 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
+1996 No 47 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
 
 <a id="DLM6921518"></a>
 
@@ -6106,11 +6114,11 @@ The Inspector-General and Deputy Inspector-General must each give written notice
 (3) Nothing in subclauses (1) and (2) applies in respect of proceedings for—
 
 - (a) an offence against [section 219](#DLM6921244); or
-- (b) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), 78AA(1), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (b) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
 - (c) an offence of conspiring to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
 - (d) an offence of attempting to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
-1996 No 47 [s 24(1)(a), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
+1996 No 47 [s 24(1)(a), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
 
 <a id="DLM6921519"></a>
 
@@ -6670,6 +6678,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207)
 
 [Intelligence and Security (Review) Amendment Act 2021](../2021/24-intelligence-and-security-review-amendment-act-2021.md#LMS497981) (2021 No 24)
 
