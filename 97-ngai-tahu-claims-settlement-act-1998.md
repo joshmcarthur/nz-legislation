@@ -9,9 +9,9 @@ assent: "1998-10-01"
 
 # Ngāi Tahu Claims Settlement Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 1 October 1998
 
@@ -1349,7 +1349,7 @@ A Crown body (or a body that was a Crown body on 21 November 1997 or, if later, 
   - (i) [section 66](../1948/64-land-act-1948.md#DLM251765) of the Land Act 1948 on or before 21 November 1997; or
   - (ii) [section 67](../1948/64-land-act-1948.md#DLM251778) of the Land Act 1948 on or before 21 November 1997 and administered by the Commissioner of Crown Lands, being those leases described in [Schedule 6](#DLM430813); or
   - (iii) [section 93(4)](../1948/64-land-act-1948.md#DLM252152) of the Land Act 1948; or
-- (j) a trustee of a community trust the object or principal object of which is to provide, or arrange for the provision of, services within the meaning of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
+- (j) a trustee of a community trust the object or principal object of which is to provide, or arrange for the provision of, services within the meaning of the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
 - (k) a person to whom the land is being disposed of under—
   - (i) [section 117(3)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981 other than under the words “may be dealt with as Crown land under the Land Act 1948” in paragraph (b) of the subsection; or
   - (ii) [section 119(2)(a)](../1981/35-public-works-act-1981.md#DLM47332) of the Public Works Act 1981; or
@@ -1359,7 +1359,7 @@ A Crown body (or a body that was a Crown body on 21 November 1997 or, if later, 
 <details><summary>Amendment history</summary>
 
 - Section 50(c)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Section 50(j): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 50(j): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -3330,7 +3330,7 @@ in the forms set out in attachments 11.41 and 11.42 of the deed of settlement.
 
 #### 202 Purpose of this Part
 
-The purpose of this Part is to provide for the legislative matters contemplated by [section 12](#DLM429643) (mahinga kai—general) of the deed of settlement.
+The purpose of this Part is to provide for the legislative matters contemplated by section 12 (mahinga kai—general) of the deed of settlement.
 
 <a id="DLM430018"></a>
 
@@ -14056,6 +14056,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -14093,8 +14095,6 @@ Local Government (Rating) Act 2002 (2002 No 6): [section 137(1)](../2002/6-local
 Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
 
 State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23): [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620)
-
-New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
 Land Transfer (Automation) Amendment Act 1998 (1998 No 123): section 31(2)
 
