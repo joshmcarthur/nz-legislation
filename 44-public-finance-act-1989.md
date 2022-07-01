@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 26 July 1989
 
@@ -113,7 +113,7 @@ Title
 
 **Auditor-General** has the meaning given to it by [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001
 
-**bank**, in relation to a bank operating within New Zealand, means the Reserve Bank of New Zealand or a registered bank under the [Reserve Bank of New Zealand Act 1989](157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
+**bank**, in relation to a bank operating within New Zealand, means the Reserve Bank of New Zealand or a registered bank under the [Banking (Prudential Supervision) Act 1989](157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
 
 **benefit** means an amount of public money provided by the Crown for the benefit of some person
 
@@ -392,6 +392,7 @@ Title
 - Section 2(1) **asset**: inserted, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Audit Office**: repealed, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Auditor-General**: inserted, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) **borrow money**: inserted, on 25 January 2005, by [section 5(2)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **borrowing expenses**: amended, on 12 December 2000, by [section 3](../2000/78-public-finance-amendment-act-2000.md#DLM78331) of the Public Finance Amendment Act 2000 (2000 No 78).
 - Section 2(1) **Budget**: inserted, on 25 January 2005, by [section 5(3)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -5827,7 +5828,7 @@ and may from time to time sell or convert into money any such securities.
 
 - (a) the Reserve Bank of New Zealand; or
 - (b) the Governor of the Reserve Bank of New Zealand; or
-- (c) the Deputy Governor of the Reserve Bank of New Zealand.
+- (c) *\[Repealed\]*
 
 (4) The Secretary's power to delegate under this section is in addition to the Secretary's powers under [clause 2(1)](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020.
 
@@ -5838,6 +5839,7 @@ and may from time to time sell or convert into money any such securities.
 - Section 71AA: inserted, on 25 January 2005, by [section 20](../2004/113-public-finance-amendment-act-2004.md#DLM328843) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 71AA(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 71AA(1)(b): replaced, on 18 July 2013, by [section 41](../2013/50-public-finance-amendment-act-2013.md#DLM5326316) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 71AA(3)(c): repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 71AA(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 71AA(5): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
@@ -6816,6 +6818,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7): [section 119(2)](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466484)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 [Public Finance (Crown Regional Holdings Limited) Order 2021](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511923) (LI 2021/177)
 
