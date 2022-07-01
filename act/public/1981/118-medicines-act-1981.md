@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2022-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 23 October 1981
 
@@ -2195,7 +2195,7 @@ SR 1964/64 r 20A; SR 1969/45 r 6
 (3) The classes of persons referred to in subsection (1) are as follows:
 
 - (a) officers:
-- (b) officers and employees of any district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000:
+- (b) officers and employees of Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022:
 - (c) people providing, or employed in providing, hospital care (within the meaning of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)):
 - (d) managers of prisons within the meaning of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
 - (e) managers of treatment centres within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041):
@@ -2214,8 +2214,7 @@ SR 1964/64 r 20A; SR 1969/45 r 6
 
 - Section 49A: inserted, on 23 February 1987, by section 4 of the Medicines Amendment Act 1987 (1987 No 9).
 - Section 49A(3)(a): substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 49A(3)(b): substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 49A(3)(b): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 49A(3)(b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 49A(3)(c): substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 49A(3)(d): substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 49A(3)(e): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
@@ -2546,11 +2545,14 @@ It is a condition of every licence to operate a pharmacy that the holder of the 
 
 (4) Subsection (3) is subject to [sections 55D](#DLM56019) and [55E](#DLM56022).
 
+(5) Subsection (1) does not apply to Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022.
+
 1970 No 143 s 45
 
 <details><summary>Amendment history</summary>
 
 - Section 55F: inserted, on 18 September 2004, by [section 17](../2003/50-medicines-amendment-act-2003.md#DLM207472) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 55F(5): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -3614,7 +3616,7 @@ In this Part, unless the context otherwise requires,—
 - (a) given interested parties and members of the public a reasonable opportunity to make submissions in writing or orally, or both; and
 - (b) taken any such submissions into account.
 
-(3) [Sections 74 to 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 apply, with all necessary modifications, to the establishment and procedures of a committee that is to be established or that has been established under subsection (1)(a) as if it were an inquiry board under that Act.
+(3) [Parts 2](../2013/60-inquiries-act-2013.md#DLM1566135) and [3](../2013/60-inquiries-act-2013.md#DLM1566140) of the Inquiries Act 2013 apply, with all necessary modifications, to the establishment and procedures of a committee that is to be, or has been, established under subsection (1) as if it were an inquiry established that Act.
 
 (4) The Minister may agree with an applicant whose application relates to the work of a committee, body, or association established or requested under subsection (1)(a) or (b) that the applicant will pay, or contribute towards the payment of, any costs incurred or to be incurred by the committee or body or association in the examination of aspects of the applicant's application that, in the Minister's opinion, could have significant commercial benefits (whether or not that examination also benefits the public).
 
@@ -3625,6 +3627,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 96F: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96F(3): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -4680,6 +4683,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Medicines Amendment Act 2022](../2022/31-medicines-amendment-act-2022.md#LMS703425) (2022 No 31)
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
 Drug and Substance Checking Legislation Act 2021 (2021 No 50): [section 19](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS577123)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -4739,8 +4744,6 @@ Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004
 Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14)
 
 Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905)
-
-New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
 [Medicines Amendment Act 1999](../1999/117-medicines-amendment-act-1999.md#DLM43945) (1999 No 117)
 
