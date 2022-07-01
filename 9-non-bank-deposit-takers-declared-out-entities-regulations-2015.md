@@ -10,9 +10,9 @@ gazetted: "2015-02-05"
 
 # Non-bank Deposit Takers (Declared-out Entities) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/9/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/9/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2021
+**Version as at:** 1 July 2022
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 2nd day of February 2015
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Reserve Bank of New Zealand.
 
@@ -78,11 +78,12 @@ In these regulations, unless the context otherwise requires,—
 
 **equity security** has the same meaning as in [section 8(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
-**registered bank** has the same meaning as in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989.
+**registered bank** has the same meaning as in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **call debt security**: replaced, on 15 March 2021, by [regulation 4](../2020/303-non-bank-deposit-takers-declared-out-entities-amendment-regulations-2020.md#LMS431636) of the Non-bank Deposit Takers (Declared-out Entities) Amendment Regulations 2020 (LI 2020/303).
+- Regulation 3 **registered bank**: amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -214,7 +215,7 @@ In this regulation and [regulations 10](#DLM6377420) and [11](#DLM6377422),—
 
 **carry on the business of lending**, in relation to a special purpose vehicle, does not include the provision of credit that is merely incidental or ancillary to the business of the special purpose vehicle
 
-**condition of registration**, in relation to a registered bank, means a condition of registration imposed on the registered bank by the Reserve Bank of New Zealand (*see* [section 74](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200360) of the Reserve Bank of New Zealand Act 1989)
+**condition of registration**, in relation to a registered bank, means a condition of registration imposed on the registered bank by the Reserve Bank of New Zealand (*see* [section 74](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200360) of the Banking (Prudential Supervision) Act 1989)
 
 **financial product** has the same meaning as in [section 7](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013
 
@@ -231,6 +232,12 @@ In this regulation and [regulations 10](#DLM6377420) and [11](#DLM6377422),—
 - (c) raises regulatory capital for the registered bank through either or both of the following arrangements:
   - (i) by issuing debt securities under 1 or more NBDT regulated offers and using the funds raised to acquire regulatory capital instruments from the bank:
   - (ii) by issuing regulatory capital instruments in the form of debt securities under 1 or more NBDT regulated offers and using the funds raised to acquire debt or equity securities from the bank.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9 **condition of registration**: amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM6377420"></a>
 
@@ -400,24 +407,28 @@ In this regulation and [regulation 16](#DLM6377442),—
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 5 February 2015.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Non-bank Deposit Takers (Declared-out Entities) Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Non-bank Deposit Takers (Declared-out Entities) Regulations 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 [Non-bank Deposit Takers (Declared-out Entities) Amendment Regulations 2020](../2020/303-non-bank-deposit-takers-declared-out-entities-amendment-regulations-2020.md#LMS431626) (LI 2020/303)
