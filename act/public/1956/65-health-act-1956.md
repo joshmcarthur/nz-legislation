@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2022-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 June 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 25 October 1956
 
@@ -60,8 +60,6 @@ An Act to consolidate and amend the law relating to public health
 
 **Director-General** means the chief executive under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) of the Ministry of Health; and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function
 
-**district health board** means a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **drinking water standards** means the standards made under [section 47](../2021/36-water-services-act-2021.md#LMS374727) of the Water Services Act 2021
 
 **dwellinghouse** means any building, tent, caravan, or other structure or erection, whether permanent or temporary, that is used or intended to be used in whole or in part for human habitation, and includes the land and any outbuildings and appurtenances belonging thereto or usually enjoyed therewith
@@ -77,6 +75,8 @@ An Act to consolidate and amend the law relating to public health
 
 **epidemic notice** means a notice under [section 5(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006
 
+**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+
 **health practitioner** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
 **health protection officer** means a person designated by the Director-General as a health protection officer under this Act
@@ -88,6 +88,8 @@ An Act to consolidate and amend the law relating to public health
 **infectious disease** means any disease for the time being specified in [Part 1](#DLM308730) or [Part 2](#DLM308741) of Schedule 1
 
 **local authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+
+**Māori Health Authority** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **medical examination**, in [Part 3A](#DLM307296), means the physical examination or testing of a person for the purpose of determining whether the person has or is likely to have an infectious disease, and includes—
 
@@ -114,9 +116,9 @@ An Act to consolidate and amend the law relating to public health
 
 **passenger**, in relation to a craft means any person in or on it who is not a member of its crew
 
-**personal health** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**personal health** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
-**personal health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**personal health services** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **potable water** means water that—
 
@@ -127,7 +129,7 @@ An Act to consolidate and amend the law relating to public health
 
 **prescribed** means prescribed by this Act or by regulations or bylaws thereunder
 
-**public health** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**public health** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **public health order** means an order made under [section 92Z](#DLM7086341)
 
@@ -136,7 +138,7 @@ An Act to consolidate and amend the law relating to public health
 - (a) the nature of the infectious disease, including, without limitation, the transmissibility and mode of transmission of the infectious disease; and
 - (b) the relevant circumstances of the particular case
 
-**public health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**public health services** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **quarantinable disease** means a disease stated in [Part 3](#DLM308744) of Schedule 1
 
@@ -179,14 +181,14 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **craft**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **Director-General**: replaced, on 1 July 1993, by [section 2(1)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) **Director-General**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
--
-- Section 2(1) **district health board**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **district health board**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **drinking water standards**: inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 2(1) **educational institution**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **educational institution** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **environmental health officer**: replaced, on 1 July 1993, by [section 2(2)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **epidemic notice**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(1) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **health practitioner**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **health protection officer**: replaced, on 1 July 1993, by [section 2(3)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) **health provider**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
@@ -194,6 +196,7 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **inspector**: repealed, on 26 July 1988, by [section 2(3)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) **inspector of health**: repealed, on 26 July 1988, by [section 2(3)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **medical examination**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **medical examination order**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **medical officer of health**: amended, on 1 July 1993, by [section 2(6)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
@@ -204,15 +207,15 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **noxious or offensive gas**: repealed, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
 - Section 2(1) **owner**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) **passenger**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
-- Section 2(1) **personal health**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2(1) **personal health services**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **personal health**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **personal health services**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **port health officer**: repealed, on 26 November 1982, by section 2(b) of the Health Amendment Act 1982 (1982 No 34).
 - Section 2(1) **potable water**: inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 2(1) **premises**: replaced, on 4 January 2017, by [section 4(3)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
-- Section 2(1) **public health**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **public health**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **public health order**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **public health risk**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
-- Section 2(1) **public health services**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **public health services**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **quarantinable disease**: replaced, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **venereal disease**: repealed, on 4 January 2017, by [section 4(5)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(3): inserted, on 19 December 2006, by [section 4(2)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
@@ -303,13 +306,14 @@ Without limiting any other enactment or rule of law, and without limiting any ot
 
 (3) Nothing in this section—
 
-- (a) limits any other enactment or rule of law; or
-- (b) limits the functions of the Ministry or of any other person or body.
+- (a) limits any other enactment or rule of law.
+- (b) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 3B: inserted, on 22 January 1996, by [section 13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 - Section 3B(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 3B(3)(b): repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -349,16 +353,18 @@ Without limiting any other enactment or rule of law, and without limiting any ot
 
 <a id="DLM306485"></a>
 
-#### 3E Public Health Group
+#### 3E Public Health Agency
 
-(1) There shall be a division of the Ministry called the Public Health Group.
+(1) There shall be a division of the Ministry called the Public Health Agency.
 
-(2) The Public Health Group shall consist of such employees of the Ministry as the Director-General from time to time determines.
+(2) The Public Health Agency shall consist of such employees of the Ministry as the Director-General from time to time determines.
 
-(3) The Public Health Group shall have the function of advising the Director-General on matters relating to public health, including—
+(3) The functions of the Public Health Agency are—
 
-- (a) personal health matters relating to public health; and
-- (b) regulatory matters relating to public health.
+- (a) to provide systems leadership across the public health sector; and
+- (b) to advise the Director-General on matters relating to public health, including—
+  - (i) personal health matters relating to public health; and
+  - (ii) regulatory and strategic matters relating to public health.
 
 (4) Nothing in this section—
 
@@ -368,18 +374,24 @@ Without limiting any other enactment or rule of law, and without limiting any ot
 <details><summary>Amendment history</summary>
 
 - Section 3E: inserted, on 22 January 1996, by [section 13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 3E heading: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 3E(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 3E(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 3E(3): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
 <a id="DLM306487"></a>
 
-#### 3F Public Health Group to consult
+#### 3F Public Health Agency to consult
 
-In order to ensure that the views of the public, persons involved in the provision of personal health services and public health services, and other persons are able to be considered in the formulation of the Public Health Group's advice to the Director-General under [section 3E(3)](#DLM306485), the Public Health Group shall institute a programme of regular consultation with such members of the public, persons involved in the provision of personal health services and public health services, and other persons as the Director-General (after consultation with the Minister) considers appropriate, but nothing in this section shall be taken to require such consultation before each and every occasion on which such advice is formulated.
+In order to ensure that the views of the public, persons involved in the provision of personal health services and public health services, and other persons are able to be considered in the formulation of the Public Health Agency’s advice to the Director-General under [section 3E(3)](#DLM306485), the Public Health Agency shall institute a programme of regular consultation with such members of the public, persons involved in the provision of personal health services and public health services, and other persons as the Director-General (after consultation with the Minister) considers appropriate, but nothing in this section shall be taken to require such consultation before each and every occasion on which such advice is formulated.
 
 <details><summary>Amendment history</summary>
 
 - Section 3F: inserted, on 22 January 1996, by [section 13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 3F heading: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 3F: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 3F: amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
@@ -488,11 +500,17 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 (8) A medical officer of health for any health district may perform or exercise in that or any other health district any of the functions, duties, or powers of a medical officer of health that relate to contact tracing.
 
+(9) To avoid doubt, the Director-General may revoke a designation of a person as a medical officer of health or health protection officer under this section.
+
+(10) The Director-General must consult the Director of Public Health before revoking a designation of a medical officer of health.
+
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 1 July 1993, by [section 4](../1993/24-health-amendment-act-1993.md#DLM295796) of the Health Amendment Act 1993 (1993 No 24).
 - Section 7A(2): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
 - Section 7A(8): inserted, on 4 January 2017, by [section 5](../2016/35-health-protection-amendment-act-2016.md#DLM6459802) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 7A(9): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 7A(10): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -752,9 +770,12 @@ The fact that any medical officer of health or any health protection officer exe
 
 (2) Every person who holds the office of Director-General of Health and is not a medical practitioner suitably experienced and qualified in public health medicine shall designate a medical practitioner or medical practitioners who is or are employed in the Ministry and who is or are suitably experienced and qualified in public health medicine to exercise the functions of a medical officer of health in any part of New Zealand.
 
+(3) A person who holds office as Director of Public Health has the functions of a medical officer of health and may exercise them in any part of New Zealand if they are a medical practitioner specialising in public health.
+
 <details><summary>Amendment history</summary>
 
 - Section 22: replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 22(3): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -808,7 +829,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - (b) where the individual is under the age of 16 years, that individual's parent or guardian:
 - (c) subject to paragraphs (a) and (b), where the individual is unable to give his or her consent or authority, a person appearing to be lawfully acting on the individual's behalf or in that individual's interests
 
-**services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
+**services** has the same meaning as in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022.
 
 <details><summary>Amendment history</summary>
 
@@ -827,6 +848,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - Section 22B **purchaser**: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 22B **regional health authority**: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 22B **services**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B **services**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -856,7 +878,9 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
   - (ii) compiling statistics for health purposes:
 - (h) any employee of the Ministry of Agriculture and Forestry authorised by the chief executive of that Ministry to receive the information, for the purposes of administering the Meat Act 1981 or the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
 - (i) any employee of the New Zealand Transport Agency, for statistical or research purposes in relation to road safety or the environment:
-- (j) any employee of a district health board, for the purposes of exercising or performing any of that board's powers, duties, or functions under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+- (j) an employee of Health New Zealand, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
+- (k) an employee of the Māori Health Authority, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
+- (l) an employee of the New Zealand Blood and Organ Service, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 (3) For the purposes of information privacy principle 11(1)(c) set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, the disclosure of health information about an individual may be authorised—
 
@@ -881,7 +905,9 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - Section 22C(2)(g)(i): amended, on 13 December 2021, by [section 8](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#DLM7033760) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
 - Section 22C(2)(h): replaced, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 22C(2)(j): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22C(2)(j): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22C(2)(k): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22C(2)(l): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22C(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 22C(4): inserted, on 4 January 2017, by [section 6](../2016/35-health-protection-amendment-act-2016.md#DLM6459803) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
@@ -891,9 +917,9 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 
 #### 22D Duty to provide health information
 
-(1) The Minister may at any time, by notice in writing, require any district health board to provide, in such manner as may from time to time be required, such returns or other information as is specified in the notice concerning the condition or treatment of, or the services provided to, any individuals in order to obtain statistics for health purposes or for the purposes of advancing health knowledge, health education, or health research.
+(1) The Minister may at any time, by notice in writing, require Health New Zealand or the Māori Health Authority to provide, in such manner as may from time to time be required, such returns or other information as is specified in the notice concerning the condition or treatment of, or the services provided to, any individuals in order to obtain statistics for health purposes or for the purposes of advancing health knowledge, health education, or health research.
 
-(2) Subject to subsection (3), it is the duty of a district health board to provide the returns or other information specified in a notice given to it under subsection (1) within such time, and in such form, as is specified in the notice.
+(2) Subject to subsection (3), it is the duty of Health New Zealand or the Māori Health Authority to provide the returns or other information specified in a notice given to it under subsection (1) within such time, and in such form, as is specified in the notice.
 
 (3) No information that would enable the identification of an individual may be provided under this section unless—
 
@@ -909,9 +935,10 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 
 - Section 22D: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 22D(1): replaced, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Section 22D(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22D(1): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 22D(2): replaced, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Section 22D(2): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22D(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -919,13 +946,13 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 
 #### 22E Duty to provide information for purposes of blood collection
 
-The Minister may, at any time, by notice in writing, require a district health board to provide to an entity appointed under [section 63](../2008/28-human-tissue-act-2008.md#DLM1154253) of the Human Tissue Act 2008, in such manner as the Minister specifies in the notice, such information as is specified in the notice, being health information of the kind referred to in paragraph (d) or paragraph (e) of the definition of that term in [section 22B](#DLM306584).
+The Minister may, at any time, by notice in writing, require Health New Zealand or the Māori Health Authority to provide to an entity appointed under [section 63](../2008/28-human-tissue-act-2008.md#DLM1154253) of the Human Tissue Act 2008, in such manner as the Minister specifies in the notice, such information as is specified in the notice, being health information of the kind referred to in paragraph (d) or paragraph (e) of the definition of that term in [section 22B](#DLM306584).
 
 <details><summary>Amendment history</summary>
 
 - Section 22E: replaced, on 4 July 1998, by [section 2](../1998/86-health-amendment-act-1998.md#DLM428183) of the Health Amendment Act 1998 (1998 No 86).
+- Section 22E: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22E: amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
-- Section 22E: amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
 
@@ -969,7 +996,7 @@ shall constitute a lawful excuse for not disclosing information under this secti
 
 (1) In this section, **provider** means a person who has claimed payment for services from 1 or more of the following:
 
-- (a) the Ministry of Health:
+- (a) a department of the Crown that funds services within the meaning of [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022:
 - (b) a district health board:
 - (c) the Health Funding Authority or a person authorised by the Health Funding Authority to make payments:
 - (d) a regional health authority or a person authorised by a regional health authority to make payments:
@@ -977,11 +1004,13 @@ shall constitute a lawful excuse for not disclosing information under this secti
 - (f) a Crown health enterprise:
 - (g) an area health board:
 - (h) a hospital board:
-- (i) the Department of Health.
+- (i) the Department of Health:
+- (j) Health New Zealand:
+- (k) Māori Health Authority.
 
-(2) Every provider must, forthwith after a request by the Director-General or the chief executive of a district health board or of Health Benefits Limited, make available any records of the provider that relate to the services concerned for inspection—
+(2) Every provider must, forthwith after a request by the Director-General or the chief executive of Health New Zealand or the Māori Health Authority or of Health Benefits Limited, make available any records of the provider that relate to the services concerned for inspection—
 
-- (a) by a person authorised in writing by the Director-General or the chief executive of the district health board or Health Benefits Limited (as the case may be) for this purpose, being a person who holds a professional qualification relevant to the services provided by the provider or any other person the Director-General or the chief executive considers appropriate; and
+- (a) by a person authorised in writing by the Director-General or the chief executive of Health New Zealand or the Māori Health Authority or Health Benefits Limited (as the case may be) for this purpose, being a person who holds a professional qualification relevant to the services provided by the provider or any other person the Director-General or the chief executive considers appropriate; and
 - (b) for the purpose of verifying the claim for payment.
 
 (3) Any person authorised in accordance with subsection (2) to inspect the records of a provider may copy or take notes of those records for the purposes of the inspection.
@@ -990,7 +1019,12 @@ shall constitute a lawful excuse for not disclosing information under this secti
 
 - Section 22G: inserted, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 22G(1): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22G(1)(a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22G(1)(j): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22G(1)(k): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22G(2): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22G(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22G(2)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22G(3): inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
@@ -4494,13 +4528,14 @@ On an application by a medical officer of health, the District Court may make a 
 
 (2) Before the court imposes a requirement of the kind described in subsection (1)(f), the court must be satisfied that, short of detaining the individual indefinitely, treating him or her is the only effective means of managing the public health risk posed by the individual.
 
-(3) If an order requires an individual to be detained in a hospital or other place operated by a district health board, the district health board must permit the individual to be detained in the hospital or place.
+(3) If an order requires an individual to be detained in a hospital or other place operated by Health New Zealand, Health New Zealand board must permit the individual to be detained in the hospital or place.
 
 (4) The court may impose any requirement specified in subsection (1) subject to any conditions or restrictions that the court considers appropriate.
 
 <details><summary>Amendment history</summary>
 
 - Section 92ZA: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 92ZA(3): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -5058,13 +5093,14 @@ Contact tracing, in respect of an individual with an infectious disease or suspe
 
 - (a) medical officer of health:
 - (b) health protection officer:
-- (c) person suitably qualified in health or community work who is nominated to undertake contact tracing by a district health board or medical officer of health.
+- (c) person suitably qualified in health or community work who is nominated to undertake contact tracing by Health New Zealand or medical officer of health.
 
 (2) To avoid doubt, nothing in this Part makes it unlawful to undertake contact tracing otherwise than under this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 92ZZA: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 92ZZA(1)(c): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -6011,15 +6047,15 @@ The objectives of the NCSP are to—
 - (a) a health practitioner engaged by or on behalf of a woman to provide cervical screening services to that woman, for the purpose of providing cervical screening services in relation to that woman:
 - (b) a health practitioner engaged to provide cervical screening services in relation to the woman by or on behalf of a health practitioner referred to in paragraph (a), for the purpose of providing cervical screening services in relation to that woman:
 - (c) administrative support staff engaged by a health practitioner referred to in paragraph (a) or (b) who access the information at the direction of the health practitioner, for the purpose of providing cervical screening services in relation to that woman:
-- (d) district health board NCSP team staff performing the functions of NCSP register administrators and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of supporting the operation of the NCSP:
-- (e) a person engaged by the Ministry of Health or a district health board, and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of providing support services to women experiencing barriers to accessing cervical screening services:
+- (d) Health New Zealand NCSP team staff performing the functions of NCSP register administrators and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of supporting the operation of the NCSP:
+- (e) a person engaged by the Ministry of Health or Health New Zealand, and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of providing support services to women experiencing barriers to accessing cervical screening services:
 - (f) a person authorised by the NCSP manager, for the purpose of providing information to any person authorised to receive it under subsection (3) or (4).
 
 (3) Register information may be disclosed by a person referred to in subsection (2)(f), to—
 
 - (a) a person authorised to access the NCSP register under subsection (2), for the authorised purpose; or
-- (b) a person engaged by the Ministry of Health or a district health board, and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of enabling results from a screening test or a diagnostic test to be followed up; or
-- (c) a person engaged by the Ministry of Health or a district health board, and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of enabling notices related to the NCSP to be sent to women who are enrolled in the NCSP, including reminder notices to women who are due for another screening test.
+- (b) a person engaged by the Ministry of Health or Health New Zealand, and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of enabling results from a screening test or a diagnostic test to be followed up; or
+- (c) a person engaged by the Ministry of Health or Health New Zealand, and any other person or class of persons authorised for that purpose by the NCSP manager, for the purpose of enabling notices related to the NCSP to be sent to women who are enrolled in the NCSP, including reminder notices to women who are due for another screening test.
 
 (4) NCSP information may be accessed and disclosed by a person authorised for that purpose by the NCSP manager, if the disclosure is—
 
@@ -6033,6 +6069,10 @@ The objectives of the NCSP are to—
 <details><summary>Amendment history</summary>
 
 - Section 112J: replaced, on 29 June 2021, by [section 6](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13688) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112J(2)(d): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 112J(2)(e): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 112J(3)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 112J(3)(c): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -9081,6 +9121,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 [Infectious and Notifiable Diseases Order 2022](../../../secondary-legislation/pco-drafted/2022/167-infectious-and-notifiable-diseases-order-2022.md#LMS702231) (SL 2022/167)
 
