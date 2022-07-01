@@ -2,6 +2,7 @@
 title: "Wine Amendment Regulations 2007"
 work: "secondary-legislation/pco-drafted/2007/133"
 number: "SR 2007/133"
+made: "2007-05-28"
 gazetted: "2007-05-31"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2007-05-31"
 
 # Wine Amendment Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/133-wine-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/133-wine-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/133-wine-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/133/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/133-wine-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/133-wine-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/133-wine-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/133/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+**Version as at:** 1 July 2022
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Wine Amendment Regulations 2007: revoked, on 1 July 2022, pursuant to [regulation 131(a)](../2021/401-wine-regulations-2021.md#LMS585565) of the Wine Regulations 2021 (SL 2021/401).
+
+</details>
 
 <a id="DLM437801"></a>
 
@@ -19,7 +30,7 @@ These regulations are administered by the Ministry of Agriculture and Forestry.
 
 At Wellington this 28th day of May 2007
 
-Pursuant to section [119](../../../act/public/2003/114-wine-act-2003.md#DLM223280) of the [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md#DLM222446), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 119](../../../act/public/2003/114-wine-act-2003.md#DLM223280) of the [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md#DLM222446), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 <a id="DLM437804"></a>
 
@@ -49,7 +60,7 @@ The [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/seconda
 
 ## Schedule New Schedule substituted
 
-r [4](#DLM437807)
+[r 4](#DLM437807)
 
 > ## Schedule Fees and charges
 >
@@ -84,6 +95,20 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on 1 July 2007, substitute a new schedule of fees in the [Wine Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 31 May 2007.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Wine Amendment Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Wine Regulations 2021 (SL 2021/401): [regulation 131(a)](../2021/401-wine-regulations-2021.md#LMS585565)
