@@ -9,11 +9,25 @@ assent: "2012-06-06"
 
 # New Zealand Public Health and Disability Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/41/en/2012-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/41/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 **Assent:** 6 June 2012
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Public Health and Disability Amendment Act 2012: repealed, on 1 July 2022, pursuant to [section 103(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575631) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -60,8 +74,6 @@ This Act amends the [New Zealand Public Health and Disability Act 2000](https://
 (3) [Section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **HPA** means the Health Promotion Agency established by section 57
-
-.
 
 <a id="DLM4484072"></a>
 
@@ -151,8 +163,6 @@ The definition of **organisation** in [section 60](https://github.com/joshmcarth
 
 > - (c) HPA:
 
-.
-
 <a id="DLM4484084"></a>
 
 #### 8 Pharmac, NZBS, CHFA to operate in financially responsible manner
@@ -192,8 +202,6 @@ The heading to [section 66](https://github.com/joshmcarthur/nz-legislation/blob/
 
 > - (c) HPA:
 
-.
-
 <a id="DLM4484089"></a>
 
 #### 12 New Schedules 4A and 4B inserted
@@ -212,7 +220,7 @@ The [Schedules 4A](#DLM4047419) and [4B](#DLM4047449) set out in [Schedules 1](#
 
 (3) The following orders and regulations continue to have effect and may be amended or revoked under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
 
-- (a) every Alcohol Advisory Council Levy Order made under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the Alcohol Advisory Council Act 1976 that is in force at the commencement of this Act:
+- (a) every Alcohol Advisory Council Levy Order made under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) of the Alcohol Advisory Council Act 1976 that is in force at the commencement of this Act:
 - (b) [Alcohol Advisory Council Regulations 1978](../../../secondary-legislation/pco-drafted/1978/1-alcohol-advisory-council-regulations-1978.md#DLM59365) (SR 1978/1).
 
 2012-07-01
@@ -271,7 +279,7 @@ On and from the commencement of this section,—
 To avoid doubt, anything transferred to HPA by [section 17](#DLM4484100) is not—
 
 - (a) a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591):
-- (b) a supply of goods and services for the purposes of the [Goods and Services Tax Act 1985](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591):
+- (b) a supply of goods and services for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
 - (c) a sale, disposition, distribution, or transfer of property or liability for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 <a id="DLM4484102"></a>
@@ -616,7 +624,7 @@ The Governor-General may, by Order in Council, provide for savings and transitio
 
 <a id="DLM4047453"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 Item relating to the Health Sponsorship Council in [Part 1](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1: omit.
 
@@ -626,25 +634,23 @@ Item relating to the Alcohol Advisory Council of New Zealand in [Part 2](../2004
 
 <a id="DLM4047454"></a>
 
-#### [Health Sector (Transfers) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914) (1993 No 23)
+#### Health Sector (Transfers) Act 1993 (1993 No 23)
 
 [Section 2(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295705): insert in its appropriate alphabetical order:
 
 > **HPA** means the Health Promotion Agency established by section 57 of the New Zealand Public Health and Disability Act 2000
 
-.
-
 Definition of **publicly-owned health and disability organisation** in [section 2(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922): insert “the HPA,” after “any DHB,”.
 
 <a id="DLM4047458"></a>
 
-#### [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (1982 No 156)
+#### Official Information Act 1982 (1982 No 156)
 
 Item relating to the Alcohol Advisory Council of New Zealand in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921): omit.
 
 <a id="DLM4047459"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 Item relating to the Alcohol Advisory Council of New Zealand in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1: omit.
 
@@ -660,13 +666,13 @@ Item relating to the Health Sponsorship Council in [Part 2](../1975/9-ombudsmen-
 
 <a id="DLM4047461"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 Item relating to the Crown Health Financing Agency in [Part 1](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1: omit.
 
 <a id="DLM4047462"></a>
 
-#### [Health Sector (Transfers) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914) (1993 No 23)
+#### Health Sector (Transfers) Act 1993 (1993 No 23)
 
 Definition of **CHFA** in [section 2(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922): repeal.
 
@@ -674,16 +680,26 @@ Definition of **publicly-owned health and disability organisation** in [section 
 
 <a id="DLM4047465"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 Item relating to the Crown Health Financing Agency in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1: omit.
 
-**Legislative history**
+**Notes**
 
-2012-05-29 Divided from Crown Entities Reform Bill (Bill 332–2) by committee of the whole House as Bill 332–3A
+### 1 General
 
-2012-05-30 Third reading
+This is a consolidation of the New Zealand Public Health and Disability Amendment Act 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2012-06-06 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Health.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 103(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575631)
