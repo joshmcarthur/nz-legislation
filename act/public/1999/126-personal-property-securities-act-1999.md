@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 14 October 1999
 
@@ -2475,21 +2475,25 @@ Personal Property Security Act 1993 s 20(1) (Saskatchewan)
 
 (6) In this section,—
 
-**operator** means an operator of a designated settlement system who is (and at the time in question remains) specified under [section 156N(3)(c)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989 as being an operator to whom this section applies
+**operator** means an operator of a designated settlement system who is (and at the time in question remains) specified under [section 156N(3)(c)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Banking (Prudential Supervision) Act 1989 as being an operator to whom this section applies
 
 **participant**—
 
 - (a) means a person who has agreed to participate in a settlement system in accordance with the rules of that system; and
-- (b) includes an operator of a designated settlement system if the designation under [section 156N(3)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989 so provides
+- (b) includes an operator of a designated settlement system if the designation under [section 156N(3)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Banking (Prudential Supervision) Act 1989 so provides
 
-**rules** means the rules of a designated settlement system, as that term is defined in paragraph (b) of the definition of rules in [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989.
+**rules** means the rules of a designated settlement system, as that term is defined in paragraph (b) of the definition of rules in [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Banking (Prudential Supervision) Act 1989.
 
-(7) In this section, **designated settlement system** and **settlement** have the meanings given to them by [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) or [156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989.
+(7) In this section, **designated settlement system** and **settlement** have the meanings given to them by [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) or [156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Banking (Prudential Supervision) Act 1989.
 
 <details><summary>Amendment history</summary>
 
 - Section 103A: added, on 24 November 2009, by [section 22](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474124) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 103A(1)(a)(ii): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 103A(6) **operator**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 103A(6) **participant** paragraph (b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 103A(6) **rules**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 103A(7): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -2514,15 +2518,17 @@ Personal Property Security Act 1993 s 20(1) (Saskatchewan)
   - (i) the enforcing counterparty; or
   - (ii) another person (who is not the debtor that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
 
-(2) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Reserve Bank of New Zealand Act 1989 and used in this section (including the definitions of collateral and possession) have in this section the same meanings as in section 122A.
+(2) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Banking (Prudential Supervision) Act 1989 and used in this section (including the definitions of collateral and possession) have in this section the same meanings as in section 122A.
 
-(3) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of this section (and those modifications include treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subsection (1)(b) of this section and treating references to the grantor as references to the debtor that granted the security interest).
+(3) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Banking (Prudential Supervision) Act 1989 applies with all necessary modifications for the purposes of this section (and those modifications include treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subsection (1)(b) of this section and treating references to the grantor as references to the debtor that granted the security interest).
 
 (4) This section overrides anything in this Act to the contrary (other than [section 103A](#DLM2589604)).
 
 <details><summary>Amendment history</summary>
 
 - Section 103B: inserted, on 31 August 2019, by [section 21](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158579) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 103B(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 103B(3): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -4671,6 +4677,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 23](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694922)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Financial Market Infrastructures Act 2021 (2021 No 13): [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809)
 
