@@ -9,9 +9,9 @@ assent: "2017-06-14"
 
 # Support Workers (Pay Equity) Settlements Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2020
+**Version as at:** 1 July 2022
 
 **Former title:** Care and Support Workers (Pay Equity) Settlement Act 2017
 
@@ -19,9 +19,9 @@ assent: "2017-06-14"
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
 
@@ -62,13 +62,14 @@ This Act comes into force on 1 July 2017.
 (1) The purposes of this Act are—
 
 - (a) to implement the settlement agreements described in subsection (2); and
-- (b) to apply the terms of those agreements to employers and support workers who were not party to the agreements.
+- (b) to apply the terms of those agreements to employers and support workers who were not party to the agreements; and
+- (c) to set minimum hourly wage rates for work performed by support workers after the expiry of those agreements.
 
 (2) The settlement agreements are—
 
-- (a) the agreement in respect of care and support workers signed on 2 May 2017 by or on behalf of the Crown, ACC, the 20 DHBs, E tū Incorporated, the New Zealand Public Service Association Te Pūkenga Here Tikanga Mahi Incorporated, the New Zealand Nurses Organisation Incorporated, and the New Zealand Council of Trade Unions Te Kauae Kaimahi Incorporated; and
+- (a) the agreement in respect of care and support workers signed on 2 May 2017 by or on behalf of the Crown, ACC, the predecessors of Health New Zealand, E tū Incorporated, the New Zealand Public Service Association Te Pūkenga Here Tikanga Mahi Incorporated, the New Zealand Nurses Organisation Incorporated, and the New Zealand Council of Trade Unions Te Kauae Kaimahi Incorporated; and
 - (b) the agreement in respect of vocational and disability support workers signed on 17 July 2017 by or on behalf of the Crown, E tū Incorporated, the New Zealand Public Service Association Te Pūkenga Here Tikanga Mahi Incorporated, and the New Zealand Council of Trade Unions Te Kauae Kaimahi Incorporated; and
-- (c) the agreement in respect of mental health and addiction support workers signed on 25 July 2018 by or on behalf of the Crown, the 20 DHBs, Platform Charitable Trust, E tū Incorporated, the New Zealand Public Service Association Te Pūkenga Here Tikanga Mahi Incorporated, and the New Zealand Council of Trade Unions Te Kauae Kaimahi Incorporated.
+- (c) the agreement in respect of mental health and addiction support workers signed on 25 July 2018 by or on behalf of the Crown, the predecessors of Health New Zealand, Platform Charitable Trust, E tū Incorporated, the New Zealand Public Service Association Te Pūkenga Here Tikanga Mahi Incorporated, and the New Zealand Council of Trade Unions Te Kauae Kaimahi Incorporated.
 
 <details><summary>Amendment history</summary>
 
@@ -76,7 +77,10 @@ This Act comes into force on 1 July 2017.
 - Section 3(1)(b): amended, on 7 August 2020, by [section 5(2)(a)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178673) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 3(1)(b): amended, on 7 August 2020, by [section 5(2)(b)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178673) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 3(1)(b): amended, on 7 August 2020, by [section 5(2)(c)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178673) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 3(1)(c): inserted, on 1 July 2022, by [section 4](../2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md#LMS710189) of the Support Workers (Pay Equity) Settlements Amendment Act 2022 (2022 No 32).
 - Section 3(2): replaced, on 7 August 2020, by [section 5(3)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178673) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 3(2)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 3(2)(c): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -87,13 +91,14 @@ This Act comes into force on 1 July 2017.
 To achieve its purposes, this Act—
 
 - (a) extinguishes existing claims and bars future claims by support workers under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769); and
-- (b) specifies minimum hourly wage rates payable by employers to support workers for work performed during the period starting on 1 July 2017 and ending on 30 June 2022; and
+- (b) specifies minimum hourly wage rates payable by employers to support workers for work performed during the period starting on 1 July 2017 and ending on 31 December 2023; and
 - (c) requires employers to provide support for support workers to attain qualifications; and
 - (d) provides for the funders to pay additional funding to employers towards the cost of employers’ obligations under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 4(a): amended, on 7 August 2020, by [section 6(1)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178674) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 4(b): amended, on 1 July 2022, by [section 5](../2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md#LMS710190) of the Support Workers (Pay Equity) Settlements Amendment Act 2022 (2022 No 32).
 - Section 4(b): amended, on 7 August 2020, by [section 6(1)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178674) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 4(c): amended, on 7 August 2020, by [section 6(1)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178674) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 4(d): amended, on 7 August 2020, by [section 6(2)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178674) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
@@ -111,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 **care and support services**—
 
 - (a) means—
-  - (i) services that are funded by the Ministry of Health, a DHB, or ACC under a funding agreement that are performed in a person’s home (including residential care facilities, retirement villages, and rest homes) or workplace for the purpose of—
+  - (i) services that are funded by Health New Zealand, the Māori Health Authority, or ACC under a funding agreement that are performed in a person’s home (including residential care facilities, retirement villages, and rest homes) or workplace for the purpose of—
     - (A) assisting the person to continue to live in the person’s home or in the community (such as personal care and household management services); or
     - (B) assisting a person who has a disability to work in the community; or
     - (C) in respect of a person with an injury covered by the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), supporting the person’s rehabilitation from the injury or supporting them to achieve and sustain their maximum level of participation in everyday life; and
@@ -143,8 +148,6 @@ In this Act, unless the context otherwise requires,—
 
 **Department of Corrections** means the department of the public service referred to by that name
 
-**DHB** means an organisation established as a DHB (District Health Board) by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **employee** means a person who is an employee within the meaning of that term in [section 6(1)(a) or (b)(i)](../2000/24-employment-relations-act-2000.md#DLM58619) of the Employment Relations Act 2000
 
 **employer**—
@@ -153,10 +156,10 @@ In this Act, unless the context otherwise requires,—
   - (i) a person, trust, or partnership that receives funding from a funder to provide support services; and
   - (ii) the person or persons who have the legal authority to make decisions on behalf of an employer to which subparagraph (i) applies, if the employer does not itself have separate legal personality; and
   - (iii) a person, trust, or partnership that provides support services on behalf of an employer to which subparagraph (i) applies as a subsidiary or a subcontractor; and
-  - (iv) Canterbury DHB, Hutt DHB, Nelson Marlborough DHB, Waikato DHB, Wairarapa DHB, and West Coast DHB (each established by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000); but
-- (b) does not include a natural person who receives funding directly from the Ministry of Health, ACC, or a DHB towards the cost of care and support services for the person or a family member of the person
+  - (iv) Health New Zealand; but
+- (b) does not include a natural person who receives funding directly from ACC, Health New Zealand, or the Māori Health Authority towards the cost of care and support services for the person or a family member of the person
 
-**funder** means the Department of Corrections, the Ministry of Health, the Ministry of Social Development, Oranga Tamariki—Ministry for Children, a DHB, or ACC
+**funder** means the Department of Corrections, the Ministry of Health, the Ministry of Social Development, Oranga Tamariki—Ministry for Children, Health New Zealand, the Māori Health Authority, or ACC
 
 **funding agreement** means,—
 
@@ -165,6 +168,8 @@ In this Act, unless the context otherwise requires,—
   - (i) Home and Community Support Services; or
   - (ii) Individual Residential Support Services; or
   - (iii) Residential Support Services
+
+**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **health practitioner** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
@@ -264,19 +269,24 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **care and support services** paragraph (a)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 **care and support services** paragraph (a)(i): amended, on 7 August 2020, by [section 7(1)(a)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **care and support services** paragraph (a)(i)(C): replaced, on 7 August 2020, by [section 7(1)(b)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **care and support services** paragraph (a)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 5 **care and support services** paragraph (b): replaced, on 7 August 2020, by [section 7(1)(c)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **continuous employment**: amended, on 7 August 2020, by [section 7(2)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **Department of Corrections**: inserted, on 7 August 2020, by [section 7(3)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 5 **DHB**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 **employer** paragraph (a)(i): replaced, on 7 August 2020, by [section 7(4)(a)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **employer** paragraph (a)(iii): amended, on 7 August 2020, by [section 7(4)(b)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
-- Section 5 **employer** paragraph (b): amended, on 30 September 2020, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/61-new-zealand-public-health-and-disability-amendment-act-2020.md) of the New Zealand Public Health and Disability Amendment Act 2020 (2020 No 61).
+- Section 5 **employer** paragraph (a)(iv): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 **employer** paragraph (b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 **funder**: replaced, on 7 August 2020, by [section 7(5)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 5 **funder**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 **funding agreement** paragraph (a): amended, on 7 August 2020, by [section 7(6)(a)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **funding agreement** paragraph (a): amended, on 7 August 2020, by [section 7(6)(b)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **funding agreement** paragraph (a): amended, on 7 August 2020, by [section 7(6)(c)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 5 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 **health practitioner**: inserted, on 7 August 2020, by [section 7(3)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **level 2 qualification** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 5 **level 2 qualification** paragraph (b): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
@@ -648,11 +658,11 @@ Nothing in this Act prevents an employer and a support worker from agreeing to a
 
 #### 21 Repeal of this Act
 
-(1) [Sections 9 to 20](#DLM7269150) and [Schedule 2](#DLM7269176) are repealed on 1 July 2022.
+(1) [Sections 9 to 20](#DLM7269150) and [Schedule 2](#DLM7269176) are repealed on 1 January 2024.
 
 (2) The remainder of this Act is repealed on 1 July 2028.
 
-2022-07-01
+2024-01-01
 
 [Care and Support Workers (Pay Equity) Settlement Act 2017](#DLM7269103)
 
@@ -663,6 +673,12 @@ refer s 21(1)
 [Care and Support Workers (Pay Equity) Settlement Act 2017](#DLM7269103)
 
 refer s 21(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 1 July 2022, by [section 6](../2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md#LMS710191) of the Support Workers (Pay Equity) Settlements Amendment Act 2022 (2022 No 32).
+
+</details>
 
 <a id="DLM7269174"></a>
 
@@ -702,60 +718,25 @@ Every reference in any enactment and in any document to the Care and Support Wor
 
 #### 2 Employers to pay back pay
 
-(1) This clause applies if—
-
-- (a) a support worker other than a care and support worker provided support services during the applicable period; and
-- (b) the worker’s employer paid the worker for those services at a rate that is less than the rate that the employer would have been required to pay if the [Support Workers (Pay Equity) Settlements Amendment Act 2020](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178735) had applied in respect of the worker during the applicable period.
-
-(2) The employer must, on the commencement of the [Support Workers (Pay Equity) Settlements Amendment Act 2020](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178735), pay the worker an amount calculated as follows:
-
-a – b
-
-where—
-
-*a* is the amount that the employer would have been required to pay the worker for the provision of support services if the [Support Workers (Pay Equity) Settlements Amendment Act 2020](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178735) had applied in respect of the worker during the applicable period
-
-*b* is the amount that the employer actually paid the worker for the provision of support services during the applicable period.
-
-(3) The calculation must take into account all applicable entitlements and deductions required by law, those specified in the worker’s employment agreement, and any other term or condition otherwise agreed to between the worker and their employer.
-
-(4) In this clause, **applicable period** means the period starting on 1 July 2017 and ending on the day before the date on which the [Support Workers (Pay Equity) Settlements Amendment Act 2020](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178735) comes into force.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 2: inserted, on 7 August 2020, by [section 21](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178721) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Schedule 1 clause 2: repealed, on 1 July 2022, by [section 7](../2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md#LMS710192) of the Support Workers (Pay Equity) Settlements Amendment Act 2022 (2022 No 32).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS400143"></a>
 
 #### 3 Individually funded clients to pay back pay for mental health and addiction support services
 
-(1) This clause applies if—
-
-- (a) a person (an **individually funded client**) received funding directly from a funder towards the cost of mental health and addiction support services for that person during the applicable period; and
-- (b) the individually funded client employed a person (a **worker**) to provide the services; and
-- (c) the individually funded client paid the worker for those services at a rate that is less than the rate that the client would have been required to pay if the [Support Workers (Pay Equity) Settlements Amendment Act 2020](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178735) had applied in respect of the worker during the applicable period.
-
-(2) The individually funded client must, on the commencement of the [Support Workers (Pay Equity) Settlements Amendment Act 2020](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178735), pay the worker an amount calculated as follows:
-
-a – b
-
-where—
-
-*a* is the amount that the individually funded client would have been required to pay the worker for the provision of the services if the [Support Workers (Pay Equity) Settlements Amendment Act 2020](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178735) had applied in respect of the worker during the applicable period
-
-*b* is the amount that the individually funded client actually paid the worker for the provision of the services during the applicable period.
-
-(3) The calculation must take into account all applicable entitlements and deductions required by law, those specified in the worker’s employment agreement, and any other term or condition otherwise agreed to between the worker and the individually funded client.
-
-(4) In this clause, **applicable period** means the period starting on 1 July 2017 and ending on the day before the date on which the [Support Workers (Pay Equity) Settlements Amendment Act 2020](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178735) comes into force.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 3: inserted, on 7 August 2020, by [section 21](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178721) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Schedule 1 clause 3: repealed, on 1 July 2022, by [section 7](../2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md#LMS710192) of the Support Workers (Pay Equity) Settlements Amendment Act 2022 (2022 No 32).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS400144"></a>
 
@@ -788,7 +769,7 @@ where—
 
 #### 1 Hourly wage rates for workers employed before 1 July 2017
 
-(1) The hourly wage for a support worker who is employed by an employer immediately before 1 July 2017 is the greater of the worker’s hourly wage under [clause 2](#DLM7269180) and the applicable amount in the following table:
+(1) The hourly wage for a support worker who is employed by an employer immediately before 1 July 2017 is the greater of the worker’s hourly wage under [clause 2](#DLM7269180) and the applicable amount in the following tables:
 
 | **Worker’s length of service with employer** | **1 July 2017 to 30 June 2018** | **1 July 2018 to 30 June 2019** | **1 July 2019 to 30 June 2021** | **1 July 2021 to 30 June 2022** |
 | --- | --- | --- | --- | --- |
@@ -797,6 +778,15 @@ where—
 | 8 years or more but less than 12 years | $21.00 | $22.50 | $23.00 | $25.00 |
 | 12 years or more, if subclause (2) applies | $22.50 | $23.50 | $24.50 | $26.00 |
 | 12 years or more, if subclause (2) does not apply | $23.50 | $24.50 | $25.50 | $27.00 |
+
+|  |  |
+| --- | --- |
+| **Worker’s length of service with employer** | **1 July 2022 to 31 December 2023** |
+| Less than 3 years | $22.49 |
+| 3 years or more but less than 8 years | $24.06 |
+| 8 years or more but less than 12 years | $26.16 |
+| 12 years or more, if subclause (2) applies | $27.20 |
+| 12 years or more, if subclause (2) does not apply | $28.25 |
 
 (2) This subclause applies to a support worker if—
 
@@ -808,6 +798,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 1(1): amended, on 1 July 2022, by [section 8(1)](../2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md#LMS710195) of the Support Workers (Pay Equity) Settlements Amendment Act 2022 (2022 No 32).
+- Schedule 2 clause 1(1): amended, on 1 July 2022, by [section 8(2)](../2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md#LMS710195) of the Support Workers (Pay Equity) Settlements Amendment Act 2022 (2022 No 32).
 - Schedule 2 clause 1(1): amended, on 7 August 2020, by [section 22(1)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178723) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Schedule 2 clause 1(2): amended, on 7 August 2020, by [section 22(1)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178723) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Schedule 2 clause 1(3): amended, on 7 August 2020, by [section 22(1)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178723) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
@@ -818,7 +810,7 @@ where—
 
 #### 2 Hourly wage rates for workers employed on or after 1 July 2017
 
-The hourly wage for a support worker who commences employment with an employer on or after 1 July 2017 is the applicable amount in the following table:
+The hourly wage for a support worker who commences employment with an employer on or after 1 July 2017 is the applicable amount in the following tables:
 
 | **Worker’s level of qualification** | **1 July 2017 to 30 June 2018** | **1 July 2018 to 30 June 2019** | **1 July 2019 to 30 June 2021** | **1 July 2021 to 30 June 2022** |
 | --- | --- | --- | --- | --- |
@@ -827,8 +819,18 @@ The hourly wage for a support worker who commences employment with an employer o
 | Level 3 qualification | $21.00 | $22.50 | $23.00 | $25.00 |
 | Level 4 qualification | $23.50 | $24.50 | $25.50 | $27.00 |
 
+|  |  |
+| --- | --- |
+| **Worker’s level of qualification** | **1 July 2022 to 31 December 2023** |
+| No relevant qualification | $22.49 |
+| Level 2 qualification | $24.06 |
+| Level 3 qualification | $26.16 |
+| Level 4 qualification | $28.25 |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 2: amended, on 1 July 2022, by [section 8(1)](../2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md#LMS710195) of the Support Workers (Pay Equity) Settlements Amendment Act 2022 (2022 No 32).
+- Schedule 2 clause 2: amended, on 1 July 2022, by [section 8(3)](../2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md#LMS710195) of the Support Workers (Pay Equity) Settlements Amendment Act 2022 (2022 No 32).
 - Schedule 2 clause 2: amended, on 7 August 2020, by [section 22(1)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178723) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 
 </details>
@@ -868,21 +870,27 @@ where—
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Support Workers (Pay Equity) Settlements Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Support Workers (Pay Equity) Settlements Act 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Support Workers (Pay Equity) Settlements Amendment Act 2022](../2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md#LMS710181) (2022 No 32)
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 New Zealand Public Health and Disability Amendment Act 2020 (2020 No 61): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/61-new-zealand-public-health-and-disability-amendment-act-2020.md)
 
