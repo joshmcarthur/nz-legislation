@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Mental Health and Wellbeing Commission Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/32/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/32/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 30 June 2020
 
@@ -256,7 +256,8 @@ The Commission has the power to—
 - (b) a departmental agency named in [Part 2](40-public-service-act-2020.md#LMS220528) of Schedule 2 of the Public Service Act 2020:
 - (c) a statutory entity named in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004:
 - (d) the New Zealand Defence Force:
-- (e) the New Zealand Police.
+- (e) the New Zealand Police:
+- (f) the Māori Health Authority.
 
 2019 No 51 [s 23](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS169795)
 
@@ -264,6 +265,7 @@ The Commission has the power to—
 
 - Section 14(6)(a): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 14(6)(b): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 14(6)(f): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -443,6 +445,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
