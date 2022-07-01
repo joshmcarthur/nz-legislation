@@ -9,9 +9,9 @@ assent: "1977-12-16"
 
 # Contraception, Sterilisation, and Abortion Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/112/en/2022-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/112/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 March 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 16 December 1977
 
@@ -511,7 +511,7 @@ If a constable reasonably believes that a person is engaging in prohibited behav
 
 #### 16 Minister of Health to ensure availability of certain services
 
-(1) The Minister of Health must, when entering into Crown funding agreements under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), take reasonable steps to ensure that—
+(1) Health New Zealand and the Māori Health Authority must, when developing the New Zealand Health Plan under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399), take reasonable steps to ensure that—
 
 - (a) the following services are available throughout New Zealand:
   - (i) the services specified in [section 14(1)](#DLM18175); and
@@ -520,14 +520,16 @@ If a constable reasonably believes that a person is engaging in prohibited behav
   - (i) abortion services:
   - (ii) counselling services in relation to, or in connection with, the provision of abortion services.
 
-(2) To meet the obligation under subsection (1)(a)(i), the Minister of Health must ensure that access to emergency contraception is available throughout New Zealand within 48 hours of it being requested by any person.
+(2) To meet the obligation under subsection (1)(a)(i), Health New Zealand and the Māori Health Authority must ensure that access to emergency contraception is available throughout New Zealand within 48 hours of it being requested by any person.
 
 (3) In this section, **emergency contraception** means a contraceptive precaution to avoid the risk of pregnancy to be taken after a sexual connection has occurred.
 
 <details><summary>Amendment history</summary>
 
 - Section 16: replaced, on 24 March 2020, by [section 8](../2020/6-abortion-legislation-act-2020.md#LMS237600) of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 16(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 16(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -1147,6 +1149,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 [Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Act 2022](../2022/8-contraception-sterilisation-and-abortion-safe-areas-amendment-act-2022.md#LMS378592) (2022 No 8)
 
