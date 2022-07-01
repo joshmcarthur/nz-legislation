@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 18 December 1991
 
@@ -7388,7 +7388,7 @@ is deemed to be money that is on deposit or is deposited to the credit of the li
 
 (4) For the purposes of this Act, unless the context otherwise requires, **bank** means—
 
-- (a) any registered bank within the meaning of that term in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989:
+- (a) any registered bank within the meaning of that term in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989:
 - (b) any trustee bank or trustee bank's successor company (within the meaning of those terms in [section 4](../1999/53-trustee-banks-restructuring-act-repeal-act-1999.md#DLM25240) of the Trustee Banks Restructuring Act Repeal Act 1999):
 - (c) any private savings bank carried on under the Private Savings Banks Act 1983:
 - (d) any building society registered under the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767), in respect of any deposits with the building society:
@@ -7396,6 +7396,7 @@ is deemed to be money that is on deposit or is deposited to the credit of the li
 
 <details><summary>Amendment history</summary>
 
+- Section 155(4)(a): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 155(4)(b): amended, on 21 May 1999, pursuant to [section 5](../1999/53-trustee-banks-restructuring-act-repeal-act-1999.md#DLM25245) of the Trustee Banks Restructuring Act Repeal Act 1999 (1999 No 53).
 - Section 155(4)(e): amended, on 30 June 1995, pursuant to [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md) of the Banking Act Repeal Act 1995 (1995 No 32).
 
@@ -11189,6 +11190,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [sections 234–244](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544261)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [Part 2](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496048)
 
