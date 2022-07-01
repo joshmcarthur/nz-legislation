@@ -9,17 +9,17 @@ assent: "2003-05-05"
 
 # Masterton Trust Lands Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 5 May 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 <a id="DLM2258932"></a>
 
@@ -853,11 +853,17 @@ must be given twice before the date of the subsequent meeting, the first such no
 
 #### 10 Money to be paid into bank
 
-(1) All money belonging to the Trust must, within 7 days after it has been received by the proper officer of the Trust, be paid into the account of the Trust at such registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) as the Trust from time to time appoints.
+(1) All money belonging to the Trust must, within 7 days after it has been received by the proper officer of the Trust, be paid into the account of the Trust at such registered bank within the meaning of the [Banking (Prudential Supervision) Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) as the Trust from time to time appoints.
 
 (2) No money may be withdrawn from the bank except by authority of the Trust and in such manner as the Trust from time to time directs.
 
 1966 No 27 (L) s 42
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10(1): amended, on 1 July 2022, by [section 300(1)](../../public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM87730"></a>
 
@@ -951,21 +957,25 @@ No act or proceeding of the Trust, or of any person acting as a member of the Tr
 - (a) by 2 members of the Trust; or
 - (b) by the Secretary-Manager of the Trust and 1 member of the Trust.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Masterton Trust Lands Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Masterton Trust Lands Act 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../../public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
