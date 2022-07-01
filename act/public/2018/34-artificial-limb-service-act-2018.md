@@ -9,11 +9,19 @@ assent: "2018-09-28"
 
 # Artificial Limb Service Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/34-artificial-limb-service-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/34-artificial-limb-service-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/34-artificial-limb-service-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/34/en/2018-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/34-artificial-limb-service-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/34-artificial-limb-service-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/34-artificial-limb-service-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/34/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 **Assent:** 28 September 2018
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -118,10 +126,16 @@ The Service consists of 6 members appointed under [section 28(1)(a)](../2004/115
 - (a) 1 member to be appointed by the Minister to represent the interests of war amputees:
 - (b) 1 member to be appointed by the Minister on the nomination of the Amputees Federation of New Zealand Incorporated:
 - (c) 1 member to be appointed by the Minister on the nomination of the New Zealand Orthopaedic Association:
-- (d) 1 member to be appointed by the Minister to represent District Health Boards, and appointed on the nomination of the Minister of Health:
+- (d) 1 member to be appointed by the Minister to represent Health New Zealand, and appointed on the nomination of the Minister of Health:
 - (e) 1 member to be appointed by the Minister on the nomination of a majority of the current members of the Service.
 
 1990 No 26 [s 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(d): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="LMS41765"></a>
 
@@ -239,12 +253,22 @@ See section 16(2)
 
 (2) Those approvals continue in force with all necessary modifications, and may be amended, revoked, or replaced, as if given under [section 12(1)(b)](#LMS41767).
 
-**Legislative history**
+**Notes**
 
-2018-07-24 Divided from Social Security Legislation Rewrite Bill (Bill 122–2) as Bill 122–3C
+### 1 General
 
-2018-09-18 Third reading
+This is a consolidation of the Artificial Limb Service Act 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2018-09-28 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Social Development.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
