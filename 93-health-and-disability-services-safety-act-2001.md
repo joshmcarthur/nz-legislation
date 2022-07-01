@@ -9,9 +9,9 @@ assent: "2001-11-30"
 
 # Health and Disability Services (Safety) Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 30 November 2001
 
@@ -132,7 +132,7 @@ The purpose of this Act is to—
   - (ii) collecting, storing, or transporting human tissue or human bodily substances for the purposes of, or in connection with, the provision or prospective provision of health or disability services:
   - (iii) services, provided to people with disabilities or people who are frail (whether because of their age or for some other reason), for their care or support or to promote their independence; and
 - (b) includes services intended to prevent, or lessen the prevalence or severity of, illness or injury; and
-- (c) includes any services within the meaning of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); and
+- (c) includes any services within the meaning of the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); and
 - (d) includes services intended to enable the detection, the diagnosis, the determination of the nature or extent or prognosis, or the monitoring, of any illness, injury, or other condition, the treatment of which (or the treatment of the effects of which) is or would be providing health or disability services of any kind, for example—
   - (i) biochemical, chemical, cytogenetic, cytological, haematological, histopathological, immunological, microbiological, sensory, or serological analysis, examination, scanning, screening, or testing:
   - (ii) examining, scanning, screening, or testing people using electro-magnetic or ionising radiation, magnetism, or sound; and
@@ -142,7 +142,7 @@ The purpose of this Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1)(c): amended, on 17 May 2005, by [section 3](../2005/56-health-and-disability-services-safety-amendment-act-2005.md#DLM348075) of the Health and Disability Services (Safety) Amendment Act 2005 (2005 No 56).
+- Section 5(1)(c): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -664,7 +664,7 @@ If required by [section 18](#DLM120550) or [section 19](#DLM120551) or [section 
 
 (4) A certified provider must promptly give the Director-General written notice,—
 
-- (a) in the case of a body corporate (other than a District Health Board, some other body corporate that is a Crown entity, a corporation sole, or a Trust Board incorporated under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795)), of any change in the membership of its governing body:
+- (a) in the case of a body corporate (other than Health New Zealand, some other body corporate that is a Crown entity, a corporation sole, or a Trust Board incorporated under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795)), of any change in the membership of its governing body:
 - (b) in the case of a Trust Board incorporated under the Charitable Trusts Act 1957, of any change in its membership:
 - (c) in the case of any other trust, of any change in the trustees:
 - (d) in the case of a partnership, of any change in the partners.
@@ -677,6 +677,7 @@ If required by [section 18](#DLM120550) or [section 19](#DLM120551) or [section 
 
 <details><summary>Amendment history</summary>
 
+- Section 31(4)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 31(5)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 31(5)(c): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
@@ -1777,6 +1778,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
@@ -1794,8 +1797,6 @@ Crimes of Torture Amendment Act 2006 (2006 No 68): [section 10](../2006/68-crime
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
 Coroners Act 2006 (2006 No 38): [section 146](../2006/38-coroners-act-2006.md#DLM378303)
-
-[Health and Disability Services (Safety) Amendment Act 2005](../2005/56-health-and-disability-services-safety-amendment-act-2005.md#DLM348069) (2005 No 56)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
