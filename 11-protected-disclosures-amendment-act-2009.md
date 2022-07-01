@@ -9,11 +9,25 @@ assent: "2009-05-05"
 
 # Protected Disclosures Amendment Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/11-protected-disclosures-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/11-protected-disclosures-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/11-protected-disclosures-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/11/en/2009-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/11-protected-disclosures-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/11-protected-disclosures-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/11-protected-disclosures-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/11/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 **Assent:** 5 May 2009
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Public Service Commission.
+
+<details><summary>Amendment history</summary>
+
+- Protected Disclosures Amendment Act 2009: repealed, on 1 July 2022, pursuant to [section 41](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS307192) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -53,15 +67,11 @@ This Act amends the [Protected Disclosures Act 2000](https://github.com/joshmcar
 
 > - (g) a person who works for the organisation as a volunteer without reward or expectation of reward for that work
 
-.
-
 (3) Paragraph (b) of the definition of **Ombudsman** in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) is amended by omitting “whom an Ombudsman” and substituting “whom the Chief Ombudsman”.
 
 (4) [Section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) is amended by repealing the definition of **public official** and substituting the following definition:
 
 > **public official** means a person who is an employee of a public sector organisation
-
-.
 
 (5) [Section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) is amended by adding the following subsection as subsection (2):
 
@@ -236,8 +246,6 @@ The following heading is inserted above [section 16](https://github.com/joshmcar
 
 > ### Reference from one appropriate authority to another of information disclosed
 
-.
-
 <a id="DLM1179931"></a>
 
 #### 10 Confidentiality
@@ -296,20 +304,22 @@ The following section is inserted after [section 19](https://github.com/joshmcar
 
 The amendments made by this Act apply to disclosures of information made after the commencement of this Act.
 
-**Legislative history**
+**Notes**
 
-2007-09-12 Introduction (Bill 133–1)
+### 1 General
 
-2007-10-23 First reading and referral to Government Administration Committee
+This is a consolidation of the Protected Disclosures Amendment Act 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2008-04-22 Reported from Government Administration Committee (Bill 133–2)
+### 2 Legal status
 
-2009-03-31 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2009-04-29 Reported from committee of the whole House
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2009-04-30 Third reading
+### 3 Editorial and format changes
 
-2009-05-05 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the State Services Commission.
+### 4 Amendments incorporated in this consolidation
+
+Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): [section 41](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS307192)
