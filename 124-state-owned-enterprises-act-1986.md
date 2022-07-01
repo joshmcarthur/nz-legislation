@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 18 December 1986
 
@@ -971,7 +971,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 #### 30 Application of Companies Acts to new State enterprises
 
-(1) Notwithstanding anything in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or any other enactment or rule of law, a company in which all the shares are applied for by Ministers may be registered under the Companies Act 1993 with a name specified in [Schedule 2](#DLM98602) of this Act (not being a name specified in that schedule before the commencement of the Companies Act 1993); and [sections 20](../1993/105-companies-act-1993.md#DLM320123), [21](../1993/105-companies-act-1993.md#DLM320124), [22](../1993/105-companies-act-1993.md#DLM320125), [23(1) and (2)](../1993/105-companies-act-1993.md#DLM320127), and [24](../1993/105-companies-act-1993.md#DLM320128) of that Act shall not apply to any such company.
+(1) Notwithstanding anything in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or any other enactment or rule of law, a company in which all the shares are applied for by Ministers may be registered under the Companies Act 1993 with a name specified in [Schedule 2](#DLM98602) of this Act (not being a name specified in that schedule before the commencement of the Companies Act 1993); and [sections 20](../1993/105-companies-act-1993.md#DLM320123), [21](../1993/105-companies-act-1993.md#DLM320124), [22](../1993/105-companies-act-1993.md#DLM320125), [23(1) and (2)](../1993/105-companies-act-1993.md#DLM320127), and [24](../1993/105-companies-act-1993.md#DLM320128) of that Act shall not apply to any such company.
 
 (2) *\[Repealed\]*
 
@@ -980,6 +980,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 <details><summary>Amendment history</summary>
 
 - Section 30: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 30(1): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 30(2): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 30(3): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
@@ -2486,6 +2487,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
