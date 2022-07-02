@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2022
+**Version as at:** 2 July 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -55,44 +55,7 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 In this order, unless the context otherwise requires,—
 
-**affected aircraft** means an aircraft that arrives from a location outside New Zealand
-
-**affected airport** means an airport at which an affected aircraft arrives from a location outside New Zealand
-
-**affected education service** means—
-
-- (a) a licensed early childhood service:
-- (b) a registered school:
-- (c) a hostel
-
-**affected item** means—
-
-- (a) an item (apart from cargo or freight) removed for cleaning, disposal, or reuse from an affected ship or a passenger area of an affected aircraft:
-- (b) an item removed for cleaning, disposal, or reuse from a managed quarantine facility or a managed isolation facility
-
 **affected person** means a person who belongs to a group (or whose work would cause them to belong to a group)
-
-**affected port** means a port where a ship arrives from a location outside New Zealand
-
-**affected ship** means a ship that arrives from a location outside New Zealand, unless—
-
-- (a) the ship is a New Zealand Government ship, a New Zealand warship, or a foreign State ship (as those terms are defined in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020); or
-- (b) the ship’s arrival is a permitted shipping movement within the meaning of [clause 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
-
-**aircraft** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
-
-**aircrew member** means any of the following persons:
-
-- (a) cabin crew who—
-  - (i) are ordinarily resident in New Zealand; and
-  - (ii) work on an international flight on or after 15 July 2021:
-- (b) other persons who—
-  - (i) are ordinarily resident in New Zealand; and
-  - (ii) are identified as crew members on a crew manifest for an affected aircraft that has travelled internationally on or after 15 July 2021; and
-  - (iii) have an international layover during that travel:
-- (c) cabin crew who, on or after 15 July 2021, travel on a domestic flight within New Zealand that carries international arriving or international transiting passengers who have not yet completed isolation or quarantine at a managed isolation or quarantine facility
-
-**airside**, in relation to an affected airport, means any part of the affected airport that is inaccessible to the general public but that is accessible to international arriving or international transiting passengers (for example, a Customs-controlled area)
 
 **booster dose** means a dose of a COVID-19 vaccine specified in the first column of the table in [Schedule 4](#LMS633713) administered in accordance with the requirements specified for that dose in the second column of that table
 
@@ -109,51 +72,15 @@ In this order, unless the context otherwise requires,—
 
 **certified provider** means a person who is certified under [section 26(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120559) of the Health and Disability Services (Safety) Act 2001 to provide health care services of any kind
 
-**close-proximity business or service** has the same meaning as in [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021
-
-**corrections prison**—
-
-- (a) includes a prison operated by the Department of Corrections (including a temporary prison) and a contract prison; but
-- (b) does not include—
-  - (i) a Police jail; or
-  - (ii) any of the following that have been declared by notice in the *Gazette* to be part of a corrections prison:
-    - (A) a cell block:
-    - (B) a court cell and any adjacent areas
-
 **COVID-19 vaccination exemption** means a COVID-19 vaccination exemption granted by the Director-General under [clause 9B](#LMS594432)
 
 **COVID-19 vaccination record**, in relation to an affected person, means the record of COVID-19 vaccinations received by the person that is held on the register
 
 **COVID-19 vaccine** means a COVID-19 vaccine specified in the second column of the table in [Schedule 3](#LMS573022)
 
-**crew** has the same meaning as in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
-
-**Defence Force** has the same meaning as in [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
-
-**enclosed space**,—
-
-- (a) in relation to an aircraft, means an enclosed or a partially enclosed space on board the aircraft in which physical distancing from the aircrew or international arriving or international transiting passengers is not practicable:
-- (b) in relation to an affected ship, means an enclosed or partially enclosed space on board the ship in which physical distancing from the ship’s crew is not practicable
-
-**excluded airport person**, in relation to a group, means a person who—
-
-- (a) works at an affected airport and only interacts with international departing passengers (other than international transiting passengers); or
-- (b) works on the airside of an affected airport only in areas that are inaccessible to international arriving or international transiting passengers, and does not interact with international arriving or international transiting passengers on the landside of the affected airport
-
-**excluded port person**, in relation to a group, means a person who is in isolation or quarantine on a ship under a COVID-19 order
-
 **exempt person** means a person who has a COVID-19 vaccination exemption
 
-**food and drink business or service** has the same meaning as in [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021
-
 **group** means a group of affected persons specified in the second column of an item of the table set out in [Schedule 2](#LMS487909)
-
-**gym** has the same meaning as in [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021
-
-**have contact with**, in relation to persons who belong to different groups, means—
-
-- (a) having face-to-face contact within 2 metres of each other for 15 minutes or more; or
-- (b) being in a confined space within 2 metres of each other for 15 minutes or more
 
 **health care services** has the same meaning as in [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001
 
@@ -161,21 +88,7 @@ In this order, unless the context otherwise requires,—
 
 **health service** has the same meaning as in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
-**home-based education and care service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
-
 **home or place of residence** includes a residential care facility, retirement village, and rest home
-
-**hostel** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
-
-**international layover** means a stay in accommodation provided by an accommodation service (for example, a stay in a hotel) at any place outside New Zealand for a period of 6 hours or more
-
-**landside**, in relation to an affected airport, means any part of the affected airport that is not airside
-
-**licensed early childhood service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
-
-**managed isolation facility** means a facility that is designated by the New Zealand Government for use as a place of isolation
-
-**managed quarantine facility** means a facility that is designated by the New Zealand Government for use as a place of quarantine
 
 **medical practitioner** means a health practitioner who—
 
@@ -191,139 +104,87 @@ In this order, unless the context otherwise requires,—
 - (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of nurse practitioner functions; and
 - (b) holds a current practising certificate
 
-**permitted event** has the meaning given to it by [clause 51(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021
-
-**physical distancing**, in relation to other persons, means remaining at least 2 metres away from those persons
-
-**playgroup** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
-
-**public service agency** means any of the agencies listed in [section 10(a)](../../../act/public/2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020
-
-**register** means the register that the Director-General must ensure is kept, maintained, and monitored under [clause 12](#LMS522636)
-
-**registered school** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
-
-**relevant aircrew member** means a person—
-
-- (a) who is in isolation following a flight on which the person arrived in New Zealand; and
-- (b) who was—
-  - (i) on the crew manifest for the flight; or
-  - (ii) on the flight at the direction of an airline for which the person carries out work as a pilot, co-pilot, or flight attendant
-
 **relevant PCBU** means the PCBU (within the meaning of [section 17](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976849) of the Health and Safety at Work Act 2015) who employs or engages an affected person to carry out certain work
 
-**service worker** means a person who carries out work for or on behalf of—
-
-- (a) the State services:
-- (b) the Defence Force
-
-**ship** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
-
 **specified COVID-19 vaccination exemption criteria** means the criteria for determining whether a person may be granted a COVID-19 vaccination exemption that are specified in a notice made by the Director-General under [section 5(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act
-
-**specified visitor** has the same meaning as in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
-
-**staff member of a corrections prison**—
-
-- (a) means—
-  - (i) any officer of a corrections prison; and
-  - (ii) any employee appointed or engaged to provide non-custodial services in respect of a corrections prison or any prisoner detained in a corrections prison; and
-- (b) in relation to any particular corrections prison, means—
-  - (i) any officer of that corrections prison; and
-  - (ii) any employee appointed or engaged to provide non-custodial services in respect of that corrections prison or any prisoner detained in that corrections prison
-
-**State services**—
-
-- (a) means all instruments of the Crown in respect of the Executive Government of New Zealand, whether public service agencies, bodies corporate, agencies, or other instruments; and
-- (b) includes Crown entities; but
-- (c) excludes those instruments specified in paragraph (c) or (e) of the definition of State services in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
-
-**statutory visitor** has the same meaning as in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
-
-**tertiary education premises** has the same meaning as in [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021
-
-**tertiary education provider** has the same meaning as in [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021
 
 **vaccinated**, in relation to an affected person, means the person has received all of the doses of a COVID-19 vaccine or combination of COVID-19 vaccines specified in the second column of the table in [Schedule 3](#LMS573022) administered in accordance with the requirements specified for that vaccine or combination of vaccines in the third column of that table
 
 **vocational and disability support services** has the same meaning as in [section 5](../../../act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269117) of the Support Workers (Pay Equity) Settlements Act 2017
 
-**workers who handle affected items** means persons—
-
-- (a) who belong to a group specified in Part 6 of [Schedule 2](#LMS487909); and
-- (b) who touch affected items while carrying out certain work for a relevant PCBU that is contracted to provide regular services for a managed quarantine facility, a managed isolation facility, an affected aircraft, or an affected ship (for example, cleaning, laundering, or refuse disposal services).
-
 <details><summary>Amendment history</summary>
 
-- Clause 4 **affected aircraft**: amended, at 11.59 pm on 7 November 2021, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345).
-- Clause 4 **affected education service**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 4 **affected education service** paragraph (a): replaced, at 11.59 pm on 6 November 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Clause 4 **affected item**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 4 **affected aircraft**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **affected airport**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **affected education service**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **affected item**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **affected person**: replaced, at 11.59 pm on 14 July 2021, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **affected ship**: replaced, at 11.59 pm on 2 May 2022, by [clause 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
-- Clause 4 **aircraft**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **aircrew member**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **aircrew member** paragraph (a)(ii): amended, at 11.59 pm on 7 November 2021, by [clause 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345).
-- Clause 4 **aircrew member** paragraph (b)(iii): amended, at 11.59 pm on 17 October 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 4 **aircrew member** paragraph (c): amended, at 11.59 pm on 7 November 2021, by [clause 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345).
+- Clause 4 **affected port**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **affected ship**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **aircraft**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **aircrew member**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **airside**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **booster dose**: inserted, at 11.59 pm on 23 January 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
 - Clause 4 **care and support services**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
 - Clause 4 **care and support worker**: replaced, at 11.59 pm on 6 November 2021, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 - Clause 4 **certain work**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
 - Clause 4 **certified provider**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 4 **close-proximity business or service**: inserted, on 3 December 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
-- Clause 4 **corrections prison**: inserted, at 11.59 pm on 6 November 2021, by [clause 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
+- Clause 4 **close-proximity business or service**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **corrections prison**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **COVID-19 vaccination exemption**: inserted, at 11.59 pm on 6 November 2021, by [clause 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 - Clause 4 **COVID-19 vaccination record**: inserted, at 11.59 pm on 17 October 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
 - Clause 4 **COVID-19 vaccine**: inserted, at 11.59 pm on 17 October 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 4 **crew**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 4 **crew**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **CVC**: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
-- Clause 4 **Defence Force**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 4 **Defence Force**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **early childhood service**: revoked, at 11.59 pm on 6 November 2021, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Clause 4 **enclosed space**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **excluded airport person**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **excluded port person**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 4 **enclosed space**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **excluded airport person**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **excluded port person**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **exempt person**: replaced, at 11.59 pm on 6 November 2021, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Clause 4 **food and drink business or service**: inserted, on 3 December 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
+- Clause 4 **food and drink business or service**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **government official**: revoked, at 11.59 pm on 14 July 2021, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **gym**: inserted, on 3 December 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
-- Clause 4 **have contact with**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 4 **gym**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **have contact with**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **health care services**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
 - Clause 4 **health practitioner**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
 - Clause 4 **health service**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 4 **home-based education and care service**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
+- Clause 4 **home-based education and care service**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **home or place of residence**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 4 **hostel**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 4 **international layover**: inserted, at 11.59 pm on 17 October 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 4 **landside**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **licensed early childhood service**: inserted, at 11.59 pm on 6 November 2021, by [clause 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
+- Clause 4 **hostel**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **international layover**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **landside**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **licensed early childhood service**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **managed isolation facility**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **managed quarantine facility**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **medical practitioner**: inserted, at 11.59 pm on 6 November 2021, by [clause 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 - Clause 4 **mental health and addiction support services**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
 - Clause 4 **Minister**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
 - Clause 4 **nurse practitioner**: inserted, at 11.59 pm on 6 November 2021, by [clause 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Clause 4 **permitted event**: inserted, on 3 December 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
-- Clause 4 **physical distancing**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 4 **permitted event**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **physical distancing**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **place**: revoked, at 11.59 pm on 14 July 2021, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **playgroup**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
+- Clause 4 **playgroup**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **public service agency**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **QFT flight**: revoked, at 11.59 pm on 7 November 2021, by [clause 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345).
 - Clause 4 **QFT person**: revoked, at 11.59 pm on 7 November 2021, by [clause 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345).
-- Clause 4 **register**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **registered school**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 4 **relevant aircrew member**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 4 **register**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **registered school**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **relevant aircrew member**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **relevant PCBU**: amended, at 11.59 pm on 14 July 2021, by [clause 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **service worker**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **ship**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 4 **service worker**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **ship**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **specified COVID-19 vaccination exemption criteria**: inserted, on 26 November 2021, by [section 18](../../../act/public/2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603438) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
-- Clause 4 **specified visitor**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 4 **staff member of a corrections prison**: inserted, at 11.59 pm on 6 November 2021, by [clause 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
+- Clause 4 **specified visitor**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **staff member of a corrections prison**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **staff member of a prison**: revoked, at 11.59 pm on 6 November 2021, by [clause 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Clause 4 **State services**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **statutory visitor**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 4 **tertiary education premises**: inserted, on 3 December 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
-- Clause 4 **tertiary education provider**: inserted, on 3 December 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
+- Clause 4 **State services**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **statutory visitor**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **tertiary education premises**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 4 **tertiary education provider**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 4 **vaccinated**: replaced, at 11.59 pm on 17 October 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
 - Clause 4 **vocational and disability support services**: inserted, at 11.59 pm on 25 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 4 **workers who handle affected items**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 4 **workers who handle affected items**: revoked, at 11.59 pm on 2 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
 
@@ -423,16 +284,13 @@ An affected person must not carry out certain work unless they are—
 - (a) must notify each affected person of their duty to be vaccinated and to receive a booster dose; and
 - (b) must not prevent the affected person from reporting for, and undergoing, vaccination during their working hours, if vaccinations are available during those hours.
 
-(3) A relevant PCBU must not allow an affected person who provides a home-based education and care service to carry out certain work unless satisfied that every person who is—
-
-- (a) at least 12 years of age but under 18 years of age in the home where the home-based education and care service is provided is vaccinated; and
-- (b) 18 years of age or older in the home where the home-based education and care service is provided is vaccinated and has received a booster dose.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Clause 8(1): replaced, at 11.59 pm on 15 May 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/131-covid-19-public-health-response-vaccinations-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2022 (SL 2022/131).
 - Clause 8(2)(a): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
-- Clause 8(3): replaced, at 11.59 pm on 23 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
+- Clause 8(3): revoked, at 11.59 pm on 2 July 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
 
@@ -455,53 +313,13 @@ An affected person must not carry out certain work unless they are—
 
 #### 9 Relevant chief executive may authorise affected persons not vaccinated or who have not received booster dose to carry out certain work
 
-(1) This clause—
-
-- (a) applies despite anything in [clause 7](#LMS487894) or [8](#LMS487895); but
-- (b) does not apply to an affected person who belongs to a group specified in Part 7 or 9 of the table in [Schedule 2](#LMS487909).
-
-(2) A relevant chief executive may authorise an affected person who has not been vaccinated or has not received a booster dose to carry out certain work if the work—
-
-- (a) is unanticipated, necessary, and time-critical and cannot be carried out by a person who is vaccinated and has received a booster dose; and
-- (b) must be carried out to prevent the ceasing of operations.
-
-(3) An affected person who is authorised to carry out certain work under subclause (2) may be authorised to re-enter as many times as is necessary to complete the work.
-
-(4) An affected person may enter any place without approval if they need to enter to preserve or protect a person’s life, health, or safety in an emergency.
-
-(5) In this clause, **relevant chief executive**,—
-
-- (a) in relation to a worker at a managed isolation facility or a managed quarantine facility, means the chief executive of the responsible agency:
-- (b) in relation to a worker who is not a service worker and who works at an affected port or on board an affected ship, means the Director of Maritime New Zealand:
-- (c) in relation to a worker who is not a service worker and who works at an affected airport or on board an affected aircraft, means the Director of Civil Aviation:
-- (ca) in relation to a staff member of a corrections prison, means the chief executive of the Department of Corrections:
-- (cb) *\[Revoked\]*
-- (d) in relation to any other worker, means the chief executive of the relevant PCBU.
-
 <details><summary>Amendment history</summary>
 
-- Clause 9 heading: replaced, at 11.59 pm on 17 October 2021, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 9 heading: amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
-- Clause 9 heading: amended, at 11.59 pm on 1 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Clause 9(1): replaced, at 11.59 pm on 25 October 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 9(2): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
-- Clause 9(2): amended, at 11.59 pm on 1 December 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Clause 9(2): amended, at 11.59 pm on 17 October 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 9(2): amended, at 11.59 pm on 14 July 2021, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 9(2)(a): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
-- Clause 9(2)(b): amended, at 11.59 pm on 14 July 2021, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 9(3): amended, at 11.59 pm on 17 October 2021, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 9(3): amended, at 11.59 pm on 14 July 2021, by [clause 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 9(4): replaced, at 11.59 pm on 14 July 2021, by [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 9(4): amended, at 11.59 pm on 17 October 2021, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 9(5): replaced, at 11.59 pm on 14 July 2021, by [clause 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 9(5): amended, at 11.59 pm on 1 December 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Clause 9(5)(a): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
-- Clause 9(5)(ca): inserted, at 11.59 pm on 25 October 2021, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 9(5)(ca): amended, at 11.59 pm on 6 November 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Clause 9(5)(cb): revoked, at 11.59 pm on 4 April 2022, by [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
+- Clause 9: revoked, at 11.59 pm on 2 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS572999"></a>
 
@@ -584,60 +402,13 @@ An affected person must not carry out certain work unless they are—
 
 #### 10 Duties of relevant PCBUs of affected persons belonging to groups specified in Parts 1 to 6 and item 8.1 of Part 8 of Schedule 2: vaccination records
 
-(1AAA) This clause applies to a relevant PCBU who employs or engages an affected person who belongs to a group specified—
-
-- (a) in any of Parts 1 to 6 of the table in [Schedule 2](#LMS487909):
-- (b) in item 8.1 of Part 8 of [Schedule 2](#LMS487909).
-
-(1) The relevant PCBU—
-
-- (a) must,—
-  - (i) in the case of an affected person who belongs to a group specified in item 8.1 of Part 8 of the table in [Schedule 2](#LMS487909) that the relevant PCBU employs or engages, update the register, as soon as practicable, to provide the Ministry of Health with confirmation that the person is an affected person:
-  - (ii) in the case of any other affected person that the relevant PCBU employs or engages, update the register to provide the Ministry of Health with confirmation that the person is an affected person before the person actually carries out certain work; and
-- (b) must—
-  - (i) ask the Ministry of Health to provide details of the COVID-19 vaccination record of an affected person whom the relevant PCBU employs or has engaged to carry out certain work; or
-  - (ii) access the register to obtain the affected person’s COVID-19 vaccination record.
-
-(2) The relevant PCBU must notify the affected person that—
-
-- (a) the affected person has a duty to be vaccinated and to receive a booster dose; and
-- (b) the relevant PCBU has checked the affected person’s COVID-19 vaccination record under subclause (1).
-
-(2A) The relevant PCBU must inform an affected person if the person’s COVID-19 vaccination record shows that the person is not vaccinated or has not received a booster dose.
-
-(3) The relevant PCBU must, as soon as practicable, notify the Ministry of Health—
-
-- (a) of any notice and evidence received by the PCBU from an affected person under [clause 11(2)](#LMS522632):
-- (b) that a person that the relevant PCBU has engaged or employed has ceased to be an affected person for the relevant PCBU.
-
-(4) The relevant PCBU must ensure that the register has, in respect of an affected person the relevant PCBU employs or has engaged to carry out certain work, the following information:
-
-- (a) the affected person’s full legal name and date of birth:
-- (b) a telephone number by which the affected person may be reached.
-
-(5) The affected person must—
-
-- (a) provide the relevant PCBU with (or give the relevant PCBU access to) the information specified in subclause (4) as soon as practicable; and
-- (b) ensure that the information is updated as soon as practicable after it changes.
-
 <details><summary>Amendment history</summary>
 
-- Clause 10 heading: replaced, at 11.59 pm on 25 October 2021, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 10 heading: amended, at 11.59 pm on 1 December 2021, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Clause 10(1AAA): replaced, at 11.59 pm on 1 December 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Clause 10(1AAA): amended, at 11.59 pm on 16 December 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
-- Clause 10(1): replaced, at 11.59 pm on 14 July 2021, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 10(1)(a): replaced, at 11.59 pm on 1 December 2021, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Clause 10(1)(b): replaced, at 11.59 pm on 17 October 2021, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 10(2)(a): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
-- Clause 10(2)(b): amended, at 11.59 pm on 17 October 2021, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 10(2A): replaced, at 11.59 pm on 17 October 2021, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 10(2A): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
-- Clause 10(3)(a): replaced, at 11.59 pm on 17 October 2021, by [clause 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 10(4): inserted, at 11.59 pm on 14 July 2021, by [clause 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 10(5): inserted, at 11.59 pm on 14 July 2021, by [clause 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 10: revoked, at 11.59 pm on 2 July 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS522632"></a>
 
@@ -675,9 +446,9 @@ An affected person must not carry out certain work unless they are—
 
 <a id="LMS580570"></a>
 
-#### 11A Duties of relevant PCBUs of affected persons belonging to groups specified in Part 7 or item 8.2 of Part 8 of Schedule 2: vaccine records
+#### 11A Duties of relevant PCBUs of affected persons: vaccine records
 
-(1) This clause applies to a relevant PCBU who employs or engages an affected person who belongs to a group specified in Part 7 or item 8.2 of Part 8 of the table in [Schedule 2](#LMS487909).
+(1) This clause applies to a relevant PCBU who employs or engages an affected person.
 
 (2) The relevant PCBU must, for each affected person employed or engaged by the PCBU, keep and maintain a record of the following information:
 
@@ -693,8 +464,8 @@ An affected person must not carry out certain work unless they are—
 - (ga) if the affected person has received a booster dose,—
   - (i) the name of the COVID-19 vaccine they received; and
   - (ii) the date on which they received that dose:
-- (gb) if the affected person (other than an affected person who is under 18 years of age or who belongs to a group specified in Part 10 of [Schedule 2](#LMS487909)) is vaccinated but has not received a booster dose, the latest date by which they must receive the booster dose:
-- (h) if the affected person is not vaccinated or has not received a booster dose in reliance on an exemption under [clause 9B](#LMS594432) or [12A](#LMS534056), or an authorisation under [clause 9](#LMS487897) or [9A](#LMS572999),—
+- (gb) if the affected person (other than an affected person who is under 18 years of age) is vaccinated but has not received a booster dose, the latest date by which they must receive the booster dose:
+- (h) if the affected person is not vaccinated or has not received a booster dose in reliance on an exemption under [clause 9B](#LMS594432) or [12A](#LMS534056), or an authorisation under [clause 9A](#LMS572999),—
   - (i) confirmation of that fact; and
   - (ii) a copy of the exemption or authorisation.
 
@@ -708,11 +479,13 @@ An affected person must not carry out certain work unless they are—
 <details><summary>Amendment history</summary>
 
 - Clause 11A: inserted, at 11.59 pm on 25 October 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
+- Clause 11A heading: amended, at 11.59 pm on 2 July 2022, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 11A heading: amended, at 11.59 pm on 4 April 2022, by [clause 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
-- Clause 11A(1): amended, at 11.59 pm on 4 April 2022, by [clause 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
-- Clause 11A(1): amended, at 11.59 pm on 1 December 2021, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Clause 11A(1): amended, at 11.59 pm on 2 July 2022, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 11A(2)(ga): inserted, at 11.59 pm on 23 January 2022, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
 - Clause 11A(2)(gb): inserted, at 11.59 pm on 23 January 2022, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
+- Clause 11A(2)(gb): amended, at 11.59 pm on 2 July 2022, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 11A(2)(h): amended, at 11.59 pm on 2 July 2022, by [clause 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 11A(2)(h): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
 - Clause 11A(2)(h): amended, at 11.59 pm on 12 November 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021 (SL 2021/366).
 
@@ -741,24 +514,13 @@ An affected person must not carry out certain work unless they are—
 
 #### 12 Duties regarding vaccination register
 
-(1) The Director-General must ensure that a register that records COVID-19 vaccinations of affected persons belonging to a group specified in any of Parts 1 to 6 and item 8.1 of Part 8 of the table in [Schedule 2](#LMS487909) is kept, maintained, and monitored.
-
-(2) The Ministry of Health must provide a relevant PCBU with access to the register in respect of an affected person if the relevant PCBU has, under [clause 10](#LMS487898), updated the register to confirm that the relevant PCBU employs or has engaged the affected person to carry out certain work.
-
-(3) For the purposes of enforcing this order, the Director-General must enable the provision of any relevant COVID-19 vaccination record that the Ministry of Health keeps to enforcement officers who are investigating non-compliance with this order.
-
-(4) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Clause 12: replaced, at 11.59 pm on 14 July 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 12(1): amended, at 11.59 pm on 1 December 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Clause 12(1): amended, at 11.59 pm on 25 October 2021, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 12(2): amended, at 11.59 pm on 25 October 2021, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 12(3): amended, at 11.59 pm on 17 October 2021, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 12(4): revoked, at 11.59 pm on 17 October 2021, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
+- Clause 12: revoked, at 11.59 pm on 2 July 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 ### Exemptions
 
@@ -780,20 +542,13 @@ An affected person must not carry out certain work unless they are—
 
 (4) The Minister may exempt the person specified in the application from any provision of this order for a specified period if satisfied, on the basis of the evidence or other information provided, that—
 
-- (a) the exemption is necessary or desirable—
-  - (i) to promote the purposes of the Act; and
-  - (ii) to prevent significant disruption to—
-    - (A) essential supply chains, in the case of an application to exempt from any provision of this order a person belonging to a group specified in any of Parts 1 to 6 of the table in [Schedule 2](#LMS487909); or
-    - (B) health services, in the case of an application to exempt from any provision of this order a person belonging to a group specified in Part 7 of the table in [Schedule 2](#LMS487909); or
-    - (C) the essential operations of a corrections prison, in the case of an application to exempt from any provision of this order a person belonging to a group specified in Part 8 of the table in [Schedule 2](#LMS487909); and
-    - (D) *\[Revoked\]*
-    - (E) *\[Revoked\]*
+- (a) the exemption is necessary or desirable to promote the purposes of the Act and prevent significant disruption to health services; and
 - (b) the extent of the exemption is not broader than is reasonably necessary to address the matters that gave rise to the exemption.
 
 (5) Before granting an exemption, the Minister must take into account—
 
-- (a) if applicable, the potential for significant supply chain disruption if the work carried out by a particular person does not occur, including the extent of the risk to the public interest if the work does not occur; and
-- (b) the extent to which the work is necessary, including whether it could reasonably be—
+- (a) *\[Revoked\]*
+- (b) the extent to which the work carried out by the person is necessary, including whether it could reasonably be—
   - (i) delayed to facilitate the vaccination of the persons needed to carry out work; or
   - (ii) performed by other persons who have been vaccinated or have received a booster dose; and
 - (c) the public health risk associated with the work.
@@ -817,11 +572,9 @@ cl 12A(4)(a)(ii)(D) and (E) are revoked; see cl 12A(9)
 <details><summary>Amendment history</summary>
 
 - Clause 12A: inserted, on 12 August 2021, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 12A(4)(a)(ii): replaced, at 11.59 pm on 25 October 2021, by [clause 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 12A(4)(a)(ii)(C): amended, at 11.59 pm on 6 November 2021, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Clause 12A(4)(a)(ii)(D): revoked, on 1 January 2022, by clause 12A(9).
-- Clause 12A(4)(a)(ii)(E): revoked, on 1 January 2022, by clause 12A(9).
-- Clause 12A(5)(a): amended, at 11.59 pm on 25 October 2021, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
+- Clause 12A(4)(a): replaced, at 11.59 pm on 2 July 2022, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 12A(5)(a): revoked, at 11.59 pm on 2 July 2022, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 12A(5)(b): amended, at 11.59 pm on 2 July 2022, by [clause 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 12A(5)(b)(ii): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
 - Clause 12A(9): inserted, at 11.59 pm on 7 November 2021, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 
@@ -833,13 +586,13 @@ cl 12A(4)(a)(ii)(D) and (E) are revoked; see cl 12A(9)
 
 #### 13 Infringement offences
 
-(1) A breach of [clause 7](#LMS487894), [8](#LMS487895), [10](#LMS487898), [11](#LMS522632), or [11A](#LMS580570) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+(1) A breach of [clause 7](#LMS487894), [8](#LMS487895), [11](#LMS522632), or [11A](#LMS580570) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
 
 (2) An infringement offence against—
 
 - (a) [clause 7](#LMS487894) or [8](#LMS487895) is a high risk offence:
-- (b) [clause 10(1), (2), (2A), (3), or (4)](#LMS487898) is a medium risk offence:
-- (c) [clause 10(5)](#LMS487898), [11](#LMS522632), or [11A](#LMS580570) is a low risk offence.
+- (b) *\[Revoked\]*
+- (c) [clause 11](#LMS522632), or [11A](#LMS580570) is a low risk offence.
 
 (3) The penalties for the offences are set out in [regulation 5(2) and (3)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021 for those classes of offence.
 
@@ -854,6 +607,9 @@ cl 12A(4)(a)(ii)(D) and (E) are revoked; see cl 12A(9)
 <details><summary>Amendment history</summary>
 
 - Clause 13: replaced, on 4 December 2021, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
+- Clause 13(1): amended, at 11.59 pm on 2 July 2022, by [clause 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 13(2)(b): revoked, at 11.59 pm on 2 July 2022, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 13(2)(c): amended, at 11.59 pm on 2 July 2022, by [clause 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
 
@@ -887,7 +643,7 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2: inserted, at 11.59 pm on 14 July 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Schedule 1 Part 2: revoked, at 11.59 pm on 2 July 2022, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
 
@@ -895,39 +651,25 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 #### 3 Transitional provision for affected persons on or before commencement
 
-(1) If an affected person who belongs to a group specified in [Schedule 2](#LMS487909) (as replaced by the [COVID-19 Public Health Response (Vaccinations) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md)) is not vaccinated before 11.59 pm on 14 July 2021, the affected person must,—
-
-- (a) if the person is a service worker,—
-  - (i) have their first injection of the Pfizer/BioNTech COVID-19 vaccine before the close of 26 August 2021; and
-  - (ii) have their second injection of the Pfizer/BioNTech COVID-19 vaccine no later than 35 days after their first injection:
-- (b) if the person is not a service worker,—
-  - (i) have their first injection of the Pfizer/BioNTech COVID-19 vaccine before the close of 30 September 2021; and
-  - (ii) have their second injection of the Pfizer/BioNTech COVID-19 vaccine no later than 35 days after their first injection.
-
-(2) However, if [clause 1](#LMS487904) of this schedule applied to the affected person before 11.59 pm on 14 July 2021, the requirements of that clause continue to apply as if the [COVID-19 Public Health Response (Vaccinations) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) had not been made.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 3: inserted, at 11.59 pm on 14 July 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Schedule 1 clause 3: revoked, at 11.59 pm on 2 July 2022, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS522674"></a>
 
 #### 4 Transitional provision for persons who become affected persons after commencement
 
-(1) This clause applies to a person—
-
-- (a) who is a service worker and who becomes an affected person on or after 26 August 2021:
-- (b) who is not a service worker and who becomes an affected person on or after 30 September 2021.
-
-(2) The person must, until the date that is 35 days after the date on which they become an affected person, be treated as being vaccinated if they have had 1 injection of the Pfizer/BioNTech COVID-19 vaccine before becoming an affected person.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 4: inserted, at 11.59 pm on 14 July 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Schedule 1 clause 4: revoked, at 11.59 pm on 2 July 2022, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS580718"></a>
 
@@ -973,7 +715,7 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, at 11.59 pm on 6 November 2021, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
+- Heading: revoked, at 11.59 pm on 2 July 2022, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
 
@@ -981,36 +723,19 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 #### 6 Transitional provision for affected persons working in corrections prisons before commencement
 
-(1) If an affected person who belongs to a group specified in Part 8 of the table in [Schedule 2](#LMS487909) is not vaccinated before the commencement of this clause, the affected person must—
-
-- (a) be treated as vaccinated until 6 November 2021 if they have their first dose of the Pfizer/BioNTech COVID-19 vaccine before the close of that date:
-- (b) be treated as vaccinated until 8 December 2021 (and after that date) if they—
-  - (i) have their first dose of the Pfizer/BioNTech COVID-19 vaccine before the close of 6 November 2021; and
-  - (ii) have their second dose of the Pfizer/BioNTech COVID-19 vaccine before the close of 8 December 2021.
-
-(2) If an affected person who belongs to a group specified in Part 8 of the table in [Schedule 2](#LMS487909) is not vaccinated before the commencement of this clause and does not have their first dose of the Pfizer/BioNTech COVID-19 vaccine before the close of 6 November 2021, the affected person must be treated as vaccinated—
-
-- (a) on the date on which they have their first dose of the Pfizer/BioNTech COVID-19 vaccine; and
-- (b) from that date until 8 December 2021 (and after 8 December 2021) if they have their second dose of the Pfizer/BioNTech COVID-19 vaccine before the close of 8 December 2021.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 6: inserted, at 11.59 pm on 25 October 2021, by [clause 13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Schedule 1 clause 6 heading: amended, at 11.59 pm on 6 November 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Schedule 1 clause 6(1)(a): amended, at 11.59 pm on 29 November 2021, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Schedule 1 clause 6(1)(b)(i): amended, at 11.59 pm on 29 November 2021, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Schedule 1 clause 6(1)(b)(ii): amended, at 11.59 pm on 29 November 2021, by [clause 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Schedule 1 clause 6(2): amended, at 11.59 pm on 29 November 2021, by [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Schedule 1 clause 6(2)(a): amended, at 11.59 pm on 29 November 2021, by [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Schedule 1 clause 6(2)(b): amended, at 11.59 pm on 29 November 2021, by [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 6: revoked, at 11.59 pm on 2 July 2022, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 ### Affected education services
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, at 11.59 pm on 25 October 2021, by [clause 13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
+- Heading: revoked, at 11.59 pm on 2 July 2022, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
 
@@ -1018,35 +743,25 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 #### 7 Transitional provision for affected persons working in affected education services before commencement
 
-(1) If an affected person who belongs to a group specified in Part 9 of the table in [Schedule 2](#LMS487909) is not vaccinated before the commencement of this clause, the affected person must—
-
-- (a) be treated as being vaccinated until 15 November 2021 if they have their first dose of a COVID-19 vaccine before the close of that date:
-- (b) be treated as vaccinated until 1 January 2022 (and after that date) if they—
-  - (i) have their first dose of a COVID-19 vaccine before the close of 15 November 2021; and
-  - (ii) have their second dose of a COVID-19 vaccine before the close of 1 January 2022.
-
-(2) If an affected person who belongs to a group specified in Part 9 of the table in [Schedule 2](#LMS487909) is not vaccinated before the commencement of this clause and does not have their first dose of a COVID-19 vaccine before the close of 15 November 2021, the affected person must be treated as vaccinated—
-
-- (a) on the date on which they have their first dose of a COVID-19 vaccine; and
-- (b) from that date until 1 January 2022 (and after 1 January 2022) if they have their second dose of a COVID-19 vaccine before the close of 1 January 2022.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 7: inserted, at 11.59 pm on 25 October 2021, by [clause 13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
+- Schedule 1 clause 7: revoked, at 11.59 pm on 2 July 2022, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS580717"></a>
 
 #### 8 Transitional provision for relevant PCBUs of affected education services
 
-[Clause 8(1) and (3)](#LMS487895) does not apply to a relevant PCBU of an affected education service until 2 January 2022.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 8: inserted, at 11.59 pm on 25 October 2021, by [clause 13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
+- Schedule 1 clause 8: revoked, at 11.59 pm on 2 July 2022, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS594442"></a>
 
@@ -1054,7 +769,7 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 4: inserted, at 11.59 pm on 7 November 2021, by [clause 13(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
+- Schedule 1 Part 4: revoked, at 11.59 pm on 2 July 2022, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
 
@@ -1062,60 +777,25 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 #### 9 Transitional provision for Police employees working where health services are provided or at or for affected education services before commencement
 
-(1) This clause applies despite [clauses 5](#LMS580712) and [7](#LMS580716).
-
-(2) If an affected person who belongs to a group specified in item 7.2 or 9.1 of the table in [Schedule 2](#LMS487909) is a Police employee and is not vaccinated before the commencement of this clause, the affected person must—
-
-- (a) be treated as vaccinated until 17 January 2022 if they have their first dose of a COVID-19 vaccine before the close of that date:
-- (b) be treated as vaccinated until 1 March 2022 (and after that date) if they—
-  - (i) have their first dose of a COVID-19 vaccine before the close of 17 January 2022; and
-  - (ii) have their second dose of a COVID-19 vaccine before the close of 1 March 2022.
-
-(3) If an affected person who belongs to a group specified in item 7.2 or 9.1 of the table in [Schedule 2](#LMS487909) is a Police employee who is not vaccinated before the commencement of this clause and does not have their first dose of a COVID-19 vaccine before the close of 17 January 2022, the affected person must be treated as vaccinated—
-
-- (a) on the date on which they have their first dose of a COVID-19 vaccine; and
-- (b) from that date until 1 March 2022 (and after that date) if they have their second dose of a COVID-19 vaccine before the close of 1 March 2022.
-
-(4) In this clause, **Police employee** has the same meaning as in [section 4](../../../act/public/2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 9: inserted, at 11.59 pm on 7 November 2021, by [clause 13(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Schedule 1 clause 9(2)(a): amended, at 11.59 pm on 29 November 2021, by [clause 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Schedule 1 clause 9(2)(b): amended, at 11.59 pm on 29 November 2021, by [clause 9(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Schedule 1 clause 9(2)(b)(i): amended, at 11.59 pm on 29 November 2021, by [clause 9(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Schedule 1 clause 9(2)(b)(ii): amended, at 11.59 pm on 29 November 2021, by [clause 9(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Schedule 1 clause 9(3): amended, at 11.59 pm on 29 November 2021, by [clause 9(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Schedule 1 clause 9(3)(b): amended, at 11.59 pm on 29 November 2021, by [clause 9(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 9: revoked, at 11.59 pm on 2 July 2022, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS594441"></a>
 
 #### 10 Transitional provision for affected workers who are exempt persons before commencement of Amendment Order
 
-(1) This clause applies to an affected worker who—
-
-- (a) belongs to a group specified in Part 6 or 8 of the table in [Schedule 2](#LMS487909); and
-- (b) was granted an exemption under [clause 7A](#LMS522626) before the commencement of the Amendment Order.
-
-(2) An affected worker continues to be an exempt person until the earlier of the following dates:
-
-- (a) the close of 21 November 2021:
-- (b) the close of the date on which they receive notification that an application made on their behalf under [clause 9B](#LMS594432) has not been granted.
-
-(3) For the purposes of this clause,—
-
-- (a) the definition of exempt person set out in [clause 4](#LMS487890) of this order as in force immediately before the commencement of the Amendment Order continues to apply; and
-- (b) [clause 7A](#LMS522626) of this order as in force immediately before the commencement of the Amendment Order continues to apply.
-
-(4) In this clause, **Amendment Order** means the [COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 10: inserted, at 11.59 pm on 7 November 2021, by [clause 13(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
+- Schedule 1 clause 10: revoked, at 11.59 pm on 2 July 2022, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS596914"></a>
 
@@ -1123,7 +803,7 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 5: inserted, at 11.59 pm on 12 November 2021, by [clause 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021 (SL 2021/366).
+- Schedule 1 Part 5: revoked, at 11.59 pm on 2 July 2022, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
 
@@ -1131,27 +811,13 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 #### 11 Transitional provision for FENZ personnel working where health services are provided or at or for affected education services before commencement
 
-(1) This clause applies despite [clauses 5](#LMS580712) and [7](#LMS580716).
-
-(2) If an affected person who belongs to a group specified in item 7.2 or 9.1 of the table in [Schedule 2](#LMS487909) is a FENZ personnel member and is not vaccinated before the commencement of this clause, the affected person must—
-
-- (a) be treated as vaccinated until 29 November 2021 if they have their first dose of a COVID-19 vaccine before the close of that date:
-- (b) be treated as vaccinated until 14 January 2022 (and after that date) if they—
-  - (i) have their first dose of a COVID-19 vaccine before the close of 29 November 2021; and
-  - (ii) have their second dose of a COVID-19 vaccine before the close of 14 January 2022.
-
-(3) If an affected person who belongs to a group specified in item 7.2 or 9.1 of the table in [Schedule 2](#LMS487909) is a FENZ personnel member who is not vaccinated before the commencement of this clause and does not have their first dose of a COVID-19 vaccine before the close of 29 November 2021, the affected person must be treated as vaccinated—
-
-- (a) on the date on which they have their first dose of a COVID-19 vaccine; and
-- (b) from that date until 14 January 2022 (and after that date) if they have their second dose of a COVID-19 vaccine before the close of 14 January 2022.
-
-(4) In this clause, **FENZ personnel** has the same meaning as in [section 6](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 11: inserted, at 11.59 pm on 12 November 2021, by [clause 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021 (SL 2021/366).
+- Schedule 1 clause 11: revoked, at 11.59 pm on 2 July 2022, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS608801"></a>
 
@@ -1159,7 +825,7 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 6: inserted, at 11.59 pm on 29 November 2021, by [clause 9(11)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 Part 6: revoked, at 11.59 pm on 2 July 2022, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
 
@@ -1167,38 +833,25 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 #### 12 Transitional provision for certain affected persons
 
-(1) This clause applies despite anything in [Part 3](#LMS580718) of this schedule.
-
-(2) If an affected person who belongs to a group specified in item 8.1 of Part 8 of the table in [Schedule 2](#LMS487909)—
-
-- (a) has had no doses of a COVID-19 vaccine before the commencement of this clause, the affected person must be treated as vaccinated if, before the close of 31 March 2022,—
-  - (i) they have 2 doses of a COVID-19 vaccine; and
-  - (ii) at least 1 of the 2 doses is the AstraZeneca vaccine:
-- (b) has had 1 dose of a COVID-19 vaccine before the commencement of this clause, the affected person must be treated as vaccinated if, before the close of 31 March 2022,—
-  - (i) they have 1 more dose of a COVID-19 vaccine; and
-  - (ii) at least 1 of the 2 doses is the AstraZeneca vaccine.
-
-(3) An affected person must not carry out certain work until they have complied with subclause (2).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 12: inserted, at 11.59 pm on 29 November 2021, by [clause 9(11)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 12: revoked, at 11.59 pm on 2 July 2022, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS608800"></a>
 
 #### 13 Transitional provision for certain relevant PCBUs
 
-(1) This clause applies on and after 11.59 pm on 1 December 2021.
-
-(2) [Clause 11A](#LMS580570) of this order applies to a relevant PCBU who employs or engages an affected person who belongs to a group specified in item 8.1 of Part 8 of [Schedule 2](#LMS487909) until 11.59 pm on 16 December 2021.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 13: inserted, at 11.59 pm on 29 November 2021, by [clause 9(11)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 13: revoked, at 11.59 pm on 2 July 2022, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS612097"></a>
 
@@ -1236,25 +889,13 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 #### 15 Transitional provision for affected persons who belong to a group in Parts 1 to 6 of Schedule 2: booster dose
 
-(1) Subclause (2) applies to an affected person who—
-
-- (a) is 18 years of age or older; and
-- (b) belongs to a group specified in Parts 1 to 6 of the table in [Schedule 2](#LMS487909); and
-- (c) was vaccinated on or before the commencement of this clause; and
-- (d) has not received a booster dose.
-
-(2) The affected person must be treated as a person who has received a booster dose (and may continue to carry out certain work) if,—
-
-- (a) before 15 February 2022, they receive a booster dose; or
-- (b) on or after 15 February 2022, they receive a booster dose before the close of the date that is 183 days after the date on which they were vaccinated.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 15: inserted, at 11.59 pm on 23 January 2022, by [clause 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
-- Schedule 1 clause 15 heading: amended, at 11.59 pm on 14 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/15-covid-19-public-health-response-vaccinations-amendment-order-no-2-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2022 (SL 2022/15).
-- Schedule 1 clause 15(1)(b): amended, at 11.59 pm on 14 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/15-covid-19-public-health-response-vaccinations-amendment-order-no-2-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2022 (SL 2022/15).
+- Schedule 1 clause 15: revoked, at 11.59 pm on 2 July 2022, by [clause 12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS645411"></a>
 
@@ -1282,43 +923,25 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 #### 16 Transitional provision for affected persons who belong to a group in Part 8 or 9 of Schedule 2: booster dose
 
-(1) Subclause (2) applies to an affected person who—
-
-- (a) is 18 years of age or older; and
-- (b) belongs to a group specified in Part 8 or 9 of the table in [Schedule 2](#LMS487909); and
-- (c) was vaccinated on or before the commencement of this clause; and
-- (d) has not received a booster dose.
-
-(2) The affected person must be treated as a person who has received a booster dose (and may continue to carry out certain work) if,—
-
-- (a) before 1 March 2022, they receive a booster dose; or
-- (b) on or after 1 March 2022, they receive a booster dose before the close of the date that is 183 days after the date on which they were vaccinated.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 16: inserted, at 11.59 pm on 23 January 2022, by [clause 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
+- Schedule 1 clause 16: revoked, at 11.59 pm on 2 July 2022, by [clause 12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS633611"></a>
 
 #### 17 Transitional provision for affected persons who are treated as vaccinated under clause 9 or 12 of this schedule
 
-(1) Subclause (2) applies to an affected person who—
-
-- (a) is 18 years of age or older; and
-- (b) belongs to a group specified in Parts 7 to 9 of the table in [Schedule 2](#LMS487909); and
-- (c) is treated as vaccinated until the close of—
-  - (i) 1 March 2022 under [clause 9](#LMS594439) of this schedule; or
-  - (ii) 31 March 2022 under [clause 12](#LMS608799) of this schedule.
-
-(2) The affected person must be treated as a person who has received a booster dose (and may continue to carry out certain work) if they receive a booster dose before the close of the date that is 183 days after the date on which they were vaccinated.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 17: inserted, at 11.59 pm on 23 January 2022, by [clause 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
+- Schedule 1 clause 17: revoked, at 11.59 pm on 2 July 2022, by [clause 12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS487909"></a>
 
@@ -1334,47 +957,23 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 | **Item** | **Group** |
 | --- | --- |
-| *Part 1: Groups in relation to managed quarantine facilities* |  |
-| 1.1 | Workers at managed quarantine facilities |
-| 1.2 | Workers who transport to or from managed quarantine facilities persons required to be in isolation or quarantine under COVID-19 order |
-| *Part 2: Groups in relation to managed isolation facilities* |  |
-| 2.1 | Workers at managed isolation facilities |
-| 2.2 | Workers who transport to or from managed isolation facilities persons required to be in isolation or quarantine under COVID-19 order |
-| *Part 3: Groups in relation to affected airports* |  |
-| 3.1 | All airside workers (other than excluded airport persons) |
-| 3.2 | All landside workers who interact with international arriving or international transiting passengers |
-| 3.3 | Baggage handlers who work at affected airports and who handle baggage from affected aircraft |
-| 3.4 | Persons (other than excluded airport persons) who enter enclosed space on board affected aircraft |
-| *Part 4: Groups in relation to affected ports* |  |
-| 4.1 | All workers (other than excluded port persons) who board affected ships |
-| 4.2 | Pilots (other than excluded port persons) carrying out work on or around affected ships |
-| 4.3 | Stevedores (other than excluded port persons) carrying out work on or around affected ships |
-| 4.4 | All workers who transport persons (other than crew) to or from affected ships |
-| 4.5 | All other port workers (other than excluded port persons) who interact with persons required to be in isolation or quarantine under COVID-19 order |
-| *Part 5: Groups in relation to aircraft* |  |
-| 5.1 | Aircrew members |
-| 5.2 | Workers at accommodation services (other than private dwellinghouses) where relevant aircrew members are self-isolating |
-| *Part 6: Groups in relation to affected items* |  |
-| 6.1 | Workers who handle affected items within 72 hours of removal of items from managed quarantine facilities and who have contact with members of groups specified in Part 1 or 2 while both are working |
-| 6.2 | Workers who handle affected items within 72 hours of removal of items from managed isolation facilities and who have contact with members of groups specified in Part 1 or 2 while both are working |
-| 6.3 | Workers who handle affected items within 24 hours of removal of items from affected aircraft and who have contact with members of groups specified in Part 3 or 5 while both are working |
-| 6.4 | Workers who handle affected items within 72 hours of removal of items from affected ships and who have contact with members of groups specified in Part 4 while both are working |
-|  |  |
 |  | *Part 7: Groups in relation to health and disability sector* |
 | 7.1 | Health practitioners providing health services to patients in person |
 | 7.2 | Workers who carry out work where health services are provided to members of the public by 1 or more health practitioners and whose role involves being within 2 metres or less of a health practitioner or a member of the public for a period of 15 minutes or more |
 | 7.3 | Workers who are employed or engaged by certified providers and carry out work at the premises at which health care services are provided |
 | 7.4 | Care and support workers |
-|  | *Part 8: Groups in relation to corrections prisons* |
-| 8.1 | Staff members of a corrections prison (other than staff members of a corrections prison who are specified visitors or statutory visitors) who may be required to undergo a security screening process before being allowed entry into the corrections prison |
-| 8.2 | Persons employed or engaged by a contractor or subcontractor to provide services in respect of a corrections prison (other than persons who are specified visitors or statutory visitors) who may be required to undergo a security screening process before being allowed entry into the corrections prison |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 3: amended, at 11.59 pm on 7 November 2021, by [clause 10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345).
+- Schedule 2 Part 1: revoked, at 11.59 pm on 2 July 2022, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Schedule 2 Part 2: revoked, at 11.59 pm on 2 July 2022, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Schedule 2 Part 3: revoked, at 11.59 pm on 2 July 2022, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Schedule 2 Part 4: revoked, at 11.59 pm on 2 July 2022, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Schedule 2 Part 5: revoked, at 11.59 pm on 2 July 2022, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Schedule 2 Part 6: revoked, at 11.59 pm on 2 July 2022, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Schedule 2 Part 7: inserted, at 11.59 pm on 25 October 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
 - Schedule 2 Part 7: amended, at 11.59 pm on 7 November 2021, by [clause 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Schedule 2 Part 8: replaced, at 11.59 pm on 6 November 2021, by [clause 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
+- Schedule 2 Part 8: revoked, at 11.59 pm on 2 July 2022, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Schedule 2 Part 9: revoked, at 11.59 pm on 4 April 2022, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 - Schedule 2 Part 10: revoked, at 11.59 pm on 4 April 2022, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 
@@ -1459,11 +1058,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md)
+
 COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md)
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/131-covid-19-public-health-response-vaccinations-amendment-order-no-4-2022.md) (SL 2022/131)
-
-COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125): [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md)
 
 COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89): [Part 2](../../../act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544051)
 
@@ -1473,17 +1072,11 @@ COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendmen
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) (SL 2022/4)
 
-COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md)
-
 COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387): [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md)
-
-[COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) (SL 2021/385)
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) (SL 2021/384)
 
 COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51): [section 18](../../../act/public/2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603438)
-
-COVID-19 Public Health Response Amendment Act 2021 (2021 No 48): [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md)
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) (SL 2021/366)
 
@@ -1496,5 +1089,3 @@ COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) (LI 2021/315)
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) (LI 2021/182)
-
-COVID-19 Public Health Response (Vaccinations) Order 2021 (LI 2021/94): [clause 12A(9)](#LMS534056)
