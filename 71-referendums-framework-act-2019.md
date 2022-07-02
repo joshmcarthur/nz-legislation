@@ -9,9 +9,9 @@ assent: "2019-12-06"
 
 # Referendums Framework Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/71-referendums-framework-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/71-referendums-framework-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/71-referendums-framework-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/71/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/71-referendums-framework-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/71-referendums-framework-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/71-referendums-framework-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/71/en/2022-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 2 July 2022
 
 **Assent:** 6 December 2019
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Referendums Framework Act 2019: repealed, on the close of 1 July 2022, by [section 3](#LMS215779).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1371,3 +1377,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
+
+Referendums Framework Act 2019 (2019 No 71): [section 3](#LMS215779)
