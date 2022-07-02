@@ -10,9 +10,9 @@ gazetted: "2021-11-30"
 
 # COVID-19 Public Health Response (Protection Framework) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2022
+**Version as at:** 2 July 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -116,18 +116,69 @@ LI 2021/263 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 **active COVID-19 response schedule** means a COVID-19 response schedule that applies to an area described in Part 1 of that schedule
 
-**affected worker**, for the purposes of [subpart 3](#LMS570513) of Part 2, means a person—
+**affected aircraft** means an aircraft that arrives from a location outside New Zealand
 
-- (a) who is an affected person within the meaning of [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) of the Vaccinations Order; and
-- (b) is vaccinated within the meaning of [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act
+**affected airport** means an airport at which an affected aircraft arrives from a location outside New Zealand
+
+**affected item** means—
+
+- (a) an item (apart from cargo or freight) removed for cleaning, disposal, or reuse from an affected ship or a passenger area of an affected aircraft:
+- (b) an item removed for cleaning, disposal, or reuse from a managed isolation or quarantine facility
+
+**affected ship** means a ship that arrives from a location outside New Zealand, unless—
+
+- (a) the ship is a New Zealand Government ship, a warship, or a foreign State ship (as those terms are defined in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020); or
+- (b) the ship’s arrival is a permitted shipping movement within the meaning of [clause 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
+
+**aircraft** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+
+**aircrew member** means any of the following persons:
+
+- (a) cabin crew who—
+  - (i) are ordinarily resident in New Zealand; and
+  - (ii) work on an international flight:
+- (b) other persons who—
+  - (i) are ordinarily resident in New Zealand; and
+  - (ii) are identified as crew members on a crew manifest for an affected aircraft that has travelled internationally; and
+  - (iii) have an international layover during that travel
 
 **airline lounge food and drink business or service** means a food and drink business or service operated by an airline for the exclusive use of passengers on a public transport service
+
+**airside**, in relation to an affected airport, means any part of the affected airport that is inaccessible to the general public but that is accessible to international arriving or international transiting passengers (for example, a Customs-controlled area)
 
 **alternative contact record systems and processes** means systems and processes that enable a contact record to be made other than by scanning a QR code
 
 **applicable COVID-19 provision**, in relation to a person, place, or thing, means a COVID-19 provision specified in an active COVID-19 response schedule that has effect in relation to that person, place, or thing
 
 **area** means the area described in Part 1 of an active COVID-19 response schedule
+
+**border worker** means—
+
+- (a) a worker at a managed isolation or quarantine facility:
+- (b) a worker who transports to or from a managed isolation or quarantine facility persons required to be in isolation or quarantine under a COVID-19 order:
+- (c) an airside worker (other than an excluded airport person):
+- (d) a landside worker who interacts with international arriving or international transiting passengers:
+- (e) a baggage handler who works at affected airports and who handles baggage from affected aircraft:
+- (f) a person (other than an excluded airport person) who enters any enclosed space on board affected aircraft:
+- (g) a worker (other than an excluded port person) who boards affected ships:
+- (h) a pilot (other than an excluded port person) carrying out work on or around affected ships:
+- (i) a stevedore (other than an excluded port person) carrying out work on or around affected ships:
+- (j) a worker who transports persons (other than crew) to or from affected ships:
+- (k) a port worker (other than an excluded port person) who interacts with persons required to be in isolation or quarantine under a COVID-19 order:
+- (l) an aircrew member:
+- (m) a worker at an accommodation service (other than a private dwellinghouse) where relevant aircrew members are self-isolating:
+- (n) a worker who—
+  - (i) carries out work for a business or service that is contracted to provide regular services for a managed isolation or quarantine facility; and
+  - (ii) handles affected items within 72 hours of removal of the items from managed isolation or quarantine facilities; and
+  - (iii) has contact with any worker specified in paragraph (a) or (b) while both are working:
+- (o) a worker who—
+  - (i) carries out work for a business or service that is contracted to provide regular services for an affected aircraft; and
+  - (ii) handles affected items within 24 hours of removal of the items from affected aircraft; and
+  - (iii) has contact with any worker specified in paragraph (c), (d), (e), (f), (l), or (m) while both are working:
+- (p) a worker who—
+  - (i) carries out work for a business or service that is contracted to provide regular services for an affected ship; and
+  - (ii) handles affected items within 72 hours of removal of the items from affected ships; and
+  - (iii) has contact with any worker specified in paragraph (g), (h), (i), (j), or (k) while both are working
 
 **boundary** means the boundary of the area described in an active COVID-19 response schedule
 
@@ -188,6 +239,8 @@ Examples of close-proximity businesses and services are massage services and hai
 
 **COVID-19 test** has the meaning given in [clause 96(5)](#LMS570844)
 
+**crew** has the same meaning as in [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
+
 **customers and clients**—
 
 - (a) includes any non-paying customer or client; but
@@ -224,6 +277,11 @@ Examples of close-proximity businesses and services are massage services and hai
 
 **election worker** means a worker undertaking work related to an election
 
+**enclosed space**,—
+
+- (a) in relation to an aircraft, means an enclosed or a partially enclosed space on board the aircraft in which it is not practicable to remain at least 2 metres from the aircrew or international arriving or international transiting passengers:
+- (b) in relation to an affected ship, means an enclosed or partially enclosed space on board the ship in which it is not practicable to remain at least 2 metres from the ship’s crew
+
 **event**—
 
 - (a) means an activity organised by a business or service—
@@ -234,6 +292,13 @@ Examples of close-proximity businesses and services are massage services and hai
   - (ii) for which entry is controlled (whether through ticketing, fees, registration, or any other means); and
 - (b) also means normal operations at cinemas, theatres, stadiums, concert venues, conference venues, casinos, and private galleries; but
 - (c) excludes any activity at a private dwellinghouse
+
+**excluded airport person** means a person who—
+
+- (a) works at an affected airport and only interacts with international departing passengers (other than international transiting passengers); or
+- (b) works on the airside of an affected airport only in areas that are inaccessible to international arriving or international transiting passengers, and does not interact with international arriving or international transiting passengers on the landside of the affected airport
+
+**excluded port person** means a person who is in isolation or quarantine on a ship under a COVID-19 order
 
 **extended bubble arrangement** means an agreement by all of the residents (who are aged 18 years or over and have full capacity) of 2 or more homes or places of residence within the same area to comply with the applicable COVID-19 provisions as if they were 1 home or place of residence for the purpose of keeping connections with family or whānau, enabling caregiving, or supporting persons living alone or otherwise isolated
 
@@ -302,7 +367,11 @@ Examples of close-proximity businesses and services are massage services and hai
 
 **in-home service** means a service provided to a person at the person’s home or place of residence
 
+**international layover** means a stay in accommodation provided by an accommodation service (for example, a stay in a hotel) at any place outside New Zealand for a period of 6 hours or more
+
 **Isolation and Quarantine Order** means the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)
+
+**landside**, in relation to an affected airport, means any part of the affected airport that is not airside
 
 **licensed early childhood service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
@@ -401,6 +470,13 @@ Examples of close-proximity businesses and services are massage services and hai
 
 **regulated business or service** has the meaning given by [clause 25(3)](#LMS600748)
 
+**relevant aircrew member** means a person—
+
+- (a) who is in isolation after a flight on which the person arrived in New Zealand; and
+- (b) who was—
+  - (i) on the crew manifest for the flight; or
+  - (ii) on the flight at the direction of an airline for which the person carries out work as a pilot, co-pilot, or flight attendant
+
 **school board** has the same meaning as in [section 7(1)(d)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
 
 **school hostel** has the same meaning as hostel in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
@@ -461,8 +537,6 @@ Examples of close-proximity businesses and services are massage services and hai
 
 **vaccine-mandate work** means any work that is certain work as defined in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Order 2021
 
-**Vaccinations Order** means the [COVID-19 Public Health Response (Vaccinations) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md)
-
 **vehicle** includes a vessel, rail vehicle, ship, aircraft, motorcycle, bicycle, or low-powered vehicle
 
 **venue business** means a business that provides a venue for gatherings (whether as the main or an ancillary part of the business)
@@ -500,6 +574,16 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Clause 5(1) **affected aircraft**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 5(1) **affected airport**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 5(1) **affected item**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 5(1) **affected ship**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 5(1) **affected worker**: revoked, at 11.59 pm on 2 July 2022, by [clause 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 5(1) **aircraft**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 5(1) **aircrew member**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 5(1) **airside**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 5(1) **border worker**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 5(1) **crew**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 5(1) **close-proximity business or service** paragraph (b): replaced, at 11.59 pm on 12 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
 - Clause 5(1) **close-proximity business or service** paragraph (c): replaced, at 11.59 pm on 12 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
 - Clause 5(1) **close-proximity business or service** paragraph (c)(i): amended, at 11.59 pm on 21 May 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
@@ -511,13 +595,18 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Clause 5(1) **education outside the classroom service**: revoked, at 11.59 pm on 12 March 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
 - Clause 5(1) **election**: inserted, at 11.59 pm on 21 May 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
 - Clause 5(1) **election worker**: inserted, at 11.59 pm on 21 May 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
+- Clause 5(1) **enclosed space**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 5(1) **EOTC provider**: revoked, at 11.59 pm on 12 March 2022, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
+- Clause 5(1) **excluded airport person**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 5(1) **excluded port person**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 5(1) **face covering**: replaced, at 11.59 pm on 4 April 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 - Clause 5(1) **face covering rule**: amended, at 11.59 pm on 4 April 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 - Clause 5(1) **food and drink business or service**: replaced, at 11.59 pm on 23 December 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **food court**: inserted, at 11.59 pm on 21 May 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
 - Clause 5(1) **gym**: replaced, at 11.59 pm on 23 December 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **high risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 5(1) **international layover**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Clause 5(1) **landside**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 5(1) **licensed early childhood service**: replaced, at 11.59 pm on 12 December 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
 - Clause 5(1) **low risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
 - Clause 5(1) **Maritime Border Order**: revoked, at 11.59 pm on 2 May 2022, by [clause 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
@@ -527,12 +616,14 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Clause 5(1) **MSD service premises**: inserted, at 11.59 pm on 23 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **non-CVC rules**: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 - Clause 5(1) **public facility** paragraph (ba): inserted, at 11.59 pm on 23 December 2021, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 5(1) **relevant aircrew member**: inserted, at 11.59 pm on 2 July 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 5(1) **specified composite class**: inserted, at 11.59 pm on 23 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **specified EOTC event**: revoked, at 11.59 pm on 12 March 2022, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
 - Clause 5(1) **specified KiwiRail service**: inserted, at 11.59 pm on 23 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **student participating in an extra-curricular or a curricular activity**: inserted, at 11.59 pm on 12 March 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
 - Clause 5(1) **travel condition**: revoked, at 11.59 pm on 12 December 2021, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
 - Clause 5(1) **vaccination grounds** paragraph (a): revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+- Clause 5(1) **Vaccinations Order**: revoked, at 11.59 pm on 2 July 2022, by [clause 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Clause 5(1) **vaccine-mandate work**: replaced, at 11.59 pm on 4 April 2022, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 - Clause 5(1) **valid CVC**: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 - Clause 5(1) **visitor**: inserted, at 11.59 pm on 12 March 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
@@ -3099,7 +3190,7 @@ LI 2021/263 [cl 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (s) to Ministers of the Crown and ministerial staff, in relation to Government business:
 - (t) to people who are enforcement officers carrying out their functions and exercising their powers under the Act.
 
-(2) However, subclause (1) does not exempt a person from complying with the medical-grade face covering rule when they are carrying out vaccine-mandate work, if an applicable COVID-19 provision requires them to do so.
+(2) However, subclause (1) does not exempt a border worker from complying with the medical-grade face covering rule, if an applicable COVID-19 provision requires them to do so.
 
 LI 2021/263 [cl 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
 
@@ -3107,8 +3198,7 @@ LI 2021/263 [cl 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - Clause 104(1)(n): amended, at 11.59 pm on 23 December 2021, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 104(1)(o): replaced, at 11.59 pm on 2 May 2022, by [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
-- Clause 104(2): inserted, at 11.59 pm on 3 February 2022, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
-- Clause 104(2): amended, at 11.59 pm on 4 April 2022, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
+- Clause 104(2): replaced, at 11.59 pm on 2 July 2022, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 
 </details>
 
@@ -3809,13 +3899,14 @@ The area is the whole of New Zealand.
 | 2A | An election worker at a voting place | When they are working with members of the public, customers, or clients at the voting place, and only on the parts of the premises that are open to the public |
 |  | *Gatherings and events* |  |
 | 3 | A worker at an event | When they are working with members of the public, customers, or clients at the event, and only on the parts of the premises that are open to the public |
-|  | *Vaccine-mandate work* |  |
-| 4 | A person carrying out vaccine-mandate work | When they are—<br>- (a) working with members of the public, customers, or clients in the course of carrying out the vaccine-mandate work; or<br>- (b) at the premises where the vaccine-mandate work is carried out, and only on the parts of the premises open to the public |
+|  | *Border work* |  |
+| 4 | A border worker | When they are—<br>- (a) working with members of the public, customers, or clients in the course of carrying out work as a border worker; or<br>- (b) at the premises where they work as a border worker, and only on the parts of the premises that are open to the public |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 Part 2A subpart 2: amended, at 11.59 pm on 2 July 2022, by [clause 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Schedule 6 Part 2A subpart 2: amended, at 11.59 pm on 2 July 2022, by [clause 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Schedule 6 Part 2A subpart 2: amended, at 11.59 pm on 21 May 2022, by [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
-- Schedule 6 Part 2A subpart 2: amended, at 11.59 pm on 16 April 2022, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/113-covid-19-public-health-response-protection-framework-amendment-order-no-7-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 7) 2022 (SL 2022/113).
 
 </details>
 
@@ -4058,11 +4149,13 @@ No area is specified.
 | 4 | A worker at a permitted event | When they are working with members of the public, customers, or clients at the event, and only on the parts of the premises that are open to the public |
 |  | *Education* |  |
 | 5 | A staff member working to provide, or support the provision of, education services to students at a registered school | When they are providing, or supporting the provision of, services to a student who is—<br>- (a) in year 4 to 13; but<br>- (b) not in a specified composite class |
-|  | *Vaccine-mandate work* |  |
-| 6 | A person carrying out vaccine-mandate work | When they are—<br>- (a) working with members of the public, customers, or clients in the course of carrying out the vaccine-mandate work; or<br>- (b) at the premises where the vaccine-mandate work is carried out, and only on the parts of the premises that are open to the public |
+|  | *Border work* |  |
+| 6 | A border worker | When they are—<br>- (a) working with members of the public, customers, or clients in the course of carrying out work as a border worker; or<br>- (b) at the premises where they work as a border worker, and only on the parts of the premises that are open to the public |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 Part 2A subpart 2: amended, at 11.59 pm on 2 July 2022, by [clause 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
+- Schedule 7 Part 2A subpart 2: amended, at 11.59 pm on 2 July 2022, by [clause 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Schedule 7 Part 2A subpart 2: amended, at 11.59 pm on 21 May 2022, by [clause 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
 
 </details>
@@ -4284,6 +4377,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md)
 
 COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md)
 
