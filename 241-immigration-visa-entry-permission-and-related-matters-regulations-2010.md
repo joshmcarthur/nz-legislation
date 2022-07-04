@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2022-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 4 July 2022
 
 Anand Satyanand, Governor-General
 
@@ -486,6 +486,7 @@ A person must notify his or her interest in obtaining an invitation to apply for
 - (a) is applying for the visa on the basis that the person is a spouse, partner, or dependent child of—
   - (i) a New Zealand citizen; or
   - (ii) a person who holds a residence class visa and who, as the holder of that visa, must or may be granted entry permission under immigration instructions; or
+  - (iii) a person who is applying for a work visa; or
 - (aa) is in, and intends to travel from, the Cook Islands or Niue; or
 - (ab) is applying for a visitor visa and is in, and intends to travel from, the Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Nauru, New Caledonia, Palau, Papua New Guinea, the Republic of the Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, or Vanuatu; or
 - (b) is a member of, or associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093)) or is a person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of the Antarctica Act 1960 applies; or
@@ -494,7 +495,7 @@ A person must notify his or her interest in obtaining an invitation to apply for
   - (ii) the Vienna Convention on Consular Relations in accordance with the [Consular Privileges and Immunities Act 1971](../../../act/public/1971/11-consular-privileges-and-immunities-act-1971.md#DLM397288); or
 - (d) is applying for a person who is a member of the officially recognised accompanying family of a person described in paragraph (c); or
 - (e) is applying for a Recognised Seasonal Employer limited visa under immigration instructions; or
-- (ea) is applying for a work visa under a working holiday scheme under immigration instructions; or
+- (ea) is applying for a work visa; or
 - (f) may, by virtue of COVID-19 immigration instructions, apply for the visa if invited to do so and holds a current invitation to apply for the visa.
 
 (1A) *\[Revoked\]*
@@ -514,9 +515,10 @@ Revocation of regulation 9A. See regulation 9A(4).
 <details><summary>Amendment history</summary>
 
 - Regulation 9A: inserted, on 10 August 2020, by [regulation 5](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376152) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
+- Regulation 9A(1)(a)(iii): inserted, on 4 July 2022, by [regulation 4](../2022/204-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS707868) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2022 (SL 2022/204).
 - Regulation 9A(1)(aa): replaced, on 22 September 2021, by [regulation 4(1)](../2021/262-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS545880) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 2) 2021 (LI 2021/262).
 - Regulation 9A(1)(ab): inserted, on 16 May 2022, by [regulation 4(1)](../2022/136-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS683247) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 2) 2022 (SL 2022/136).
-- Regulation 9A(1)(ea): inserted, at 11.59 pm on 13 March 2022, by [regulation 4](../2022/58-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS644848) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations 2022 (SL 2022/58).
+- Regulation 9A(1)(ea): replaced, on 4 July 2022, by [regulation 4(2)](../2022/136-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS683247) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 2) 2022 (SL 2022/136).
 - Regulation 9A(1A): revoked, on 22 September 2021, by [regulation 4(2)](../2021/262-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS545880) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 2) 2021 (LI 2021/262).
 - Regulation 9A(3): amended, on 16 May 2022, by [regulation 4(3)](../2022/136-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS683247) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 2) 2022 (SL 2022/136).
 - Regulation 9A(4): amended, on 16 May 2022, by [regulation 4(3)](../2022/136-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS683247) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 2) 2022 (SL 2022/136).
@@ -1512,15 +1514,15 @@ A prescribed fee is imposed for the following matters:
 - (a) a request for a special direction:
 - (b) the grant of a residence class or temporary entry class visa under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of the Act:
 - (c) an application for variation of conditions imposed on any type of temporary entry class visa:
-- (d) a request under immigration instructions by an employer for approval in principle to recruit overseas workers under Essential Skills Category immigration instructions:
-- (daa) a labour hire company accreditation in respect of Essential Skills Category immigration instructions:
-- (dab) a reconsideration of an application from a labour hire company for accreditation in respect of Essential Skills Category immigration instructions:
+- (d) *\[Revoked\]*
+- (daa) *\[Revoked\]*
+- (dab) *\[Revoked\]*
 - (da) a request under immigration instructions by an employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions:
 - (e) a request under immigration instructions for supplementary seasonal employment approval in principle:
 - (f) a call-out fee where an office of the Department is opened outside normal working hours in order to process an immigration matter:
 - (g) *\[Revoked\]*
-- (h) an employer accreditation in respect of talent work immigration instructions:
-- (i) a reconsideration of an application from an employer for accreditation under Talent (Employer Accreditation) immigration instructions:
+- (h) *\[Revoked\]*
+- (i) *\[Revoked\]*
 - (ia) an entertainment industry accreditation in respect of specific purpose or events immigration instructions:
 - (j) a request for recognised seasonal employer status under Recognised Seasonal Employer work immigration instructions:
 - (k) an agreement to recruit under Recognised Seasonal Employer work immigration instructions:
@@ -1536,11 +1538,14 @@ A prescribed fee is imposed for the following matters:
 
 - Regulation 26AA: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 26AA(c): replaced, on 19 February 2013, by [regulation 4](../2013/6-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2013.md#DLM5017914) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2013 (SR 2013/6).
-- Regulation 26AA(daa): inserted, on 1 July 2015, by [regulation 4](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
-- Regulation 26AA(dab): inserted, on 1 July 2015, by [regulation 4](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
+- Regulation 26AA(d): revoked, on 4 July 2022, by [regulation 4(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+- Regulation 26AA(daa): revoked, on 4 July 2022, by [regulation 4(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+- Regulation 26AA(dab): revoked, on 4 July 2022, by [regulation 4(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
 - Regulation 26AA(da): inserted, on 5 July 2012, by [regulation 4](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487907) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012 (SR 2012/117).
 - Regulation 26AA(da): amended, on 18 April 2014, by [regulation 12](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975258) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
 - Regulation 26AA(g): revoked, on 1 July 2022, by [regulation 4](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707888) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022 (SL 2022/203).
+- Regulation 26AA(h): revoked, on 4 July 2022, by [regulation 4(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+- Regulation 26AA(i): revoked, on 4 July 2022, by [regulation 4(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
 - Regulation 26AA(ia): inserted, on 30 April 2012, by [regulation 4](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331107) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012 (SR 2012/36).
 - Regulation 26AA(k): replaced, on 19 September 2014, by [regulation 8](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233618) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 - Regulation 26AA(l): inserted, on 10 August 2020, by [regulation 8](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376157) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
@@ -1693,16 +1698,20 @@ No prescribed fee may be paid in cash unless accepted by special direction.
   - (vi) Indonesia Special Work:
   - (vii) Interpreter from Japan:
   - (viii) Thai Chef:
-  - (ix) Essential Skills:
+  - (ix) *\[Revoked\]*
   - (x) Supplementary Seasonal Employer:
   - (xi) Recognised Seasonal Employer:
-  - (xii) Silver Fern Practical Experience:
+  - (xii) *\[Revoked\]*
   - (xiii) Post Study:
-  - (xiv) Foreign Crew of Fishing Vessel.
+  - (xiv) Foreign Crew of Fishing Vessel:
+  - (xv) Accredited Employer.
 
 <details><summary>Amendment history</summary>
 
-- Section 26AAE: inserted, on 1 July 2019, by [regulation 15](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210061) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 26AAE: inserted, on 1 July 2019, by [regulation 15](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210061) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 26AAE(5)(e)(ix): revoked, on 4 July 2022, by [regulation 5(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666632) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+- Regulation 26AAE(5)(e)(xii): revoked, on 4 July 2022, by [regulation 5(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666632) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+- Regulation 26AAE(5)(e)(xv): inserted, on 4 July 2022, by [regulation 5(2)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666632) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
 
 </details>
 
@@ -2582,11 +2591,11 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa | 250 | 200 | 270 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa (submitted by education provider) | 110 | - | - |
 | *Temporary visa—work visa* |  |  |  |  |
-| [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—work visa under Silver Fern Job Search immigration instructions | 410 | 410 | 410 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—work visa under Work Partnership/Work to Residence | 580 | 580 | 580 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Entrepreneur Work Visa | 3,310 | 2,800 | 3,310 |
 | [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—work visa under working holiday scheme | 190 | - | 190 |
 |  | Temporary visa application—work visa under working holidaymaker extension | 190 | - | 190 |
+| [10(1)(a)](#DLM3148131), [23AA(1) and (5)(i)](#DLM6682179) | Temporary visa application—work visa under Accredited Employer immigration instructions | 540 | 540 | 540 |
 |  | Temporary visa application—work visa under any other category of immigration instruction | 440 | 370 | 440 |
 | *Temporary visa—related matters* |  |  |  |  |
 | [14(1)(c)(iii)](#DLM3148135) | Application for reconsideration of decision to decline further temporary visa | 220 | - | - |
@@ -2604,17 +2613,10 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [23I(1)(c)](#LMS261804) | Request for traveller ETA or transit ETA made using a software application on a mobile device | 9 | 9 | 9 |
 | [23I(1)(c)](#LMS261804) | Request for crew ETA | 9 | 9 | 9 |
 | *Other matters—applications or requests by employers and organisations* |  |  |  |  |
-| [26AA(d)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers | 440 | - | - |
 | [26AA(da)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions | 5,630 | - | - |
 | [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle | 290 | - | - |
 | [26AA(j)](#DLM3463812) | Recognised Seasonal Employer status | 960 | - | - |
 | [26AA(k)](#DLM3463812) | Agreement to recruit under Recognised Seasonal Employer work immigration instructions | 260 | - | - |
-| [26AA(daa)](#DLM3463812) | Labour hire company accreditation (Essential Skills Category immigration instructions)—first year of accreditation | 1,960 | - | - |
-|  | Labour hire company accreditation (Essential Skills Category immigration instructions)—subsequent year of accreditation | 550 | - | - |
-| [26AA(dab)](#DLM3463812) | Reconsideration of application from labour hire company for accreditation (Essential Skills Category immigration instructions) | 220 | - | - |
-| [26AA(h)](#DLM3463812) | Employer accreditation (under talent work immigration instructions)—initial accreditation | 2,130 | - | - |
-|  | Employer accreditation (under talent work immigration instructions)—subsequent accreditation | 600 | - | - |
-| [26AA(i)](#DLM3463812) | Reconsideration of application from employer for talent employer accreditation | 240 | - | - |
 | [26AA(ia)](#DLM3463812) | Entertainment industry accreditation (under specific purpose or events immigration instructions)—first year of accreditation | 1,960 | - | - |
 |  | Entertainment industry accreditation (under specific purpose or events immigration instructions)—subsequent year accreditation | 550 | - | - |
 | [26AA(l)](#DLM3463812) | Request, under COVID-19 immigration instructions, for approval in principle for a person (and any spouse, partner, or dependent child of the person) to travel to New Zealand | 380 | 380 | 380 |
@@ -2640,6 +2642,9 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 4 July 2022, by [regulation 7(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666636) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+- Schedule 4: amended, on 4 July 2022, by [regulation 7(2)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666636) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+- Schedule 4: amended, on 4 July 2022, by [regulation 7(3)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666636) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
 - Schedule 4: amended, on 1 July 2022, by [regulation 5(1)](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707889) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022 (SL 2022/203).
 - Schedule 4: amended, on 1 July 2022, by [regulation 5(2)](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707889) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022 (SL 2022/203).
 - Schedule 4: amended, on 23 May 2022, by [regulation 7(4)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666636) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
@@ -2864,13 +2869,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707882) (SL 2022/203)
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2022](../2022/204-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS707862) (SL 2022/204)
 
-[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666625) (SL 2022/100)
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707882) (SL 2022/203)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 2) 2022](../2022/136-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS683241) (SL 2022/136)
 
-[Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations 2022](../2022/58-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS644842) (SL 2022/58)
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666625) (SL 2022/100)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594897) (SL 2021/377)
 
@@ -2895,8 +2900,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651125) (LI 2015/274)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2015](../2015/230-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6595119) (LI 2015/230)
-
-[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480513) (LI 2015/108)
 
 Immigration Amendment Act 2015 (2015 No 48): [section 113](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM6419119)
 
