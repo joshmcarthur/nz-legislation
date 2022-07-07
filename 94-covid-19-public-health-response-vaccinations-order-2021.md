@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 July 2022
+**Version as at:** 7 July 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -959,8 +959,8 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 | --- | --- |
 |  | *Part 7: Groups in relation to health and disability sector* |
 | 7.1 | Health practitioners providing health services to patients in person |
-| 7.2 | Workers who carry out work where health services are provided to members of the public by 1 or more health practitioners and whose role involves being within 2 metres or less of a health practitioner or a member of the public for a period of 15 minutes or more |
-| 7.3 | Workers who are employed or engaged by certified providers and carry out work at the premises at which health care services are provided |
+| 7.2 | Workers who are employed or engaged by a general practice or a pharmacy and whose role involves being within 2 metres or less of a health practitioner or a member of the public for a period of 15 minutes or more |
+| 7.3 | Workers who are employed or engaged by a certified provider and who, as part of their ordinary duties, come within 2 metres or less of a health practitioner or a person to whom health care services are provided for a period of 15 minutes or more |
 | 7.4 | Care and support workers |
 
 <details><summary>Amendment history</summary>
@@ -972,6 +972,7 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 - Schedule 2 Part 5: revoked, at 11.59 pm on 2 July 2022, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Schedule 2 Part 6: revoked, at 11.59 pm on 2 July 2022, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Schedule 2 Part 7: inserted, at 11.59 pm on 25 October 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
+- Schedule 2 Part 7: amended, at 11.59 pm on 7 July 2022, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Schedule 2 Part 7: amended, at 11.59 pm on 7 November 2021, by [clause 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 - Schedule 2 Part 8: revoked, at 11.59 pm on 2 July 2022, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022 (SL 2022/207).
 - Schedule 2 Part 9: revoked, at 11.59 pm on 4 April 2022, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
