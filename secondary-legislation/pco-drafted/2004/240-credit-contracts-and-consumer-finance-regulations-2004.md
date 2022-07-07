@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2022-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 7 July 2022
 
 Silvia Cartwright, Governor-General
 
@@ -613,7 +613,7 @@ In this regulation and [regulations 4AC to 4AO](#LMS627533), unless the context 
 - (a) fixed financial commitments, including accommodation costs, insurance, rates, body corporate fees, school fees, and child support that is payable under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
 - (b) payments of any debts (whether existing debts or payments under the agreement being entered into or materially changed):
 - (c) living expenses, including utilities, food and groceries, personal expenses (including clothing and personal care), other costs associated with dependants if applicable (such as child care), medical expenses, and transport expenses:
-- (d) any regular or frequently recurring outgoings (for example, savings, investments, gym memberships, entertainment costs, or tithing) that are material to the estimate of relevant expenses and that the borrower is unable or unwilling to cease after the agreement is entered into or materially changed
+- (d) any regular or frequently recurring outgoings other than savings and investments (for example, gym memberships, entertainment costs, or tithing) that are material to the estimate of relevant expenses and that the borrower is unable or unwilling to cease after the agreement is entered into or materially changed
 
 **relevant expenses**—
 
@@ -625,6 +625,7 @@ In this regulation and [regulations 4AC to 4AO](#LMS627533), unless the context 
 <details><summary>Amendment history</summary>
 
 - Regulation 4AE: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AE **listed outgoings** paragraph (d): replaced, on 7 July 2022, by [regulation 4](../2022/177-credit-contracts-and-consumer-finance-amendment-regulations-2022.md#LMS697213) of the Credit Contracts and Consumer Finance Amendment Regulations 2022 (SL 2022/177).
 
 </details>
 
@@ -748,10 +749,10 @@ where—
 (2) The lender, when estimating a borrower’s likely relevant expenses under that regulation, must—
 
 - (a) make an initial estimate of the borrower’s likely relevant expenses based on 1 or more of the following:
-  - (i) asking the borrower about their relevant expenses:
+  - (i) asking the borrower about their relevant expenses and ensuring, to the extent that the initial estimate is based on this information (rather than on information under subparagraph (ii) or (iii) or paragraph (c)), that the information is obtained in sufficient detail to minimise the risk of relevant expenses being missed or underestimated to an extent that is material to the estimate:
   - (ii) obtaining from the borrower recent transaction records, for a period of at least 90 days, from the bank account or accounts from which those expenses have been paid, and confirming with the borrower that the amounts reflect the borrower’s likely relevant expenses:
   - (iii) recent and reliable information that the lender holds about the borrower’s relevant expenses, and confirming with the borrower that the amounts reflect the borrower’s likely relevant expenses; and
-- (b) ensure that the information used to make the initial estimate is obtained in sufficient detail to minimise the risk of relevant expenses being missed or underestimated to an extent that is material to the estimate; and
+- (b) *\[Revoked\]*
 - (c) make reasonable inquiries, in accordance with subclause (3), about whether any financial commitments may have been omitted from the initial estimate.
 
 (3) **Reasonable inquiries** under subclause (2)(c) must include,—
@@ -766,6 +767,8 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 4AK: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AK(2)(a)(i): replaced, on 7 July 2022, by [regulation 5(1)](../2022/177-credit-contracts-and-consumer-finance-amendment-regulations-2022.md#LMS697214) of the Credit Contracts and Consumer Finance Amendment Regulations 2022 (SL 2022/177).
+- Regulation 4AK(2)(b): revoked, on 7 July 2022, by [regulation 5(2)](../2022/177-credit-contracts-and-consumer-finance-amendment-regulations-2022.md#LMS697214) of the Credit Contracts and Consumer Finance Amendment Regulations 2022 (SL 2022/177).
 
 </details>
 
@@ -2393,7 +2396,7 @@ A person (**C**) is exempt from the certification requirement under [section 131
 
 ## Schedule 1 Assumptions that may be used or applied when disclosing information under Act
 
-r [6](#DLM277764)
+[r 6](#DLM277764)
 
 <details><summary>Amendment history</summary>
 
@@ -2493,6 +2496,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Credit Contracts and Consumer Finance Amendment Regulations 2022](../2022/177-credit-contracts-and-consumer-finance-amendment-regulations-2022.md#LMS697206) (SL 2022/177)
 
 [Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550315) (LI 2021/279)
 
