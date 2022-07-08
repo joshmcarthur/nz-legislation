@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 June 2022
+**Version as at:** 8 July 2022
 
 Cindy Kiro, Governor-General
 
@@ -62,19 +62,24 @@ The purpose of these regulations is to give effect to the [Russia Sanctions Act 
 
 <a id="LMS659586"></a>
 
-#### 4 Designated persons and designated assets
+#### 4 Designated persons, designated assets, and designated services
 
-These regulations apply to—
+(1) These regulations apply to—
 
 - (a) the persons described in [regulations 7(1)](#LMS659631), [10(1)](#LMS659640), [10A(1)](#LMS681154), and [11(1)](#LMS659645) (who, accordingly, are **designated persons** for the purposes of the Act):
-- (b) the assets described in [regulations 8(1)](#LMS659634), [9(1)](#LMS659636), [10(2) and (3)](#LMS659640), and [10A(1)(b)](#LMS681154) (which, accordingly, are **designated assets** for the purposes of the Act):
+- (b) the assets described in [regulations 8(1)](#LMS659634), [9(1)](#LMS659636), [10(2) and (3)](#LMS659640), [10A(1)(b)](#LMS681154), [13(1)](#LMS682729), and 14A(1) (which, accordingly, are **designated assets** for the purposes of the Act):
 - (c) the services described in [regulation 11(2)(b)](#LMS659645) (which, accordingly, are **designated services** for the purposes of the Act).
+
+(2) To the extent that these regulations provide that a dealing with a designated asset or designated service is permitted in a particular circumstance (for example, in accordance with [regulation 12](#LMS659648)), the asset or service is not a designated asset or designated service if that circumstance applies.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(a): amended, on 20 April 2022, by [regulation 4(1)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS675399) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
-- Regulation 4(b): amended, on 20 April 2022, by [regulation 4(2)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS675399) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
-- Regulation 4(c): inserted, on 20 April 2022, by [regulation 4(3)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS675399) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 4 heading: replaced, on 8 July 2022, by [regulation 4(1)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714324) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
+- Regulation 4(1)(a): amended, on 20 April 2022, by [regulation 4(1)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS675399) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 4(1)(b): amended, on 8 July 2022, by [regulation 4(2)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714324) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
+- Regulation 4(1)(b): amended, on 20 April 2022, by [regulation 4(2)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS675399) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 4(1)(c): inserted, on 20 April 2022, by [regulation 4(3)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS675399) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 4(2): inserted, on 8 July 2022, by [regulation 4(3)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714324) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
 
 </details>
 
@@ -383,13 +388,14 @@ These regulations are revoked at the close of 17 March 2025.
 
 (7) A New Zealand person may deal with a restricted asset or a restricted service,—
 
-- (a) if the sanctioned person is an individual, for the purpose of providing the sanctioned person or their dependents with an asset or service that is reasonably necessary for personal or household purposes (such as food and clothing); or
+- (a) if the sanctioned person is an individual, for the purpose of providing the sanctioned person or their dependants with an asset or service that is reasonably necessary for personal or household purposes (such as food and clothing); or
 - (b) if the New Zealand person is a lawyer, for the purpose of providing legal services in connection with the Act or these regulations; or
 - (c) for the purpose of preserving, or maintaining the value of, a restricted asset; or
 - (d) for the purpose of, or in connection with, the enforcement or intended enforcement of the Act; or
 - (e) for the purpose of facilitating the normal performance of the functions of—
   - (i) a diplomatic mission (within the meaning of the Vienna Convention on Diplomatic Relations signed in 1961); or
-  - (ii) a consular post (within the meaning of the Vienna Convention on Consular Relations signed in 1963).
+  - (ii) a consular post (within the meaning of the Vienna Convention on Consular Relations signed in 1963); or
+- (f) for the purpose of providing the New Zealand person or their dependants, while in a specified country, with an asset or a service that is reasonably necessary for personal or household purposes (such as utility services).
 
 (8) In this regulation,—
 
@@ -416,7 +422,9 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 
 - Regulation 12(1): amended, on 20 April 2022, by [regulation 12(1)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 12(7): amended, on 20 April 2022, by [regulation 12(2)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 12(7)(a): amended, on 8 July 2022, by [regulation 5(1)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714325) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
 - Regulation 12(7)(e): inserted, on 5 April 2022, by [regulation 4](90-russia-sanctions-amendment-regulations-2022.md#LMS673049) of the Russia Sanctions Amendment Regulations 2022 (SL 2022/90).
+- Regulation 12(7)(f): inserted, on 8 July 2022, by [regulation 5(2)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714325) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
 - Regulation 12(8) **relevant date** paragraph (b): amended, on 20 April 2022, by [regulation 12(3)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 12(8) **restricted asset**: replaced, on 20 April 2022, by [regulation 12(4)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 12(8) **restricted service**: inserted, on 20 April 2022, by [regulation 12(5)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
@@ -1265,6 +1273,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Russia Sanctions Amendment Regulations (No 7) 2022](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714318) (SL 2022/210)
 
 [Russia Sanctions Amendment Regulations (No 6) 2022](166-russia-sanctions-amendment-regulations-no-6-2022.md#LMS702168) (SL 2022/166)
 
