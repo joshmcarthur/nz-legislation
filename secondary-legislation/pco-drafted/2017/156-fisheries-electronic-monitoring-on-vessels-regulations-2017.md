@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Electronic Monitoring on Vessels) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2022-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 14 July 2022
 
 Patsy Reddy, Governor-General
 
@@ -517,7 +517,7 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 | --- | --- | --- | --- | --- |
 | 1 November 2019 | West Coast North Island | Trawling | ≤29 m | 1 October 2017 to 30 September 2018 |
 |  | Set netting | ≥8 m |  |  |
-| On and from 1 October 2022, all vessels used for fishing in any area using any fishing method must comply with these regulations. |  |  |  |  |
+|  |  |  |  |  |
 
 (2) In this clause,—
 
@@ -561,7 +561,7 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1(1): amended, on 30 September 2021, by [regulation 4](../2021/267-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2021.md#LMS546066) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2021 (LI 2021/267).
+- Schedule 1 clause 1(1): amended, on 14 July 2022, by [regulation 15](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700952) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
 
 </details>
 
@@ -599,7 +599,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2021](../2021/267-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2021.md#LMS546060) (LI 2021/267)
+Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187): [regulation 15](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700952)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 34](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509165)
 
