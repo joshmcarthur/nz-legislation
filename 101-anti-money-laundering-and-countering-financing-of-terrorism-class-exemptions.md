@@ -10,9 +10,9 @@ gazetted: "2018-06-26"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2022-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 15 July 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -964,6 +964,155 @@ Part 15 expires at the close of 15 March 2021 and is revoked (see clause 3(2)).
 
 </details>
 
+<a id="LMS723471"></a>
+
+## Part 16 Transfers of excess tax
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 16: inserted, on 15 July 2022, by [clause 4](../2022/214-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS717982) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2022 (SL 2022/214).
+
+</details>
+
+- (1) As the Associate Minister of Justice, and under [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt a reporting entity that is an accounting practice from requirements of the Act as set out in this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 16 clause 1: inserted, on 15 July 2022, by [clause 4](../2022/214-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS717982) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2022 (SL 2022/214).
+
+</details>
+
+- (2) A reporting entity that is an accounting practice is exempt from any requirement of the Act specified in column 1 of the following table, but only to the extent that the circumstances specified opposite in column 2 apply:
+
+  |  | **Column 1**<br>**Requirement** | **Column 2**<br>**Circumstances** |
+  | --- | --- | --- |
+  |  | *Standard customer due diligence: new business relationship or occasional activity* |  |
+  | 1 | The requirement under [section 11](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) to conduct at least standard customer due diligence in the circumstances described in [section 14(1)(a) or (b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) | The following (as applicable):<br>- (a) the business relationship is in respect of relevant transfer requests to be made on the customer’s behalf by the reporting entity:<br>- (b) the occasional activity that the customer seeks to conduct through the reporting entity is a relevant transfer request. |
+  |  | *Standard customer due diligence: change to business relationship* |  |
+  | 2 | The requirement under [section 11](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) to conduct at least standard customer due diligence in the circumstances described in [section 14(1)(c)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) | The material change in the nature or purpose of the business relationship is that the reporting entity—<br>- (a) is to commence making relevant transfer requests on the customer’s behalf; or<br>- (b) is to make relevant transfer requests that differ in their nature from relevant transfer requests previously made by the reporting entity on the customer’s behalf (for example, because of their frequency, the amount of money proposed to be transferred, or the persons to whom the transfers are to be made). |
+  |  | *Simplified customer due diligence: new business relationship or occasional activity* |  |
+  | 3 | The requirement under [section 11](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) to conduct at least simplified customer due diligence in the circumstances described in [section 18(1)(a) or (b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612) | The following (as applicable):<br>- (a) the business relationship is in respect of relevant transfer requests to be made on the customer’s behalf by the reporting entity:<br>- (b) the occasional activity that the customer conducts through the reporting entity is a relevant transfer request. |
+  |  | *Simplified customer due diligence: person purporting to act on behalf of customer* |  |
+  | 4 | The requirement under [section 11](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) to conduct at least simplified customer due diligence on a person purporting to act on behalf of a customer as referred to in [section 18(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612) | Both of the following apply:<br>- (a) the business relationship that the reporting entity already has with the customer is in respect of relevant transfer requests made, or to be made, on behalf of the customer by the reporting entity:<br>- (b) the person purporting to act on behalf of the customer seeks to conduct a relevant transfer request through the reporting entity. |
+  |  | *Enhanced customer due diligence: new business relationship* |  |
+  | 5 | The requirement under [section 11](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) to conduct enhanced customer due diligence,—<br>- (a) in accordance with [sections 23 to 25](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863), in the circumstances described in [section 22(1)(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613); or<br>- (b) in accordance with [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864), in the circumstances specified in [regulation 12](../2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS521741) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011 (*see* [section 22(1)(e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613)); or<br>- (c) in accordance with [sections 25](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353124) and [26](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353125), in the circumstances described in [section 22(2)(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) | The business relationship is in respect of relevant transfer requests to be made on the customer’s behalf by the reporting entity. |
+  |  | *Enhanced customer due diligence: occasional activity* |  |
+  | 6 | The requirement under [section 11](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) to conduct enhanced customer due diligence,—<br>- (a) in accordance with [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864), in the circumstances described in [section 22(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613); or<br>- (b) in accordance with [section 26](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353125), in the circumstances described in [section 22(2)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) | The customer seeks to conduct a relevant transfer request through the reporting entity. |
+  |  | *Reliance on AML/CFT programme and risk assessment* |  |
+  | 7 | The requirement under [section 12](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140849) for a reporting entity to rely on its AML/CFT programme and its risk assessment when establishing the level of risk for the purposes of [section 22(1)(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) | Both of the following apply:<br>- (a) the situation referred to in [section 22(1)(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) relates to a relevant transfer request made, or to be made, on the customer’s behalf by the reporting entity:<br>- (b) this Part exempts the reporting entity from the requirement to have an AML/CFT programme or a risk assessment in relation to those requests (*see* item 14 of this table). |
+  |  | *Ongoing customer due diligence and account monitoring* |  |
+  | 8 | The requirement under [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) to conduct ongoing customer due diligence and account monitoring | The business relationship is in respect of relevant transfer requests made on the customer’s behalf by the reporting entity. |
+  |  | *Prohibitions, etc, if customer due diligence unable to be conducted* |  |
+  | 9 | The requirements under [section 37(1)(a) to (d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140885) for a reporting entity that is unable to conduct customer due diligence—<br>- (a) not to establish a business relationship with the customer; and<br>- (b) to terminate any existing business relationship with the customer; and<br>- (c) not to carry out an occasional transaction or activity with or for the customer; and<br>- (d) to consider whether to make a suspicious activity report | This Part exempts the reporting entity from the requirement to carry out the customer due diligence (*see* items 1 to 6 and 8 of this table). |
+  |  | *Records of transactions* |  |
+  | 10 | The requirements in [section 49](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904) to keep records relating to transactions conducted through a reporting entity | The transactions are relevant tax transfers that are made at the request of the reporting entity acting on behalf of customers. |
+  |  | *Records: identity and verification* |  |
+  | 11 | The requirement under [section 50](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140905) to keep records in respect of evidence used for the purposes of identifying, and verifying the identity of, a person | This Part exempts the reporting entity from the requirement to identify and verify the identity of the person concerned. |
+  |  | *Other records* |  |
+  | 12 | The requirement under [section 51](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140906) to keep the following records:<br>- (a) any records that are relevant to the establishment of a business relationship:<br>- (b) any other records relating to, and obtained during the course of, a business relationship that are reasonably necessary to establish the nature and purpose of, and activities relating to, the business relationship | The business relationship is in respect of relevant transfer requests made, or to be made, on the customer’s behalf by the reporting entity. |
+  |  | *How records to be kept* |  |
+  | 13 | The requirement under [section 52](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140907) relating to the keeping of records under [section 49](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904), [50](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140905), or [51](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140906) | This Part exempts the reporting entity from the requirement to keep the records (*see* items 10 to 12 of this table). |
+  |  | *AML/CFT programme, AML/CFT compliance officer, and risk assessment* |  |
+  | 14 | The following requirements:<br>- (a) the requirements under [sections 56](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140912), [57](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914), [59](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140917), and [60](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140918) relating to a reporting entity’s AML/CFT compliance programme and AML/CFT compliance officer (to the extent that the programme would relate to the reporting entity’s business of making relevant transfer requests):<br>- (b) the requirements under [sections 58](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140915), [59](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140917), and [60](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140918) relating to a reporting entity’s risk assessment (to the extent that the assessment would relate to the reporting entity’s business of making relevant transfer requests) | The reporting entity makes relevant transfer requests on behalf of its customers. |
+  |  | *Application by foreign branches and subsidiaries of measures equivalent to customer due diligence, etc* |  |
+  | 15 | The requirements applying under [section 61](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140919) to a reporting entity in relation to its foreign branches and subsidiaries | Both of the following apply:<br>- (a) the reporting entity makes relevant transfer requests on behalf of its customers:<br>- (b) the foreign branches and subsidiaries make requests on behalf of their customers that are equivalent to relevant transfer requests. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 16 clause 2: inserted, on 15 July 2022, by [clause 4](../2022/214-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS717982) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2022 (SL 2022/214).
+
+</details>
+
+**Definitions**
+
+- (3) In this exemption,—
+
+  **agent** has the meaning given by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+  **custodian** has the meaning given by [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+  **manager** has the meaning given by [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+  **non-resident insurer** means an insurer, within the meaning of [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, that is not a New Zealand resident within the meaning of that section
+
+  **relevant tax transfer** means a transfer made by the Commissioner of Inland Revenue under [Part 10B](../../../act/public/1994/166-tax-administration-act-1994.md#DLM357953) (transfers of excess tax) of the Tax Administration Act 1994, but excludes a transfer referred to in [section 173M(2)(g)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM357961) of that Act unless it is—
+
+  - (a) a transfer from a company to another company and the 2 companies are associated persons (within the meaning of [section YB 2](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523001) of the Income Tax Act 2007); or
+  - (b) a transfer from a company to a person (or from a person to a company), other than in the person’s capacity as a trustee, where the person—
+    - (i) holds at least 25% of the shares in the company; and
+    - (ii) does not hold those shares as a trustee; or
+  - (c) a transfer from a company to a person (or from a person to a company), in the person’s capacity as a trustee of a trust, where—
+    - (i) the person holds all of the shares in the company as a trustee of the trust; or
+    - (ii) the person holds more than 50%, but not all, of the shares in the company as a trustee of the trust and the remaining shares are held by a shareholder-employee (within the meaning of [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); or
+  - (d) a transfer from a person in their capacity as a trustee of a trust to the same person in their capacity as a beneficiary of the trust; or
+  - (e) a transfer between 2 persons in their capacities as settlors of 2 different family trusts where the settlors are relatives (within the meaning of [section 173M(5) and (6)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM357961) of the Tax Administration Act 1994); or
+  - (f) a transfer from a person in any of the following capacities in connection with a registered scheme (within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) to another person in any of those capacities in connection with the scheme:
+    - (i) the manager of the scheme:
+    - (ii) a custodian of the scheme:
+    - (iii) to the extent that scheme property is held directly by the scheme participants, a scheme participant:
+    - (iv) a person who is otherwise a taxpayer in connection with all or part of the scheme; or
+  - (g) a transfer from an agent of a non-resident insurer to the non-resident insurer
+
+  **relevant transfer request** means a request to action a relevant tax transfer that is made to the Commissioner of Inland Revenue by an accounting practice that is a reporting entity on behalf of a customer who is a taxpayer (within the meaning of [section 3(1)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994)
+
+  **scheme participant** and **scheme property** have the meanings given by [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 16 clause 3: inserted, on 15 July 2022, by [clause 4](../2022/214-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS717982) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2022 (SL 2022/214).
+
+</details>
+
+- (4) A term or an expression that is defined in the Act (including for the purpose of [subpart 1](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140840) of Part 2 of the Act) and used in this Part has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 16 clause 4: inserted, on 15 July 2022, by [clause 4](../2022/214-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS717982) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2022 (SL 2022/214).
+
+</details>
+
+**Reasons**
+
+- (5) This exemption has been granted for the following reasons:
+  - (a) experts both in New Zealand and internationally, including police and supervisory authorities, recognise that accounting practices are at risk of being used to facilitate money laundering and the financing of terrorism:
+  - (b) in the absence of this exemption, reporting entities that are accounting practices would generally be required to conduct customer due diligence, or to comply with other requirements of the Act, in connection with any requests that they make on behalf of their customers for the Commissioner of Inland Revenue to action tax transfers under [Part 10B](../../../act/public/1994/166-tax-administration-act-1994.md#DLM357953) of the Tax Administration Act 1994:
+  - (c) a number of those tax transfers (defined in this Part as relevant tax transfers) have little risk of facilitating money laundering or the financing of terrorism:
+  - (d) in the absence of this exemption, the regulatory burden on the reporting entities that is connected with requests for relevant tax transfers (defined in this Part as relevant transfer requests) would be disproportionate to that risk:
+  - (e) this exemption reduces that regulatory burden, but does not exempt the reporting entities from requirements—
+    - (i) to report any suspicious activity involving a relevant transfer request (*see* [subpart 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140891) of Part 2 of the Act); or
+    - (ii) to conduct enhanced customer due diligence after becoming aware that they must report the activity (*see* [section 22A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350) of the Act):
+  - (f) the continued application of those requirements to the reporting entities will adequately address the risk that they may be used to facilitate money laundering or the financing of terrorism through relevant transfer requests.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 16 clause 5: inserted, on 15 July 2022, by [clause 4](../2022/214-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS717982) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2022 (SL 2022/214).
+
+</details>
+
+**Commencement and expiry**
+
+- (6) This exemption comes into force on 15 July 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 16 clause 6: inserted, on 15 July 2022, by [clause 4](../2022/214-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS717982) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2022 (SL 2022/214).
+
+</details>
+
+- (7) This exemption expires at the close of 14 July 2027.
+
+2027-07-15
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
+
+Part 16 expires at the close of 14 July 2027 and is revoked (see clause 3(2)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 16 clause 7: inserted, on 15 July 2022, by [clause 4](../2022/214-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS717982) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2022 (SL 2022/214).
+
+</details>
+
 Dated at Wellington this 21st day of June 2018.
 
 Hon Aupito William Sio,<br>Associate Minister of Justice.
@@ -989,6 +1138,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2022](../2022/214-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS717976) (SL 2022/214)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
