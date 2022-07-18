@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2022-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 18 July 2022
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -65,7 +65,7 @@ These regulations come into force on 4 April 2016.
 
 **alluvial mine operator** means a person who controls an alluvial mining operation and, in relation to a particular alluvial mining operation, means the person who controls that operation
 
-**alluvial mine worker** means a person who works in an alluvial mining operation, either as an employee or as a self-employed person
+**alluvial mine worker** means a person who works in an alluvial mining operation
 
 **alluvial mining operation** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act
 
@@ -86,6 +86,11 @@ These regulations come into force on 4 April 2016.
 - (b) replace a self-contained self-rescuer
 
 **coal** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act
+
+**coal exploration operation** means a mining operation that is carried out above ground that involves exploring (but not mining) for coal and in which—
+
+- (a) any activity is carried out in accordance with a current prospecting permit or exploration permit that was granted under the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535) and that applies to prospecting or exploring for coal; or
+- (b) any exploratory activity is carried out by machinery for the purpose of finding out whether a coal mining operation may be worked
 
 **coal mining operation** means any mining operation associated with the exploration or extraction of coal
 
@@ -127,7 +132,7 @@ These regulations come into force on 4 April 2016.
   - (iii) a place where connections, or repairs, to a methane drainage pipeline are being carried out:
   - (iv) a place where holes are being drilled underground in the coal seam or adjacent strata for exploration or seam gas drainage:
   - (v) a place, in a panel, other than a longwall panel that is being extracted, inbye the panel's last completed cut-through:
-  - (vi) a goaf area:
+  - (vi) a worked-out area:
   - (vii) each place on the return air side of any of the places in subparagraphs (i) to (vi), unless the place is an ERZ0:
   - (viii) any development heading
 
@@ -145,6 +150,8 @@ and **explosion** has a corresponding meaning
 **explosive atmosphere** means a mixture with air of flammable substances in the form of dusts, fibres, gases, mists, or vapours that, if ignited, may lead to an explosion
 
 **fresh air** has the meaning given to it in [regulation 4](#DLM6730785)
+
+**gas monitor** means a person appointed to the role of gas monitor under [regulation 31A](#LMS722804)
 
 **health and safety management system**—
 
@@ -182,7 +189,7 @@ and **explosion** has a corresponding meaning
 
 **mineral** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act
 
-**Mines Rescue Trust** means the board recognised under [section 7](../../../act/public/2013/96-mines-rescue-act-2013.md#DLM5709369) of the Mines Rescue Act 2013
+**Mines Rescue Trust Board** means the board of that name recognised under [section 7](../../../act/public/2013/96-mines-rescue-act-2013.md#DLM5709369) of the Mines Rescue Act 2013
 
 **mining operation** has the meaning given in [clause 2](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Act
 
@@ -201,11 +208,16 @@ and **explosion** has a corresponding meaning
 **old workings**, in relation to a mining operation (**mining operation A**),—
 
 - (a) means the workings or any part of the workings of an abandoned or a suspended mining operation that are above, below, or within 200 metres of the boundary of mining operation A; and
-- (b) includes roadways, voids, and goafs that were created as part of the abandoned or suspended mining operation
+- (b) includes roadways, voids, and worked-out areas that were created as part of the abandoned or suspended mining operation
 
 **opencast coal mining operation** means any mining operation associated with the exploration or extraction of coal and where no person works underground
 
 **opencast metalliferous mining operation** means any mining operation associated with the extraction of minerals and where no person works underground
+
+**opencast mining operation** means—
+
+- (a) an opencast coal mining operation; or
+- (b) an opencast metalliferous mining operation
 
 **permit holder** has the same meaning as in [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
@@ -219,7 +231,7 @@ and **explosion** has a corresponding meaning
 
 **quarry operator** means a person who controls a quarrying operation and, in relation to a particular quarrying operation, means the person who controls that operation
 
-**quarry worker** means a person who works in a quarrying operation, either as an employee or as a self-employed person
+**quarry worker** means a person who works in a quarrying operation
 
 **quarrying operation** has the meaning given in [clause 3](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977453) of Schedule 3 of the Act
 
@@ -229,6 +241,19 @@ and **explosion** has a corresponding meaning
 
 - (a) can be sealed during an emergency at the operation to prevent the entry of contaminated air; and
 - (b) has a supply of fresh air independent of the normal ventilation system
+
+**relevant operator** means,—
+
+- (a) in relation to a mining operation, the mine operator:
+- (b) in relation to a quarrying operation, the quarry operator:
+- (c) in relation to an alluvial mining operation, the alluvial mine operator
+
+**responsible person**  means,—
+
+- (a) in relation to a tourist mining operation, a mining operation that is suspended, or a coal exploration operation, the mine operator:
+- (b) in relation to a quarrying operation, the quarry operator:
+- (c) in relation to an alluvial mining operation, the alluvial mine operator:
+- (d) in relation to any other mining operation, the site senior executive
 
 **safety-critical equipment** means electrical plant critical to maintaining safe conditions at the mining operation and that is permitted to remain energised at times when the supply of electricity to plant or to a part or the whole of the mining operation is otherwise required to be isolated
 
@@ -242,7 +267,7 @@ and **explosion** has a corresponding meaning
 - (a) through which the mine workers or materials are transported; or
 - (b) that is used as a main intake or outlet for ventilation
 
-**site office** means a place at an operation for the time being designated by the site senior executive as the site office for that operation
+**site office** means a place at an operation for the time being designated by the responsible person as the site office for that operation
 
 **site senior executive**—
 
@@ -251,8 +276,14 @@ and **explosion** has a corresponding meaning
 
 **suspended** means,—
 
-- (a) in relation to a mining operation other than a tunnelling operation, that the activities listed in [clause 2(a) and (b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Act are, for the time being, not being carried out, but the mining operation has not been abandoned; and
-- (b) in relation to a tunnelling operation, that tunnelling activities are, for the time being, not being carried out, but the tunnelling operation has not been abandoned
+- (a) in relation to a mining operation other than a tunnelling operation, that maintenance of the mining operation may be being carried out (for example, to ensure that the mining operation is able, in the future, to carry out the activities listed in [clause 2(a) and (b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Act, or while the mining operation is winding down in preparation for being abandoned) but—
+  - (i) the activities listed in [clause 2(a) and (b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Act (other than maintenance) are, for the time being, not being carried out; and
+  - (ii) the mining operation has not been abandoned; and
+- (b) in relation to a tunnelling operation, that tunnelling activities are, for the time being, not being carried out, but the tunnelling operation has not been abandoned; and
+- (c) in relation to a quarrying operation, that the activities set out in [clause 3(1)(a)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977453) of Schedule 3 of the Act are, for the time being, not being carried out, but the quarrying operation has not been abandoned; and
+- (d) in relation to an alluvial mining operation, that alluvial mining activities are, for the time being, not being carried out, but the alluvial mining operation has not been abandoned
+
+**tourist mining operation** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act
 
 **trailing cable** means a cable, other than a reeling cable, that is used or placed in position for the conveyance of electricity from an electrical system to mobile plant
 
@@ -266,16 +297,18 @@ and **explosion** has a corresponding meaning
 
 **winder** means any machinery used to raise or lower, by means of a rope or ropes, a conveyance up or down a shaft or slope, but does not include any lifting machine, endless rope haulage, or scraper winch installation
 
-**winding system** means the equipment used to raise or lower a conveyance up or down a shaft or slope.
+**winding system** means the equipment used to raise or lower a conveyance up or down a shaft or slope, but does not include any lifting machine, endless rope haulage, or scraper winch installation.
 
-(2) For the purpose of these regulations, **abandoned**, in relation to the whole or, as the case may be, a part of a mining operation, means,—
+(2) For the purpose of these regulations, **abandoned**, in relation to the whole or, as the case may be, a part of a mining operation, quarrying operation, or alluvial mining operation, means,—
 
 - (a) in relation to a mining operation other than a tunnelling operation,—
   - (i) that the whole or, as the case may be, the part of the mining operation has been closed or sealed; and
   - (ii) that the activities described in [clause 2(a) to (c)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Act are no longer being carried out in the whole or, as the case may be, the part of the mining operation and any hazards associated with the carrying out of those activities in that place have been eliminated or isolated; and
 - (b) in relation to a tunnelling operation,—
   - (i) that the tunnel or shaft has been completed or that the whole or, as the case may be, the part of the tunnelling operation has been closed or sealed; and
-  - (ii) that tunnelling activities are no longer being carried out in the whole or, as the case may be, the part of the tunnelling operation and any hazards associated with the carrying out of those activities in that place have been eliminated or isolated.
+  - (ii) that tunnelling activities are no longer being carried out in the whole or, as the case may be, the part of the tunnelling operation and any hazards associated with the carrying out of those activities in that place have been eliminated or isolated; and
+- (c) in relation to a quarrying operation, that the activities set out in [clause 3(1)(a)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977453) of Schedule 3 of the Act are no longer being carried out in the whole or, as the case may be, the part of the quarrying operation and any hazards associated with carrying out those activities in that place have been eliminated or isolated; and
+- (d) in relation to an alluvial mining operation, that alluvial mining activities are no longer being carried out in the whole or, as the case may be, the part of the alluvial mining operation and any hazards associated with carrying out those activities in that place have been eliminated or isolated.
 
 (3) Other terms or expressions used and not defined in these regulations but defined in the Act have, in these regulations, the same meaning as in the Act.
 
@@ -283,7 +316,25 @@ SR 2013/483 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **alluvial mine worker**: amended, on 18 July 2022, by [regulation 4(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **coal exploration operation**: inserted, on 18 July 2022, by [regulation 4(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **ERZ1** paragraph (b)(vi): amended, on 18 July 2022, by [regulation 4(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **gas monitor**: inserted, on 18 July 2022, by [regulation 4(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 3(1) **industry training organisation**: revoked, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Regulation 3(1) **Mines Rescue Trust**: revoked, on 18 July 2022, by [regulation 4(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **Mines Rescue Trust Board**: inserted, on 18 July 2022, by [regulation 4(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **old workings** paragraph (b): amended, on 18 July 2022, by [regulation 4(5)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **opencast mining operation**: inserted, on 18 July 2022, by [regulation 4(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **quarry worker**: amended, on 18 July 2022, by [regulation 4(6)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **relevant operator**: inserted, on 18 July 2022, by [regulation 4(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **responsible person**: inserted, on 18 July 2022, by [regulation 4(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **site office**: amended, on 18 July 2022, by [regulation 4(7)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **suspended**: replaced, on 18 July 2022, by [regulation 4(8)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **tourist mining operation**: inserted, on 18 July 2022, by [regulation 4(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **winding system**: amended, on 18 July 2022, by [regulation 4(9)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(2): amended, on 18 July 2022, by [regulation 4(10)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(2)(c): inserted, on 18 July 2022, by [regulation 4(11)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(2)(d): inserted, on 18 July 2022, by [regulation 4(11)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 
 </details>
 
@@ -319,12 +370,19 @@ SR 2013/483 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 The following classes of operation are declared not to be tunnelling operations for the purposes of [clause 4](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977455) of Schedule 3 of the Act:
 
-- (a) an operation relating to a tunnel or shaft that is, or is intended to be, of any length where no person ordinarily works underground:
-- (b) an operation relating to a tunnel or shaft that is, or is intended to be, 15 metres or less in length where 1 or 2 people ordinarily work underground at any one time in the tunnel or shaft, but only if—
+- (a) an operation relating to a tunnel or shaft that is, or is intended to be, of any length if the mine operator does not intend that any person will work in the tunnel or shaft:
+- (b) an operation relating to a tunnel or shaft that is, or is intended to be, 15 metres or less in length, but only if—
   - (i) no explosives are used underground in the tunnel or shaft; and
   - (ii) the concentration of methane is unlikely to be more than 0.25% of the general body of air in any working area of the tunnel or shaft.
 
 SR 2013/484 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/484-health-and-safety-in-employment-tunnelling-operationsexcluded-operations-order.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(a): amended, on 18 July 2022, by [regulation 5(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698872) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 6(b): amended, on 18 July 2022, by [regulation 5(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698872) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732979"></a>
 
@@ -353,7 +411,12 @@ SR 2013/483 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 8 Competency requirements for appointment as site senior executive
 
-(1) The mine operator and the site senior executive must ensure that the site senior executive holds an appropriate current certificate of competence as a site senior executive and any other certificate or competency required by subclause (2).
+(1) Subject to subclause (1A), for a mining operation, the mine operator and the site senior executive must ensure that the site senior executive holds—
+
+- (a) an appropriate current certificate of competence as a site senior executive; and
+- (b) any other certificate or competency required by subclause (2).
+
+(1A) For a tourist mining operation, a mining operation that is suspended, or a coal exploration operation, the mine operator must ensure that the site senior executive is a competent person.
 
 (2) In addition to the requirements of subclause (1),—
 
@@ -379,6 +442,13 @@ SR 2013/483 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2013/483 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): replaced, on 18 July 2022, by [regulation 6](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698873) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 8(1A): inserted, on 18 July 2022, by [regulation 6](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698873) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6728163"></a>
 
 #### 9 Notice of appointment of site senior executive
@@ -400,7 +470,9 @@ SR 2013/483 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) Within 30 days of the date on which notice is given to WorkSafe under [regulation 9](#DLM6728163) of the appointment of a site senior executive, WorkSafe may give written notice to the mine operator that it considers the appointment to be unsuitable—
 
-- (a) because the person does not hold the required certificates of competence; or
+- (a) because the person,—
+  - (i) in the case of a tourist mining operation, a mining operation that is suspended, or a coal exploration operation, is not a competent person; or
+  - (ii) in the case of any other mining operation, does not hold the required certificates of competence; or
 - (b) because the person has been appointed as a site senior executive for more than 1 mining operation and will not be able to effectively perform his or her role as a site senior executive at each of those mining operations; or
 - (c) for any other reason relating to the suitability of the person to perform the role of site senior executive at the mining operation or mining operations to which the person has been appointed.
 
@@ -414,6 +486,12 @@ SR 2013/483 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(a): replaced, on 18 July 2022, by [regulation 7](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698874) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732982"></a>
 
@@ -457,7 +535,9 @@ SR 2013/483 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) The mine operator of a mining operation must appoint a person to—
 
 - (a) manage the mining operation; and
-- (b) supervise the health and safety aspects of the mining operation on every day on which any mine worker is at work.
+- (b) ensure that there is adequate supervision of—
+  - (i) all mine workers and any other persons at the mining operation, to protect them from risks to their health and safety while they are at the operation; and
+  - (ii) the health and safety aspects of the mining operation on every day on which a mine worker is at work.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -466,6 +546,12 @@ SR 2013/483 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1)(b): replaced, on 18 July 2022, by [regulation 8](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698875) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732985"></a>
 
 #### 14 Manager of quarrying operation
@@ -473,7 +559,9 @@ SR 2013/483 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) The quarry operator of a quarrying operation must appoint a person to—
 
 - (a) manage the quarrying operation; and
-- (b) supervise the health and safety aspects of the quarrying operation on every day on which any quarry worker is at work.
+- (b) ensure that there is adequate supervision of—
+  - (i) all quarry workers and any other persons at the quarrying operation, to protect them from risks to their health and safety while they are at the operation; and
+  - (ii) the health and safety aspects of the quarrying operation on every day on which a quarry worker is at work.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -482,6 +570,12 @@ SR 2013/483 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1)(b): replaced, on 18 July 2022, by [regulation 9](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698876) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732986"></a>
 
 #### 15 Manager of alluvial mining operation
@@ -489,7 +583,9 @@ SR 2013/483 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) The alluvial mine operator of an alluvial mining operation must appoint a person to—
 
 - (a) manage the alluvial mining operation; and
-- (b) supervise the health and safety aspects of the alluvial mining operation on every day on which any alluvial mine worker is at work.
+- (b) ensure that there is adequate supervision of—
+  - (i) all alluvial mine workers and any other persons at the alluvial mining operation, to protect them from risks to their health and safety while they are at the operation; and
+  - (ii) the health and safety aspects of the alluvial mining operation on every day on which an alluvial mine worker is at work.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -498,15 +594,23 @@ SR 2013/483 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1)(b): replaced, on 18 July 2022, by [regulation 10](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698877) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6728157"></a>
 
 #### 16 Manager must hold certificate
 
-(1) The mine operator or, as the case may be, the quarry operator or alluvial mine operator, and the manager must ensure that the manager holds a current certificate of competence specified in [regulations 17 to 22](#DLM6732987) for the kind of mining operation or quarrying operation or alluvial mining operation to which the manager is appointed.
+(1) Subject to subclause (1A), the mine operator or, as the case may be, the quarry operator or alluvial mine operator, and the manager must ensure that the manager holds a current certificate of competence specified in [regulations 17 to 22](#DLM6732987) for the kind of mining operation or quarrying operation or alluvial mining operation to which the manager is appointed.
+
+(1A) The mine operator of a tourist mining operation must ensure that the manager of the operation is a competent person.
 
 (2) Subclause (1) does not apply to—
 
-- (a) any operation in which any activity is carried out pursuant to a prospecting licence or an exploration licence granted under the Mining Act 1971 or a coal prospecting licence granted under the Coal Mines Act 1979 or a prospecting permit or an exploration permit granted under the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535), being in each case a licence or permit in force; or
+- (a) any operation in which any activity is carried out pursuant to a prospecting licence or an exploration licence granted under the Mining Act 1971 or a prospecting permit or an exploration permit granted under the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535), being in each case a licence or permit in force; or
 - (b) any operation in which any exploratory activity is carried out by machinery for the purpose of ascertaining whether a mine or quarry may be worked.
 
 (3) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
@@ -515,6 +619,26 @@ SR 2013/483 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1): amended, on 18 July 2022, by [regulation 11(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698878) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 16(1A): inserted, on 18 July 2022, by [regulation 11(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698878) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 16(2)(a): amended, on 18 July 2022, by [regulation 11(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698878) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS722376"></a>
+
+#### 16A Exclusion of manager of tourist mining operation
+
+[Regulations 17](#DLM6732987), [18](#DLM6732988), and [19](#DLM6732989) do not apply to the manager of a tourist mining operation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16A: inserted, on 18 July 2022, by [regulation 12](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698880) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732987"></a>
 
@@ -633,9 +757,9 @@ SR 2013/483 [r 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM6732992"></a>
 
-#### 25 Mine operator must ensure workers comply with instructions of manager or acting manager
+#### 25 Relevant operator must ensure workers comply with instructions of manager or acting manager
 
-(1) The mine operator or, as the case may be, the quarry operator or alluvial mine operator must ensure that, in order to ensure compliance with the Act and these regulations, all mine workers comply with all reasonable instructions given by—
+(1) The relevant operator must ensure that, in order to ensure compliance with the Act and these regulations, all workers comply with all reasonable instructions given by—
 
 - (a) the manager; and
 - (b) any acting manager.
@@ -647,6 +771,13 @@ SR 2013/483 [r 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 25 heading: amended, on 18 July 2022, by [regulation 13(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698881) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 25(1): replaced, on 18 July 2022, by [regulation 13(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698881) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732993"></a>
 
 ### Subpart 3 Other safety-critical roles
@@ -655,9 +786,11 @@ SR 2013/483 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 26 Electrical superintendent
 
-(1) The site senior executive of a mining operation must appoint an electrical superintendent for the mining operation if an electrical engineering principal control plan is in place, or required to be put in place, at the mining operation.
+(1) The responsible person for an underground mining operation or a tunnelling operation must appoint an electrical superintendent for the operation if an electrical engineering control plan is in place, or required to be put in place, at the operation.
 
-(2) The site senior executive and the person appointed as an electrical superintendent must ensure that the person holds a current certificate of competence as an electrical superintendent.
+(2) The responsible person and the person appointed as an electrical superintendent must ensure that the person holds a current certificate of competence as an electrical superintendent.
+
+(2A) This regulation does not apply to a responsible person for a tourist mining operation.
 
 (3) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -666,13 +799,23 @@ SR 2013/483 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1): replaced, on 18 July 2022, by [regulation 14(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698882) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 26(2): amended, on 18 July 2022, by [regulation 14(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698882) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 26(2A): inserted, on 18 July 2022, by [regulation 14(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698882) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732612"></a>
 
 #### 27 Mechanical superintendent
 
-(1) The site senior executive of a mining operation must appoint a mechanical superintendent for the mining operation if a mechanical engineering control plan is in place, or required to be put in place, at the mining operation.
+(1) The responsible person for an underground mining operation or a tunnelling operation must appoint a mechanical superintendent for the operation if a mechanical engineering control plan is in place, or required to be put in place, at the operation.
 
-(2) The site senior executive and the person appointed as a mechanical superintendent must ensure that the person holds a current certificate of competence as a mechanical superintendent.
+(2) The responsible person and the person appointed as a mechanical superintendent must ensure that the person holds a current certificate of competence as a mechanical superintendent.
+
+(2A) This regulation does not apply to a responsible person for a tourist mining operation.
 
 (3) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -681,20 +824,31 @@ SR 2013/483 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 27(1): replaced, on 18 July 2022, by [regulation 15(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698883) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 27(2): amended, on 18 July 2022, by [regulation 15(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698883) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 27(2A): inserted, on 18 July 2022, by [regulation 15(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698883) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732617"></a>
 
 #### 28 Mine surveyor
 
-(1) The site senior executive of an underground mining operation or tunnelling operation must appoint a mine surveyor for the operation.
+(1) The responsible person for an underground mining operation or tunnelling operation must appoint a mine surveyor for the operation.
 
-(2) The site senior executive and the person appointed as a mine surveyor at an underground mining operation must ensure that the person holds a current certificate of competence as a mine surveyor.
+(2) The responsible person and the person appointed as a mine surveyor at an underground mining operation must ensure that the person holds a current certificate of competence as a mine surveyor.
 
-(3) The site senior executive and the person appointed as a mine surveyor at a tunnelling operation must ensure that the person holds a current certificate of competence as a mine surveyor or is a licensed cadastral surveyor.
+(3) The responsible person and the person appointed as a mine surveyor at a tunnelling operation must ensure that the person holds a current certificate of competence as a mine surveyor or is a licensed cadastral surveyor.
 
-(4) In considering any appointment of a mine surveyor, the site senior executive must consider—
+(4) In considering any appointment of a mine surveyor, the responsible person must consider—
 
 - (a) the education, knowledge, and experience of the person, having regard to the type and size of the mining operation and the nature and complexity of the technology used at the mining operation; and
-- (b) the fitness and capacity of the person to exercise the skills required as a mine surveyor.
+- (b) the fitness and capacity of the person to exercise the skills required as a mine surveyor; and
+- (c) whether the person will be required to work underground.
+
+(4A) Subclauses (1) to (4) apply to a responsible person for a tourist mining operation only when a plan of the mine is required to be made, reviewed, or updated in accordance with [regulation 213](#DLM6732020), [214](#DLM6733174), or [216](#DLM6732825).
 
 (5) Unless expressly authorised by WorkSafe, no underground mining operation or tunnelling operation may operate for longer than 28 days without a person holding the position of mine surveyor.
 
@@ -705,32 +859,54 @@ SR 2013/483 [r 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 28(1): amended, on 18 July 2022, by [regulation 16(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698884) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 28(2): amended, on 18 July 2022, by [regulation 16(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698884) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 28(3): amended, on 18 July 2022, by [regulation 16(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698884) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 28(4): amended, on 18 July 2022, by [regulation 16(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698884) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 28(4)(c): inserted, on 18 July 2022, by [regulation 16(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698884) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 28(4A): inserted, on 18 July 2022, by [regulation 16(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698884) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732614"></a>
 
 #### 29 Ventilation officer
 
-(1) The site senior executive of a mining operation must appoint a ventilation officer for the mining operation if a ventilation control plan is in place, or required to be put in place, at the mining operation.
+(1) The responsible person for an underground mining operation or a tunnelling operation must appoint a ventilation officer for the operation if a ventilation control plan is in place, or required to be put in place, at the operation.
 
-(2) The site senior executive and the person appointed as a ventilation officer must ensure that the person holds a current certificate of competence as a ventilation officer.
+(2) The responsible person and the person appointed as a ventilation officer must ensure that the person holds a current certificate of competence as a ventilation officer.
 
-(3) A person who contravenes this regulation commits an offence and is liable on conviction,—
+(3) This regulation does not apply to a responsible person for a tourist mining operation.
+
+(4) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-SR 2013/483 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 29: replaced, on 18 July 2022, by [regulation 17](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698886) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732619"></a>
 
 #### 30 Underviewer
 
-(1) The site senior executive of an underground coal mining operation must appoint an underviewer for each production shift at the mining operation.
+(1) The responsible person for an underground coal mining operation must—
 
-(2) Subject to subclause (3), the site senior executive and the person appointed as an underviewer must ensure that the person holds a current certificate of competence as a first-class coal mine manager or an underviewer.
+- (a) appoint at least 1 underviewer for the operation; and
+- (b) ensure that an underviewer is present for each shift at the operation that involves production, significant maintenance, or development work.
 
-(3) WorkSafe may, at any time, give written notice to the site senior executive that the person appointed as underviewer must hold a current certificate of competence as a first-class coal mine manager.
+(2) Subject to subclause (3), the responsible person and a person appointed as an underviewer must ensure that the person holds a current certificate of competence as a first-class coal mine manager or an underviewer.
 
-(4) The site senior executive must ensure that an underviewer is present at each production shift at the mining operation.
+(2A) Subclauses (1) and (2) do not apply to a responsible person appointed for a tourist mining operation.
+
+(3) WorkSafe may, at any time, give written notice to the responsible person that a person appointed as underviewer must hold a current certificate of competence as a first-class coal mine manager.
+
+(4) *\[Revoked\]*
 
 (5) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -739,23 +915,38 @@ SR 2013/483 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 30(1): replaced, on 18 July 2022, by [regulation 18(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698887) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 30(2): amended, on 18 July 2022, by [regulation 18(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698887) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 30(2): amended, on 18 July 2022, by [regulation 18(2)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698887) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 30(2A): inserted, on 18 July 2022, by [regulation 18(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698887) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 30(3): amended, on 18 July 2022, by [regulation 18(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698887) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 30(3): amended, on 18 July 2022, by [regulation 18(2)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698887) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 30(4): revoked, on 18 July 2022, by [regulation 18(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698887) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732621"></a>
 
 #### 31 Supervisor
 
-(1) The site senior executive of a mining operation other than an underground coal mining operation must appoint a supervisor for each production shift.
+(1) The responsible person for a mining operation (other than a tourist mining operation, an underground coal mining operation, or a coal exploration operation) must—
 
-(2) The site senior executive and the person appointed as a supervisor of an underground metalliferous mining operation must ensure that the person holds a certificate of competence as a B-grade tunnel manager, an A-grade tunnel manager, or a first-class mine manager.
+- (a) appoint at least 1 supervisor for the operation; and
+- (b) ensure that a supervisor is present for each shift at the operation that involves production, significant maintenance, or development work.
 
-(3) The site senior executive and the person appointed as a supervisor of a tunnelling operation must ensure that the person holds a current certificate of competence as a B-grade tunnel manager or an A-grade tunnel manager.
+(2) The responsible person and a person appointed as a supervisor of an underground metalliferous mining operation must ensure that the person holds a certificate of competence as a B-grade tunnel manager, an A-grade tunnel manager, or a first-class mine manager.
 
-(4) The site senior executive and the person appointed as a supervisor of an opencast coal mining operation must ensure that the person holds a current certificate of competence as a B-grade opencast coal mine manager or an A-grade opencast coal mine manager.
+(3) The responsible person and a person appointed as a supervisor of a tunnelling operation must ensure that the person holds a current certificate of competence as a B-grade tunnel manager or an A-grade tunnel manager.
 
-(5) The site senior executive and the person appointed as a supervisor of an opencast metalliferous mining operation must ensure that the person holds a current certificate of competence as a B-grade quarry manager, an A-grade quarry manager, or a first-class mine manager.
+(4) The responsible person and a person appointed as a supervisor of an opencast coal mining operation must ensure that the person holds a current certificate of competence as a B-grade opencast coal mine manager or an A-grade opencast coal mine manager.
 
-(6) Despite subclauses (2) to (5), WorkSafe may, at any time, give written notice to the site senior executive that the person appointed as supervisor must hold a certificate of competence of one of the kinds described in [regulation 35(b) or (d) to (j)](#DLM6728159).
+(5) The responsible person and a person appointed as a supervisor of an opencast metalliferous mining operation must ensure that the person holds a current certificate of competence as a B-grade quarry manager, an A-grade quarry manager, or a first-class mine manager.
 
-(7) The site senior executive must ensure that a supervisor is present at each production shift at the mining operation.
+(6) Despite subclauses (2) to (5), WorkSafe may, at any time, give written notice to the responsible person that a person appointed as supervisor must hold a certificate of competence of one of the kinds described in [regulation 35(b) or (d) to (j)](#DLM6728159).
+
+(7) *\[Revoked\]*
 
 (8) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -764,11 +955,55 @@ SR 2013/483 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 31(1): replaced, on 18 July 2022, by [regulation 19(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(2): amended, on 18 July 2022, by [regulation 19(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(2): amended, on 18 July 2022, by [regulation 19(2)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(3): amended, on 18 July 2022, by [regulation 19(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(3): amended, on 18 July 2022, by [regulation 19(2)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(4): amended, on 18 July 2022, by [regulation 19(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(4): amended, on 18 July 2022, by [regulation 19(2)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(5): amended, on 18 July 2022, by [regulation 19(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(5): amended, on 18 July 2022, by [regulation 19(2)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(6): amended, on 18 July 2022, by [regulation 19(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(6): amended, on 18 July 2022, by [regulation 19(2)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(7): revoked, on 18 July 2022, by [regulation 19(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS722804"></a>
+
+#### 31A Gas monitor for coal exploration operation
+
+(1) The mine operator of a coal exploration operation may appoint a gas monitor for the operation.
+
+(2) The mine operator and the person appointed as a gas monitor must ensure that the person holds at least 1 of the following certificates of competence:
+
+- (a) first-class coal mine manager:
+- (b) coal mine underviewer:
+- (c) coal mine deputy.
+
+(3) The mine operator must ensure that, whenever drilling is being carried out at the operation, the gas monitor is present monitoring for the presence of methane.
+
+(4) If the mine operator does not appoint a gas monitor, the mine operator must ensure that a competent person performs the monitoring function under subclause (3).
+
+(5) A person who contravenes this regulation commits an offence and is liable on conviction,—
+
+- (a) for an individual, to a fine not exceeding $10,000:
+- (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31A: inserted, on 18 July 2022, by [regulation 20](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698890) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732623"></a>
 
 #### 32 Other workers required to hold certificates
 
-(1) The site senior executive of a mining operation must ensure, as far as is reasonably practicable, that a worker required to carry out the duties normally associated with a coal mine deputy or a winding engine driver holds a current certificate of competence issued in accordance with these regulations.
+(1) The responsible person for a mining operation must ensure, as far as is reasonably practicable, that a worker required to carry out the duties normally associated with a coal mine deputy or a winding engine driver holds a current certificate of competence issued in accordance with these regulations.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -777,25 +1012,31 @@ SR 2013/483 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 32(1): amended, on 18 July 2022, by [regulation 21](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698891) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732994"></a>
 
 #### 33 Appointment of person to more than 1 role
 
-(1) The site senior executive may appoint—
+(1) The responsible person may appoint—
 
 - (a) a person to more than 1 of the roles specified in [regulations 13 to 32](#DLM6728192):
-- (b) the site senior executive himself or herself to 1 or more of the roles specified in [regulations 13 to 32](#DLM6728192), in addition to his or her role as site senior executive.
+- (b) the responsible person himself or herself to 1 or more of the roles specified in [regulations 13 to 32](#DLM6728192), in addition to his or her role as responsible person.
 
-(2) The site senior executive must be satisfied that—
+(2) The responsible person must be satisfied that—
 
-- (a) the person or, as the case may be, the site senior executive himself or herself, holds the required certificates of competence for each role to be performed; and
-- (b) the person or, as the case may be, the site senior executive himself or herself, will be able to carry out each role effectively.
+- (a) the person or, as the case may be, the responsible person himself or herself, holds the required certificates of competence for each role to be performed; and
+- (b) the person or, as the case may be, the responsible person himself or herself, will be able to carry out each role effectively.
 
-(3) At any time, WorkSafe may give written notice to the site senior executive that it considers that a person (including the site senior executive) appointed to more than 1 role is not able to carry out each role effectively because the person does not meet either or both of the criteria in subclause (2).
+(3) At any time, WorkSafe may give written notice to the responsible person that it considers that a person (including the responsible person) appointed to more than 1 role is not able to carry out each role effectively because the person does not meet either or both of the criteria in subclause (2).
 
-(4) WorkSafe may require information from the site senior executive relating to the appointment in order to assist it to form an opinion for the purpose of subclause (3).
+(4) WorkSafe may require information from the responsible person relating to the appointment in order to assist it to form an opinion for the purpose of subclause (3).
 
-(5) The site senior executive must terminate or modify any appointment in accordance with any notice given under subclause (3).
+(5) The responsible person must terminate or modify any appointment in accordance with any notice given under subclause (3).
 
 (6) A person who contravenes subclause (5) commits an offence and is liable on conviction,—
 
@@ -803,6 +1044,19 @@ SR 2013/483 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(1): amended, on 18 July 2022, by [regulation 22](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698892) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 33(1)(b): amended, on 18 July 2022, by [regulation 22](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698892) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 33(2): amended, on 18 July 2022, by [regulation 22](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698892) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 33(2)(a): amended, on 18 July 2022, by [regulation 22](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698892) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 33(2)(b): amended, on 18 July 2022, by [regulation 22](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698892) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 33(3): amended, on 18 July 2022, by [regulation 22](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698892) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 33(4): amended, on 18 July 2022, by [regulation 22](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698892) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 33(5): amended, on 18 July 2022, by [regulation 22](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698892) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732995"></a>
 
@@ -868,19 +1122,20 @@ SR 2013/483 [r 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM6728508"></a>
 
-#### 38 Requirements for holding certificate of competence
+#### 38 Eligibility to hold certificate of competence
 
 An applicant for, or a holder of, a certificate of competence must—
 
-- (a) have the qualifications and experience prescribed under [regulation 34](#DLM6728155) for a holder of that certificate of competence; and
+- (a) meet the requirements prescribed under [regulation 34](#DLM6728155) for a holder of that certificate of competence; and
 - (b) be a fit and proper person to hold that certificate of competence.
 
 SR 2013/483 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 38 heading: amended, on 15 May 2017, by [regulation 4(1)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187307) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+- Regulation 38 heading: replaced, on 18 July 2022, by [regulation 23(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698893) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 38: amended, on 15 May 2017, by [regulation 4(2)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187307) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+- Regulation 38(a): amended, on 18 July 2022, by [regulation 23(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698893) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 
 </details>
 
@@ -943,11 +1198,26 @@ SR 2013/483 [r 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 42 Duration of certificate of competence
 
-(1) Unless cancelled earlier, a certificate of competence expires 5 years after the date on which it was issued.
+(1) A certificate of competence expires, unless cancelled earlier,—
+
+- (a) 5 years after the date on which it was issued; or
+- (b) on an earlier expiry date approved by the Board if the applicant has requested that the certificate expire on that date.
+
+(1A) If the Board refuses an applicant’s request for a certificate to expire on an earlier date, it must advise the applicant of the Board’s reasons for refusing the request.
+
+(1B) If the Board approves an earlier expiry date, the holder of the certificate of competence must still comply with [regulation 43](#DLM6728529).
 
 (2) The certificate of competence must show on its face the date on which it expires.
 
 SR 2013/483 [r 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(1): replaced, on 18 July 2022, by [regulation 24](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698894) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 42(1A): inserted, on 18 July 2022, by [regulation 24](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698894) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 42(1B): inserted, on 18 July 2022, by [regulation 24](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698894) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6728529"></a>
 
@@ -972,7 +1242,14 @@ SR 2013/483 [r 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) Subclause (2) is subject to [regulation 45](#DLM6728532).
 
-(4) A certificate of competence may be renewed before or after the day on which the certificate expires, but in each case the renewed certificate comes into force on the day after the date on which the previous certificate expires.
+(4) A certificate of competence may be renewed before or after the day on which the certificate expires, but in each case, the renewed certificate—
+
+- (a) comes into force on the day after the date on which the previous certificate expires; and
+- (b) expires, unless cancelled earlier,—
+  - (i) 5 years after the date on which it was issued; or
+  - (ii) on an earlier expiry date approved by the Board if the applicant has requested that the renewed certificate expire on that date.
+
+(4A) If the Board refuses an applicant’s request for a renewed certificate to expire on an earlier date, it must advise the applicant of the Board’s reasons for refusing the request.
 
 (5) [Regulation 38](#DLM6728508) applies to a certificate of competence renewed under this regulation.
 
@@ -982,6 +1259,8 @@ SR 2013/483 [r 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - Regulation 44(2): amended, on 15 May 2017, by [regulation 7(1)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187310) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
 - Regulation 44(3): amended, on 15 May 2017, by [regulation 7(2)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187310) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+- Regulation 44(4): replaced, on 18 July 2022, by [regulation 25](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698895) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 44(4A): inserted, on 18 July 2022, by [regulation 25](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698895) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 
 </details>
 
@@ -1068,6 +1347,8 @@ SR 2013/483 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) An appeal may be made to a District Court by—
 
 - (a) an applicant who is dissatisfied with a refusal to issue a certificate of competence under [regulation 41](#DLM6728112):
+- (aa) an applicant for a certificate of competence who is dissatisfied with a refusal to approve an earlier expiry date for a certificate under [regulation 42](#DLM6732607):
+- (ab) a holder of a certificate of competence who is dissatisfied with a refusal to approve an earlier expiry date for a renewed certificate under [regulation 44](#DLM6728199):
 - (b) a holder of a certificate of competence who is dissatisfied with a refusal to renew the certificate of competence under [regulation 44](#DLM6728199):
 - (c) a holder of a certificate of competence who is dissatisfied with the cancellation or suspension of the certificate of competence under [regulation 45](#DLM6728532):
 - (d) a holder of a certificate of competence who is dissatisfied with a refusal to issue a duplicate of that certificate under [regulation 46](#DLM6728548).
@@ -1077,6 +1358,13 @@ SR 2013/483 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (3) The decision of the District Court on any appeal brought under subclause (1) is final.
 
 SR 2013/483 [r 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(1)(aa): inserted, on 18 July 2022, by [regulation 26](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698896) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 49(1)(ab): inserted, on 18 July 2022, by [regulation 26](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698896) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 ### Competency requirements for mine workers
 
@@ -1122,45 +1410,57 @@ SR 2013/483 [r 51(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <a id="DLM6732697"></a>
 
-#### 52 Mine operator must ensure health and safety management system developed, documented, implemented, and maintained
+#### 52 Health and safety management system must be developed, etc
 
-(1) The mine operator must ensure that the site senior executive develops, documents, implements, and maintains a health and safety management system for the mining operation that complies with these regulations.
+(1) The responsible person for a mining operation must develop, document, implement, and maintain a health and safety management system for the operation that complies with these regulations.
 
-(2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
+(2) In addition,—
 
-- (a) for an individual, to a fine not exceeding $10,000:
-- (b) for any other person, to a fine not exceeding $50,000.
-
-SR 2013/483 [r 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
-
-<a id="DLM6733008"></a>
-
-#### 53 Site senior executive must develop, document, implement, and maintain health and safety management system
-
-(1) The site senior executive must develop, document, implement, and maintain a health and safety management system that complies with these regulations.
-
-(2) The health and safety management system must be in place,—
-
-- (a) for a coal mining operation, from when exploration activities commence until the operation is abandoned; and
-- (b) for a metalliferous mining operation, from the commencement of the physical development of the mining operation and construction of mining infrastructure, including earthworks, until the operation is abandoned; and
-- (c) for a tunnelling operation, from the commencement of the physical development of the tunnel until all tunnelling activities cease.
+- (a) if the operation is a tourist mining operation, a mining operation that is suspended, or a coal exploration operation, the responsible person must ensure that a competent person assists the responsible person to comply with subclause (1); or
+- (b) for any other mining operation, the mine operator must ensure that the site senior executive complies with subclause (1).
 
 (3) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-SR 2013/483 [r 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 52: replaced, on 18 July 2022, by [regulation 27](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698898) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="DLM6733008"></a>
+
+#### 53 When health and safety management system must be in place
+
+For the purposes of [regulation 52](#DLM6732697), a health and safety management system must be in place,—
+
+- (a) for a coal mining operation, from when exploration activities commence until the operation is abandoned; and
+- (b) for a metalliferous mining operation, from the commencement of the physical development of the mining operation and construction of mining infrastructure, including earthworks, until the operation is abandoned; and
+- (c) for a tunnelling operation, from the commencement of the physical development of the tunnel until all tunnelling activities cease.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53: replaced, on 18 July 2022, by [regulation 28](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698900) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733009"></a>
 
-### Subpart 2 Risk appraisal and risk assessment
+### Subpart 2 Hazard identification and risk assessment
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: amended, on 18 July 2022, by [regulation 29](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698901) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6728562"></a>
 
-#### 54 Risk appraisal
+#### 54 Systematic identification of hazards
 
-(1) The site senior executive must ensure that—
+(1) The responsible person for a mining operation must ensure that—
 
 - (a) a process is in place to systematically identify the hazards to mine workers at the mining operation; and
 - (b) the process is used when developing, implementing, and maintaining the health and safety management system, including, without limitation, each time the health and safety management system or any aspect of it is reviewed.
@@ -1172,11 +1472,18 @@ SR 2013/483 [r 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 54 heading: replaced, on 18 July 2022, by [regulation 30(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698902) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 54(1): amended, on 18 July 2022, by [regulation 30(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698902) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6728564"></a>
 
 #### 55 Risk assessment
 
-(1) The site senior executive must ensure that—
+(1) The responsible person for a mining operation must ensure that—
 
 - (a) a process is in place to assess the inherent risk of injury or illness to mine workers from identified hazards at the mining operation and to identify the controls required to manage that risk; and
 - (b) the process is used when developing, implementing, and maintaining the health and safety management system, including, without limitation, each time the health and safety management system or any aspect of it is reviewed.
@@ -1189,6 +1496,12 @@ SR 2013/483 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55(1): amended, on 18 July 2022, by [regulation 31](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698903) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733010"></a>
 
@@ -1207,16 +1520,29 @@ SR 2013/483 [r 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (e) a description of the measures that will be used to identify material changes at the mining operation that may create hazards:
 - (f) a description of the management structure for the management of health and safety at the mining operation, including competency requirements and arrangements for filling temporary and permanent vacancies, and competency requirements for acting positions in the structure:
 - (g) monitoring and audit matters as required by [regulation 57](#DLM6728566):
+- (ga) a description of the worker participation practices required under [section 61](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976960) of the Act:
 - (h) a description of the arrangements in place to monitor the health and safety of mine workers at the mining operation:
 - (i) the principal hazard management plans and principal control plans required for the mining operation by these regulations:
 - (j) a description of the arrangements in place to monitor, assess, and inspect workplaces within the mining operation:
 - (k) any other matter required by these regulations to be included in the health and safety management system.
+
+(1A) In addition to complying with subclause (1), the health and safety management system for a coal exploration operation must contain a process that, if methane is detected at the operation, must be followed by—
+
+- (a) the gas monitor for the operation; or
+- (b) the competent person referred to in [regulation 31A(4)](#LMS722804).
 
 (2) The health and safety management system must be set out at a level of detail commensurate with the nature, size, and complexity of the mining operation and the hazards and any other relevant matters associated with the mining operation.
 
 (3) The health and safety management system must be prepared in a form and expressed in a way that it is easily understood by any mine worker.
 
 SR 2013/483 [r 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56(1)(ga): inserted, on 18 July 2022, by [regulation 32(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698904) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 56(1A): inserted, on 18 July 2022, by [regulation 32(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698904) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733012"></a>
 
@@ -1240,7 +1566,7 @@ SR 2013/483 [r 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 58 Periodic review of health and safety management system
 
-(1) The site senior executive must ensure that the health and safety management system is reviewed and, if necessary, revised—
+(1) The responsible person for a mining operation must ensure that the health and safety management system is reviewed and, if necessary, revised—
 
 - (a) not later than 12 months after the date on which the mining operation begins; and
 - (b) at least every 3 years after the date of the first review.
@@ -1252,18 +1578,24 @@ SR 2013/483 [r 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 58(1): amended, on 18 July 2022, by [regulation 33](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698905) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6729000"></a>
 
 #### 59 Additional reviews of health and safety management system
 
-(1) The site senior executive must ensure that, in addition to any review required under [regulation 58](#DLM6728571), the health and safety management system or, as the case may be, any relevant part of it is reviewed and, if necessary, revised—
+(1) The responsible person for a mining operation must also ensure that the health and safety management system or, as the case may be, any relevant part of it is reviewed and, if necessary, revised—
 
-- (a) before a significant or material change is made to the mining operation:
+- (a) before a material change is made to the mining operation:
 - (b) if a notifiable event occurs in the mining operation:
 - (c) if an audit of the health and safety management system, or any part of it, indicates a deficiency in the management of hazards in the mining operation:
 - (d) if there is evidence that a hazard in the mining operation is not adequately controlled by the measures outlined in the system:
-- (e) if a health and safety representative or industry health and safety representative requests the review:
-- (f) if and when the mining operation is suspended:
+- (e) if a health and safety representative (in the case of an underground coal mine) or industry health and safety representative requests the review:
+- (f) if the mining operation is suspended:
 - (g) if the mining operation has been suspended, before the mining operation recommences.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
@@ -1273,21 +1605,41 @@ SR 2013/483 [r 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 59(1): amended, on 18 July 2022, by [regulation 34(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698906) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 59(1)(a): amended, on 18 July 2022, by [regulation 34(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698906) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 59(1)(e): amended, on 18 July 2022, by [regulation 34(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698906) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 59(1)(f): amended, on 18 July 2022, by [regulation 34(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698906) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733013"></a>
 
-#### 60 Engagement
+#### 60 Worker engagement and participation
 
-(1) The site senior executive must engage with mine workers and health and safety representatives about the content of the health and safety management system when—
+(1) This regulation applies when the responsible person for a mining operation is—
 
-- (a) preparing the health and safety management system; and
+- (a) developing the health and safety management system; or
 - (b) reviewing the health and safety management system, or any part of it.
 
-(2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
+(2) The responsible person must—
+
+- (a) engage with mine workers and their representatives about the content of the health and safety management system; and
+- (b) provide mine workers and their representatives with reasonable opportunities to participate in developing and reviewing the health and safety management system.
+
+(3) In subclause (2)(b), **reasonable opportunities** has the meaning given in [section 61(3)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976960) of the Act.
+
+(4) A person who contravenes subclause (2) commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-SR 2013/483 [r 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 60: replaced, on 18 July 2022, by [regulation 35](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698909) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6728576"></a>
 
@@ -1380,9 +1732,9 @@ SR 2013/483 [r 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 65 Meaning of principal hazard
 
-In these regulations, **principal hazard** means—
+In these regulations, **principal hazard** means,—
 
-- (a) any hazard arising at any mining operation that could create a risk of multiple fatalities in a single accident or a series of recurring accidents at the mining operation in relation to any of the following:
+- (a) in relation to a mining operation, any hazard arising at the operation that could create a risk of multiple fatalities in a single accident, or that could create a risk of multiple people being exposed to potentially fatal health risks in relation to any of the following:
   - (i) ground or strata instability:
   - (ii) inundation and inrush of any substance:
   - (iii) mine shafts and winding systems:
@@ -1393,18 +1745,27 @@ In these regulations, **principal hazard** means—
   - (viii) explosives:
   - (ix) gas outbursts:
   - (x) spontaneous combustion in underground coal mining operations; and
-- (b) any other hazard at the mining operation that has been identified by the site senior executive under [regulation 66](#DLM6728137) as a hazard that could create a risk of multiple fatalities in a single accident, or a series of recurring accidents at the mining operation.
+- (b) in relation to a mining operation, any other hazard arising at the operation that has been identified by the responsible person under [regulation 66](#DLM6728137) as a hazard that could create a risk of multiple fatalities in a single accident, or that could create a risk of multiple people being exposed to potentially fatal health risks.
 
-SR 2013/483 [r 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 65: replaced, on 18 July 2022, by [regulation 36](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698912) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6728137"></a>
 
-#### 66 Site senior executive responsible for identifying principal hazards and having principal hazard management plan
+#### 66 Responsible person to identify principal hazards and ensure principal hazard management plan in place
 
-(1) The site senior executive must—
+(1) The responsible person for a mining operation must—
 
 - (a) carry out an appraisal of the mining operation to identify principal hazards at the mining operation; and
 - (b) ensure that there is a principal hazard management plan for each principal hazard identified.
+
+(1A) The requirement in subclause (1)(a) for the responsible person to identify principal hazards—
+
+- (a) is ongoing; and
+- (b) requires the responsible person to implement a process of continuously monitoring for principal hazards at the operation.
 
 (2) Without limiting subclause (1),—
 
@@ -1423,6 +1784,14 @@ SR 2013/483 [r 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66 heading: replaced, on 18 July 2022, by [regulation 37(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698913) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 66(1): amended, on 18 July 2022, by [regulation 37(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698913) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 66(1A): inserted, on 18 July 2022, by [regulation 37(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698913) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733017"></a>
 
@@ -1458,21 +1827,26 @@ SR 2013/483 [r 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 69 Review and revision of principal hazard management plans
 
-(1) In addition to the requirements of [regulation 58](#DLM6728571), the site senior executive must ensure that each principal hazard management plan is reviewed at least once every 2 years after the date on which the principal hazard management plan is made.
+(1) In addition to complying with [regulation 58](#DLM6728571), the responsible person for a mining operation must ensure that each principal hazard management plan is reviewed at least once every 2 years after the date on which the principal hazard management plan is made.
 
-(2) In addition to the requirements of [regulation 59](#DLM6729000), the site senior executive must ensure that a principal hazard management plan is reviewed after—
+(2) In addition to complying with [regulation 59](#DLM6729000), the responsible person for a mining operation must—
 
-- (a) the occurrence of an accident at the mining operation involving a principal hazard that it was intended to manage:
-- (b) a material change in the management structure at the mining operation that may affect the principal hazard management plan:
-- (c) a material change in plant used or installed at the mining operation that may affect the principal hazard management plan:
-- (d) the occurrence of any other event as provided in a principal hazard management plan as requiring a review of the plan.
+- (a) ensure that a principal hazard management plan is reviewed after—
+  - (i) the occurrence of an incident at the operation involving a principal hazard that it was intended to manage:
+  - (ii) a material change in the management structure at the operation that may affect the principal hazard management plan:
+  - (iii) a material change in plant used or installed at the operation that may affect the principal hazard management plan:
+  - (iv) a change to the development or extraction method used at the operation:
+  - (v) the occurrence of any other event provided in a principal hazard management plan as requiring a review of the plan; and
+- (b) ensure that the impact on a principal hazard management plan is considered before—
+  - (i) making a material change in plant used or installed at the operation that may affect the principal hazard management plan:
+  - (ii) changing the development or extraction method used at the operation.
 
 (3) Any review of a principal hazard management plan under subclause (1) must include—
 
 - (a) a review of the risk assessment in relation to the relevant principal hazard; and
 - (b) a review of all other aspects of the principal hazard management plan.
 
-(4) In addition to the requirements of [regulation 61](#DLM6728576), the mine operator must ensure that records of all reviews and revisions of principal hazard management plans are kept for at least 12 months from the date on which the mining operation is abandoned.
+(4) In addition to complying with [regulation 61](#DLM6728576), the mine operator must ensure that records of all reviews and revisions of principal hazard management plans are kept for at least 12 months from the date on which the mining operation is abandoned.
 
 (5) The mine operator must, on request, provide records relating to a review of a principal hazard management plan to an inspector or a health and safety representative.
 
@@ -1483,6 +1857,14 @@ SR 2013/483 [r 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 69(1): amended, on 18 July 2022, by [regulation 38(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698914) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 69(2): replaced, on 18 July 2022, by [regulation 38(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698914) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 69(4): amended, on 18 July 2022, by [regulation 38(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698914) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6728594"></a>
 
 #### 70 Audits of principal hazard management plans
@@ -1492,7 +1874,7 @@ SR 2013/483 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) external audits are carried out once every 3 years after the date on which the principal hazard management plan is made; and
 - (b) the external auditors are independent of the mining operation.
 
-(2) In addition to the requirements of [regulation 61](#DLM6728576), the mine operator must ensure that records of all audits of principal hazard management plans are kept for at least 12 months from the date on which the mining operation is abandoned.
+(2) In addition to complying with [regulation 61](#DLM6728576), the mine operator must ensure that records of all audits of principal hazard management plans are kept for at least 12 months from the date on which the mining operation is abandoned.
 
 (3) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -1501,13 +1883,19 @@ SR 2013/483 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 70(2): amended, on 18 July 2022, by [regulation 39](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698915) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 ### Ground or strata instability
 
 <a id="DLM6733019"></a>
 
 #### 71 Principal hazard management plans for ground or strata instability
 
-(1) Following the identification of ground or strata instability as a principal hazard at a mining operation, the site senior executive must ensure that a geotechnical assessment is completed by a competent person to determine the level of ground or strata support required to safely conduct the mining operation.
+(1) If ground or strata instability is identified as a principal hazard at a mining operation, the responsible person for the operation must ensure that a competent person completes a geotechnical assessment to determine the level of ground or strata support required to safely conduct the operation.
 
 (2) A principal hazard management plan in relation to ground or strata instability must, at a minimum, address the following:
 
@@ -1531,6 +1919,12 @@ SR 2013/483 [r 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 71(1): replaced, on 18 July 2022, by [regulation 40](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698916) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 ### Inundation and inrush
 
 <a id="DLM6733021"></a>
@@ -1547,7 +1941,7 @@ SR 2013/483 [r 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 73 Consideration of whether inundation and inrush is a principal hazard
 
-(1) In the course of an appraisal as required under [regulation 66(1)(a)](#DLM6728137) to identify inundation and inrush as a principal hazard at a mining operation, the site senior executive must ensure that a suitably qualified and experienced person reviews relevant plans in accordance with subclauses (2) to (4).
+(1) In the course of an appraisal as required under [regulation 66(1)(a)](#DLM6728137) to identify inundation and inrush as a principal hazard at a mining operation, the responsible person for a mining operation must ensure that a suitably qualified and experienced person reviews relevant plans and complies with subclauses (2) to (4B).
 
 (2) The suitably qualified and experienced person must include consideration of the following in the review:
 
@@ -1559,13 +1953,22 @@ SR 2013/483 [r 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) identifying and locating old workings that may be in the vicinity of the proposed activities to be undertaken at the mining operation; and
 - (b) ascertaining whether the old workings contain an accumulation of any matter that may flow into other workings or locations, including those in a solid, liquid, or gaseous state.
 
-(4) The suitably qualified and experienced person must, following the completion of the review,—
+(4) The suitably qualified and experienced person must, after completing the review, report the findings in writing.
 
-- (a) report the findings in writing; and
-- (b) have the written report peer-reviewed by a competent person who is independent of the mining operation; and
-- (c) give a copy of the peer-reviewed report to the site senior executive.
+(4A) The suitably qualified and experienced person must have the written report peer-reviewed by a competent person who is independent of the mining operation if the mining operation is—
 
-(5) The site senior executive must, on request, make the peer-reviewed report available to WorkSafe within a reasonable period of time.
+- (a) an underground mining operation; or
+- (b) a tunnelling operation; or
+- (c) an operation where no person works underground, but that is in the vicinity of—
+  - (i) old workings; or
+  - (ii) a body of water that could create a risk to workers at the mining operation if there were an inundation and inrush event that caused the water to enter into all or part of the mining operation.
+
+(4B) The suitably qualified and experienced person must give the responsible person,—
+
+- (a) in the case of a mining operation described in subclause (4A), a copy of the peer-reviewed report; or
+- (b) in the case of all other mining operations, a copy of the written report.
+
+(5) The responsible person must, on request, make the peer-reviewed report or the written report (as applicable) available to WorkSafe within a reasonable period of time.
 
 (6) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -1573,6 +1976,17 @@ SR 2013/483 [r 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73(1): amended, on 18 July 2022, by [regulation 41(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698917) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 73(1): amended, on 18 July 2022, by [regulation 41(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698917) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 73(4): replaced, on 18 July 2022, by [regulation 41(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698917) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 73(4A): inserted, on 18 July 2022, by [regulation 41(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698917) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 73(4B): inserted, on 18 July 2022, by [regulation 41(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698917) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 73(5): replaced, on 18 July 2022, by [regulation 41(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698917) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733024"></a>
 
@@ -1612,7 +2026,7 @@ SR 2013/483 [r 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 75 Additional ground of review of principal hazard management plans relating to inundation and inrush
 
-(1) In addition to the requirements of [regulation 59](#DLM6729000), the site senior executive must ensure that a principal hazard management plan relating to inundation and inrush is reviewed and, if necessary, revised in the following circumstances:
+(1) In addition to complying with [regulation 59](#DLM6729000), the responsible person for a mining operation must ensure that a principal hazard management plan relating to inundation and inrush is reviewed and, if necessary, revised in the following circumstances:
 
 - (a) before the workings of the mining operation are extended into any new area:
 - (b) before any work is carried out in an inrush control zone.
@@ -1624,15 +2038,21 @@ SR 2013/483 [r 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 75(1): amended, on 18 July 2022, by [regulation 42](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698918) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733026"></a>
 
 #### 76 Obligations relating to work in inrush control zone
 
-(1) Before the commencement of any work in an inrush control zone, the site senior executive must carry out a risk assessment.
+(1) Before the commencement of any work in an inrush control zone, the responsible person for a mining operation must carry out a risk assessment.
 
 (2) The purpose of the risk assessment is to determine the risk of inundation and inrush from working in an inrush control zone.
 
-(3) As part of the notification under [regulation 229](#DLM6729012), the site senior executive must provide WorkSafe with—
+(3) As part of the notification under [regulation 229](#DLM6729012), the responsible person for a mining operation must provide WorkSafe with—
 
 - (a) the results of the risk assessment; and
 - (b) the details of the intended control measures.
@@ -1650,13 +2070,37 @@ SR 2013/483 [r 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 76(1): amended, on 18 July 2022, by [regulation 43](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698919) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 76(3): amended, on 18 July 2022, by [regulation 43](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698919) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 ### Mine shafts and winding systems
+
+<a id="LMS723339"></a>
+
+#### 76A Application
+
+(1) [Regulations 77](#DLM6729016), [78](#DLM6733028), and [79](#DLM6733029) apply only to any—
+
+- (a) underground mining operation; or
+- (b) tunnelling operation.
+
+(2) The obligations in [regulations 77](#DLM6729016), [78](#DLM6733028), and [79](#DLM6733029) do not limit any other obligations in these regulations that apply to the operations specified in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 76A: inserted, on 18 July 2022, by [regulation 44](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698921) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6729016"></a>
 
 #### 77 Principal hazard management plans for mine shafts and winding systems
 
-(1) A principal hazard management plan for mine shafts and winding systems must be based on an assessment of the following matters:
+(1) A principal hazard management plan for mine shafts and winding systems at a mining operation must be based on an assessment of the following matters:
 
 - (a) the stability and integrity of the shaft:
 - (b) the potential for fires developing in the underground parts of the mining operation, the shaft, or the vicinity of the winding engine:
@@ -1678,7 +2122,7 @@ SR 2013/483 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (h) systems ensuring that all persons can escape from a stalled shaft conveyance:
 - (i) any other relevant matter.
 
-(2) A principal hazard management plan for mine shafts and winding systems must, at a minimum, provide for the following:
+(2) A principal hazard management plan for mine shafts and winding systems at a mining operation must, at a minimum, provide for the following:
 
 - (a) the measures to be used to eliminate, isolate, or minimise—
   - (i) the occurrence of fires in a shaft; and
@@ -1697,11 +2141,18 @@ SR 2013/483 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 77(1): amended, on 18 July 2022, by [regulation 45](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698922) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 77(2): amended, on 18 July 2022, by [regulation 45](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698922) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733028"></a>
 
 #### 78 Additional requirements for principal hazard management plans in relation to automatic winding systems
 
-In addition to the requirements in [regulation 77](#DLM6729016), for a mining operation with an automatic winding system, a principal hazard management plan for mine shafts and winding systems must include the following:
+In addition to complying with [regulation 77](#DLM6729016), for a mining operation with an automatic winding system, a principal hazard management plan for mine shafts and winding systems must include the following:
 
 - (a) the measures to monitor the winding engine from outside the winding engine room:
 - (b) the warning systems to alert all persons at the mining operation of any emergency in a mine shaft:
@@ -1709,11 +2160,17 @@ In addition to the requirements in [regulation 77](#DLM6729016), for a mining op
 
 SR 2013/483 [r 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 78: amended, on 18 July 2022, by [regulation 46](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698923) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733029"></a>
 
 #### 79 Additional requirements for principal hazard management plans in relation to dual-purpose shafts
 
-In addition to the requirements in [regulation 77](#DLM6729016), for a mining operation with a dual-purpose shaft for conveying materials and persons, the principal hazard management plan must include the following:
+In addition to complying with [regulation 77](#DLM6729016), for a mining operation with a dual-purpose shaft for conveying materials and persons, the principal hazard management plan must include the following:
 
 - (a) the measures to ensure the adequate protection of any person being carried in a shaft conveyance from any material in the shaft or conveyance that may cause injury to that person:
 - (b) the measures used to prevent any person from being carried in a shaft conveyance while any material is being carried in the shaft conveyance:
@@ -1721,6 +2178,12 @@ In addition to the requirements in [regulation 77](#DLM6729016), for a mining op
 - (d) the measures to ensure that any material being carried in a shaft conveyance is properly secured and will not become unsecured during transportation.
 
 SR 2013/483 [r 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 79: amended, on 18 July 2022, by [regulation 47](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698924) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 ### Roads and other vehicle operating areas
 
@@ -1757,7 +2220,7 @@ SR 2013/483 [r 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (s) the procedure to be followed before equipment or vehicles transporting people or equipment are operated:
 - (t) the procedure to be used on the discovery of a defect in equipment or vehicles used, or to be used, for transporting people or equipment.
 
-(2) The site senior executive must ensure that the measures and matters in subclause (1) are determined after the following factors have been taken into account:
+(2) The responsible person for the mining operation must ensure that the measures and matters in subclause (1) are determined after the following factors have been taken into account:
 
 - (a) the characteristics of the vehicles and other mobile plant to be used in the mining operation:
 - (b) the conditions of the road or other vehicle operating area in the particular area of the mining operation (including environmental conditions such as the time of day, visibility, temperature, and the effects of weather).
@@ -1766,13 +2229,19 @@ SR 2013/483 [r 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 80(2): amended, on 18 July 2022, by [regulation 48](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698925) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 ### Tips, ponds, and voids
 
 <a id="DLM6733034"></a>
 
 #### 81 Principal hazard management plans for tips, ponds, and voids
 
-The principal hazard management plan in relation to tips, ponds, and voids must, at a minimum, provide for the following:
+The principal hazard management plan in relation to tips, ponds, and voids at a mining operation must, at a minimum, provide for the following:
 
 - (a) the procedures and processes to ensure the safe design, construction, and maintenance of any tips, ponds, or voids at the mining operation:
 - (b) a geotechnical assessment to be carried out commensurate with the type and scale of tipping operations and having regard to—
@@ -1786,11 +2255,17 @@ The principal hazard management plan in relation to tips, ponds, and voids must,
 
 SR 2013/483 r 81
 
+<details><summary>Amendment history</summary>
+
+- Regulation 81: amended, on 18 July 2022, by [regulation 49](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698926) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733035"></a>
 
 #### 82 Risk reassessment in relation to tips, ponds, and voids
 
-(1) In addition to the requirements of [regulation 55](#DLM6728564), the site senior executive must ensure that a reassessment of the stability of the tip, pond, or void is carried out by a competent person—
+(1) In addition to complying with [regulation 55](#DLM6728564), the responsible person for a mining operation must ensure that a reassessment of the stability of a tip, pond, or void is carried out by a competent person—
 
 - (a) at least once every 2 years after the date on which the principal hazard management plan is made; and
 - (b) if a tip, pond, or void as constructed deviates from the geotechnical design; and
@@ -1803,16 +2278,29 @@ SR 2013/483 r 81
 
 SR 2013/483 [r 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 82(1): amended, on 18 July 2022, by [regulation 50(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698927) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 82(1): amended, on 18 July 2022, by [regulation 50(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698927) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733036"></a>
 
 #### 83 Inspection of tips
 
-If the principal hazard management plan for tips, ponds, and voids requires regular inspections to be carried out, the principal hazard management plan must specify—
+If the principal hazard management plan for tips, ponds, and voids at a mining operation requires regular inspections to be carried out, the principal hazard management plan must specify—
 
 - (a) the nature and interval of inspections; and
 - (b) the appointment of a competent person to supervise the conduct of tipping operations, including a requirement that this person supervise every inspection of a tip at the mining operation.
 
 SR 2013/483 [r 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 83: amended, on 18 July 2022, by [regulation 51](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698928) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 ### Air quality: managing dust and other airborne contaminants
 
@@ -1820,7 +2308,7 @@ SR 2013/483 [r 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 84 Principal hazard management plans for air quality
 
-(1) The following matters must be considered in the development of the principal hazard management plan for air quality:
+(1) The following matters must be considered in the development of the principal hazard management plan for air quality at a mining operation:
 
 - (a) the levels of oxygen in the natural or supplied air at the mining operation:
 - (b) the temperature and humidity of the air at the mining operation:
@@ -1839,7 +2327,28 @@ SR 2013/483 [r 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 84(1): amended, on 18 July 2022, by [regulation 52](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698929) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 ### Fire or explosion
+
+<a id="LMS723648"></a>
+
+#### 84A Application
+
+[Regulation 85](#DLM6733040) applies only to any—
+
+- (a) underground mining operation; or
+- (b) tunnelling operation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 84A: inserted, on 18 July 2022, by [regulation 53](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698931) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733040"></a>
 
@@ -1881,7 +2390,7 @@ SR 2013/483 [r 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 86 Principal hazard management plan for explosives
 
-The principal hazard management plan for explosives must, at a minimum, address the following matters:
+The principal hazard management plan for explosives at a mining operation must, at a minimum, address the following matters:
 
 - (a) transportation of explosives at the mining operation:
 - (b) explosive precursors:
@@ -1897,12 +2406,37 @@ The principal hazard management plan for explosives must, at a minimum, address 
 - (j) the establishment of declared danger zones that no person may enter while blasting operations are taking place:
 - (k) the procedure to find, recover, and detonate misfired explosives:
 - (l) a record to be kept of misfired explosives:
-- (m) a register of people at or providing a service to the mining operation who are approved handlers under the Act or the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) to handle explosives:
-- (n) the co-operation required between the mining operation and any person authorised under the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) regarding the safety of the storage, handling, transportation, and use of explosives at the mining operation, including compliance with any conditions attached to the authorisation under the Act or the Hazardous Substances and New Organisms Act 1996 of the person handling the explosive.
+- (m) a register of people at or providing a service to the mining operation who—
+  - (i) are certified handlers under the [Health and Safety at Work (Hazardous Substances) Regulations 2017](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7309400); and
+  - (ii) hold a controlled substance licence under those regulations:
+- (n) the co-operation required between the mining operation and any person authorised under the [Health and Safety at Work (Hazardous Substances) Regulations 2017](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7309400) regarding the safety of the storage, handling, transportation, and use of explosives at the mining operation, including compliance with any conditions attached to the authorisation under the Act or the Health and Safety at Work (Hazardous Substances) Regulations 2017 of the person handling the explosive.
 
 SR 2013/483 [r 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 86: amended, on 18 July 2022, by [regulation 54(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698932) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 86(m): replaced, on 18 July 2022, by [regulation 54(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698932) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 86(n): amended, on 18 July 2022, by [regulation 54(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698932) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 ### Gas outbursts
+
+<a id="LMS723655"></a>
+
+#### 86A Application
+
+[Regulation 87](#DLM6733044) applies only to any—
+
+- (a) underground mining operation; or
+- (b) tunnelling operation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 86A: inserted, on 18 July 2022, by [regulation 55](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698934) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733044"></a>
 
@@ -1958,11 +2492,11 @@ SR 2013/483 [r 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (c) evaluation of the spontaneous combustion-related history of the operation and any adjacent or prior operations in the same seam and coal measures; and
 - (d) a review of the experiences of spontaneous combustion at other underground coal mining operations.
 
-(2) The site senior executive must ensure that a determination that there is not the potential for spontaneous combustion to occur at an underground coal mining operation is reviewed at least once every 3 years following the initial determination and in the following situations:
+(2) The responsible person must ensure that a determination that there is not the potential for spontaneous combustion to occur at an underground coal mining operation is reviewed at least once every 3 years following the initial determination and in the following situations:
 
-- (a) where there is evidence that spontaneous combustion has occurred or may be occurring in a coal seam or in coal that has been extracted from a coal seam at the underground mining operation, regardless of where the extracted coal is located when the evidence of spontaneous combustion is discovered; or
-- (b) where the workings of the mining operation move into or near another coal seam that has not previously formed part of the assessment of the likelihood of spontaneous combustion occurring at the mining operation; or
-- (c) whenever an audit of the health and safety management system, or any part of it, indicates that the likelihood of spontaneous combustion occurring at the underground coal mining operation should be reassessed; or
+- (a) where there is evidence that spontaneous combustion has occurred or may be occurring in a coal seam or in coal that has been extracted from a coal seam at the operation, regardless of where the extracted coal is located when the evidence of spontaneous combustion is discovered; or
+- (b) where the workings of the operation move into or near another coal seam that has not previously formed part of the assessment of the likelihood of spontaneous combustion occurring at the operation; or
+- (c) whenever an audit of the health and safety management system, or any part of it, indicates that the likelihood of spontaneous combustion occurring at the operation should be reassessed; or
 - (d) a health and safety representative or an industry health and safety representative requests the review.
 
 (3) A person who contravenes subclause (2) commits an offence and is liable on conviction,—
@@ -1972,56 +2506,82 @@ SR 2013/483 [r 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 88(2): amended, on 18 July 2022, by [regulation 56(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698935) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 88(2)(a): amended, on 18 July 2022, by [regulation 56(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698935) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 88(2)(b): amended, on 18 July 2022, by [regulation 56(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698935) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 88(2)(c): amended, on 18 July 2022, by [regulation 56(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698935) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733047"></a>
 
 #### 89 Ongoing review of information about spontaneous combustion
 
-In addition to the requirements of [regulation 69(3)](#DLM6728592), the following must be assessed when a principal hazard management plan for spontaneous combustion is reviewed under regulation 69(1):
+In addition to complying with [regulation 69(3)](#DLM6728592), the responsible person for an underground coal mining operation must ensure that the following are assessed when a principal hazard management plan for spontaneous combustion is reviewed under regulation 69(1):
 
 - (a) available information about spontaneous combustion at underground coal mining operations; and
 - (b) emerging technology regarding the control of spontaneous combustion in underground coal mines.
 
 SR 2013/483 [r 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 89: amended, on 18 July 2022, by [regulation 57](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698936) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733048"></a>
 
 #### 90 Principal hazard management plan for spontaneous combustion
 
-The principal hazard management plan for spontaneous combustion must, at a minimum, include the following matters:
+The principal hazard management plan for spontaneous combustion at an underground coal mining operation must, at a minimum, include the following matters:
 
 - (a) a description of the characteristics of the operation as they relate to the control of spontaneous combustion at the operation:
 - (b) an inspection programme for spontaneous combustion that includes taking recordings and making a written report on findings:
 - (c) the means to ensure that all mine workers are trained in the standards and work practices that may contribute to, and in the early detection of, spontaneous combustion:
-- (d) a description of the controls in place at the mining operation to eliminate, isolate, or minimise spontaneous combustion:
+- (d) a description of the controls in place at the operation to eliminate, isolate, or minimise spontaneous combustion:
 - (e) the details of the monitoring programme to determine when the controls referred to in paragraphs (f) and (g) must be used, including—
   - (i) early detection of spontaneous combustion using gas analysis and sensory indicators:
   - (ii) the locations for continuous monitoring of gas to take place:
   - (iii) the location and calibration of gas monitoring instruments:
-  - (iv) monitoring of air flow rates and pressure differentials in the underground parts of the mining operation:
+  - (iv) monitoring of air flow rates and pressure differentials in the underground parts of the operation:
 - (f) the details of the actions to be taken in response to a spontaneous combustion event, which must include—
-  - (i) the procedure for withdrawing mine workers from the underground parts of the mining operation; and
+  - (i) the procedure for withdrawing mine workers from the underground parts of the operation; and
   - (ii) the particular responsibilities and competencies required of mine workers responding to the event:
-- (g) the procedure or processes for emergency sealing of a part or parts of the underground parts of the mining operation in response to a spontaneous combustion event, including, but not limited to, the details of the sealing procedures and seal design required to comply with [Part 9](#DLM6730611):
-- (h) the minimum amount and type of materials required for the construction of emergency seals to be kept at the mining operation, or guaranteed to be readily available to the mining operation, at all times:
+- (g) the procedure or processes for emergency sealing of a part or parts of the underground parts of the operation in response to a spontaneous combustion event, including, but not limited to, the details of the sealing procedures and seal design required to comply with [Part 9](#DLM6730611):
+- (h) the minimum amount and type of materials required for the construction of emergency seals to be kept at the operation, or guaranteed to be readily available to the operation, at all times:
 - (i) the details of any corrective action to be taken when non-conformance with the principal hazard management plan is identified.
 
 SR 2013/483 [r 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 90: amended, on 18 July 2022, by [regulation 58(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698937) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 90(d): amended, on 18 July 2022, by [regulation 58(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698937) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 90(e)(iv): amended, on 18 July 2022, by [regulation 58(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698937) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 90(f)(i): amended, on 18 July 2022, by [regulation 58(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698937) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 90(g): amended, on 18 July 2022, by [regulation 58(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698937) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 90(h): amended, on 18 July 2022, by [regulation 58(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698937) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733049"></a>
 
 #### 91 Recording of spontaneous combustion events
 
-(1) The mine operator must ensure that a record is kept of—
+(1) The mine operator of an underground coal mining operation must ensure that a record is kept of—
 
-- (a) any spontaneous combustion events that occur at or in the vicinity of the mining operation; and
+- (a) any spontaneous combustion events that occur at or in the vicinity of the operation; and
 - (b) issues, decisions, and actions, and the consequences of those actions, that arise from or are taken as a result of every spontaneous combustion event; and
-- (c) the spontaneous combustion characteristics specific to the mining operation; and
+- (c) the spontaneous combustion characteristics specific to the operation; and
 - (d) all variations from the principal hazard management plan, the causes of non-conformance, and action taken to correct variations.
 
 (2) The mine operator must ensure that the record required by subclause (1) is—
 
 - (a) made available on request to an inspector, a health and safety representative, or an industry health and safety representative; and
-- (b) kept for at least 12 months from the date on which the mining operation is abandoned.
+- (b) kept for at least 12 months from the date on which the operation is abandoned.
 
 (3) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -2030,15 +2590,24 @@ SR 2013/483 [r 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 91(1): amended, on 18 July 2022, by [regulation 59(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698938) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 91(1)(a): amended, on 18 July 2022, by [regulation 59(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698938) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 91(1)(c): amended, on 18 July 2022, by [regulation 59(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698938) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 91(2)(b): amended, on 18 July 2022, by [regulation 59(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698938) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733050"></a>
 
 ## Part 5 Principal control plans
 
 <a id="DLM6728133"></a>
 
-#### 92 Site senior executive responsible for having principal control plans
+#### 92 Responsibility for principal control plans
 
-(1) If a subpart of this Part applies to a mining operation, the site senior executive must ensure that there is a principal control plan for the mining operation that complies with that subpart.
+(1) If a subpart of this Part applies to a mining operation, the responsible person must ensure that there is a principal control plan for the mining operation that complies with that subpart.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -2047,31 +2616,42 @@ SR 2013/483 [r 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 92 heading: replaced, on 18 July 2022, by [regulation 60(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698939) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 92(1): amended, on 18 July 2022, by [regulation 60(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698939) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733051"></a>
 
-#### 93 General purpose of principal control plans
+#### 93 Purpose of principal control plans
 
-The purpose of a principal control plan is to document—
+The purpose of a principal control plan for a mining operation to which a subpart of this Part applies is to document—
 
-- (a) the systems and processes in place at the mining operation to manage hazards at the operation; and
-- (b) the measures that are necessary to manage principal hazards at the mining operation.
+- (a) the systems and processes in place at the operation to manage the hazards to which the subpart applies; and
+- (b) the measures that are necessary to manage the principal hazards to which the subpart applies.
 
-SR 2013/483 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 93: replaced, on 18 July 2022, by [regulation 61](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698941) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6730643"></a>
 
 #### 94 Review and revision of principal control plans
 
-(1) In addition to the requirements of [regulation 58](#DLM6728571), the site senior executive must ensure that each principal control plan is reviewed at least once every 2 years after the date on which the principal control plan is made.
+(1) In addition to complying with [regulation 58](#DLM6728571), the responsible person for a mining operation must ensure that each principal control plan is reviewed at least once every 2 years after the date on which the principal control plan is made.
 
-(2) In addition to the requirements of [regulation 59](#DLM6729000), the site senior executive must ensure that a principal control plan is reviewed after—
+(2) In addition to complying with [regulation 59](#DLM6729000), the responsible person for a mining operation must ensure that a principal control plan is reviewed after—
 
 - (a) the occurrence of an accident at the mining operation involving any hazard that the principal control plan was intended to manage:
 - (b) a material change in the management structure at the mining operation that may affect the principal control plan:
 - (c) a material change in plant used or installed at the mining operation that may affect the principal control plan:
 - (d) the occurrence of any other event identified in a principal control plan as requiring a review of the plan.
 
-(3) In addition to the requirements of [regulation 61](#DLM6728576), the mine operator must ensure that records of all reviews and revisions of principal control plans are kept for at least 12 months from the date on which the mining operation is abandoned.
+(3) In addition to complying with [regulation 61](#DLM6728576), the mine operator must ensure that records of all reviews and revisions of principal control plans are kept for at least 12 months from the date on which the mining operation is abandoned.
 
 (4) The mine operator must, on request, provide records relating to a review of a principal control plan to an inspector or a health and safety representative.
 
@@ -2082,6 +2662,14 @@ SR 2013/483 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 94(1): amended, on 18 July 2022, by [regulation 62(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698942) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 94(2): amended, on 18 July 2022, by [regulation 62(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698942) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 94(3): amended, on 18 July 2022, by [regulation 62(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698942) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733052"></a>
 
 #### 95 Audits of principal control plans
@@ -2091,7 +2679,7 @@ SR 2013/483 [r 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) external audits are carried out once every 3 years after the date on which the principal control plan is made; and
 - (b) the external auditors are independent of the mining operation.
 
-(2) In addition to the requirements of [regulation 61](#DLM6728576), the mine operator must ensure that results of all audits of principal control plans are kept for at least 12 months from the date on which the mining operation is abandoned.
+(2) In addition to complying with [regulation 61](#DLM6728576), the mine operator must ensure that results of all audits of principal control plans are kept for at least 12 months from the date on which the mining operation is abandoned.
 
 (3) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -2099,6 +2687,12 @@ SR 2013/483 [r 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 95(2): amended, on 18 July 2022, by [regulation 63](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698943) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733053"></a>
 
@@ -2108,9 +2702,16 @@ SR 2013/483 [r 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 96 Application
 
-This subpart applies to any mining operation where 1 or more principal hazards have been identified that may involve hazards or controls of a mechanical type.
+This subpart applies to any of the following operations where 1 or more principal hazards have been identified that may involve hazards or controls of a mechanical type:
 
-SR 2013/483 [r 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+- (a) underground mining operations:
+- (b) tunnelling operations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 96: replaced, on 18 July 2022, by [regulation 64](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698945) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733055"></a>
 
@@ -2161,11 +2762,18 @@ The mechanical engineering control plan must, at a minimum, address the followin
   - (ii) limiting the use of diesel engine plant and installations in the underground parts of an underground coal mining operation to diesel engine plant and installations that are approved for use in an underground coal mining operation:
   - (iii) where diesel engines are used on plant underground, the fitting of such plant with steel fuel tanks, automatic fire suppression of adequate delivery means and capacity, and a ready method of battery isolation:
   - (iv) the maintenance of explosion-protected plant in an explosion-protected state:
-- (j) the use of fire-resistant hydraulic fluids in high-risk applications underground in an underground mining operation or tunnelling operation:
-- (k) the engine management systems used to control diesel pollutants emitted underground in an underground mining operation or tunnelling operation:
+- (j) the use of fire-resistant hydraulic fluids in high-risk applications underground:
+- (k) the engine management systems used to control diesel pollutants emitted underground:
 - (l) the arrangements for hot work to be done safely, including any restrictions or any approval system approved by WorkSafe for doing hot work applicable under [regulation 161](#DLM6730601).
 
 SR 2013/483 [r 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 98(j): amended, on 18 July 2022, by [regulation 65](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698946) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 98(k): amended, on 18 July 2022, by [regulation 65](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698946) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733057"></a>
 
@@ -2175,12 +2783,16 @@ SR 2013/483 [r 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 99 Application
 
-This subpart applies to—
+This subpart applies to any of the following operations where 1 or more principal hazards have been identified that may involve hazards or controls of an electrical type:
 
-- (a) any mining operation where 1 or more principal hazards have been identified that may involve hazards or controls of an electrical type; and
-- (b) any underground mining operation or tunnelling operation.
+- (a) underground mining operations:
+- (b) tunnelling operations.
 
-SR 2013/483 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 99: replaced, on 18 July 2022, by [regulation 66](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698948) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733059"></a>
 
@@ -2192,18 +2804,18 @@ SR 2013/483 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) the prevention of fires being ignited by electrical energy:
 - (c) the prevention of electrical plant being unintentionally operated:
 - (d) the provision of electrical safeguards for electrical and non-electrical hazards with a probability of failure appropriate to the likelihood of the hazard occurring and the severity of injury or illness that could result:
-- (e) the competencies required of mine workers carrying out electrical work at the mining operation:
+- (e) the competencies required of mine workers carrying out electrical work at the operation:
 - (f) the reliability of electrical plant and installations used in the monitoring and control of hazards and of electronic communication equipment:
 - (g) the use of a maintenance management system that includes the keeping of commissioning, inspection, and test reports and certification documentation of electrical plant and installations throughout the life cycle of the plant and installations:
 - (h) safe working practices for working on high voltage installations:
-- (i) any other requirements of these regulations relating to the management of the safety of electrical plant and installations and electrical engineering practices, and any requirements of regulations made under the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) relevant to the use of electricity at the mining operation.
+- (i) any other requirements of these regulations relating to the management of the safety of electrical plant and installations and electrical engineering practices, and any requirements of regulations made under the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) relevant to the use of electricity at the operation.
 
-(2) In the case of an underground mining operation or tunnelling operation, the electrical engineering control plan must, in addition to the matters in subclause (1), include provision for—
+(2) The electrical engineering control plan must, in addition to the matters in subclause (1), include provision for—
 
-- (a) the design, installation, operation, and maintenance of electrical plant and installations at the mining operation, to minimise the potential impacts from voltage rise due to lightning, static electricity, voltage surges, and other transient voltages to within acceptable limits, including—
+- (a) the design, installation, operation, and maintenance of electrical plant and installations at the operation, to minimise the potential impacts from voltage rise due to lightning, static electricity, voltage surges, and other transient voltages to within acceptable limits, including—
   - (i) the prevention of the ignition of gas by a static charge:
-  - (ii) the prevention of the effects of lightning being transferred to the underground parts of the mining operation:
-- (b) the safe operation of every electrical control system at the mining operation under all operating conditions, including instability or failure of the electricity supply:
+  - (ii) the prevention of the effects of lightning being transferred to the underground parts of the operation:
+- (b) the safe operation of every electrical control system at the operation under all operating conditions, including instability or failure of the electricity supply:
 - (c) the isolation of the supply of electricity to all electrical plant or installations in the event of—
   - (i) unsafe electrical plant or installations being detected; or
   - (ii) unsafe electrical practices being detected:
@@ -2215,23 +2827,23 @@ SR 2013/483 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (ii) use of electrical test equipment, including instruments:
   - (iii) work near overhead power lines and cables:
   - (iv) treatment of electric shocks and electric burns:
-- (h) the security and maintenance of the mining operation’s electrical control system software and control circuits, including—
+- (h) the security and maintenance of the operation’s electrical control system software and control circuits, including—
   - (i) controlling the modification of the software and circuits:
   - (ii) keeping records of any modifications:
-- (i) the safe use of lasers, including fibre-optic equipment, at the mining operation.
+- (i) the safe use of lasers, including fibre-optic equipment, at the operation.
 
 (3) In the case of an underground coal mining operation, the electrical engineering control plan must, in addition to the matters in subclauses (1) and (2), provide for—
 
 - (a) the prevention of electrical energy acting as an ignition source for gas or coal dust explosions:
 - (b) for each explosion risk zone, ensuring the use only of electrical plant and installations, including cables and electrical plant on diesel vehicles, that are appropriate to the explosion risk zone in which they are located or being used:
 - (c) the approval system approved by WorkSafe under which live electrical work may be carried out:
-- (d) the isolation of the supply of electricity to the underground parts of the mining operation, but not the supply to safety-critical equipment, in the event of the following circumstances:
+- (d) the isolation of the supply of electricity to the underground parts of the operation, but not the supply to safety-critical equipment, in the event of the following circumstances:
   - (i) the presence of methane levels at or above,—
     - (A) in a NERZ, 0.5%:
     - (B) in an ERZ1, 1.25%:
   - (ii) if ventilation falls below the specified quantity set by the electrical engineering control plan:
-- (e) the safe restoration of the supply of electricity to the underground parts of the mining operation by a competent person:
-- (f) the plant and procedures used to ensure that, in the event of a failure of the main ventilation system, the supply of electricity entering the underground parts of the mining operation (other than power to plant or installations that have been designed so that they are incapable of producing heat or sparks sufficient to ignite an explosive atmosphere)—
+- (e) the safe restoration of the supply of electricity to the underground parts of the operation by a competent person:
+- (f) the plant and procedures used to ensure that, in the event of a failure of the main ventilation system, the supply of electricity entering the underground parts of the operation (other than power to plant or installations that have been designed so that they are incapable of producing heat or sparks sufficient to ignite an explosive atmosphere)—
   - (i) is automatically and systematically isolated:
   - (ii) is incapable of being restored before the main ventilation system is repaired and restarted:
   - (iii) is not restored until a competent person determines it is safe to do so.
@@ -2239,6 +2851,22 @@ SR 2013/483 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (4) For the purpose of this regulation, **works** has the meaning given to it in [section 2](../../../act/public/1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992.
 
 SR 2013/483 [r 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 100(1)(e): amended, on 18 July 2022, by [regulation 67(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698949) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 100(1)(i): amended, on 18 July 2022, by [regulation 67(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698949) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 100(2): amended, on 18 July 2022, by [regulation 67(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698949) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 100(2)(a): amended, on 18 July 2022, by [regulation 67(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698949) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 100(2)(a)(ii): amended, on 18 July 2022, by [regulation 67(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698949) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 100(2)(b): amended, on 18 July 2022, by [regulation 67(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698949) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 100(2)(h): amended, on 18 July 2022, by [regulation 67(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698949) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 100(2)(i): amended, on 18 July 2022, by [regulation 67(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698949) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 100(3)(d): amended, on 18 July 2022, by [regulation 67(5)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698949) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 100(3)(e): amended, on 18 July 2022, by [regulation 67(5)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698949) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 100(3)(f): amended, on 18 July 2022, by [regulation 67(5)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698949) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733061"></a>
 
@@ -2317,10 +2945,10 @@ SR 2013/483 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 104 Consultation with emergency services
 
-(1) When developing an emergency management control plan, the site senior executive must consult—
+(1) When developing an emergency management control plan, the responsible person for a mining operation must consult—
 
 - (a) fire, police, and ambulance emergency services that have responsibility for the area in which the mining operation is located; and
-- (b) in the case of a coal mining operation, an underground metalliferous mining operation, or a tunnelling operation where a tunnel is intended to be 150 metres or more in length, the Mines Rescue Trust.
+- (b) in the case of a coal mining operation, an underground metalliferous mining operation, or a tunnelling operation where a tunnel is intended to be 150 metres or more in length, the Mines Rescue Trust Board.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -2328,6 +2956,13 @@ SR 2013/483 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $30,000.
 
 SR 2013/483 [r 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 104(1): amended, on 18 July 2022, by [regulation 68(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698950) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 104(1)(b): amended, on 18 July 2022, by [regulation 68(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698950) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733066"></a>
 
@@ -2341,14 +2976,14 @@ SR 2013/483 [r 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (d) the use of communication systems in emergencies at the mining operation:
 - (e) the giving of timely notice, information, and warnings about emergencies to anyone potentially affected by an emergency at the mining operation, including to the persons nominated as next of kin by mine workers:
 - (f) measures to be taken to isolate an area of the mining operation affected by an emergency:
-- (g) the availability of the Mines Rescue Trust and other emergency services to respond to an emergency at the mining operation:
+- (g) the availability of the Mines Rescue Trust Board and other emergency services to respond to an emergency at the mining operation:
 - (h) the means to locate and account for people at the mining operation in the event of an emergency at the mining operation:
 - (i) the maintenance of an accurate record of all people underground at a mining operation at all times and their likely location, and the availability of that record for the purposes of responding to emergencies at the mining operation:
 - (j) the evacuation of the mining operation in an emergency, including the conditions that will prompt withdrawal of mine workers from the mining operation where there is an imminent risk of injury or illness to mine workers:
 - (k) appropriate transportation from the mining operation:
 - (l) first-aid arrangements at the mining operation, including first-aid equipment, facilities, and services and the mine workers who are qualified to provide first aid:
 - (m) provision for all aspects of firefighting, including adequate and compatible firefighting equipment, procedures for firefighting, and training mine workers in firefighting:
-- (n) a procedure to ensure prompt notification of all relevant emergency services and the Mines Rescue Trust.
+- (n) a procedure to ensure prompt notification of all relevant emergency services and the Mines Rescue Trust Board.
 
 (2) In the case of an underground mining operation or tunnelling operation, the emergency management control plan must, in addition to the matters in subclause (1), include provision for ensuring—
 
@@ -2370,11 +3005,18 @@ SR 2013/483 [r 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 105(1)(g): amended, on 18 July 2022, by [regulation 69](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698951) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 105(1)(n): amended, on 18 July 2022, by [regulation 69](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698951) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733067"></a>
 
 #### 106 Testing, etc, of emergency management control plan
 
-(1) In addition to the requirements of [regulation 94](#DLM6730643), the site senior executive must ensure that—
+(1) In addition to complying with [regulation 94](#DLM6730643), the responsible person for a mining operation must ensure that—
 
 - (a) the emergency management control plan is regularly tested—
   - (i) using practice drills; and
@@ -2386,7 +3028,7 @@ SR 2013/483 [r 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) effectively implement the emergency management control plan; and
 - (b) keep facilities and equipment regularly inspected and maintained in a fully operational condition.
 
-(3) In addition to the requirements of [regulation 62](#DLM6728578), the site senior executive must ensure that a copy of the current emergency management control plan is given to the Mines Rescue Trust, where relevant, and other emergency services referred to in [regulation 104](#DLM6730645).
+(3) In addition to complying with [regulation 62](#DLM6728578), the responsible person for a mining operation must ensure that a copy of the current emergency management control plan is given to the Mines Rescue Trust Board, where relevant, and other emergency services referred to in [regulation 104](#DLM6730645).
 
 (4) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -2394,6 +3036,13 @@ SR 2013/483 [r 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106(1): amended, on 18 July 2022, by [regulation 70(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698952) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 106(3): replaced, on 18 July 2022, by [regulation 70(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698952) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733068"></a>
 
@@ -2443,12 +3092,18 @@ SR 2013/483 [r 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 109 Worker participation practices must be documented
 
-(1) A mine operator must document the worker participation practices it is required to have under [section 61](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976960) of the Act.
+(1) A mine operator, a quarry operator, or an alluvial mine operator must document the worker participation practices it is required to have under [section 61](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976960) of the Act.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $6,000:
 - (b) for any other person, to a fine not exceeding $30,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 109(1): amended, on 18 July 2022, by [regulation 71](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698953) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6730658"></a>
 
@@ -2460,9 +3115,15 @@ SR 2013/483 [r 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) coal mine underviewer:
 - (c) coal mine deputy.
 
-(2) In addition to the requirements of subclause (1), an industry health and safety representative must have successfully completed any other competency requirements for an industry health and safety representative that are prescribed by WorkSafe under [regulation 34](#DLM6728155).
+(2) In addition to complying with subclause (1), an industry health and safety representative must have successfully completed any other competency requirements for an industry health and safety representative that are prescribed by WorkSafe under [regulation 34](#DLM6728155).
 
 SR 2013/483 [r 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 110(2): amended, on 18 July 2022, by [regulation 72](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698954) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733072"></a>
 
@@ -2513,13 +3174,23 @@ The information required to be contained in the register required under [clause 
 
 SR 2013/483 [r 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
-### Action following reporting of hazard by mine worker
+### Action following reporting of hazard by mine worker, quarry worker, or alluvial mine worker
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 18 July 2022, by [regulation 73](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698955) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6730664"></a>
 
-#### 114 Mine operator must investigate reported hazard
+#### 114 Relevant operator must investigate reported hazard
 
-(1) If a mine worker reports the existence of a hazard in the mining operation, including (without limitation) any action done or not done in contravention of any system, procedure, or other risk-control measure in place at the mining operation to control a hazard, the mine operator must ensure that the report is investigated.
+(1) If the existence of a hazard, including (without limitation) any action done or not done in contravention of any system, procedure, or other risk-control measure in place at a mining operation, a quarrying operation, or an alluvial mining operation to control a hazard, is reported by—
+
+- (a) a mine worker, in relation to a hazard in a mining operation, the mine operator must ensure that the report is investigated:
+- (b) a quarry worker, in relation to a hazard in a quarrying operation, the quarry operator must ensure that the report is investigated:
+- (c) an alluvial mine worker, in relation to a hazard in an alluvial mining operation, the alluvial mine operator must ensure that the report is investigated.
 
 (2) The investigation must be completed as soon as practicable, having regard to the seriousness of the hazard.
 
@@ -2530,11 +3201,18 @@ SR 2013/483 [r 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 114 heading: amended, on 18 July 2022, by [regulation 74(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698956) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 114(1): replaced, on 18 July 2022, by [regulation 74(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698956) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733078"></a>
 
-#### 115 Mine operator must advise mine worker of result of investigation
+#### 115 Relevant operator must advise worker of result of investigation
 
-(1) When the investigation required by [regulation 114](#DLM6730664) is completed, the mine operator must ensure that the mine worker who reported the hazard is promptly advised of the result of the investigation.
+(1) When the investigation required by [regulation 114](#DLM6730664) is completed, the relevant operator must ensure that the worker who reported the hazard is promptly advised of the result of the investigation.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -2542,6 +3220,14 @@ SR 2013/483 [r 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 115 heading: amended, on 18 July 2022, by [regulation 75(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698957) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 115(1): amended, on 18 July 2022, by [regulation 75(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698957) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 115(1): amended, on 18 July 2022, by [regulation 75(2)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698957) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733079"></a>
 
@@ -2563,8 +3249,12 @@ SR 2013/483 [r 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) The mine operator must ensure that—
 
-- (a) no person enters an area of the mining operation that has unsupported ground or strata unless that person is installing or supervising the installation of ground or strata support; and
-- (b) where any mine worker who is installing or supervising the installation of ground or strata support will be exposed to a hazard associated with unsupported ground or strata, temporary support is provided to protect that mine worker from the hazard.
+- (a) no person enters an area of the operation that has unsupported ground or unstable strata unless that person is—
+  - (i) installing or supervising the installation of ground or strata support; or
+  - (ii) undertaking or supervising slope stabilisation; and
+- (b) temporary support is provided to protect a mine worker from a hazard associated with unsupported ground or unstable strata when the worker is—
+  - (i) installing or supervising the installation of ground or strata support; or
+  - (ii) undertaking or supervising slope stabilisation.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -2573,14 +3263,20 @@ SR 2013/483 [r 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 117(1): replaced, on 18 July 2022, by [regulation 76](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698958) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733081"></a>
 
 #### 118 Obligations relating to ground or strata support
 
-(1) The manager must ensure—
+(1) The mine manager must ensure that—
 
-- (a) that suitable ground or strata support methods are designed and implemented for all working areas, in accordance with [regulation 117](#DLM6730669); and
-- (b) that plans showing the ground or strata support arrangements put in place are displayed in locations readily accessible to all mine workers.
+- (a) suitable ground or strata support arrangements, or slope stabilisation arrangements, are designed and implemented for all working areas, in accordance with [regulation 117](#DLM6730669); and
+- (b) plans showing the ground or strata support arrangements, or slope stabilisation arrangements, that are put in place are displayed in locations readily accessible to all mine workers.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -2588,6 +3284,12 @@ SR 2013/483 [r 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 118(1): replaced, on 18 July 2022, by [regulation 77](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698959) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 ### Roads and other vehicle operating areas
 
@@ -2653,7 +3355,9 @@ SR 2013/483 [r 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) The mine operator must ensure that—
 
-- (a) no person uses, handles, or issues explosives at the mining operation unless the person meets the requirements of an approved handler for the purposes of the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
+- (a) no person uses, handles, or issues explosives at the mining operation unless the person—
+  - (i) is a certified handler for the purposes of the [Health and Safety at Work (Hazardous Substances) Regulations 2017](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7309400); and
+  - (ii) holds a controlled substance licence under those regulations:
 - (b) explosives used at the mining operation are—
   - (i) authorised for use by the mine operator:
   - (ii) stable:
@@ -2670,6 +3374,12 @@ SR 2013/483 [r 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 122(1)(a): replaced, on 18 July 2022, by [regulation 78](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698960) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 ### Conveyor belts
 
@@ -2748,24 +3458,29 @@ SR 2013/483 [r 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM6733096"></a>
 
-#### 127 Mine worker health monitoring
+#### 127 Medical examination of workers
 
-(1) The mine operator must offer medical examinations to each mine worker at the following times:
+(1) The operator of a mining operation, a quarrying operation, or an alluvial mining operation must offer medical examinations to each mine worker, quarry worker, and alluvial mine worker at the following times:
 
-- (a) immediately before the mine worker starts work at the mining operation; and
-- (b) immediately before the mine worker ceases working at the mining operation, if the mine worker has not been examined within the 12 months before that date; and
-- (c) periodically throughout the time that the mine worker is working at the mining operation, but no less than once every 5 years.
+- (a) immediately before the worker starts work at the operation; and
+- (b) immediately before the worker ceases working at the operation, if the worker has not been examined within the 12 months before that date; and
+- (c) periodically throughout the time that the worker is working at the operation, but no less than once every 5 years.
 
-(2) If a mine worker wishes to be examined, the mine operator must ensure that the mine worker is examined, at the expense of the mine operator, by a medical practitioner or nurse chosen after consultation with the mine worker.
+(2) If a worker wishes to be examined, the relevant operator must ensure that the worker is examined, at the expense of the relevant operator, by a medical practitioner or nurse chosen after consultation with the worker.
 
-(3) The purpose of the examinations is to establish the level of health of the mine worker at each of the points in time specified in subclause (1) as it relates to the work that the worker is performing at the mining operation at that time.
+(3) The purpose of the examinations is to establish the worker’s level of health at each of the points in time specified in subclause (1) as it relates to the work that the worker is performing at the operation at that time.
 
-(4) The mine operator must ensure that—
+(4) The relevant operator must ensure that—
 
-- (a) the records of the monitoring done in accordance with this regulation are made available to WorkSafe on request (ensuring that no record identifies, or discloses anything about, any individual mine worker except with the mine worker's consent); and
-- (b) the records of the monitoring done in accordance with this regulation in relation to each mine worker are kept,—
-  - (i) for any hazard the worker may have been exposed to that is known to have a cumulative or delayed effect, for at least 30 years following the making of the record; and
-  - (ii) for all other hazards, for at least 7 years after the record is made or until the mine worker to whom the record relates stops working at the mining operation, whichever is the later.
+- (a) the records of the medical examinations are made available to WorkSafe on request (ensuring that no record made available to WorkSafe identifies, or discloses anything about, any individual worker except with the worker’s consent); and
+- (b) the records of the medical examinations in relation to each worker are kept,—
+  - (i) for any hazard the worker may have been exposed to that is known to have a cumulative or delayed effect, for at least 30 years after the record is made; and
+  - (ii) for all other hazards, for at least 7 years after the record is made or until the worker to whom the record relates ceases working at the operation, whichever is later.
+
+(4A) In this regulation, **alluvial mine worker**, **mine worker**, and **quarry worker**—
+
+- (a) have the same meanings as in [regulation 3(1)](#DLM6732687); but
+- (b) do not include a worker who works in the mine or quarry (as applicable) from time to time on a casual basis unless the worker is carrying out work that exposes the worker to hazards at the operation on a frequent or regular basis.
 
 (5) A person who contravenes subclause (1), (2), or (4) commits an offence and is liable on conviction,—
 
@@ -2776,42 +3491,51 @@ SR 2013/483 [r 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 127 heading: replaced, on 18 July 2022, by [regulation 79(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698964) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 127(1): replaced, on 18 July 2022, by [regulation 79(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698964) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 127(2): replaced, on 18 July 2022, by [regulation 79(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698964) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 127(3): replaced, on 18 July 2022, by [regulation 79(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698964) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 127(4): replaced, on 18 July 2022, by [regulation 79(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698964) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 127(4A): inserted, on 18 July 2022, by [regulation 79(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698964) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733097"></a>
 
-#### 128 Mine workers to be given results of monitoring
+#### 128 Workers to be given results of monitoring
 
-(1) This regulation applies to the results of any monitoring of any mine worker or any mining operation undertaken in compliance with the Act or regulations made under the Act if the monitoring was—
+(1) This regulation applies to the results of any monitoring of the health of any mine worker, quarry worker, or alluvial mine worker, or of the conditions at any mining operation, quarrying operation, or alluvial mining operation, undertaken in compliance with the Act or any regulations made under the Act if the monitoring was—
 
-- (a) undertaken by or on behalf of a mine operator; or
-- (b) undertaken by or on behalf of a department (as defined in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020) or WorkSafe and the results have been given to a mine operator.
+- (a) undertaken by or on behalf of a relevant operator; or
+- (b) undertaken by or on behalf of a department (as defined in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020) or WorkSafe and the results have been given to a relevant operator.
 
-(2) Subject to subclause (3), a mine operator must ensure that—
+(2) Subject to subclause (3), the relevant operator must ensure that—
 
-- (a) every mine worker is given all results to which this regulation applies of monitoring of the mine worker (whether as an individual or as one of a number of mine workers) in relation to health or safety; and
-- (b) all mine workers are given all results to which this regulation applies of general monitoring of—
-  - (i) conditions in the mining operation; or
-  - (ii) the health or safety of mine workers there.
+- (a) every worker is given all results of monitoring of the worker’s health (whether as an individual or as one of a group of workers); and
+- (b) all workers are given all results of general monitoring of—
+  - (i) conditions at the operation; or
+  - (ii) the health or safety of workers there.
 
-(3) A mine operator must ensure that all information that identifies, or discloses anything about, any individual mine worker is omitted from all results to which this regulation applies given to any individual mine worker or any group of mine workers.
+(3) The relevant operator must ensure that, when giving results to any individual worker or any group of workers, all information that identifies or discloses anything about any individual worker is omitted from the results.
 
 (4) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-1992 No 96 [s 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
-
 <details><summary>Amendment history</summary>
 
-- Regulation 128(1)(b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Regulation 128: replaced, on 18 July 2022, by [regulation 80](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698966) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 
 </details>
 
 <a id="DLM6733098"></a>
 
-#### 129 Records to be kept and provided to mine workers
+#### 129 Records to be kept and provided to workers
 
-(1) The mine operator must ensure that records of first aid provided to mine workers who are seriously injured at the mining operation are kept for at least 7 years after the incident occurred.
+(1) The operator of a mining operation, a quarrying operation, or an alluvial mining operation must ensure that records of first aid provided to workers who are seriously injured at the operation are kept for at least 7 years after the date on which the incident that caused the injury occurred.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -2819,6 +3543,13 @@ SR 2013/483 [r 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $30,000.
 
 SR 2013/483 [r 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 129 heading: amended, on 18 July 2022, by [regulation 81(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698967) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 129(1): replaced, on 18 July 2022, by [regulation 81(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698967) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6730609"></a>
 
@@ -2841,19 +3572,19 @@ SR 2013/483 [r 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (1) The mine operator must ensure that,—
 
 - (a) for an underground coal mining operation, the underviewer is made aware of any actual or suspected unplanned fall of rock or coal; or
-- (b) for an underground metalliferous mining operation, the supervisor is made aware of any actual or suspected unplanned fall of rock or coal.
+- (b) for an underground metalliferous mining operation, the supervisor is made aware of any actual or suspected unplanned fall of rock.
 
 (2) Without limiting [regulation 228(2)](#DLM6730689), the mine operator must ensure—
 
 - (a) that every report by a mine worker about an unplanned fall of rock or coal is assessed to determine whether the fall of rock or coal could have resulted in serious injury to a mine worker had the circumstances been different; and
 - (b) if the fall of rock or coal could have resulted in serious injury to a mine worker had the circumstances been different, that an investigation is carried out.
 
-(3) If the investigation reveals that the cause of the ground or strata control is attributable, in part or in full, to a ground or strata support design fault, the mine operator must ensure that the design is reviewed by a competent person who—
+(3) If the investigation reveals that the cause of the ground or strata failure is attributable, in part or in full, to a ground or strata support design fault, the mine operator must ensure that the design is reviewed by a competent person who—
 
 - (a) is independent of the mining operation; and
 - (b) was not involved in the development of the original ground or strata design.
 
-(4) In addition to the requirements of [regulation 61](#DLM6728576), the mine operator must ensure that the records of any ground or strata failure that caused or had the potential to cause serious injury to any person (including records of the investigation into the causes of the failure) are kept at least until the date that is 12 months from the date on which the mining operation is abandoned.
+(4) In addition to complying with [regulation 61](#DLM6728576), the mine operator must ensure that the records of any ground or strata failure that caused or had the potential to cause serious injury to any person (including records of the investigation into the causes of the failure) are kept at least until the date that is 12 months from the date on which the mining operation is abandoned.
 
 (5) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -2861,6 +3592,14 @@ SR 2013/483 [r 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 131(1)(b): amended, on 18 July 2022, by [regulation 82(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698968) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 131(3): amended, on 18 July 2022, by [regulation 82(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698968) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 131(4): amended, on 18 July 2022, by [regulation 82(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698968) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 ### Inundation and inrush
 
@@ -2923,7 +3662,7 @@ SR 2013/483 [r 134](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) first, if possible, the hole is stopped up immediately; and
 - (b) secondly, the underviewer, in the case of an underground coal mining operation, or the supervisor, in the case of an underground metalliferous mining operation or tunnelling operation, and then the manager are notified.
 
-(2) The site senior executive must promptly notify WorkSafe of an incident described in subclause (1).
+(2) The responsible person for the operation must promptly notify WorkSafe of an incident described in subclause (1).
 
 (3) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -2931,6 +3670,12 @@ SR 2013/483 [r 134](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 135(2): amended, on 18 July 2022, by [regulation 83](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698969) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733105"></a>
 
@@ -2969,14 +3714,26 @@ SR 2013/483 [r 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) suitable for the purpose; and
 - (b) ready for immediate use.
 
-(2) The mine operator must ensure that the requirements in [Schedule 3](#DLM6730701) are complied with in respect of vertical shafts of a depth greater than 60 metres and slopes.
+(2) The mine operator must ensure that any equipment complies with the applicable requirements in [Schedule 3](#DLM6730701) if the equipment—
 
-(3) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
+- (a) is used to raise or lower mine workers, coal, minerals, or material; and
+- (b) is installed—
+  - (i) for use in a vertical shaft that is more than 60 metres deep; or
+  - (ii) for use on a slope.
+
+(3) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 138(2): replaced, on 18 July 2022, by [regulation 84(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698970) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 138(3): amended, on 18 July 2022, by [regulation 84(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698970) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733108"></a>
 
@@ -3030,7 +3787,7 @@ SR 2013/483 [r 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (1) The mine operator must ensure, in relation to the underground mining operation or tunnelling operation, that—
 
 - (a) there is fresh air at the commencement of every section of the workings that has a working face; and
-- (b) the humidity of the air is maintained at such a level as to minimise the likelihood of heat stress; and
+- (b) the temperature and humidity of the air is maintained at such a level as to minimise the likelihood of heat stress; and
 - (c) measurements to ensure compliance with this regulation are made at suitable intervals, and at suitable locations, using methods and measuring devices capable of giving accurate results; and
 - (d) there is no recirculation of air within a working face other than through a scrubber fan.
 
@@ -3040,6 +3797,12 @@ SR 2013/483 [r 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 141(1)(b): amended, on 18 July 2022, by [regulation 85](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698971) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733111"></a>
 
@@ -3552,7 +4315,7 @@ SR 2013/483 [r 169](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 170 Escapeways in underground coal mining operation
 
-(1) The mine operator of an underground coal mining operation must ensure that the mining operation has at least 2 exits trafficable on foot (**escapeways**) to the surface that are separated in a way that prevents any reasonably foreseeable event happening in 1 of the escapeways that may stop a person from being able to escape through the other escapeway.
+(1) The mine operator of an underground coal mining operation must ensure that the operation has at least 2 escapeways to the surface that are separated from each other in a way that ensures that any reasonably foreseeable event happening in 1 of the escapeways cannot prevent persons from escaping through the other escapeway.
 
 (2) The mine operator must ensure each ERZ1 at the underground coal mining operation in which a mine worker works has 2 escapeways leading to the surface or to a refuge.
 
@@ -3575,6 +4338,37 @@ SR 2013/483 [r 169](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 170(1): replaced, on 18 July 2022, by [regulation 86](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698972) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS723948"></a>
+
+#### 170A Developing escapeways in new underground coal mining operation
+
+(1) This regulation—
+
+- (a) sets out escapeway requirements for an underground coal mining operation that is being developed and has not yet commenced production mining; and
+- (b) ceases to apply when the operation reaches the target coal seam and commences extracting coal from it.
+
+(2) The mine operator must, as soon as possible, ensure that 2 escapeways are installed that—
+
+- (a) need not be separated from each other as required by [regulation 170(1)](#DLM6730699); but
+- (b) comply with [regulation 170(4)(c), (d), and (e)](#DLM6730699).
+
+(3) A person who contravenes this regulation commits an offence and is liable on conviction,—
+
+- (a) for an individual, to a fine not exceeding $10,000:
+- (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 170A: inserted, on 18 July 2022, by [regulation 87](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698974) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733135"></a>
 
@@ -3600,20 +4394,38 @@ SR 2013/483 [r 171](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 172 Additional requirements for escapeways in underground metalliferous mining operations
 
-(1) The mine operator of an underground metalliferous mining operation must ensure that, before stoping operations start at the mining operation, the operation has at least 2 exits trafficable on foot (**escapeways**) or shafts that comply with [regulation 138](#DLM6730745) and that—
+(1) The mine operator of an underground metalliferous mining operation must ensure that, before stoping operations start at the operation, the operation has at least—
 
-- (a) are accessible from all stoping operations and lead to the surface; and
-- (b) are located strategically in response to the hazards that may arise at the mining operation and that will require evacuation; and
-- (c) allow for the passage of rescuers and rescue equipment, including stretchers; and
-- (d) are separated in such a way that a reasonably foreseeable event happening in one of the escapeways would not prevent persons escaping through the other escapeway; and
-- (e) are maintained in a safe, accessible, and usable condition.
+- (a) 2 exits trafficable on foot (**escapeways**); or
+- (b) 2 or more shafts that comply with [regulation 138](#DLM6730745); or
+- (c) 1 escapeway and 1 shaft that complies with [regulation 138](#DLM6730745).
 
-(2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
+(1A) For the purposes of subclause (1),—
+
+- (a) the mine operator must determine whether an exit is trafficable on foot by undertaking a risk assessment that includes—
+  - (i) consideration of the standard of any ladders in the escapeway; and
+  - (ii) if there is a shaft as well as an escapeway, consideration of whether a winder is required; and
+- (b) the mine operator must ensure that an escapeway or a shaft—
+  - (i) is accessible from all stoping operations, and leads to the surface; and
+  - (ii) is located strategically in response to the hazards that may arise at the mining operation and that may require evacuation; and
+  - (iii) allows for the passage of rescuers and rescue equipment, including stretchers; and
+  - (iv) is separated in such a way that a reasonably foreseeable event in one escapeway or shaft would not prevent persons from escaping through the other escapeway or shaft; and
+  - (v) is maintained in a safe, accessible, and usable condition.
+
+(2) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 172](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 172(1): replaced, on 18 July 2022, by [regulation 88(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698976) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 172(1A): inserted, on 18 July 2022, by [regulation 88(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698976) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 172(2): amended, on 18 July 2022, by [regulation 88(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698976) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733138"></a>
 
@@ -3742,12 +4554,12 @@ SR 2013/483 [r 179](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM6732082"></a>
 
-#### 180 Sealed goafs
+#### 180 Sealed worked-out areas
 
-(1) If an underground coal mining operation has a sealed goaf, the mine operator must ensure that appropriate steps are taken to control any hazards that may be presented or caused by the emission of methane and noxious gases from the sealed goaf, including by—
+(1) If an underground coal mining operation has a sealed worked-out area, the mine operator must ensure that appropriate steps are taken to control any hazards that may be presented or caused by the emission of methane and noxious gases from the sealed worked-out area, including by—
 
 - (a) preventing intake air from travelling across the face of a permanent seal at the mining operation; or
-- (b) minimising the risks of inrush and leakage of atmospheric contaminants from sealed goaf areas and abandoned or sealed workings into intake airways, which must include—
+- (b) minimising the risks of inrush and leakage of atmospheric contaminants from sealed worked-out areas and abandoned or sealed workings into intake airways, which must include—
   - (i) use of no less than a type C seal; and
   - (ii) minimising leakage through seals; and
   - (iii) preventing damage to seals; and
@@ -3768,11 +4580,20 @@ SR 2013/483 [r 179](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 180](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 180 heading: amended, on 18 July 2022, by [regulation 89(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698977) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 180(1): amended, on 18 July 2022, by [regulation 89(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698977) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 180(1): amended, on 18 July 2022, by [regulation 89(2)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698977) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 180(1)(b): amended, on 18 July 2022, by [regulation 89(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698977) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733145"></a>
 
 #### 181 Position and electricity supply of main ventilation fan
 
-(1) The mine operator must ensure that no main ventilation fan is located in the underground parts of the mining operation.
+(1) The mine operator must ensure that no main ventilation fan is located in the underground parts of the underground coal mining operation.
 
 (2) The mine operator must ensure that the supply of electricity to the main ventilation fan does not enter into or travel through the underground parts of the mining operation.
 
@@ -3782,6 +4603,12 @@ SR 2013/483 [r 180](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 181](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 181(1): amended, on 18 July 2022, by [regulation 90](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698978) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732087"></a>
 
@@ -3800,9 +4627,11 @@ SR 2013/483 [r 182](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 183 Standards for sealing
 
-(1) The mine operator must ensure that a seal installed at the mining operation is of the following types or higher:
+(1) The mine operator must ensure that a seal installed at the underground coal mining operation is of the following types or higher:
 
-- (a) if the level of naturally occurring methane at the mine is insufficient to reach the lower explosive limit for the gas under any circumstances, type B:
+- (a) if the level of naturally occurring methane at the mine is insufficient to reach the lower explosive limit for the gas in any circumstances,—
+  - (i) type B; or
+  - (ii) an alternative seal approved by WorkSafe under [regulation 183A](#LMS724289):
 - (b) if a mine worker or mine workers may remain underground when an explosive atmosphere exists and there is a possibility of spontaneous combustion, spark, or another ignition source, type D:
 - (c) in any other situation relating to an underground part of the mining operation, type C:
 - (d) for sealing the entrance to the underground parts of the mining operation, type E.
@@ -3814,6 +4643,43 @@ SR 2013/483 [r 182](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 183](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 183(1): amended, on 18 July 2022, by [regulation 91(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698979) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 183(1)(a): replaced, on 18 July 2022, by [regulation 91(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698979) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS724289"></a>
+
+#### 183A Alternative to type B seal
+
+(1) A mine operator who considers it is not appropriate to install a type B seal at an underground coal mining operation for the purposes of [regulation 183(1)(a)](#DLM6732084) may apply to WorkSafe for approval to install an alternative seal at the mining operation.
+
+(2) An application for approval to install an alternative seal must—
+
+- (a) specify the mining operation at which the alternative seal would, if approved, be installed; and
+- (b) include the results of a risk assessment of installing a type B seal at the mining operation.
+
+(3) WorkSafe must only approve an alternative seal if, after considering the risk assessment included with the application,—
+
+- (a) it is satisfied that the alternative seal will not materially increase the risk to any person; and
+- (b) it is satisfied that the alternative seal is appropriate to address any risks identified in the risk assessment; and
+- (c) it considers that installing a type B seal may not address the risks identified in the risk assessment.
+
+(4) A mine operator must not install an alternative seal in a mining operation unless WorkSafe has approved the alternative seal for installation in that mining operation.
+
+(5) A person who contravenes subclause (4) commits an offence and is liable on conviction,—
+
+- (a) for an individual, to a fine not exceeding $10,000:
+- (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 183A: inserted, on 18 July 2022, by [regulation 92](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698981) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 ### Sealing underground coal mining operation
 
 <a id="DLM6733147"></a>
@@ -3822,7 +4688,7 @@ SR 2013/483 [r 183](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) The mine operator must ensure that—
 
-- (a) every entrance from the surface to the underground parts of the mining operation is capable of being readily sealed, with an engineered structure capable of withstanding an air blast of 70 kPa from within the underground parts of the mining operation when it is open, at the following locations:
+- (a) every entrance from the surface to the underground parts of the underground coal mining operation is capable of being readily sealed, with an engineered structure capable of withstanding an air blast of 70 kPa from within the underground parts of the mining operation when it is open, at the following locations:
   - (i) at the surface, without requiring any person to travel in front of the entrance in order to seal it; or
   - (ii) where the entrance is a vertical shaft,—
     - (A) at the surface, without requiring any person to travel across the entrance in order to seal it; or
@@ -3841,11 +4707,17 @@ SR 2013/483 [r 183](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 184](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 184(1)(a): amended, on 18 July 2022, by [regulation 93](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698982) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6730767"></a>
 
 #### 185 Notice of intention to seal underground coal mining operation
 
-(1) The mine operator must give written notice to WorkSafe of any intention to seal the whole of the underground parts of the mining operation.
+(1) The mine operator must give written notice to WorkSafe of any intention to seal the whole of the underground parts of the underground coal mining operation.
 
 (2) Except in the case of emergency sealing, the notice must be given not less than 1 month before the sealing takes place.
 
@@ -3870,11 +4742,17 @@ SR 2013/483 [r 184](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 185](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 185(1): amended, on 18 July 2022, by [regulation 94](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698983) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733148"></a>
 
 #### 186 Sealing not to be done unless notified
 
-(1) Except as provided in [regulation 187](#DLM6730765), the mine operator must ensure that the whole of the underground parts of a mining operation is not sealed unless WorkSafe has been notified of the intention to seal the mining operation as required by [regulation 185](#DLM6730767).
+(1) Except as provided in [regulation 187](#DLM6730765), the mine operator must ensure that the whole of the underground parts of an underground coal mining operation is not sealed unless WorkSafe has been notified of the intention to seal the mining operation as required by [regulation 185](#DLM6730767).
 
 (2) The mine operator must ensure that the whole of the underground parts of the mining operation is sealed in the way that has been notified to WorkSafe.
 
@@ -3885,18 +4763,24 @@ SR 2013/483 [r 185](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 186](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 186(1): amended, on 18 July 2022, by [regulation 95](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698984) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6730765"></a>
 
 #### 187 Emergency sealing
 
-(1) This regulation applies if there is evidence that there is an immediate likelihood of an explosive atmosphere developing in a part or the whole of the underground parts of the mining operation.
+(1) This regulation applies if there is evidence that there is an immediate likelihood of an explosive atmosphere developing in a part or the whole of the underground parts of the underground coal mining operation.
 
 (2) The mine operator must ensure that—
 
 - (a) a risk appraisal and risk assessment are conducted in relation to the emergency sealing of a part or the whole of the underground parts of the mining operation; and
 - (b) the emergency sealing is carried out in a manner that manages any potential hazards.
 
-(3) The site senior executive must notify WorkSafe of the intention to seal the part or the whole of the underground parts of the mining operation and must confirm in writing as soon as practicable that the sealing has been carried out.
+(3) The responsible person must notify WorkSafe of the intention to seal the part or the whole of the underground parts of the mining operation and must confirm in writing as soon as practicable that the sealing has been carried out.
 
 (4) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -3905,13 +4789,20 @@ SR 2013/483 [r 186](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 187](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 187(1): amended, on 18 July 2022, by [regulation 96(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698985) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 187(3): amended, on 18 July 2022, by [regulation 96(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698985) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733149"></a>
 
 #### 188 Testing of inertisation equipment
 
 (1) The mine operator must ensure that—
 
-- (a) the following facilities at the mining operation are tested at appropriate intervals to ensure that the facilities are capable of being used in an emergency:
+- (a) the following facilities at the underground coal mining operation are tested at appropriate intervals to ensure that the facilities are capable of being used in an emergency:
   - (i) every seal required to be used with the inertisation equipment:
   - (ii) every connection point for using the inertisation equipment; and
 - (b) the necessary facilities, including water and cleared areas, are available for use with inertisation equipment; and
@@ -3923,6 +4814,12 @@ SR 2013/483 [r 187](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 188](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 188(1)(a): amended, on 18 July 2022, by [regulation 97](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698986) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 ### Fire and explosion
 
@@ -3945,7 +4842,7 @@ SR 2013/483 [r 189](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) The mine operator must ensure that—
 
-- (a) a risk appraisal and risk assessment are conducted to identify the location and type of each explosion risk zone required at the mining operation; and
+- (a) a risk appraisal and risk assessment are conducted to identify the location and type of each explosion risk zone required at the underground coal mining operation; and
 - (b) explosion risk zones are established for the mining operation.
 
 (2) The mine operator may temporarily classify any NERZ at the mining operation as an ERZ0 or an ERZ1.
@@ -3957,13 +4854,19 @@ SR 2013/483 [r 189](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 190](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 190(1)(a): amended, on 18 July 2022, by [regulation 98](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698987) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733152"></a>
 
 #### 191 Signposting of explosion risk zones
 
 (1) The mine operator must ensure that—
 
-- (a) the boundaries of each explosion risk zone at the mining operation are clearly indicated by signage at each boundary; and
+- (a) the boundaries of each explosion risk zone at the underground coal mining operation are clearly indicated by signage at each boundary; and
 - (b) a plan showing the explosion risk zone boundaries is displayed at the surface of the mining operation where mine workers will see it; and
 - (c) the plan is updated at the end of each shift to reflect any changes to the location of a boundary or boundaries.
 
@@ -3975,6 +4878,12 @@ SR 2013/483 [r 190](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 191](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 191(1)(a): amended, on 18 July 2022, by [regulation 99](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698988) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733153"></a>
 
@@ -4054,7 +4963,7 @@ SR 2013/483 [r 195](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) The mine operator must ensure that monitoring for the presence of methane—
 
-- (a) is continuous at every working face of the mining operation at which a mine worker is present and is carried out—
+- (a) is continuous at every working face of the underground coal mining operation at which a mine worker is present and is carried out—
   - (i) as near to the face as possible; and
   - (ii) at an elevation determined by the principal hazard management plan for fire or explosion; and
 - (b) is also carried out when required by [regulation 162](#DLM6730779).
@@ -4065,6 +4974,12 @@ SR 2013/483 [r 195](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 196](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 196(1)(a): amended, on 18 July 2022, by [regulation 100](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698989) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732000"></a>
 
@@ -4093,7 +5008,7 @@ SR 2013/483 [r 197](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (1) The mine operator must ensure that—
 
 - (a) there is at least 1 methane monitor in each main return airway and in each return airway in a ventilation split; and
-- (b) every methane monitor located in a return airway automatically activates a visible alarm at the surface of the mining operation when the concentration of methane detected in the general body of air in the return airway reaches or exceeds the percentage stated in the ventilation control plan as the percentage at which the methane detector activates its alarm; and
+- (b) every methane monitor located in a return airway automatically activates a visible alarm at the surface of the underground coal mining operation when the concentration of methane detected in the general body of air in the return airway reaches or exceeds the percentage stated in the ventilation control plan as the percentage at which the methane detector activates its alarm; and
 - (c) a record is kept of every occasion that the methane monitor activates a visible alarm as required by paragraph (b).
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
@@ -4102,6 +5017,12 @@ SR 2013/483 [r 197](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 198](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 198(1)(b): amended, on 18 July 2022, by [regulation 101](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698990) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732002"></a>
 
@@ -4127,7 +5048,7 @@ SR 2013/483 [r 199](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 200 Methane monitors on certain mobile plant powered by electricity through trailing or reeling cable
 
-(1) The mine operator must ensure that every coal cutter, continuous miner, tunnel-boring machine, road-heading machine, and longwall shearer used at the mining operation is fitted with a methane monitor that will,—
+(1) The mine operator must ensure that every coal cutter, continuous miner, tunnel-boring machine, road-heading machine, and longwall shearer used at the underground coal mining operation is fitted with a methane monitor that will,—
 
 - (a) if the concentration of methane detected in the general body of air around the mobile plant reaches 1% or more, automatically—
   - (i) activate a visible alarm to warn the operator of the mobile plant; and
@@ -4145,6 +5066,12 @@ SR 2013/483 [r 199](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 200](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 200(1): amended, on 18 July 2022, by [regulation 102](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698991) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732662"></a>
 
@@ -4176,7 +5103,7 @@ SR 2013/483 [r 201](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) The audibility and visibility of the alarm required by subclause (1)(b) must be sufficient to ensure that necessary action will be taken in response to the alarm.
 
-(3) Nothing in this regulation applies to an auxiliary fan or a booster fan located in a drift or shaft being driven from the surface of a mining operation in material other than coal.
+(3) Nothing in this regulation applies to an auxiliary fan or a booster fan located in a drift or shaft being driven from the surface of an underground coal mining operation in material other than coal.
 
 (4) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -4184,6 +5111,12 @@ SR 2013/483 [r 201](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 202](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 202(3): amended, on 18 July 2022, by [regulation 103](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698992) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733160"></a>
 
@@ -4204,7 +5137,7 @@ SR 2013/483 [r 203](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 204 Failure of methane monitoring system
 
-(1) This regulation applies if the methane monitoring system fails or becomes non-operational, affecting a part or the whole of the underground parts of a mining operation, and the mining operation does not have—
+(1) This regulation applies if the methane monitoring system fails or becomes non-operational, affecting a part or the whole of the underground parts of an underground coal mining operation, and the mining operation does not have—
 
 - (a) a procedure for the use of portable monitors to detect methane; or
 - (b) a sufficient number of portable monitors to continually monitor the affected part or the whole of the underground parts of the mining operation to the extent necessary to ensure that the levels of methane in the affected part or the whole of the underground parts of the mining operation remain below 2%.
@@ -4221,6 +5154,12 @@ SR 2013/483 [r 203](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 204](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 204(1): amended, on 18 July 2022, by [regulation 104](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698993) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 ### Dust sampling
 
@@ -4256,7 +5195,7 @@ SR 2013/483 [r 205](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) The mine operator must ensure that—
 
-- (a) the mine worker in charge of the part of the mining operation where a sample of dust is taken is given written notice of the results of the analysis of that sample; and
+- (a) the mine worker in charge of the part of the underground coal mining operation where a sample of dust is taken is given written notice of the results of the analysis of that sample; and
 - (b) a written record is kept of the following information for each roadway dust sample taken at the mining operation:
   - (i) the date on which the sample was taken; and
   - (ii) the location from which the sample was taken; and
@@ -4271,11 +5210,17 @@ SR 2013/483 [r 205](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 206](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 206(1)(a): amended, on 18 July 2022, by [regulation 105](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698994) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733167"></a>
 
 #### 207 Minimum content of incombustible material in roadway dust
 
-(1) The mine operator must ensure that the content of incombustible material in roadway dust at the mining operation is kept at or above 80% of the volume of the roadway dust.
+(1) The mine operator must ensure that the content of incombustible material in roadway dust at the underground coal mining operation is kept at or above 80% of the volume of the roadway dust.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -4284,11 +5229,17 @@ SR 2013/483 [r 206](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 207](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 207(1): amended, on 18 July 2022, by [regulation 106](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698995) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733168"></a>
 
 #### 208 Mine operator must have standard operating procedure for application of incombustible material to roadway
 
-(1) The mine operator must ensure that a standard operating procedure for the application of incombustible material to roadways is in place to keep the proportion of incombustible material at or above 80% of the volume of roadway dust in every part of the underground parts of the mining operation.
+(1) The mine operator must ensure that a standard operating procedure for the application of incombustible material to roadways is in place to keep the proportion of incombustible material at or above 80% of the volume of roadway dust in every part of the underground parts of the underground coal mining operation.
 
 (2) The standard operating procedure required by subclause (1) must be included in the health and safety management system for the mining operation.
 
@@ -4298,6 +5249,12 @@ SR 2013/483 [r 207](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 208](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 208(1): amended, on 18 July 2022, by [regulation 107](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698996) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733169"></a>
 
@@ -4334,7 +5291,7 @@ SR 2013/483 [r 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) the type of the explosion barriers to be installed as required by subclause (1) that will effectively limit the development of, and contain, an ignition of coal dust or methane; and
 - (b) whether any additional explosion barriers need to be installed, and the type and location of those explosion barriers.
 
-(4) The mine operator must ensure that any explosion barriers installed at the mining operation are designed, constructed, and maintained to prevent, as far as is reasonably practicable, a coal dust explosion in one part of the underground parts of the mining operation from spreading to other parts of the mining operation.
+(4) The mine operator must ensure that any explosion barriers installed at the underground coal mining operation are designed, constructed, and maintained to prevent, as far as is reasonably practicable, a coal dust explosion in one part of the underground parts of the mining operation from spreading to other parts of the mining operation.
 
 (5) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -4343,46 +5300,72 @@ SR 2013/483 [r 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 210](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 210(4): amended, on 18 July 2022, by [regulation 108](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698997) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733172"></a>
 
 ## Part 10 Notification, reporting, and other matters
 
 <a id="DLM6732028"></a>
 
-#### 211 Duty to notify WorkSafe of commencement, recommencement, installation, or cessation
+#### 211 Notification of commencement, recommencement, installation, or cessation of operation
 
-(1) The mine operator must ensure that—
+(1) The relevant operator of a mining operation, a quarrying operation, or an alluvial mining operation must ensure that WorkSafe is notified of the matters specified in subclauses (3) to (6) in relation to the operation at the times specified in those subclauses.
 
-- (a) WorkSafe is notified of the matters specified in subclauses (2) to (5) at the times specified in those subclauses; and
-- (b) every notification states—
-  - (i) the name and contact details of the mine operator, including postal and business addresses; and
-  - (ii) the location of the mining operation; and
-  - (iii) the nature of the mining operation; and
-  - (iv) the proposed date of commencement, recommencement, installation, or cessation (including suspension or abandonment); and
-  - (v) the name and contact details of the site senior executive; and
-  - (vi) the name and contact details of a person who can be contacted about the notification to be given under this regulation if the site senior executive is not available.
+(2) The relevant operator must ensure that every notification states—
 
-(2) The first matter is the proposed date of commencement of the mining operation. In the case of a mining operation that operates intermittently, the notification must be given not later than 24 hours before the proposed date of commencement. In any other case, the notification must be given not later than 2 months before the proposed date of commencement.
+- (a) the relevant operator’s name and contact details, including postal and business addresses; and
+- (b) the location of the operation; and
+- (c) the nature of the operation; and
+- (d) the proposed date of commencement, recommencement, installation, or cessation (including suspension or abandonment) of the operation; and
+- (e) the name and contact details of,—
+  - (i) if the responsible person for the operation is an individual, that person; or
+  - (ii) if the responsible person for the operation is not an individual, a person who has sufficient knowledge of the operation to be able to answer questions from WorkSafe relating to the matters specified in subclauses (3) to (6); and
+- (f) the name and contact details of a person who can be contacted about the notification to be given under this regulation if the relevant operator is not available.
 
-(3) The second matter is the proposed date of recommencement of a mining operation that has not operated within the 2 months immediately before that date. The notification must be given not later than 14 days before the proposed date of recommencement.
+(3) The first matter is the proposed date of commencement of the operation. In the case of an operation that operates intermittently, the notification must be given not later than 24 hours before the proposed date of commencement. In any other case, the notification must be given not later than 2 months before the proposed date of commencement.
 
-(4) The third matter is the proposed date of installation of—
+(4) The second matter is the proposed date of recommencement of an operation. The notification must be given, not later than 14 days before the proposed date of recommencement, only for—
 
-- (a) a shaft; or
-- (b) a winding system.
+- (a) a mining operation that has not operated within the 2 months immediately before the proposed date of recommencement:
+- (b) a quarrying operation or an alluvial mining operation that has not operated within the 6 months immediately before the proposed date of recommencement.
 
-The notification must be given not later than 14 days before the proposed date of installation.
+(5) The third matter is the proposed date of installation of a shaft or a winding system. The notification must be given not later than 14 days before the proposed date of installation.
 
-(5) The fourth matter is the proposed date of suspension or abandonment of a mining operation. In the case of a mining operation that has been conducted for less than 12 months, the notification must be given not later than 24 hours before the proposed date of suspension or abandonment. In any other case, the notification must be given not later than 14 days before the proposed date of suspension or abandonment.
+(6) The fourth matter is the proposed date of suspension or abandonment of an operation. In the case of an operation that has been conducted for less than 12 months, the notification must be given not later than 24 hours before the proposed date of suspension or abandonment. In any other case, the notification must be given not later than 14 days before the proposed date of suspension or abandonment.
 
-(6) If a tunnelling operation or shaft becomes an underground mining operation, subclauses (1) to (5) apply in respect of the underground mining operation.
+(7) Despite subclause (6), a quarry operator is not required to ensure that WorkSafe is notified of the proposed date of a quarrying operation being suspended until—
 
-(7) A person who contravenes this regulation commits an offence and is liable on conviction,—
+- (a) the quarry operator knows that the quarrying operation will be suspended for 6 months or more; or
+- (b) the quarrying operation has been suspended for 6 months.
+
+(8) If a tunnelling operation or shaft becomes an underground mining operation, subclauses (1) to (6) apply in respect of the underground mining operation.
+
+(9) In this regulation,—
+
+**commencement** means,—
+
+- (a) in relation to a mining operation, starting 1 or more of the activities specified in clause 2(a) and (b) of [Schedule 3](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977418) of the Act; or
+- (b) in relation to a quarrying operation, starting 1 or more of the activities specified in clause 3(1)(a) of [Schedule 3](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977418) of the Act; or
+- (c) in relation to a tunnelling operation, starting to extract material with the purpose of creating, enlarging, or extending any tunnel or shaft; or
+- (d) in relation to an alluvial mining operation, starting 1 or more of the activities specified in paragraphs (a) and (b) of the definition of alluvial mining operation in clause 1 of [Schedule 3](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977418) of the Act
+
+**recommencement** means, in relation to a mining operation, quarrying operation, tunnelling operation, or alluvial mining operation (as applicable), restarting any of the relevant activities specified for that operation in the definition of commencement.
+
+(10) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-SR 2013/483 [r 211](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 211: replaced, on 18 July 2022, by [regulation 109](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699003) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733173"></a>
 
@@ -4404,9 +5387,9 @@ SR 2013/483 [r 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM6732020"></a>
 
-#### 213 Plans of mining operation
+#### 213 Plan of mining operation for operational purposes
 
-(1) The mine operator must ensure that a plan is made of the mining operation as at the date of commencement of the mining operation.
+(1) The mine operator must ensure that a plan is made of the mining operation as at the date of commencement of the mining operation, to be used by the mine operator for operational purposes.
 
 (2) The mine operator must ensure that the plan of the mining operation is reviewed and, if necessary, updated—
 
@@ -4415,13 +5398,22 @@ SR 2013/483 [r 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (c) if the mining operation has been suspended, before the mining operation recommences:
 - (d) otherwise, at least once every 6 months.
 
+(2A) However, subclause (2)(a) and (d) does not apply in relation to—
+
+- (a) a tourist mining operation; or
+- (b) a mining operation that has been suspended; or
+- (c) a coal exploration operation.
+
 (3) The plan, including any updated plan, must—
 
-- (a) be prepared by a mine surveyor using the New Zealand Geodetic Datum 2000 and to a suitable scale; and
+- (a) be prepared to a suitable scale; and
+- (aa) include the details required under [regulation 217(1)](#DLM6732024); and
 - (b) be kept at the site office; and
 - (c) be available for inspection at all times at which a mine worker is present at the mining operation.
 
-(4) The mine surveyor who prepares the plan must hold a certificate of competence as a mine surveyor or, in the case of an opencast mining operation or tunnelling operation only, be a licensed cadastral surveyor.
+(4) The plan, including any updated plan, must be prepared by a person who holds a current certificate of competence as a mine surveyor.
+
+(4A) In the case of an opencast mining operation or a tunnelling operation, the plan or updated plan may alternatively be prepared by a licensed cadastral surveyor.
 
 (5) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -4430,28 +5422,58 @@ SR 2013/483 [r 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 213 heading: replaced, on 18 July 2022, by [regulation 110(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699004) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 213(1): amended, on 18 July 2022, by [regulation 110(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699004) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 213(2A): inserted, on 18 July 2022, by [regulation 110(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699004) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 213(3)(a): replaced, on 18 July 2022, by [regulation 110(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699004) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 213(3)(aa): inserted, on 18 July 2022, by [regulation 110(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699004) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 213(4): replaced, on 18 July 2022, by [regulation 110(5)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699004) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 213(4A): inserted, on 18 July 2022, by [regulation 110(5)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699004) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733174"></a>
 
-#### 214 Duty to give copy of plan of mining operation to WorkSafe
+#### 214 Plan of mining operation for WorkSafe
 
-(1) The mine operator must ensure that a copy of the plan of the mining operation is given to WorkSafe,—
+(1) The mine operator must ensure that a plan of the mining operation is prepared and updated for the purposes of complying with subclauses (2) and (3).
 
-- (a) for the first time, as soon as practicable after the date of completion of the plan; and
-- (b) at intervals of 12 months after that date; and
-- (c) whenever any significant changes are made to the plan.
+(2) The mine operator must give the plan to WorkSafe—
 
-(2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
+- (a) as soon as possible after the date of commencement of the mining operation; and
+- (b) at intervals of 12 months after giving the plan to WorkSafe for the first time under paragraph (a).
+
+(3) In addition, the mine operator must update the plan, and provide the update to WorkSafe, whenever there has been a significant modification to the mining operation.
+
+(4) The mine operator must ensure that the plan, including any updated plan,—
+
+- (a) is prepared using the New Zealand Geodetic Datum 2000 and the New Zealand Vertical Datum 2016; and
+- (b) is prepared to a suitable scale.
+
+(5) The plan, including any updated plan, must be prepared by a person who holds a current certificate of competence as a mine surveyor.
+
+(6) In the case of an opencast mining operation or a tunnelling operation, the plan or updated plan may alternatively be prepared by a licensed cadastral surveyor.
+
+(7) Subclause (2)(b) does not apply in relation to a tourist mining operation.
+
+(8) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-SR 2013/483 [r 214](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 214: replaced, on 18 July 2022, by [regulation 111](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699006) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733175"></a>
 
-#### 215 Duty to make copy of plan of mining operation available to industry health and safety representative
+#### 215 Plan of mining operation must be available to industry health and safety representatives
 
-(1) The mine operator must ensure that the plan of the mining operation, including any updated plan, is made available, on request, to an industry health and safety representative.
+(1) The mine operator must ensure that the plan of the mining operation prepared under [regulation 213](#DLM6732020), including any updated plan, is made available, on request, to an industry health and safety representative.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -4460,17 +5482,30 @@ SR 2013/483 [r 214](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 215](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 215 heading: replaced, on 18 July 2022, by [regulation 112(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699007) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 215(1): amended, on 18 July 2022, by [regulation 112(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699007) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732825"></a>
 
-#### 216 Plans of ceased mining operation
+#### 216 Plan of ceased mining operation
 
 (1) The mine operator must ensure that, immediately following the suspension or abandonment of the mining operation, a plan is made of the mining operation.
 
 (2) The plan must be—
 
-- (a) prepared by a mine surveyor using the New Zealand Geodetic Datum 2000 and to a suitable scale; and
+- (a) prepared—
+  - (i) using the New Zealand Geodetic Datum 2000 and the New Zealand Vertical Datum 2016; and
+  - (ii) to a suitable scale; and
 - (b) correct as at the date of suspension or abandonment; and
 - (c) copied to WorkSafe.
+
+(2A) The plan, including any updated plan, must be prepared by a person who holds a current certificate of competence as a mine surveyor.
+
+(2B) In the case of an opencast mining operation or a tunnelling operation, the plan or updated plan may alternatively be prepared by a licensed cadastral surveyor.
 
 (3) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -4479,37 +5514,80 @@ SR 2013/483 [r 215](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 216](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 216 heading: amended, on 18 July 2022, by [regulation 113(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699008) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 216(2)(a): replaced, on 18 July 2022, by [regulation 113(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699008) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 216(2A): inserted, on 18 July 2022, by [regulation 113(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699008) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 216(2B): inserted, on 18 July 2022, by [regulation 113(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699008) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732024"></a>
 
 #### 217 Details to be included in plans
 
-(1) The mine operator must ensure that the plans, including any updated plans, prepared under [regulation 213](#DLM6732020) include such details that exist of—
+(1) The mine operator must ensure that any plan, including any updated plan, prepared under [regulation 213](#DLM6732020) or [214](#DLM6733174) includes any existing details of,—
 
-- (a) every explosion risk zone:
-- (b) every area of an underground metalliferous mining operation or tunnelling operation where methane has been detected:
-- (c) tenure boundaries:
-- (d) the angle of inclination, datum level at the collar, depth, and location of every borehole or shaft:
-- (e) the direction, extent, and location of every known barrier, fault, intrusive dyke, old workings, washout, water accumulation, or aquifer:
-- (f) the floor levels and location of every traverse station:
-- (g) the angle of dip, direction, nature, and thickness of every known coal seam:
-- (h) the cross and longitudinal sections of every level and lode:
-- (i) the horizontal and vertical sections of the ventilation system, including details of—
-  - (i) the direction, course, and volume of air flow; and
-  - (ii) the location and description of every device used to regulate or distribute air; and
-  - (iii) the location of firefighting, rescue, and emergency facilities, including emergency exits, changeover stations, refuges, and first-aid stations:
-- (j) the separation distances between shafts:
-- (k) the location of inrush control zones:
-- (l) the location of electrical installations, including the route and voltage of all conductors (excluding trailing cables) and the position of all major switchgear:
-- (m) water dams, tailing dams, and tip heads:
-- (n) areas where spontaneous combustion has occurred, including sealed areas:
-- (o) places where hydrocarbons and explosives are stored:
-- (p) roads and other key features of the traffic management system within the mining operation:
-- (q) any other identified hazards present at or close to the mining operation:
-- (r) natural features surrounding the mining operation:
-- (s) the location of every device that provides for oral communication between the underground parts of the mining operation and the surface:
-- (t) an indication of every location at which it is proposed to develop the mining operation within the next 12 months.
+- (a) for all underground mining operations and tunnelling operations, the elements listed in subclause (1A)(1) to (22):
+- (b) for all underground coal mining operations, the elements listed in subclause (1A)(1) to (26):
+- (c) for all underground metalliferous mining operations and tunnelling operations, the elements listed in subclause (1A)(1) to (22) and (27):
+- (d) for all opencast coal mining operations, the elements listed in subclause (1A)(1) to (16) and (28):
+- (e) for all coal mining operations that are coal exploration operations, the elements listed in subclause (1A)(1) to (16) and (29):
+- (f) for all other mining operations, the elements listed in subclause (1A)(1) to (16).
 
-(2) The mine operator must ensure that the plans, including any updated plans, prepared under [regulation 216](#DLM6732825) include all details that exist of the matters referred to in subclause (1)(c) to (k), (m), (n), and (r).
+(1A) The elements to be included in a plan, including an updated plan, in accordance with subclause (1) are—
+
+**All mining operations**
+
+- (1) tenure boundaries:
+- (2) natural features surrounding the mining operation:
+- (3) the location of all existing mine development:
+- (4) an indication of every location at which it is proposed to develop the mining operation within the next 12 months:
+- (5) the location of backfill:
+- (6) roads and other key features of the traffic management system within the mining operation:
+- (7) water dams, tailing dams, and tip heads:
+- (8) places where hydrocarbons and explosives are stored:
+- (9) the location of inrush control zones:
+- (10) any other identified hazards present at or close to the mining operation:
+- (11) the location of every known structural barrier or pillar:
+- (12) the direction, location, and extent of every known significant fault, intrusive dyke, or other major lithologic boundary:
+- (13) the location and extent of all known old workings:
+- (14) the location and extent of all known water accumulation in current or old workings:
+- (15) the location of electrical installations, including the route and voltage of all conductors (excluding trailing cables) and the position of all major switchgear:
+- (16) the location of firefighting, rescue, and emergency facilities, including first-aid stations:
+
+**All underground mining operations and tunnelling operations**
+
+- (17) the location of firefighting, rescue, and emergency facilities, including emergency exits, changeover stations, refuges, and first-aid stations:
+- (18) the floor levels and location of every traverse station:
+- (19) the angle of inclination, azimuth, datum level at the collar, depth, and location of every borehole or shaft:
+- (20) the cross and longitudinal sections of every level and every lode or seam:
+- (21) the horizontal and vertical sections of the ventilation system, including details of—
+  - (a) the direction, course, and volume of air flow; and
+  - (b) the location and description of every device used to regulate or distribute air:
+- (22) the location of every device that provides for oral communication between the underground parts of the mining operation and the surface:
+
+**All underground coal mining operations**
+
+- (23) the direction, extent, and location of every known washout:
+- (24) every explosion risk zone:
+- (25) areas where spontaneous combustion has occurred, including sealed areas:
+- (26) the angle of dip, direction, nature, and thickness of every known coal seam:
+
+**All underground metalliferous mining operations and all tunnelling operations**
+
+- (27) every area of an underground metalliferous mining operation or tunnelling operation where methane has been detected:
+
+**All opencast coal mining operations**
+
+- (28) the angle of dip, direction, nature, and thickness of every known coal seam:
+
+**All coal exploration operations**
+
+- (29) the angle of inclination, azimuth, datum level at the collar, depth, and location of every planned and existing borehole.
+
+(2) The mine operator must ensure that a plan, including any updated plan, prepared under [regulation 216](#DLM6732825) includes all details that exist of the matters referred to in subclause (1A)(1), (2), (3), (5), (7), (10), (11), (12), (13), (14), (18), (19), (20), (23), (25), (26), (27), (28), and (29).
 
 (3) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -4518,13 +5596,21 @@ SR 2013/483 [r 216](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 217](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 217(1): replaced, on 18 July 2022, by [regulation 114](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699009) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 217(1A): inserted, on 18 July 2022, by [regulation 114](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699009) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 217(2): replaced, on 18 July 2022, by [regulation 114](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699009) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6732026"></a>
 
 #### 218 Plan showing firefighting, rescue, and emergency facilities to be posted
 
 (1) The mine operator must ensure that—
 
-- (a) a version of the plan required by [regulation 213](#DLM6732020) is prepared showing the matters described in [regulation 217(1)(i)(iii)](#DLM6732024); and
+- (a) a version of the plan required by [regulation 213](#DLM6732020) is prepared showing the matters described in [regulation 217(1A)(16) and (17)](#DLM6732024); and
 - (b) copies of the version of the plan required by paragraph (a) are displayed at a prominent and secure position on the surface part of the mining operation and at locations underground where they will—
   - (i) assist any person who may have to escape from the mining operation in an emergency; or
   - (ii) assist with the rescue of mine workers from the underground parts of the mining operation in an emergency.
@@ -4536,39 +5622,56 @@ SR 2013/483 [r 217](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2013/483 [r 218](#DLM6732026)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 218(1)(a): amended, on 18 July 2022, by [regulation 115](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699010) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 ### Record keeping
 
 <a id="DLM6733177"></a>
 
-#### 219 Mining operation records
+#### 219 Operation records
 
-(1) The mine operator must ensure that mining operation records—
+(1) The relevant operator must ensure that operation records for the mining operation, quarrying operation, or alluvial mining operation (as applicable)—
 
 - (a) are kept at the site office; and
-- (b) are available for inspection by a mine worker or the site senior executive at any time at which a mine worker or the site senior executive is present at the mining operation.
+- (b) are available for inspection by the following persons at any time at which they are present at the operation:
+  - (i) in the case of a mining operation, a mine worker or the site senior executive:
+  - (ii) in the case of a quarrying operation, a quarry worker:
+  - (iii) in the case of an alluvial mining operation, an alluvial mine worker.
 
-(2) The mining operation records must consist of—
+(2) The operation records must consist of—
 
-- (a) information about the mine operator, including the information provided in the notice given to WorkSafe under [regulation 211](#DLM6732028):
-- (b) information about the appointment of the site senior executive, including the person's name:
+- (a) information about the relevant operator, including the information provided in the notice given to WorkSafe under [regulation 211](#DLM6732028):
+- (b) in the case of a mining operation, information about the appointment of the site senior executive, including the person’s name:
 - (c) all notifications and reports to WorkSafe under [regulations 187](#DLM6730765), [211](#DLM6732028), [229](#DLM6729012), and [230](#DLM6732034):
-- (d) the current and all previous plans of the mining operation:
-- (e) plans of any abandoned mining operation above, below, or within 200 metres of the boundary of the mining operation, including where any part of an abandoned mining operation is above, below, or within 200 metres of the boundary of the mining operation:
-- (f) records of the certificates of competence held by mine workers at the mining operation and any other training or qualifications they have received:
-- (g) records of mine workers underground:
-- (h) the record of notifiable events required to be kept under [section 57](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544145) of the Act and the records kept under [regulation 226](#DLM6732037):
-- (i) the results of examinations performed under [regulation 222](#DLM6732039):
-- (j) statutory notices received from WorkSafe and the responses to those notices, including any remedial action taken as a result of those notices:
-- (k) the details of any inspections completed by a health and safety representative or an industry health and safety representative and any actions taken by a health and safety representative or industry health and safety representative, including any notices issued under [clause 8](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977459) or [9](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977460) of Schedule 3 of the Act.
+- (d) in the case of a mining operation, the current and all previous plans of the operation:
+- (e) records of the certificates of competence held by, and any other training or qualifications received by,—
+  - (i) in the case of a mining operation, mine workers:
+  - (ii) in the case of a quarrying operation, quarry workers:
+  - (iii) in the case of an alluvial mining operation, alluvial mine workers:
+- (f) in the case of a mining operation, records of mine workers underground:
+- (g) the records of notifiable events required to be kept under [section 57](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544145) of the Act and the records kept under [regulation 226](#DLM6732037):
+- (h) the results of examinations performed under [regulation 222](#DLM6732039):
+- (i) statutory notices received from WorkSafe and the responses to those notices, including any remedial action taken as a result of those notices:
+- (j) the details of any inspections completed by a health and safety representative or an industry health and safety representative and any actions taken by a health and safety representative or an industry health and safety representative, including any notices issued under [clause 8](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977459) or [9](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977460) of Schedule 3 of the Act.
 
-(3) A matter must be kept in the mining operation record for 7 years after the matter is included in the record.
+(3) In addition, the operation records must include the plans of any abandoned mine that is wholly or partly above, below, or within 200 metres of the boundary of a mining operation.
 
-(4) A person who contravenes this regulation commits an offence and is liable on conviction,—
+(4) A matter must be kept in the operation record for 7 years after the date on which the matter is included in the record.
+
+(5) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-SR 2013/483 [r 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 219: replaced, on 18 July 2022, by [regulation 116](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699012) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733178"></a>
 
@@ -4591,52 +5694,52 @@ SR 2013/483 [r 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 221 Shift reports
 
-(1) The mine operator of an underground coal mining operation must ensure that—
+(1) The relevant operator of a mining operation, a quarrying operation, or an alluvial mining operation must ensure that—
 
-- (a) the underviewer of each shift at the underground coal mining operation completes a written report on—
-  - (i) the current state of the workings of the mining operation and plant at the mining operation; and
-  - (ii) any material matters that may affect the health and safety of mine workers arising from work done during the shift; and
+- (a) the specified person for each shift at the operation completes a written report on—
+  - (i) the current state of the workings of the operation and plant at the operation; and
+  - (ii) any material matters, arising from work done during the shift, that may affect the health and safety of workers at the operation; and
   - (iii) any hazards or potential hazards identified during the shift; and
-  - (iv) the controls (if any) put in place during the shift to manage those hazards; and
-- (b) the underviewer communicates the content of the written report to the underviewer of the incoming shift; and
-- (c) the content of the written report is communicated to the mine workers on the incoming shift.
+  - (iv) any controls put in place during the shift; and
+- (b) the specified person communicates the content of the written report to the specified person for the incoming shift; and
+- (c) the content of the written report is communicated to the workers on the incoming shift.
 
-(2) The mine operator of a mining operation other than an underground coal mining operation must ensure that—
+(2) If, under subclause (1)(b), the content of the written report is communicated orally, the relevant operator must ensure that the written report is made available to the specified person for the incoming shift during that shift.
 
-- (a) the supervisor of each shift at the mining operation completes a written report on—
-  - (i) the current state of the workings of the mining operation and plant at the mining operation; and
-  - (ii) any material matters that may affect the health and safety of mine workers arising from work done during the shift; and
-  - (iii) any hazards or potential hazards identified during the shift; and
-  - (iv) the controls (if any) put in place during the shift to manage those hazards; and
-- (b) the supervisor communicates the content of the written report to the supervisor of the incoming shift; and
-- (c) the content of the written report is communicated to the mine workers on the incoming shift.
+(3) A procedure for performing the tasks described in subclauses (1) and (2) must be included in the health and safety management system for the operation.
 
-(3) If the content of the written report is communicated to the underviewer or supervisor of the incoming shift orally under subclause (1)(b) or (2)(b), the mine operator must ensure that the written report is made available to the underviewer or supervisor of the incoming shift during his or her shift.
+(4) In this regulation, **specified person** means,—
 
-(4) A procedure for performing the tasks described in subclauses (1) and (2) must be included in the health and safety management system for the mining operation.
+- (a) in relation to an underground coal mining operation, a person appointed to be an underviewer under [regulation 30](#DLM6732619):
+- (b) in relation to a mining operation (other than an underground coal mining operation, a tourist mining operation, or a coal exploration operation), a person appointed to be a supervisor under [regulation 31](#DLM6732621):
+- (c) in relation to a tourist mining operation, a quarrying operation, a coal exploration operation, or an alluvial mining operation, a person supervising the relevant shift.
 
-(5) A person who contravenes subclause (1) commits an offence and is liable on conviction,—
+(5) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-SR 2013/483 [r 221](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 221: replaced, on 18 July 2022, by [regulation 117](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699015) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732039"></a>
 
-#### 222 Examination of mining operations
+#### 222 Examination of operations
 
-(1) The mine operator must ensure that a competent person—
+(1) The relevant operator must ensure that a competent person—
 
 - (a) examines,—
-  - (i) before the start of each working shift and at suitable times during each working shift, every area of the mining operation where a mine worker is or will be present; and
-  - (ii) at least weekly, every accessible area of the mining operation, including every area containing barriers, machinery, seals, underground or surface infrastructure, and ventilation stoppings; and
-  - (iii) at least weekly, every vehicle in the mining operation; and
-  - (iv) before it is started, any fixed or mobile plant in the mining operation that has been stopped for the preceding 24 hours or longer; and
-- (b) so far as is reasonably practicable takes steps to eliminate, isolate, or minimise any significant hazard identified during the examination; and
+  - (i) before the start of each working shift and at suitable times during each working shift, every area of the mining operation, quarrying operation, or alluvial mining operation (as applicable) where a worker is or will be present; and
+  - (ii) at least weekly, every accessible area of the operation, including every area containing barriers, machinery, seals, underground or surface infrastructure, and ventilation stoppings; and
+  - (iii) at least weekly, every vehicle at the operation; and
+  - (iv) before it is started, any fixed or mobile plant in the operation that has been stopped for at least the preceding 24 hours; and
+- (b) so far as is reasonably practicable, takes steps to eliminate, isolate, or minimise any significant hazard identified during the examination; and
 - (c) ensures that all plant examined either is safe or is made safe.
 
-(2) The mine operator must ensure that a written procedure for the conduct of examinations required by subclause (1) is included in the health and safety management system for the mining operation and sets out—
+(2) The relevant operator must ensure that a written procedure for the conduct of examinations required by subclause (1) is included in the health and safety management system for the operation and sets out—
 
 - (a) the matters to be covered by the examination; and
 - (b) a timetable (subject to the minimum requirements of subclause (1)) for the carrying out of the examinations; and
@@ -4649,6 +5752,15 @@ SR 2013/483 [r 221](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/483 [r 222](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 222 heading: amended, on 18 July 2022, by [regulation 118(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699016) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 222(1): replaced, on 18 July 2022, by [regulation 118(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699016) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 222(2): amended, on 18 July 2022, by [regulation 118(3)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699016) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 222(2): amended, on 18 July 2022, by [regulation 118(3)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699016) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732048"></a>
 
@@ -4698,11 +5810,11 @@ SR 2013/483 [r 224](#DLM6732050)
 
 #### 226 Record of notifiable events
 
-(1) The mine operator must record, in relation to every mine worker, particulars of every notifiable event listed in [section 23](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976868), [24](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), or [25](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976880) of the Act or in [Schedule 6](#DLM6732059).
+(1) The relevant operator of a mining operation, a quarrying operation, or an alluvial mining operation must record, in relation to every mine worker, quarry worker, or alluvial mine worker (as applicable), particulars of every notifiable event listed in [section 23](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976868), [24](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), or [25](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976880) of the Act or in [Schedule 5](#DLM6728130).
 
-(2) For each notifiable illness or injury or notifiable incident of a type listed in [Schedule 5](#DLM6728130) or other notifiable event, the particulars prescribed in [Schedule 6](#DLM6732059) must be recorded by the mine operator.
+(2) For each notifiable illness or injury or notifiable incident of a type listed in [Schedule 5](#DLM6728130) or other notifiable event, the particulars prescribed in [Schedule 6](#DLM6732059) must be recorded by the relevant operator.
 
-(3) The mine operator must provide a copy of the record to WorkSafe at intervals of not more than 6 months.
+(3) The relevant operator must provide a copy of the record to WorkSafe at intervals of not more than 6 months.
 
 (4) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -4711,13 +5823,27 @@ SR 2013/483 [r 224](#DLM6732050)
 
 SR 2013/483 [r 226](#DLM6732037)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 226(1): replaced, on 18 July 2022, by [regulation 119(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699017) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 226(2): amended, on 18 July 2022, by [regulation 119(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699017) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 226(3): amended, on 18 July 2022, by [regulation 119(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699017) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733181"></a>
 
 #### 227 Disclosure of information about notifiable events
 
 (1) WorkSafe must make the particulars of a notifiable event, other than personal information about a mine worker, available to industry health and safety representatives.
 
-(2) To avoid doubt, a mine operator is not required, in relation to any mine worker, to separately notify the notifiable event to WorkSafe on the basis that the mine worker is an employee of a PCBU contracted to the mine operator.
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 227(2): revoked, on 18 July 2022, by [regulation 120](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699018) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6730689"></a>
 
@@ -4771,11 +5897,11 @@ SR 2013/483 [r 229](#DLM6729012)
 
 <a id="DLM6732034"></a>
 
-#### 230 Duty of mine operator to give quarterly report to WorkSafe
+#### 230 Duty of relevant operator to give quarterly report to WorkSafe
 
-(1) The mine operator must give WorkSafe the information set out in [Schedule 8](#DLM6732069).
+(1) The relevant operator must give WorkSafe the information set out in [Schedule 8](#DLM6732069).
 
-(2) The information must be given every 3 months.
+(2) The information must be given for each quarter (beginning on 1 January, 1 April, 1 July, and 1 October) of every year.
 
 (3) A person who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -4784,35 +5910,71 @@ SR 2013/483 [r 229](#DLM6729012)
 
 SR 2013/483 [r 230](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 230 heading: amended, on 18 July 2022, by [regulation 121(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699019) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 230(1): amended, on 18 July 2022, by [regulation 121(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699019) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 230(2): amended, on 18 July 2022, by [regulation 121(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699019) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6733184"></a>
 
 ## Part 11 Miscellaneous provisions
 
+<details><summary>Amendment history</summary>
+
+- Part 11: revoked, on 18 July 2022, by [regulation 122](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699020) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 ### Consequential amendment
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 July 2022, by [regulation 122](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699020) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732818"></a>
 
 #### 231 Consequential amendment to Mines Rescue (Levy) Regulations 2014
 
-(1) This regulation amends the [Mines Rescue (Levy) Regulations 2014](../2014/21-mines-rescue-levy-regulations-2014.md#DLM5918200) (the **principal regulations**).
-
-(2) In [regulation 10(4)](../2014/21-mines-rescue-levy-regulations-2014.md#DLM5918241), replace “Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013” with “Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016”.
-
 2016-04-04
 
 [Mines Rescue (Levy) Regulations 2014](../2014/21-mines-rescue-levy-regulations-2014.md#DLM5918200)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 231: revoked, on 18 July 2022, by [regulation 122](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699020) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+*\[Revoked\]*
+
 ### Revocation
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 July 2022, by [regulation 122](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699020) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6732820"></a>
 
 #### 232 Revocation of Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
 
-The [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) (SR 2013/483) are revoked.
-
 2016-04-04
 
 [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 232: revoked, on 18 July 2022, by [regulation 122](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699020) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6728146"></a>
 
@@ -5049,6 +6211,181 @@ For the purposes of this schedule, the 1996 regulations (except [Schedule 1](htt
 
 SR 2013/483 Schedule 1 [cl 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<a id="LMS725345"></a>
+
+## Part 2 Provisions relating to Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS725356"></a>
+
+#### 15 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**2022 amending regulations** means the [Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698841)
+
+**commencement date**,—
+
+- (a) in this clause and [clauses 16 to 21](#LMS725358), means 18 July 2023; and
+- (b) in [clause 22](#LMS725367), means 18 July 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+### Certificates of competence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS725358"></a>
+
+#### 16 Existing certificates of competence
+
+(1) This clause applies to a person who, immediately before the commencement date, held a current certificate of competence (excluding a certificate of competence as a quarry manager continued under [clause 7(5)](#DLM6728197)).
+
+(2) On and after the commencement date, the person’s certificate of competence,—
+
+- (a) if the certificate is renewed before it expires, expires on the date specified in the renewal; or
+- (b) expires on the expiry date specified on the certificate.
+
+(3) If a safe work instrument specifies any additional or alternative competency requirements that would otherwise apply to the certificate of competence held by a person described in subclause (1), the person is not required to comply with the additional or alternative competency requirements.
+
+(4) A person described in subclause (1) who wishes to renew the certificate of competence must apply to renew the certificate under [regulation 44](#DLM6728199), and subclause (3) does not apply to that person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS725359"></a>
+
+#### 17 Applications for certificate of competence or renewal
+
+(1) This clause applies if a person, immediately before the commencement date,—
+
+- (a) had applied for a certificate of competence under [regulation 36](#DLM6728520) or a renewal of a certificate of competence under [regulation 44](#DLM6728199); but
+- (b) the Board had not, on the commencement date, decided whether to issue or renew (as applicable) the certificate.
+
+(2) The Board must decide whether to issue or renew the certificate in accordance with these regulations as in force immediately before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+### Preliminary steps for safety systems and plans: quarries and alluvial mines
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS725361"></a>
+
+#### 18 Development of health and safety management systems
+
+(1) This clause applies to a quarrying operation or an alluvial mining operation for which a health and safety management system is being developed in order to be in place by the commencement date for the purposes of [regulation 52](#DLM6732697).
+
+(2) [Regulations 54](#DLM6728562), [55](#DLM6728564), [60](#DLM6733013), and [61(1)(d)](#DLM6728576) are taken to be complied with if action of the kind described in those provisions is taken before the commencement date for the purpose of facilitating the development of the health and safety management system by that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS725362"></a>
+
+#### 19 Development of principal hazard management plans
+
+(1) This clause applies to an A-grade quarrying operation or an A-grade alluvial mining operation for which a principal hazard management plan is being developed in order to be in place by the commencement date for the purposes of [regulation 66(1)(b)](#DLM6728137).
+
+(2) [Regulations 66(1)(a)](#DLM6728137) and [80(2)](#DLM6733031) are taken to be complied with if action of the kind described in those provisions is taken before the commencement date for the purpose of facilitating the development of the relevant principal hazard management plan by that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS725363"></a>
+
+#### 20 Development of principal control plan for emergency management
+
+(1) This clause applies to an A-grade quarrying operation or an A-grade alluvial mining operation for which a principal control plan for emergency management is being developed in order to be in place by the commencement date for the purposes of [regulation 92](#DLM6728133).
+
+(2) [Regulation 104](#DLM6730645) is taken to be complied with if action of the kind described in that provision is taken before the commencement date for the purpose of facilitating the development of the principal control plan for emergency management by that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+### Investigation of notifiable incidents: quarries and alluvial mines
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS725365"></a>
+
+#### 21 Notifiable incidents to be investigated
+
+(1) This clause applies to the investigation of notifiable incidents that occur at quarries and alluvial mines.
+
+(2) [Regulation 228](#DLM6730689) as amended by the 2022 amending regulations applies only to notifiable incidents that occur on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 21: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+### Quarterly reports: quarries and alluvial mines
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS725367"></a>
+
+#### 22 First quarterly report for quarry or alluvial mine
+
+(1) This clause applies to the first quarterly report for a quarrying operation or an alluvial mining operation under [regulation 230](#DLM6732034) as amended by the 2022 amending regulations.
+
+(2) The relevant operator must give WorkSafe the first quarterly report for the operation in relation to the first quarter that begins after the commencement date.
+
+**Example**
+
+**Example**
+
+If the commencement date is a date in January, February, or March, the first quarterly report is for the quarter that begins on 1 April.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 22: inserted, on 18 July 2022, by [regulation 123(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699021) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 <a id="DLM6728505"></a>
 
 ## Schedule 2 Fees for issue, renewal, and replacement for certificate of competence
@@ -5175,7 +6512,13 @@ The headframe or tower of a shaft used for winding at the mining operation must 
 
 #### 14
 
-Where there may be uncontrolled contact between the conveyances in a shaft, a conveyance and equipment installed in the shaft, or a conveyance and the sides of the shaft, the shaft must contain suitable guides for each conveyance and counterweight.
+Where there may be uncontrolled contact between the conveyances in a shaft, a conveyance and equipment installed in the shaft, or a conveyance and the sides of the shaft, the shaft must have suitable guidance for each conveyance and counterweight.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14: amended, on 18 July 2022, by [regulation 124(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699022) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733230"></a>
 
@@ -5264,7 +6607,13 @@ Where it is intended to use a winder, slope haulage, or hoist outside its operat
 
 #### 27
 
-Every shaft that exceeds 60 metres in depth and that may be used as a means of exit by mine workers, including in an emergency, must have an automatic cage or skip installed that is suitable for raising or lowering mine workers.
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 27: revoked, on 18 July 2022, by [regulation 124(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699022) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+*\[Revoked\]*
 
 ### Rope used for winding and slope haulage
 
@@ -5404,7 +6753,13 @@ SR 2013/483 [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 [r 225](#DLM6732660)
 
-Any of the following that occurs at a mining operation:
+Any of the following that occurs at a mining operation, a quarrying operation, or an alluvial mining operation:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 18 July 2022, by [regulation 125(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699024) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733261"></a>
 
@@ -5413,9 +6768,15 @@ Any of the following that occurs at a mining operation:
 - (1) any outbreak of fire underground involving open flame:
 - (2) the ignition underground of any gas or dust:
 - (3) any accident where mine workers are required to evacuate a part or the whole of the underground parts of an underground mining operation or tunnelling operation because of smoke:
-- (4) the outbreak of any fire on the surface that endangers mine workers on the surface or in the underground parts of the mining operation:
+- (4) the outbreak of any fire on the surface that endangers workers on the surface of the operation, or mine workers in the underground parts of a mining operation:
 - (5) any fire on plant, including mobile plant, or in a building associated with mining or tunnelling activities:
 - (6) in relation to a coal mining operation, the detection of any spontaneous combustion:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 paragraph (4): replaced, on 18 July 2022, by [regulation 125(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699024) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733262"></a>
 
@@ -5424,7 +6785,13 @@ Any of the following that occurs at a mining operation:
 - (7) any accident where mine workers are required to evacuate a part or the whole of the underground parts of a mining operation or tunnelling operation because of methane or any other gas:
 - (8) any unplanned stoppage of the main fan in excess of 30 minutes:
 - (9) any unplanned accumulation of methane or other gas requiring formal degassing operations:
-- (10) the loss of consciousness of any mine worker, including as a result of asphyxia:
+- (10) the loss of consciousness of any mine worker, quarry worker, or alluvial mine worker (as applicable), including as a result of asphyxia:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 paragraph (10): amended, on 18 July 2022, by [regulation 125(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699024) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733263"></a>
 
@@ -5443,18 +6810,32 @@ Any of the following that occurs at a mining operation:
 - (16) any failure of ground control that prevents persons from passing through the area or otherwise exposes them to danger:
 - (17) any ground movement of a surface slope, face, bench, or haul road that has the potential to cause injury or death:
 - (18) any movement of a surface slope or face that adversely affects any building, footpath, waterway, public utility, or other area of public access:
-- (19) in relation to the surface of a mining operation, the structural failure of any gantry, storage bunker, tower, or other elevated structure:
+- (19) in relation to the surface of a mining operation, a quarrying operation, or an alluvial mining operation, the structural failure of any gantry, storage bunker, tower, or other elevated structure:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 paragraph (19): amended, on 18 July 2022, by [regulation 125(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699024) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733265"></a>
 
 ###### Emergency, escape, and rescue
 
-- (20) any initiation of the mine emergency plan other than during a planned exercise:
+- (20) any initiation of the mine, quarry, or alluvial mine emergency plan other than during a planned exercise:
 - (21) use of emergency escape equipment, including self-contained self-rescuers or other breathing apparatus, except during training:
 - (22) failure in use or training of any emergency escape equipment or mines rescue breathing apparatus:
-- (23) any emergency evacuation of a part or the whole of a mining operation:
+- (23) any emergency evacuation of a part or the whole of a mining operation, a quarrying operation, or an alluvial mining operation:
 - (24) the unplanned unavailability of 1 or more of the emergency escapeways from an underground mining operation or tunnelling operation:
-- (25) any occasion when a mine worker or mine workers are trapped or unable to leave their place of work in a mining operation:
+- (25) any occasion when 1 or more mine workers, quarry workers, or alluvial mine workers are trapped or unable to leave their place of work in an operation:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 paragraph (20): amended, on 18 July 2022, by [regulation 125(5)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699024) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Schedule 5 paragraph (23): amended, on 18 July 2022, by [regulation 125(6)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699024) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Schedule 5 paragraph (25): replaced, on 18 July 2022, by [regulation 125(7)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699024) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733266"></a>
 
@@ -5464,17 +6845,30 @@ Any of the following that occurs at a mining operation:
 - (27) any overturning of mobile plant, regardless of which part of the mobile plant is against the ground when it comes to rest:
 - (28) any unintended movement or brake failure of mobile plant that could have caused serious injury:
 - (29) any occasion on which mobile plant breaches a safety berm or windrow:
+- (29A) any loss of control of autonomous mobile plant:
 - (30) a failure of any part of a powered shaft winding system causing danger:
 - (31) the sinking of any waterborne craft:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 paragraph (29A): inserted, on 18 July 2022, by [regulation 125(8)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699024) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733267"></a>
 
 ###### Shot-firing
 
-- (32) any misfiring of a round of shots on a face:
+- (32) any incident in which any part of an explosive charge, after initiation, fails to completely detonate (**misfires**):
 - (33) any unplanned or premature ignition of a shot:
 - (34) any accident where a person suffers injury or dies as a result of shot-firing:
 - (35) any accident where material is projected beyond the declared danger zone or otherwise exposes any person to danger during blasting operations:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 paragraph (32): replaced, on 18 July 2022, by [regulation 125(9)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699024) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733268"></a>
 
@@ -5500,11 +6894,17 @@ SR 2013/483 [Schedule 8](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM6733270"></a>
 
-###### 1 Particulars of mining operation
+###### 1 Particulars of operation
 
-- (1) Mining operation: \[*include location*\]
-- (2) Particulars of mining operator: \[*name, business address, telephone number, and email address*\]
-- (3) Particulars of site senior executive: \[*name, business address, telephone number, and email address*\]
+- (1) Mining operation, quarrying operation, or alluvial mining operation: \[*include location*\]
+- (2) Particulars of relevant operator: \[*name, business address, telephone number, and email address*\]
+- (3) For a mining operation, a quarrying operation, or an alluvial mining operation, particulars of responsible person: \[*name, business address, telephone number, and email address*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 1: replaced, on 18 July 2022, by [regulation 126(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699026) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733271"></a>
 
@@ -5520,7 +6920,7 @@ SR 2013/483 [Schedule 8](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 ###### 3 Particulars of notifiable event
 
-- (1) Location within mining operation where notifiable event occurred:
+- (1) Location within mining operation, quarrying operation, or alluvial mining operation where notifiable event occurred:
 - (2) Time and date of notifiable event:
 - (3) Shift: \[*select 1 of the following:*
   - *day*
@@ -5531,6 +6931,12 @@ SR 2013/483 [Schedule 8](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (6) Type of notifiable injury or illness or fatality (if applicable): \[*indicate the type of notifiable injury or illness or fatality*\]
 - (7) Name of injured person or deceased person (if any):
 - (8) Was a notifiable event involved? *Yes/No*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 3(1): amended, on 18 July 2022, by [regulation 126(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699026) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 <a id="DLM6733273"></a>
 
@@ -5593,7 +6999,15 @@ SR 2013/483 [Schedule 8](https://github.com/joshmcarthur/nz-legislation/blob/gui
   - *disease, respiratory system*
   - *disease, circulatory system*
   - *tumour (malignant or benign)*
-  - *mental disorder*\]
+  - *mental disorder*
+  - *other injury or illness (not listed above)*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 4(10): amended, on 18 July 2022, by [regulation 126(3)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699026) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Schedule 6 clause 4(10): amended, on 18 July 2022, by [regulation 126(3)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699026) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 **Further particulars of notifiable event**
 
@@ -5608,7 +7022,16 @@ SR 2013/483 [Schedule 8](https://github.com/joshmcarthur/nz-legislation/blob/gui
   - *hitting objects with part of the body*
   - *being hit by moving objects*
   - *heat, radiation, or energy*
-  - *chemicals or other substances*\]
+  - *chemicals or other substances*
+  - *other mechanism (not listed above)*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 4(11): amended, on 18 July 2022, by [regulation 126(4)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699026) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Schedule 6 clause 4(11): amended, on 18 July 2022, by [regulation 126(4)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699026) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
 - (12) Agency of notifiable injury or illness or notifiable incident (if fatality): \[*select 1 or more of the following:*
   - *machinery or (mainly) fixed plant*
   - *mobile plant or transport*
@@ -5618,7 +7041,15 @@ SR 2013/483 [Schedule 8](https://github.com/joshmcarthur/nz-legislation/blob/gui
   - *material or substance*
   - *environmental exposure (for example, dust or gas)*
   - *animal, human, or biological agency (other than bacteria or virus)*
-  - *bacteria or virus*\].
+  - *bacteria or virus*
+  - *other agency (not listed above)*\].
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 4(12): amended, on 18 July 2022, by [regulation 126(5)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699026) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Schedule 6 clause 4(12): amended, on 18 July 2022, by [regulation 126(5)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699026) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 SR 2013/483 [Schedule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
@@ -5670,120 +7101,210 @@ SR 2013/483 [Schedule 9](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 [r 230](#DLM6732034)
 
-<a id="DLM6733275"></a>
+<details><summary>Amendment history</summary>
 
-#### 1 Description of mining operation
+- Schedule 8: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 
-The following descriptive details for the mining operation:
+</details>
 
-- (a) the name of the mine operator, the site senior executive, and the mine manager; and
-- (b) the location of the mining operation; and
-- (c) the business contact details of the mine operator, the site senior executive, and the mine manager; and
-- (d) the nature of the mining operation, including whether it is an opencast or underground mining operation or tunnelling operation, and the kind of material that is extracted.
+<a id="LMS726315"></a>
 
-<a id="DLM6733276"></a>
+#### 1 Description of operation
 
-#### 2 Commodity processed
+The following descriptive details for the mining operation, quarrying operation, or alluvial mining operation:
 
-A description of the primary commodity processed at the mining operation during the reporting period.
+- (a) the names of the relevant operator and,—
+  - (i) in relation to a mining operation, the site senior executive and the mine manager; or
+  - (ii) in relation to a quarrying operation, the quarry manager; or
+  - (iii) in relation to an alluvial mining operation, the alluvial mine manager; and
+- (b) the location of the operation; and
+- (c) the business contact details of the relevant operator and,—
+  - (i) in relation to a mining operation, the site senior executive and the mine manager; or
+  - (ii) in relation to a quarrying operation, the quarry manager; or
+  - (iii) in relation to an alluvial mining operation, the alluvial mine manager; and
+- (d) the nature of the operation, including whether it is a mining operation, an opencast or underground operation, a quarrying operation, an alluvial mining operation, or a tunnelling operation.
 
-<a id="DLM6732682"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 1: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS726316"></a>
+
+#### 2 Material extracted
+
+The kind of material extracted at the mining operation, quarrying operation, or alluvial mining operation during the reporting period.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 2: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS726317"></a>
 
 #### 3 Number of workers
 
-The average number of mine workers who worked at the mining operation during the reporting period.
+The average number of mine workers, quarry workers, or alluvial mine workers (as applicable) at the operation each day during the reporting period.
 
-<a id="DLM6733277"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 3: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS726318"></a>
 
 #### 4 Number of hours worked
 
-The total number of full-time equivalent, additional shift, and overtime hours worked at the mining operation during the reporting period.
+The total number of hours worked at the operation by all workers during the reporting period, including any additional shift and overtime hours.
 
-<a id="DLM6732675"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 4: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS726319"></a>
 
 #### 5 Number of notifiable events
 
-The total number of notifiable events required to be notified under [section 56](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544144) of the Act and [regulation 228](#DLM6730689) that occurred during the reporting period.
+The total number of notifiable events (as defined in [sections 23](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976868), [24](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), and [25](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976880) of the Act and [Schedule 5](#DLM6728130) of these regulations) required to be notified under [section 56](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544144) of the Act that occurred during the reporting period.
 
-<a id="DLM6733278"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 5: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS726320"></a>
 
 #### 6 Number of lost-time injuries
 
-The total number of events referred to in [clause 5](#DLM6732675) that involved injury or illness of a mine worker that resulted in the inability of the worker to work for 1 day or more (not including the day of the event) during the reporting period (whether the worker is rostered on that day or not).
+The total number of events referred to in clause 5 that resulted in an injury or illness that caused the affected worker to be unable to work for 1 day or more (not including the day of the event) during the reporting period (whether the worker was rostered on that day or not).
 
-<a id="DLM6733279"></a>
+<details><summary>Amendment history</summary>
 
-#### 7 Days lost from work
+- Schedule 8 clause 6: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 
-The total number of days (not including the day of the event) lost from work by mine workers as a result of events referred to in [clause 5](#DLM6732675) during the reporting period.
+</details>
 
-<a id="DLM6732679"></a>
+<a id="LMS726321"></a>
+
+#### 7 Number of days lost from work
+
+(1) The total number of days (not including the day of the event) lost from work by workers as a result of events referred to in clause 5 during the reporting period.
+
+(2) The total number of days provided under subclause (1) should include any lost days in the reporting period as a result of an event that occurred in a previous reporting period or the current reporting period.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 7: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS726322"></a>
 
 #### 8 Number of alternative duties injuries
 
-The total number of events referred to in [clause 5](#DLM6732675) that involved injury or illness of a mine worker that resulted in the worker being on alternative duties during the reporting period.
+The total number of events referred to in [clause 5](#LMS726319) that resulted in an injury or illness that caused the affected worker to be on alternative duties during the reporting period.
 
-<a id="DLM6733280"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 8: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS726323"></a>
 
 #### 9 Number of alternative duty days
 
-The total number of days (not including the day of the event) on which mine workers worked on alternative duties during the reporting period as a result of an event referred to in [clause 8](#DLM6732679).
+(1) The total number of days (not including the day of the event) on which a worker worked on alternative duties during the reporting period as a result of an event referred to in [clause 5](#LMS726319).
 
-<a id="DLM6733281"></a>
+(2) The total number of days provided under subclause (1) should include any days on which a worker worked on alternative duties in the reporting period as a result of an event that occurred in a previous reporting period or the current reporting period.
 
-#### 10 Number of medical treatment injuries
+<details><summary>Amendment history</summary>
 
-(1) The total number of work-related injuries of mine workers that required medical treatment during the reporting period but did not require a day lost from work or alternative duties (other than the day of the event).
+- Schedule 8 clause 9: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 
-(2) In subclause (1), **medical treatment** means the management or care of a patient, and—
+</details>
 
-- (a) includes—
-  - (i) the suturing of wounds; and
-  - (ii) the treatment of fractures; and
-  - (iii) the treatment of bruises by drainage of blood; and
-  - (iv) the treatment of second- and third-degree burns; but
-- (b) does not include diagnostic procedures, observation, counselling, first aid, or therapeutic measures taken solely for preventive purposes.
+<a id="LMS726325"></a>
 
-<a id="DLM6733283"></a>
+#### 10 Number of injuries requiring medical treatment
+
+(1) The total number of work-related injuries of workers that—
+
+- (a) occurred while the worker was working at the operation; and
+- (b) required medical treatment during the reporting period but did not require a day lost from work or alternative duties (other than the day of the event).
+
+(2) In subclause (1), **medical treatment** means the management or care of a patient, but does not include—
+
+- (a) diagnostic procedures; or
+- (b) observation; or
+- (c) counselling; or
+- (d) first aid; or
+- (e) therapeutic measures taken solely for preventive purposes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 10: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
+
+<a id="LMS726326"></a>
 
 #### 11 Number of fatalities
 
-The total number of fatalities that occurred during the reporting period as a result of an event referred to in [clause 5](#DLM6732675).
+The total number of fatalities that occurred during the reporting period as a result of an event referred to in [clause 5](#LMS726319).
 
-<a id="DLM6733284"></a>
+<details><summary>Amendment history</summary>
 
-#### 12 Reporting figures to specify employees of mine operator separately
+- Schedule 8 clause 11: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 
-Each amount required by [clauses 3 to 11](#DLM6732682) to be reported must be supplied in a form showing the total amount separated in respect of the following 2 categories:
+</details>
 
-- (a) mine workers employed by the mine operator; and
-- (b) mine workers other than employees of the mine operator.
+<a id="LMS726327"></a>
 
-SR 2013/483 [Schedule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+#### 12 Reporting figures to specify employees separately
+
+Each number required by [clauses 3 to 11](#LMS726317) to be reported must be supplied in a form showing the total number separated in respect of the following 2 categories:
+
+- (a) workers employed by the relevant operator; and
+- (b) workers other than employees of the relevant operator.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 12: replaced, on 18 July 2022, by [regulation 127](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699027) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
-Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
+Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176): [Part 1](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699034)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
