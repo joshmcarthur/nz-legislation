@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2022-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 18 July 2022
 
 Anand Satyanand, Governor-General
 
@@ -254,7 +254,7 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (a) means mining electrical equipment that is designed to be moved while it is connected to or powered by an electricity supply (whether or not the equipment needs or uses electricity in order to move); and
 - (b) may include hand-held equipment
 
-**opencast mining operation** means an opencast coal mining operation or an opencast metalliferous mining operation as those terms are defined in regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
+**opencast mining operation** has the meaning given to it in [regulation 3(1)](../2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md#DLM6732687) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016
 
 **patient treatment** means the diagnosis, treatment, prevention, monitoring, or alleviation of a medical or dental condition, or of a disability, in humans
 
@@ -388,8 +388,7 @@ SR 1997/60 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - Regulation 4(1) **mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **mobile mining electrical equipment**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
-- Regulation 4(1) **opencast mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
-- Regulation 4(1) **opencast mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 4(1) **opencast mining operation**: replaced, on 18 July 2022, by [regulation 129](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699033) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 4(1) **plug**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **quarry operator**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **quarry operator**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -6622,6 +6621,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176): [regulation 129](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699033)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 83–89](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526105)
 
