@@ -10,9 +10,9 @@ gazetted: "2022-03-14"
 
 # Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/64/en/2022-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/64/en/2022-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 June 2022
+**Version as at:** 22 July 2022
 
 Cindy Kiro, Governor-General
 
@@ -44,11 +44,11 @@ These regulations are the Land Transport Management (Apportionment and Refund of
 
 (1) These regulations, except for [regulation 5](#LMS659514), come into force on 15 March 2022.
 
-(2) [Regulation 5](#LMS659514) comes into force on 16 August 2022.
+(2) [Regulation 5](#LMS659514) comes into force on 1 February 2023.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2(2): amended, at 11.59 pm on 14 June 2022, by [regulation 4](180-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS698105) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations 2022 (SL 2022/180).
+- Regulation 2(2): amended, on 22 July 2022, by [regulation 4](180-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS698105) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations 2022 (SL 2022/216).
 
 </details>
 
@@ -64,7 +64,7 @@ These regulations amend the [Land Transport Management (Apportionment and Refund
 
 Except regulation 5
 
-2022-08-16
+2023-02-01
 
 [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771)
 
@@ -110,4 +110,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations 2022](180-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS698099) (SL 2022/180)
+[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations (No 2) 2022](216-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS720151) (SL 2022/216)
