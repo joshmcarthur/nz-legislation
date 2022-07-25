@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 July 2022
+**Version as at:** 25 July 2022
 
 Cindy Kiro, Governor-General
 
@@ -480,6 +480,37 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 <details><summary>Amendment history</summary>
 
 - Regulation 14: inserted, on 25 April 2022, by [regulation 16](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676246) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+
+</details>
+
+### Importation of gold prohibited
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 July 2022, by [regulation 6](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714332) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
+
+</details>
+
+<a id="LMS726147"></a>
+
+#### 14A Importation of gold prohibited
+
+(1) A person must not import, directly or indirectly, gold of Russian origin into New Zealand.
+
+(2) In this regulation,—
+
+**gold** means an asset that is in a class of assets the Harmonised System code for which is 1 of the following:
+
+- (a) 71.08:
+- (b) 7114.19.09:
+- (c) 7118.90.00.01K:
+- (d) 7118.90.00.09E
+
+**Harmonised System code** has the meaning set out in [regulation 13(2)](#LMS682729).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 25 July 2022, by [regulation 6](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714332) of the Russia Sanctions Amendment Regulations (No 7) 2022(SL 2022/210)
 
 </details>
 
