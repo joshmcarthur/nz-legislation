@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2022-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 28 July 2022
 
 Jerry Mateparae, Governor-General
 
@@ -56,7 +56,7 @@ In these regulations,—
 
 - (a) this Part provides for preliminary matters, including prescribing certain matters relating to interpretation for the purposes of [Part 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090583) of the Act:
 - (b) [Part 2](#DLM6293092) declares, for the purposes of [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090947) of the Act (fair dealing), that the service of being a creditor under a credit contract is not a financial service:
-- (c) [Part 3](#DLM6293094) and [Schedules 2 to 9](#DLM6293903) prescribe matters for the purposes of [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act (disclosure of offers of financial products), including—
+- (c) [Part 3](#DLM6293094) and [Schedules 2 to 9A](#DLM6293903) prescribe matters for the purposes of [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act (disclosure of offers of financial products), including—
   - (i) regulating product disclosure statements and register entries; and
   - (ii) providing for limited disclosure and other requirements and conditions for offers made in reliance upon the exclusions in [Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092365) of the Act; and
   - (iii) providing for ongoing disclosure; and
@@ -88,6 +88,7 @@ In these regulations,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(c): amended, on 28 July 2022, by [regulation 4](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706470) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 - Regulation 3(f): amended, on 15 March 2021, by [regulation 4(1)](../2020/132-financial-markets-conduct-regulated-financial-advice-disclosure-amendment.md#LMS232596) of the Financial Markets Conduct (Regulated Financial Advice Disclosure) Amendment Regulations 2020 (LI 2020/132).
 - Regulation 3(f)(iva): inserted, on 15 March 2021, by [regulation 4(2)](../2020/132-financial-markets-conduct-regulated-financial-advice-disclosure-amendment.md#LMS232596) of the Financial Markets Conduct (Regulated Financial Advice Disclosure) Amendment Regulations 2020 (LI 2020/132).
 - Regulation 3(f)(ivb): inserted, on 15 March 2021, by [regulation 4](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS323566) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
@@ -132,6 +133,12 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 **average net asset value** has the meaning given to it by [clause 1(2)](#DLM6294145) of Schedule 4
 
 **bank notice product** has the meaning set out in [clause 44(3)](#DLM6294681) of Schedule 8
+
+**bank perpetual preference share** means an equity security—
+
+- (a) in respect of which a registered bank is the issuer; and
+- (b) that, when issued, will be additional tier 1 capital for the purposes of the capital adequacy requirements set out in a condition of registration imposed under [section 74](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200360) of the Banking (Prudential Supervision) Act 1989; and
+- (c) that is not a financial product that the registered bank, in the ordinary course of its business, continuously offers
 
 **board**, in relation to an issuer, means—
 
@@ -485,6 +492,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 <details><summary>Amendment history</summary>
 
 - Regulation 5(1) **bank notice product**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Regulation 5(1) **bank perpetual preference share**: inserted, on 28 July 2022, by [regulation 5](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706473) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 - Regulation 5(1) **bonus bond**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 5(1) **call building society share**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 5(1) **call credit union share**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
@@ -1622,12 +1630,7 @@ This investment is riskier than a bank deposit.\* These \[*name of convertibles*
 
 (4) The notice must contain information under subclause (2)(e) and (f) only to the extent to which it is material information.
 
-(5) If the licensed market on which the existing quoted products are quoted is the NXT market,—
-
-- (a) subclause (2)(c) and (e) does not apply; but
-- (b) the notice must—
-  - (i) state that, as at the date of the notice, the issuer is in compliance with the continuous disclosure obligations and all other alternative disclosure obligations under the listing rules of the NXT market that apply to it in relation to the existing quoted products; and
-  - (ii) set out the material information that is not generally available to the market and that has not been disclosed to the market under a continuous disclosure obligation or an alternative disclosure obligation.
+(5) *\[Revoked\]*
 
 (6) *See* [regulation 54A](#DLM6679409) (which provides for the correction of a defect in a notice under this regulation).
 
@@ -1642,13 +1645,13 @@ This investment is riskier than a bank deposit.\* These \[*name of convertibles*
 **financial reporting obligations**, in relation to an issuer, means requirements imposed under—
 
 - (a) the Act or another enactment to prepare financial statements or group financial statements in relation to the issuer, its group, or (if it is a manager) a scheme of which it is a manager for the most recently completed accounting period, to have those statements audited, and to lodge or register those statements; and
-- (b) any listing rules of the licensed market that provide for financial statements to be released to the market for a more recent interim accounting period than the period referred to in paragraph (a)
-
-**NXT market** means the licensed market operated by NZX Limited under that name.
+- (b) any listing rules of the licensed market that provide for financial statements to be released to the market for a more recent interim accounting period than the period referred to in paragraph (a).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 49H: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 49H(5): revoked, on 28 July 2022, by [regulation 6(1)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706475) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Regulation 49H(7) **NXT market**: revoked, on 28 July 2022, by [regulation 6(2)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706475) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 
 </details>
 
@@ -2769,6 +2772,14 @@ The confirmation information must, not later than 10 working days after the expi
 
 (2) The provisions in [Schedule 9](#DLM6294691) have effect for the purpose of prescribing matters for the purposes of [clauses 25](#DLM6294641) and [31](#DLM6294654) of Schedule 8.
 
+(3) The provisions in [Schedule 9A](#LMS727040) have effect for the purpose of prescribing matters for the purposes of [clause 26C](#LMS726830) of Schedule 8.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72(3): inserted, on 28 July 2022, by [regulation 7](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706476) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
 <a id="DLM7401463"></a>
 
 #### 72AA Civil liability for contravention of certain provisions in Schedule 8
@@ -2781,6 +2792,8 @@ The confirmation information must, not later than 10 working days after the expi
 - (d) [clause 22](#DLM6294635) (further requirements for offers of debt securities):
 - (e) [clause 24(1) and (3)(a)](#DLM6294640) (offeror must provide limited disclosure document and comply with ongoing disclosure duties):
 - (f) [clause 25(1)(a) and (2)](#DLM6294641) (limited disclosure document must comply with [Schedule 9](#DLM6294691) and requirements that apply to equivalent PDS):
+- (fa) [clause 26B(1) and (3)(a)](#LMS726828) (offeror must provide limited disclosure document and comply with ongoing disclosure duties):
+- (fb) [clause 26C(1)(a) and (2)](#LMS726830) (limited disclosure document must comply with [Schedule 9A](#LMS727040) and requirements that apply to equivalent PDS):
 - (g) [clause 30(1) and (3)(a)](#DLM6294653) (offeror must provide limited disclosure document and comply with ongoing disclosure duties):
 - (h) [clause 31(1)(a) and (2)](#DLM6294654) (limited disclosure document and register entry):
 - (i) [clause 33](#DLM6294660) (offeror must provide limited disclosure document for variations):
@@ -2799,6 +2812,8 @@ The confirmation information must, not later than 10 working days after the expi
 - (e) [clause 18](#DLM6294617) (small offer warning):
 - (f) [clause 24(3)(b)](#DLM6294640) (offeror must provide limited disclosure document and comply with ongoing disclosure duties):
 - (g) [clause 25(1)(b)](#DLM6294641) (limited disclosure document must comply with [Schedule 9](#DLM6294691) and requirements that apply to equivalent PDS):
+- (ga) [clause 26B(3)(b)](#LMS726828) (offeror must provide limited disclosure document and comply with ongoing disclosure duties):
+- (gb) [clause 26C(1)(b)](#LMS726830) (limited disclosure document must comply with [Schedule 9A](#LMS727040) and requirements that apply to equivalent PDS):
 - (h) [clause 30(3)(b)](#DLM6294653) (offeror must provide limited disclosure document and comply with ongoing disclosure duties):
 - (i) [clause 31(1)(b)](#DLM6294654) (limited disclosure document and register entry):
 - (j) [clause 34(2)(b)(ii)](#DLM6294661) (content of limited disclosure document for moratorium or change of issuer):
@@ -2807,6 +2822,10 @@ The confirmation information must, not later than 10 working days after the expi
 <details><summary>Amendment history</summary>
 
 - Regulation 72AA: inserted, on 9 August 2017, by [regulation 8](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383644) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Regulation 72AA(1)(fa): inserted, on 28 July 2022, by [regulation 8(1)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706477) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Regulation 72AA(1)(fb): inserted, on 28 July 2022, by [regulation 8(1)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706477) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Regulation 72AA(2)(ga): inserted, on 28 July 2022, by [regulation 8(2)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706477) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Regulation 72AA(2)(gb): inserted, on 28 July 2022, by [regulation 8(2)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706477) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 
 </details>
 
@@ -16931,12 +16950,7 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 (3) The notice provided under subclause (1)(a) must contain information under subclause (2)(e), (f), and (g) only to the extent to which it is material information within the meaning of [section 59](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090997) of the Act (applied as if the offer were a regulated offer).
 
-(4) If the licensed market on which the quoted financial products are quoted is the NXT market,—
-
-- (a) subclause (2)(c) and (e) does not apply; but
-- (b) the notice under subclause (1)(a) must—
-  - (i) state that, as at the date of the notice, the issuer is in compliance with the continuous disclosure obligations and all other alternative disclosure obligations under the listing rules of the NXT market that apply to it in relation to the quoted financial products; and
-  - (ii) set out the material information (within the meaning of [section 59](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090997) of the Act applied as if the offer were a regulated offer) that is not generally available to the market and that has not been disclosed to the market under a continuous disclosure obligation or an alternative disclosure obligation.
+(4) *\[Revoked\]*
 
 (5) In this clause,—
 
@@ -16949,8 +16963,6 @@ Ask questions, read all documents carefully, and seek independent financial advi
 - (a) the Act or another enactment to prepare financial statements or group financial statements in relation to the issuer, its group, or (if it is a manager) a scheme of which it is a manager for the most recently completed accounting period, to have those statements audited, and to lodge or register those statements; and
 - (b) the listing rules of the licensed market in relation to providing financial statements for release to the market in relation to any more recent interim accounting period than the period referred to in paragraph (a)
 
-**NXT market** means the licensed market operated by NZX Limited under that name
-
 **quoted financial products** means the quoted financial products that are of the same class as those that are being offered
 
 **relevant time**, in relation to an offer of financial products, means—
@@ -16962,6 +16974,8 @@ Ask questions, read all documents carefully, and seek independent financial advi
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 20(1)(a): amended, on 1 December 2015, by [regulation 44(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 8 clause 20(4): revoked, on 28 July 2022, by [regulation 9(1)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Schedule 8 clause 20(5) **NXT market**: revoked, on 28 July 2022, by [regulation 9(2)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 - Schedule 8 clause 20(5) **relevant time**: inserted, on 1 December 2015, by [regulation 44(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -17050,8 +17064,8 @@ Ask questions, read all documents carefully, and seek independent financial advi
 (3) A must comply with the following provisions (including any regulations relating to those provisions) in respect of the financial products issued or transferred to B:
 
 - (a) [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act:
-- (b) [sections 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (other than for a breach of [regulation 51](#DLM6293163)) and [100](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197) of the Act:
-- (c) [sections 95](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091062), [96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (for a breach of [regulation 51](#DLM6293163)), and [98](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702195) of the Act.
+- (b) [sections 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (other than in respect of [regulation 51](#DLM6293163)) and [100](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197) of the Act:
+- (c) [sections 95](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091062), [96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (in respect of [regulation 51](#DLM6293163)), and [98](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702195) of the Act.
 
 (3A) For the purposes of subclause (3), the provisions referred to in that subclause apply with all necessary modifications as if the financial products were regulated products.
 
@@ -17060,6 +17074,8 @@ Ask questions, read all documents carefully, and seek independent financial advi
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 24(3): replaced, on 9 August 2017, by [regulation 11(1)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383652) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 8 clause 24(3)(b): amended, on 28 July 2022, by [regulation 9(3)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Schedule 8 clause 24(3)(c): amended, on 28 July 2022, by [regulation 9(3)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 - Schedule 8 clause 24(3A): inserted, on 9 August 2017, by [regulation 11(1)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383652) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 
 </details>
@@ -17101,6 +17117,117 @@ Ask questions, read all documents carefully, and seek independent financial advi
 - Schedule 8 clause 26(1A): inserted, on 1 December 2015, by [regulation 44(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 8 clause 26(1B): inserted, on 1 December 2015, by [regulation 44(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 8 clause 26(2): amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
+
+<a id="LMS726820"></a>
+
+#### 26A Application
+
+(1) [Clauses 26B to 26E](#LMS726828) apply to a person (**A**) who offers bank perpetual preference shares to another person (**B**) in reliance on [clause 21(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act (*see* [clause 44(1A)(h)](#LMS469867) of this schedule).
+
+(2) However, those clauses do not apply if the bank perpetual preference shares have previously been offered for issue or sale under an offer for which a disclosure document was required to be provided under [clause 26](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of the Act (or would have been required but for an exemption granted under [subpart 2 of Part 9](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 26A: inserted, on 28 July 2022, by [regulation 9(4)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS726828"></a>
+
+#### 26B Offeror must provide limited disclosure document and comply with ongoing disclosure duties
+
+(1) A must not accept an application, or issue or transfer the bank perpetual preference shares to B, if a limited disclosure document was not provided to B before the application was made.
+
+(2) The limited disclosure document must be provided by giving it to B or delivering or sending it to B’s address.
+
+(3) A must comply with the following provisions (including any regulations relating to those provisions) in respect of the bank perpetual preference shares issued or transferred to B:
+
+- (a) [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act:
+- (b) [sections 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (other than in respect of [regulation 51](#DLM6293163)) and [100](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197) of the Act:
+- (c) [sections 95](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091062), [96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (in respect of [regulation 51](#DLM6293163)), and [98](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702195) of the Act.
+
+(4) Subclause (3) is subject to [clause 26E](#LMS726833).
+
+(5) For the purposes of subclause (3), the provisions referred to in that subclause apply with all necessary modifications as if the bank perpetual preference shares were regulated products.
+
+(6) *See* [clauses 37 to 43](#DLM6294671) (which provide for other disclosure requirements).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 26B: inserted, on 28 July 2022, by [regulation 9(4)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS726830"></a>
+
+#### 26C Limited disclosure document must comply with Schedule 9A and requirements that apply to equivalent PDS
+
+(1) The limited disclosure document must comply with the following provisions (including any regulations relating to those provisions) as if the limited disclosure document were an equivalent PDS and the offer were a regulated offer:
+
+- (a) [sections 57(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) and [60](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090999) of the Act:
+- (b) [section 62](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091009) of the Act:
+- (c) [sections 49](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090983) and [61(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091008) of the Act.
+
+(2) However, the limited disclosure document must contain all of the information specified in [Schedule 9A](#LMS727040) that is applicable (rather than the information specified in [Part 1](#DLM6294055) of Schedule 3).
+
+(3) For the purposes of [regulation 34](#DLM6293127), the **relevant section**, in relation to the limited disclosure document, is section 7 of that document.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 26C: inserted, on 28 July 2022, by [regulation 9(4)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS726832"></a>
+
+#### 26D Register entry for bank perpetual preference shares
+
+(1) For the purposes of [clause 38(1)(c) and (2)(b)](#DLM6294672) of this schedule, the following provisions in [Part 2](#DLM6294010) of Schedule 3 do not apply:
+
+- (a) [clause 53](#DLM6294135) of Schedule 3 (which requires the register entry to contain certain financial information):
+- (b) [clause 54(1)(b)](#DLM6294136) of Schedule 3 (which requires the register entry to contain information about material contracts).
+
+(2) However, subclause (1)(a) is subject to A lodging with the Registrar a notice referring to the availability of its disclosure statements (including a link to the page on its Internet site where its disclosure statements are published).
+
+(3) [Clause 52(1)(d)](#DLM6294134) of Schedule 3 applies for the purposes of [clause 38(1)(c) and (2)(b)](#DLM6294672) of this schedule as if it required the brief description of the bank perpetual preference shares to include a statement of—
+
+- (a) the distribution rate or rates that may be earned by holding the shares (if the rate or rates are fixed at the date of the limited disclosure document); or
+- (b) the basis on which or the method by which the distribution rate or rates will be ascertained.
+
+(4) The register entry must also contain a copy of each report that gives a credit rating referred to in [clause 11](#LMS727007) of Schedule 9A.
+
+(5) Subclause (4) does not apply to a report if—
+
+- (a) lodging the report with the Registrar or otherwise making the report available on the register entry would breach a legal obligation that is binding on the issuer under a contract with the rating agency; and
+- (b) the rating agency has expressly refused to waive the legal obligation to the extent necessary to allow it to be contained on the register entry.
+
+(6) Despite [clause 38(1)(c) and (2)(b)](#DLM6294672) of this schedule, information contained in a disclosure statement is not required to be supplied to the Registrar or contained in the register entry under those provisions if that information would otherwise be required to be supplied or contained only as a result of the application of [section 57(1)(b)(ii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) of the Act (which relates to material information).
+
+(7) In this clause, **disclosure statements** has the same meaning as in the [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 26D: inserted, on 28 July 2022, by [regulation 9(4)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS726833"></a>
+
+#### 26E Additional information to be lodged with Registrar for updating register
+
+(1) [Regulation 51(b)](#DLM6293163) applies for the purposes of [clause 26B(3)](#LMS726828) of this schedule as if [clause 55](#DLM6294139) of Schedule 3 also required A to lodge the following information with the Registrar within the time specified in subclause (2):
+
+- (a) if the distribution rate or rates are fixed after the date of the limited disclosure document, a statement of those rates:
+- (b) if the basis on which or the method by which the distribution rate or rates will be ascertained involves a variable and that variable is fixed after the date of the limited disclosure document, a statement of the amount at which the variable has been fixed:
+- (c) if the price of, or other consideration for, the bank perpetual preference shares is fixed after the date of the limited disclosure document, a statement of that price or consideration.
+
+(2) The time specified is within 5 working days after the distribution rate or rates are fixed, or the variable, or the price or other consideration, is fixed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 26E: inserted, on 28 July 2022, by [regulation 9(4)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 
 </details>
 
@@ -17151,6 +17278,7 @@ Ask questions, read all documents carefully, and seek independent financial advi
 (2) However, those clauses do not apply—
 
 - (a) to an offer of financial products by the Board of Trustees of the National Provident Fund continued under the [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563); or
+- (b) to an offer of call debt securities or fixed term deposit products by Public Trust in reliance on [clause 22(1)(f)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092425) of Schedule 1 of the Act; or
 - (b) *\[Revoked\]*
 - (c) if the financial products have previously been offered for issue or sale under an offer for which a disclosure document was required to be provided under [clause 26](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of the Act (or would have been required but for an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act); or
 - (d) to an offer for the sale of debt securities issued by the Crown if—
@@ -17173,6 +17301,7 @@ Ask questions, read all documents carefully, and seek independent financial advi
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 29(2): replaced, on 1 December 2015, by [regulation 44(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 8 clause 29(2)(b): inserted, on 28 July 2022, by [regulation 9(5)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 - Schedule 8 clause 29(2)(b): revoked, on 15 March 2021, by [regulation 33(3)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314286) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Schedule 8 clause 29(2)(c): amended, on 28 October 2016, by [regulation 17(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984864) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 8 clause 29(2)(d): inserted, on 28 October 2016, by [regulation 17(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984864) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
@@ -17192,8 +17321,8 @@ Ask questions, read all documents carefully, and seek independent financial advi
 (3) A must comply with the following provisions (including any regulations relating to those provisions) in respect of the financial products issued or transferred to B:
 
 - (a) [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act:
-- (b) [sections 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (other than for a breach of [regulation 51](#DLM6293163)) and [100](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197):
-- (c) [sections 95](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091062), [96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (for a breach of [regulation 51](#DLM6293163)), and [98](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702195) of the Act.
+- (b) [sections 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (other than in respect of [regulation 51](#DLM6293163)) and [100](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197):
+- (c) [sections 95](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091062), [96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (in respect of [regulation 51](#DLM6293163)), and [98](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702195) of the Act.
 
 (3A) For the purposes of subclause (3), the provisions referred to in that subclause apply with all necessary modifications as if the financial products were regulated products.
 
@@ -17202,6 +17331,8 @@ Ask questions, read all documents carefully, and seek independent financial advi
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 30(3): replaced, on 9 August 2017, by [regulation 11(3)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383652) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 8 clause 30(3)(b): amended, on 28 July 2022, by [regulation 9(6)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Schedule 8 clause 30(3)(c): amended, on 28 July 2022, by [regulation 9(6)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 - Schedule 8 clause 30(3A): inserted, on 9 August 2017, by [regulation 11(3)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383652) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 
 </details>
@@ -17345,7 +17476,8 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 (1) [Clauses 38 to 43](#DLM6294672) apply to the offers referred to in any of the following:
 
-- (a) [clause 23](#DLM6294637) (registered bank exclusion):
+- (a) [clause 23](#DLM6294637) (registered bank exclusion relating to certain debt securities):
+- (aa) [clause 26A](#LMS726820) (registered bank exclusion relating to bank perpetual preference shares):
 - (b) [clause 29](#DLM6294650) (exclusion for the Crown, etc):
 - (c) [clause 34](#DLM6294661) (moratorium or change of issuer).
 
@@ -17360,6 +17492,8 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 clause 37(1)(a): replaced, on 28 July 2022, by [regulation 9(7)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Schedule 8 clause 37(1)(aa): inserted, on 28 July 2022, by [regulation 9(7)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 - Schedule 8 clause 37(2): replaced, on 28 October 2016, by [regulation 17(4)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984864) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 8 clause 37(2)(a)(i): replaced, on 15 March 2021, by [regulation 33(4)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314286) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 
@@ -17378,19 +17512,22 @@ Ask questions, read all documents carefully, and seek independent financial advi
 (2) The offeror must ensure that, as at the date on which the limited disclosure document is lodged with the Registrar,—
 
 - (a) the limited disclosure document—
-  - (i) contains all of the information that it is required to contain by these regulations (*see* [clause 25](#DLM6294641), [31](#DLM6294654), or [34](#DLM6294661) as the case may be); and
+  - (i) contains all of the information that it is required to contain by these regulations (*see* [clause 25](#DLM6294641), [26C](#LMS726830),[31](#DLM6294654), or [34](#DLM6294661) as the case may be); and
   - (ii) is accompanied by all of the documents that these regulations would require it to be accompanied by if it were a PDS; and
-  - (iii) satisfies the requirements of [section 57(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) of the Act as if it were a PDS (subject to [clauses 25(2)](#DLM6294641) and [31(2)](#DLM6294654)); and
+  - (iii) satisfies the requirements of [section 57(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) of the Act as if it were a PDS (subject to [clauses 25(2)](#DLM6294641), [26C(2)](#LMS726830), and [31(2)](#DLM6294654)); and
 - (b) there is a register entry for the offer that—
   - (i) contains a confirmation of the fact that the offer is made in reliance on an exclusion under [Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092365) of the Act and identifies the exclusion that is being relied on; and
   - (ii) satisfies the requirements of [section 57(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) of the Act applied as if the offer were a regulated offer.
 
 (3) *See* [regulation 37](#DLM6293136), which provides for the content of the register entry.
 
-(4) This clause is subject to [clauses 26](#DLM6294643) and [31(4) and (5)](#DLM6294654).
+(4) This clause is subject to [clauses 26, 26D,](#DLM6294643) and [31(4) and (5)](#DLM6294654).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 clause 38(2)(a)(i): amended, on 28 July 2022, by [regulation 9(8)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Schedule 8 clause 38(2)(a)(iii): amended, on 28 July 2022, by [regulation 9(9)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Schedule 8 clause 38(4): amended, on 28 July 2022, by [regulation 9(10)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 - Schedule 8 clause 38(4): amended, on 1 December 2015, by [regulation 44(10)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -17399,19 +17536,28 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 #### 39 Certain situations in which requirement to provide limited disclosure document does not need to be complied with
 
-(1) An offeror does not have to comply with [clause 24(1)](#DLM6294640), [30(1)](#DLM6294653), or [33](#DLM6294660) (as the case may be) in respect of an offer of financial products to a person (**B**) if—
+(1) An offeror does not have to comply with [clause 24(1)](#DLM6294640), [26B(1)](#LMS726828),[30(1)](#DLM6294653), or [33](#DLM6294660) (as the case may be) in respect of an offer of financial products to a person (**B**) if—
 
-- (a) B has already been provided with a PDS or limited disclosure document (for the same or a different offer) that contains all of the information that the limited disclosure document referred to in [clause 24](#DLM6294640), [30](#DLM6294653), or [33](#DLM6294660) would be required to contain; or
+- (a) B has already been provided with a PDS or limited disclosure document (for the same or a different offer) that contains all of the information that the limited disclosure document referred to in [clause 24](#DLM6294640), [26B](#LMS726828),[30](#DLM6294653), or [33](#DLM6294660) would be required to contain; or
 - (b) the offeror believes on reasonable grounds that paragraph (a) applies; or
-- (c) [regulation 15](#DLM6293097) or [17](#DLM6293100) applies (where regulations 15 to 17 are applied with all necessary modifications as if the references to [section 50](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090985) of the Act were references to [clause 24](#DLM6294640), [30](#DLM6294653), or [33](#DLM6294660) and references to the PDS were references to the limited disclosure document).
+- (c) [regulation 15](#DLM6293097) or [17](#DLM6293100) applies (where regulations 15 to 17 are applied with all necessary modifications as if the references to [section 50](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090985) of the Act were references to [clause 24](#DLM6294640), [26B](#LMS726828),[30](#DLM6294653), or [33](#DLM6294660) and references to the PDS were references to the limited disclosure document).
 
-(2) For the purposes of subclause (1)(a), immaterial differences in the information that is contained in the PDS or limited disclosure document that has been provided to B and the limited disclosure document referred to in [clause 24](#DLM6294640), [30](#DLM6294653), or [33](#DLM6294660) may be disregarded.
+(2) For the purposes of subclause (1)(a), immaterial differences in the information that is contained in the PDS or limited disclosure document that has been provided to B and the limited disclosure document referred to in [clause 24](#DLM6294640), [26B](#LMS726828),[30](#DLM6294653), or [33](#DLM6294660) may be disregarded.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 39(1): amended, on 28 July 2022, by [regulation 9(11)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Schedule 8 clause 39(1)(a): amended, on 28 July 2022, by [regulation 9(12)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Schedule 8 clause 39(1)(c): amended, on 28 July 2022, by [regulation 9(12)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+- Schedule 8 clause 39(2): amended, on 28 July 2022, by [regulation 9(12)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
 
 <a id="DLM6294675"></a>
 
 #### 40 Limited disclosure document treated as having been provided if application form used was included in, or accompanied by, limited disclosure document
 
-(1) An offeror must be treated as having complied with [clause 24(1)](#DLM6294640), [30(1)](#DLM6294653), or [33](#DLM6294660) (as the case may be) in respect of an offer of financial products to a person (**B**) if—
+(1) An offeror must be treated as having complied with [clause 24(1)](#DLM6294640), [26B(1)](#LMS726828),[30(1)](#DLM6294653), or [33](#DLM6294660) (as the case may be) in respect of an offer of financial products to a person (**B**) if—
 
 - (a) the offeror issues or transfers the financial products to B in response to an application form; and
 - (b) the application form identifies the limited disclosure document to which it relates; and
@@ -17421,6 +17567,12 @@ Ask questions, read all documents carefully, and seek independent financial advi
   - (ii) the form was copied, or directly derived, by the person making the application from a form referred to in subparagraph (i).
 
 (2) The identification of the limited disclosure document under subclause (1)(b) must be reasonably prominent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 40(1): amended, on 28 July 2022, by [regulation 9(13)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
 
 <a id="DLM6682225"></a>
 
@@ -17491,7 +17643,8 @@ If this clause applies, the offeror must comply with [section 80](../../../act/p
 - (d) a fixed term deposit product:
 - (e) a fixed term redeemable building society share:
 - (f) a PIE call fund unit:
-- (g) a PIE term fund unit.
+- (g) a PIE term fund unit:
+- (h) a bank perpetual preference share.
 
 (1) The following kinds of financial products are prescribed for the purposes of [clause 21(c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act:
 
@@ -17564,6 +17717,7 @@ If this clause applies, the offeror must comply with [section 80](../../../act/p
 
 - Schedule 8 clause 44 heading: amended, on 15 March 2021, by [regulation 33(5)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314286) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Schedule 8 clause 44(1A): inserted, on 15 March 2021, by [regulation 33(6)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314286) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Schedule 8 clause 44(1A)(h): inserted, on 28 July 2022, by [regulation 9(14)](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706488) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 - Schedule 8 clause 44(1): amended, on 15 March 2021, by [regulation 33(7)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314286) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Schedule 8 clause 44(2): amended, on 1 December 2015, by [regulation 44(12)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 8 clause 44(3): replaced, on 15 March 2021, by [regulation 33(8)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314286) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
@@ -18523,6 +18677,824 @@ The LDD—
 - (b) the offeror (if the offeror is not the issuer).
 
 (2) The contact details must include an address and a business telephone number.
+
+<a id="LMS727040"></a>
+
+## Schedule 9A Limited disclosure document for bank perpetual preference shares
+
+[r 72(3)](#DLM6293218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS726987"></a>
+
+#### 1 Interpretation
+
+(1) In this schedule,—
+
+**bank perpetual preference shares** means the bank perpetual preference shares that are being offered under the LDD
+
+**LDD** means a limited disclosure document for an offer of bank perpetual preference shares made in reliance on [clause 21(a)](#DLM6293872) of Schedule 1 of the Act (*see* [clause 44(1A)(h)](#DLM6294681) of Schedule 8 of these regulations).
+
+(2) In this schedule, a reference to the **issue** or **sale** means the issue or sale of the bank perpetual preference shares that are being offered under the LDD.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 1: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+### LDD sections
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS726989"></a>
+
+#### 2 LDD sections
+
+(1) The LDD must have sections that are headed up and ordered as follows:
+
+- (1) Key information summary
+- (2) Purpose of the offer
+- (3) Key dates and offer process
+- (4) Terms of the offer
+- (5) Key features of \[*name of financial products*\]
+- (6) Risks of investing
+- (7) Tax
+- (8) Where you can find more information
+- (9) How to apply
+- (10) Contact information
+
+(2) The sections of the LDD must be numbered sequentially.
+
+(3) Nothing in this schedule prevents the LDD from being called a PDS or a product disclosure statement if the issuer thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 2: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+### Key information summary
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS726992"></a>
+
+#### 3 Key information summary
+
+(1) The KIS must have sections that are headed up and ordered as follows:
+
+What is this?
+
+About \[*name of issuer*\]
+
+Purpose of this offer
+
+Key terms of the offer
+
+How you can get your money out
+
+How \[*name of financial products*\] rank for repayment
+
+Key risks affecting this investment
+
+What is \[*name of issuer*\]’s credit rating?/What is \[*name of financial product*\]’s credit rating?\*
+
+|  |
+| --- |
+| \*Select one. |
+
+(2) [Clauses 4 to 11](#LMS726995) specify the information that must be contained in the KIS under each of the headings in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 3: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS726995"></a>
+
+#### 4 What is this?
+
+(1) The KIS must contain a statement in the following form:
+
+This is an offer of \[*name of financial products*\]. \[*Name of financial products*\] are equity securities issued by \[*name of issuer*\]. You give \[*name of issuer*\] money, and in return you may receive scheduled distributions. If \[*name of issuer*\] runs into financial trouble, you might lose some or all of the money you invested.
+
+(2) The KIS must include a statement in the following form after the statement in subclause (1):
+
+**Warning**
+
+These \[*name of financial products*\] do not have the same rights (including voting rights)\* or privileges, or the same opportunity to increase in value, as ordinary shares. Scheduled distributions may be cancelled and those cancelled distributions will not be paid at a later date/the issuer is under no obligation to pay cancelled distributions at a later date†. The \[*name of financial products*\] are perpetual and have no fixed term. You have no right to require repayment for any reason.
+
+|  |
+| --- |
+| \*Omit “(including voting rights)” if inapplicable. |
+
+|  |
+| --- |
+| †Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 4: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS726997"></a>
+
+#### 5 About \[*name of issuer*\]
+
+(1) The KIS must contain a brief description of the issuer’s business.
+
+(2) The KIS must include—
+
+- (a) a statement to the effect that information about the issuer and the issuer’s financial statements are published in disclosure statements required under the [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and
+- (b) a link to the page on the issuer’s Internet site where its disclosure statements are published.
+
+(3) In this clause, **disclosure statement** has the same meaning as in the [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 5: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS726998"></a>
+
+#### 6 Purpose of this offer
+
+The KIS must contain a brief description of the purpose of the offer (including what the money raised under the offer is to be used for and that the money raised under the offer will help the issuer meet regulatory capital requirements).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 6: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS726999"></a>
+
+#### 7 Key terms of the offer
+
+(1) The KIS must contain the key terms of the offer briefly summarised in a table, including—
+
+- (a) a brief description of the equity securities; and
+- (b) the fixed price of, or other fixed consideration for, the bank perpetual preference shares (if any) or the (fixed or indicative) range within which that price or consideration may be fixed (if any); and
+- (c) the number or amount of the bank perpetual preference shares being offered; and
+- (d) a statement that the investor has no right to redeem the bank perpetual preference shares; and
+- (e) if the bank perpetual preference shares are redeemable by the issuer in certain circumstances, a statement to that effect and a reference to the section of the KIS where the statement required by clause 8(4) is located; and
+- (f) a statement—
+  - (i) of the distribution rate or rates that may be earned by holding the bank perpetual preference shares (if the rate or rates are fixed at the date of the LDD); or
+  - (ii) of the basis on which or the method by which the distribution rate or rates will be ascertained; and
+- (g) the dates on which, or frequency with which, distributions are scheduled to be paid; and
+- (h) a statement explaining that distributions may be cancelled and a reference to section 4 of the LDD (terms of offer) where more information on that matter can be found; and
+- (i) whichever of the following statements better applies:
+  - (i) a statement explaining that cancelled distributions will not be paid at a later date:
+  - (ii) a statement explaining that the issuer is under no obligation to pay cancelled distributions at a later date; and
+- (j) the intended dates on which the offer opens and closes; and
+- (k) if a holder of the bank perpetual preference shares will or may be liable to make further payments or to pay fees or charges relating to those shares, a brief description of the nature of that liability or of those fees or charges.
+
+(2) If, at the date of the LDD, there is no fixed price of, or other fixed consideration for, the bank perpetual preference shares and no fixed or indicative range within which that price or consideration may be fixed, the KIS must contain a statement to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 7: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727000"></a>
+
+#### 8 How you can get your money out
+
+(1) The KIS must include whichever of the following statements best applies:
+
+- (a) “\[*Name of issuer*\] intends to quote these \[*name of financial products*\] on the \[*name of licensed market*\]. This means you may be able to sell them on the \[*name of licensed market*\] if there are interested buyers. If you sell your \[*name of financial products*\], the price you get will vary depending on factors such as the financial condition of \[*name of issuer*\], demand for the \[*name of financial products*\], and movements in the market interest rates. You may get less than the full amount that you paid for them.”:
+- (b) “\[*Name of issuer*\] does not intend to quote these \[*name of financial products*\] on a licensed market in New Zealand but they will be able to be traded on the \[*describe established market available for trading*\]. This means you may be able to sell them on the \[*name of established market*\] if there are interested buyers. If you sell your \[*name of financial products*\], the price you get will vary depending on factors such as the financial condition of \[*name of issuer*\], demand for the \[*name of financial products*\], and movements in the market interest rates. You may get less than the full amount that you paid for them.”:
+- (c) “\[*Name of issuer*\] does not intend to quote these \[*name of financial products*\] on a market licensed in New Zealand and there is no other established market for trading them. This means that you may not be able to sell your \[*name of financial products*\].”:
+- (d) “These \[*name of financial products*\] cannot be sold or transferred.”
+
+(2) For the purposes of subclause (1)(a), if the issuer intends that the bank perpetual preference shares will be approved for trading on an overseas market (as well as being quoted on a licensed market), the statement in that paragraph may be amended to refer to the name of the overseas market as well as the name of the licensed market.
+
+(3) The KIS must contain a statement that the investor has no right to redeem the bank perpetual preference shares.
+
+(4) If the bank perpetual preference shares are redeemable by the issuer in certain circumstances, the KIS must contain a statement to that effect and a brief description of those circumstances and the intended redemption price.
+
+(5) If the bank perpetual preference shares are not redeemable by the issuer, the KIS must contain a statement to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 8: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727001"></a>
+
+#### 9 How \[*name of financial products*\] rank for repayment
+
+(1) The KIS must include—
+
+- (a) a brief summary of the ranking of the bank perpetual preference shares on a liquidation of the issuer; and
+- (b) a reference to the section of the LDD where more information on that matter can be found; and
+- (c) a statement that, on a liquidation of the issuer, the maximum entitlement of the holder of the bank perpetual preference shares is the issue price of those shares.
+
+(2) The brief summary referred to in subclause (1)(a) must include—
+
+- (a) a statement that, on a liquidation of the issuer, the bank perpetual preference shares rank below all liabilities and other financial products of the issuer other than the financial products described for the purposes of paragraph (b) or (c) (if any); and
+- (b) if any financial products of the issuer rank equally with the bank perpetual preference shares on a liquidation of the issuer,—
+  - (i) a description of those financial products; and
+  - (ii) a statement that the bank perpetual preference shares rank equally with those financial products on a liquidation of the issuer; and
+- (c) a statement that the bank perpetual preference shares rank above \[*specify (for example, ordinary shares of the issuer)*\] on a liquidation of the issuer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 9: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727004"></a>
+
+#### 10 Key risks affecting this investment
+
+(1) The KIS must include a statement in the following form:
+
+Investments in equity securities of this nature have risks. A key risk is that you will not be paid a distribution on your investment or that your investment will not be repaid (credit risk). Cancelled distributions will not be paid at a later date/the issuer is under no obligation to pay cancelled distributions at a later date\*.
+
+Section 6 of this document (risks of investing) discusses the main factors that give rise to the risk. You should consider whether the credit risk of these shares is suitable for you.
+
+The distribution rate for these \[*name of financial products*\] should also reflect the degree of credit risk. In general, higher returns are demanded by investors from businesses with higher risk of defaulting on their commitments. You need to decide whether the offer is fair. \[*Name of issuer*\] considers that the most significant risk factors are: \[*brief summary of the circumstances that must be disclosed under clauses 24 and 25 that the issuer considers most significantly increase the risk that the issuer will cancel distributions or that the investor will lose some or all of the money they have invested*.\]
+
+\[*Name of issuer*\] can also redeem the \[*name of financial products*\] in certain circumstances.† *See* the “How you can get your money out” section for a brief description of those circumstances and the intended redemption price.† You have no right to redeem the \[*name of financial products*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+|  |
+| --- |
+| †Omit this sentence if it is inapplicable. |
+
+(2) The brief summary must include particulars that make it clear why each circumstance is of particular significance in relation to the particular issuer or the particular equity securities (as compared to other issuers or equity securities).
+
+(3) The KIS must include a statement in the following form after the statement in subclause (1):
+
+This summary does not cover all of the risks of investing in \[*name of financial products*\]. You should also read \[*references to section 6 of the LDD (risks of investing) and to other places in the LDD that describe risk factors (for example, risks arising for investors from the nature of the product)*\].
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 10: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727007"></a>
+
+#### 11 What is \[*name of issuer*\]’s credit rating?/What is \[*name of financial product*\]’s credit rating?
+
+(1) The KIS must include—
+
+- (a) the heading “**What is \[name of issuer\]’s credit rating?**” or “**What is \[name of financial product\]’s credit rating?**” (whichever heading better applies); and
+- (b) the statement specified in subclause (2).
+
+(2) A statement under this subclause must be in the following form (and must be accompanied by the diagram required by subclause (3)(b)):
+
+A credit rating is an independent opinion of the capability and willingness of an entity to repay its debts (in other words, its creditworthiness). It is not a guarantee that the financial product being offered is a safe investment. A credit rating should be considered alongside all other relevant information when making an investment decision.
+
+\[*Specify either the name of the issuer or, in the case of a financial product rating, the name of the financial products*\] has/have\* been rated by \[*name of approved rating agency*\]. \[*Name of approved rating agency*\] gives ratings from \[*specify the top rating*\] through to \[*specify the lowest rating, excluding ratings attaching to entities in default*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+(3) For the purposes of subclause (2),—
+
+- (a) **approved rating agency** has the same meaning as in [section 60(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090999) of the Act:
+- (b) the KIS must include a diagram—
+  - (i) showing the range of credit ratings given by the approved rating agency; and
+  - (ii) showing, for each of those credit ratings, the approved rating agency’s summary description of the rating (for example, AAA—“Extremely strong”); and
+  - (iii) showing, for each of those credit ratings that are entity ratings, the approved rating agency’s statistics on the rate of default for entities with that rating over a period of at least 5 years (if the agency provides those statistics) (for example, “1 in 600”); and
+  - (iv) indicating the placement within that range of the issuer’s or issue’s current credit rating:
+- (c) if the approved rating agency has given a statement relating to future changes to the rating (for example, a credit outlook of “stable”), that statement must be disclosed with the diagram:
+- (d) if the bank perpetual preference shares have been given a credit rating by an approved rating agency, that rating must be used (rather than a credit rating for the issuer):
+- (e) if a credit rating is given for the issuer but the bank perpetual preference shares (if those shares were to be given a credit rating by an approved rating agency) would be likely to be given a lower credit rating, the diagram under paragraph (b) must include—
+  - (i) a statement to that effect; and
+  - (ii) a brief explanation as to why the rating would be likely to be lower:
+- (f) if this paragraph applies under subclause (4),—
+  - (i) the statement under subclause (2) must be amended to refer to the ratings given by each approved rating agency; and
+  - (ii) the diagram under paragraph (b) must include, at a minimum, the information under paragraphs (b)(i) to (iv) and (c) for any one of those ratings; and
+  - (iii) the information under paragraphs (b)(i) and (iv) and (c) for each other current credit rating must be given in or under the diagram.
+
+(4) Subclause (3)(f) applies if the rating to be referred to in the statement under subclause (2) is a credit rating for—
+
+- (a) the bank perpetual preference shares and another current credit rating for the bank perpetual preference shares has been given by another approved rating agency:
+- (b) the issuer and another current credit rating for the issuer has been given by another approved rating agency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 11: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727008"></a>
+
+#### 12 Table of contents
+
+After the KIS, the LDD must include a table of contents showing the number of each section of the LDD, the heading of each section of the LDD, and the page number of, or cross-reference in, the LDD on which or to where that section starts.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 12: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+### Purpose of the offer
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727010"></a>
+
+#### 13 Application
+
+[Clause 14](#LMS727011) applies to section 2 of the LDD (purpose of the offer).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 13: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727011"></a>
+
+#### 14 Purpose of the offer
+
+The LDD must give a brief description of the purpose of the offer, and must—
+
+- (a) state whether a minimum amount must be raised before the bank perpetual preference shares are issued or transferred (*see* [section 77(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091027) of the Act); and
+- (b) state the extent to which the offer is underwritten.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 14: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+### Key dates and offer process
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727013"></a>
+
+#### 15 Application
+
+[Clause 16](#LMS727014) applies to section 3 of the LDD (key dates and offer process).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 15: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727014"></a>
+
+#### 16 Key dates and offer process
+
+(1) The LDD must include—
+
+- (a) a table showing the key dates for the offer and the issue or transfer of the bank perpetual preference shares, including the intended dates on which—
+  - (i) the offer opens:
+  - (ii) the offer closes:
+  - (iii) the bank perpetual preference shares are issued or transferred:
+  - (iv) the bank perpetual preference shares are quoted:
+- (b) a brief summary of any other information needed to understand those key dates (to the extent not otherwise disclosed in section 4 of the LDD (terms of the offer).
+
+(2) The table may specify other dates relating to the bank perpetual preference shares (for example, the intended date of the payment of the first distribution).
+
+(3) In relation to subclause (1)(a)(iv), *see* [section 78](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091028) of the Act (which provides that an issue or a transfer is void if a quotation condition is not fulfilled).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 16: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+### Terms of the offer
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727016"></a>
+
+#### 17 Application
+
+[Clause 18](#LMS727017) applies to section 4 of the LDD (terms of the offer).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 17: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727017"></a>
+
+#### 18 Terms of the offer
+
+(1) The LDD must include a table that sets out the terms of the offer or provides a cross-reference to where those terms can be found in the LDD (including the terms that are summarised under [clause 7](#LMS726999)).
+
+(2) The following information must be provided in or below the table:
+
+- (a) either—
+  - (i) the distribution rate or rates (if fixed at the date of the LDD); or
+  - (ii) the basis on which or the method by which the distribution rate or rates will be ascertained:
+- (b) the dates on which, or the frequency with which, distributions from the bank perpetual preference shares are scheduled to be paid:
+- (c) a statement explaining that distributions may be cancelled and the circumstances in which they may be cancelled:
+- (d) a statement that the investor has no right to redeem the bank perpetual preference shares and a description of the circumstances (if any) in which the issuer may redeem the bank perpetual preference shares.
+
+(3) The LDD must—
+
+- (a) refer to the constitution (if any) and any other document that sets the terms of the bank perpetual preference shares or other terms of the offer; and
+- (b) include a statement to the effect that those documents may be obtained from the offer register.
+
+(4) Subclause (1) does not apply—
+
+- (a) to any terms implied by law; or
+- (b) to a term set by the constitution (if any) or any other document that the issuer considers is not a key term of the offer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 18: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+### Key features of \[*name of financial products*\]
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727019"></a>
+
+#### 19 Application
+
+[Clauses 20](#LMS727020) and [21](#LMS727021) apply to section 5 of the LDD (key features of \[*name of financial products*\]).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 19: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727020"></a>
+
+#### 20 Key features
+
+(1) The LDD must include—
+
+- (a) a description of the key features of the bank perpetual preference shares (to the extent that those features are not already disclosed in section 4 of the LDD (terms of the offer) and are not features that apply to ordinary shares in a company generally); and
+- (b) a statement that the bank perpetual preference shares do not have the same opportunity to increase in value as ordinary shares; and
+- (c) a statement to the effect that—
+  - (i) distributions may be cancelled; and
+  - (ii) the issuer has a discretion to cancel distributions and, in certain circumstances, cancellation of distributions may be required by the issuer’s conditions of registration as a bank; and
+- (d) whichever of the following better applies:
+  - (i) a statement to the effect that cancelled distributions will not be paid at a later date:
+  - (ii) a statement to the effect that the issuer is under no obligation to pay cancelled distributions at a later date; and
+- (e) a reference to section 4 of the LDD (terms of the offer) if key features of the bank perpetual preference shares are disclosed in that section (rather than in section 5).
+
+(2) The description under subclause (1)(a) must—
+
+- (a) be sufficient to make it clear why a feature is of significance to investors; and
+- (b) include particulars of any voting rights or pre-emptive rights attaching to the bank perpetual preference shares; and
+- (c) include a description of the ranking of the bank perpetual preference shares on a liquidation of the issuer, including a diagram showing the total liabilities and total equity of the issuer.
+
+(3) The description under subclause (2)(c) must—
+
+- (a) be under the subheading “**Ranking**”; and
+- (b) state that, after the date of the LDD, the issuer may incur liabilities that rank equally with, or in priority to, the bank perpetual preference shares on a liquidation of the issuer.
+
+(4) If any equity securities that would rank equally with, or in priority to, the bank perpetual preference shares could be issued by the issuer (for example, under its constitution), the description under subclause (2)(c) must—
+
+- (a) state that fact; and
+- (b) briefly describe the circumstances in which those securities could be issued.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 20: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727021"></a>
+
+#### 21 Diagram showing ranking of bank perpetual preference shares
+
+(1) The diagram under [clause 20(2)(c)](#LMS727020) must be prepared in accordance with the following rules:
+
+- (a) the diagram must state the amount of the issuer’s liabilities and equity, divided into 3 classes that are listed vertically and labelled as follows:
+  - (i) the liabilities and equity that rank in priority to the bank perpetual preference shares on a liquidation of the issuer:
+  - (ii) the liabilities and equity that rank equally with the bank perpetual preference shares on a liquidation of the issuer:
+  - (iii) the equity that ranks below the bank perpetual preference shares on a liquidation of the issuer:
+- (b) the division of the issuer’s liabilities and equity into 3 classes may be subdivided further:
+- (c) the amounts must be indicative amounts based on the financial position of the issuer at its most recent balance date or any more recent stated date that is adjusted to reflect the changes in the value of the issuer’s assets, liabilities, and equity that the issuer reasonably expects to result from the issue or sale:
+- (d) the amounts must be calculated on the basis of an assumption as to the number of bank perpetual preference shares on issue, which must be a number that the issuer reasonably considers is likely to provide the most useful information for investors.
+
+(2) The diagram under [clause 20(2)(c)](#LMS727020) must be prepared in accordance with an applicable framework or methodology (if any).
+
+(3) The LDD must—
+
+- (a) disclose the number of bank perpetual preference shares that is used for the purposes of subclause (1)(d); and
+- (b) briefly explain the effect of using that number.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 21: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+### Risks of investing
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727023"></a>
+
+#### 22 Application
+
+[Clauses 23 to 26](#LMS727024) apply to section 6 of the LDD (risks of investing).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 22: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727024"></a>
+
+#### 23 General risks
+
+(1) The LDD must include the subheading “**General risks**” and a statement to the effect that the investor’s investment is subject to the general risk or risks summarised under subclause (2).
+
+(2) For the purposes of subclause (1), the LDD must include a summary relating to the following risks (if applicable):
+
+- (a) the risk that the investor will not be paid a distribution on their investment or will lose some or all of the money they invested; and
+- (b) the risk that, if the investor wishes to sell the bank perpetual preference shares, the investor will be unable to find a buyer or that the amount received will be less than the amount paid for the shares.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 23: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727025"></a>
+
+#### 24 Specific risks
+
+(1) The LDD must include the subheading “**Specific risks relating to \[name of issuer\]’s creditworthiness**” and a description of the circumstances that the issuer is aware of that exist or are likely to arise that significantly increase the risk that investors in the bank perpetual preference shares will not be paid a distribution on their investment or will lose some or all of the money they invested.
+
+(2) The description of the circumstances must include—
+
+- (a) particulars that make it clear why each circumstance is of particular significance in relation to the particular issuer or the particular equity securities (as compared to other issuers or equity securities); and
+- (b) particulars that will, to the extent that is reasonably practicable, assist an investor to assess the likelihood of any impact arising from those circumstances, the nature of that impact, and the potential magnitude of that impact.
+
+(3) The description is required to include information about circumstances only to the extent that the information is material information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 24: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727026"></a>
+
+#### 25 Risks related to investing in bank perpetual preference shares
+
+(1) The LDD must include the subheading “**Risks related to investing in bank perpetual preference shares**” and a description of the risks of investing in bank perpetual preference shares (as compared to other types of equity securities).
+
+(2) The description of the risks must include—
+
+- (a) a description of the features of bank perpetual preference shares that are listed in subclause (3) (as applicable); and
+- (b) particulars that make it clear what risk or risks may arise in relation to a particular feature; and
+- (c) particulars that will, to the extent that is reasonably practicable, assist an investor to assess the likelihood of any impact arising from those features and risks, the nature of that impact, and the potential magnitude of that impact.
+
+(3) The features referred to in subclause (2)(a) are—
+
+- (a) that the investor has no right to redeem bank perpetual preference shares:
+- (b) that scheduled distributions may be cancelled:
+- (c) that the issuer either will not, or is not required to, pay cancelled distributions at a later date:
+- (d) that the issuer may redeem bank perpetual preference shares in certain circumstances:
+- (e) that, on a liquidation of the issuer, bank perpetual preference shares rank behind all liabilities of the issuer and all equity other than the liabilities or equity (or both) of the type referred to in [clause 21(1)(a)(ii) and (iii)](#LMS727021).
+
+(4) The description of the risk is required to include information about features and risks only to the extent that the information is material information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 25: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727027"></a>
+
+#### 26 Risks otherwise disclosed in LDD or register entry
+
+(1) To the extent that information about a risk is included elsewhere in the LDD (other than the KIS) or in the register entry, that information is not required to be repeated in section 6 of the LDD for the purposes of [clause 24](#LMS727025) or [25](#LMS727026).
+
+(2) However, if information about a risk is not included in section 6 of the LDD as a result of subclause (1), that section must—
+
+- (a) at least include a brief summary of the circumstances referred to in [clause 24](#LMS727025), or the features and risks referred to in [clause 25](#LMS727026), as applicable; and
+- (b) refer to where the information about the risk is elsewhere included in the LDD or register entry.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 26: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+### Tax
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727029"></a>
+
+#### 27 Application
+
+[Clause 28](#LMS727030) applies to section 7 of the LDD (tax).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 27: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727030"></a>
+
+#### 28 Taxation
+
+(1) The LDD must include a statement to the effect that—
+
+- (a) tax can have significant consequences for investments; and
+- (b) if an investor has queries relating to the tax consequences of the investment, the investor should obtain professional advice on those consequences.
+
+(2) If New Zealand residents will have resident withholding tax deducted from distributions that are made under the bank perpetual preference shares, the LDD must include a statement to that effect.
+
+(3) This LDD section may include other information on the tax consequences of the investment if, and only if, the information relates to the particular bank perpetual preference shares on offer (rather than to equity securities, or classes of equity securities, generally).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 28: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+### Where you can find more information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727032"></a>
+
+#### 29 Application
+
+[Clause 30](#LMS727033) applies to section 8 of the LDD (where you can find more information).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 29: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727033"></a>
+
+#### 30 Where you can find more information
+
+(1) The LDD must include a statement to the effect that—
+
+- (a) further information relating to the issuer and the bank perpetual preference shares is available on the offer register (for example, the issuer’s constitution); and
+- (b) a copy of information on the offer register is available on request to the Registrar.
+
+(2) The statement must be accompanied by a reference to the Internet site address for the offer register.
+
+(3) The LDD must include—
+
+- (a) a link to, or URL for, an Internet site for a register kept by the Registrar on which there is an entry for the issuer (for example, the New Zealand register or the overseas register kept under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569)); and
+- (b) a statement to the effect that further information relating to the issuer is available from that Internet site.
+
+(4) The LDD must include a statement—
+
+- (a) briefly describing any information relating to the issuer or the bank perpetual preference shares that is required to be, or otherwise will be, available—
+  - (i) to the public by any means other than on the offer register or the register referred to in subclause (3)(a); or
+  - (ii) on request to the issuer; and
+- (b) explaining—
+  - (i) how that information can be obtained; and
+  - (ii) how a request for that information should be made; and
+- (c) specifying whether any charge may be made for the information that is requested and the amount of the charge.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 30: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+### How to apply
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727035"></a>
+
+#### 31 Application
+
+[Clause 32](#LMS727036) applies to section 9 of the LDD (how to apply).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 31: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727036"></a>
+
+#### 32 How to apply
+
+The LDD—
+
+- (a) must include a short statement as to how to apply for the bank perpetual preference shares; and
+- (b) may include a link or reference to the application form.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 32: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+### Contact information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727038"></a>
+
+#### 33 Application
+
+[Clause 34](#LMS727039) applies to section 10 of the LDD (contact information).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 33: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
+
+<a id="LMS727039"></a>
+
+#### 34 Contact details
+
+(1) The LDD must state the contact details of—
+
+- (a) the issuer; and
+- (b) the offeror (if the offeror is not the issuer); and
+- (c) the securities registrar.
+
+(2) The contact details must include an address and a business telephone number.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9A clause 34: inserted, on 28 July 2022, by [regulation 10](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706489) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
+
+</details>
 
 <a id="DLM6294758"></a>
 
@@ -23196,6 +24168,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706464) (SL 2022/204)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
