@@ -9,7 +9,7 @@ assent: "2022-07-29"
 
 # Education and Training Amendment Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/38-education-and-training-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/38-education-and-training-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/38-education-and-training-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/38/en/2022-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/38-education-and-training-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/38-education-and-training-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/38-education-and-training-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/38/en/2022-07-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 29 July 2022
 
@@ -2284,7 +2284,7 @@ In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2016/212-educati
 
 #### Health and Safety at Work (Worker Engagement, Participation, and Representation) Regulations 2016 (LI 2016/16)
 
-In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md#DLM6314007), definition of **additional training**, paragraph (a), after “the Qualifications”, insert “and Credentials”.
+In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md#DLM6314007), definition of **additional training**, paragraph (a), after “Qualifications”, insert “and Credentials”.
 
 <a id="LMS662886"></a>
 
@@ -2319,7 +2319,7 @@ In [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 #### Private Security Personnel and Private Investigators (Minimum Training) Regulations 2013 (SR 2013/321)
 
-In [regulation 3](../../../secondary-legislation/pco-drafted/2013/321-private-security-personnel-and-private-investigators-minimum-training.md#DLM5520906), definition of **NZQF**, after “the Qualifications”, insert “and Credentials”.
+In [regulation 3](../../../secondary-legislation/pco-drafted/2013/321-private-security-personnel-and-private-investigators-minimum-training.md#DLM5520906), definition of **NZQF**, after “Qualifications”, insert “and Credentials”.
 
 <a id="LMS608208"></a>
 
