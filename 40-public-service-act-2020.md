@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2022-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 29 July 2022
 
 **Assent:** 6 August 2020
 
@@ -2810,6 +2810,15 @@ The Treasury
 |  |  | Ministry for Primary Industries |  |
 |  |  | Ministry of Transport |  |
 |  |  | New Zealand Customs Service |  |
+| Climate Change Chief Executives Board |  | Department of Conservation | Ministry for the Environment |
+|  | Ministry of Business, Innovation, and Employment |  |  |
+|  |  | Ministry for the Environment |  |
+|  |  | Ministry of Foreign Affairs and Trade |  |
+|  |  | Ministry of Housing and Urban Development |  |
+|  |  | Ministry for Primary Industries |  |
+|  |  | Ministry of Social Development |  |
+|  |  | Ministry of Transport |  |
+|  |  | The Treasury |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Department of Corrections | Ministry of Justice |
 |  | Ministry of Education |  |  |
 |  | Ministry of Health |  |  |
@@ -2833,6 +2842,7 @@ The Treasury
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 3: amended, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/197-public-service-climate-change-chief-executives-board-order-2022.md#LMS706231) of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
 - Schedule 2 Part 3: amended, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635892) of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
 - Schedule 2 Part 3: amended, on 29 April 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/54-public-service-strategic-planning-reform-board-order-2021.md#LMS465242) of the Public Service (Strategic Planning Reform Board) Order 2021 (LI 2021/54).
 - Schedule 2 Part 3: amended, on 11 January 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436111) of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
@@ -4104,6 +4114,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Service (Climate Change Chief Executives Board) Order 2022](../../../secondary-legislation/pco-drafted/2022/197-public-service-climate-change-chief-executives-board-order-2022.md#LMS706224) (SL 2022/197)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
