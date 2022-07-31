@@ -10,9 +10,9 @@ gazetted: "2021-12-21"
 
 # COVID-19 Public Health Response (Air Border) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2022
+**Version as at:** 31 July 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -439,9 +439,9 @@ A person must not arrive in New Zealand.
 
 - (a) are aged 16 years or under:
 - (b) are a New Zealand citizen:
-- (c) hold a New Zealand residence class visa:
-- (d) hold a New Zealand residence class visa that has expired no more than 6 months before the person boards their direct flight or first connecting flight to New Zealand:
-- (e) travel to New Zealand for the first time as the holder of a residence class visa granted to them under any of the following immigration instructions:
+- (c) hold a residence class visa (as defined in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009):
+- (d) hold a  residence class visa that has expired no more than 6 months before the person boards their direct flight or first connecting flight to New Zealand:
+- (e)
   - (i) S3.22 (Requirements for grant of a permanent resident visa (mandated refugee)):
   - (ii) S4.10 (Refugee Family Support Category):
   - (iii) S4.20 (Refugee Quota Family Reunification Category):
@@ -455,13 +455,18 @@ A person must not arrive in New Zealand.
 (5) In this clause,—
 
 - (a) a person is **an arrival from Ukraine** if—
-  - (i) they travel to New Zealand for the first time as a holder of a visa granted to them under the 2022 Special Ukraine Visa Policy; or
+  - (i) they travel to New Zealand for the first time as a holder of a visa (as defined in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009) granted to them under the 2022 Special Ukraine Visa Policy; or
   - (ii) they are, or have been, ordinarily resident in Ukraine at any point on, or after, 1 January 2022; but
-- (b) a person is not **an arrival from Ukraine** if they travel to New Zealand as the holder of a work visa or visitor visa granted to them for the purpose of becoming a member of the crew of a fishing vessel in New Zealand waters.
+- (b) a person is not **an arrival from Ukraine** if they travel to New Zealand as the holder of a temporary visa (within the meaning of the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300)) granted to them for the purpose of becoming a member of the crew of a fishing vessel in New Zealand waters.
 
 <details><summary>Amendment history</summary>
 
 - Clause 13: replaced, at 11.59 pm on 20 June 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/194-covid-19-public-health-response-air-border-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 5) 2022 (SL 2022/194).
+- Clause 13(3)(c): amended, at 11.59 pm on 31 July 2022, by [clause 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 13(3)(d): amended, at 11.59 pm on 31 July 2022, by [clause 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 13(3)(e): revoked, at 11.59 pm on 31 July 2022, by [clause 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 13(5)(a)(i): amended, at 11.59 pm on 31 July 2022, by [clause 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 13(5)(b): amended, at 11.59 pm on 31 July 2022, by [clause 25(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -1227,7 +1232,7 @@ A carrier must take all reasonable steps to ensure that each New-Zealand based a
 | **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Order.* |  |  |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <a id="LMS621917"></a>
 
@@ -1305,7 +1310,7 @@ A carrier must take all reasonable steps to ensure that each New-Zealand based a
 | **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Order.* |  |  |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <a id="LMS667099"></a>
 
@@ -2828,6 +2833,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213): [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md)
 
 [COVID-19 Public Health Response (Air Border) Amendment Order (No 5) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/194-covid-19-public-health-response-air-border-amendment-order-no-5-2022.md) (SL 2022/194)
 
