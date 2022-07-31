@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2022-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2022-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 July 2022
+**Version as at:** 31 July 2022
 
 Anand Satyanand, Governor-General
 
@@ -2550,7 +2550,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: replaced, on 5 November 2018, by [regulation 7](../2018/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2018.md#LMS87228) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2018 (LI 2018/180).
+- Schedule 4: replaced, at 11.59 pm on 31 July 2022, by [regulation 6](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707890) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022 (SL 2022/203).
 
 </details>
 
@@ -2558,67 +2558,66 @@ Citizens of the following countries, but only if the person concerned is seeking
 | --- | --- | --- | --- | --- |
 | *Residence class visa* |  |  |  |  |
 | [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Skilled Migrant Category | 1,880 | 1,610 | 2,480 |
-|  | Residence class visa application—Investor Plus (Investor 1 Category) | 4,240 | 4,130 | 4,130 |
-|  | Residence class visa application—Investor (Investor 2 Category) | 4,240 | 4,130 | 4,130 |
-|  | Residence class visa application—Entrepreneur Residence Category | 3,310 | 3,310 | 3,310 |
-|  | Residence class visa application—Residence from Work Category | 970 | - | - |
-|  | Residence class visa application—Family Category | 1,070 | 1,070 | 1,840 |
-|  | Residence class visa application—Parent Retirement Category | 3,310 | 3,310 | 3,310 |
-|  | Residence class visa application—Samoan Quota scheme | 820 | 800 | - |
-|  | Residence class visa application—Pacific Access Category | 890 | 870 | - |
-|  | Residence class visa application—2021 Resident Visa | 1,330 | 1,330 | 1,330 |
-|  | Residence class visa application—any other residence category | 1,070 | 1,070 | 1,840 |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Investor Plus (Investor 1 Category) | 4,750 | 4,630 | 4,630 |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Investor (Investor 2 Category) | 4,750 | 4,630 | 4,630 |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Entrepreneur Residence Category | 3,710 | 3,710 | 3,710 |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Residence from Work Category | 1,090 | - | - |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Family Category | 1,200 | 1,200 | 2,060 |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Parent Retirement Category | 3,710 | 3,710 | 3,710 |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Samoan Quota scheme | 820 | 800 | - |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Pacific Access Category | 890 | 870 | - |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—2021 Resident Visa | 1,330 | 1,330 | 1,330 |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—any other residence category | 1,200 | 1,200 | 2,060 |
 | *Residence class visa—application by holder or former holder of resident visa* |  |  |  |  |
-| [6(1)(a) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person holding resident visa | 210 | 210 | 210 |
-| [6(1)(b) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person who previously held resident visa | 210 | 210 | 210 |
-| [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Resident visa application by person who previously held resident visa | 210 | 210 | 210 |
-| [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Variation of travel conditions of visa by person holding resident visa | 210 | 210 | 210 |
+| [6(1)(a) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person holding resident visa | 240 | 240 | 240 |
+| [6(1)(b) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person who previously held resident visa | 240 | 240 | 240 |
+| [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Resident visa application by person who previously held resident visa | 240 | 240 | 240 |
+| [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Variation of travel conditions of visa by person holding resident visa | 240 | 240 | 240 |
 | *Residence class visa—related matters* |  |  |  |  |
-| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (hard copy) | 680 | 680 | 680 |
-|  | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (online) | 530 | 530 | 530 |
-|  | Notification of expression of interest in applying for residence class visa—Investor 2 Category | 620 | 620 | 620 |
-|  | Notification of expression of interest in applying for residence class visa—Parent Category (hard copy) | 490 | 490 | 490 |
-|  | Notification of expression of interest in applying for residence class visa—Parent Category (online) | 380 | 380 | 380 |
-|  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (first year of notification) | 85 | 85 | 85 |
-|  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (subsequent year of notification) | 35 | 35 | 35 |
-|  | Notification of expression of interest in applying for residence class visa where invitation to apply required by COVID-19 immigration instructions | 45 | 45 | 45 |
+| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (hard copy) | 710 | 710 | 710 |
+| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (online) | 590 | 590 | 590 |
+| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Investor 2 Category | 690 | 690 | 690 |
+| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Parent Category (hard copy) | 550 | 550 | 550 |
+| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Parent Category (online) | 430 | 430 | 430 |
+| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Pacific Access Category (first year of notification) | 85 | 85 | 85 |
+| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Pacific Access Category (subsequent year of notification) | 35 | 35 | 35 |
+| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa where invitation to apply required by COVID-19 immigration instructions | 45 | 45 | 45 |
 | *Temporary visa—visitor visa* |  |  |  |  |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—visitor visa | 190 | 150 | 190 |
-| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Retirement Category visitor visa | 3,310 | 3,310 | 3,310 |
-|  | Temporary visa application—group visitor visa per person (made offshore only): approved destination status (China) | - | - | 30 |
-|  | Temporary visa application—group visitor visa per person: other | 50 | 50 | 50 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Retirement Category visitor visa | 3,710 | 3,710 | 3,710 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—group visitor visa per person (made offshore only): approved destination status (China) | - | - | 35 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—group visitor visa per person: other | 55 | 55 | 55 |
 | *Temporary visa—student visa* |  |  |  |  |
-| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa | 250 | 200 | 270 |
-| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa (submitted by education provider) | 110 | - | - |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa | 280 | 220 | 300 |
 | *Temporary visa—work visa* |  |  |  |  |
-| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—work visa under Work Partnership/Work to Residence | 580 | 580 | 580 |
-| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Entrepreneur Work Visa | 3,310 | 2,800 | 3,310 |
-| [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—work visa under working holiday scheme | 190 | - | 190 |
-|  | Temporary visa application—work visa under working holidaymaker extension | 190 | - | 190 |
-| [10(1)(a)](#DLM3148131), [23AA(1) and (5)(i)](#DLM6682179) | Temporary visa application—work visa under Accredited Employer immigration instructions | 540 | 540 | 540 |
-|  | Temporary visa application—work visa under any other category of immigration instruction | 440 | 370 | 440 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—work visa under Work Partnership/Work to Residence | 650 | 650 | 650 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Entrepreneur Work Visa | 3,710 | 3,140 | 3,710 |
+| [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—work visa under working holiday scheme | 210 | - | 210 |
+| [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—work visa under working holidaymaker extension | 210 | - | 210 |
+| [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—work visa under Accredited Employer immigration instructions | 540 | 540 | 540 |
+| [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—work visa under any other category of immigration instruction | 490 | 410 | 490 |
 | *Temporary visa—related matters* |  |  |  |  |
-| [14(1)(c)(iii)](#DLM3148135) | Application for reconsideration of decision to decline further temporary visa | 220 | - | - |
+| [14(1)(c)(iii)](#DLM3148135) | Application for reconsideration of decision to decline further temporary visa | 250 | - | - |
 | *Limited visa* |  |  |  |  |
-| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary entry class visa application—limited visa: limited student visa | 250 | 200 | 270 |
-|  | Temporary entry class visa application—limited visa: limited visa for recognised seasonal employer | 310 | 270 | 310 |
-|  | Temporary entry class visa application—limited visa: any other category | 190 | 150 | 190 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary entry class visa application—limited visa: limited student visa | 280 | 220 | 300 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary entry class visa application—limited visa: limited visa for recognised seasonal employer | 310 | 270 | 310 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary entry class visa application—limited visa: any other category | 210 | 170 | 210 |
 | *Temporary entry class visa—expressions of interest* |  |  |  |  |
 | [14A(b)](#LMS408083) | Notification of expression of interest in applying for temporary entry class visa where invitation to apply required by COVID-19 immigration instructions | 45 | 45 | 45 |
 | *Transit visa* |  |  |  |  |
-| [15(1AA) and (1)(d)(iia)](#DLM3148137) | Transit visa application | 160 | 160 | 160 |
-|  | Transit visa application—group Chinese nationals per person | 95 | - | 95 |
+| [15(1AA) and (1)(d)(iia)](#DLM3148137) | Transit visa application | 180 | 180 | 180 |
+| [15(1AA) and (1)(d)(iia)](#DLM3148137) | Transit visa application—group Chinese nationals per person | 110 | - | 110 |
 | *Electronic travel authority (ETA)* |  |  |  |  |
-| [23I(1)(c)](#LMS261804) | Request for traveller ETA or transit ETA made on an Internet site | 12 | 12 | 12 |
-| [23I(1)(c)](#LMS261804) | Request for traveller ETA or transit ETA made using a software application on a mobile device | 9 | 9 | 9 |
-| [23I(1)(c)](#LMS261804) | Request for crew ETA | 9 | 9 | 9 |
+| [23I(1)(c)](#LMS261804) | Request for traveller ETA or transit ETA made on Internet site | 23 | 23 | 23 |
+| [23I(1)(c)](#LMS261804) | Request for traveller ETA or transit ETA made using software application on mobile device | 17 | 17 | 17 |
+| [23I(1)(c)](#LMS261804) | Request for crew ETA | 17 | 17 | 17 |
 | *Other matters—applications or requests by employers and organisations* |  |  |  |  |
-| [26AA(da)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions | 5,630 | - | - |
-| [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle | 290 | - | - |
-| [26AA(j)](#DLM3463812) | Recognised Seasonal Employer status | 960 | - | - |
-| [26AA(k)](#DLM3463812) | Agreement to recruit under Recognised Seasonal Employer work immigration instructions | 260 | - | - |
-| [26AA(ia)](#DLM3463812) | Entertainment industry accreditation (under specific purpose or events immigration instructions)—first year of accreditation | 1,960 | - | - |
-|  | Entertainment industry accreditation (under specific purpose or events immigration instructions)—subsequent year accreditation | 550 | - | - |
+| [26AA(da)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions | 6,310 | - | - |
+| [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle | 320 | - | - |
+| [26AA(j)](#DLM3463812) | Recognised Seasonal Employer status | 1,080 | - | - |
+| [26AA(k)](#DLM3463812) | Agreement to recruit under Recognised Seasonal Employer work immigration instructions | 290 | - | - |
+| [26AA(ia)](#DLM3463812) | Entertainment industry accreditation (under specific purpose or events immigration instructions)—first year of accreditation | 2,200 | - | - |
+| [26AA(ia)](#DLM3463812) | Entertainment industry accreditation (under specific purpose or events immigration instructions)—subsequent year of accreditation | 620 | - | - |
 | [26AA(l)](#DLM3463812) | Request, under COVID-19 immigration instructions, for approval in principle for a person (and any spouse, partner, or dependent child of the person) to travel to New Zealand | 380 | 380 | 380 |
 | [26AA(n)](#DLM3463812) | Application for employer accreditation under Accredited Employer immigration instructions—standard | 740 | - | - |
 | [26AA(n)](#DLM3463812) | Application for employer accreditation under Accredited Employer immigration instructions—upgrade from standard to high volume | 480 | - | - |
@@ -2629,35 +2628,16 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [26AA(p)](#DLM3463812) | Job check under Accredited Employer immigration instructions | 610 | - | - |
 | [26AA(q)](#DLM3463812) | Request for reconsideration of job check under Accredited Employer immigration instructions | 240 | - | - |
 | *Other matters—general* |  |  |  |  |
-| [26AA(a)](#DLM3463812) | Request for special direction | 220 | 220 | 220 |
-| [26AA(b)](#DLM3463812) | Residence class visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of Act | 960 | - | - |
-|  | Temporary entry class visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of Act | 410 | - | - |
-| [26AA(c)](#DLM3463812) | Application for variation of conditions imposed on any type of temporary entry class visa | 190 | 190 | 190 |
-| [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter | 320 | 320 | 320 |
+| [26AA(a)](#DLM3463812) | Request for special direction | 250 | 250 | 250 |
+| [26AA(b)](#DLM3463812) | Residence class visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of Act | 1,080 | - | - |
+| [26AA(b)](#DLM3463812) | Temporary entry class visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of Act | 460 | - | - |
+| [26AA(c)](#DLM3463812) | Application for variation of conditions imposed on any type of temporary entry class visa | 210 | 210 | 210 |
+| [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter | 360 | 360 | 360 |
 | [26AA(m)](#DLM3463812) | Request, under COVID-19 immigration instructions, for agreement to person applying for variation of conditions imposed on residence class visa or temporary entry class visa | 45 | 45 | 45 |
-| [32(1)(a) and (3)(d)](#DLM3148157) | Confirmation of immigration status | 130 | 130 | 130 |
-| [32(1)(b) and (3)(d)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another | 130 | 130 | 130 |
-| [33(1AA) and (1)(e)(ia)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport | 150 | 150 | 150 |
-| [33(1AA) and (2)(e)(ia)](#DLM3148158) | Second or subsequent endorsement of New Zealand citizenship in foreign passport | 95 | 95 | 95 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4: amended, on 4 July 2022, by [regulation 7(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666636) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
-- Schedule 4: amended, on 4 July 2022, by [regulation 7(2)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666636) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
-- Schedule 4: amended, on 4 July 2022, by [regulation 7(3)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666636) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
-- Schedule 4: amended, on 1 July 2022, by [regulation 5(1)](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707889) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022 (SL 2022/203).
-- Schedule 4: amended, on 1 July 2022, by [regulation 5(2)](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707889) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022 (SL 2022/203).
-- Schedule 4: amended, on 23 May 2022, by [regulation 7(4)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666636) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
-- Schedule 4: amended, on 1 December 2021, by [regulation 10](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594912) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
-- Schedule 4: amended, on 15 July 2021, by [regulation 8(1)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503653) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
-- Schedule 4: amended, on 15 July 2021, by [regulation 8(2)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503653) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
-- Schedule 4: amended, on 10 August 2020, by [regulation 10(1)](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376165) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
-- Schedule 4: amended, on 10 August 2020, by [regulation 10(2)](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376165) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
-- Schedule 4: amended, on 10 August 2020, by [regulation 10(3)](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376165) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
-- Schedule 4: amended, on 10 August 2020, by [regulation 10(4)](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376165) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
-- Schedule 4: amended, on 1 October 2019, by [regulation 14](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210055) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
-
-</details>
+| [32(1)(a) and (3)(d)](#DLM3148157) | Confirmation of immigration status | 150 | 150 | 150 |
+| [32(1)(b) and (3)(d)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another | 150 | 150 | 150 |
+| [33(1AA) and (1)(e)(ia)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport | 170 | 170 | 170 |
+| [33(1AA) and (2)(e)(ia)](#DLM3148158) | Second or subsequent endorsement of New Zealand citizenship in foreign passport | 110 | 110 | 110 |
 
 <a id="DLM3463820"></a>
 
@@ -2812,38 +2792,33 @@ A person who is applying for a visa under the Refugee Family Support Category im
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6: replaced, on 5 November 2018, by [regulation 9](../2018/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2018.md#LMS87230) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2018 (LI 2018/180).
+- Schedule 6: replaced, at 11.59 pm on 31 July 2022, by [regulation 8](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707893) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022 (SL 2022/203).
 
 </details>
 
 | **Category of applicant** | **Levy (NZ$)** |
 | --- | --- |
-| Applicant for group visitor visa | 15 |
+| Applicant for group visitor visa | 55 |
+| Applicant for visitor visa: retirement category | 80 |
 | Applicant for visitor visa: any other category | 21 |
-| Applicant for student visa | 25 |
-| Applicant for work visa | 55 |
+| Applicant for student visa | 95 |
+| Applicant for work visa | 210 |
 | Applicant for limited visa: limited visa for recognised seasonal employer | 15 |
-| Applicant for limited visa: limited student visa | 25 |
-| Applicant for limited visa: any other category | 21 |
-| Applicant for resident visa—Skilled Migrant Category | 830 |
-| Applicant for resident visa—Investor Plus (Investor 1 Category) | 830 |
-| Applicant for resident visa—Investor (Investor 2 Category) | 830 |
-| Applicant for resident visa—Entrepreneur Residence Category | 830 |
-| Applicant for resident visa—Residence from Work Category | 830 |
-| Applicant for resident visa—Employees of Relocating Business Category | 830 |
-| Applicant for resident visa—Family Category | 410 |
+| Applicant for limited visa: limited student visa | 95 |
+| Applicant for limited visa: any other category | 80 |
+| Applicant for resident visa—Skilled Migrant Category | 2,410 |
+| Applicant for resident visa—Investor Plus (Investor 1 Category) | 3,150 |
+| Applicant for resident visa—Investor (Investor 2 Category) | 3,150 |
+| Applicant for resident visa—Entrepreneur Residence Category | 3,150 |
+| Applicant for resident visa—Residence from Work Category | 3,150 |
+| Applicant for resident visa—Employees of Relocating Business Category | 3,150 |
+| Applicant for resident visa—Family Category | 1,550 |
 | Applicant for resident visa—Pacific Access Category | 410 |
-| Applicant for resident visa—Parent Retirement Category | 410 |
+| Applicant for resident visa—Parent Retirement Category | 1,550 |
 | Applicant for resident visa—Pitcairn Islanders | 410 |
 | Applicant for resident visa—2021 Resident Visa | 830 |
-| Applicant for permanent resident visa—Family Category | 410 |
-| Applicant for permanent resident visa—Residence from Work Category | 830 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6: amended, on 1 December 2021, by [regulation 12](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594916) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
-
-</details>
+| Applicant for permanent resident visa—Family Category | 1,550 |
+| Applicant for permanent resident visa—Residence from Work Category | 3,150 |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
