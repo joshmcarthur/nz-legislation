@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2022-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2022-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2022
+**Version as at:** 31 July 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -44,17 +44,11 @@ This order comes into force at 11.59 pm on 6 September 2020.
 
 #### 3 Purpose
 
-The purpose of this order is to prevent, and limit the risk of, an outbreak, or the spread, of COVID-19 by—
-
-- (a) restricting which ships may arrive in New Zealand; and
-- (b) requiring people who arrive in New Zealand by sea to undergo testing for COVID-19; and
-- (c) enabling the safe transfer of crew.
-
-LI 2020/134 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
+The purpose of this order is to support a public health response to COVID-19 that furthers the purpose of the Act by imposing requirements in relation to persons who arrive in New Zealand by sea.
 
 <details><summary>Amendment history</summary>
 
-- Clause 3(b): replaced, at 11.59 pm on 2 May 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 3: replaced, at 11.59 pm on 31 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -76,9 +70,11 @@ LI 2020/134 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
     - (B) hovers above any place within New Zealand:
     - (C) otherwise arrives at any place within New Zealand
 
-**cargo ship** means a ship that is a commercial craft and that is carrying primarily cargo into or out of New Zealand
+**category 1 ship** has the meaning given to it by [clause 9(1)](#LMS403550)
 
-**compulsory testing** has the meaning given to it by [clause 16(1)](#LMS403561)
+**category 2 ship** has the meaning given to it by [clause 9(2)](#LMS403550)
+
+**compulsory COVID-19 testing** has the meaning given to it by [clause 10(1)](#LMS403552)
 
 **crew**—
 
@@ -87,6 +83,12 @@ LI 2020/134 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (i) a master; and
   - (ii) a person who is temporarily working on a ship; but
 - (c) does not include a pilot
+
+**cruise line** means a person who is carrying on an international cruise business
+
+**cruise ship** means a ship operated by a cruise line for an international cruise as part of its international cruise business
+
+**Director-General notice** means a notice made under [clause 31C](#LMS730025)
 
 **exclusive economic zone**, in relation to New Zealand, has the same meaning as in [section 9](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
@@ -99,15 +101,24 @@ LI 2020/134 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) a warship of any State other than New Zealand; and
 - (b) a ship owned or operated by any State other than New Zealand, if the ship is being operated for non-commercial purposes
 
+**health practitioner** has the same meaning as in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
+
 **health protection officer** has the same meaning as in [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
 
 **high risk infringement offence** means the high risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
 
 **high seas** has the same meaning as in [clause 1(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS94616) of Schedule 5A of the Customs and Excise Act 2018
 
+**international cruise business** means a business that involves operating ships, boats, or other vessels for international cruises, if the places on the cruises are purchased by or for members of the public on the basis of schedules or itineraries that are publicly available or are made available to members of the public on request
+
 **master** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **medical officer of health** has the same meaning as in [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
+
+**medical practitioner** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; and
+- (b) holds a current practising certificate
 
 **New Zealand citizen** has the same meaning as in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
 
@@ -117,15 +128,15 @@ LI 2020/134 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 **offshore installation** has the same meaning as in [section 222(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336955) of the Maritime Transport Act 1994
 
+**overseas-qualified medical practitioner** means a person who is registered or licensed, in a country other than New Zealand, as a health professional equivalent to a medical practitioner
+
+**passenger** means a person carried on a ship during a voyage who is not crew or a pilot
+
 **pilot** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **port** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **ship** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
-
-**territorial sea**, in relation to New Zealand, has the same meaning as in [section 3](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
-
-**United Nations Convention on the Law of the Sea** has the same meaning as Convention in [section 2](../../../act/public/1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md#DLM393759) of the United Nations Convention on the Law of the Sea Act 1996
 
 **warship** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
 
@@ -136,25 +147,40 @@ LI 2020/134 [cl 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Clause 4(1) **aircraft**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
-- Clause 4(1) **compulsory testing**: inserted, at 11.59 pm on 2 May 2022, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 4(1) **cargo ship**: revoked, at 11.59 pm on 31 July 2022, by [clause 5(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 4(1) **category 1 ship**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 4(1) **category 2 ship**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 4(1) **compulsory COVID-19 testing**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 4(1) **compulsory testing**: revoked, at 11.59 pm on 31 July 2022, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 4(1) **crew** paragraph (c): amended, at 11.59 pm on 2 May 2022, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 4(1) **cruise line**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 4(1) **cruise ship**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 4(1) **Customs officer**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 4(1) **depart from New Zealand**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 4(1) **Director-General notice**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 4(1) **exempt crew member**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 4(1) **health practitioner**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 4(1) **health practitioner**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 4(1) **health protection officer**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 4(1) **high risk infringement offence**: inserted, at 11.59 pm on 2 May 2022, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 4(1) **international cruise business**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 4(1) **Isolation and Quarantine order**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 4(1) **isolation or quarantine**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 4(1) **isolation or quarantine plan**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 4(1) **last contact**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 4(1) **low-risk indicators**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 4(1) **medical practitioner**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 4(1) **new person**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 4(1) **overseas-qualified medical practitioner**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 4(1) **passenger**: inserted, at 11.59 pm on 31 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 4(1) **person who undertakes a necessary task**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 4(1) **physical distancing**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 4(1) **place of isolation or quarantine**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 4(1) **regulator**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 4(1) **security designated aerodrome**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 4(1) **specified ship**: revoked, at 11.59 pm on 2 May 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 4(1) **territorial sea**: revoked, at 11.59 pm on 31 July 2022, by [clause 5(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 4(1) **United Nations Convention on the Law of the Sea**: revoked, at 11.59 pm on 31 July 2022, by [clause 5(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 4(2): revoked, at 11.59 pm on 2 May 2022, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 
 </details>
@@ -189,169 +215,181 @@ LI 2020/134 [cl 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 ### New Zealand ships and foreign ships
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
 <a id="LMS403549"></a>
 
-#### 8 New Zealand ships and New Zealand warships
+#### 8 Overview of Part 2
 
-A New Zealand ship or a New Zealand warship is not permitted to arrive in New Zealand unless the master of the ship is reasonably satisfied that every person on board the ship is—
+(1) This Part sets out requirements that apply to persons who arrive in New Zealand on board a ship.
 
-- (a) a New Zealand citizen; or
-- (b) a person who may travel to and be in New Zealand under [section 14(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440596) of the Immigration Act 2009 (which relates to visa requirements for persons other than New Zealand citizens).
+(2) Generally, and as a guide only,—
 
-LI 2020/134 [cl 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
-
-<a id="LMS403550"></a>
-
-#### 9 Foreign ships
-
-(1) Foreign ships are not permitted to arrive in New Zealand.
-
-(2) Despite subclause (1), a foreign ship is permitted to exercise, in accordance with the United Nations Convention on the Law of the Sea, the right of —
-
-- (a) innocent passage through the territorial sea; or
-- (b) transit passage through straits used for international navigation.
-
-LI 2020/134 [cl 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
-
-### Exemptions
-
-<a id="LMS403552"></a>
-
-#### 10 Exemptions from clause 9
-
-(1) Despite [clause 9(1)](#LMS403550),—
-
-- (a) a foreign ship on which every person on board is a New Zealand citizen is permitted to arrive in New Zealand; and
-- (b) the foreign ships specified in subclause (2) are permitted to arrive in New Zealand if every person on board is—
-  - (i) a New Zealand citizen; or
-  - (ii) a person who may travel to and be in New Zealand under [section 14(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440596) of the Immigration Act 2009 (which relates to visa requirements for persons other than New Zealand citizens).
-
-(2) For the purposes of subclause (1)(b), the foreign ships are—
-
-- (a) a cargo ship that is arriving in New Zealand for the purpose of loading or unloading cargo:
-- (b) a fishing ship that is—
-  - (i) unloading its catch; or
-  - (ii) reprovisioning or refuelling, or both; or
-  - (iii) embarking or disembarking its crew:
-- (c) a foreign State ship that has been granted diplomatic clearance by the Ministry of Foreign Affairs and Trade:
-- (d) a ship that has been granted permission to arrive in New Zealand by the Director-General in accordance with [clause 11](#LMS403553).
-
-LI 2020/134 [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
+- (a) [subpart 1](#LMS729918) is about compulsory COVID-19 testing for arrivals on category 1 ships; and
+- (b) [subpart 2](#LMS729921) is about required vaccination for arrivals on category 2 ships; and
+- (c) [subpart 3](#LMS729929) sets out requirements for the master of any ship.
 
 <details><summary>Amendment history</summary>
 
-- Clause 10(1)(b): amended, at 11.59 pm on 23 December 2020, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
-- Clause 10(2): amended, at 11.59 pm on 23 December 2020, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
-- Clause 10(2)(b)(iii): amended, at 11.59 pm on 2 May 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
-- Clause 10(2)(d): amended, at 11.59 pm on 23 December 2020, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 8: replaced, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
+<a id="LMS403550"></a>
+
+#### 9 Meaning of category 1 ship and category 2 ship
+
+(1) Every ship that is not a category 2 ship is a **category 1 ship**.
+
+(2) The following are **category 2 ships**:
+
+- (a) a cruise ship:
+- (b) any other ship that is operated primarily for the transportation or pleasure of the person or people on board (whether or not there are paid or unpaid crew who support them on board).
+
+<details><summary>Amendment history</summary>
+
+- Clause 9: replaced, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
+<a id="LMS729918"></a>
+
+### Subpart 1 Requirements relating to testing (category 1 ships)
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: inserted, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
+### Exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
+<a id="LMS403552"></a>
+
+#### 10 Arrivals on category 1 ships must undergo testing for COVID-19
+
+(1) A person who arrives in New Zealand on board a category 1 ship must undergo testing for COVID-19 in accordance with the [COVID-19 Public Health Response (Testing for COVID-19) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/51-covid-19-public-health-response-testing-for-covid-19-order-2022.md) (**compulsory COVID-19 testing**).
+
+(2) If the person undergoes compulsory COVID-19 testing on board the ship, they must report their test results to the master of the ship.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10: replaced, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
 <a id="LMS403553"></a>
 
-#### 11 Director-General may permit ships to arrive in New Zealand despite clause 9
+#### 11 Masters of category 1 ships must notify COVID-19 testing results
 
-(1) The Director-General may give permission for a ship to arrive in New Zealand only if—
+(1) The master of a category 1 ship must notify a medical officer of health of the result of any compulsory COVID-19 testing a person undergoes on board the ship.
 
-- (a) all of the persons on board the ship are able to travel to New Zealand in accordance with the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); or
-- (b) the ship is seeking permission to arrive in New Zealand for the purpose of—
-  - (i) reprovisioning or refuelling, or both; or
-  - (ii) carrying out a refit or a refurbishment of, or a repair to, the ship that is more than minor; or
-  - (iii) delivering the ship to a business; or
-- (c) there is a compelling need for the ship to arrive in New Zealand for humanitarian reasons.
-
-(2) If the Director-General gives permission under subclause (1), the Director-General may require any person on the ship—
-
-- (a) to comply with—
-  - (i) *\[Revoked\]*
-  - (ii) any directions given on arrival in New Zealand, including those—
-    - (A) regarding where and when the ship may berth:
-    - (B) given by a medical officer of health:
-- (b) to maintain contact with New Zealand authorities, including providing notice of the ship’s proposed arrival time before it departs for New Zealand:
-- (c) to provide, in the case of refit, refurbishment, or repair work, evidence (if requested) that the work has been completed (for example, an invoice, a receipt, or a signed contract):
-- (d) to obtain any required visas under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) before arrival in New Zealand:
-- (e) to comply with any other conditions that the Director-General considers necessary.
-
-(3) A permission given under subclause (1) continues to apply to a ship arriving in New Zealand if—
-
-- (a) the ship has travelled only within New Zealand’s territorial sea or New Zealand’s exclusive economic zone since it first relied on the permission; and
-- (b) every person on board the ship is complying with all requirements under subclause (2) that were imposed when the ship obtained the permission.
+(2) A breach of this clause is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Clause 11: replaced, at 11.59 pm on 23 December 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
-- Clause 11(2)(a)(i): revoked, at 11.59 pm on 2 May 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
-- Clause 11(3): inserted, at 11.59 pm on 12 December 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021 (SL 2021/412).
+- Clause 11: replaced, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
+<a id="LMS729921"></a>
+
+### Subpart 2 Requirements relating to vaccination (category 2 ships)
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
 <a id="LMS403554"></a>
 
-#### 12 Matters relevant to Director-General giving permission under clause 11
+#### 12 Arrivals on category 2 ships must be vaccinated (or be excused or exempt)
 
-(1) In determining whether to give permission under [clause 11(1)(b)(ii) or (iii)](#LMS403553), the Director-General may take into account the following matters:
+(1) A person must be vaccinated before they arrive in New Zealand on board a category 2 ship, unless they are excused or exempt.
 
-- (a) the urgency of the need for—
-  - (i) the ship to be refitted, refurbished, or repaired:
-  - (ii) the delivery of the ship to a business; and
-- (b) the monetary contribution to New Zealand’s economy of—
-  - (i) the refit, refurbishment, or repair work:
-  - (ii) the delivery of the ship to a business and the financial benefits arising from that delivery; and
-- (c) the risk of those on board the ship spreading COVID-19 to New Zealanders and any related health concerns; and
-- (d) the likelihood of those on board the ship adhering to any applicable requirements (for example, immigration and customs requirements); and
-- (e) the likely administrative costs (if any) required to carry out activities related to ensuring compliance with the Act and this order; and
-- (f) any other matter that the Director-General considers relevant.
+(2) A person is **excused** if they have—
 
-(2) In determining whether to give permission under [clause 11(1)(c)](#LMS403553), the Director-General may take into account the following matters:
+- (a) a certificate from a medical practitioner or an overseas-qualified medical practitioner verifying the practitioner’s advice that, for medical reasons, the person should not be vaccinated; and
+- (b) if the certificate is not in English, a translation of the certificate into English.
 
-- (a) the right of a New Zealand citizen to enter and be in New Zealand at any time under [section 13(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440595) of the Immigration Act 2009; and
-- (b) the welfare of the persons on board the ship; and
-- (c) the impact that not granting permission for the ship to arrive in New Zealand would have on the persons on board the ship; and
-- (d) any other matter that the Director-General considers relevant.
+(3) A person is **exempt** if they—
 
-(2A) Before permitting a ship to arrive in New Zealand under [clause 11](#LMS403553), the Director-General must take into account—
+- (a) are aged 16 years or under:
+- (b) are a New Zealand citizen:
+- (c) hold a residence class visa (as defined in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009):
+- (d) held a residence class visa that expired no more than 6 months before the person boarded the ship:
+- (e) are a citizen of Australia and ordinarily resident in New Zealand:
+- (f) are a citizen of Afghanistan and arrive in New Zealand on or before 12 December 2022:
+- (g) are an arrival from Ukraine.
 
-- (a) the public health risk of the ship arriving in New Zealand; and
-- (b) the resources available to manage that risk.
+(4) A breach of this subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
-(3) The Director-General must consult any relevant agencies before permitting a ship to arrive in New Zealand under [clause 11(1)](#LMS403553), including (without limitation)—
+(5) In this clause,—
 
-- (a) Maritime New Zealand; and
-- (b) the Ministry of Business, Innovation, and Employment; and
-- (c) the Ministry of Transport; and
-- (d) the New Zealand Customs Service.
-
-LI 2020/134 [cl 10(2)(e), (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
+- (a) a person is **an arrival from Ukraine** if—
+  - (i) they travel to New Zealand for the first time as a holder of a visa (as defined in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009) granted to them under the 2022 Special Ukraine Visa Policy; or
+  - (ii) they are, or have been, ordinarily resident in Ukraine at any point on, or after, 1 January 2022; but
+- (b) a person is not **an arrival from Ukraine** if they travel to New Zealand as the holder of a temporary visa (within the meaning of the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300)) granted to them for the purpose of becoming a member of the crew of a fishing vessel in New Zealand waters.
 
 <details><summary>Amendment history</summary>
 
-- Clause 12(1): replaced, at 11.59 pm on 23 December 2020, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
-- Clause 12(2): amended, at 11.59 pm on 21 June 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
-- Clause 12(2): amended, at 11.59 pm on 23 December 2020, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
-- Clause 12(2A): inserted, at 11.59 pm on 23 December 2020, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 12: replaced, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
 <a id="LMS403555"></a>
 
-#### 13 Exemption for ships in distress or other difficulties
+#### 13 Evidence of being vaccinated
 
-[Clauses 8](#LMS403549) and [9(1)](#LMS403550) do not apply to a ship if—
+(1) When a category 2 ship arrives in New Zealand,—
 
-- (a) the master of the ship is satisfied that the ship is in distress; or
-- (b) the master of the ship is satisfied that it is necessary for the ship to arrive in New Zealand in order to preserve human life; or
-- (c) a medical officer of health is satisfied that a person on board the ship requires urgent medical care in New Zealand; or
-- (d) the master of the ship is satisfied that the ship requires critical safety repairs.
+- (a) the master must, on request, produce satisfactory evidence that every person on board has complied with [clause 12](#LMS403554); and
+- (b) each person on board must, on request, produce satisfactory evidence that they have complied with [clause 12](#LMS403554).
 
-LI 2020/134 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
+(2) A request for evidence may be made only by a health protection officer or an enforcement officer.
+
+(3) A breach of subclause (1) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+(4) For the purpose of this clause, evidence is **satisfactory** if it is produced in the form that is specified by a Director-General notice and confirms the details that are specified by a Director-General notice.
+
+(5) *See* [section 34B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (protection of evidence collected or obtained for purpose of determining whether person is vaccinated or has complied with Act or COVID-19 order).
 
 <details><summary>Amendment history</summary>
 
-- Clause 13 heading: amended, at 11.59 pm on 12 December 2021, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021 (SL 2021/412).
-- Clause 13(a): replaced, at 11.59 pm on 12 December 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021 (SL 2021/412).
-- Clause 13(b): replaced, at 11.59 pm on 12 December 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021 (SL 2021/412).
-- Clause 13(c): inserted, at 11.59 pm on 12 December 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021 (SL 2021/412).
-- Clause 13(d): inserted, at 11.59 pm on 12 December 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021 (SL 2021/412).
+- Clause 13: replaced, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
+<a id="LMS729905"></a>
+
+#### 13A Master must have systems and processes in place
+
+The master of a category 2 ship that is travelling to New Zealand must have systems and processes in place to enable the master to check whether persons on board have complied with [clause 12](#LMS403554).
+
+<details><summary>Amendment history</summary>
+
+- Clause 13A: inserted, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
+<a id="LMS729929"></a>
+
+### Subpart 3 Other requirements (all ships)
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: inserted, on 31 July 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -361,16 +399,13 @@ LI 2020/134 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 14 Master to give notice of arrival
 
-(1) This clause applies to the master of a ship that is—
-
-- (a) permitted to arrive in New Zealand under [clause 8](#LMS403549), [10(1)](#LMS403552), or [11(1)](#LMS403553); and
-- (b) travelling to New Zealand.
+(1) This clause applies to the master of a ship that is travelling to New Zealand.
 
 (2) The master must give between 168 and 192 hours’ notice before the ship arrives in New Zealand.
 
 (3) However, if it is not practicable for the master to give between 168 and 192 hours’ notice of arrival, the master must instead give notice when the ship departs for New Zealand from a port or place outside New Zealand.
 
-(4) A notice of arrival must be completed and delivered in the manner and form specified by the Director-General under [clause 15](#LMS403558).
+(4) A notice of arrival must be completed and delivered in the manner and form specified by a Director-General notice under clause 15.
 
 (5) The master must provide an update of progress before arrival if requested by an enforcement officer.
 
@@ -382,8 +417,10 @@ LI 2020/134 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Clause 14(1): replaced, at 11.59 pm on 31 July 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 14(2): replaced, at 11.59 pm on 12 December 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021 (SL 2021/412).
 - Clause 14(3): replaced, at 11.59 pm on 12 December 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021 (SL 2021/412).
+- Clause 14(4): amended, at 11.59 pm on 31 July 2022, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -391,81 +428,58 @@ LI 2020/134 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 15 Form and content of notice of arrival
 
-(1) The Director-General must specify the form of a notice of arrival and the manner in which—
+A Director-General notice may specify—
 
-- (a) the form is to be completed; and
-- (b) notice is to be given.
-
-(2) A notice of arrival must contain the following information:
-
-- (a) information about the ship, including—
-  - (i) the name of the ship; and
-  - (ii) its country of registration; and
-  - (iii) any relevant registration number; and
-- (b) information about the ship’s voyage, including—
-  - (i) the intended port or other place of arrival in New Zealand; and
-  - (ii) the estimated time and date of arrival in New Zealand; and
-  - (iii) the port or other place outside New Zealand that the ship has most recently visited; and
-  - (iv) the time at which and date on which the ship departed from that port or other place; and
-  - (v) whether any person boarded the ship after it departed from that port or other place, whether or not they are on board when the ship arrives in New Zealand; and
-- (c) information about the persons on board the ship, including—
-  - (i) the name of the ship’s master; and
-  - (ii) the numbers of crew and passengers on board the ship; and
-  - (iii) the number of people wishing to disembark the ship in New Zealand; and
-  - (iv) the status of each person on the ship with respect to vaccination against COVID-19, including the type of vaccine administered to the person and each date on which it was administered; and
-  - (v) for each person on board the ship, the results of tests for COVID-19 returned during the period specified in the notice; and
-- (d) information about whether, to the best knowledge of the ship’s master,—
-  - (i) any person on board the ship has had, in the 7 days prior to the notice being given, symptoms that suggest the presence of COVID-19; and
-  - (ii) any person on board the ship is currently experiencing any symptoms that suggest the presence of COVID-19.
-
-(3) A notice of arrival may contain any other information that the Director-General thinks necessary for the purpose of [clause 14](#LMS403557).
-
-(4) The Director-General must publish the form on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government.
+- (a) the information to be included and the matters to be confirmed in a notice of arrival; and
+- (b) the form of a notice of arrival and the manner in which—
+  - (i) the form is to be completed; and
+  - (ii) the notice is to be given.
 
 <details><summary>Amendment history</summary>
 
-- Clause 15(2)(b)(v): replaced, at 11.59 pm on 21 June 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
-- Clause 15(2)(c)(iv): inserted, at 11.59 pm on 12 December 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021 (SL 2021/412).
-- Clause 15(2)(c)(v): inserted, at 11.59 pm on 12 December 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021 (SL 2021/412).
-- Clause 15(2)(d)(i): amended, at 11.59 pm on 15 February 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/16-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2022 (SL 2022/16).
+- Clause 15: replaced, at 11.59 pm on 31 July 2022, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
-### Requirement to ensure awareness of requirements
+### Requirement for master to ensure awareness of requirements
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, at 11.59 pm on 2 May 2022, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Heading: amended, at 11.59 pm on 31 July 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
 <a id="LMS686998"></a>
 
-#### 15A Master to ensure awareness of COVID-19 testing and self-isolation requirements
+#### 15A Master to ensure awareness of COVID-19 testing, vaccination, and self-isolation requirements
 
-(1) This clause applies to the master of a ship that is—
-
-- (a) permitted to arrive in New Zealand under [clause 8](#LMS403549), [10(1)](#LMS403552), or [11(1)](#LMS403553); and
-- (b) travelling to New Zealand.
+(1) This clause applies to the master of a ship that is travelling to New Zealand.
 
 (2) Before the ship arrives in New Zealand, the master must take all reasonable steps to ensure that every person on board the ship is aware of—
 
-- (a) the testing requirements under [Part 3](#LMS403576) of this order and the [COVID-19 Public Health Response (Testing for COVID-19) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/51-covid-19-public-health-response-testing-for-covid-19-order-2022.md); and
+- (a) the testing requirements in this order (*see* [subpart 1](#LMS729918) of this Part) and the [COVID-19 Public Health Response (Testing for COVID-19) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/51-covid-19-public-health-response-testing-for-covid-19-order-2022.md); and
+- (ab) the vaccination requirements under [subpart 2](#LMS729921) of this Part; and
 - (b) the self-isolation requirements under the [COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md).
 
 <details><summary>Amendment history</summary>
 
 - Clause 15A: inserted, at 11.59 pm on 2 May 2022, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 15A heading: amended, at 11.59 pm on 31 July 2022, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 15A(1): replaced, at 11.59 pm on 31 July 2022, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 15A(2)(a): amended, at 11.59 pm on 31 July 2022, by [clause 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 15A(2)(ab): inserted, at 11.59 pm on 31 July 2022, by [clause 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
 <a id="LMS403576"></a>
 
-## Part 3 Testing, self-isolation, and isolation
+## Part 3 Transfers to MIQFs
 
 <details><summary>Amendment history</summary>
 
 - Part 3: replaced, at 11.59 pm on 2 May 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Part 3 heading: replaced, at 11.59 pm on 31 July 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -473,7 +487,7 @@ LI 2020/134 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, at 11.59 pm on 2 May 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Heading: revoked, at 11.59 pm on 31 July 2022, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -481,29 +495,25 @@ LI 2020/134 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 16 Person who arrives by ship must undergo testing for COVID-19
 
-(1) A person who arrives in New Zealand on board a ship must undergo testing for COVID-19 in accordance with the [COVID-19 Public Health Response (Testing for COVID-19) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/51-covid-19-public-health-response-testing-for-covid-19-order-2022.md) (**compulsory testing**).
-
-(2) If the person undergoes compulsory testing on board the ship, they must report their test results to the master of the ship.
-
 <details><summary>Amendment history</summary>
 
-- Clause 16: replaced, at 11.59 pm on 2 May 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 16: revoked, at 11.59 pm on 31 July 2022, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS403562"></a>
 
 #### 17 Master to notify COVID-19 test results
 
-(1) The master of a ship must notify the medical officer of health of the result of any compulsory testing that is undertaken on board the ship.
-
-(2) A breach of this clause is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Clause 17: replaced, at 11.59 pm on 2 May 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 17: revoked, at 11.59 pm on 31 July 2022, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS617201"></a>
 
@@ -521,7 +531,7 @@ LI 2020/134 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, at 11.59 pm on 2 May 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Heading: revoked, on 31 July 2022, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -543,11 +553,12 @@ LI 2020/134 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (4) If the request is granted,—
 
 - (a) [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of Part 3 of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022 applies as if the authorisation under this clause were an authorisation under [clause 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of that order; but
-- (b) if the person does not have an existing duty to self-isolate under that order, [clause 29A(1)(b) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of that order does not apply to them.
+- (b) if the person does not have an existing duty to self-isolate under that order, [clause 29A(1)(b)(i) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of that order does not apply to them.
 
 <details><summary>Amendment history</summary>
 
 - Clause 18: replaced, at 11.59 pm on 2 May 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 18(4)(b): amended, on 31 July 2022, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -789,15 +800,27 @@ LI 2020/134 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="LMS403588"></a>
 
-## Part 5 Other exemptions and revocation
+## Part 5 Exemptions, powers, and revocation
 
-### Other exemptions
+<details><summary>Amendment history</summary>
+
+- Part 5 heading: amended, on 31 July 2022, by [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
+### Exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 31 July 2022, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
 
 <a id="LMS403585"></a>
 
-#### 30 Exemption from clauses 14 to 17
+#### 30 Exemption from Part 2
 
-Persons on the following ships are exempt from [clauses 14 to 17](#LMS403557):
+Persons on the following ships are exempt from [Part 2](#LMS403559):
 
 - (a) a New Zealand Government ship:
 - (b) a New Zealand warship:
@@ -807,16 +830,16 @@ LI 2020/134 [cl 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Clause 30 heading: amended, at 11.59 pm on 2 May 2022, by [clause 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
-- Clause 30: amended, at 11.59 pm on 2 May 2022, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 30 heading: amended, on 31 July 2022, by [clause 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 30: amended, on 31 July 2022, by [clause 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
 <a id="LMS403586"></a>
 
-#### 31 Exemption from clauses 8 to 17
+#### 31 Exemption from Part 2
 
-(1) [Clauses 8 to 17](#LMS403549) do not apply to a ship during the time that it is carrying out any of the permitted shipping movements specified in subclause (2).
+(1) [Part 2](#LMS403559) does not apply to a ship during the time that it is carrying out any of the permitted shipping movements specified in subclause (2).
 
 (2) The permitted shipping movements are—
 
@@ -845,8 +868,9 @@ LI 2020/134 [cl 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Clause 31 heading: amended, at 11.59 pm on 2 May 2022, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 31 heading: amended, on 31 July 2022, by [clause 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 31(1): replaced, at 11.59 pm on 2 May 2022, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 31(1): amended, on 31 July 2022, by [clause 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -886,6 +910,99 @@ LI 2020/134 [cl 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - Clause 31A: inserted, at 11.59 pm on 4 March 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/32-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2021.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2021 (LI 2021/32).
 - Clause 31A(5): replaced, on 28 October 2021, by [regulation 114](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS507559) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
+
+<a id="LMS730017"></a>
+
+#### 31B Director-General may grant exemptions
+
+(1) The Director-General may, by notice,—
+
+- (a) exempt a person or class of person from [clause 12](#LMS403554) (arrivals on category 2 ships must be vaccinated (or be excused or exempt)):
+- (b) exempt those on board a ship or a class of ship from any of the requirements in [Part 2](#LMS403559), but only for the purpose of—
+  - (i) facilitating a medical transfer to New Zealand; or
+  - (ii) assisting with the response to a ship in distress.
+
+(2) The Director-General must not grant an exemption under this clause unless they are satisfied that—
+
+- (a) the exemption is necessary or desirable in order to promote the purpose of the Act or the purpose of this order; and
+- (b) the extent of the exemption is not broader than is reasonably necessary to address the matters giving rise to the exemption.
+
+(3) The Director-General may impose conditions on the exemption as they consider necessary.
+
+(4) An exemption granted under this clause is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons or ships.
+
+(5) An exemption granted under this clause for 1 or more named persons or ships (an **individual exemption**) must be notified in writing to—
+
+- (a) the applicant; and
+- (b) each named person; and
+- (c) the master of each named ship.
+
+(6) An exemption, or an amendment to an exemption, may come into force before it is published (for secondary legislation) or notified (for individual exemptions) if the Director-General is satisfied that the exemption or amendment should come into force urgently.
+
+(7) In that case,—
+
+- (a) the effect of the exemption (or amendment) must be publicly announced before it comes into force; and
+- (b) the exemption or amendment must be published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) (for secondary legislation) or notified by the maker (for individual exemptions) as soon as practicable after it comes into force.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Clause 31B: inserted, on 31 July 2022, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
+### Director-General notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 July 2022, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
+<a id="LMS730025"></a>
+
+#### 31C Director-General may specify matters by notice
+
+(1) The Director-General may, by notice, specify anything that this order says may or must be specified by notice.
+
+(2) A notice made under this clause is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons, places, or things.
+
+(3) A notice made under this clause for 1 or more named persons (an **individual notice**) must be notified in writing to the applicant and any named person or persons.
+
+(4) A notice, or an amendment to a notice, must be published (for secondary legislation) or notified (for individual notices) as soon as practicable after it is made.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Clause 31C: inserted, on 31 July 2022, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+
+</details>
+
+### Revocation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 July 2022, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -1028,6 +1145,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md)
+
 COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md)
 
 COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2022 (SL 2022/16): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/16-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md)
@@ -1036,8 +1155,4 @@ COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) A
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 114](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS507559)
 
-[COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) (LI 2021/158)
-
 [COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/32-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2021.md) (LI 2021/32)
-
-[COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) (LI 2020/329)
