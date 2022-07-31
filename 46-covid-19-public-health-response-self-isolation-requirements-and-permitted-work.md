@@ -10,9 +10,9 @@ gazetted: "2022-02-24"
 
 # COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2022-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2022-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 June 2022
+**Version as at:** 31 July 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -111,7 +111,8 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
   - (iii) a classification society representative:
   - (iv) a service engineer:
 - (o) an emergency worker:
-- (p) a person assisting with the provisioning or welfare of a ship’s crew, including (without limitation) a chaplain or a seafarer welfare advocate
+- (p) a person assisting with the provisioning or welfare of a ship’s crew, including (without limitation) a chaplain or a seafarer welfare advocate:
+- (q) a health protection officer (as defined in [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956)
 
 **authorised rapid antigen test** means a point-of-care test permitted to be used under the [COVID-19 Public Health Response (Point-of-care Tests) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/66-covid-19-public-health-response-point-of-care-tests-order-2021.md)
 
@@ -141,6 +142,8 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 - (b) carrying out work for a health service or an emergency service referred to in [clause 24(3)](#LMS647768); or
 - (c) carrying out work for, or in connection with, an intelligence and security agency
 
+**cruise ship** has the meaning given to it by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
+
 **day zero**, in relation to a COVID-19 case, means the earlier of the following:
 
 - (a) the day on which the COVID-19 case develops any COVID-19 symptoms:
@@ -164,7 +167,10 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 
 **face covering rule** has the meaning set out in [clause 17A](#LMS711522)
 
-**fellow resident**, in relation to a relevant person, means a person who lives at the same place of self-isolation as the relevant person
+**fellow resident**, in relation to a relevant person,—
+
+- (a) means a person who lives at the same place of self-isolation as the relevant person; but
+- (b) to avoid doubt, if that place of self-isolation is a cabin on a cruise ship, means only a person who shares that cabin
 
 **health protection officer** has the meaning given by [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
 
@@ -187,6 +193,8 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 
 **medical officer of health** has the meaning given by [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
 
+**passenger** has the meaning given to it by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
+
 **period of MIQF isolation** has the meaning given by [clause 29A(1)](#LMS680256)
 
 **period of self-isolation**, for a relevant person, has the meaning given by [clause 8](#LMS647727)
@@ -195,7 +203,11 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 
 **permitted work travel** has the meaning given by [clause 14](#LMS647738)
 
-**place of self-isolation**, for a relevant person, means the residence or other accommodation at which the relevant person is self-isolating
+**place of self-isolation**,—
+
+- (a) for a relevant person who is self-isolating on board a cruise ship, means only the cabin in which they are self-isolating; and
+- (b) for a relevant person who is self-isolating on board any other ship, means the whole ship; and
+- (c) for any other relevant person, means the residence or other accommodation at which they are self-isolating
 
 **registered business or service** means a business or service that is registered as a critical service in the critical services register
 
@@ -228,15 +240,20 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 
 - Clause 5(1) **asymptomatic**: inserted, at 11.59 pm on 25 June 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 5(1) **authorised person**: inserted, at 11.59 pm on 2 May 2022, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 5(1) **authorised person** paragraph (q): inserted, at 11.59 pm on 31 July 2022, by [clause 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 5(1) **crew**: inserted, at 11.59 pm on 2 May 2022, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 5(1) **critical worker**: replaced, at 11.59 pm on 25 June 2022, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 5(1) **cruise ship**: inserted, at 11.59 pm on 31 July 2022, by [clause 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 5(1) **day zero**: inserted, at 11.59 pm on 25 June 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 5(1) **distribution centre**: revoked, at 11.59 pm on 25 June 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 5(1) **face covering rule**: inserted, at 11.59 pm on 25 June 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 5(1) **fellow resident**: replaced, at 11.59 pm on 31 July 2022, by [clause 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 5(1) **household contact**: replaced, at 11.59 pm on 25 June 2022, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 5(1) **intelligence and security agency**: inserted, at 11.59 pm on 25 June 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 5(1) **Isolation and Quarantine Order**: inserted, at 11.59 pm on 14 April 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+- Clause 5(1) **passenger**: inserted, at 11.59 pm on 31 July 2022, by [clause 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 5(1) **period of MIQF isolation**: inserted, at 11.59 pm on 14 April 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+- Clause 5(1) **place of self-isolation**: replaced, at 11.59 pm on 31 July 2022, by [clause 21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 5(1) **ship**: inserted, at 11.59 pm on 2 May 2022, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 5(1) **work in a bubble**: inserted, at 11.59 pm on 25 June 2022, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 5(1) **work in a bubble-of-one**: revoked, at 11.59 pm on 25 June 2022, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
@@ -327,7 +344,12 @@ A relevant person’s **period of self-isolation** is the period specified in th
   - (ii) to preserve or protect any person’s life, health, safety, or property in an emergency; or
   - (iii) to provide necessary medical services; or
   - (iv) to provide any home-help services for persons who require assistance because of sickness or disability; or
-- (c) if the place of self-isolation is a ship,—
+- (c) *\[Revoked\]*
+
+(1A) However, if the relevant person is self-isolating on board a ship that is not a cruise ship,—
+
+- (a) subclause (1) does not apply; and
+- (b) the master of the ship must not permit anyone to board the ship except—
   - (i) an authorised person; or
   - (ii) a person who is a crew member and who needs to board that ship.
 
@@ -337,7 +359,8 @@ A relevant person’s **period of self-isolation** is the period specified in th
 
 - Clause 10 heading: amended, at 11.59 pm on 25 June 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 10(1)(b)(iv): amended, at 11.59 pm on 25 June 2022, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
-- Clause 10(1)(c): inserted, at 11.59 pm on 2 May 2022, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 10(1)(c): revoked, at 11.59 pm on 31 July 2022, by [clause 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 10(1A): inserted, at 11.59 pm on 31 July 2022, by [clause 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -415,10 +438,12 @@ A relevant person must comply with the requirements for monitoring that ensure t
 
 #### 13A Additional permitted movement if place of self-isolation is ship
 
-(1) A relevant person whose place of self-isolation is a ship is permitted to leave their place of self-isolation—
+(1) A relevant person whose place of self-isolation is a ship (other than a cruise ship) is permitted to leave their place of self-isolation—
 
 - (a) to move to another place of self-isolation that is not a ship; or
 - (b) to undertake an essential task on, or immediately adjacent to, that ship.
+
+(1A) A relevant person whose place of self-isolation is a cabin on a cruise ship is permitted to leave their place of self-isolation to move to another place of self-isolation that is not a ship.
 
 (2) A relevant person travelling from their place of self-isolation to any other place for the purpose set out in subclause (1)(a) must comply with [clause 13(4)(a) and (5)](#LMS647736) as if the movement were essential permitted movement within the meaning of that clause.
 
@@ -443,6 +468,8 @@ LI 2020/240 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Clause 13A: inserted, at 11.59 pm on 2 May 2022, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 13A(1): amended, at 11.59 pm on 31 July 2022, by [clause 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 13A(1A): inserted, at 11.59 pm on 31 July 2022, by [clause 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 
 </details>
 
@@ -1533,6 +1560,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md)
 
 [COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) (SL 2022/196)
 
