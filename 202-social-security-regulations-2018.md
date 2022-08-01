@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 August 2022
 
 Patsy Reddy, Governor-General
 
@@ -2472,7 +2472,7 @@ SR 1998/270 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (i) at least 27 weeks pregnant; or
   - (ii) less than 27 weeks pregnant, if MSD is satisfied that the person is suffering from complications arising from the pregnancy; or
 - (c) the person meets the criteria for jobseeker support on the health condition, injury, or disability ground in [section 21(1)(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783146) or [22(c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783149) of the Act; or
-- (d) the person is engaged in full-time study at a level higher than NCEA level 3 on the National Qualifications Framework developed by the New Zealand Qualifications Authority under [section 452(1)(c)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172300) of the Education and Training Act 2020; or
+- (d) the person is engaged in full-time study at a level higher than NCEA level 3 on the Qualifications and Credentials Framework developed by the New Zealand Qualifications Authority under [section 436](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172274) of the Education and Training Act 2020; or
 - (e) the person is engaged in study of a kind approved by MSD, and was so engaged when the person became subject to the work test; or
 - (f) the person is engaged in full-time study of a kind approved by MSD; or
 - (g) the person has primary responsibility for the day-to-day care of a child, other than on a temporary basis, and the child—
@@ -2483,6 +2483,7 @@ SR 1998/270 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 104(2)(d): amended, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Regulation 104(2)(d): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -6878,6 +6879,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 19 | Refund of a debt repayment to which [clause 52](#LMS193130) applies | Not cash assets of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 20 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 21 | A lump sum residential care subsidy refund to which [clause 56](#LMS505895) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 22 | A cost of living payment to which [clause 58](#LMS96394) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -6890,6 +6892,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 - Schedule 8 clause 1 item 19: inserted, on 16 April 2019, by [regulation 4(1)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 1 item 20: inserted, on 17 October 2019, by [regulation 4(1)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
 - Schedule 8 clause 1 item 21: inserted, on 11 June 2021, by [regulation 4(1)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
+- Schedule 8 clause 1 item 22: inserted, on 1 August 2022, by [regulation 4(1)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
 
 </details>
 
@@ -6928,6 +6931,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 20 | Refund of a debt repayment to which [clause 52](#LMS96336) applies | Not cash assets of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 21 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 22 | A lump sum residential care subsidy refund to which [clause 56](#LMS505895) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 23 | A cost of living payment to which [clause 58](#LMS96394) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -6940,6 +6944,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 - Schedule 8 clause 2 item 20: inserted, on 16 April 2019, by [regulation 4(2)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 2 item 21: inserted, on 17 October 2019, by [regulation 4(2)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
 - Schedule 8 clause 2 item 22: inserted, on 11 June 2021, by [regulation 4(2)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
+- Schedule 8 clause 2 item 23: inserted, on 1 August 2022, by [regulation 4(2)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
 
 </details>
 
@@ -6966,6 +6971,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 | 8 | An MSD lump sum payment and any income to which [clause 54](#LMS266003) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 9 | A clothing, holiday, and birthday allowance to which [Part 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784865) or [5](../../../act/public/2018/32-social-security-act-2018.md#LMS6013) of Schedule 4 of the Act applies | Not chargeable income for the person to whom the payment was made |  |
 | 10 | A lump sum residential care subsidy refund and any income to which [clause 56](#LMS505895) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 11 | A cost of living payment to which [clause 58](#LMS96394) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -6977,6 +6983,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 - Schedule 8 clause 3 item 8: inserted, on 17 October 2019, by [regulation 4(3)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
 - Schedule 8 clause 3 item 9: inserted, on 1 July 2021, by [section 12](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489678) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 8 clause 3 item 10: inserted, on 11 June 2021, by [regulation 4(3)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
+- Schedule 8 clause 3 item 11: inserted, on 1 August 2022, by [regulation 4(3)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
 
 </details>
 
@@ -7020,6 +7027,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 | 25 | Refund of a debt repayment and income to which [clause 52](#LMS96336) applies | Not income for the person to whom the refund is made | Only for the first 12 months after the refund is made |
 | 26 | An MSD lump sum payment and any income to which [clause 54](#LMS266003) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 27 | A lump sum residential care subsidy refund and any income to which [clause 56](#LMS505895) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 28 | A cost of living payment to which [clause 58](#LMS96394) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -7032,6 +7040,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 - Schedule 8 clause 4 item 25: inserted, on 16 April 2019, by [regulation 4(4)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
 - Schedule 8 clause 4 item 26: inserted, on 17 October 2019, by [regulation 4(4)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
 - Schedule 8 clause 4 item 27: inserted, on 11 June 2021, by [regulation 4(4)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
+- Schedule 8 clause 4 item 28: inserted, on 1 August 2022, by [regulation 4(4)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
 
 </details>
 
@@ -8041,6 +8050,40 @@ This clause applies to—
 
 </details>
 
+<a id="LMS732268"></a>
+
+## Part 33 Cost of living payments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 33: inserted, on 1 August 2022, by [regulation 4(5)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
+
+</details>
+
+<a id="LMS732266"></a>
+
+#### 57 Interpretation
+
+In this Part, **cost of living payment** means a payment under the cost of living payments scheme (as defined in [section 3(1)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 57: inserted, on 1 August 2022, by [regulation 4(5)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
+
+</details>
+
+<a id="LMS732267"></a>
+
+#### 58 Payments
+
+This clause applies to a cost of living payment made to a person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 58: inserted, on 1 August 2022, by [regulation 4(5)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -8065,7 +8108,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
+[Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699307) (SL 2022/185)
 
 [Social Security Amendment Regulations 2022](../2022/27-social-security-amendment-regulations-2022.md#LMS645115) (SL 2022/27)
 
