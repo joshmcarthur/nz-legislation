@@ -10,7 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Worker Engagement, Participation, and Representation) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/2016-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2022
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-These regulations are made under [sections 211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), [214](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977217), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220), and [clause 12(1)(b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6385215) of Schedule 2, of the Health and Safety at Work Act 2015—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+These regulations are made under [sections 211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), [214](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977217), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220), and [clause 12(1)(b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6385215) of Schedule 2, of the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Workplace Relations and Safety made after complying with [section 217](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977219) of that Act.
@@ -53,7 +61,7 @@ These regulations come into force on 4 April 2016.
 
 **additional training** means training about work health and safety, or an aspect of work health and safety,—
 
-- (a) that is within the occupational health and safety subfield of the New Zealand Qualifications Framework; or
+- (a) that is within the occupational health and safety subfield of the New Zealand Qualifications and Credentials Framework; or
 - (b) that the PCBU and the health and safety representative agree is relevant to the health and safety representative’s role
 
 **annual training entitlement** means the training entitlement that a health and safety representative has under [clause 12(1)(a)(i)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6385215) of Schedule 2 of the Act
@@ -65,15 +73,21 @@ These regulations come into force on 4 April 2016.
 
 **initial training** means training that covers the content required to achieve the New Zealand Qualifications Authority unit standard 29315
 
-**transition training** means training defined in clause 1(4) of Schedule [1](#DLM6561826).
+**transition training** means training defined in clause 1(4) of Schedule 1.
 
 (2) Unless the context otherwise requires, terms and expressions that are used, but not defined, in these regulations have the same meanings as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **additional training** paragraph (a): amended, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
 
 <a id="DLM6561800"></a>
 
 #### 4 Transitional, savings, and related provisions
 
-The transitional, savings, and related provisions (if any) set out in Schedule [1](#DLM6561826) have effect according to their terms.
+The transitional, savings, and related provisions (if any) set out in [Schedule 1](#DLM6561826) have effect according to their terms.
 
 <a id="DLM6563106"></a>
 
@@ -98,18 +112,18 @@ The transitional, savings, and related provisions (if any) set out in Schedule [
 - (c) include a business or undertaking—
   - (i) that is carrying out an activity for which a maritime document is required; and
   - (ii) that would, but for [regulation 4(2)(a)](19-health-and-safety-at-work-adventure-activities-regulations-2016.md#DLM6725604) of the Health and Safety at Work (Adventure Activities) Regulations 2016, have been subject to those regulations; and
-- (d) include a business or undertaking that is operating predominantly in a high-risk sector or industry specified in Schedule [2](#DLM6567803); but
-- (e) exclude a business or undertaking that is carrying out work of a type or in a sector specified in the third column of Schedule [3](#DLM6701408) (**Schedule 3 work**) if—
+- (d) include a business or undertaking that is operating predominantly in a high-risk sector or industry specified in [Schedule 2](#DLM6567803); but
+- (e) exclude a business or undertaking that is carrying out work of a type or in a sector specified in the third column of [Schedule 3](#DLM6701408) (**Schedule 3 work**) if—
   - (i) the business or undertaking only carries out Schedule 3 work and no other type of work; or
   - (ii) the Schedule [3](#DLM6701408) work carried out by the business or undertaking is in conjunction with any other type of work and the Schedule 3 work is predominant, relative to all other work carried out by that business or undertaking.
 
-(2) This regulation and Schedules [2](#DLM6567803) and [3](#DLM6701408) are subject to review, by the Minister, as follows:
+(2) This regulation and [Schedules 2](#DLM6567803) and [3](#DLM6701408) are subject to review, by the Minister, as follows:
 
 - (a) a review must commence as soon as practicable after 4 April 2018 (**the first review**); and
 - (b) another review must be completed within 5 years from the date of completion of the first review; and
 - (c) subsequent reviews must be completed no less frequently than 5 years from the date of completion of the immediately preceding review.
 
-(3) However, nothing in subclause (2) prevents the Minister from reviewing this regulation and Schedules [2](#DLM6567803) and [3](#DLM6701408) at any other time.
+(3) However, nothing in subclause (2) prevents the Minister from reviewing this regulation and [Schedules 2](#DLM6567803) and [3](#DLM6701408) at any other time.
 
 (4) In this regulation, **maritime document** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
 
@@ -171,7 +185,7 @@ Model Work Health and Safety Act s 58 (Aust)
 
 #### 9 Eligibility to nominate candidates
 
-(1) A member (**person A**) of a work group may nominate a candidate (**person B**) for election as a health and safety representative for the work group if person B is eligible to stand for election under regulation [10](#DLM6561806).
+(1) A member (**person A**) of a work group may nominate a candidate (**person B**) for election as a health and safety representative for the work group if person B is eligible to stand for election under [regulation 10](#DLM6561806).
 
 (2) A worker may nominate himself or herself as a candidate for election as a health and safety representative.
 
@@ -206,7 +220,7 @@ Model Work Health and Safety Act s 62 (Aust)
 
 (1) If a worker notifies the PCBU under [section 62(1)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976964) of the Act of the worker’s wish for 1 or more health and safety representatives to be elected, the prescribed time to initiate the election referred to in section 62(2) of the Act is within 2 months of the date on which the notification is received by the PCBU.
 
-(2) A PCBU must carry out the duties described in regulation [16](#DLM6333003)(2) within the time prescribed in subclause (1).
+(2) A PCBU must carry out the duties described in [regulation 16(2)](#DLM6333003) within the time prescribed in subclause (1).
 
 <a id="DLM6561808"></a>
 
@@ -222,9 +236,9 @@ Model Work Health and Safety Act s 62 (Aust)
 - (a) call for nominations from workers for candidates, specifying a reasonable time frame in which workers must respond; and
 - (b) based on the number of nominations received, determine whether an election needs to be held and notify workers and the PCBU of that decision.
 
-(3) Subclause (1)(a) is subject to regulation [14](#DLM6561809).
+(3) Subclause (1)(a) is subject to [regulation 14](#DLM6561809).
 
-(4) Subclause (2)(b) is subject to regulation [15](#DLM6487514).
+(4) Subclause (2)(b) is subject to [regulation 15](#DLM6487514).
 
 <a id="DLM6561809"></a>
 
@@ -306,7 +320,7 @@ Model Work Health and Safety Regulations r 19 (Aust)
 - (b) may be re-elected for any number of terms; and
 - (c) if the PCBU agrees, remains in office after the expiry of his or her term until a successor to that representative is elected under this Part.
 
-(2) This regulation is subject to regulation [19](#DLM6333018).
+(2) This regulation is subject to [regulation 19](#DLM6333018).
 
 Model Work Health and Safety Act s 64 (Aust)
 
@@ -353,7 +367,7 @@ Model Work Health and Safety Act s 74 (Aust)
 
 (2) A health and safety representative has **completed initial training** when he or she is assessed as having achieved the New Zealand Qualifications Authority unit standard 29315.
 
-(3) This regulation is subject to clause [1](#DLM6725101) of Schedule [1](#DLM6561826).
+(3) This regulation is subject to [clause 1](#DLM6725101) of Schedule 1.
 
 <a id="DLM6561815"></a>
 
@@ -376,7 +390,7 @@ A health and safety representative may choose a training opportunity (whether in
 - (a) as soon as practicable; and
 - (b) in any event, at a date no later than 3 months from the date of receiving the request for training from the health and safety representative.
 
-(2) Subclause (1) is subject to the maximum total number of days’ paid leave specified in regulation [26](#DLM6561822).
+(2) Subclause (1) is subject to the maximum total number of days’ paid leave specified in [regulation 26](#DLM6561822).
 
 (3) The PCBU must—
 
@@ -389,7 +403,7 @@ Model Work Health and Safety Act s 72 (Aust)
 
 #### 25 Sharing of costs for training in multiple PCBU arrangements
 
-If the work group for a health and safety representative relates to more than 1 PCBU, the PCBUs concerned must equally share the costs referred to in regulation [24](#DLM6561820)(3), unless they agree otherwise.
+If the work group for a health and safety representative relates to more than 1 PCBU, the PCBUs concerned must equally share the costs referred to in [regulation 24(3)](#DLM6561820), unless they agree otherwise.
 
 Model Work Health and Safety Act s 73 (Aust)
 
@@ -459,7 +473,7 @@ Model Work Health and Safety Act s 78 (Aust)
 
 #### 30 Issue that inspector may decide under section 99(3) of Act
 
-(1) For the purposes of [section 99(3)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977045) of the Act, an inspector may decide an issue in relation to the membership of a health and safety committee referred to in regulation [28](#DLM6341402).
+(1) For the purposes of [section 99(3)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977045) of the Act, an inspector may decide an issue in relation to the membership of a health and safety committee referred to in [regulation 28](#DLM6341402).
 
 (2) A PCBU who fails to comply with a decision of the inspector about a matter referred to in subclause (1) commits an offence and is liable on conviction,—
 
@@ -472,7 +486,7 @@ Model Work Health and Safety Act ss 72, 76 (Aust)
 
 ## Schedule 1 Transitional, savings, and related provisions
 
-r [4](#DLM6561800)
+[r 4](#DLM6561800)
 
 <a id="DLM6711703"></a>
 
@@ -505,7 +519,7 @@ r [4](#DLM6561800)
 
 ## Schedule 2 High-risk sectors or industries
 
-r [5](#DLM6567802)(1)(d)
+[r 5](#DLM6567802)
 
 | **ANZSIC classification code** | **High-risk sectors or industries** |
 | --- | --- |
@@ -524,7 +538,7 @@ r [5](#DLM6567802)(1)(d)
 
 ## Schedule 3 Types of work or sectors excluded from high-risk sectors or industries
 
-[5](#DLM6567802)(1)(e)
+[5(1)(e)](#DLM6567802)
 
 | **ANZSIC classification code** | **Sector or industry** | **Work type/sector excluded** |
 | --- | --- | --- |
@@ -539,75 +553,26 @@ r [5](#DLM6567802)(1)(d)
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6314021"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 4 April 2016,—
-
-- prescribe matters relating to work groups, health and safety representatives, and health and safety committees; and
-- specify the health and safety issues that an inspector, appointed by the regulator, may assist the parties in resolving.
-
-*Part [1](#DLM6314010)* (preliminary provisions)—
-
-- defines or refers to the terms that are used or defined in these regulations:
-- refers to *Schedule [1](#DLM6561826)*, which deals with transitional, savings, and related provisions.
-
-*Part [2](#DLM6563106)* (worker engagement, participation, and representation) is divided into 5 subparts.
-
-*Subpart [1](#DLM6569600)* (high-risk sectors or industries), in *regulation [5](#DLM6567802)*,—
-
-- specifies the high-risk sectors or industries for the purposes of [sections 62(4)(b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976964) and [66(3)(b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6447100) of the Health and Safety at Work Act 2015 (the **Act**):
-- refers to *Schedule [2](#DLM6567803)* where those sectors or industries are further specified:
-- excludes some businesses or undertakings that are exclusively or predominantly carrying out work of a type, or in a sector, as specified in *Schedule [3](#DLM6701408)*.
-
-*Regulation [5](#DLM6567802)* and the associated *Schedules [2](#DLM6567803) and [3](#DLM6701408)* are subject to review by the Minister at any time, but as soon as practicable after 4 April 2018, and then no less frequently than 5 years from the date of the immediately preceding review.
-
-The ANZSIC classification codes referred to in *regulation [5](#DLM6567802)(1)(d)* are accessible at https://www.businessdescription.co.nz/#/home
-
-*Subpart [2](#DLM6569601)* (work groups)—
-
-- prescribes the default ratio of health and safety representatives to workers to be maintained in a work group comprising all the workers in the business or undertaking:
-- prescribes the requirements for determining work groups, if the PCBU considers that the default work group comprising all the workers in the business or undertaking would be inappropriate for the business or undertaking:
-- prescribes the requirements for withdrawal from, and variation of, agreements concerning multiple PCBU work group arrangements.
-
-*Subpart [3](#DLM6569602)* (health and safety representatives)—
-
-- specifies, in relation to elections for health and safety representatives, who is eligible to—
-  - nominate candidates for elections; and
-  - stand for elections; and
-  - vote at elections:
-- prescribes election procedures, including the duties of a PCBU in relation to an election of 1 or more health and safety representatives:
-- prescribes the term of office of health and safety representatives:
-- provides for the resignation of health and safety representatives and the procedure for removing a health and safety representative:
-- requires a PCBU to display a list of the names and contact details of health and safety representatives for each work group:
-- provides for the training of health and safety representatives, including—
-  - types of training for health and safety representatives:
-  - requiring PCBUs to decide on health and safety representatives’ access to training, to pay the costs of, and reasonable expenses for, training, and to share the costs of training in multiple PCBU arrangements:
-  - prescribing the maximum total number of days’ paid leave a PCBU must allow for training of health and safety representatives.
-
-*Subpart [4](#DLM6569603)* (health and safety committees)—
-
-- prescribes the time within which a PCBU must give written notice of its decision whether to establish a health and safety committee for the business or undertaking, or part of the business or undertaking:
-- provides for the membership of health and safety committees:
-- provides the meeting requirements for health and safety committees.
-
-*Subpart [5](#DLM6569604)* (issue that inspector may decide under [section 99(3)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977045) of the Act) specifies that an inspector, appointed by the regulator, may assist the parties in resolving an issue in relation to the membership of a health and safety committee.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced regulatory impact statements on 21 September 2015 and 4 February 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of these regulatory impact statements can be found at—
-
-- http://www.mbie.govt.nz/info-services/employment-skills/workplace-health-and-safety-reform/document-and-image-library/ris-cabinet-paper-phase-one-regulations.pdf
-- http://www.mbie.govt.nz/info-services/employment-skills/workplace-health-and-safety-reform/document-and-image-library/ris-further-decisions-to-improve-whss-system.pdf/
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Health and Safety at Work (Worker Engagement, Participation, and Representation) Regulations 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
