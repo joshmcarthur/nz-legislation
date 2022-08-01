@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 August 2022
 
 Michael Hardie Boys, Governor-General
 
@@ -88,6 +88,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 - (a) the personal income of that student; and
 - (b) the spousal or partner's income of that student
+
+**cost of living payment** means a payment under the cost of living payments scheme (as defined in [section 3(1)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994)
 
 **council**, in relation to a tertiary provider, means the governing body of that provider
 
@@ -197,7 +199,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
   - (ii) [subpart MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
 - (e) does not include income from work that is a pre-requisite to a course; and
 - (f) does not include any financial assistance received by the student under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989; and
-- (g) does not include any Christchurch mosques attack support payment received by the student
+- (g) does not include any Christchurch mosques attack support payment received by the student; and
+- (h) does not include any cost of living payment received by the student
 
 **predecessor in title**, in relation to Health New Zealand, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
@@ -268,7 +271,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
   - (ii) [subpart MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
 - (e) does not include income from work that is a pre-requisite to a course; and
 - (f) does not include any financial assistance received by the spouse or partner under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989; and
-- (g) does not include any Christchurch mosques attack support payment received by the spouse or partner
+- (g) does not include any Christchurch mosques attack support payment received by the spouse or partner; and
+- (h) does not include any cost of living payment received by the spouse or partner
 
 **spouse**, in relation to an applicant, means a person who is legally married to that applicant if—
 
@@ -330,6 +334,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **Christchurch mosques attack support payment**: inserted, on 21 September 2020, by [regulation 4(1)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 2(1) **Christchurch response visa**: inserted, on 21 September 2020, by [regulation 4(1)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 2(1) **combined income** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **cost of living payment**: inserted, on 1 August 2022, by [regulation 4(1)](../2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md#LMS699292) of the Student Allowances (Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/184).
 - Regulation 2(1) **Crown**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **Crown** paragraph (b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Regulation 2(1) **Crown** paragraph (c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -376,6 +381,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **personal income** paragraph (e): replaced, on 13 December 2019, by [regulation 4(2)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **personal income** paragraph (f): inserted, on 13 December 2019, by [regulation 4(2)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **personal income** paragraph (g): inserted, on 21 September 2020, by [regulation 4(2)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
+- Regulation 2(1) **personal income** paragraph (h): inserted, on 1 August 2022, by [regulation 4(2)](../2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md#LMS699292) of the Student Allowances (Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/184).
 - Regulation 2(1) **predecessor in title**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **programme**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
@@ -407,6 +413,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner’s income** paragraph (e): replaced, on 13 December 2019, by [regulation 4(4)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **spousal or partner’s income** paragraph (f): inserted, on 13 December 2019, by [regulation 4(4)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **spousal or partner’s income** paragraph (g): inserted, on 21 September 2020, by [regulation 4(3)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
+- Regulation 2(1) **spousal or partner’s income** paragraph (h): inserted, on 1 August 2022, by [regulation 4(3)](../2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md#LMS699292) of the Student Allowances (Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/184).
 - Regulation 2(1) **spouse**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(5)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
@@ -446,15 +453,18 @@ SR 1991/295 r 2
 - (a) in relation to a secondary school, a full-time course:
 - (b) in relation to a tertiary provider, any aggregate of courses, classes, and work required for the completion of a degree, diploma, certificate, or other qualification awarded by that provider.
 
-(2) Despite subclause (1)(b), a programme does not include a degree, diploma, certificate, or other qualification that is listed at level 8 or above on the Qualifications Framework.
+(2) Despite subclause (1)(b), a programme does not include a degree, diploma, certificate, or other qualification that is listed at level 8 or above on the Qualifications and Credentials Framework.
 
-(3) Subclause (2) does not apply to a Bachelor Honours degree described in the Qualifications Framework.
+(3) Subclause (2) does not apply to a Bachelor Honours degree described in the Qualifications and Credentials Framework.
 
-(4) In this regulation, **Qualifications Framework** means the framework referred to in [section 436](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172274) of the Act.
+(4) In this regulation, **Qualifications Framework and Credentials** means the framework referred to in [section 436](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172274) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2A: inserted, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 6](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633918) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+- Regulation 2A(2): amended, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 2A(3): amended, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 2A(4): amended, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Regulation 2A(4): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -1121,7 +1131,7 @@ SR 1991/295 r 21(1)
 (2) Payments may be made to the student while the student is studying overseas only if—
 
 - (a) the student is enrolled as an intramural student; and
-- (b) the course of study is a component of a qualification listed at level 7 on the Qualifications Framework, or a component of a Bachelors Honours degree; and
+- (b) the course of study is a component of a qualification listed at level 7 on the Qualifications and Credentials Framework, or a component of a Bachelors Honours degree; and
 - (c) the study is or will be done in a specified country; and
 - (d) in the case of a permanent resident, the study is or will be done in a country with which the student is not familiar.
 
@@ -1133,6 +1143,7 @@ SR 1991/295 r 21(1)
 <details><summary>Amendment history</summary>
 
 - Regulation 23B: inserted, on 27 October 2016, by [regulation 7](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966239) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
+- Regulation 23B(2)(b): amended, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 
 </details>
 
@@ -2269,7 +2280,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
+[Student Allowances (Income Exemptions—Cost of Living Payment) Amendment Regulations 2022](../2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md#LMS699282) (SL 2022/184)
 
 [Student Allowances Amendment Regulations (No 2) 2022](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655587) (SL 2022/66)
 
