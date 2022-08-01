@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2022-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 2022
+**Version as at:** 1 August 2022
 
 **Assent:** 26 June 1975
 
@@ -1360,6 +1360,8 @@ Civil Aviation Authority of New Zealand
 
 Climate Change Commission
 
+Code administrator appointed under [subpart 7](../2020/38-education-and-training-act-2020.md#LMS267266) of Part 5 of the Education and Training Act 2020
+
 Commerce Commission
 
 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994 or the [Arts Council of New Zealand Toi Aotearoa Act 2014](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007300)
@@ -1373,6 +1375,8 @@ Crown Irrigation Investments Limited
 Crown Research Institutes
 
 Dispute resolution panels established under [subpart 9](../2020/38-education-and-training-act-2020.md#LMS171838) of Part 3 of the Education and Training Act 2020
+
+DRS operator appointed under [subpart 7](../2020/38-education-and-training-act-2020.md#LMS267266) of Part 5 of the Education and Training Act 2020
 
 Drug Free Sport New Zealand
 
@@ -1653,6 +1657,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Civil Aviation Authority of New Zealand: inserted, on 10 August 1992, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Schedule 1 Part 2 Climate Change Commission: inserted, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Schedule 1 Part 2 Coal Corporation of New Zealand Limited: repealed, on 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+- Schedule 1 Part 2 Code administrator appointed under subpart 7 of Part 5 of the Education and Training Act 2020: inserted, on 1 August 2022, by [section 78](../2022/38-education-and-training-amendment-act-2022.md#LMS608113) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Schedule 1 Part 2 Commerce Commission: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Commissioner for Children: repealed, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
 - Schedule 1 Part 2 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994: inserted, on 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
@@ -1675,6 +1680,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 District Health Boards New Zealand Incorporated: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 2 District Legal Services Committees: repealed, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 - Schedule 1 Part 2 Drinking-water assessors appointed under section 69ZK of the Health Act 1956: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Schedule 1 Part 2 DRS operator appointed under subpart 7 of Part 5 of the Education and Training Act 2020: inserted, on 1 August 2022, by [section 78](../2022/38-education-and-training-amendment-act-2022.md#LMS608113) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Schedule 1 Part 2 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
 - Schedule 1 Part 2 Early Childhood Development Board: repealed, on 6 April 2004, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
 - Schedule 1 Part 2 Early Childhood Development Unit Board: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
@@ -2238,6 +2244,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2022 (2022 No 38): [section 78](../2022/38-education-and-training-amendment-act-2022.md#LMS608113)
 
 [Ombudsmen (Climate Change Chief Executives Board) Order 2022](../../../secondary-legislation/pco-drafted/2022/205-ombudsmen-climate-change-chief-executives-board-order-2022.md#LMS706288) (SL 2022/205)
 
