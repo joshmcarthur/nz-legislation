@@ -10,7 +10,9 @@ gazetted: "2021-11-18"
 
 # Education (Domestic Tertiary Student Contract Dispute Resolution Scheme) Rules 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/369-education-domestic-tertiary-student-contract-dispute-resolution-scheme-rules.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/369-education-domestic-tertiary-student-contract-dispute-resolution-scheme-rules.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/369-education-domestic-tertiary-student-contract-dispute-resolution-scheme-rules.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/369/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/369-education-domestic-tertiary-student-contract-dispute-resolution-scheme-rules.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/369-education-domestic-tertiary-student-contract-dispute-resolution-scheme-rules.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/369-education-domestic-tertiary-student-contract-dispute-resolution-scheme-rules.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/369/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2022
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 15th day of November 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These rules are administered by the Ministry of Education.
 
 These rules are made under [section 539](../../../act/public/2020/38-education-and-training-act-2020.md#LMS267821) of the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)—
 
@@ -67,8 +75,8 @@ In these rules, unless the context otherwise requires,—
 
 **dispute**—
 
-- (a) means a dispute between a domestic tertiary student (or a former or prospective domestic tertiary student) and a provider that is contractual or financial, or both; and
-- (b) includes a contractual dispute in relation to the quality of education received by a domestic tertiary student (or a former domestic tertiary student) if an education quality assurance agency has taken action against the provider under [section 348(4)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202431), [350(1)(a), (b), or (c) or (2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202434), or [459(6)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172315) of the Act
+- (a) means a dispute between a domestic tertiary student (or a former or prospective domestic tertiary student) and a provider that relates to either of the matters set out in [section 536(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS267818) of the Act; and
+- (b) includes a contractual dispute in relation to the quality of education received by a domestic tertiary student (or a former domestic tertiary student) if an education quality assurance agency has taken action against the provider under [section 348(4)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202431), [350(1)(a) to (ca) or (2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202434), or [459(6)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172315) of the Act
 
 **DRS operator** means a person or an agency appointed under [section 536(4)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS267818) of the Act to administer the scheme
 
@@ -94,6 +102,8 @@ In these rules, unless the context otherwise requires,—
 
 **serious misconduct**, in relation to a provider, means misconduct that the DRS operator considers, on reasonable grounds, to be fraudulent or grossly negligent or a breach of any applicable legislation or the code
 
+**specified body** has the meaning given to it by [section 536B(3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS731222) of the Act
+
 **student claimant**, in relation to a provider,—
 
 - (a) means a person who—
@@ -109,6 +119,13 @@ In these rules, unless the context otherwise requires,—
 - (b) wider tertiary education system
 
 **tikanga Māori** includes Māori customary law and practices.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4 **dispute**: replaced, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Rule 4 **specified body**: inserted, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
 
 <a id="LMS563154"></a>
 
@@ -166,9 +183,20 @@ In these rules, unless the context otherwise requires,—
 
 <a id="LMS563131"></a>
 
-#### 8 DRS operator to inform student claimant of information sharing
+#### 8 DRS operator to inform parties of information sharing
 
-Before accepting or declining a dispute, the DRS operator must inform the student claimant that information about their dispute will be shared in accordance with these rules.
+Before it accepts or declines to accept a dispute, the DRS operator must inform the parties to the dispute of the following matters:
+
+- (a) how the DRS operator must perform or exercise its functions, powers, and duties under [section 536A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS731220) of the Act in resolving a dispute; and
+- (b) that certain information about the dispute—
+  - (i) must be provided to a specified body on request made under [section 536B](../../../act/public/2020/38-education-and-training-act-2020.md#LMS731222) of the Act; and
+  - (ii) may be provided to a code administrator or a quality assurance agency under [section 536C](../../../act/public/2020/38-education-and-training-act-2020.md#LMS731224) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 8: replaced, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
 
 <a id="LMS563132"></a>
 
@@ -196,8 +224,8 @@ Before accepting or declining a dispute, the DRS operator must inform the studen
 
 (1) The DRS operator and practitioners must consider and deal with a dispute in a timely, accessible, culturally safe, and competent manner and, in particular, in a way that—
 
-- (a) is consistent with the principles of Te Tiriti o Waitangi; and
-- (b) has regard to appropriate tikanga Māori; and
+- (a) *\[Revoked\]*
+- (b) *\[Revoked\]*
 - (c) upholds the mana of the parties to a dispute; and
 - (d) where appropriate, has regard to the specific cultural needs or circumstances of the parties in the dispute resolution process; and
 - (e) takes into account the age of the student claimant (for example, the need to communicate in ways that are appropriate for a person of a particular age); and
@@ -208,10 +236,15 @@ Before accepting or declining a dispute, the DRS operator must inform the studen
 - (j) for consensual methods, is on a without prejudice basis; and
 - (k) for adjudication, takes the views of the parties into account in deciding measures to resolve the dispute.
 
-(2) The DRS operator and practitioners—
+(2) *\[Revoked\]*
 
-- (a) must act in a way that is fair and reasonable in all the circumstances; and
-- (b) must have regard to the general law, the relevant best practice, and the code.
+<details><summary>Amendment history</summary>
+
+- Rule 10(1)(a): revoked, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Rule 10(1)(b): revoked, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Rule 10(2): revoked, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
 
 <a id="LMS563135"></a>
 
@@ -311,10 +344,13 @@ The DRS operator must ensure that the parties to the dispute are aware of—
 
 #### 17 Basis for adjudication
 
-Despite [rule 10(2)](#LMS563134), an adjudicator—
+<details><summary>Amendment history</summary>
 
-- (a) is not bound by the rules of evidence or previous decisions; and
-- (b) must determine the dispute according to the substantial merits and justice of the case, but is not bound to give effect to strict legal rights or obligations or to legal forms or technicalities.
+- Rule 17: revoked, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS563144"></a>
 
@@ -604,25 +640,26 @@ In the course of investigating or resolving disputes by adjudication, the DRS op
 
 Rachel Hayward,<br>for Clerk of the Executive Council.
 
-<a id="LMS563169"></a>
-
-## Explanatory note
-
-**This note is not part of the rules, but is intended to indicate their general effect.**
-
-These rules, which come into force on 1 January 2022, apply to the resolution of disputes using the scheme established under [section 536](../../../act/public/2020/38-education-and-training-act-2020.md#LMS267818) of the Education and Training Act 2020. The rules provide for the functioning and administration of the scheme for resolving disputes between domestic tertiary students (and former and prospective domestic tertiary students) and providers.
-
-**Regulatory impact statement**
-
-The Ministry of Education produced a regulatory impact statement on 29 June 2021 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://assets.education.govt.nz/public/Documents/our-work/information-releases/Advice-Seen-by-our-Ministers/August-2021/Tertiary-and-International-Learner-Wellbeing-Cabinet-paper\_Redacted-v2.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 November 2021.
 
-These rules are administered by the Ministry of Education.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Education (Domestic Tertiary Student Contract Dispute Resolution Scheme) Rules 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
