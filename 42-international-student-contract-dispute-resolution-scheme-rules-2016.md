@@ -10,9 +10,9 @@ gazetted: "2016-03-10"
 
 # International Student Contract Dispute Resolution Scheme Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/42/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/42/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2020
+**Version as at:** 1 August 2022
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 7th day of March 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Ministry of Education.
 
@@ -63,7 +63,7 @@ These rules come into force on 1 July 2016.
 
 **code administrator** means a person or agency appointed under regulations made under [section 648](../../../act/public/2020/38-education-and-training-act-2020.md#LMS348617) of the Act
 
-**dispute** means a dispute between an international student and a provider that is contractual or financial, or both
+**dispute** means a dispute between an international student and a provider that relates to either of the matters set out in [section 536(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS267818) of the Act
 
 **DRS operator** means the person or agency appointed under [section 536(4)(a)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS267818) of the Act to be responsible for administering the scheme
 
@@ -99,6 +99,7 @@ These rules come into force on 1 July 2016.
 
 - Rule 3(1) **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 3(1) **code administrator**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3(1) **dispute**: replaced, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Rule 3(1) **DRS operator**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 3(1) **international student**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 3(1) **Minister**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -167,10 +168,34 @@ The DRS operator must consider and deal with a dispute in a timely, cost-effecti
 
 The DRS operator must ensure that the parties to the dispute are aware of the conditions of entering the scheme, including the following conditions:
 
-- (a) [rule 9(4)(a)](#DLM6748703) (adjudicator not bound by rules of evidence or previous decision):
-- (b) [rule 9(4)(b)](#DLM6748703) (adjudicator determines dispute according to substantial merits and justice of the case):
+- (a) *\[Revoked\]*
+- (b) *\[Revoked\]*
 - (c) [rule 9(5)](#DLM6748703) (confidentiality of negotiation and mediation):
 - (d) [rule 27](#DLM6748708) (DRS operator must report systemic issues, serious misconduct, and breach of rules).
+
+<details><summary>Amendment history</summary>
+
+- Rule 8(a): revoked, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Rule 8(b): revoked, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
+
+<a id="LMS732386"></a>
+
+#### 8A DRS operator to inform parties of information sharing
+
+Before it accepts or declines to accept a dispute, the DRS operator must inform the parties to the dispute of the following matters:
+
+- (a) how the DRS operator must perform or exercise its functions, powers, and duties under [section 536A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS731220) of the Act in resolving a dispute; and
+- (b) that certain information about the dispute—
+  - (i) must be provided to a specified body on request made under [section 536B](../../../act/public/2020/38-education-and-training-act-2020.md#LMS731222) of the Act; and
+  - (ii) may be provided to a code administrator or a quality assurance agency under [section 536C](../../../act/public/2020/38-education-and-training-act-2020.md#LMS731224) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 8A: inserted, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
 
 <a id="DLM6748703"></a>
 
@@ -184,19 +209,20 @@ The DRS operator must ensure that the parties to the dispute are aware of the co
 
 (2) The DRS operator may decide the procedures to be followed under the method selected, consistent with these rules.
 
-(3) The DRS operator, including a mediator or an adjudicator,—
+(3) *\[Revoked\]*
 
-- (a) must act in accordance with what is fair and reasonable in all the circumstances; and
-- (b) must have regard to the law, the relevant good practice, the code, and other Government policies.
-
-(4) However, in an adjudication, the DRS operator, including an adjudicator,—
-
-- (a) is not bound by the rules of evidence or previous decisions; and
-- (b) must determine the dispute according to the substantial merits and justice of the case, and in doing so is not bound to give effect to strict legal obligations or to legal forms or technicalities.
+(4) *\[Revoked\]*
 
 (5) The process and outcome of dispute resolution by negotiation or mediation is confidential to the parties to the dispute.
 
 (6) The DRS operator may direct the parties to a dispute to other appropriate authorities for assistance or interventions.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9(3): revoked, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Rule 9(4): revoked, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
 
 <a id="DLM6748763"></a>
 
@@ -458,25 +484,29 @@ In the course of investigating a dispute or resolving a dispute by adjudication,
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 March 2016.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the International Student Contract Dispute Resolution Scheme Rules 2016 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the International Student Contract Dispute Resolution Scheme Rules 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
