@@ -10,7 +10,9 @@ gazetted: "2022-02-24"
 
 # Minimum Wage Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/44/en/2022-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/44/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2022
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 21st day of February 2022
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 This order is made under [sections 4](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74414), [4A](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM5174301), and [4B](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM5174309) of the [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74092)—
 
@@ -54,7 +62,7 @@ This order comes into force on 1 April 2022.
   - (i) a starting-out worker; or
   - (ii) a trainee
 
-**industry training programme** means an industry training programme that leads to a qualification that is registered on the New Zealand Qualifications Framework maintained by the New Zealand Qualifications Authority pursuant to its functions under [section 433](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172270) of the Education and Training Act 2020
+**industry training programme** means an industry training programme that leads to a qualification that is registered on the New Zealand Qualifications and Credentials Framework maintained by the New Zealand Qualifications Authority pursuant to its functions under [section 433](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172270) of the Education and Training Act 2020
 
 **specified social security benefit** means the following:
 
@@ -84,6 +92,12 @@ This order comes into force on 1 April 2022.
 - (b) is not involved in supervising or training other workers.
 
 (2) Terms or expressions used and not defined in this order but defined in the Act have, in this order, the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **industry training programme**: amended, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
 
 <a id="LMS641812"></a>
 
@@ -148,21 +162,26 @@ The [Minimum Wage Order 2021](https://github.com/joshmcarthur/nz-legislation/blo
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS641817"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 1 April 2022, revokes and replaces the [Minimum Wage Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/24-minimum-wage-order-2021.md).
-
-This order increases the minimum rates of pay for adult workers, starting-out workers, and trainees. The new minimum hourly rates of pay are as follows:
-
-- $21.20 per hour for adult workers (increased from $20 per hour); and
-- $16.96 per hour for starting-out workers and trainees (increased from $16 per hour).
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 February 2022.
 
-This order is administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Minimum Wage Order 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
