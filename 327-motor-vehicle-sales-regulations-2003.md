@@ -10,9 +10,9 @@ gazetted: "2003-11-20"
 
 # Motor Vehicle Sales Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 August 2022
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 17th day of November 2003
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -178,9 +178,15 @@ An application for registration as a motor vehicle trader made by a company must
 
 (2) A search result in relation to a search of the list of banned persons must include all data contained in the list of banned persons that match the search criteria provided by the searcher in accordance with [section 79](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188851) of the Act.
 
-(3) A manual search of the register may be requested from the Registrar after payment of the fee prescribed under [regulation 13(1)(d)](#DLM224883).
+(3) A manual search of the register may be requested from the Registrar after payment of the fee prescribed under [regulation 13(1)(f)](#DLM224883).
 
 (4) Search results must be delivered to the person who requested the search within 5 working days of the Registrar's receipt of the request for a manual search of the register.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3): amended, on 1 August 2022, by [regulation 4](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697043) of the Motor Vehicle Sales Amendment Regulations 2022 (SL 2022/189).
+
+</details>
 
 ### Access to register of motor vehicle traders and banned persons list
 
@@ -207,25 +213,19 @@ Without limiting [section 73](../../../act/public/2003/12-motor-vehicle-sales-ac
 
 (1) The fees set out below are payable for the following matters:
 
-- (a) for registering as a motor vehicle trader under [section 31](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188581) of the Act, $456:
-- (b) for renewing a registration as a motor vehicle trader under [section 39](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188592) of the Act, $456:
-- (c) for a certified copy of information contained in the register, $25 per document:
-- (d) for a manual search of the register, $10:
-- (e) for applying to commence proceedings before a Motor Vehicle Disputes Tribunal under [clause 4](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188982) of Schedule 1 of the Act, $50.
+- (a) for an individual applying for registration as a motor vehicle trader under [section 31](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188581) of the Act, $432:
+- (b) for a company applying for registration as a motor vehicle trader under [section 31](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188581) of the Act, $863:
+- (c) for an individual applying for renewal of registration as a motor vehicle trader under [section 39](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188592) of the Act, $401:
+- (d) for a company applying for renewal of registration as a motor vehicle trader under [section 39](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188592) of the Act, $802:
+- (e) for a certified copy of information contained in the register, $22.22 per document:
+- (f) for a manual search of the register, $8.89:
+- (g) for applying to commence proceedings before a Motor Vehicle Disputes Tribunal under [clause 4](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188982) of Schedule 1 of the Act, $43.48.
 
-(2) The fees prescribed in subclause (1) are inclusive of goods and services tax.
-
-(3) It is declared that the fee specified in subclause (1)(e) was, owing to the increase in goods and services tax from 12.5% to 15%, $51.11 (inclusive of goods and services tax) during the period—
-
-- (a) beginning on 1 October 2010; and
-- (b) ending immediately before 1 July 2013.
-
-(4) The fee specified in subclause (1)(e) is $50 (inclusive of goods and services tax) on and after 1 July 2013.
+(2) The fees prescribed by subclause (1) are exclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13(3): inserted, on 1 July 2013, by [regulation 4](../2013/220-motor-vehicle-sales-fees-amendment-regulations-2013.md#DLM5186512) of the Motor Vehicle Sales (Fees) Amendment Regulations 2013 (SR 2013/220).
-- Regulation 13(4): inserted, on 1 July 2013, by [regulation 4](../2013/220-motor-vehicle-sales-fees-amendment-regulations-2013.md#DLM5186512) of the Motor Vehicle Sales (Fees) Amendment Regulations 2013 (SR 2013/220).
+- Regulation 13: replaced, on 1 August 2022, by [regulation 5](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697045) of the Motor Vehicle Sales Amendment Regulations 2022 (SL 2022/189).
 
 </details>
 
@@ -233,25 +233,40 @@ Without limiting [section 73](../../../act/public/2003/12-motor-vehicle-sales-ac
 
 #### 14 Arrangements for payment of certain prescribed fees
 
-(1) A fee payable under [regulation 13(1)(a) to (d)](#DLM224883) must be paid—
+(1) A fee payable under [regulation 13(1)(a) to (f)](#DLM224883) must be paid—
 
 - (a) to the Registrar; and
 - (b) in a form that is acceptable to the Registrar.
 
-(2) Subject to subclauses (3) and (4) and the Act, the Registrar may enter into an arrangement with any person for the payment of a fee payable under [regulation 13(1)(a) to (d)](#DLM224883) (for example, the method of that person's payment).
+(2) Subject to subclauses (3) and (4) and the Act, the Registrar may enter into an arrangement with any person for the payment of a fee payable under [regulation 13(1)(a) to (f)](#DLM224883) (for example, the method of that person's payment).
 
-(3) The prescribed fee in [regulation 13(1)(c)](#DLM224883) must be paid before the copy of the information is certified.
+(3) The prescribed fee in [regulation 13(1)(e)](#DLM224883) must be paid before the copy of the information is certified.
 
-(4) The prescribed fee in [regulation 13(1)(d)](#DLM224883) must be paid before the search is submitted.
+(4) The prescribed fee in [regulation 13(1)(f)](#DLM224883) must be paid before the search is submitted.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): amended, on 1 August 2022, by [regulation 6(1)](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697046) of the Motor Vehicle Sales Amendment Regulations 2022 (SL 2022/189).
+- Regulation 14(2): amended, on 1 August 2022, by [regulation 6(1)](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697046) of the Motor Vehicle Sales Amendment Regulations 2022 (SL 2022/189).
+- Regulation 14(3): amended, on 1 August 2022, by [regulation 6(2)](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697046) of the Motor Vehicle Sales Amendment Regulations 2022 (SL 2022/189).
+- Regulation 14(4): amended, on 1 August 2022, by [regulation 6(3)](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697046) of the Motor Vehicle Sales Amendment Regulations 2022 (SL 2022/189).
+
+</details>
 
 <a id="DLM224885"></a>
 
 #### 15 Arrangements for payment of prescribed fee for commencing proceedings
 
-A fee payable under [regulation 13(1)(e)](#DLM224883) must be paid—
+A fee payable under [regulation 13(1)(g)](#DLM224883) must be paid—
 
 - (a) to the chief executive of the Ministry of Justice; and
 - (b) in a form that is acceptable to the chief executive of the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: amended, on 1 August 2022, by [regulation 7](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697047) of the Motor Vehicle Sales Amendment Regulations 2022 (SL 2022/189).
+
+</details>
 
 <a id="DLM224886"></a>
 
@@ -499,25 +514,29 @@ I, \[*full name and address of applicant*\], apply under [section 28](../../../a
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 November 2003.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Motor Vehicle Sales Regulations 2003 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Motor Vehicle Sales Regulations 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Motor Vehicle Sales Amendment Regulations 2022](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697037) (SL 2022/189)
 
 Statutes Amendment Act 2019 (2019 No 56): [section 87](../../../act/public/2019/56-statutes-amendment-act-2019.md#LMS59017)
 
@@ -525,12 +544,8 @@ Statutes Amendment Act 2019 (2019 No 56): [section 87](../../../act/public/2019/
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51) [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
-[Motor Vehicle Sales (Fees) Amendment Regulations 2013](../2013/220-motor-vehicle-sales-fees-amendment-regulations-2013.md#DLM5186505) (SR 2013/220)
-
 [Motor Vehicle Sales Amendment Regulations 2012](../2012/241-motor-vehicle-sales-amendment-regulations-2012.md#DLM4687512) (SR 2012/241)
 
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
-
-Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
 [Motor Vehicle Sales Act Commencement Order 2003](329-motor-vehicle-sales-act-commencement-order-2003.md#DLM225324) (SR 2003/329)
