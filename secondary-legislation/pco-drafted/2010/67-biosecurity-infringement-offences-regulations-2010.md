@@ -10,9 +10,9 @@ gazetted: "2010-03-25"
 
 # Biosecurity (Infringement Offences) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/67/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/67/en/2022-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2022
+**Version as at:** 2 August 2022
 
 Anand Satyanand, Governor-General
 
@@ -91,8 +91,16 @@ The fee specified in the third column of [Schedule 1](#DLM2806510) for an infrin
 | [s 154N(14)(a)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) | Failing to make the declaration required by [section 24J(b)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4757525) or [24K(8)(b)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4757526), setting out the steps taken to comply with an applicable craft risk management standard or a craft risk management plan, if an inspector requires the person to make the declaration | 400 | 800 |
 | [s 154N(17)(b)(i)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) | Operating or purporting to operate a transitional facility or a containment facility when not approved as the facility’s operator | 400 | 800 |
 | [s 154N(17)(b)(v)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) | Not complying with the operating standards for a transitional facility or a containment facility when operating or purporting to operate the facility | 400 | 800 |
+| [s 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) | Failing to comply with Plan rule 8 ([clause 22](../2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md#LMS711684)) of the Biosecurity (National PA Pest Management Plan) Order 2022, which relates to cleaning of items before entering or exiting a kauri forest | 300 |  |
+|  | Failing to comply with Plan rule 9 ([clause 23](../2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md#LMS711686)) of the Biosecurity (National PA Pest Management Plan) Order 2022, which relates to the use of cleaning stations in a kauri forest | 400 |  |
 | [s 154N(20)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) | Failing to answer within a reasonable time or failing to answer completely within a reasonable time, having been asked a question by an inspector or an automated electronic system while in a biosecurity control area | 100 | 100 |
 | [s 154N(21)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) | Making an erroneous declaration that he or she is not in possession of specified goods | 400 |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 2 August 2022, by [clause 32](../2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md#LMS711700) of the Biosecurity (National PA Pest Management Plan) Order 2022 (SL 2022/208).
+
+</details>
 
 <a id="DLM2806512"></a>
 
@@ -394,6 +402,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Biosecurity (National PA Pest Management Plan) Order 2022 (SL 2022/208): [clause 32](../2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md#LMS711700)
 
 [Biosecurity (Infringement Offences) Amendment Regulations 2022](../2022/40-biosecurity-infringement-offences-amendment-regulations-2022.md#LMS642840) (SL 2022/40)
 
