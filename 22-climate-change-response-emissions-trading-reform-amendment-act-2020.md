@@ -9,9 +9,9 @@ assent: "2020-06-22"
 
 # Climate Change Response (Emissions Trading Reform) Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/22/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/22/en/2022-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 August 2022
 
 **Assent:** 22 June 2020
 
@@ -3834,11 +3834,11 @@ After [section 3A(b)(vi)](../2002/40-climate-change-response-act-2002.md#DLM2636
 
 #### 210 Section 3B amended (Consultation about certain regulations, orders, and notices)
 
-(1) After section 3B(1)(e), insert:
+(1) After [section 3B(1)(e)](../2002/40-climate-change-response-act-2002.md#LMS362413), insert:
 
 > - (ea) section 30W(1)(a) (price of carbon):
 
-(2) Repeal section 3B(1)(s).
+(2) Repeal [section 3B(1)(s)](../2002/40-climate-change-response-act-2002.md#LMS362413).
 
 <a id="LMS325857"></a>
 
@@ -3855,7 +3855,7 @@ In [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592), rep
 
 #### 212 New subpart 4 of Part 2 inserted
 
-After section 30V, insert:
+After [section 30V](../2002/40-climate-change-response-act-2002.md#LMS365127), insert:
 
 > ### Subpart 4 Regulations setting price of carbon
 >
@@ -10056,33 +10056,36 @@ In [section 2(1)](../1949/19-forests-act-1949.md#DLM255632), replace the definit
 > - (a) means an estate, right, title, or interest of any kind in or over an area of land by or under which indigenous timber may be harvested; but
 > - (b) does not include an interest by way of charge or security
 
-After [section 2](../1949/19-forests-act-1949.md#DLM255632), insert:
-
-> #### 2A Transitional, savings, and related provisions
->
-> The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
-
 Repeal [section 67C(1)(g)(iii)](../1949/19-forests-act-1949.md#DLM256602).
 
 Repeal [section 67D(1)(b)(i)(D)](../1949/19-forests-act-1949.md#DLM256611).
 
 Repeal [Part 3B](../1949/19-forests-act-1949.md#DLM256695).
 
-Before [Schedule 1](../1949/19-forests-act-1949.md#DLM257425), insert the Schedule 1AA set out in [Schedule 7](#LMS254635) of this Act.
+In [Schedule 1AA](../1949/19-forests-act-1949.md#LMS727921), after [clause 3](../1949/19-forests-act-1949.md#LMS727919), insert the Part 2 set out in [Schedule 7](#LMS254635) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 6 August 2022, by [section 11(2)](43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS378105) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Schedule 6: amended, on 6 August 2022, by [section 11(3)](43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS378105) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+
+</details>
 
 <a id="LMS254635"></a>
 
-## Schedule 7 New Schedule 1AA inserted in Forests Act 1949
+## Schedule 7 New Part inserted into Schedule 1AA of Forests Act 1949
 
 [s 283](#LMS254583)
 
-> ## Schedule 1AA Transitional, savings, and related provisions
+<details><summary>Amendment history</summary>
+
+- Schedule 7 heading: amended, on 6 August 2022, by [section 11(4)](43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS378105) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+
+</details>
+
+> ## Part 2 Provisions relating to Climate Change Response (Emissions Trading Reform) Amendment Act 2020
 >
-> s 2A
->
-> ## Part 1 Provisions relating to Climate Change Response (Emissions Trading Reform) Amendment Act 2020
->
-> #### 1 Removal of forest sink covenants from register and records
+> #### 4 Removal of forest sink covenants from register and records
 >
 > (1) The EPA (as defined by section 4 of the Climate Change Response Act 2002) must, as soon as is reasonably practicable after the commencement of this clause, give notice that the clause has commenced to—
 >
@@ -10094,9 +10097,16 @@ Before [Schedule 1](../1949/19-forests-act-1949.md#DLM257425), insert the Schedu
 > - (a) the Registrar-General of Land must record, on each record of title on which a forest sink covenant is registered, that the covenant is terminated; and
 > - (b) the Registrar of the Maori Land Court must remove any notification of a forest sink covenant from the court’s records of Maori land.
 >
-> #### 2 Crown charges continue against land subject to forest sink covenants
+> #### 5 Crown charges continue against land subject to forest sink covenants
 >
 > For the purposes of any charge registered against land in accordance with section 67ZE immediately before the commencement of this clause, the charge and that section continue to apply as if the section had not been repealed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: amended, on 6 August 2022, by [section 11(5)](43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS378105) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Schedule 7: amended, on 6 August 2022, by [section 11(6)](43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS378105) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+
+</details>
 
 **Notes**
 
@@ -10117,3 +10127,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
+
+Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43): [section 11](43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS378105)
