@@ -10,9 +10,9 @@ gazetted: "2010-10-07"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2021-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2022-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 July 2021
+**Version as at:** 8 August 2022
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 4th day of October 2010
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -96,13 +96,40 @@ In these regulations, unless the context otherwise requires, the **Act** means t
 
 <a id="DLM3160910"></a>
 
-#### 6 Prescribed information to be included in border cash report
+#### 6 Prescribed information to be included in cash report
 
-A report under [subpart 6](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of Part 2 of the Act must contain the information set out in the [Schedule](#LMS520287).
+A cash report must contain the information set out in the [Schedule](#LMS520287).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6: replaced, on 9 July 2021, by [regulation 4](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499312) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+- Regulation 6 heading: amended, on 8 August 2022, by [regulation 4(1)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723902) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+- Regulation 6: amended, on 8 August 2022, by [regulation 4(2)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723902) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+
+</details>
+
+<a id="LMS732778"></a>
+
+#### 7 When cash report must be provided
+
+**Accompanied cash**
+
+(1) For the purposes of [section 70(d)(i)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, a person must provide a cash report to a Customs officer,—
+
+- (a) in the case of accompanied cash that the person brings into New Zealand, at the same time as the person presents themselves under [section 103(1)(a) or (b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440738) (obligations on persons arriving in New Zealand) of the Immigration Act 2009; or
+- (b) in the case of accompanied cash that the person takes out of New Zealand, at the same time as the person presents themselves under [section 119(1)(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440767) (obligations of persons leaving New Zealand) of the Immigration Act 2009.
+
+**Unaccompanied cash**
+
+(2) For the purposes of [section 70(d)(ii)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, a person must provide a cash report to a Customs officer, in the case of unaccompanied cash that the person sends from outside New Zealand, before the cash is received in New Zealand.
+
+(3) For the purposes of [section 70(d)(ii)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, a person must provide a cash report to a Customs officer, in the case of unaccompanied cash that the person sends out of New Zealand, before the cash leaves New Zealand.
+
+(4) For the purposes of [section 70(d)(ii)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, a person must provide a cash report to a Customs officer, in respect of unaccompanied cash that is sent to the person from outside New Zealand, before the person receives the cash in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: inserted, on 8 August 2022, by [regulation 5](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723904) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
 
 </details>
 
@@ -127,15 +154,28 @@ If a person required to give a cash report (**A**) is (for example, because of m
 - (a) if A is competent to manage A's own affairs in relation to A's property, by a person (**B**) authorised by A to act on A's behalf; and
 - (b) in every other case, by a person (**B**) responsible for A’s personal care and welfare or for property of A that is or includes the cash to which the report relates.
 
+<a id="LMS732817"></a>
+
+#### 9 Chief executive of New Zealand Customs Service may approve form of cash report
+
+The chief executive of the New Zealand Customs Service may approve the form in which a person must provide a cash report.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: inserted, on 8 August 2022, by [regulation 6](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723906) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+
+</details>
+
 <a id="LMS520287"></a>
 
-## Schedule Border cash report
+## Schedule Cash report
 
 [r 6](#DLM3160910)
 
 <details><summary>Amendment history</summary>
 
 - Schedule: replaced, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+- Schedule heading: amended, on 8 August 2022, by [regulation 7(1)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
 
 </details>
 
@@ -159,7 +199,7 @@ The following information about the person’s (**A**’s) requirement to give a
 
 #### 2
 
-The following information about A’s arrival in or departure from New Zealand:
+If A is arriving in or departing from New Zealand, the following information:
 
 - (a) the flight or name of ship or craft, and flight number (if applicable):
 - (b) if A is arriving in New Zealand,—
@@ -175,6 +215,28 @@ The following information about A’s arrival in or departure from New Zealand:
 <details><summary>Amendment history</summary>
 
 - Schedule clause 2: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+- Schedule clause 2: amended, on 8 August 2022, by [regulation 7(2)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+
+</details>
+
+<a id="LMS732830"></a>
+
+#### 2A
+
+If A is not arriving in or departing from New Zealand, the following information in respect of unaccompanied cash:
+
+- (a) in the case of cash moved in cargo,—
+  - (i) the flight or name of the ship or craft, and flight number (if applicable):
+  - (ii) the New Zealand port of arrival or departure (as applicable):
+  - (iii) the overseas place of arrival or departure (as applicable):
+  - (iv) the date of import or export (as applicable):
+- (b) in the cash of cash moved by mail,—
+  - (i) the date on which the cash report is provided to a Customs officer:
+  - (ii) the overseas place the cash is moved from or to (as applicable).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 2A: inserted, on 8 August 2022, by [regulation 7(3)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
 
 </details>
 
@@ -209,19 +271,23 @@ The following information about A’s nationality, travel documents, identity, a
 
 #### 4
 
-If A is carrying all or some of the threshold amount in cash,—
+If A is moving or receiving all or some of the threshold amount in cash,—
 
-- (a) the total estimated value of all cash they are carrying in NZD; and
-- (b) for each currency being carried,—
+- (a) the total estimated value of all cash they are moving or receiving in NZD; and
+- (b) for each currency moved or received,—
   - (i) the type of currency; and
   - (ii) the amount; and
   - (iii) the approximate current NZD exchange rate; and
   - (iv) the estimated value in NZD; and
-  - (v) the overseas location (including the location and country) from which, or to which, cash is being moved.
+  - (v) the overseas location (including the location and country) from which, or to which, cash is moved or received.
 
 <details><summary>Amendment history</summary>
 
 - Schedule clause 4: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+- Schedule clause 4: amended, on 8 August 2022, by [regulation 7(4)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+- Schedule clause 4(a): amended, on 8 August 2022, by [regulation 7(4)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+- Schedule clause 4(b): amended, on 8 August 2022, by [regulation 7(5)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+- Schedule clause 4(b)(v): amended, on 8 August 2022, by [regulation 7(6)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
 
 </details>
 
@@ -229,20 +295,24 @@ If A is carrying all or some of the threshold amount in cash,—
 
 #### 5
 
-If A is carrying all or some of the threshold amount in bearer negotiable instruments (**BNIs**),—
+If A is moving or receiving all or some of the threshold amount in bearer negotiable instruments (**BNIs**),—
 
-- (a) the total estimated value of all BNIs they are carrying in NZD; and
-- (b) for each type of BNI being carried,—
+- (a) the total estimated value of all BNIs they are moving or receiving in NZD; and
+- (b) for each type of BNI moved or received,—
   - (i) the type of BNI; and
   - (ii) the currency the BNI is denoted in; and
   - (iii) the value of the BNI in NZD using the current (approximate) exchange rate; and
   - (iv) the issuer or drawer of the BNI, and the location (including the location and country) of the issuer or drawer; and
   - (v) the payee or beneficiary of the BNI, and the location (including the location and country) of the payee or beneficiary (if specified); and
-  - (vi) the overseas location (including the location and country) from which, or to which, the BNI is being moved.
+  - (vi) the overseas location (including the location and country) from which, or to which, the BNI is moved or received.
 
 <details><summary>Amendment history</summary>
 
 - Schedule clause 5: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+- Schedule clause 5: amended, on 8 August 2022, by [regulation 7(7)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+- Schedule clause 5(a): amended, on 8 August 2022, by [regulation 7(7)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+- Schedule clause 5(b): amended, on 8 August 2022, by [regulation 7(8)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+- Schedule clause 5(b)(vi): amended, on 8 August 2022, by [regulation 7(9)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
 
 </details>
 
@@ -250,15 +320,17 @@ If A is carrying all or some of the threshold amount in bearer negotiable instru
 
 #### 6
 
-If A is carrying cash or BNIs (or both) above the threshold amount,—
+If A is moving or receiving cash or BNIs (or both) above the threshold amount,—
 
 - (a) where the funds came from; and
-- (b) the reason A is carrying the funds into or out of New Zealand; and
+- (b) the reason A is moving the funds into or out of New Zealand or receiving the funds in New Zealand; and
 - (c) what A plans to do with the funds.
 
 <details><summary>Amendment history</summary>
 
 - Schedule clause 6: inserted, on 9 July 2021, by [regulation 6](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499314) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021 (LI 2021/144).
+- Schedule clause 6: amended, on 8 August 2022, by [regulation 7(10)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+- Schedule clause 6(b): replaced, on 8 August 2022, by [regulation 7(11)](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723907) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
 
 </details>
 
@@ -335,25 +407,29 @@ A declaration by A (or, if B is completing the form on behalf of A, by B) by wri
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 October 2010.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723896) (SL 2022/226)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2021](../2021/144-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS499305) (LI 2021/144)
 
