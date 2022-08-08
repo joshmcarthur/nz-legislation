@@ -9,7 +9,7 @@ assent: "2022-08-08"
 
 # Data and Statistics Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/39-data-and-statistics-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/39-data-and-statistics-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/39-data-and-statistics-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/39/en/2022-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/39-data-and-statistics-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/39-data-and-statistics-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/39-data-and-statistics-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/39/en/2022-08-08B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 8 August 2022
 
@@ -47,7 +47,7 @@ The purpose of this Act is to—
 - (d) protect the interests of the people and organisations represented in, or by, data that is used for the production of official statistics and for research, by providing for—
   - (i) appropriate privacy, confidentiality, and security; and
   - (ii) transparency about how the data is used; and
-- (e) recognise and respect the Crown’s responsibility to give effect to the principles of te [Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) by providing for the interests of Māori in—
+- (e) recognise and respect the Crown’s responsibility to give effect to the principles of te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) by providing for the interests of Māori in—
   - (i) the collection of data, the production of statistics, and access to, and use of, data for research as tools for furthering the economic, social, cultural, and environmental well-being of Māori (including iwi and hapū); and
   - (ii) the way in which data is collected, managed, and used for the production of official statistics and for research.
 
@@ -55,7 +55,7 @@ The purpose of this Act is to—
 
 #### 4 Te Tiriti o Waitangi/Treaty of Waitangi
 
-In order to recognise and respect the Crown’s responsibility to give effect to the principles of te [Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), this Act—
+In order to recognise and respect the Crown’s responsibility to give effect to the principles of te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), this Act—
 
 - (a) imposes duties on the Statistician as set out in [section 14](#LMS475214):
 - (b) sets out in [section 15](#LMS547739) the principles of the engagement with Māori provided for under [sections 19](#LMS476287), [35](#LMS658788), and [91](#LMS530800):
@@ -168,7 +168,7 @@ In this Act, unless the context otherwise requires, **public sector agency** mea
 - (c) the New Zealand Defence Force:
 - (d) a statutory entity named in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004:
 - (e) the Reserve Bank of New Zealand:
-- (f) an organisation named or described in [Schedule 4](#LMS454941), or a company named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801), of the Public Finance Act 1989:
+- (f) an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544), or a company named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801), of the Public Finance Act 1989:
 - (g) a board as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020:
 - (h) an institution as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020:
 - (i) a Crown entity company or Crown entity subsidiary as defined in [section 10](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004:
@@ -250,11 +250,11 @@ The functions of the Statistician include—
 
 The Statistician must,—
 
-- (a) in performing the Statistician’s functions under this Act, recognise and respect the Crown’s responsibility to give effect to the principles of te [Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) by recognising the interests of Māori in—
+- (a) in performing the Statistician’s functions under this Act, recognise and respect the Crown’s responsibility to give effect to the principles of te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) by recognising the interests of Māori in—
   - (i) the collection of data, the production of statistics, and access to, and use of, data for research as tools for furthering the economic, social, cultural, and environmental well-being of Māori (including iwi and hapū); and
   - (ii) the way in which data is collected, managed, and used for the production of official statistics and for research:
 - (b) build and maintain the capability and capacity of Statistics New Zealand to—
-  - (i) understand te [Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and the perspectives of Māori (including iwi and hapū) in relation to the collection and use of data for the production of official statistics and for research; and
+  - (i) understand te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and the perspectives of Māori (including iwi and hapū) in relation to the collection and use of data for the production of official statistics and for research; and
   - (ii) engage with Māori about the collection of data, the production of official statistics, and the use of data for research under this Act to provide useful insights about the economic, social, cultural, and environmental well-being of Māori (including iwi and hapū):
 - (c) foster the capability and capacity of Māori to—
   - (i) collect and use data for the production of statistics; and
@@ -943,7 +943,7 @@ In determining under [section 48(1)(c)](#LMS418625) whether access to the data i
 
 (4) Nothing in subsection (1)(d) requires—
 
-- (a) a public sector agency to disclose data if a request for that data could be refused under [section 18](../1982/156-official-information-act-1982.md#DLM65600) of the Official Information Act 1982 (other than for the reason set out in [section 18(d)](../1982/156-official-information-act-1982.md#DLM65600) of that Act); or
+- (a) a public sector agency to disclose data if a request for that data could be refused under [section 18](../1982/156-official-information-act-1982.md#DLM65600) of the Official Information Act 1982 (other than for the reason set out in section 18(d) of that Act); or
 - (b) disclosing the data would be contrary to any legislation.
 
 <a id="LMS436819"></a>
@@ -1043,7 +1043,7 @@ In determining under [section 48(1)(c)](#LMS418625) whether access to the data i
 
 **relevant records**, in relation to a business, means accounts or records or other business information of the business.
 
-1975 No 1 [s 35(1), (2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136680)
+1975 No 1 [s 35(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
 
 <a id="LMS437466"></a>
 
@@ -1059,7 +1059,7 @@ In determining under [section 48(1)(c)](#LMS418625) whether access to the data i
 - (a) may be made only by the Statistician or an authorised employee (as defined in [section 57](#LMS437465)); and
 - (b) must be made in the manner provided by [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012.
 
-1975 No 1 [s 35(3), (4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136680)
+1975 No 1 [s 35(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
 
 <a id="LMS437478"></a>
 
@@ -1565,7 +1565,7 @@ Before setting a standard under [section 90](#LMS418598), the Statistician must 
 - (a) in respect of a prosecution under this Act; or
 - (b) otherwise permitted under [section 39](#LMS437459) or [41](#LMS437461).
 
-1975 No 1 [s 38](#LMS454087)
+1975 No 1 [s 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
 
 <a id="LMS663976"></a>
 
@@ -1709,7 +1709,7 @@ In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definit
 
 #### 107 Other amendments and revocation
 
-(1) Amend the Acts specified in [Schedules 2](#LMS418641) and [3](#LMS485595) and [Part 1](#LMS454936) of Schedule 4 as set out in those schedules.
+(1) Amend the Acts and secondary legislation specified in [Schedules 2](#LMS418641) and [3](#LMS485595) and [Part 1](#LMS454936) of Schedule 4 as set out in those schedules.
 
 (2) Amend the secondary legislation specified in [Part 2](#LMS454940) of Schedule 4 as set out in that schedule.
 
@@ -1823,7 +1823,7 @@ In [section 7](../1990/127-commodity-levies-act-1990.md#DLM227332), insert as su
 
 #### District Court Act 2016 (2016 No 49)
 
-After [section 236(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400573), insert:
+After [section 236(3)](../2016/49-district-court-act-2016.md#DLM6942637), insert:
 
 > (3A) For the purposes of sections 29, 30, and 32 of the Data and Statistics Act 2022,—
 >
@@ -2296,11 +2296,11 @@ In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1995/172-governm
 
 In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md#DLM203173), definition of **increased in accordance with CPI**, replace “New Zealand Consumer” with “Consumers”.
 
-In regulation 36(5), replace “New Zealand Consumer” with “Consumers”.
+In [regulation 36(5)](../../../secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md#DLM203783), replace “New Zealand Consumer” with “Consumers”.
 
-In regulation 37(4), replace “New Zealand Consumer” with “Consumers”.
+In [regulation 37(4)](../../../secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md#DLM203789), replace “New Zealand Consumer” with “Consumers”.
 
-In regulation 38(5), replace “New Zealand Consumer” with “Consumers”.
+In [regulation 38(5)](../../../secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md#DLM203793), replace “New Zealand Consumer” with “Consumers”.
 
 <a id="LMS485593"></a>
 
@@ -2314,7 +2314,7 @@ In [regulation 3](../../../secondary-legislation/pco-drafted/2004/187-injury-pre
 
 #### Injury Prevention, Rehabilitation, and Compensation (Indexation) Regulations 2002 (SR 2002/127)
 
-In regulation 3(1), replace the definition of **CPI** with:
+In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2002/127-injury-prevention-rehabilitation-and-compensation-indexation-regulations-2002.md#DLM125960), replace the definition of **CPI** with:
 
 > **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
@@ -2482,7 +2482,7 @@ In [section 82A(1)](../2017/30-land-transfer-act-2017.md#LMS475633), replace “
 
 In [section 82A(1)](../2017/30-land-transfer-act-2017.md#LMS475633), replace “for the purposes of the Statistics Act 1975” with “for the purposes of the Data and Statistics Act 2022”.
 
-In section 86(2), definition of **authorised person**, paragraph (aa), replace “Statistician or employee of the department (as those terms are defined in section 2 of the Statistics Act 1975)” with “Statistician (as defined in section 6 of the Data and Statistics Act 2022) or an employee of Statistics New Zealand”.
+In [section 86(2)](../2017/30-land-transfer-act-2017.md#DLM6640700), definition of **authorised person**, paragraph (aa), replace “Statistician or employee of the department (as those terms are defined in section 2 of the Statistics Act 1975)” with “Statistician (as defined in section 6 of the Data and Statistics Act 2022) or an employee of Statistics New Zealand”.
 
 <a id="LMS454925"></a>
 
