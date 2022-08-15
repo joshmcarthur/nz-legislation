@@ -9,7 +9,7 @@ assent: "2022-08-15"
 
 # Firearms Prohibition Orders Legislation Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/41-firearms-prohibition-orders-legislation-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/41-firearms-prohibition-orders-legislation-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/41-firearms-prohibition-orders-legislation-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/41/en/2022-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/41-firearms-prohibition-orders-legislation-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/41-firearms-prohibition-orders-legislation-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/41-firearms-prohibition-orders-legislation-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/41/en/2022-08-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 15 August 2022
 
@@ -339,7 +339,7 @@ After [section 111](../2002/9-sentencing-act-2002.md#DLM136816), insert:
 >
 > (2) In this section, specified offence means any of the following offences committed after the commencement of Part 7A of the Arms Act 1983:
 >
-> - (a) a specified violent offence as defined in section 4 of the Victims’ Orders Against Violent Offenders Act 2014; or
+> - (a) a specified violent offence as defined in section 4 of the Victims’ Orders Against Violent Offenders Act 2014:
 > - (b) an offence under section 16(4), 16A, 44A, 50A, 50D, 51A, 53A, 54, 54A, 55, 55A, 55D, 55E, or 55F of the Arms Act 1983:
 > - (c) an offence under section 98A or 189A of the Crimes Act 1961:
 > - (d) an offence under any of sections 6A to 10 or sections 12 to 13E of the Terrorism Suppression Act 2002.
@@ -358,4 +358,4 @@ After [section 111](../2002/9-sentencing-act-2002.md#DLM136816), insert:
 
 2022-08-15 Royal assent
 
-This Act is administered by the New Zealand Police.
+This Act is administered by the Ministry of Justice.
