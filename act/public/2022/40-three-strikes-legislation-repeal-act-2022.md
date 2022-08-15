@@ -9,7 +9,7 @@ assent: "2022-08-15"
 
 # Three Strikes Legislation Repeal Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/40-three-strikes-legislation-repeal-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/40-three-strikes-legislation-repeal-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/40-three-strikes-legislation-repeal-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/40/en/2022-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/40-three-strikes-legislation-repeal-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/40-three-strikes-legislation-repeal-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/40-three-strikes-legislation-repeal-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/40/en/2022-08-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 15 August 2022
 
@@ -162,7 +162,7 @@ Repeal [section 139(1)(ba)](../2006/69-evidence-act-2006.md#DLM393981).
 
 #### 17 Principal Act
 
-[Sections 18 to 20](../2002/10-parole-act-2002.md#DLM138480) amend the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631).
+[Sections 18 to 21](#LMS560016) amend the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631).
 
 2022-08-16
 
