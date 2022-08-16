@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 16 August 2022
 
 **Assent:** 4 December 2006
 
@@ -3270,7 +3270,7 @@ In a civil proceeding, wherever a party is permitted under rules of court to ins
 
 - (a) the conviction or acquittal of a person charged with an offence and the particulars of the offence charged and of the person (including the name and date of birth of the person if the person is an individual, and the name and date and place of incorporation of the person if the person is a body corporate):
 - (b) the sentencing by a court of a person to any penalty or other disposition of the case following a plea or finding of guilt, and the particulars of the offence for which that person was sentenced or otherwise dealt with and of the person (including the name and date of birth of the person if the person is an individual, and the name and date and place of incorporation of the person if the person is a body corporate):
-- (ba) a record of first warning (within the meaning of [section 86A](../2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002) or a record of final warning (within the meaning of that section) made in respect of a person:
+- (ba) *\[Repealed\]*
 - (c) an order or judgment of a court and the nature, parties, and particulars of the proceeding to which the order or judgment relates:
 - (d) the existence of a criminal or civil proceeding, whether or not the proceeding has been concluded, and the nature of the proceeding.
 
@@ -3289,7 +3289,7 @@ In a civil proceeding, wherever a party is permitted under rules of court to ins
 
 <details><summary>Amendment history</summary>
 
-- Section 139(1)(ba): inserted, on 1 June 2010, by [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 139(1)(ba): repealed, on 16 August 2022, by [section 16](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560013) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
 
@@ -5291,6 +5291,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Three Strikes Legislation Repeal Act 2022 (2022 No 40): [section 16](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560013)
+
 Sexual Violence Legislation Act 2021 (2021 No 60): [Part 1](../2021/60-sexual-violence-legislation-act-2021.md#LMS268300)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
@@ -5320,8 +5322,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-proc
 Trans-Tasman Proceedings Act 2010 (2010 No 108): [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329)
 
 Courts (Remote Participation) Act 2010 (2010 No 94): [section 19](../2010/94-courts-remote-participation-act-2010.md#DLM2600770)
-
-Sentencing and Parole Reform Act 2010 (2010 No 33): [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [section 184](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451423)
 
