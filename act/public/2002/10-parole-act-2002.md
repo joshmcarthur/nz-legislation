@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 16 August 2022
 
 **Assent:** 5 May 2002
 
@@ -1004,25 +1004,22 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 (4) Despite anything in this section, an offender who is subject only to 1 or more short-term sentences does not have a parole eligibility date (unless the short-term sentences are cumulative and form a long-term notional single sentence, in which case subsection (1) applies to the notional single sentence and the offender will have a parole eligibility date under that subsection).
 
-(5) If an offender is required, by an order under [section 86C(4)](9-sentencing-act-2002.md#DLM3023016) or [86D(3)](9-sentencing-act-2002.md#DLM3023017) of the Sentencing Act 2002, to serve a sentence without parole, the offender—
+(5) *\[Repealed\]*
 
-- (a) does not have a parole eligibility date in respect of the sentence; and
-- (b) may not be released on parole in respect of that sentence.
+(6) *\[Repealed\]*
 
-(6) If an offender is required, by an order under [section 86E(2)](9-sentencing-act-2002.md#DLM3023018) or [103(2A)](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002, to serve a sentence of imprisonment for life without parole, the offender may not be released on parole.
+(7) *\[Repealed\]*
 
-(7) This subsection applies to an offender who is subject to a sentence (**sentence A**) in respect of which an order under [section 86C(4)](9-sentencing-act-2002.md#DLM3023016) or [86D(3)](9-sentencing-act-2002.md#DLM3023017) of the Sentencing Act 2002 has been made and who is also subject to 1 or more other sentences (**sentence B**) in respect of which no such order has been made.
-
-(8) For the purpose of determining the parole eligibility date (if any) of sentence B of an offender to whom subsection (7) applies, the full term of sentence A must be treated as the non-parole period of sentence A.
+(8) *\[Repealed\]*
 
 1985 No 120 [s 92(7), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 20(5): added, on 1 June 2010, by [section 15](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 20(6): added, on 1 June 2010, by [section 15](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 20(7): added, on 1 June 2010, by [section 15](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 20(8): added, on 1 June 2010, by [section 15](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 20(5): repealed, on 16 August 2022, by [section 18](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 20(6): repealed, on 16 August 2022, by [section 18](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 20(7): repealed, on 16 August 2022, by [section 18](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 20(8): repealed, on 16 August 2022, by [section 18](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
 
@@ -2987,30 +2984,27 @@ The sentence expiry date of a pre-cd sentence is the date, determined under [Par
 
 (1) The non-parole period of a long-term determinate sentence is one-third of the length of the sentence, unless the sentence is one to which subsection (2) or subsection (4) applies.
 
-(2) The non-parole period of a sentence in respect of which the court has imposed a minimum term of imprisonment (whether under [section 86](9-sentencing-act-2002.md#DLM136450), [section 86D(4)](9-sentencing-act-2002.md#DLM3023017), [section 86E(4)](9-sentencing-act-2002.md#DLM3023018), [section 89](9-sentencing-act-2002.md#DLM136461), or [section 103](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002) is the minimum term imposed.
+(2) The non-parole period of a sentence in respect of which the court has imposed a minimum term of imprisonment (whether under [section 86](9-sentencing-act-2002.md#DLM136450), [89](9-sentencing-act-2002.md#DLM136461), or [103](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002) is the minimum term imposed.
 
-(3) The non-parole period of a sentence of imprisonment for life is 10 years, unless the court—
+(3) The non-parole period of a sentence of imprisonment for life (other than one in respect of which the court has imposed a minimum term of imprisonment) is 10 years.
 
-- (a) has imposed a minimum term of imprisonment in respect of that sentence; or
-- (b) has made an order under [section 86E(2)](9-sentencing-act-2002.md#DLM3023018) or [103(2A)](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002 in respect of that sentence.
-
-(3A) An offender who is subject to an order under [section 86E(2)](9-sentencing-act-2002.md#DLM3023018) or [103(2A)](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002 is not eligible for parole in respect of the sentence to which the order relates, nor in respect of any other sentence to which he or she is subject when the order is imposed, nor in respect of any sentence subsequently imposed.
+(3A) *\[Repealed\]*
 
 (4) The non-parole period of a long-term notional single sentence is the total obtained by adding together all the non-parole periods of every sentence that makes up the notional single sentence.
 
 (5) For the purpose only of calculating the non-parole period of a long-term notional single sentence,—
 
 - (a) every short-term sentence (being a sentence imposed after the commencement date) within the notional single sentence must be treated as if it had a non-parole period of one-third of its length; and
-- (ab) every sentence in respect of which an order under [section 86C(4)](9-sentencing-act-2002.md#DLM3023016) or [86D(3)](9-sentencing-act-2002.md#DLM3023017) of the Sentencing Act 2002 has been made must be treated as if the full term of the sentence were the non-parole period of the sentence; and
+- (ab) *\[Repealed\]*
 - (b) every long-term pre-cd sentence under which the offender is eligible for parole must be treated as if it had a non-parole period of the period represented by the time between the commencement of the sentence and the close of the date on which the offender is eligible to be released on parole from that sentence under [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985; and
 - (c) every pre-cd sentence under which the offender is not eligible for parole (including every short-term pre-cd sentence) must be treated as if it had a non-parole period of the period represented by the time between the commencement date of the sentence and the close of the date on which the offender must be released from that sentence (the sentence's final release date) under [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
 
 <details><summary>Amendment history</summary>
 
-- Section 84(2): amended, on 1 June 2010, by [section 16(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845347) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 84(3): substituted, on 1 June 2010, by [section 16(2)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845347) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 84(3A): inserted, on 1 June 2010, by [section 16(2)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845347) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 84(5)(ab): inserted, on 1 June 2010, by [section 16(3)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845347) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 84(2): amended, on 16 August 2022, by [section 19(1)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 84(3): replaced, on 16 August 2022, by [section 19(2)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 84(3A): repealed, on 16 August 2022, by [section 19(3)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 84(5)(ab): repealed, on 16 August 2022, by [section 19(3)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
 
@@ -3028,7 +3022,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 
 (1) The release date of a short-term sentence (including a short-term notional single sentence) is the date on which the offender who is subject to the sentence has served half of it.
 
-(1A) Subsection (1) does not apply to a short-term sentence in respect of which an order has been made under [section 86C(4)(b)](9-sentencing-act-2002.md#DLM3023016) of the Sentencing Act 2002, and the release date of such a sentence is its sentence expiry date.
+(1A) *\[Repealed\]*
 
 (2) The release date of a long-term determinate sentence (including a long-term notional single sentence) is its sentence expiry date.
 
@@ -3036,7 +3030,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 
 <details><summary>Amendment history</summary>
 
-- Section 86(1A): inserted, on 1 June 2010, by [section 17(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836315) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 86(1A): repealed, on 16 August 2022, by [section 20](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560018) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
 
@@ -3064,7 +3058,15 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 
 (3) A determination under this section may be revised at any time.
 
+(4) A determination made under this section must be made as if the [Three Strikes Legislation Repeal Act 2022](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS559982) had not been enacted.
+
 1985 No 120 [s 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 88(4): inserted, on 16 August 2022, by [section 21](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS727187) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+
+</details>
 
 ### Determining how much time has been served
 
@@ -5244,6 +5246,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Three Strikes Legislation Repeal Act 2022 (2022 No 40): [sections 18–21](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016)
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -5279,8 +5283,6 @@ Returning Offenders (Management and Information) Act 2015 (2015 No 112): [sectio
 Administration of Community Sentences and Orders Act 2013 (2013 No 88): [Part 4](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088261)
 
 Criminal Procedure Act 2011 (2011 No 81): [sections 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810), [413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Sentencing and Parole Reform Act 2010 (2010 No 33) [sections 15–17(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
