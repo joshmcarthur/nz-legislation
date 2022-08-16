@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 16 August 2022
 
 **Assent:** 21 June 2005
 
@@ -1044,8 +1044,7 @@ This Act binds the Crown.
 | **Pathway** | **Which subsections apply** | **Which counterfactual applies** |
 | --- | --- | --- |
 | General test | Subsections (1), (1A) | Subsection (1A)(a) |
-| Modified benefit test if relevant land is or includes farm land described in subsection (1C) | Subsections (1), (1A), (1C), (1D) | Subsection (1A)(a) |
-| Modified benefit test for things described in subsection (2) (forestry activities) | Subsections (1), (3), (7), (9) | Subsection (3) |
+| Modified benefit test if relevant land is or includes farm land described in subsection (1C) | Subsections (1), (1A), (1C), (1D), (1E), (2) | Subsection (1A)(a) |
 | Special benefit test relating to forestry activities | Subsections (4) to (9) | N/a |
 
 **General test**
@@ -1062,7 +1061,7 @@ This Act binds the Crown.
   - (i) the sensitivity of the land (for example, the importance to New Zealand of the purpose for which the land is used, the size and value of the land, any sensitive features associated with the land, and the level of interest that the public have in the land) or the fishing quota; and
   - (ii) the nature of the overseas investment transaction (for example, the estate or interest being acquired, whether the estate or interest is temporary or permanent, and the degree of overseas ownership or control of the land or of the estate or interest in land).
 
-(1B) However, subsection (1A) does not apply if subsection (3) or (4) applies.
+(1B) However, subsection (1A) does not apply if subsection (4) applies.
 
 **Modified benefit test if relevant land is or includes farm land**
 
@@ -1081,41 +1080,29 @@ This Act binds the Crown.
 
 (1E) Subsection (1C) does not preclude the relevant Ministers also giving other factors high relative importance.
 
-**Modified benefit test for things described in subsection (2) (forestry activities)**
+(2) Subsection (1C) does not apply if the relevant Ministers are satisfied—
 
-(2) Subsection (3) applies if the relevant Ministers are satisfied—
+- (a) that, as a result of the overseas investment, the farm land will, or is likely to, be used exclusively, or nearly exclusively, for forestry activities; and
+- (b) that, whenever a crop of trees is harvested on the farm land, a new crop will be, or is likely to be, established on the farm land to replace the crop that is harvested (subject to subsection (7)); and
+- (c) that the non-occupation outcome will, or is likely to, occur in relation to the farm land (where that outcome in [clause 17(3) to (5)](#LMS112356) of Schedule 2 applies with necessary modifications as if the reference to residential land were a reference to the farm land).
 
-- (a) that the relevant land will be, or is likely to be, used exclusively, or nearly exclusively, for forestry activities; and
-- (b) that—
-  - (i) the relevant land is not residential land only; and
-  - (ii) if the relevant land includes any residential land, the residential land adjoins other land that is included in the relevant land but is not residential land; and
-- (c) that the relevant land will not be, or is not likely to be, used, or held for future use, for any residential purposes, except where—
-  - (i) accommodation is being provided for the purpose only of supporting forestry activities being carried out on the relevant land; and
-  - (ii) all buildings being used for that accommodation are located on land on which some or all of those forestry activities are being carried out or on land that adjoins land on which some or all of those forestry activities are being carried out; and
-- (d) that, whenever a crop of trees is harvested on the relevant land, a new crop will be, or is likely to be, established on the relevant land to replace the crop that is harvested (subject to subsection (7)).
-
-(3) For the purposes of subsection (1)(a), the relevant Ministers may assess the benefit to New Zealand (or any part of it or group of New Zealanders) by comparing the expected result of the overseas investment with what is expected to happen in relation to the relevant land if—
-
-- (a) the overseas investment is not given effect to; and
-- (b) there were to be no future changes to the ownership or control (direct or indirect) of—
-  - (i) interests in the relevant land; or
-  - (ii) rights or interests in securities of persons who own or control (directly or indirectly) interests in the relevant land.
+(3) *\[Repealed\]*
 
 **Special test relating to forestry activities**
 
 (4) Regulations may provide that the benefit to New Zealand test is also met if the relevant Ministers are satisfied—
 
-- (a) that the relevant land will be, or is likely to be, used exclusively, or nearly exclusively, for forestry activities; and
+- (a) that the relevant land is already used when the transaction is entered into, and will continue to be used, exclusively, or nearly exclusively, for forestry activities; and
 - (b) that—
   - (i) the relevant land is not residential land only; and
   - (ii) if the relevant land includes any residential land, the residential land adjoins other land that is included in the relevant land but is not residential land; and
-- (c) that the relevant land will not be, or is not likely to be, used, or held for future use, for any residential purposes, except where—
-  - (i) accommodation is being provided for the purpose only of supporting forestry activities being carried out on the relevant land; and
-  - (ii) all buildings being used for that accommodation are located on land on which some or all of those forestry activities are being carried out or on land that adjoins land on which some or all of those forestry activities are being carried out; and
+- (c) that the non-occupation outcome will, or is likely to, occur in relation to the relevant land (where that outcome in [clause 17(3) to (5)](#LMS112356) of Schedule 2 applies with necessary modifications as if the reference to residential land were a reference to the relevant land); and
 - (d) that any requirements set out in regulations in accordance with subsection (5) will be, or are likely to be, met (subject to subsection (8)); and
 - (e) that, whenever a crop of trees is harvested on the relevant land, a new crop will be, or is likely to be, established on the relevant land to replace the crop that is harvested (subject to subsection (7)); and
 - (f) *\[Repealed\]*
 - (g) that any other requirements set out in regulations are met.
+
+(4A) To avoid doubt, the reference in subsection (2)(a) to the use of the farm land and the reference in subsection (4)(a) to the use of the relevant land mean the use that arises under the estate or interest referred to in [section 12(1)(a)](#DLM358017).
 
 (5) Regulations may, for the purposes of subsection (4)(d), set out requirements that must be met after the overseas investment is given effect to.
 
@@ -1129,8 +1116,8 @@ This Act binds the Crown.
 
 (7) The relevant Ministers may decide—
 
-- (a) not to apply the requirement set out in subsection (2)(d) or (4)(e) if satisfied that the relevant overseas person (together with the relevant overseas person’s associates) will not have sufficient ownership or control (direct or indirect) of rights in respect of the relevant land to ensure that the requirement will be met:
-- (b) to modify the requirement set out in subsection (2)(d) or (4)(e) by not applying the requirement for a part of the relevant land if satisfied that the relevant overseas person (together with the relevant overseas person’s associates) will not have sufficient ownership or control (direct or indirect) of rights in respect of that part of the relevant land to ensure that the requirement will be met for that part of the relevant land.
+- (a) not to apply the requirement set out in subsection (2)(b) or (4)(e) if satisfied that the relevant overseas person (together with the relevant overseas person’s associates) will not have sufficient ownership or control (direct or indirect) of rights in respect of the relevant land to ensure that the requirement will be met:
+- (b) to modify the requirement set out in subsection (2)(b) or (4)(e) by not applying the requirement for a part of the relevant land if satisfied that the relevant overseas person (together with the relevant overseas person’s associates) will not have sufficient ownership or control (direct or indirect) of rights in respect of that part of the relevant land to ensure that the requirement will be met for that part of the relevant land.
 
 (8) The relevant Ministers may decide not to apply, or may modify, any requirement set out in regulations for the purposes of subsection (4)(d) if satisfied that the relevant overseas person (together with the relevant overseas person’s associates) will not have sufficient ownership or control (direct or indirect) of rights in respect of the relevant land to ensure that the requirement will be met.
 
@@ -1140,28 +1127,39 @@ This Act binds the Crown.
 
 **adjoins** includes separated only by a public road (including a motorway or a State highway, and whether or not the road is formed)
 
-**forestry activities** means any of the following:
+**forestry activities** means any of the following activities in respect of any trees (whether exotic or native) that are to be harvested to provide wood:
 
 - (a) maintaining a crop of trees:
 - (b) harvesting a crop of trees:
-- (c) establishing a crop of trees.
+- (c) maintaining the land during the period between harvesting a crop of trees and establishing a new crop of trees:
+- (d) establishing a crop of trees.
 
 <details><summary>Amendment history</summary>
 
 - Section 16A: inserted, on 22 October 2018, by [section 13](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512956) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16A(1AA) heading: inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1AA): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1AA) table: amended, on 16 August 2022, by [section 4(1)(a)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16A(1AA) table: amended, on 16 August 2022, by [section 4(1)(b)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16A(1) heading: replaced, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1): replaced, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1A): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1B): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1B): amended, on 16 August 2022, by [section 4(2)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16A(1C) heading: inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1C): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1D): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1E): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 16A(2) heading: inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 16A(3): amended, on 24 November 2021, by [section 9(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(2) heading: repealed, on 16 August 2022, by [section 4(3)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16A(2): replaced, on 16 August 2022, by [section 4(3)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16A(3): repealed, on 16 August 2022, by [section 4(3)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16A(4)(a): replaced, on 16 August 2022, by [section 4(4)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16A(4)(c): replaced, on 16 August 2022, by [section 4(5)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16A(4)(f): repealed, on 24 November 2021, by [section 9(3)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(4A): inserted, on 16 August 2022, by [section 4(6)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16A(7)(a): amended, on 16 August 2022, by [section 4(7)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16A(7)(b): amended, on 16 August 2022, by [section 4(7)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16A(9) **forestry activities**: replaced, on 16 August 2022, by [section 4(8)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16A(9) **special land**: repealed, on 24 November 2021, by [section 9(4)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 
 </details>
@@ -1172,7 +1170,10 @@ This Act binds the Crown.
 
 (1) This section applies if an application for consent for an overseas investment in sensitive land is being considered under the benefit to New Zealand test and the relevant land is or includes residential land.
 
-(2) However, this section does not apply where [section 16A(3)](#LMS110592) is being applied or the application is being considered in accordance with section 16A(4) (*see* instead [section 16C](#LMS111996)).
+(2) However, this section does not apply (and *see* instead [section 16C](#LMS111996))—
+
+- (a) to the extent that the relevant land is farm land and the relevant Ministers are satisfied in accordance with [section 16A(2)](#LMS110592); or
+- (b) where the application is being considered in accordance with [section 16A(4)](#LMS110592).
 
 (3) If consent is granted, to the extent that the consent relates to the residential land,—
 
@@ -1200,7 +1201,7 @@ Because the relevant land is a mix of sensitive (but not residential) land and r
 
 **Residential land outcomes**
 
-Because the relevant land includes residential land, section 16A(1)(c) applies.
+Because the relevant land includes residential land, section 16A(1)(b) applies.
 
 A wants to complete and sell one of the houses and live in the other house. A's application for consent proposes the following residential land outcomes (from the table in clause 19 of Schedule 2) for the residential land:
 
@@ -1216,6 +1217,8 @@ If consent is granted, each part of the residential land will be covered by a se
 <details><summary>Amendment history</summary>
 
 - Section 16B: inserted, on 22 October 2018, by [section 13](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512956) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16B(2): replaced, on 16 August 2022, by [section 5(1)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697271) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16B example: amended, on 16 August 2022, by [section 5(2)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697271) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 
 </details>
 
@@ -1223,12 +1226,9 @@ If consent is granted, each part of the residential land will be covered by a se
 
 #### 16C Conditions for consents relating to sensitive land that will be used for forestry activities
 
-(1) Subsection (2) applies if an application for consent for an overseas investment in sensitive land is being considered under the benefit to New Zealand test and [section 16A(3)](#LMS110592) is being applied.
+(1) Subsection (2) applies if an application for consent for an overseas investment in sensitive land is being considered under the benefit to New Zealand test, to the extent that the relevant land is farm land and the relevant Ministers are satisfied in accordance with [section 16A(2)](#LMS110592).
 
-(2) If granted, the consent must be made subject to conditions for the purpose of ensuring that the following requirements will be met:
-
-- (a) the requirements set out in [section 16A(2)(a) and (c)](#LMS110592):
-- (b) the requirement set out in [section 16A(2)(d)](#LMS110592), subject to section 16A(7).
+(2) If granted, the consent must be made subject to conditions for the purpose of ensuring that the requirements set out in [section 16A(2)](#LMS110592) will be met, subject to section 16A(7).
 
 (3) Subsection (4) applies if an application for consent for an overseas investment in sensitive land is being considered under the benefit to New Zealand test in accordance with [section 16A(4)](#LMS110592).
 
@@ -1238,11 +1238,14 @@ If consent is granted, each part of the residential land will be covered by a se
 - (b) the requirements set out in regulations made for the purposes of [section 16A(4)(d)](#LMS110592), subject to section 16A(8):
 - (c) the requirement set out in [section 16A(4)(e)](#LMS110592), subject to section 16A(7).
 
-(5) A condition imposed in relation to the requirement set out in [section 16A(2)(d) or (4)(e)](#LMS110592) may require the replacement of a crop of trees that is harvested to be on a like-for-like basis or on any similar basis.
+(5) A condition imposed in relation to the requirement set out in [section 16A(2)(b) or (4)(e)](#LMS110592) may require the replacement of a crop of trees that is harvested to be on a like-for-like basis or on any similar basis.
 
 <details><summary>Amendment history</summary>
 
 - Section 16C: inserted, on 22 October 2018, by [section 13](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512956) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16C(1): replaced, on 16 August 2022, by [section 6(1)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697272) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16C(2): replaced, on 16 August 2022, by [section 6(1)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697272) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16C(5): amended, on 16 August 2022, by [section 6(2)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697272) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 
 </details>
 
@@ -1264,10 +1267,10 @@ If consent is granted, each part of the residential land will be covered by a se
 
 **How factors must be considered**
 
-(2) For the purposes of [section 16A(1)(a) and (b)](#LMS110592) (including where section 16A(3) is being applied), the relevant Ministers—
+(2) For the purposes of [section 16A(1)(a) and (b)](#LMS110592), the relevant Ministers—
 
 - (a) must consider all the factors in subsection (1) to determine which factor or factors are relevant to the overseas investment; and
-- (b) must determine whether the criteria in [section 16A(1)(a) and (b)](#LMS110592) (including where section 16A(3) is being applied) are met after having regard to those relevant factors and, in doing so,—
+- (b) must determine whether the criteria in [section 16A(1)(a) and (b)](#LMS110592) are met after having regard to those relevant factors and, in doing so,—
   - (i) must deduct from any benefit arising under a factor any directly comparable aspect of the counterfactual, and any negative impact of the overseas investment that is directly comparable, but must stop deducting at zero unless subsection (3) applies:
   - (ii) must not deduct from any benefit arising under a factor any non-directly comparable aspect of the counterfactual or any negative impact of the overseas investment that is not directly comparable unless subsection (3) applies:
 
@@ -1295,6 +1298,8 @@ If consent is granted, each part of the residential land will be covered by a se
 <details><summary>Amendment history</summary>
 
 - Section 17: replaced, on 24 November 2021, by [section 10](../2021/17-overseas-investment-amendment-act-2021.md#LMS342708) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 17(2): amended, on 16 August 2022, by [section 7](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697273) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 17(2)(b): amended, on 16 August 2022, by [section 7](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697273) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 
 </details>
 
@@ -6198,6 +6203,80 @@ See Michelle regards the above commencement date. This amendment comes into forc
 
 </details>
 
+<a id="LMS738981"></a>
+
+## Part 7 Provisions relating to Overseas Investment (Forestry) Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 7: inserted, on 16 August 2022, by [section 8(a)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697275) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+
+</details>
+
+<a id="LMS738983"></a>
+
+#### 52 Interpretation in this Part
+
+(1) In this Part, unless the context otherwise requires,—
+
+**commencement** means the day after the date on which the [Overseas Investment (Forestry) Amendment Act 2022](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697254) receives the Royal assent
+
+**new Act** means this Act as it reads immediately after commencement
+
+**old Act** means this Act as it read immediately before commencement.
+
+(2) [Part 1](#LMS111984) of this schedule applies when determining whether a transaction is entered into before commencement or on or after commencement (*see* [clause 1(4) and (5)](#LMS111964)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 52: inserted, on 16 August 2022, by [section 8(a)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697275) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+
+</details>
+
+<a id="LMS739000"></a>
+
+#### 53 Existing transactions and applications, etc
+
+(1) This clause applies for the purposes of applying a provision of this Act that relates to—
+
+- (a) determining when consent is required and the criteria for consent under [subpart 1](#DLM358012) of Part 2 of this Act; and
+- (b) the making of applications for consent and for granting consent under [subpart 2](#DLM358032) of Part 2 of this Act.
+
+(2) Except as provided in this Part, the old Act continues to apply to—
+
+- (a) any application for consent (including for standing consent) received by the regulator before commencement (regardless of when the transaction is or was entered into or whether it has been given effect to); and
+- (b) any transaction entered into before commencement; and
+- (c) any other matter that relates to events or circumstances before commencement.
+
+(3) In other cases, the new Act applies.
+
+(4) Subclause (2)(b) does not apply to a transaction that is given effect to before commencement without consent in breach of this Act.
+
+Schedule 1AA, [cls 15(2)(c)](#LMS360210), [38](#LMS519813)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 53: inserted, on 16 August 2022, by [section 8(a)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697275) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+
+</details>
+
+<a id="LMS739006"></a>
+
+#### 54 Standing consents granted in respect of forestry activities
+
+(1) This clause applies to a standing consent—
+
+- (a) that is granted before commencement under [clause 3](#LMS111258) of Schedule 4; or
+- (b) that is granted after commencement pursuant to an application described in [clause 53(2)(a)](#LMS739000).
+
+(2) The standing consent and the old Act continue to apply in respect of any overseas investments in sensitive land that are given effect to in reliance on the standing consent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 54: inserted, on 16 August 2022, by [section 8(a)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697275) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+
+</details>
+
 <a id="DLM358552"></a>
 
 ## Schedule 1 Sensitive land
@@ -6778,10 +6857,16 @@ A applies for consent on the basis of the commitment to reside in New Zealand te
 
 (4) However, subclause (3)(c) to (e) do not apply to a person who is entitled to occupy the land under any consent or any exemption in this Act or the regulations (for example, a person who has consent on the basis of the commitment to reside in New Zealand test may be entitled to lease a new dwelling in respect of which the developer is subject to a non-occupation outcome under the increased housing test).
 
+(5) For the purposes of [section 16A(2)(c) and (4)(c)](#LMS110592), subclause (3)(c) does not apply to the extent that—
+
+- (a) accommodation is being provided for the purpose only of supporting forestry activities (as defined in [section 16A(9)](#LMS110592)) being carried out on the farm land (in the case of section 16A(2)(c)) or the relevant land (in the case of section 16A(4)(c)); and
+- (b) all the buildings being used for that accommodation are located on land on which some or all of those forestry activities are being carried out or on land that adjoins land on which some or all of those forestry activities are being carried out.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 17(3): amended, on 5 July 2021, by [section 34(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342734) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Schedule 2 clause 17(3)(b): amended, on 16 June 2020, by [section 55(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342572) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Schedule 2 clause 17(5): inserted, on 16 August 2022, by [section 9](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS715867) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 
 </details>
 
@@ -7075,11 +7160,11 @@ OP2 later buys a different apartment to which the exemption certificate does not
 (4) Subclause (1) or (3) (as the case may be) does not apply if, immediately after the relevant forestry investment is given effect to, the sum of the following areas is 1 000 hectares or more:
 
 - (a) the area of the relevant forestry right:
-- (b) the combined area of all other forestry rights—
+- (b) the combined area of all unconsented forestry rights—
   - (i) that related forestry investors acquire (or are treated as acquiring) in the same calendar year as that in which the relevant forestry investment is given effect to; and
   - (ii) that are for a total term (as calculated in accordance with [Schedule 1A](#LMS520713)) of 10 years or more.
 
-(5) For the purposes of subclause (4)(b)(i),—
+(5) For the purposes of subclause (4)(b),—
 
 - (a) **related forestry investor** means—
   - (i) the person who makes the relevant forestry investment; or
@@ -7092,11 +7177,19 @@ OP2 later buys a different apartment to which the exemption certificate does not
 
 (6) In this clause, **area**, in relation to a forestry right, means the area of land covered by the forestry right (including any right, whether of the grantor or grantee, to have the original area increased).
 
+(7) In this clause, **unconsented forestry right** means a forestry right that is acquired otherwise than in reliance on any of the following:
+
+- (a) a consent:
+- (b) an exemption in, or an exemption granted under, this Act or the regulations (other than an exemption under this clause).
+
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 6(4)(b): amended, on 16 August 2022, by [section 10(1)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697277) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Schedule 3 clause 6(4)(b)(ii): replaced, on 5 July 2021, by [section 35(3)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342744) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Schedule 3 clause 6(5): amended, on 16 August 2022, by [section 10(2)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697277) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Schedule 3 clause 6(5)(b)(i): amended, on 16 June 2020, by [section 56(4)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342573) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Schedule 3 clause 6(5)(b)(ii): amended, on 16 June 2020, by [section 56(4)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342573) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Schedule 3 clause 6(7): inserted, on 16 August 2022, by [section 10(3)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697277) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 
 </details>
 
@@ -7280,9 +7373,15 @@ OP2 later buys a different apartment to which the exemption certificate does not
 - (a) that the investor test is met; and
 - (b) that the conditions referred to in subclauses (3) and (4) will be, or are likely to be, met; and
 - (c) without limiting paragraph (b), that the applicant has, and will continue to have, adequate processes in place for meeting, at all relevant times, the requirements set out in regulations made for the purposes of [section 16A(4)(d)](#LMS110592); and
-- (d) without limiting paragraph (b), that the applicant has a strong record of 1 or both of the following or of the following taken together:
+- (d) without limiting paragraph (b), that the persons referred to in subclause (2A) have a strong record of 1 or both of the following or of the following taken together:
   - (i) compliance with this Act and with conditions and other requirements imposed under it (including providing the regulator with complete and accurate information):
   - (ii) compliance with corresponding laws, and with conditions and other requirements imposed under corresponding laws, in territories other than New Zealand (including providing regulators with complete and accurate information).
+
+(2A) For the purposes of subclause (2)(d), the persons are the following (viewed as a group):
+
+- (a) the applicant:
+- (b) the applicant’s associates:
+- (c) the individuals with control of the relevant overseas person.
 
 **Conditions**
 
@@ -7341,6 +7440,13 @@ OP2 later buys a different apartment to which the exemption certificate does not
 **Use-by date**
 
 (15) The standing consent may specify a use-by date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3(2)(d): amended, on 16 August 2022, by [section 11(1)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS716227) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Schedule 4 clause 3(2A): inserted, on 16 August 2022, by [section 11(2)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS716227) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+
+</details>
 
 ### Provisions applying to all standing consents
 
@@ -7889,6 +7995,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Overseas Investment (Forestry) Amendment Act 2022](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697254) (2022 No 42)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
