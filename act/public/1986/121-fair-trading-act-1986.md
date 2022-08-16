@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2022-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 May 2022
+**Version as at:** 16 August 2022
 
 **Assent:** 17 December 1986
 
@@ -153,6 +153,8 @@ Title
 
 **price** includes valuable consideration in any form, whether direct or indirect; and includes any consideration that in effect relates to the acquisition or supply of goods or services or the acquisition or disposition of any interest in land, although ostensibly relating to any other matter or thing
 
+**residential premises** means a building, or part of a building, that is a house, flat, town house, home unit, or similar dwelling erected, or currently used, mainly as a residence, and any land, improvements, or appurtenances belonging to the dwelling or usually enjoyed with it
+
 **services** includes any rights (including rights in relation to, and interests in, real or personal property), benefits, privileges, or facilities that are or are to be provided, granted, or conferred and, without limiting the generality of the foregoing, also includes the rights, benefits, privileges, or facilities that are or are to be provided, granted, or conferred under any of the following classes of contract:
 
 - (a) a contract for, or in relation to,—
@@ -166,7 +168,11 @@ Title
 
 but does not include rights or benefits in the form of the supply of goods or the performance of work under a contract of service
 
+**small trade contract** has the meaning given in [section 26C](#LMS736912)
+
 **standard form consumer contract** means a consumer contract that a court, in the course of proceedings for a declaration under [section 46I](#DLM6410738), and in accordance with [section 46J](#DLM6410739), determines is a standard form contract
+
+**standard form small trade contract** means a small trade contract that a court, in the course of proceedings for a declaration under [section 46I](#DLM6410738), and in accordance with [section 46J](#DLM6410739), determines is a standard form contract
 
 **supply**—
 
@@ -184,7 +190,7 @@ and **supply** as a noun, **supplied**, and **supplier** have corresponding mean
 - (c) is presented clearly; and
 - (d) is readily available to any party affected by the term
 
-**unfair contract term** means a term in a consumer contract that a court has declared, under [section 46I](#DLM6410738), is an unfair contract term
+**unfair contract term** means a term in a consumer contract or small trade contract that a court has declared, under [section 46I](#DLM6410738), is an unfair contract term
 
 **uninvited direct sale agreement** has the meaning given in [section 36K](#DLM6156638)
 
@@ -226,13 +232,29 @@ and **supply** as a noun, **supplied**, and **supplier** have corresponding mean
 - Section 2(1) **official standard** paragraph (a): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 2(1) **official standard** paragraph (b): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 2(1) **place**: inserted, on 1 July 1990, by section 2 of the Fair Trading Amendment Act 1990 (1990 No 42).
+- Section 2(1) **residential premises**: inserted, on 16 August 2022, by [section 4(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297902) of the Fair Trading Amendment Act 2021 (2021 No 32).
 - Section 2(1) **services** paragraph (a)(iv): added, on 8 July 2003, by [section 3(2)](../2003/34-fair-trading-amendment-act-no-2-2003.md#DLM198934) of the Fair Trading Amendment Act (No 2) 2003 (2003 No 34).
+- Section 2(1) **small trade contract**: inserted, on 16 August 2022, by [section 4(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297902) of the Fair Trading Amendment Act 2021 (2021 No 32).
 - Section 2(1) **standard form consumer contract**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 2(1) **standard form small trade contract**: inserted, on 16 August 2022, by [section 4(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297902) of the Fair Trading Amendment Act 2021 (2021 No 32).
 - Section 2(1) **transparent**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **unfair contract term**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 2(1) **unfair contract term**: amended, on 16 August 2022, by [section 4(2)](../2021/32-fair-trading-amendment-act-2021.md#LMS297902) of the Fair Trading Amendment Act 2021 (2021 No 32).
 - Section 2(1) **uninvited direct sale agreement**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **unsolicited goods**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **unsolicited services**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
+<a id="LMS736879"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS737837) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 16 August 2022, by [section 5](../2021/32-fair-trading-amendment-act-2021.md#LMS297904) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -413,6 +435,77 @@ Trade Practices Act 1974 s 28(1)(a), (d), (e) (Aust)
 <details><summary>Amendment history</summary>
 
 - Part 1 heading: replaced, on 18 December 2013, by [section 9](../2013/143-fair-trading-amendment-act-2013.md#DLM3672951) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
+### Unconscionable conduct
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 August 2022, by [section 6](../2021/32-fair-trading-amendment-act-2021.md#LMS297910) of the Fair Trading Amendment Act 2021 (2021 No 32).
+
+</details>
+
+<a id="LMS736890"></a>
+
+#### 7 Unconscionable conduct
+
+(1) A person must not, in trade, engage in conduct that is unconscionable.
+
+(2) This section applies whether or not—
+
+- (a) there is a system or pattern of unconscionable conduct; or
+- (b) a particular individual is identified as disadvantaged, or likely to be disadvantaged, by the conduct; or
+- (c) a contract is entered into.
+
+(3) This section is not limited by any rule of law or equity relating to unconscionable conduct.
+
+<details><summary>Amendment history</summary>
+
+- Section 7: inserted, on 16 August 2022, by [section 6](../2021/32-fair-trading-amendment-act-2021.md#LMS297910) of the Fair Trading Amendment Act 2021 (2021 No 32).
+
+</details>
+
+<a id="LMS736892"></a>
+
+#### 8 Court may have regard to certain matters
+
+(1) When assessing under [section 7](#LMS736890) whether a person’s conduct is unconscionable, a court may have regard to 1 or more of the following:
+
+- (a) the relative bargaining power of the person engaging in the conduct (the **trader**) and any person (whether or not an identified individual) who is disadvantaged, or likely to be disadvantaged, by the conduct (an **affected person**):
+- (b) the extent to which the trader and an affected person acted in good faith:
+- (c) whether, taking account of the particular characteristics and circumstances of an affected person, the affected person or the affected person’s representative was reasonably able to protect the affected person’s interests:
+- (d) whether an affected person was able to understand any documents provided by the trader:
+- (e) whether the trader subjected an affected person to unfair pressure or tactics or otherwise unduly influenced an affected person:
+- (f) whether the trader unreasonably failed to disclose to an affected person—
+  - (i) any intended conduct of the trader that might adversely affect the affected person’s interests:
+  - (ii) any risk to the affected person’s interests arising from the trader’s intended conduct, if the trader should have foreseen that the risk would not be apparent to the affected person:
+- (g) if there is a contract to which the conduct relates, anything listed in subsection (2):
+- (h) any other circumstance that the court considers relevant.
+
+(2) If the conduct involves a contract between the trader and an affected person, the court may also have regard to—
+
+- (a) the circumstances in which the contract was entered into, including—
+  - (i) any inducement to enter into it:
+  - (ii) the extent to which the affected person had an effective opportunity to negotiate the terms:
+- (b) whether the affected person obtained independent legal advice, or other independent professional advice, about the contract before entering into it:
+- (c) the terms of the contract:
+- (d) the form of the contract, including, in the case of a written contract, whether its terms are transparent:
+- (e) whether the terms of the contract allow the affected person to be reasonably able to meet their obligations under it:
+- (f) whether the affected person’s obligations under the contract are reasonably necessary for the protection of the trader’s legitimate interests:
+- (g) the conduct of the trader and affected person in complying with the terms of the contract:
+- (h) the length of time the affected person has to remedy any breach:
+- (i) whether any action by the trader in relation to enforcement of the contract was lawful:
+- (j) any other conduct of the trader or affected person, after the contract was entered into, in connection with their relationship.
+
+(3) To the extent (if any) that no particular individual is identified as disadvantaged or likely to be disadvantaged by the conduct, this section applies with all necessary modifications as if—
+
+- (a) references to an affected person were references to the type of person likely to be disadvantaged by the conduct; and
+- (b) references to the existence of a particular circumstance were references to the likely existence of that circumstance in relation to that type of person.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: inserted, on 16 August 2022, by [section 6](../2021/32-fair-trading-amendment-act-2021.md#LMS297910) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -997,6 +1090,139 @@ No provision of this Part limits or affects any other provision of this Part.
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 17 March 2015, by [section 14](../2013/143-fair-trading-amendment-act-2013.md#DLM4777823) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
+<a id="LMS736908"></a>
+
+#### 26B Unfair contract terms in standard form small trade contracts
+
+If a court has declared, under [section 46I](#DLM6410738), that a term in a standard form small trade contract is an unfair contract term, a person must not—
+
+- (a) include the unfair contract term in a standard form contract (unless the term is included in a way that complies with the terms (if any) of the decision of the court); or
+- (b) apply, enforce, or rely on the unfair contract term in a standard form contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 26B: inserted, on 16 August 2022, by [section 7](../2021/32-fair-trading-amendment-act-2021.md#LMS297920) of the Fair Trading Amendment Act 2021 (2021 No 32).
+
+</details>
+
+<a id="LMS736912"></a>
+
+#### 26C Definition of small trade contract
+
+(1) In this Act, unless the context otherwise requires, a contract is a **small trade contract** if—
+
+- (a) each party to it is engaged in trade; and
+- (b) it is not a consumer contract; and
+- (c) it does not comprise or form part of a trading relationship that exceeds the annual value threshold when the relationship first arises.
+
+(2) If a party to a proceeding alleges that a contract is a small trade contract, the contract is presumed to be a small trade contract unless any other party to the proceeding proves otherwise.
+
+(3) This section is subject to [section 26E](#LMS737084).
+
+<details><summary>Amendment history</summary>
+
+- Section 26C: inserted, on 16 August 2022, by [section 7](../2021/32-fair-trading-amendment-act-2021.md#LMS297920) of the Fair Trading Amendment Act 2021 (2021 No 32).
+
+</details>
+
+<a id="LMS736914"></a>
+
+#### 26D Small trade contracts: trading relationship, annual value threshold, and other definitions
+
+(1) This section applies for the purposes of [section 26C(1)(c)](#LMS736912).
+
+(2) **Trading relationship**, in relation to a contract, means a relationship consisting of—
+
+- (a) that contract; and
+- (b) any other contract (whether current or prospective) between the same parties on the same or substantially similar terms.
+
+(3) A trading relationship—
+
+- (a) **first arises** when the first or only contract of the relationship is entered into; and
+- (b) **exceeds the annual value threshold when the relationship first arises** if, at that time,—
+  - (i) it includes a transparent term or transparent terms providing for consideration (including GST, if applicable) of $250,000 or more to be paid under it, in relation to any annual period, for the goods, services, or interest in land concerned; or
+  - (ii) consideration (including GST, if applicable) worth $250,000 or more is more likely than not to become payable under the relationship, in relation to any annual period, for the goods, services, or interest in land concerned.
+
+(4) In this section,—
+
+- (a) the following must be disregarded when determining whether contracts are on the same or substantially similar terms:
+  - (i) the main subject matter of the contracts; and
+  - (ii) any upfront price (within the meaning of [section 46K(2)](#DLM6410740)) payable under the contracts; and
+- (b) **annual period**, in relation to a trading relationship, means a period—
+  - (i) beginning with the date on which the relationship first arises or an anniversary of that date; and
+  - (ii) ending 12 months later; and
+- (c) **GST** means goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+**Example**
+
+**Example 1**
+
+A and B enter into a contract on 1 December 2022. The contract includes a transparent term under which A is to pay B $253,000 ($220,000 plus GST) for services to be provided before 1 December 2023. On 1 November 2023, A and B enter into a contract on substantially similar terms. The second contract includes a transparent term for A to pay B $57,500 ($50,000 plus GST) for services to be provided in 2024.
+
+Neither contract is a small trade contract because the annual value threshold is exceeded when the trading relationship first arises.
+
+**Example**
+
+**Example 2**
+
+C and D are both engaged in trade. They enter into 2 contracts for C to buy fruit from D. The contracts are on the same terms except that the first contract relates to grapes and is entered into on 1 January 2023, and the second contract relates to apples and is entered into a year later, on 1 January 2024. Neither contract is a consumer contract and there are no other contracts in the trading relationship.
+
+The parties’ expectation when entering into the first contract is that C will spend approximately $120,000 per year under it and that from 2024 it will also spend $180,000 per year under the second contract.
+
+Neither contract is a small trade contract because, despite the different subject matter, they form part of the same trading relationship and the annual value threshold is exceeded when the trading relationship first arises.
+
+**Example**
+
+**Example 3**
+
+On 1 May 2024, E and F, who are both engaged in trade, enter into an open-ended contract for E to supply stationery to F. The contract is not a consumer contract and the trading relationship contains no other contracts.
+
+The contract does not include transparent terms setting out the consideration to be paid, but based on their previous interactions the parties expect that F will spend $100,000 under it each year. However, after several years F is purchasing significantly more stationery than originally anticipated. E is now supplying $300,000 worth of stationery to F each year. There has been no variation of the contract.
+
+The contract starts as and remains a small trade contract because the annual value threshold is not exceeded when the trading relationship first arises.
+
+<details><summary>Amendment history</summary>
+
+- Section 26D: inserted, on 16 August 2022, by [section 7](../2021/32-fair-trading-amendment-act-2021.md#LMS297920) of the Fair Trading Amendment Act 2021 (2021 No 32).
+
+</details>
+
+<a id="LMS737084"></a>
+
+#### 26E Regulations relating to definition of small trade contract
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the following purposes:
+
+- (a) providing for any class of contract that is not a consumer contract and that is between parties engaged in trade to be treated as a small trade contract under [section 26C](#LMS736912); or
+- (b) excluding any class of contract from being a small trade contract under [section 26C](#LMS736912), and prescribing the terms and conditions (if any) applying to the exclusion.
+
+(2) The Minister must not make a recommendation unless—
+
+- (a) the Minister has consulted the persons, or representatives of the persons, that the Minister considers will be substantially affected by any Order in Council made in accordance with the recommendation, and those persons have had the opportunity to comment to the Minister; and
+- (b) the Minister has considered those comments; and
+- (c) in the case of regulations under subsection (1)(a), the Minister is satisfied that the regulations are necessary or desirable in order to promote the purpose of this Act; and
+- (d) in the case of regulations under subsection (1)(b), the Minister has had regard to the purpose of the Act and is satisfied that the requirements of [section 26B](#LMS736908) would be unduly onerous in relation to the excluded class of contract.
+
+(3) A failure to comply with subsection (2)(a) or (b) does not affect the validity of any regulations made under this section.
+
+(4) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 26E: inserted, on 16 August 2022, by [section 7](../2021/32-fair-trading-amendment-act-2021.md#LMS297920) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -2049,18 +2275,20 @@ If a layby sale agreement is cancelled under [section 36F](#DLM6156626) or [36G]
 
 (4) However, if an uninvited direct sale agreement is, or includes, a consumer credit contract (as defined in [section 11](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003), in relation to that consumer credit contract only,—
 
-- (a) [Part 2](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212746) of that Act applies in place of this subpart; and
+- (a) [Part 2](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212746) of that Act applies in place of subsections (1) to (3) and [sections 36M to 36R](#DLM6156641); and
 - (b) the supplier must give the consumer oral notice, before the agreement is entered into, of—
   - (i) the consumer's rights to cancel the agreement under that Act; and
   - (ii) how the consumer may cancel the agreement under that Act.
 
 (5) For the purposes of subsection (4), a consumer credit contract is included in an uninvited direct sale agreement if that contract was entered into for the purpose of financing the purchase of the goods or services that are the subject of the uninvited direct sale agreement.
 
-(6) To avoid doubt, where an uninvited direct sale agreement includes a consumer credit contract, this subpart continues to apply to every part of the agreement that is not a consumer credit contract.
+(6) To avoid doubt, where an uninvited direct sale agreement includes a consumer credit contract, subsections (1) to (3) and [sections 36M to 36R](#DLM6156641) continue to apply to every part of the agreement that is not a consumer credit contract.
 
 <details><summary>Amendment history</summary>
 
 - Section 36L: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 36L(4)(a): amended, on 16 August 2022, by [section 8(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297921) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 36L(6): amended, on 16 August 2022, by [section 8(2)](../2021/32-fair-trading-amendment-act-2021.md#LMS297921) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -2187,6 +2415,39 @@ On cancellation of an uninvited direct sale agreement in accordance with [sectio
 <details><summary>Amendment history</summary>
 
 - Section 36R: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+</details>
+
+<a id="LMS737104"></a>
+
+#### 36RA Directions to leave premises or not enter premises
+
+(1) This section applies to a person who, for the purpose of negotiating an uninvited direct sale agreement,—
+
+- (a) is about to enter residential premises; or
+- (b) has entered residential premises.
+
+(2) The person must not enter the premises if directed not to enter by anyone who—
+
+- (a) resides at the premises; or
+- (b) is acting with the actual or apparent authority of someone residing at the premises.
+
+(3) The person must leave the premises as soon as possible if directed to leave by anyone who—
+
+- (a) resides at the premises; or
+- (b) is acting with the actual or apparent authority of someone residing at the premises.
+
+(4) A direction under subsection (2) or (3)—
+
+- (a) may be verbal or in written or other visual form; and
+- (b) must be audible or visible; and
+- (c) may be a general standing direction (for example, a notice on a gate or front door directing salespeople not to call) or a specific direction (for example, a face-to-face spoken direction).
+
+(5) If the direction is a specific one, the person must not, for the purpose of negotiating an uninvited direct sale agreement, enter or re-enter the premises within 2 years after the direction is given.
+
+<details><summary>Amendment history</summary>
+
+- Section 36RA: inserted, on 16 August 2022, by [section 9](../2021/32-fair-trading-amendment-act-2021.md#LMS297923) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -3055,6 +3316,13 @@ A person may apply to a court or the Disputes Tribunal for an order under [secti
 
 (6) A defendant is not, without the leave of the District Court, entitled to rely on any defence provided by subsection (5) unless the defendant has, not later than 7 days before the date on which the hearing of the proceedings commences, served, in the case of proceedings for an offence, on the prosecutor, and in the case of any other proceedings, on the person commencing those proceedings, a notice in writing identifying the person by whom the goods were supplied.
 
+(7) It is a defence to a prosecution of an offence under [section 40](#DLM96990), or to any other proceedings under this Part, in relation to a contravention of [section 36RA](#LMS737104), if the defendant proves that—
+
+- (a) the person who gave the direction under [section 36RA(2) or (3)](#LMS737104), or with whose actual or apparent authority it was given, no longer resided at the premises at the time of the contravening conduct; or
+- (b) the contravening conduct was with the permission (given after the direction under [section 36RA(2) or (3)](#LMS737104) but before the conduct) of someone who—
+  - (i) resided at the premises; or
+  - (ii) was acting with the actual or apparent authority of someone residing at the premises.
+
 Trade Practices Act 1974 s 85(1)–(5) (Aust)
 
 <details><summary>Amendment history</summary>
@@ -3063,6 +3331,7 @@ Trade Practices Act 1974 s 85(1)–(5) (Aust)
 - Section 44(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 44(5): amended, on 8 July 2003, by [section 12](../2003/31-fair-trading-amendment-act-2003.md#DLM198387) of the Fair Trading Amendment Act 2003 (2003 No 31).
 - Section 44(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 44(7): inserted, on 16 August 2022, by [section 12](../2021/32-fair-trading-amendment-act-2021.md#LMS297926) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -3293,13 +3562,14 @@ A person who breaches a management banning order made against him or her commits
 
 #### 46H Application by Commission for declaration of unfair contract term
 
-(1) The Commission may apply to the High Court or the District Court (at the choice of the Commission) for a declaration under [section 46I](#DLM6410738) that a term in a standard form consumer contract is an unfair contract term.
+(1) The Commission may apply to the High Court or the District Court (at the choice of the Commission) for a declaration under [section 46I](#DLM6410738) that a term in a standard form consumer contract or standard form small trade contract is an unfair contract term.
 
 (2) Any person may ask the Commission to apply to a court for a declaration under [section 46I](#DLM6410738) in relation to a contract to which the person is a party.
 
 <details><summary>Amendment history</summary>
 
 - Section 46H: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46H(1): amended, on 16 August 2022, by [section 15](../2021/32-fair-trading-amendment-act-2021.md#LMS297931) of the Fair Trading Amendment Act 2021 (2021 No 32).
 - Section 46H(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -3308,12 +3578,12 @@ A person who breaches a management banning order made against him or her commits
 
 #### 46I Declaration of unfair contract terms
 
-(1) The High Court or the District Court may, on application by the Commission, declare that a term in a standard form consumer contract is an unfair contract term.
+(1) The High Court or the District Court may, on application by the Commission, declare that a term in a standard form consumer contract or standard form small trade contract is an unfair contract term.
 
 (2) The court may make the declaration only if it is satisfied that—
 
-- (a) the term is in a contract that is a consumer contract; and
-- (b) the consumer contract is a standard form contract (as determined in accordance with [section 46J](#DLM6410739)); and
+- (a) the term is in a contract that is a consumer contract or small trade contract; and
+- (b) the consumer contract or small trade contract is a standard form contract (as determined in accordance with [section 46J](#DLM6410739)); and
 - (c) the declaration is not prohibited by [section 46K(1)](#DLM6410740); and
 - (d) the term is unfair in the sense described in [section 46L](#DLM6410742).
 
@@ -3325,7 +3595,10 @@ A person who breaches a management banning order made against him or her commits
 <details><summary>Amendment history</summary>
 
 - Section 46I: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46I(1): amended, on 16 August 2022, by [section 16(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297932) of the Fair Trading Amendment Act 2021 (2021 No 32).
 - Section 46I(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 46I(2)(a): amended, on 16 August 2022, by [section 16(2)](../2021/32-fair-trading-amendment-act-2021.md#LMS297932) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 46I(2)(b): amended, on 16 August 2022, by [section 16(3)](../2021/32-fair-trading-amendment-act-2021.md#LMS297932) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -3355,7 +3628,7 @@ A person who breaches a management banning order made against him or her commits
 
 #### 46K Terms that may not be declared to be unfair contract terms
 
-(1) A court may not declare a term in a standard form consumer contract to be an unfair contract term to the extent that the term—
+(1) A court may not declare a term in a standard form consumer contract or standard form small trade contract to be an unfair contract term to the extent that the term—
 
 - (a) defines the main subject matter of the contract; or
 - (b) sets the upfront price payable under the contract; or
@@ -3366,25 +3639,26 @@ A person who breaches a management banning order made against him or her commits
 <details><summary>Amendment history</summary>
 
 - Section 46K: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46K(1): amended, on 16 August 2022, by [section 17](../2021/32-fair-trading-amendment-act-2021.md#LMS297933) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
 <a id="DLM6410742"></a>
 
-#### 46L When term in consumer contract is unfair
+#### 46L When term in consumer contract or small trade contract is unfair
 
-(1) A term in a consumer contract is unfair if the court is satisfied that the term—
+(1) A term in a consumer contract or small trade contract is unfair if the court is satisfied that the term—
 
 - (a) would cause a significant imbalance in the parties' rights and obligations arising under the contract; and
 - (b) is not reasonably necessary in order to protect the legitimate interests of the party who would be advantaged by the term; and
 - (c) would cause detriment (whether financial or otherwise) to a party if it were applied, enforced, or relied on.
 
-(2) In determining whether a term of a consumer contract is unfair, the court may take into account any matters it thinks relevant, but must take into account—
+(2) In determining whether a term of a consumer contract or small trade contract is unfair, the court may take into account any matters it thinks relevant, but must take into account—
 
 - (a) the extent to which the term is transparent; and
 - (b) the contract as a whole.
 
-(3) For the purpose of subsection (1)(b), a term in a consumer contract must be presumed not to be reasonably necessary in order to protect the legitimate interests of the party who would be advantaged by the term, unless that party proves otherwise.
+(3) For the purpose of subsection (1)(b), a term in a consumer contract or small trade contract must be presumed not to be reasonably necessary in order to protect the legitimate interests of the party who would be advantaged by the term, unless that party proves otherwise.
 
 (4) For the purpose of subsection (1)(b), and despite anything in [section 46M](#DLM6410749), in relation to contracts of insurance only, the following terms must be taken to be terms that are reasonably necessary in order to protect the legitimate interests of the insurer:
 
@@ -3407,6 +3681,10 @@ A person who breaches a management banning order made against him or her commits
 <details><summary>Amendment history</summary>
 
 - Section 46L: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46L heading: amended, on 16 August 2022, by [section 18(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297934) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 46L(1): amended, on 16 August 2022, by [section 18(2)](../2021/32-fair-trading-amendment-act-2021.md#LMS297934) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 46L(2): amended, on 16 August 2022, by [section 18(3)](../2021/32-fair-trading-amendment-act-2021.md#LMS297934) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 46L(3): amended, on 16 August 2022, by [section 18(4)](../2021/32-fair-trading-amendment-act-2021.md#LMS297934) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -3414,7 +3692,7 @@ A person who breaches a management banning order made against him or her commits
 
 #### 46M Examples of unfair contract terms
 
-Without limiting [section 46I](#DLM6410738), the following are examples of the kind of terms that, if in a consumer contract, may be unfair contract terms:
+Without limiting [section 46I](#DLM6410738), the following are examples of the kind of terms that, if in a consumer contract or small trade contract, may be unfair contract terms:
 
 - (a) a term that permits, or has the effect of permitting, one party (but not another party) to avoid or limit performance of the contract:
 - (b) a term that permits, or has the effect of permitting, one party (but not another party) to terminate the contract:
@@ -3433,6 +3711,7 @@ Without limiting [section 46I](#DLM6410738), the following are examples of the k
 <details><summary>Amendment history</summary>
 
 - Section 46M: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46M: amended, on 16 August 2022, by [section 19](../2021/32-fair-trading-amendment-act-2021.md#LMS297935) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
@@ -4215,6 +4494,73 @@ Nothing in [sections 48B to 48L](#DLM4854605) or any co-operation arrangement pr
 
 </details>
 
+<a id="LMS737837"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#LMS736879)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 16 August 2022, by [section 21](../2021/32-fair-trading-amendment-act-2021.md#LMS297939) of the Fair Trading Amendment Act 2021 (2021 No 32).
+
+</details>
+
+<a id="LMS737839"></a>
+
+## Part 1 Provision relating to Fair Trading Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 16 August 2022, by [section 21](../2021/32-fair-trading-amendment-act-2021.md#LMS297939) of the Fair Trading Amendment Act 2021 (2021 No 32).
+
+</details>
+
+<a id="LMS737841"></a>
+
+#### 1 Unfair contract terms in standard form small trade contracts
+
+(1) [Sections 26B to 26E](#LMS736908) do not apply to the following contracts (which, accordingly, are not small trade contracts and must be disregarded when determining which contracts form part of a trading relationship for the purposes of those sections):
+
+- (a) a contract entered into before the commencement date and not varied or renewed on or after that date:
+- (b) a relevant insurance agreement.
+
+(2) If a contract entered into before the commencement date is varied or renewed on or after that date and is not a relevant insurance agreement, the contract (as varied or renewed) must be treated for the purposes of [sections 26B to 26E](#LMS736908) as a new contract entered into on the date of the variation or renewal.
+
+(3) In this clause,—
+
+**commencement date** means the date on which [sections 26B to 26E](#LMS736908) come into force
+
+**relevant insurance agreement** means—
+
+- (a) a contract of insurance (as defined in [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010) entered into before the specified date, including as varied or renewed at any time; or
+- (b) a new contract that has the effect of operating as a renewal of a contract described in paragraph (a) or this paragraph, including as varied or renewed at any time
+
+**specified date** means—
+
+- (a) 1 April 2025; or
+- (b) if an earlier date is specified under subclause (4), that date.
+
+(4) The Governor-General may, by Order in Council, specify a date for the purposes of paragraph (b) of the definition of specified date in subclause (3).
+
+(5) An Order in Council made under subclause (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 16 August 2022, by [section 21](../2021/32-fair-trading-amendment-act-2021.md#LMS297939) of the Fair Trading Amendment Act 2021 (2021 No 32).
+
+</details>
+
 <a id="DLM97352"></a>
 
 ## Schedule 1 Enactment amended
@@ -4394,7 +4740,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Commerce Amendment Act 2022 (2022 No 11): [section 45](../2022/11-commerce-amendment-act-2022.md#LMS441501)
 
-Fair Trading Amendment Act 2021 (2021 No 32): [sections 10](../2021/32-fair-trading-amendment-act-2021.md#LMS297924), [11](../2021/32-fair-trading-amendment-act-2021.md#LMS297925), [13](../2021/32-fair-trading-amendment-act-2021.md#LMS297929), [14](../2021/32-fair-trading-amendment-act-2021.md#LMS297930), [20](../2021/32-fair-trading-amendment-act-2021.md#LMS297937)
+[Fair Trading Amendment Act 2021](../2021/32-fair-trading-amendment-act-2021.md#LMS297884) (2021 No 32)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
