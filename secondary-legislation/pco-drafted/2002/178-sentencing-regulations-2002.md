@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 16 August 2022
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 13th day of June 2002
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice and the Department of Corrections.
 
@@ -122,7 +122,7 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 
 (1) A reference in these regulations to a numbered form is a reference to that form as set out in the [Schedule](#DLM131783).
 
-(2) [Forms 1 to 9](#DLM131784), [11](#DLM1116503), [11AA](#DLM3075512), [11A](#DLM2606132), [11B](#DLM2606133), [12](#DLM1116505), and [12B to 12F](#DLM3192225), or forms to the same effect, may be used in respect of the matters under the Act to which those forms relate.
+(2) [Forms 1 to 9](#DLM131784), [11](#DLM1116503), [11AA](#DLM3075512), [11A](#DLM2606132), [11B](#DLM2606133), [12](#DLM1116505), and [12F](#DLM3192229), or forms to the same effect, may be used in respect of the matters under the Act to which those forms relate.
 
 (3) [Forms 10](#DLM1116501), [12A](#DLM2606143), [12AB](#DLM4657717), and [13 to 27](#DLM2605605), or forms to the same effect, must be used in respect of the matters under the Act to which those forms relate.
 
@@ -135,6 +135,7 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 
 - Regulation 5: substituted, on 1 December 2009, by [regulation 4](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438747) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
 - Regulation 5(2): substituted, on 1 July 2010, by [regulation 4](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997624) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
+- Regulation 5(2): amended, on 16 August 2022, by [section 33](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS687142) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Regulation 5(2): amended, on 26 August 2010, by [regulation 4](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124965) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
 - Regulation 5(3): substituted, on 1 July 2010, by [regulation 4](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997624) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
 - Regulation 5(3): amended, on 1 August 2012, by [regulation 7](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508831) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
@@ -602,7 +603,7 @@ Under [section 80C](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403)
 
 ### 7 Order for minimum period of imprisonment within determinate sentence or sentence of imprisonment for life
 
-[Sections 86](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450), [86D(4)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023017), [86E(4)(a)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023018), and [103](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499), Sentencing Act 2002
+[Sections 86](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450) and [103](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499), Sentencing Act 2002
 
 *Complete this form and attach it to [form 9](#DLM132900) (warrant of commitment).*
 
@@ -623,14 +624,6 @@ Under [section 80C](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403)
   - deterring the offender or other persons from committing the same or a similar offence:
   - protecting the community from the offender.
 
-  ***or***
-
-  I am satisfied that [section 86D(4)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023017)/[86E(4)(a)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023018)\* of the Sentencing Act 2002 applies to the offender.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
   **or**
 
   [Section 103(1)(a)(i)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002 applies to the offender, and I consider that the minimum term of imprisonment specified below is necessary to satisfy all or any of the following purposes:
@@ -639,7 +632,7 @@ Under [section 80C](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403)
   - denouncing the conduct in which the offender was involved:
   - deterring the offender or other persons from committing the same or a similar offence:
   - protecting the community from the offender.
-- (3) The court orders, under [section 86](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450)/[86D(4)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023017)/[86E(4)(a)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023018)/[103](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499)\* of the Sentencing Act 2002, that the offender must serve a minimum period of imprisonment of \[*specify period*\].
+- (3) The court orders, under [section 86](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450)/[103](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499)\* of the Sentencing Act 2002, that the offender must serve a minimum period of imprisonment of \[*specify period*\].
 
   |  |
   | --- |
@@ -654,6 +647,9 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule form 7: substituted, on 26 August 2010, by [regulation 5](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124909) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
+- Schedule form 7 heading: amended, on 16 August 2022, by [section 34(1)(a)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Schedule form 7 : amended, on 16 August 2022, by [section 34(1)(b)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Schedule form 7 : amended, on 16 August 2022, by [section 34(1)(c)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
 
@@ -677,8 +673,6 @@ Signature:
 
   I have considered the matters referred to in [section 89(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136461) of the Sentencing Act 2002, and consider that a minimum period of imprisonment of \[*specify period*\] is appropriate.
 
-- ***or***
-- I am satisfied that [section 86D(7)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023017) of the Sentencing Act 2002 applies to the offender, and consider that a minimum period of imprisonment of \[*specify period*\] is appropriate.
 - (3) The court orders, under [section 89](../../../act/public/2002/9-sentencing-act-2002.md#DLM136461) of the Sentencing Act 2002, that the offender serve a minimum period of imprisonment of \[*specify period*\].
 
 Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
@@ -690,6 +684,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule form 8: substituted, on 26 August 2010, by [regulation 5](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124909) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
+- Schedule form 8 : amended, on 16 August 2022, by [section 34(2)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
 
@@ -1365,170 +1360,55 @@ Signature:
 
 ### 12B Notice of consequences of first warning
 
-[Section 86B(4)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023015), Sentencing Act 2002
-
-Case No:
-
-**Note**: In this notice, **serious violent offence** means any of the offences listed in the definition of that expression in [section 86A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002 (a copy of the definition of serious violent offence is attached).
-
-###### To \[*full name, address, and occupation of defendant*\]
-
-- (1) On \[*date*\], you were convicted of the following serious violent offence(s): \[*list offences*\].
-- (2) I have given you a first warning, in which I warned you of the consequences if you are convicted of any serious violent offence committed after that first warning.
-- (3) This notice records in writing the consequences that I explained to you.
-
-###### Consequences of first warning
-
-If you are convicted of any serious violent offence (except murder) committed after you received the first warning, you will receive a final warning. In addition, if the Judge imposes a sentence of imprisonment for that offence (other than life imprisonment for manslaughter, or preventive detention) then you will serve that sentence without parole or early release.
-
-If you are convicted of a murder committed after you received the first warning, you will be sentenced to imprisonment for life. You must serve the life sentence without parole unless it would be manifestly unjust to do so. If you receive a life sentence without parole, you will not be released from prison. If serving the sentence without parole would be manifestly unjust, the Judge must specify the minimum term of imprisonment you will serve.
-
-Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
-
-Signature:
-
-(Judge)
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 12B: inserted, on 26 August 2010, by [regulation 6](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124930) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
+- Schedule form 12B: revoked, on 16 August 2022, by [section 34(3)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3192226"></a>
 
 ### 12C Notice of consequences of final warning
 
-[Sections 86C(7)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023016) and [86E(9)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023018), Sentencing Act 2002
-
-Case No:
-
-**Note:** In this notice, **serious violent offence** means any of the offences listed in the definition of that expression in [section 86A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002 (a copy of the definition of serious violent offence is attached).
-
-###### To \[*full name, address, and occupation of defendant*\]
-
-- (1) On \[*date*\], you were convicted of the following serious violent offence(s): \[*list offences*\].
-- (2) You had a record of a first warning at the time you committed the offence(s).
-- (3) I have therefore given you a final warning, in which I warned you of the consequences if you are convicted of any serious violent offence committed after that final warning.
-- (4) This notice records in writing the consequences that I explained to you.
-
-###### Consequences of final warning
-
-If you are convicted of any serious violent offence (except murder or manslaughter) committed after you received the final warning, you will either be—
-
-- (a) sentenced to the maximum term of imprisonment for that offence. You will serve that sentence without parole unless that would be manifestly unjust; or
-- (b) sentenced to preventive detention. You will serve a minimum term of imprisonment of at least the length of the maximum term of imprisonment for the offence, unless that would be manifestly unjust. In that case, the Judge must specify the minimum term of imprisonment that you will serve.
-
-If you are convicted of a murder committed after you received the final warning, you will be sentenced to imprisonment for life. You must serve the life sentence without parole unless it would be manifestly unjust to do so. If you receive a life sentence without parole, you will not be released from prison.
-
-If serving the life sentence without parole would be manifestly unjust, the Judge must impose a minimum term of imprisonment of at least 20 years unless that would also be manifestly unjust. In that case, the Judge must specify the minimum term of imprisonment that you will serve.
-
-If you are convicted of manslaughter committed after you received the final warning, you will be sentenced to imprisonment for life. The Judge must impose a minimum term of imprisonment of at least 20 years unless that would be manifestly unjust. In that case, the Judge must impose a minimum term of imprisonment of at least 10 years.
-
-Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
-
-Signature:
-
-(Judge)
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 12C: inserted, on 26 August 2010, by [regulation 6](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124930) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
+- Schedule form 12C: revoked, on 16 August 2022, by [section 34(3)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3192227"></a>
 
 ### 12D Notice of cancellation of warning
 
-[Section 86F(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023019), Sentencing Act 2002
-
-Case No:
-
-**Note:** In this notice, **serious violent offence** means any of the offences listed in the definition of that expression in [section 86A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002 (a copy of the definition of serious violent offence is attached).
-
-###### To \[*full name, address, and occupation of defendant*\]
-
-- (1) On \[*date*\], you were convicted of the following serious violent offence(s): \[*list offences*\].
-- (2) *For this paragraph select the statement that applies.*
-
-  On that occasion, the court gave you a first/final\* warning, which warned you of the consequences if you were convicted of another serious violent offence committed after that warning.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (3) On \[*date*\], your appeal against your conviction(s) for the offences for which you received your first/final\* warning was allowed and your conviction was/convictions were\* quashed.
-- (4) The court has therefore ordered that the record of the first/final\* warning be cancelled.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (5) You no longer have a record of a first/final\* warning.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
-
-Signature:
-
-(Judge)
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 12D: inserted, on 26 August 2010, by [regulation 6](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124930) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
+- Schedule form 12D: revoked, on 16 August 2022, by [section 34(3)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3192228"></a>
 
 ### 12E Notice of substituted warning
 
-[Section 86F(5)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023019), Sentencing Act 2002
-
-Case No:
-
-**Note:** In this form, **serious violent offence** means any of the offences listed in the definition of that expression in [section 86A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002 (a copy of the definition of serious violent offence is attached).
-
-###### To \[*full name, address, and occupation of defendant*\]
-
-- (1) On \[*conviction date*\], you were convicted of the following serious violent offence(s): \[*list offences*\].
-- (2) On that occasion, you were given a final warning because you had a record of a first warning when you committed the offence(s).
-- (3) On \[*date*\], your appeal against your conviction(s) for the offence(s) for which you received your first warning was allowed and your conviction was/convictions were\* quashed.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (4) The court ordered that a first warning replace your final warning. The first warning is deemed to have taken effect on \[*conviction date*\].
-- (5) This notice records in writing the consequences if you are convicted of any serious violent offence committed after that first warning.
-
-###### Consequences of first warning
-
-If you are convicted of any serious violent offence (except murder) committed after you received the first warning, you will receive a final warning. In addition, if the Judge imposes a sentence of imprisonment for that offence (other than life imprisonment for manslaughter, or preventive detention), then you will serve that sentence without parole or early release.
-
-If you are convicted of a murder committed after you receive the first warning, you will be sentenced to imprisonment for life. You must serve the life sentence without parole unless it would be manifestly unjust to do so. If you receive a life sentence without parole, you will not be released from prison. If serving the sentence without parole would be manifestly unjust, the Judge must specify the minimum term of imprisonment you will serve.
-
-Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
-
-Signature:
-
-(Judge)
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 12E: inserted, on 26 August 2010, by [regulation 6](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124930) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
+- Schedule form 12E: revoked, on 16 August 2022, by [section 34(3)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3192229"></a>
 
 ### 12F Order that offender serve full term of imprisonment
 
-[Sections 86C(4)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023016), [86D(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023017), [86E(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023018), and [103(2A)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499), Sentencing Act 2002
+[Sections 86](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450) and [103](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499), Sentencing Act 2002
 
 *Complete this form and attach it to [form 9](#DLM132900) (warrant of commitment)*
 
@@ -1542,31 +1422,12 @@ Case No:
   | --- |
   | \*Select one. |
 
-- (2) *For this paragraph select the statement that applies.*
-
-  I am satisfied that [section 86C(4)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023016) of the Sentencing Act 2002 applies to the offender.
-
-  ***or***
-
-  I am satisfied that [section 86D(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023017) of the Sentencing Act 2002 applies to the offender.
-
-  ***or***
-
-  I am satisfied that [section 86E(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023018) of the Sentencing Act 2002 applies to the offender.
-
-  ***or***
-
-  I consider that [section 103(2A)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499) applies to the offender and no minimum term of imprisonment would be sufficient to satisfy any or all of the following purposes:
-
+- (2) I consider that [section 103(2A)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499) applies to the offender and no minimum term of imprisonment would be sufficient to satisfy any or all of the following purposes:
   - (•) holding the offender accountable for the harm done to the victim and the community by the offending:
   - (•) denouncing the conduct in which the offender was involved:
   - (•) deterring the offender or other persons from committing the same or a similar offence:
   - (•) protecting the community from the offender.
-- (3) The court orders, under [section 86C(4)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023016)/[86D(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023017)/[86E(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023018)/ [103(2A)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499)\* of the Sentencing Act 2002, that the offender must serve the full term of imprisonment.
-
-  |  |
-  | --- |
-  | \*Select one. |
+- (3) The court orders, under [section 103(2A)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002, that the offender must serve the full term of imprisonment.
 
 Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
 
@@ -1577,6 +1438,10 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule form 12F: inserted, on 26 August 2010, by [regulation 6](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124930) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
+- Schedule form 12F heading: amended, on 16 August 2022, by [section 34(4)(a)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Schedule form 12F: amended, on 16 August 2022, by [section 34(4)(b)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Schedule form 12F: amended, on 16 August 2022, by [section 34(4)(c)(i)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Schedule form 12F: amended, on 16 August 2022, by [section 34(4)(c)(ii)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
 
@@ -2300,25 +2165,29 @@ Address for service: \[*address*\].
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 June 2002.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Sentencing Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Sentencing Regulations 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Three Strikes Legislation Repeal Act 2022 (2022 No 40): [sections 33](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS687142), [34](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044)
 
 [Sentencing (Family Violence) Amendment Regulations 2019](../2019/98-sentencing-family-violence-amendment-regulations-2019.md#LMS195305) (LI 2019/98)
 
