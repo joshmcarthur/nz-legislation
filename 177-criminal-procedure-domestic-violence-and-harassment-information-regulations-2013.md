@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Criminal Procedure (Transfer of Information) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/177/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/177/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 16 August 2022
 
 **Former title:** Criminal Procedure (Domestic Violence and Harassment Information) Regulations 2013
 
@@ -24,9 +24,9 @@ At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -122,7 +122,7 @@ These regulations come into force on 1 July 2013.
 
 **restraining order** has the same meaning as in [section 2](../../../act/public/1997/92-harassment-act-1997.md#DLM417085) of the Harassment Act 1997
 
-**violent offence** has the meaning given to serious violent offence by [section 86A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002.
+**specified violent offence** has the same meaning as in [section 4](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228058) of the Victims’ Orders Against Violent Offenders Act 2014.
 
 (2) Any term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
@@ -152,7 +152,8 @@ These regulations come into force on 1 July 2013.
 - Regulation 3(1) **relevant court** paragraph (c): inserted, on 1 January 2015, by [regulation 5(1)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312209) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
 - Regulation 3(1) **respondent**: inserted, on 1 September 2015, by [regulation 4](../2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md#DLM6513668) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2015 (LI 2015/154).
 - Regulation 3(1) **respondent**: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
-- Regulation 3(1) **violent offence**: inserted, on 1 January 2015, by [regulation 5(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312209) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+- Section 3(1) **specified violent offence**: inserted, on 16 August 2022, by [section 28](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560036) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 3(1) **violent offence**: revoked, on 16 August 2022, by [section 28](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560036) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Regulation 3(3): inserted, on 1 July 2019, by [regulation 4(5)](../2019/92-criminal-procedure-transfer-of-information-amendment-regulations-2019.md#LMS195240) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2019 (LI 2019/92).
 
 </details>
@@ -446,9 +447,9 @@ SR 1958/38 [r 15U](../1958/38-summary-proceedings-regulations-1958.md#DLM11643)
 
 (3) If this regulation applies, the Registrar of the office of the court may—
 
-- (a) access and search the case management system for details of the person’s violent offence conviction and the sentence imposed in connection with that conviction; and
+- (a) access and search the case management system for details of the person’s specified violent offence conviction and the sentence imposed in connection with that conviction; and
 - (b) extract from the case management system the entry or entries in the permanent court record that relate to the conviction and to the sentence and make a certified copy of any entry; and
-- (c) extract from the case management system details of the victim of the violent offence.
+- (c) extract from the case management system details of the victim of the specified violent offence.
 
 <details><summary>Amendment history</summary>
 
@@ -457,6 +458,8 @@ SR 1958/38 [r 15U](../1958/38-summary-proceedings-regulations-1958.md#DLM11643)
 - Regulation 8A(2): amended, on 1 July 2019, by [regulation 10(2)(a)](../2019/92-criminal-procedure-transfer-of-information-amendment-regulations-2019.md#LMS195254) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2019 (LI 2019/92).
 - Regulation 8A(2): amended, on 1 July 2019, by [regulation 10(2)(b)](../2019/92-criminal-procedure-transfer-of-information-amendment-regulations-2019.md#LMS195254) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2019 (LI 2019/92).
 - Regulation 8A(3): amended, on 1 July 2019, by [regulation 10(3)](../2019/92-criminal-procedure-transfer-of-information-amendment-regulations-2019.md#LMS195254) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2019 (LI 2019/92).
+- Section 8A(3)(a): amended, on 16 August 2022, by [section 29](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560037) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 8A(3)(c): amended, on 16 August 2022, by [section 29](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560037) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
 
@@ -476,25 +479,29 @@ SR 1958/38 [r 15U](../1958/38-summary-proceedings-regulations-1958.md#DLM11643)
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 May 2013.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Criminal Procedure (Transfer of Information) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Criminal Procedure (Transfer of Information) Regulations 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Three Strikes Legislation Repeal Act 2022 (2022 No 40): [sections 28–29](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560036)
 
 [Criminal Procedure (Transfer of Information) Amendment Regulations 2019](../2019/92-criminal-procedure-transfer-of-information-amendment-regulations-2019.md#LMS195224) (LI 2019/92)
 
