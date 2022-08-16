@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2022-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2022
+**Version as at:** 16 August 2022
 
 **Assent:** 29 November 1983
 
@@ -1811,7 +1811,7 @@ A person is disqualified from holding a firearms licence if—
 
 - (a) the person has, within the previous 10 years, been convicted, or been released from custody after being convicted, of any of the following offences:
   - (i) an offence under [section 16(4)](#DLM72903), [16A](#LMS187154), [44A](#LMS187311), [50A](#LMS187383), [50D](#LMS187499), [51A](#LMS187389), [53A](#LMS187440), [54](#DLM73303), [54A](#LMS187445), [55](#DLM73305), [55A](#LMS187449), [55D](#LMS368839), [55E](#LMS368840), or [55F](#LMS368841):
-  - (ii) a serious violent offence as defined in [section 86A](../2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002:
+  - (ii) a specified violent offence as defined in [section 4](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228058) of the Victims’ Orders Against Violent Offenders Act 2014:
   - (iii) an offence under [section 92](../1961/43-crimes-act-1961.md#DLM328572), [98](../1961/43-crimes-act-1961.md#DLM328579), [98A](../1961/43-crimes-act-1961.md#DLM328596), [189A](../1961/43-crimes-act-1961.md#LMS138999), [199](../1961/43-crimes-act-1961.md#DLM329398), [202C](../1961/43-crimes-act-1961.md#DLM329725), [238](../1961/43-crimes-act-1961.md#DLM330268), [267(1)](../1961/43-crimes-act-1961.md#DLM330497), [269(1) and (3)](../1961/43-crimes-act-1961.md#DLM330702), or [306](../1961/43-crimes-act-1961.md#DLM330785) of the Crimes Act 1961:
   - (iv) an offence under [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222), [9](../1975/116-misuse-of-drugs-act-1975.md#DLM436264), [10](../1975/116-misuse-of-drugs-act-1975.md#DLM436266), [11](../1975/116-misuse-of-drugs-act-1975.md#DLM436271), [12](../1975/116-misuse-of-drugs-act-1975.md#DLM436276), [12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279), [12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281), or [12F](../1975/116-misuse-of-drugs-act-1975.md#LMS102532) of the Misuse of Drugs Act 1975; or
 - (b) the person has, or has had within the previous 10 years, a protection order, other than a temporary order, made against them under—
@@ -1821,6 +1821,7 @@ A person is disqualified from holding a firearms licence if—
 <details><summary>Amendment history</summary>
 
 - Section 22H: inserted, on 24 December 2020, by [section 39](../2020/23-arms-legislation-act-2020.md#LMS256674) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 22H(a)(ii): replaced, on 16 August 2022, by [section 12](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560007) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
 
@@ -6266,6 +6267,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Three Strikes Legislation Repeal Act 2022 (2022 No 40): [section 12](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560007)
 
 Maritime Powers Act 2022 (2022 No 23): [section 48](../2022/23-maritime-powers-act-2022.md#LMS424635)
 
