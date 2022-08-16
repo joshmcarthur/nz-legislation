@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2022-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2022
+**Version as at:** 16 August 2022
 
 **Assent:** 17 October 2011
 
@@ -3846,13 +3846,14 @@ If a retrial or rehearing is ordered—
 (4) In this section, the term **sentence** includes—
 
 - (a) an order, and references to the imposition of a sentence include references to the making of an order:
-- (b) a record of first warning (within the meaning of [section 86A](../2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002) and a record of final warning (within the meaning of that section), and references to the imposition of a sentence include references to the giving and recording of a warning of either kind.
+- (b) *\[Repealed\]*
 
 1957 No 87 [s 77](../1957/87-summary-proceedings-act-1957.md#DLM311848); 1961 No 43 [s 372](../1961/43-crimes-act-1961.md#DLM331761)
 
 <details><summary>Amendment history</summary>
 
 - Section 180(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 180(4)(b): repealed, on 16 August 2022, by [section 14](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560010) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
 </details>
 
@@ -8090,11 +8091,11 @@ OIC SR 2013/162 2015-07-01
 
 2014 No 71 [s 4](../2014/71-passports-amendment-act-2014.md#DLM6316025)
 
-2023-01-01
+2024-11-26
 
 [Criminal Procedure Act 2011](#DLM3359902)
 
-This section and Schedule 1AB repealed; see subsection (4)
+This section and Schedule 1AB repealed; see subsection (4). amends note updated for section 410A in relation to when the COVID-19 Public Health Response Act 2020 will be repealed. date 26 November 2024 as section 3 of that Act was replaced by section 4 of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022. which states that the COVID-19 Public Health Response Act 2020 will be repealed on the close of 2 years of when the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 was assented, which was 25 November 2022
 
 <details><summary>Amendment history</summary>
 
@@ -17738,6 +17739,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Three Strikes Legislation Repeal Act 2022 (2022 No 40): [section 14](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560010)
 
 COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16): [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839)
 
