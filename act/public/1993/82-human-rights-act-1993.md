@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2022-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 18 August 2022
 
 **Assent:** 10 August 1993
 
@@ -1843,6 +1843,23 @@ being matter or words likely to excite hostility against or bring into contempt 
 <details><summary>Amendment history</summary>
 
 - Section 63(2)(k): inserted, on 3 July 2015, by [section 38](../2015/63-harmful-digital-communications-act-2015.md#DLM5711882) of the Harmful Digital Communications Act 2015 (2015 No 63).
+
+</details>
+
+<a id="LMS738902"></a>
+
+#### 63A Conversion practices
+
+(1) It is unlawful for any person to—
+
+- (a) perform a conversion practice on any other person; or
+- (b) arrange for a conversion practice to be performed on any other person.
+
+(2) In this section, **conversion practice** has the same meaning as in [section 5](../2022/1-conversion-practices-prohibition-legislation-act-2022.md#LMS487215) of the Conversion Practices Prohibition Legislation Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Section 63A: inserted, on 18 August 2022, by [section 15](../2022/1-conversion-practices-prohibition-legislation-act-2022.md#LMS499711) of the Conversion Practices Prohibition Legislation Act 2022 (2022 No 1).
 
 </details>
 
@@ -5552,6 +5569,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207)
 
 [Human Rights (Disability Assist Dogs Non-Discrimination) Amendment Act 2022](../2022/18-human-rights-disability-assist-dogs-non-discrimination-amendment-act-2022.md#LMS477414) (2022 No 18)
+
+Conversion Practices Prohibition Legislation Act 2022 (2022 No 1): [section 15](../2022/1-conversion-practices-prohibition-legislation-act-2022.md#LMS499711)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
