@@ -10,9 +10,9 @@ gazetted: "2020-08-13"
 
 # Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/206/en/2022-04-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/206/en/2022-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 April 2022
+**Version as at:** 25 August 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -570,12 +570,9 @@ Members of Parliament cease to hold office at the close of polling day. However,
 
 #### 40A Additional accommodation support for unavoidable circumstances beyond member’s control
 
-(1) This clause applies if—
+(1) This clause applies if a member of Parliament (including the Prime Minister, the Speaker, the Deputy Speaker, or a Minister) is temporarily unable to use their usual accommodation (home base or continuous accommodation), whether within or outside the Wellington commuting area, and must use alternative accommodation because of a circumstance that is unavoidable, beyond their control, and associated with their role and functions as a member of Parliament.
 
-- (a) a member of Parliament (including the Prime Minister, the Speaker, the Deputy Speaker, or a Minister) receives a continuous accommodation payment in respect of Wellington accommodation; and
-- (b) the member is temporarily unable to use their continuous Wellington accommodation and must use alternative Wellington accommodation because of a circumstance that is unavoidable and beyond the member’s control.
-
-(2) If this clause applies, a non-continuous accommodation payment in respect of the alternative Wellington accommodation for the period that the member is unable to use their continuous Wellington accommodation may be authorised.
+(2) If this clause applies, a non-continuous accommodation payment in respect of the alternative accommodation for the period during which they are unable to use their usual accommodation may be authorised.
 
 (3) The maximum non-continuous accommodation payment that may be authorised under this clause is the same as the maximum amount specified in [clause 18(3)(a)](#LMS388338), [22(2)(a)](#LMS388345), [28(2)(a)](#LMS388353), or [34(1)](#LMS388362) (whichever applies to the member).
 
@@ -584,6 +581,8 @@ Members of Parliament cease to hold office at the close of polling day. However,
 <details><summary>Amendment history</summary>
 
 - Section 40A: inserted (with effect on 1 February 2022), on 28 April 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/124-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2022 (SL 2022/124).
+- Section 40A(1): replaced (with effect on 1 February 2022), on 25 August 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/236-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination (No 2) 2022 (SL 2022/236).
+- Section 40A(2): replaced (with effect on 1 February 2022), on 25 August 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/236-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination (No 2) 2022 (SL 2022/236).
 
 </details>
 
@@ -965,6 +964,7 @@ Len Cook,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination (No 2) 2022**
 - **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2022**
 - **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2020**
 
@@ -1045,6 +1045,7 @@ A new clause has been inserted into the determination to entitle a spouse or par
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination (No 2) 2022**
 - **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2022**
 - **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2020**
 
@@ -1069,6 +1070,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/236-members-of-parliament-accommodation-services-for-members-and-travel-services.md) (SL 2022/236)
 
 [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/124-members-of-parliament-accommodation-services-for-members-and-travel-services.md) (SL 2022/124)
 
