@@ -10,9 +10,9 @@ gazetted: "2022-06-09"
 
 # Local Government Members (2022/23) Determination 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/178/en/2022-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/178/en/2022-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 July 2022
+**Version as at:** 25 August 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -231,6 +231,17 @@ For the purposes of payment of allowances under [clauses 11 to 14](https://githu
 
 (4) However, if a member of a local authority travels from a place where the member permanently or temporarily resides that is outside the local authority area, to the local authority area on local authority business, the member is only eligible for a vehicle-kilometre allowance for eligible travel after the member crosses the boundary of the local authority area.
 
+(5) Subclause (4) does not apply to the payment of a vehicle-kilometre allowance by a local authority to a member who permanently or temporarily resides outside the local authority area if—
+
+- (a) the member’s primary place of residence was outside the local authority area at the time of the local election, or an exceptional circumstance beyond the member’s control requires them to move outside the local authority area; and
+- (b) the Remuneration Authority determines, on an application from the member and having considered the recommendation of the mayor or regional council chairperson, that subclause (4) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(5): inserted (with effect on 1 July 2022), on 25 August 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/238-local-government-members-2022-23-amendment-determination-no-2-2022.md) of the Local Government Members (2022/23) Amendment Determination (No 2) 2022 (SL 2022/238).
+
+</details>
+
 <a id="LMS702498"></a>
 
 #### 12 Travel-time allowance
@@ -250,9 +261,20 @@ For the purposes of payment of allowances under [clauses 11 to 14](https://githu
 - (a) after the member crosses the boundary of the local authority area; and
 - (b) after the first hour of eligible travel time within the local authority area.
 
+(4A) Subclause (4) does not apply to the payment of a travel-time allowance by a local authority to a member who permanently or temporarily resides outside the local authority area if—
+
+- (a) the member’s primary place of residence was outside the local authority area at the time of the local election, or an exceptional circumstance beyond the member’s control requires them to move outside the local authority area; and
+- (b) the Remuneration Authority determines, on an application from the member and having considered the recommendation of the mayor or regional council chairperson, that subclause (4) does not apply.
+
 (5) The maximum total amount of travel-time allowance that a member may be paid for eligible travel in a 24-hour period is 8 hours.
 
 (6) Despite subclause (1), the Chatham Islands Council may pay the Mayor of the Chatham Islands Council an allowance for eligible travel time.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(4A): inserted (with effect on 1 July 2022), on 25 August 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/238-local-government-members-2022-23-amendment-determination-no-2-2022.md) of the Local Government Members (2022/23) Amendment Determination (No 2) 2022 (SL 2022/238).
+
+</details>
 
 <a id="LMS702501"></a>
 
@@ -4617,6 +4639,7 @@ Dallas Welch,<br>Member.
 
 **Note: the following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Members (2022/23) Amendment Determination (No 2) 2022**
 - **Local Government Members (2022/23) Amendment Determination 2022**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
@@ -4663,7 +4686,7 @@ The fee paid to a chairperson of a hearing (*[clause 15](#LMS702504)*) has been 
 
 In their submissions, councils advised that the hearing times (*[clause 6](#LMS702479)*) for formal meetings have become relatively shorter in comparison with the preparation work that councillors are required to undertake. Consequently, the Authority has removed the time constraint placed on preparing for hearings.
 
-In making this determination for the remuneration of elected members of local authorities, local boards, and community boards listed in [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002, the Authority had regard to the mandatory criteria listed in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule and the criteria listed in [sections 18](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16163)and [18A](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM2645400) of the Remuneration Authority 1977.
+In making this determination for the remuneration of elected members of local authorities, local boards, and community boards listed in [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002, the Authority had regard to the mandatory criteria listed in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule and the criteria listed in [sections 18](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16163) and [18A](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM2645400) of the Remuneration Authority 1977.
 
 **Governance remuneration pools: table 1**
 
@@ -4855,6 +4878,7 @@ However, if a council has delegated significant powers and functions to a commun
 
 **Note: the preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Members (2022/23) Amendment Determination (No 2) 2022**
 - **Local Government Members (2022/23) Amendment Determination 2022**
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -4878,5 +4902,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government Members (2022/23) Amendment Determination (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/238-local-government-members-2022-23-amendment-determination-no-2-2022.md) (SL 2022/238)
 
 [Local Government Members (2022/23) Amendment Determination 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/217-local-government-members-2022-23-amendment-determination-2022.md) (SL 2022/217)
