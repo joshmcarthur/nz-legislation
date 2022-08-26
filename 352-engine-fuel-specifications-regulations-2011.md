@@ -10,9 +10,9 @@ gazetted: "2011-10-06"
 
 # Engine Fuel Specifications Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/352/en/2017-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/352/en/2022-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 October 2017
+**Version as at:** 26 August 2022
 
 Jerry Mateparae, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 3rd day of October 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 35](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM195052) of the Energy (Fuels, Levies, and References) Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 35](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM195052) of the [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -80,6 +80,8 @@ These regulations apply to all petrol, diesel, biodiesel, and ethanol, and blend
 
 **additive** means a substance added to fuel in trace or small quantities in order to bring about specific benefits
 
+**Annex VI** means Annex VI of MARPOL (regulations for the prevention of air pollution from ships)
+
 **Auckland and Northland** means the area contained within the Auckland Council and Northland Regional Council boundaries
 
 **autumn** means, in [Schedule 1](#DLM4044783), 1 April to 31 May (inclusive)
@@ -88,10 +90,14 @@ These regulations apply to all petrol, diesel, biodiesel, and ethanol, and blend
 
 **biofuel** means any gaseous or liquid fuel produced from biomass that can be used as a fuel for engines
 
+**bunker delivery note** or **BDN**, in relation to marine fuel oils, is a document that meets the requirements specified in [regulation 20B](#LMS742609)
+
 **diesel**—
 
 - (a) means a refined petroleum distillate, or other liquid hydrocarbon fuel, having a viscosity and distillation range that is intermediate between those of kerosene and light lubricating oil, whether or not it contains additives, and that is intended for use as fuel in compression-ignition internal combustion engines; and
 - (b) includes diesel containing up to 5% biodiesel by volume
+
+**distillate fuel** means fuel categorised in table 1 of ISO 8217 that is used as marine fuel oil
 
 **DVPE** means dry vapour pressure equivalent
 
@@ -101,7 +107,12 @@ These regulations apply to all petrol, diesel, biodiesel, and ethanol, and blend
 
 **fuel ethanol E85** means a blend of petrol and ethanol, containing not less than 70% ethanol by volume and not more than 85% ethanol by volume, intended for use in dedicated E85 spark-ignition internal combustion engines
 
-**marine use** means the use or intended use of diesel on a boat or ship
+**marine fuel oil** means any engine fuel other than petrol delivered to a ship, and intended for combustion purposes for propulsion or operation on board a ship, including gas, distillate, and residual fuels
+
+**MARPOL**—
+
+- (a) means the International Convention for the Prevention of Pollution from Ships, 1973, as modified by the Protocol of 1978 relating to the convention; and
+- (b) includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
 **methanol** means methyl alcohol or the chemical component CH<sub>3</sub>OH, whether or not it contains additives, intended for blending with petrol for use as a fuel in spark-ignition internal combustion engines
 
@@ -124,9 +135,13 @@ These regulations apply to all petrol, diesel, biodiesel, and ethanol, and blend
 
 **regular grade petrol** means petrol supplied as having a research octane number of at least 91.0 but less than 95.0
 
+**residual fuel** means fuel categorised in table 2 of ISO 8217 that is used as marine fuel oil
+
 **retail sale** means a sale to an end user who has no written supply agreement or written contract with the supplier in respect of the sale; and **non-retail sale** has an opposite meaning
 
 **Secretary** has the same meaning as it has in [section 1B](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM1660100) of the Energy (Fuels, Levies, and References) Act 1989
+
+**ship**, for the purposes of implementing Annex VI, means a ship within the meaning of Article 2(4) of MARPOL
 
 **spring** means, in [Schedule 1](#DLM4044783), 1 September to 30 November (inclusive)
 
@@ -158,13 +173,21 @@ These regulations apply to all petrol, diesel, biodiesel, and ethanol, and blend
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5(1) **Annex VI**: inserted, on 26 August 2022, by [regulation 4(2)](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558886) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+- Regulation 5(1) **bunker delivery note** or **BDN**: inserted, on 26 August 2022, by [regulation 4(2)](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558886) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+- Regulation 5(1) **distillate fuel**: inserted, on 26 August 2022, by [regulation 4(2)](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558886) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
 - Regulation 5(1) **DVPE**: inserted, on 2 October 2017, by [regulation 4(1)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404146) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
 - Regulation 5(1) **fuel ethanol E85**: inserted, on 2 October 2017, by [regulation 4(1)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404146) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
+- Regulation 5(1) **marine use**: revoked, on 26 August 2022, by [regulation 4(1)](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558886) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+- Regulation 5(1) **marine fuel oil**: inserted, on 26 August 2022, by [regulation 4(2)](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558886) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+- Regulation 5(1) **MARPOL**: inserted, on 26 August 2022, by [regulation 4(2)](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558886) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
 - Regulation 5(1) **methanol**: inserted, on 2 October 2017, by [regulation 4(1)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404146) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
 - Regulation 5(1) **methyl tertiary butyl ether**: inserted, on 2 October 2017, by [regulation 4(1)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404146) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
 - Regulation 5(1) **other oxygenates**: revoked, on 2 October 2017, by [regulation 4(2)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404146) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
 - Regulation 5(1) **oxygenate**: inserted, on 2 October 2017, by [regulation 4(1)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404146) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
 - Regulation 5(1) **oxygenates**: revoked, on 2 October 2017, by [regulation 4(2)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404146) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
+- Regulation 5(1) **residual fuel**: inserted, on 26 August 2022, by [regulation 4(2)](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558886) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+- Regulation 5(1) **ship**: inserted, on 26 August 2022, by [regulation 4(2)](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558886) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
 - Regulation 5(1) **total oxygen**: inserted, on 2 October 2017, by [regulation 4(1)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404146) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
 
 </details>
@@ -265,6 +288,21 @@ The biodiesel component of any blend of diesel and biodiesel must have propertie
 #### 11 Engine fuel sold by retail sale that is advertised with superior or additional properties
 
 Engine fuel that is advertised as having properties that are superior or in addition to the regulated limits must conform to those advertised properties when tested by the test methods specified in the schedules or, in the case of an additional property, by a suitable and recognised international method.
+
+<a id="LMS742559"></a>
+
+#### 11A Requirements relating to marine fuel oil sold by retail sale
+
+Marine fuel oil must—
+
+- (a) be fit for common purposes; and
+- (b) have properties that conform to the limits specified in [Schedule 2](#DLM4044790) when tested by the methods specified in that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 26 August 2022, by [regulation 5](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558888) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+
+</details>
 
 <a id="DLM4044762"></a>
 
@@ -377,6 +415,30 @@ Biodiesel must have properties that conform to the limits specified in [Schedule
 - (b) have an acid value maximum of 0.1 + X%/250 mg KOH/g when measured by ASTM D664 (where **X** is the percentage by volume of biodiesel in the blend); and
 - (c) have a water content maximum of 200 + 3X% mg/kg when measured by IP 438 (where **X** is the percentage by volume of biodiesel in the blend).
 
+<a id="LMS742590"></a>
+
+#### 17A Requirements relating to marine fuel oil sold by non-retail sale
+
+(1) Marine fuel oil must—
+
+- (a) be fit for common purposes; and
+- (b) have properties that conform to the limits specified, or calculated in accordance with the requirements referred to, in table 1 of [Schedule 5](#LMS742703) when tested by the methods specified in the relevant table in that schedule.
+
+(2) Every supplier of marine fuel oil for non-retail sale must disclose the kinematic viscosity and density of the marine fuel oil in accordance with the information requirements referred to in table 4 of [Schedule 5](#LMS742703).
+
+(3) It is sufficient for marine fuel oil sold by non-retail sale to comply with the requirements of this regulation, regardless of the nature of the marine fuel oil.
+
+(4) In this regulation, **disclose** means providing the information required—
+
+- (a) at the time of sale of the marine fuel oil; and
+- (b) in a manner such that a consumer can reasonably access and understand the information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17A: inserted, on 26 August 2022, by [regulation 6](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558989) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+
+</details>
+
 <a id="DLM4044771"></a>
 
 ## Part 4 General provisions
@@ -488,6 +550,8 @@ Biodiesel must have properties that conform to the limits specified in [Schedule
 
 (1) The sampling requirements for obtaining a representative sample of engine fuel for testing by the test methods set out in these regulations are referred to in BS EN 228 and BS EN 590.
 
+(1A) However, nothing in subsection (1) applies to marine fuel oils (*see* [regulation 20C](#LMS742611) for sampling requirements, and [regulation 20D](#LMS742613) for testing requirements, relating to marine fuel oils).
+
 (2) In the event of a dispute as to the appropriate value, nature, or rating of any of the properties listed in the schedules or referred to in these regulations, the relevant procedures specified in ISO 4259 must be used to interpret the laboratory results.
 
 (3) Any of the following persons may, in writing, request the Secretary to agree to the use of an alternative test method to any of those specified in the schedules:
@@ -503,6 +567,85 @@ Biodiesel must have properties that conform to the limits specified in [Schedule
 - (a) an engine fuel importer; or
 - (b) a wholesale supplier or retailer of engine fuel; or
 - (c) a producer of engine fuel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1A): inserted, on 26 August 2022, by [regulation 7](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS594437) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+
+</details>
+
+<a id="LMS742607"></a>
+
+#### 20A Application of regulations 20B to 20D
+
+[Regulations 20B to 20D](#LMS742609) apply—
+
+- (a) only to ships of 400 gross tonnage or more; and
+- (b) only to marine fuel oils that are not in gaseous form.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20A: inserted, on 26 August 2022, by [regulation 8](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS559826) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+
+</details>
+
+<a id="LMS742609"></a>
+
+#### 20B Requirements for bunker delivery note or BDN
+
+(1) Every wholesale supplier or retailer of marine fuel oils delivering marine fuel oils to ships must complete a bunker delivery note in accordance with, and containing all the information referred to in, [Schedule 6](#LMS742722).
+
+(2) Every wholesale supplier or retailer of marine fuel oils delivering marine fuel oils to ships must—
+
+- (a) keep, for a period of not less than 3 years, a copy of every bunker delivery note; and
+- (b) make a bunker delivery note available for inspection and verification, at all reasonable times, when the Secretary so requests in writing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20B: inserted, on 26 August 2022, by [regulation 8](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS559826) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+
+</details>
+
+<a id="LMS742611"></a>
+
+#### 20C Requirements for representative sample of marine fuel oils
+
+(1) Every wholesale supplier or retailer of marine fuel oils delivering marine fuel oils to ships must ensure every bunker delivery note is associated with, or accompanied by, a representative sample of marine fuel oil.
+
+(2) The sample of marine fuel oil must be obtained in accordance with current applicable guidance issued by or on behalf of the International Maritime Organization.
+
+(3) On completion of bunkering operations, every representative sample of marine fuel oil must be sealed and signed by—
+
+- (a) the supplier’s representative; and
+- (b) the master of the ship or the ship’s officer in charge of the bunkering operation.
+
+(4) Every representative sample of marine fuel oil and associated BDN must be delivered by the supplier’s representative to—
+
+- (a) the master of the ship; or
+- (b) the ship’s officer in charge of the bunkering operation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20C: inserted, on 26 August 2022, by [regulation 8](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS559826) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+
+</details>
+
+<a id="LMS742613"></a>
+
+#### 20D Testing for marine fuel oils
+
+(1) For the purposes of completing a bunker delivery note, suppliers of marine fuel oils must ensure that density and sulphur levels of marine fuel oils are tested in accordance with the following corresponding standards:
+
+- (a) density levels—ISO 3675, ISO 12185, ASTM D1298, or ASTM D4052:
+- (b) sulphur levels—ISO 8754, ISO 14596, or ASTM D4294.
+
+(2) Information relating to the density and sulphur content of marine fuel oil recorded in a bunker delivery note is considered acceptable if, on testing the marine fuel oil on board a ship, the density and sulphur content is found to be compliant with the requirements of [Schedule 2](#DLM4044790) or [5](#LMS742703) (as relevant).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20D: inserted, on 26 August 2022, by [regulation 8](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS559826) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+
+</details>
 
 <a id="DLM4044780"></a>
 
@@ -523,11 +666,16 @@ A person authorised by the Secretary to take samples or to conduct testing of en
 A person commits an offence and is liable on conviction to a fine not exceeding $10,000 who—
 
 - (a) supplies, or makes available for supply, any engine fuel other than in accordance with [regulations 7 to 19](#DLM4044757); or
-- (b) fails to comply with a request made under [regulation 20(5)](#DLM4044779).
+- (b) fails to comply with a request made under [regulation 20(5)](#DLM4044779); or
+- (c) recklessly alters marine fuel oil in a way that it no longer conforms to the declaration in the bunker delivery note completed in accordance with item 10 of [Schedule 6](#LMS742722); or
+- (d) supplies, or makes available for supply, any marine fuel oil other than in accordance with [regulations 20B to 20D](#LMS742609).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Regulation 22(b): replaced, on 26 August 2022, by [regulation 9](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS594834) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+- Regulation 22(c): inserted, on 26 August 2022, by [regulation 9](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS594834) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+- Regulation 22(d): inserted, on 26 August 2022, by [regulation 9](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS594834) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
 
 </details>
 
@@ -619,7 +767,7 @@ The [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthu
 
 ## Schedule 2 Requirements for diesel
 
-[rr 9](#DLM4044759), [15](#DLM4044766), [17(3)](#DLM4044768), [18(4A)(a)](#DLM4044772)
+[rr 9](#DLM4044759), [11A](#LMS742559), [15](#DLM4044766), [17(3)](#DLM4044768), [18(4A)(a)](#DLM4044772)
 
 | **Property** | **Limits** | **Test method** |
 | --- | --- | --- |
@@ -630,8 +778,8 @@ The [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthu
 | Water content (mg/kg) | 200 maximum | IP 438 |
 | Total contamination (mg/kg) | 24 maximum | ASTM D6217 |
 | Colour (ASTM colour) | 3.0 maximum | ASTM D1500 |
-| Cloud point (°C) and cold filter plugging point (°C) (footnote: These are maximum criteria; cold flow properties of a fuel must be fit for common purposes in the region and the season in which it is sold. Diesel that complies with the previous season's quality, and that is stored in a filling-station tank to which fewer than 3 deliveries of diesel have been made since 6 weeks before the beginning of the season, is regarded as complying with this specification for up to 6 weeks after the beginning of the season. Sales for marine use may be summer grade at any time of the year.) | Summer maxima: Auckland and Northland: +6 cloud point; rest of New Zealand: +4 cloud point.<br>Winter maxima: +2 cloud point and –6 cold filter plugging point | Cloud point: ASTM D5773 Cold filter plugging point: IP 309 |
-| Sulphur (footnote: The limit for sulphur does not apply to sale for marine use. *See also* regulation 15(2).) (mg/kg) | 10 maximum | IP 497 or ASTM D5453 |
+| Cloud point (°C) and cold filter plugging point (°C) (footnote: These are maximum criteria; cold flow properties of a fuel must be fit for common purposes in the region and the season in which it is sold. Diesel that complies with the previous season's quality, and that is stored in a filling-station tank to which fewer than 3 deliveries of diesel have been made since 6 weeks before the beginning of the season, is regarded as complying with this specification for up to 6 weeks after the beginning of the season.) | Summer maxima: Auckland and Northland: +6 cloud point; rest of New Zealand: +4 cloud point.<br>Winter maxima: +2 cloud point and –6 cold filter plugging point | Cloud point: ASTM D5773 Cold filter plugging point: IP 309 |
+| Sulphur (mg/kg) | 10 maximum | IP 497 or ASTM D5453 |
 | Polycyclic aromatic hydrocarbons (% mass) | 11 maximum | IP 391 |
 | Filter blocking tendency | 2.5 maximum; fuel must be of acceptable filterability so that it is fit for common purposes | IP 387 or ASTM D2068 |
 | Lubricity—HFRR wear scar diameter at 60°C (μm) | 460 maximum | IP 450 |
@@ -644,11 +792,14 @@ The [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthu
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 heading: amended, on 26 August 2022, by [regulation 10(1)](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558889) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
 - Schedule 2 heading: amended, on 2 October 2017, by [regulation 12(1)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404173) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
 - Schedule 2: amended, on 2 October 2017, by [regulation 12(2)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404173) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
 - Schedule 2: amended, on 2 October 2017, by [regulation 12(3)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404173) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
-- Schedule 2 footnote 7: amended, on 2 October 2017, by [regulation 12(4)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404173) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
-- Schedule 2 footnote 7: amended, on 2 October 2017, by [regulation 12(5)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404173) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
+- Schedule 2: amended, on 2 October 2017, by [regulation 12(4)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404173) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
+- Schedule 2: amended, on 2 October 2017, by [regulation 12(5)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404173) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
+- Schedule 2: amended, on 26 August 2022, by [regulation 10(2)](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558889) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+- Schedule 2: revoked, on 26 August 2022, by [regulation 10(3)](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558889) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
 
 </details>
 
@@ -721,32 +872,118 @@ The [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthu
 - Schedule 4: amended, on 2 October 2017, by [regulation 14(3)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404174) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
 - Schedule 4: amended, on 2 October 2017, by [regulation 14(4)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404174) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
 - Schedule 4: amended, on 2 October 2017, by [regulation 14(5)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404174) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
-- Schedule 4 footnote 14: amended, on 2 October 2017, by [regulation 14(6)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404174) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
-- Schedule 4 footnote 14: amended, on 2 October 2017, by [regulation 14(7)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404174) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
+- Schedule 4: amended, on 2 October 2017, by [regulation 14(6)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404174) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
+- Schedule 4: amended, on 2 October 2017, by [regulation 14(7)](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404174) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
 
 </details>
 
+<a id="LMS742703"></a>
+
+## Schedule 5 Requirements for marine fuel oils
+
+[r 17A](#LMS742590)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: inserted, on 26 August 2022, by [regulation 11](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS592550) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+
+</details>
+
+<a id="LMS742706"></a>
+
+##### Table 1: Requirements for marine fuel oils
+
+| **Properties** | **Limits** | **Test method** |
+| --- | --- | --- |
+| Cetane index (footnote: Applies only to distillate fuels.) | In accordance with table 2 of this schedule | ISO 4264 or ASTM D4737 |
+| Calculated Carbon Aromaticity Index (CCAI) (footnote: Applies only to residual fuels.) | In accordance with table 3 of this schedule | ISO 3104 or ASTM D445 and<br>ISO 3675 or ISO 12185 |
+| Sulphur (% m/m) | 0.5 maximum (footnote: Unless the ship has an approved scrubber that produces equivalent emissions to those produced by 0.5% sulphur fuels.) | ISO 8754, ISO 14596, or ASTM D4294 |
+| Flash point (°C) | 60.0 minimum (footnote: For distillates of the DMX category according to ISO 8217 (which has a max viscosity of 5.5 mm<sup>2</sup>/sec) the minimum flash point is 43°C (*see* table 2 of this schedule).) | ISO 2719 or ASTM D93 |
+| Hydrogen sulphide (mg/kg) | 2.0 maximum | IP 570 |
+| Acid value (mg/KOH/g) | 2.5 maximum (footnote: For residual fuels only. For distillate fuels, 0.5 maximum.) | ASTM D664 |
+
+<a id="LMS742714"></a>
+
+##### Table 2: Cetane index for distillates as function of density and distillation properties (footnote: For the calculation of cetane index the 10%, 50%, and 90% (vol/vol) recovery points are needed.)
+
+| **Property** | **Limit** |  | **Range/Value** |  |
+| --- | --- | --- | --- | --- |
+| Viscosity mm<sup>2</sup>/sec | Min to max (footnote: Fuels that fall within the first column under the Range/Value heading must have in all seasons the cloud point maximum of −16°C.) | 1.4 to 5.5 | 2.0 to 6.0 | 2.0 to 11.0 |
+| Density kg/m<sup>3</sup> | Max | No limit applies | 890.0 | 900.0 |
+| Cetane index | Min | 45.0 | 40.0 | 35.0 |
+
+<a id="LMS742717"></a>
+
+##### Table 3: CCAI for residuals as function of viscosity and density
+
+| **Property** | **Limit** |  |  |  | **Range/Value** |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Viscosity, mm<sup>2</sup>/sec | Max | 10.0 | 30.0 | 80.0 | 180.0 | 180.0 to 700.0 | 380.0 to 700.0 |
+| Density, kg/m<sup>3</sup> | Max | 920.0 | 960.0 | 975.0 | 991.0 | 991.0 | 1010.0 |
+| CCAI | Max | 850.0 | 860.0 | 860.0 | 860.0 | 870.0 | 870.0 |
+
+<a id="LMS742719"></a>
+
+##### Table 4: Information requirements
+
+| **Properties** | **Test method** |
+| --- | --- |
+| Kinematic viscosity (footnote: Viscosity is categorised according to categories ISO-F-XXX where XXX is a 3-letter code in tables 1 and 2 in ISO 8217.) | ISO 3104 or ASTM D445 |
+| Density | ISO 3675, ISO 12185, ASTM D1298, or ASTM D4052 |
+
+<a id="LMS742722"></a>
+
+## Schedule 6 Information required for bunker delivery note
+
+[r 20B](#LMS742609)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: inserted, on 26 August 2022, by [regulation 11](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS592550) of the Engine Fuel Specifications Amendment Regulations 2022 (SL 2022/209).
+
+</details>
+
+- (1) Name of receiving ship
+- (2) IMO number of receiving ship
+- (3) Product name (marine fuel oil)
+- (4) Name of port
+- (5) Date of commencement of delivery
+- (6) Name, address, and telephone number of marine fuel oil supplier
+- (7) Quantity of marine fuel oil delivered (in metric tonnes)
+- (8) Density (footnote: Must be tested in accordance with ISO 3675, ISO 12185, ASTM D1298, or ASTM D4052.) of marine fuel oil delivered at 15°C (kg/m<sup>3</sup>)
+- (9) Sulphur content (footnote: Must be tested in accordance with ISO 8754, ISO 14596, or ASTM D4294.) (% m/m)
+- (10) A declaration signed and certified by the marine fuel oil supplier’s representative that the fuel oil supplied is in conformity with regulation 18.3 of Annex VI of MARPOL and that the sulphur content of the fuel oil supplied does not exceed—
+  - (i) the limit value given by regulation 14.1 of Annex VI of MARPOL; or
+  - (ii) the limit value given by regulation 14.4 of Annex VI of MARPOL; or
+  - (iii) the purchaser’s specified limit value of \_\_\_\_ (% m/m), as completed by the fuel oil supplier’s representative and on the basis of the purchaser’s notification that the fuel oil is intended to be used—
+    - (A) in combination with an equivalent means of compliance in accordance with regulation 4 of Annex VI of MARPOL; or
+    - (B) in a way that is subject to a relevant exemption for a ship to conduct trials for sulphur oxides emission reduction and control technology research in accordance with regulation 3.2 of Annex VI of MARPOL.
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 6 October 2011.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Engine Fuel Specifications Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Engine Fuel Specifications Regulations 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Engine Fuel Specifications Amendment Regulations 2022](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558865) (SL 2022/209)
 
 [Engine Fuel Specifications Amendment Regulations 2017](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404138) (LI 2017/259)
 
