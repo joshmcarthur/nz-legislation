@@ -10,9 +10,9 @@ gazetted: "1998-07-23"
 
 # Marine Protection (Offences) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/205/en/2015-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/205/en/2022-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2015
+**Version as at:** 26 August 2022
 
 Michael Hardie Boys, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 20th day of July 1998
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [section 394](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338346) and (in respect of [regulation 5](#DLM252977)) [section 201(1)(e)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336915) of the Maritime Transport Act 1994, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Pursuant to [section 394](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338346) and (in respect of [regulation 5](#DLM252977)) [section 201(1)(e)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336915) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -119,6 +119,8 @@ Every infringement offence reminder notice must be in the form set out in [Sched
 
 | **Provision** | **Brief description** | **Maximum penalty on conviction for individual**<br>**($)** | **Maximum penalty on conviction for person other than individual**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for person other than individual**<br>**($)** |
 | --- | --- | --- | --- | --- | --- |
+| *Part 100* | *Port reception facilities* |  |  |  |  |
+| Rule 100.14 | Person must ensure that port has reception facilities for Annex VI substances | — | 35,000 | — | 7,000 |
 | *Part 101A* | *Surveys and inspections—oil* |  |  |  |  |
 | Rule 101A.6(1) | Owner and master of ship must ensure condition of ship and equipment maintained after survey | 5,000 | 30,000 | — | — |
 | Rule 101A.6(2) | Owner and master of ship must ensure no change made to ship’s structure, equipment etc after survey without approval | 5,000 | 30,000 | — | — |
@@ -282,8 +284,82 @@ Every infringement offence reminder notice must be in the form set out in [Sched
 | Rule 190.3(2) | Prohibition on certain ships entering Poor Knights area in transit | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 190.4 | Prohibition on certain ships entering Three Kings area | 5,000 | 30,000 | 2,000 | 12,000 |
 
+|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| *Part 199* | *Prevention of air pollution from ships* |  |  |  |  |
+| Rule 199.20(a) | Owner and master of ship must ensure equipment on ship is maintained to conform with Annex VI provisions | 10,000 | 35,000 | — | — |
+| Rule 199.20(b) | Owner and master of ship must ensure no change is made to equipment, etc, after survey without approval | 10,000 | 35,000 | — | — |
+| Rule 199.23(2) | Owner and master of ship must report occurrences | 10,000 | 50,000 | — | — |
+| Rule 199.41(2) | Owner and master of ship must ensure IAPP certificate is carried on board and available for inspection | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.51(2) | Owner and master of ship must ensure IEE certificate is carried on board and available for inspection | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.61 | Person must not deliberately cause emission from ship of ozone depleting substance | 10,000 | 50,000 | — | — |
+| Rule 199.62 | Owner and master of ship must ensure that no installation containing ozone depleting substances is on ship | 10,000 | 35,000 | 2,000 | 7,000 |
+| Rule 199.63 | Owner and master of ship must ensure ozone depleting substances and equipment containing ozone depleting substances, when removed from ship, are delivered to reception facility | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.64 | Owner and master of ship must maintain list of all systems and equipment containing ozone depleting substances | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.65(2) | Owner and master of ship with rechargeable system containing ozone depleting substances must maintain ozone depleting substances record book | 3,750 | 12,500 | — | — |
+| Rule 199.65(3) | Master of ship with rechargeable system containing ozone depleting substances must ensure ozone depleting substances record book kept on board ship | 3,750 | 12,500 | — | — |
+| Rule 199.66(2) | Master of ship must ensure that on occurrence of certain events (as specified in rule 199.66(3)) entries are made in ozone depleting substances record book without delay | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.84 | Owner and master of ship must ensure an approved technical file is held for the specified time, maintained in good order, carried on board ship, and readily available for inspection for each marine diesel engine installed on ship | 3,750 | 12,500 | — | — |
+| Rule 199.86(1)(a) | Owner and master of ship must ensure a valid EIAPP certificate is held for each marine diesel engine installed on ship | 10,000 | 35,000 | 2,000 | 7,000 |
+| Rule 199.86(1)(c) | Owner and master of ship must ensure EIAPP certificate is carried on board and available for inspection | 3,750 | 12,500 | — | — |
+| Rule 199.89(1) | Owner and master of ship must ensure record is kept on board containing information on tier and on/off status of marine diesel engines when ship enters or leaves NO<sub>x</sub> Tier III emission control area | 3,750 | 12,500 | — | — |
+| Rule 199.90 | Owner and master of ship with marine diesel engine must maintain and keep on board ship record of engine parameters | 3,750 | 12,500 | — | — |
+| Rule 199.104(2) | Owner and master of ship must ensure ship carries written procedure for change-over of fuel oil | 10,000 | 50,000 | — | — |
+| Rule 199.104(3) | Owner and master of ship must fully flush fuel oil service system in accordance with written procedure | 10,000 | 50,000 | — | — |
+| Rule 199.104(4) | Owner and master of ship must record information relating to fuel change-over in a log-book that is kept on board ship | 3,750 | 12,500 | — | — |
+| Rule 199.122 | Owner and master of New Zealand tanker within designated port or terminal must ensure tanker is equipped with and uses a vapour emission collection system approved by Director | 10,000 | 50,000 | — | — |
+| Rule 199.123 | Owner and master of New Zealand tanker must ensure tanker carrying crude oil carries on board the Volatile Organic Compounds Management Plan approved by Director | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.142(1) | Owner and master of ship must comply with specified rules to ensure incineration of Annex VI substances and its process are in accordance with regulation 16 of Annex VI | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.142(2) | Owner and master of ship must comply with all other applicable requirements to assure quality of incineration system on board the ship | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.162 | Owner and master of ship must ensure quality of fuel oil used on board meets requirements set out in regulation 18 of Annex VI | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.163(3) | Owner and master of ship must ensure that label attached to representative fuel oil sample is signed, and retain bunker delivery note | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.163(4) | Owner and master of ship must retain representative fuel oil sample for specified period in a manner consistent with IMO guidance | 10,000 | 35,000 | 2,000 | 7,000 |
+| Rule 199.164(4) | Owner and master of New Zealand ship of 400 gross tonnage or more or New Zealand platform must ensure a sampling point is fitted or designated for the purpose of taking samples of fuel oil in use on ship | 10,000 | 35,000 | 2,000 | 7,000 |
+| Rule 199.166 | Owner and master of ship must notify Director and, where applicable, the competent authority when unable to purchase compliant fuel oil for use on board ship | 10,000 | 50,000 | — | — |
+| Rule 199.184(1) | Owner and master of ship must ensure Attained EEDI is calculated at specified times | 10,000 | 35,000 | 2,000 | 7,000 |
+| Rule 199.184(2) | Owner and master of ship must ensure Attained EEDI is calculated according to specified requirements and meets standards and requirements in Annex VI | 10,000 | 35,000 | 2,000 | 7,000 |
+| Rule 199.184(5) | Owner and master of carbon intensity ship must ensure Attained EEDI of ship is less than or equal to Required EEDI | 10,000 | 50,000 | — | — |
+| Rule 199.201 | Owner and master of ship must ensure a SEEMP is prepared for ship and complied with | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.202 | Owner and master of ship must ensure SEEMP is kept on board | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.225 | Owner and master of ship must ensure Statement of Compliance is kept on board for at least 5 years | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.341(2)(b) | Owner and master of ship must ensure certificate is carried on board the ship, ensure certificate is readily available for inspection by Director and by authorised persons acting on behalf of a Party State at all times, and comply with the conditions to which the certificate is subject | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.361 | Person must not deliberately cause emission from ship of ozone depleting substance | 10,000 | 50,000 | — | — |
+| Rule 199.362 | Owner and master of ship must ensure that no installation containing ozone depleting substances is on ship | 10,000 | 35,000 | 2,000 | 10,000 |
+| Rule 199.363 | Owner and master of ship must ensure ozone depleting substances and equipment containing ozone depleting substances, when removed from ship, are delivered to reception facility | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.364 | Owner and master of ship must maintain and keep on board a list of all systems and equipment containing ozone depleting substances | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.365(2) | Owner and master of ship with rechargeable system containing ozone depleting substances must maintain ozone depleting substances record book | 3,750 | 12,500 | — | — |
+| Rule 199.365(3) | Master of ship with rechargeable system containing ozone depleting substances must ensure ozone depleting substances record book kept on board ship | 3,750 | 12,500 | — | — |
+| Rule 199.366 | Master of New Zealand ship of 400 gross tonnage or more must ensure that on occurrence of certain events (as specified in rule 199.366(3)) entries are made in ozone depleting substances record book without delay | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.384 | Owner and master of ship must ensure marine diesel engine is not operated on ship in contravention of specified requirements–ships to which subsection C3A applies | 10,000 | 50,000 | — | — |
+| Rule 199.387 | Owner and master of ship must ensure marine diesel engine is not operated on ship in contravention of specified requirements–other ships | 10,000 | 50,000 | — | — |
+| Rule 199.388 | Owner and master of ship must ensure approved Technical File for each marine diesel engine is maintained, held on board ship, and available for inspection | 3,750 | 12,500 | — | — |
+| Rule 199.390(1)(a) | Owner and master of ship must ensure EIAPP Certificate is held for each marine diesel engine | 10,000 | 35,000 | 2,000 | 7,000 |
+| Rule 199.390(1)(c) | Owner and master of ship must ensure EIAPP is carried on board and available for inspection | 3,750 | 12,500 | — | — |
+| Rule 199.393(1) | Owner and master of ship must ensure a record is kept on board containing information on tier and on/off status of marine diesel engines when ship enters or leaves NO<sub>x</sub> Tier III emission control area | 3,750 | 12,500 | — | — |
+| Rule 199.394 | Owner and master of ship with a marine diesel engine must maintain a record book of engine parameters | 3,750 | 12,500 | — | — |
+| Rule 199.404(2) | Owner and master of ship must ensure ship carries a written procedure for change-over of fuel oil | 10,000 | 50,000 | — | — |
+| Rule 199.404(3) | Owner and master of ship must fully flush fuel oil service system in accordance with written procedure | 10,000 | 50,000 | — | — |
+| Rule 199.404(4) | Owner and master of ship must record information relating to fuel change-over in a log-book that is kept on board ship | 3,750 | 12,500 | — | — |
+| Rule 199.422 | Owner and master must ensure New Zealand tanker carrying crude oil has a Volatile Organic Compounds Management Plan approved by Director | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.442(1) | Owner and master of ship must comply with specified rules to ensure incineration of Annex VI substances and its process are in accordance with regulation 16 of Annex VI | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.442(2) | Owner and master of ship must comply with all other applicable requirements to assure quality of incineration system on board the ship | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.462 | Owner and master of ship must ensure quality of fuel oil used on board for combustion purposes meets requirements set out in regulation 18 of Annex VI | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.463 | Owner and master of ship must retain bunker delivery note on board ship | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.464(4) | Owner and master of New Zealand ship of 400 gross tonnage or more or platform must ensure a sampling point is fitted or designated for the purpose of taking samples of fuel oil in use on ship | 10,000 | 35,000 | 2,000 | 7,000 |
+| Rule 199.466 | Owner and master of ship must notify Director when unable to purchase compliant fuel oil for use on board ship | 10,000 | 50,000 | — | — |
+| Rule 199.484(1) | Owner and master of ship must ensure Attained EEDI is calculated at specified times | 10,000 | 35,000 | 2,000 | 7,000 |
+| Rule 199.484(2) | Owner and master of ship must ensure Attained EEDI is calculated, meets standards and requirements, is accompanied by technical file, and is verified | 10,000 | 35,000 | 2,000 | 7,000 |
+| Rule 199.484(5) | Owner and master of ship must ensure Attained EEDI of ship is less than or equal to Required EEDI | 10,000 | 50,000 |  |  |
+| Rule 199.501 | Owner and master of ship must ensure a SEEMP is prepared for ship and complied with | 10,000 | 50,000 | 2,000 | 10,000 |
+| Rule 199.502 | Owner and master of ship must ensure SEEMP is kept on board | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.525 | Owner and master of ship must ensure Statement of Compliance is kept on board for at least 5 years | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.611(3) | Owner and master of foreign ship must ensure that certificates and documents required by Annex VI are carried on board and available for inspection | 3,750 | 12,500 | 750 | 2,500 |
+| Rule 199.612 | Owner and master of foreign ship must hold and keep on board ship valid Statement of Compliance or documentary evidence | 10,000 | 35,000 | 2,000 | 7,000 |
+| Rule 199.613 | Owner and master of foreign ship must notify Director when unable to purchase compliant fuel oil for combustion | 10,000 | 50,000 | — | — |
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 26 August 2022, by [regulation 4](../2022/211-marine-protection-offences-amendment-regulations-2022.md#LMS712125) of the Marine Protection (Offences) Amendment Regulations 2022 (SL 2022/211).
 - Schedule 1: amended, on 31 October 2015, by [regulation 4](../2015/226-marine-protection-offences-amendment-regulations-2015.md#DLM6590607) of the Marine Protection (Offences) Amendment Regulations 2015 (LI 2015/226).
 - Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 1: amended, on 14 December 2006, by [regulation 4](../2006/342-marine-protection-offences-amendment-regulations-no-2-2006.md#DLM416305) of the Marine Protection (Offences) Amendment Regulations (No 2) 2006 (SR 2006/342).
@@ -567,25 +643,29 @@ You have not paid the infringement fee specified on the front page, or asked for
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 July 1998.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Marine Protection (Offences) Regulations 1998 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Marine Protection (Offences) Regulations 1998 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Marine Protection (Offences) Amendment Regulations 2022](../2022/211-marine-protection-offences-amendment-regulations-2022.md#LMS712119) (SL 2022/211)
 
 [Marine Protection (Offences) Amendment Regulations 2015](../2015/226-marine-protection-offences-amendment-regulations-2015.md#DLM6590600) (LI 2015/226)
 
