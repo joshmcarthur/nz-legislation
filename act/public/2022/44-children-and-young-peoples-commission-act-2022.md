@@ -9,7 +9,7 @@ assent: "2022-08-29"
 
 # Children and Young People's Commission Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/44/en/2022-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/44/en/2022-08-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 29 August 2022
 
@@ -607,7 +607,7 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 - (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
 - (b) the offence of conspiring to commit or attempting to commit an offence against any of the provisions specified in paragraph (a).
 
-(4) Nothing in subsection (3) applies to a report made by the Commission under [section 20(j)](#LMS733204).
+(4) Nothing in subsection (2) applies to a report made by the Commission under [section 20(j)](#LMS733204).
 
 (5) [Sections 122 to 126](../2004/115-crown-entities-act-2004.md#DLM330374) of the Crown Entities Act 2004 apply as if the conduct for which a person may be indemnified or insured under those sections were conduct that is covered by the protection from liability in this section.
 
