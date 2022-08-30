@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2022-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2022-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 August 2022
+**Version as at:** 30 August 2022
 
 **Assent:** 10 August 1993
 
@@ -2783,21 +2783,26 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 
 #### 92K Effect of declaration
 
+**Effect on enactment, or act, omission, policy, or activity, concerned**
+
 (1) A declaration under [section 92J](#DLM304942) does not—
 
 - (a) affect the validity, application, or enforcement of the enactment in respect of which it is given; or
 - (b) prevent the continuation of the act, omission, policy, or activity that was the subject of the complaint.
 
-(2) If a declaration is made under [section 92J](#DLM304942) and that declaration is not overturned on appeal or the time for lodging an appeal expires, the Minister for the time being responsible for the administration of the enactment must present to the House of Representatives—
+**Required actions after declarations of inconsistency**
 
-- (a) a report bringing the declaration to the attention of the House of Representatives; and
-- (b) a report containing advice on the Government's response to the declaration.
+(2) [Sections 92WA](#LMS745460) and [92WB](#LMS745461) provide for required actions after a declaration of inconsistency is made under [section 92J](#DLM304942) (by the Tribunal, or by a senior court on an appeal against a decision of the Tribunal).
 
-(3) The Minister referred to in subsection (2) must carry out the duties imposed on the Minister by that subsection within 120 days of the date of disposal of all appeals against the granting of the declaration or, if no appeal is lodged, the date when the time for lodging an appeal expires.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 92K: inserted, on 1 January 2002, by [section 9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 92K(1) heading: inserted, on 30 August 2022, by [section 6(1)](../2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md#LMS324107) of the New Zealand Bill of Rights (Declarations of Inconsistency) Amendment Act 2022 (2022 No 45).
+- Section 92K(2) heading: inserted, on 30 August 2022, by [section 6(2)](../2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md#LMS324107) of the New Zealand Bill of Rights (Declarations of Inconsistency) Amendment Act 2022 (2022 No 45).
+- Section 92K(2): replaced, on 30 August 2022, by [section 6(2)](../2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md#LMS324107) of the New Zealand Bill of Rights (Declarations of Inconsistency) Amendment Act 2022 (2022 No 45).
+- Section 92K(3): repealed, on 30 August 2022, by [section 6(2)](../2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md#LMS324107) of the New Zealand Bill of Rights (Declarations of Inconsistency) Amendment Act 2022 (2022 No 45).
 
 </details>
 
@@ -3084,6 +3089,48 @@ The Human Rights Review Tribunal must refer the granting of a remedy in any proc
 <details><summary>Amendment history</summary>
 
 - Section 92W: inserted, on 1 January 2002, by [section 9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) of the Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Required actions after declarations of inconsistency
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2022, by [section 7](../2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md#LMS511942) of the New Zealand Bill of Rights (Declarations of Inconsistency) Amendment Act 2022 (2022 No 45).
+
+</details>
+
+<a id="LMS745460"></a>
+
+#### 92WA Attorney-General to notify Parliament of declaration of inconsistency
+
+(1) This section applies if a declaration made under [section 92J](#DLM304942) (by the Tribunal, or by a senior court on an appeal against a decision of the Tribunal) becomes final because—
+
+- (a) no appeals, or applications for leave to appeal, against the making of the declaration are lodged in the period for lodging them; or
+- (b) all lodged appeals, or applications for leave to appeal, against the making of the declaration are withdrawn or dismissed.
+
+(2) The Attorney-General must present to the House of Representatives, not later than the sixth sitting day of the House of Representatives after the declaration becomes final, a notice bringing the declaration to the attention of the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 92WA: inserted, on 30 August 2022, by [section 7](../2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md#LMS511942) of the New Zealand Bill of Rights (Declarations of Inconsistency) Amendment Act 2022 (2022 No 45).
+
+</details>
+
+<a id="LMS745461"></a>
+
+#### 92WB Responsible Minister to report to Parliament Government’s response to declaration
+
+(1) If a notice is presented under [section 92WA](#LMS745460) of a declaration that an enactment is inconsistent, the Minister responsible for the administration of the enactment must present to the House of Representatives, before the deadline, a report advising of the Government’s response to the declaration.
+
+(2) The deadline is the end of 6 months starting on the date on which the notice is presented, or any earlier or later time—
+
+- (a) specified by a resolution of the House of Representatives; or
+- (b) otherwise determined by or on behalf of the House of Representatives, in accordance with its rules and practice.
+
+<details><summary>Amendment history</summary>
+
+- Section 92WB: inserted, on 30 August 2022, by [section 7](../2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md#LMS511942) of the New Zealand Bill of Rights (Declarations of Inconsistency) Amendment Act 2022 (2022 No 45).
 
 </details>
 
@@ -5565,6 +5612,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+New Zealand Bill of Rights (Declarations of Inconsistency) Amendment Act 2022 (2022 No 45): [Part 2](../2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md#LMS324108)
 
 Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207)
 
