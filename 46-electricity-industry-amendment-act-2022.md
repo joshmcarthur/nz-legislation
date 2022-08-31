@@ -9,7 +9,7 @@ assent: "2022-08-31"
 
 # Electricity Industry Amendment Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/46-electricity-industry-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/46-electricity-industry-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/46-electricity-industry-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/46/en/2022-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/46-electricity-industry-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/46-electricity-industry-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/46-electricity-industry-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/46/en/2022-08-31B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 31 August 2022
 
@@ -143,7 +143,7 @@ After [section 6](../2010/116-electricity-industry-act-2010.md#DLM2634326), inse
 
 (1) After [section 7(1)(i)](../2010/116-electricity-industry-act-2010.md#DLM2634330), insert:
 
-> - (j) any other person identified in regulations made under section 109(1)(ba).
+> - (j) any other person identified in regulations made under section 109(1)(ab).
 
 (2) In [section 7(2)(h)](../2010/116-electricity-industry-act-2010.md#DLM2634330), replace “109” with “109(1)(a)”.
 
@@ -904,7 +904,7 @@ Amend the enactments specified in [Schedule 3](#LMS543605) as set out in that sc
 >
 > An exemption granted by the Authority under section 11 that was in force immediately before the commencement date—
 >
-> - (a) continues in effect until it is amended or revoked under section 11(3), or until it expires according to its terms; and
+> - (a) continues in effect until it is amended or revoked under section 11(4), or until it expires according to its terms; and
 > - (b) must not be treated as an exemption from any provision in the Code relating to corporate separation or arm’s-length rules (as defined in section 44C); and
 > - (c) must, on and from the commencement date, be treated as having been made under section 11 as replaced by the amendment Act.
 >
