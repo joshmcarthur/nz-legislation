@@ -9,9 +9,9 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 September 2022
 
 **Assent:** 5 October 2010
 
@@ -38,6 +38,18 @@ This Act is the Electricity Industry Act 2010.
 (1) [Sections 34](#DLM2634367) and [35](#DLM2634368), [116 to 127](#DLM3002200), and [130](#DLM3019743) come into force on the day after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on 1 November 2010.
+
+<a id="LMS747805"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM2634630) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 1 September 2022, by [section 4](../2022/46-electricity-industry-amendment-act-2022.md#LMS543366) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634238"></a>
 
@@ -69,11 +81,15 @@ In this Act, unless the context otherwise requires,—
 
 **approved test house** means a meter testing and calibration facility that has been approved in accordance with the procedures in the Code
 
+**assets** includes property of any kind, whether tangible or intangible, and includes rights, interests, and claims of every kind however they arise
+
 **Authority**, or **Electricity Authority**, means the Electricity Authority established by [section 12](#DLM2634336)
 
-**breach** has the meaning given in section 6
+**breach** has the meaning given in [section 6](#DLM2634326)
 
-**Code**, or **Electricity Industry Participation Code**, means the Code administered by the Authority, as brought into force under [section 36](#DLM2634369) and amended from time to time under [section 38](#DLM2634371), [40](#DLM2634373), or [43](#DLM2634379)
+**business** means any undertaking that is carried on whether for gain or reward or not
+
+**Code** or **Electricity Industry Participation Code** means the Code administered by the Authority under [subpart 3](#DLM2634362) of Part 2
 
 **clearing manager** means the person appointed by the Authority to act as the clearing manager under the Code
 
@@ -98,6 +114,8 @@ In this Act, unless the context otherwise requires,—
 
 **distribution** means the conveyance of electricity on lines other than lines that are part of the national grid
 
+**distribution agreement** means an agreement referred to in [section 44A(1)](#LMS747948)
+
 **distributor** means a business engaged in distribution
 
 **domestic consumer** means a person who purchases or uses electricity in respect of domestic premises
@@ -113,13 +131,23 @@ In this Act, unless the context otherwise requires,—
 **industry service provider** means a person who—
 
 - (a) provides a service or performs a role in the electricity industry that is recognised in the Code, including the people listed in [section 7(2)](#DLM2634330); but
-- (b) is not any of the industry participants identified in section 7(1)(a) to (h)
+- (b) is not any of the industry participants identified in [section 7(1)(a) to (h)](#DLM2634330)
 
 **line function services** has the meaning given in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992
 
 **lines** means works used or intended to be used to convey electricity
 
-**load aggregator** means a person who contracts with 1 or more consumers so that the person is able to deal with the electricity otherwise required by those consumers in any way, including putting in place agreements under which those consumers voluntarily change their consumption level, so that the person is able to offer the combined increase or reduction in the interruptable load of all those consumers as collective demand, either in the wholesale electricity market or under any other bilateral agreement or contract
+**load aggregator** means a person who contracts with 1 or more consumers so that the person is able to deal with the electricity otherwise required by those consumers in any way, including putting in place agreements under which those consumers voluntarily change their consumption level, so that the person is able to offer the combined increase or reduction in the interruptible load of all those consumers as collective demand, either in the wholesale electricity market or under any other bilateral agreement or contract
+
+**manager**, in relation to a person,—
+
+- (a) means a person who, whether alone or jointly with any other person, manages, or directs or supervises the management of, the whole or a substantial part of the business and affairs of the person; and
+- (b) includes,—
+  - (i) in relation to a trust, a trustee:
+  - (ii) in relation to a local authority, a member; but
+- (c) does not include,—
+  - (i) in relation to a body corporate, a director of that body corporate:
+  - (ii) in relation to a business in which a local authority or any other person has an interest, a member of that local authority or manager of that person only as a result of that person having that position
 
 **market operation service provider** means the system operator and any person appointed by the Authority under the Code to perform any of the following market operation service provider roles:
 
@@ -165,7 +193,12 @@ In this Act, unless the context otherwise requires,—
 
 **retailing** means the sale of electricity to a consumer other than for the purpose of resale
 
-**Rulings Panel** means the Rulings Panel continued by section 23
+**Rulings Panel** means the Rulings Panel continued by [section 23](#DLM2634350)
+
+**small business consumer** means a consumer that is not a domestic consumer and—
+
+- (a) that is in a class specified in regulations made under [section 113A](#LMS748650); or
+- (b) if no such regulations have been made, that consumes less than 40 MWh of electricity per year
 
 **system operator** means the person who ensures the real-time co-ordination of the electricity system, and is the person referred to in [section 8](#DLM2634331)
 
@@ -181,7 +214,20 @@ In this Act, unless the context otherwise requires,—
 **works**—
 
 - (a) means any fittings (as defined in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992) that are used, designed, or intended for use in or in connection with the generation, conversion, transformation, or conveyance of electricity; but
-- (b) does not include any part of an electrical installation (as defined in section 2(1) of the Electricity Act 1992).
+- (b) does not include any part of an electrical installation (as defined in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992).
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **assets**: inserted, on 1 September 2022, by [section 5(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543382) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 **business**: inserted, on 1 September 2022, by [section 5(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543382) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 **Code**: repealed, on 1 September 2022, by [section 5(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543382) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 **Code** or **Electricity Industry Participation Code**: inserted, on 1 September 2022, by [section 5(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543382) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 **distribution agreement**: inserted, on 1 September 2022, by [section 5(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543382) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 **load aggregator**: amended, on 1 September 2022, by [section 5(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543382) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 **manager**: inserted, on 1 September 2022, by [section 5(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543382) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 **small business consumer**: inserted, on 1 September 2022, by [section 5(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543382) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634326"></a>
 
@@ -199,6 +245,49 @@ In this Act, unless the context otherwise requires,—
 (2) A breach includes a failure to comply.
 
 SR 2003/374 [r 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<a id="LMS747846"></a>
+
+#### 6A Meaning of involved in
+
+(1) In this Act, unless the context otherwise requires, a person is **involved in** an industry participant if the person—
+
+- (a) carries on a business as an industry participant, either alone or together with its associates and either on its own or another’s behalf; or
+- (b) exceeds the 10% threshold in respect of a business that is an industry participant; or
+- (c) has material influence over a business that is an industry participant.
+
+(2) A person **exceeds the 10% threshold** in respect of a business if the person—
+
+- (a) has more than 10% of the control rights in the business; or
+- (b) has more than 10% of the equity return rights in the business; or
+- (c) is one of 2 or more associates who, in aggregate, have more than 10% of the control rights in the business; or
+- (d) is one of 2 or more associates who, in aggregate, have more than 10% of the equity return rights in the business.
+
+(3) This section is subject to [Schedule 2](#DLM2510077).
+
+(4) In this section and in [Schedule 2](#DLM2510077),—
+
+**associate** has the meaning given in [clause 8](#DLM2510089) of Schedule 2
+
+**control right** has the meaning given in [clause 5](#DLM2510081) of Schedule 2
+
+**director**, in relation to a body corporate, means a person occupying the position of director of the body corporate by whatever name called
+
+**equity return right** has the meaning given in [clause 6](#DLM2510084) of Schedule 2
+
+**financial year** means a period of 12 months ending with 31 March
+
+**involvement** has a corresponding meaning to involved in
+
+**material influence** has the meaning given in [clause 7](#DLM2510088) of Schedule 2
+
+**rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 1 September 2022, by [section 6](../2022/46-electricity-industry-amendment-act-2022.md#LMS543401) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634327"></a>
 
@@ -224,7 +313,8 @@ SR 2003/374 [r 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (f) a person who consumes electricity that is conveyed to the person directly from the national grid:
 - (g) a person, other than a generator, who generates electricity that is fed into a network:
 - (h) a person who buys electricity from the clearing manager:
-- (i) any industry service provider identified in subsection (2).
+- (i) any industry service provider identified in subsection (2):
+- (j) any other person identified in regulations made under [section 109(1)(ab)](#DLM3120001).
 
 (2) The following industry service providers are industry participants:
 
@@ -235,11 +325,18 @@ SR 2003/374 [r 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (e) a person that operates an approved test house:
 - (f) a load aggregator:
 - (g) a trader in electricity:
-- (h) any other industry service provider identified in regulations made under section 109.
+- (h) any other industry service provider identified in regulations made under [section 109(1)(a)](#DLM3120001).
 
 (3) The Authority is not an industry participant, except to the extent that it performs functions as an industry service provider.
 
 SR 2003/374 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1)(j): inserted, on 1 September 2022, by [section 7(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS646880) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 7(2)(h): amended, on 1 September 2022, by [section 7(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS646880) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634331"></a>
 
@@ -283,25 +380,35 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) Despite [section 9(1)(a)](#DLM2634332), an industry participant need not register if—
 
 - (a) it is a member of a class of industry participants identified in regulations made under [section 110](#DLM2634525) as a class of industry participants that is exempt from the obligation to register; or
-- (b) the Authority exempts the participant by issuing an individual exemption notice in the *Gazette* that—
+- (b) the Authority exempts the participant by issuing an individual exemption notice that—
   - (i) identifies the industry participant that is exempt from the obligation to register; and
   - (ii) gives reasons for the exemption.
 
 (2) The Authority may grant an individual exemption to an industry participant only if the Authority is satisfied that—
 
-- (a) it is not necessary, for the purpose of achieving the Authority's objective under [section 15](#DLM2634339), for the participant to be registered; and
+- (a) it is not necessary, for the purpose of achieving the Authority's objectives under [section 15](#DLM2634339), for the participant to be registered; and
 - (b) exempting the participant will reduce overall administration and compliance costs.
 
-(3) The Authority may amend or revoke an individual exemption, by issuing a notice in the *Gazette* that identifies the exempt participant and gives reasons for the amendment or revocation, but only if the Authority—
+(3) The Authority may amend or revoke an individual exemption, by issuing a notice that identifies the exempt participant and gives reasons for the amendment or revocation, but only if the Authority—
 
 - (a) has given notice of the proposed amendment or revocation to the exempt participant and given the participant a reasonable opportunity to comment on the proposal; and
 - (b) is satisfied that—
-  - (i) the amendment or revocation is necessary or desirable for the purpose of achieving the Authority's objective under [section 15](#DLM2634339); and
+  - (i) the amendment or revocation is necessary or desirable for the purpose of achieving the Authority's objectives under [section 15](#DLM2634339); and
   - (ii) the benefit of the amendment or revocation outweighs any disadvantage resulting from any increased administration and compliance costs.
 
-(4) To avoid doubt, an individual exemption notice issued under subsection (1)(b) is not a regulation for any purpose.
+(4) A notice issued under subsection (1)(b) or (3) must be published in the *Gazette*.
 
 (5) The Authority must publicise a list of all current class and individual exemptions.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(b): amended, on 1 September 2022, by [section 8(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543402) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 10(2)(a): amended, on 1 September 2022, by [section 8(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543402) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 10(3): amended, on 1 September 2022, by [section 8(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543402) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 10(3)(b)(i): amended, on 1 September 2022, by [section 8(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543402) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 10(4): replaced, on 1 September 2022, by [section 8(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543402) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634334"></a>
 
@@ -310,25 +417,32 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) Despite [section 9(1)(b)](#DLM2634332), an industry participant need not comply with the Code, or specific provisions of the Code, if—
 
 - (a) it is a member of a class of industry participants identified in regulations made under [section 110](#DLM2634525) as a class of industry participants that is exempt from the obligation to comply with the Code or specific provisions of the Code; or
-- (b) the Authority exempts the participant by issuing an individual exemption notice in the *Gazette* that—
+- (b) the Authority exempts the participant by issuing an individual exemption notice that—
   - (i) identifies the industry participant that is exempt from the obligation to comply with the Code or specific provisions of the Code; and
   - (ii) gives reasons for the exemption.
 
 (2) The Authority may grant an individual exemption to an industry participant only if the Authority is satisfied that—
 
-- (a) it is not necessary, for the purpose of achieving the Authority's objective under [section 15](#DLM2634339), for that participant to comply with the Code or the specific provisions of the Code; and
-- (b) exempting the participant will reduce overall administration and compliance costs.
+- (a) it is not necessary, for the purpose of achieving the Authority’s objectives under [section 15](#DLM2634339), for the participant to comply with the Code or the specific provisions of the Code; or
+- (b) exempting the participant from the requirement to comply with the Code or the specific provisions of the Code would better achieve the Authority’s objectives than requiring compliance.
 
-(3) The Authority may amend or revoke an individual exemption, by issuing a notice in the *Gazette* that identifies the exempt participant and gives reasons for the amendment or revocation, but only if the Authority—
+(3) The Authority may grant an individual exemption on any terms or conditions that it reasonably considers are necessary.
 
-- (a) has given notice of the proposed amendment or revocation to the exempt participant and given the participant a reasonable opportunity to comment on the proposal; and
-- (b) is satisfied that—
-  - (i) the amendment or revocation is necessary or desirable for the purpose of achieving the Authority's objective under [section 15](#DLM2634339); and
-  - (ii) the benefit of the amendment or revocation outweighs any disadvantage resulting from any increased administration and compliance costs.
+(4) The Authority may amend or revoke an individual exemption, by issuing a notice that identifies the exempt participant and gives reasons for the amendment or revocation, but only if the Authority—
 
-(4) To avoid doubt, an individual exemption notice issued under subsection (1)(b) is not a regulation for any purpose.
+- (a) has given notice of the proposed amendment or revocation to the exempt participant and given the participant a reasonable opportunity to comment; and
+- (b) in relation to an amendment, is satisfied that the amendment is necessary or desirable for the purpose of achieving the Authority’s objectives in [section 15](#DLM2634339); and
+- (c) in relation to a revocation, is no longer satisfied of the matters in subsection (2).
 
-(5) The Authority must publicise a list of all current class and individual exemptions.
+(5) A notice issued under subsection (1)(b) or (4) must be published in the *Gazette*.
+
+(6) The Authority must publicise a list of all current class and individual exemptions.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: replaced, on 1 September 2022, by [section 9](../2022/46-electricity-industry-amendment-act-2022.md#LMS543404) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 ### Electricity Authority
 
@@ -389,10 +503,11 @@ The objective of the Authority is to promote competition in, reliable supply by,
 - (c) to monitor compliance with the Act, the regulations, and the Code, and to exempt individual industry participants from the obligation to comply with the Code or specific provisions of the Code:
 - (d) to investigate and enforce compliance with this Part, [Part 4](#DLM2634493), the regulations, and the Code (*see* [subpart 4](#DLM2634383) of this Part):
 - (e) to investigate and enforce compliance with [Part 3](#DLM2634413) (*see* [subpart 2](#DLM2634472) of Part 3):
-- (f) to undertake market-facilitation measures (such as providing education, guidelines, information, and model arrangements), and to monitor the operation and effectiveness of market facilitation measures:
+- (f) to undertake market-facilitation measures (for example, providing education, guidelines, information, and model arrangements), and to monitor the operation and effectiveness of market facilitation measures:
 - (g) to undertake industry and market monitoring, and carry out and make publicly available reviews, studies, and inquiries into any matter relating to the electricity industry:
 - (h) to contract for market operation services (but *see* subsection (2)) and system operator services:
 - (i) to promote to consumers the benefits of comparing and switching retailers:
+- (ia) to undertake measures aimed at protecting the interests of domestic consumers and small business consumers in relation to the supply of electricity to those consumers:
 - (j) to perform any other specific functions imposed on it under this or any other Act.
 
 (2) Instead of, or as well as, contracting for market operation services, the Authority may itself perform—
@@ -401,6 +516,13 @@ The objective of the Authority is to promote competition in, reliable supply by,
 - (b) any other market operation service, but only on a temporary basis (such as when there is no current contract, or the contractor is unable or unwilling to perform the service).
 
 1992 No 122 [s 172O](../1992/122-electricity-act-1992.md#DLM284012)
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(f): amended, on 1 September 2022, by [section 11(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543406) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 16(1)(ia): inserted, on 1 September 2022, by [section 11(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543406) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634341"></a>
 
@@ -515,6 +637,51 @@ The objective of the Authority is to promote competition in, reliable supply by,
 
 (4) For the purpose of [section 152](../2004/115-crown-entities-act-2004.md#DLM330554) of the Crown Entities Act 2004 (which is about disclosing payments in an annual report), the Authority must treat each advisory group member as if he or she were a member of the Authority.
 
+### Small Electricity Consumers Agency
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2022, by [section 12](../2022/46-electricity-industry-amendment-act-2022.md#LMS543410) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="LMS747949"></a>
+
+#### 22A Minister may establish Small Electricity Consumers Agency
+
+(1) The Minister may establish a Small Electricity Consumers Agency by approving 1 or more persons to perform the function of the agency.
+
+(2) The Minister may approve 1 or more persons to perform the function of the agency, and each person approved may perform all or any part of that function.
+
+(3) In subsection (2), **person** includes any instrument of the Crown (for example, a public service agency, as that term is defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020).
+
+(4) In approving a person or persons under subsection (2), the Minister must be satisfied that the person has (or the persons collectively have) the ability to perform the function of the agency.
+
+(5) The agency may determine its own procedure, subject to any directions given to it by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 1 September 2022, by [section 12](../2022/46-electricity-industry-amendment-act-2022.md#LMS543410) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="LMS747950"></a>
+
+#### 22B Function of agency
+
+(1) The function of the agency is to represent and advocate for the interests of domestic consumers and small business consumers in the electricity industry.
+
+(2) The agency may carry out its function by, for example,—
+
+- (a) promoting the interests of domestic consumers and small business consumers to relevant public service agencies and Crown entities; and
+- (b) providing evidence-based advocacy on behalf of domestic consumers and small business consumers, whether in response to policy proposals or on its own initiative.
+
+<details><summary>Amendment history</summary>
+
+- Section 22B: inserted, on 1 September 2022, by [section 12](../2022/46-electricity-industry-amendment-act-2022.md#LMS543410) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
 ### Rulings Panel
 
 <a id="DLM2634350"></a>
@@ -594,11 +761,17 @@ SR 2003/374 [r 176](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (3) For the purposes of the register,—
 
 - (a) an industry participant's **contact details** are its physical address, postal address, telephone number, fax number, and email address; and
-- (b) an industry participant's **business details** are details about the nature of its business (for example, whether it is involved in generation, transmission, distribution, retailing, or a combination of any of these).
+- (b) an industry participant's **business details** are details about the nature of its business (for example, whether it is engaged in generation, transmission, distribution, retailing, or a combination of any of these).
 
 (4) The register may, but need not, contain the names of all or any industry participants that are exempt from the obligation to be registered.
 
 SR 2003/374 [rr 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3)(b): amended, on 1 September 2022, by [section 13](../2022/46-electricity-industry-amendment-act-2022.md#LMS543411) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634358"></a>
 
@@ -656,29 +829,41 @@ SR 2003/374 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 32 Content of Code
 
-(1) The Code may contain any provisions that are consistent with the objective of the Authority and are necessary or desirable to promote any or all of the following:
+(1) The Code may contain any provisions that are consistent with the objectives of the Authority and are necessary or desirable to promote any or all of the following:
 
 - (a) competition in the electricity industry:
 - (b) the reliable supply of electricity to consumers:
 - (c) the efficient operation of the electricity industry:
-- (d) the performance by the Authority of its functions:
-- (e) any other matter specifically referred to in this Act as a matter for inclusion in the Code.
+- (d) the protection of the interests of domestic consumers and small business consumers in relation to the supply of electricity to those consumers:
+- (e) the performance by the Authority of its functions:
+- (f) any other matter specifically referred to in this Act as a matter for inclusion in the Code.
 
 (2) The Code may not—
 
-- (a) impose obligations on any person other than an industry participant or a person acting on behalf of an industry participant, or the Authority; or
-- (b) purport to do or regulate anything that the Commerce Commission is authorised or required to do or regulate under [Part 3](../1986/5-commerce-act-1986.md#DLM88419) or [4](../1986/5-commerce-act-1986.md#DLM88433) of the Commerce Act 1986 (other than to set quality standards for Transpower and set pricing methodologies (as defined in [section 52C](../1986/5-commerce-act-1986.md#DLM1685406) of that Act) for Transpower and distributors); or
+- (a) impose obligations on any person other than an industry participant or a person acting on behalf of an industry participant, or the Authority (other than in accordance with subsection (3)); or
+- (b) purport to do or regulate anything that the Commerce Commission is authorised or required to do or regulate under [Part 4](../1986/5-commerce-act-1986.md#DLM88433) of the Commerce Act 1986 (other than in accordance with subsection (4)); or
 - (c) purport to regulate any matter dealt with in or under the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857).
 
-(3) The Code may incorporate by reference any of the following:
+(3) The Code may impose obligations on a specified person for the purpose of restricting relationships between 2 classes of industry participants, where those relationships may not otherwise be at arm’s length.
 
-- (a) New Zealand Standards, or standards, requirements, or recommended practices of any overseas or international body:
-- (b) codes of practice issued under [Part 4](../1992/122-electricity-act-1992.md#DLM282492) of the Electricity Act 1992:
-- (c) any other written material dealing with technical matters that, in the opinion of the Authority,—
-  - (i) is too long to publish as part of the Code; or
-  - (ii) it is impracticable to publish as part of the Code.
+(4) The Code may contain provisions that do any of the following, regardless of whether such a provision would otherwise be prohibited under subsection (2)(b):
 
-(4) [Schedule 1](#DLM2634630) applies to any material incorporated by reference into the Code.
+- (a) set quality or information requirements for Transpower or 1 or more distributors, in relation to access to transmission or distribution networks:
+- (b) set pricing methodologies for Transpower or 1 or more distributors.
+
+(5) Subsections (3) and (4) do not limit subsection (1).
+
+(6) In this section,—
+
+**pricing methodologies** has the meaning given in [section 52C](../1986/5-commerce-act-1986.md#DLM1685406) of the Commerce Act 1986
+
+**specified person** means a person (other than an industry participant) who is involved in both classes of industry participant that are the subject of any provisions made in accordance with subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 32: replaced, on 1 September 2022, by [section 14](../2022/46-electricity-industry-amendment-act-2022.md#LMS543417) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634365"></a>
 
@@ -729,47 +914,37 @@ SR 2003/374 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 34 Content of initial Code
 
-(1) The Code made under [section 36](#DLM2634369) must comprise—
+<details><summary>Amendment history</summary>
 
-- (a) a consolidation of the following enactments:
-  - (i) the Electricity Governance Rules made under [section 172H](../1992/122-electricity-act-1992.md#DLM283742) of the Electricity Act 1992:
-  - (ii) [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) of Part 1 and [Parts 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) of the Electricity Governance Regulations 2003:
-  - (iii) subpart 2 of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) of the Electricity Governance Regulations 2003 (the Comalco agreements exemptions):
-  - (iv) the [Electricity Governance (Security of Supply) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/252-electricity-governance-security-of-supply-regulations-2008.md):
-  - (v) the [Electricity Governance (Connection of Distributed Generation) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/219-electricity-governance-connection-of-distributed-generation-regulations-2007.md):
-- (b) provisions referred to in [section 8(3)](#DLM2634331) (concerning the system operator):
-- (c) provisions to give effect to any exemptions granted under subpart 1 of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) of the Electricity Governance Regulations 2003.
+- Section 34: repealed, on 1 September 2022, by [section 15](../2022/46-electricity-industry-amendment-act-2022.md#LMS543418) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-(2) The Code must include whatever changes to the text of the enactments referred to in subsection (1)(a) are necessary or reasonably required to ensure that the Code—
+</details>
 
-- (a) is consistent with this Act, the regulations, and any amendments made to other enactments by this Act; and
-- (b) is accurate and coherent; and
-- (c) addresses any transitional issues.
-
-(3) To avoid doubt, the Code must not include provisions relating to statements of opportunities or grid planning assumptions.
-
-(4) The Code is deemed to include the provisions of any regulations or rules made, within 6 months before this section comes into force, under [section 172E(3)](../1992/122-electricity-act-1992.md#DLM283733) of the Electricity Act 1992 (which relates to regulations and rules made urgently); but—
-
-- (a) the provisions expire on the date that is 6 months after the date on which those regulations and rules come into force; and
-- (b) the text of those regulations and rules need not be included in any draft or final copy of the Code that is publicised or made publicly available.
+*\[Repealed\]*
 
 <a id="DLM2634368"></a>
 
 #### 35 Certification of draft Code
 
-(1) The Minister must certify a draft Code that complies with [section 34](#DLM2634367).
+<details><summary>Amendment history</summary>
 
-(2) The Minister must publicise the draft Code as soon as practicable after it is certified.
+- Section 35: repealed, on 1 September 2022, by [section 15](../2022/46-electricity-industry-amendment-act-2022.md#LMS543418) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-(3) The Minister's certificate is conclusive evidence that the draft complies with [section 34](#DLM2634367).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2634369"></a>
 
 #### 36 Code comes into force
 
-(1) The certified draft Code comes into force as the Code on the day this section comes into force.
+<details><summary>Amendment history</summary>
 
-(2) That Code is deemed to have been made by the Authority on that day.
+- Section 36: repealed, on 1 September 2022, by [section 15](../2022/46-electricity-industry-amendment-act-2022.md#LMS543418) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2634370"></a>
 
@@ -834,7 +1009,7 @@ SR 2003/374 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (aa) must be published (as required under [section 33](#DLM2634365)) with a statement of the Authority’s reasons why the urgent amendment is needed; and
 - (a) is not subject to [section 38(4)](#DLM2634371); and
-- (b) expires on the date that is 9 months after the date on which it comes into force.
+- (b) expires on the date that is 9 months after the date on which it comes into force, unless it is revoked earlier under [section 40A](#LMS747937).
 
 1992 No 122 [s 172E(3)](../1992/122-electricity-act-1992.md#DLM283733)
 
@@ -843,6 +1018,27 @@ SR 2003/374 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - Section 40(1): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 40(2)(aa): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 40(2)(a): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 40(2)(b): replaced, on 1 September 2022, by [section 16](../2022/46-electricity-industry-amendment-act-2022.md#LMS543419) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="LMS747937"></a>
+
+#### 40A Revocation of urgent amendments
+
+(1) The Authority may revoke an amendment made under [section 40](#DLM2634373) without complying with [section 39(1)](#DLM2634372) if—
+
+- (a) the Authority considers that the circumstances that gave rise to the amendment no longer exist or have changed significantly; and
+- (b) the Authority considers that, as a result, the continued application of the amendment is not required.
+
+(2) A revocation made under this section—
+
+- (a) must be published (as required under [section 33](#DLM2634365)) with a statement of the Authority’s reasons why the criteria in subsection (1) are met; and
+- (b) is not subject to [section 38(4)](#DLM2634371).
+
+<details><summary>Amendment history</summary>
+
+- Section 40A: inserted, on 1 September 2022, by [section 17](../2022/46-electricity-industry-amendment-act-2022.md#LMS543421) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
 
@@ -859,57 +1055,43 @@ SR 2003/374 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 ### Specific new matters in Code
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 September 2022, by [section 18](../2022/46-electricity-industry-amendment-act-2022.md#LMS543422) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
 <a id="DLM2634376"></a>
 
 #### 42 Specific new matters to be in Code
 
-(1) Before the date that is 1 year after this section comes into force, the Authority must either—
+<details><summary>Amendment history</summary>
 
-- (a) have amended the Code so that it includes all the matters described in subsection (2) (the **new matters**); or
-- (b) to the extent that the Code does not include all the new matters, have delivered to the Minister a report described in subsection (3).
+- Section 42: repealed, on 1 September 2022, by [section 18](../2022/46-electricity-industry-amendment-act-2022.md#LMS543422) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-(2) The new matters are as follows:
+</details>
 
-- (a) provision of compensation by retailers to consumers during public conservation campaigns:
-- (b) imposing a floor or floors on spot prices for electricity in the wholesale market during supply emergencies (including public conservation campaigns):
-- (c) mechanisms to help wholesale market participants manage price risks caused by constraints on the national grid:
-- (d) mechanisms to allow participants who buy electricity on the wholesale market (commonly called the demand side) to benefit from demand reductions:
-- (e) requirements for distributors that do not send accounts to consumers directly to use more standardised tariff structures:
-- (f) requirements for all distributors to use more standardised use-of-system agreements, and for those use-of-system agreements to include provisions indemnifying retailers in respect of liability under the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052) for breaches of acceptable quality of supply, where those breaches were caused by faults on a distributor's network:
-- (g) facilitating, or providing for, an active market for trading financial hedge contracts for electricity.
-
-(3) A report provided under subsection (1)(b) must—
-
-- (a) identify which new matters are not included in the Code; and
-- (b) explain why the Authority has not amended the Code to include those matters; and
-- (c) suggest alternative methods by which the matters are or may be provided for; and
-- (d) set out if, when, and how the Authority proposes to provide for the matters.
+*\[Repealed\]*
 
 <a id="DLM2634379"></a>
 
 #### 43 Minister may amend Code to include new matters
 
-(1) The Minister may amend the Code by including provisions for any of the new matters identified in [section 42(2)](#DLM2634376) if—
-
-- (a) the Minister considers that the Code's provisions for a new matter are not satisfactory; or
-- (b) the Minister considers that, in light of the Authority's report given under [section 42(1)(b)](#DLM2634376), it is necessary or desirable for the Minister to amend the Code to include provisions for the matter in the Code.
-
-(2) The Minister may amend the Code as if he or she were the Authority, and [sections 38 to 40](#DLM2634371) apply accordingly.
-
-(3) Before amending the Code, the Minister must—
-
-- (a) consult with the Authority (in addition to any consultation required under [section 39](#DLM2634372)); and
-- (b) be satisfied that the amendments will achieve the Authority's objective in [section 15](#DLM2634339).
-
-(4) The power given by this section may not be exercised earlier than 1 year after, and not more than 3 years after, the date on which this section comes into force.
-
 <details><summary>Amendment history</summary>
 
-- Section 43(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 43: repealed, on 1 September 2022, by [section 18](../2022/46-electricity-industry-amendment-act-2022.md#LMS543422) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
 
-### Other specific content
+*\[Repealed\]*
+
+### Other content
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 September 2022, by [section 19](../2022/46-electricity-industry-amendment-act-2022.md#LMS543423) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634381"></a>
 
@@ -929,6 +1111,132 @@ SR 2003/374 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 1992 No 122 [s 172KA](../1992/122-electricity-act-1992.md#DLM283759)
 
+<a id="LMS747948"></a>
+
+#### 44A Distribution agreements
+
+(1) Without limiting [section 32](#DLM2634364), the Code may require a distributor and 1 or more other industry participants to enter into 1 or more agreements for connection to, and use of, the distributor’s network (a **distribution agreement**).
+
+(2) The Code may prescribe default terms and conditions that are deemed to be included in distribution agreements, including terms and conditions that relate to quality or information requirements.
+
+(3) The parties to a distribution agreement may, by mutual consent, agree to modify any default terms and conditions, but only if and to the extent that the Code permits those terms and conditions to be modified.
+
+(4) A distribution agreement is binding on both parties and enforceable as if it were a contract between the parties that had been freely and voluntarily entered into.
+
+(5) If the parties do not comply with a requirement in the Code to enter into 1 or more distribution agreements, the default terms and conditions in the Code are binding on the parties and enforceable as if they were set out in a distribution agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 44A: inserted, on 1 September 2022, by [section 20](../2022/46-electricity-industry-amendment-act-2022.md#LMS543435) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="LMS747955"></a>
+
+#### 44B Minister may amend Code to include specified matters
+
+(1) The Minister may amend the Code by including provisions for any matter specified in subsection (2) if the Minister—
+
+- (a) considers that the Code’s provisions for the specified matter are not satisfactory; and
+- (b) is satisfied that the amendment will further the Authority’s objectives in [section 15](#DLM2634339).
+
+(2) The matters referred to in subsection (1) are as follows:
+
+- (a) requirements for retailers to process consumer requests for information about their electricity consumption in a timely way:
+- (b) limitations on retailer saves and win-backs:
+- (c) requirements for retailers to provide information to the Authority to enable the Authority to better direct its efforts under [section 16(1)(i)](#DLM2634340) (which relates to promoting to consumers the benefits of comparing and switching retailers):
+- (d) requirements for distributors to offer retailers standard terms for access to their networks:
+- (e) requirements for certain categories of industry participant to make available information directed at improving the performance of the wholesale market:
+- (f) requirements for certain industry participants to act as market makers in relation to the trading of some wholesale electricity contracts:
+- (g) requirements for some or all industry participants that are both generators and retailers to release information about the profitability of their retailing activities.
+
+(3) The Minister may amend the Code under this section as if the Minister were the Authority, and [sections 38 to 40](#DLM2634371) apply accordingly, with any necessary modifications.
+
+(4) Before amending the Code, the Minister must consult the Authority (in addition to any consultation required under [section 39](#DLM2634372)).
+
+(5) The power given by this section may not be exercised earlier than 1 year after, and not more than 3 years after, the date on which this section comes into force.
+
+(6) In this section,—
+
+**save**, in relation to a retailer, means action taken by the retailer to initiate contact with a consumer that is intending to switch its electricity supply from the retailer to another retailer, in an attempt to retain the consumer’s business
+
+**win-back**, in relation to a retailer, means action taken by the retailer to initiate contact with a consumer that has agreed to switch its electricity supply from the retailer to another retailer, in an attempt to retain the consumer’s business.
+
+<details><summary>Amendment history</summary>
+
+- Section 44B: inserted, on 1 September 2022, by [section 20](../2022/46-electricity-industry-amendment-act-2022.md#LMS543435) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+### Application of other Acts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2022, by [section 20](../2022/46-electricity-industry-amendment-act-2022.md#LMS543435) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="LMS747957"></a>
+
+#### 44C Interpretation
+
+In [sections 44D to 44F](#LMS747958), a provision in the Code—
+
+- (a) **relates to corporate separation** if it requires corporate separation between classes of industry participants, or relates to such a provision; and
+- (b) **relates to arm’s-length rules** if it requires a person to comply with arm’s-length rules, or relates to such a provision.
+
+<details><summary>Amendment history</summary>
+
+- Section 44C: inserted, on 1 September 2022, by [section 20](../2022/46-electricity-industry-amendment-act-2022.md#LMS543435) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="LMS747958"></a>
+
+#### 44D Not interconnected under Commerce Act 1986
+
+(1) For the purposes of [Part 2](../1986/5-commerce-act-1986.md#DLM88261) of the Commerce Act 1986 (other than [sections 36](../1986/5-commerce-act-1986.md#DLM88281) and [36A](../1986/5-commerce-act-1986.md#DLM88284)), businesses to which provisions in the Code relating to corporate separation or arm’s-length rules apply are deemed to be separate bodies corporate that are not interconnected, despite the fact that they may have a common owner.
+
+(2) Subsection (1) applies despite [section 2(7)](../1986/5-commerce-act-1986.md#DLM87631) of the Commerce Act 1986.
+
+2010 No 116 [s 92](#DLM2634490)
+
+<details><summary>Amendment history</summary>
+
+- Section 44D: inserted, on 1 September 2022, by [section 20](../2022/46-electricity-industry-amendment-act-2022.md#LMS543435) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="LMS747959"></a>
+
+#### 44E Illegal contracts
+
+(1) An agreement lawfully entered into does not become illegal or unenforceable by any party by reason of the fact that its performance is in breach of a provision in the Code relating to corporate separation or arm’s-length rules.
+
+(2) An agreement entered into in breach of a Code provision relating to corporate separation or arm’s-length rules is voidable, at the option of any party to the agreement who is not in breach of the Code provision, by notice in writing to the other party or parties, at any time within 1 month after the innocent party has notice that the agreement is in breach of the Code provision.
+
+2010 No 116 [s 93](#DLM2634491)
+
+<details><summary>Amendment history</summary>
+
+- Section 44E: inserted, on 1 September 2022, by [section 20](../2022/46-electricity-industry-amendment-act-2022.md#LMS543435) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="LMS747960"></a>
+
+#### 44F Substance matters, not form
+
+Any question under a provision in the Code relating to corporate separation or arm’s-length rules is to be determined according to the nature, substance, and economic effect of the relevant interest or relationship or other facts, and independently of form.
+
+2010 No 116 [s 94](#DLM2634492)
+
+<details><summary>Amendment history</summary>
+
+- Section 44F: inserted, on 1 September 2022, by [section 20](../2022/46-electricity-industry-amendment-act-2022.md#LMS543435) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
 <a id="DLM2634383"></a>
 
 ### Subpart 4 Monitoring and enforcement
@@ -937,21 +1245,29 @@ SR 2003/374 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM2936200"></a>
 
-#### 45 Purposes of exercise of Authority's monitoring, investigation, and enforcement powers
+#### 45 Purposes of exercise of Authority's monitoring, investigation, enforcement, and review powers
 
 The purposes for which the powers in [section 46](#DLM3019723) may be exercised are as follows:
 
 - (a) carrying out the Authority's monitoring functions, which are to—
   - (i) monitor compliance with this Act (including [Part 3](#DLM2634413)), the regulations, and the Code; and
   - (ii) undertake and monitor the operation and effectiveness of market-facilitation measures under [section 16(1)(f)](#DLM2634340); and
-  - (iii) undertake industry and market monitoring, and carry out any other function referred to in section 16(1)(g):
-- (b) carrying out the Authority's function of investigating breaches or possible breaches of, and enforcing compliance with, this Part, [Part 4](#DLM2634493), the regulations, and the Code.
+  - (iii) undertake industry and market monitoring, and carry out any other function referred to in [section 16(1)(g)](#DLM2634340):
+- (b) carrying out the Authority's function of investigating breaches or possible breaches of, and enforcing compliance with, this Part, [Part 4](#DLM2634493), the regulations, and the Code:
+- (c) carrying out a review and producing a report in response to a request by the Minister under [section 18](#DLM2634342).
 
 1992 No 122 [s 172KB](../1992/122-electricity-act-1992.md#DLM283761)
 
+<details><summary>Amendment history</summary>
+
+- Section 45 heading: amended, on 1 September 2022, by [section 21(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543436) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 45(c): inserted, on 1 September 2022, by [section 21(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543436) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
 <a id="DLM3019723"></a>
 
-#### 46 Authority's monitoring, investigation, and enforcement powers
+#### 46 Authority's monitoring, investigation, enforcement, and review powers
 
 (1) The Authority may exercise the powers in this section only for a purpose described in [section 45](#DLM2936200).
 
@@ -966,6 +1282,12 @@ The purposes for which the powers in [section 46](#DLM3019723) may be exercised 
 (4) If an industry participant, whether directly or through an officer or employee, fails to comply with a requirement of the Authority under this section, the failure is treated as if it were a breach of the Code and the Authority may apply to the Rulings Panel for any order under [section 54](#DLM2634394).
 
 1992 No 122 [s 172KB](../1992/122-electricity-act-1992.md#DLM283761)
+
+<details><summary>Amendment history</summary>
+
+- Section 46 heading: amended, on 1 September 2022, by [section 22](../2022/46-electricity-industry-amendment-act-2022.md#LMS543437) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM3019724"></a>
 
@@ -983,6 +1305,75 @@ The purposes for which the powers in [section 46](#DLM3019723) may be exercised 
 
 - Section 47(2): amended, on 1 October 2012, by [section 239(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4356303) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 47(3): replaced, on 1 October 2012, by [section 239(3)](../2012/24-search-and-surveillance-act-2012.md#DLM4356303) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+<a id="LMS748313"></a>
+
+#### 47A Sharing of information and documents with public service agencies, statutory entities, gas industry body, and overseas regulators
+
+(1) The Authority may provide to a public service agency, a statutory entity, the gas industry body, or an overseas regulator any information, or a copy of any document, that the Authority—
+
+- (a) holds in relation to the performance or exercise of the Authority’s functions, powers, or duties under this Act or any other legislation; and
+- (b) considers may assist, as the case may be,—
+  - (i) the public service agency, statutory entity, or gas industry body in the performance or exercise of its functions, powers, or duties under any legislation; or
+  - (ii) the overseas regulator in the performance or exercise of the overseas regulator’s functions, powers, or duties under foreign law.
+
+(2) The Authority may provide information, or a copy of a document, under this section only if the Authority is satisfied that—
+
+- (a) doing so will not substantially affect the performance of its functions; and
+- (b) appropriate protections are or will be in place for the purpose of maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)).
+
+(3) The Authority may use any information, or a copy of any document, in the Authority’s performance or exercise of its functions, powers, or duties under any legislation if the information or copy is provided to the Authority—
+
+- (a) by a public service agency, a statutory entity, or the gas industry body under any legislation; or
+- (b) by an overseas regulator.
+
+(4) In this section and [section 47B](#LMS748314),—
+
+**gas industry body** means the industry body within the meaning of [section 43D](../1992/124-gas-act-1992.md#DLM285914) of the Gas Act 1992
+
+**overseas regulator** means a body in another country that performs functions—
+
+- (a) that are related to the regulation of New Zealand’s electricity markets; or
+- (b) that otherwise correspond with, or are similar to, any of those conferred on the Authority
+
+**public service agency** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
+**statutory entity** means an entity or office named in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004.
+
+(5) This section applies despite anything to the contrary in any contract, deed, or document.
+
+(6) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any provision of this Act or any other legislation that allows the Authority to use or disclose information (for example, under [section 17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004 for the purpose of performing its functions).
+
+1986 No 5 [s 99AA](../1986/5-commerce-act-1986.md#LMS691687); 2011 No 5 [s 30](../2011/5-financial-markets-authority-act-2011.md#DLM3231705); 2021 No 31 [s 282](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS320946)
+
+<details><summary>Amendment history</summary>
+
+- Section 47A: inserted, on 1 September 2022, by [section 23](../2022/46-electricity-industry-amendment-act-2022.md#LMS543441) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="LMS748314"></a>
+
+#### 47B Authority may impose conditions on provision of information or documents
+
+(1) The Authority may impose any conditions in relation to providing information, or a copy of a document, to a public service agency, a statutory entity, the gas industry body, or an overseas regulator (whether provided in compliance with a request or otherwise).
+
+(2) The Authority must, in considering what conditions to impose, have regard to whether conditions are necessary or desirable in order to protect the privacy of any individual.
+
+(3) The conditions may include, without limitation, conditions relating to—
+
+- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)):
+- (b) the storing of, the use of, or access to anything provided:
+- (c) the copying, returning, or disposing of copies of documents provided:
+- (d) payment of the costs incurred by the Authority in providing anything or in generally complying with a request.
+
+1986 No 5 [s 99AB](../1986/5-commerce-act-1986.md#LMS691690); 2011 No 5 [s 33](../2011/5-financial-markets-authority-act-2011.md#DLM3231710); 2021 No 31 [s 283](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS325107)
+
+<details><summary>Amendment history</summary>
+
+- Section 47B: inserted, on 1 September 2022, by [section 23](../2022/46-electricity-industry-amendment-act-2022.md#LMS543441) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
 
@@ -1101,7 +1492,7 @@ SR 2003/374 [rr 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) issue a private warning or reprimand to an industry participant:
 - (b) make an order that a public warning or reprimand be issued to an industry participant:
 - (c) impose additional or more stringent record-keeping or reporting requirements under or in connection with the Code:
-- (d) make a pecuniary penalty order requiring an industry participant to pay a pecuniary penalty to the Crown of an amount not exceeding $200,000 (*see* section 56):
+- (d) make a pecuniary penalty order requiring an industry participant to pay a pecuniary penalty to the Crown of an amount not exceeding $2 million and a further amount not exceeding $10,000 for every day or part of a day during which the breach continues (*see* [section 56](#DLM2634396)):
 - (e) make a compensation order requiring an industry participant to pay a sum by way of compensation to any other person:
 - (f) make a compliance order requiring an industry participant that is found not to be complying with the Code to take any action that is necessary to restore it to a position of compliance (*see* [section 57](#DLM2634397)):
 - (g) make orders regarding the reasonable costs of any investigations or proceedings:
@@ -1110,7 +1501,19 @@ SR 2003/374 [rr 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) The Rulings Panel must take into account its own previous decisions in respect of any similar situations previously dealt with by the Authority or any predecessor of the Authority.
 
+(3) Two or more breaches relating to one event or series of closely related events arising from the same cause or circumstance must be treated as a single breach.
+
+(4) The Rulings Panel may also decide to make orders regarding the reasonable costs of any investigations or proceedings on determining that an industry participant has not breached the Code.
+
 1992 No 122 [s 172KE](../1992/122-electricity-act-1992.md#DLM283767)
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1)(d): replaced, on 1 September 2022, by [section 24(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS631862) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54(3): inserted, on 1 September 2022, by [section 24(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS631862) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54(4): inserted, on 1 September 2022, by [section 24(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS631862) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634395"></a>
 
@@ -1147,9 +1550,16 @@ SR 2003/374 [rr 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (g) the length of time the breach remained unresolved:
 - (h) the participant’s actions on learning of the breach:
 - (i) any benefit that the participant obtained, or expected to obtain, as a result of the breach:
+- (ia) the impact of the penalty on the participant and on the electricity industry:
 - (j) any other matters that the Rulings Panel thinks fit.
 
 SR 2003/374 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 56(2)(ia): inserted, on 1 September 2022, by [section 25](../2022/46-electricity-industry-amendment-act-2022.md#LMS631863) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634397"></a>
 
@@ -1252,7 +1662,7 @@ There is a right of appeal to the High Court, on a question of law only, against
 - (b) a pecuniary penalty order, or the amount payable under a pecuniary penalty order ([section 54(1)(d)](#DLM2634394)):
 - (c) a compensation order, or the amount payable under a compensation order ([section 54(1)(e)](#DLM2634394)):
 - (d) a compliance order ([section 54(1)(f)](#DLM2634394)):
-- (e) a costs order ([section 54(1)(g)](#DLM2634394)):
+- (e) a costs order ([section 54(1)(g) or (4)](#DLM2634394)):
 - (f) an order by the Rulings Panel, in relation to a particular kind of appeal or dispute, that is identified in the regulations or the Code as an order that may be appealed to the High Court under this section.
 
 (2) An industry participant may appeal to the High Court against a suspension order or termination order made by the Rulings Panel.
@@ -1263,6 +1673,12 @@ There is a right of appeal to the High Court, on a question of law only, against
 - (b) an industry participant who joined or was joined as a party to the proceeding that is the subject of the appeal.
 
 1992 No 122 [ss 172KK](../1992/122-electricity-act-1992.md#DLM283782), [172KL](../1992/122-electricity-act-1992.md#DLM283784)
+
+<details><summary>Amendment history</summary>
+
+- Section 65(1)(e): amended, on 1 September 2022, by [section 26](../2022/46-electricity-industry-amendment-act-2022.md#LMS654974) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634406"></a>
 
@@ -1343,243 +1759,169 @@ If an appeal is brought against any decision or order of the Rulings Panel, the 
 
 <a id="DLM2634413"></a>
 
-## Part 3 Separation of distribution from certain generation and retailing
+## Part 3 Separation of distribution from certain generation
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: amended, on 1 September 2022, by [section 27](../2022/46-electricity-industry-amendment-act-2022.md#LMS543442) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634414"></a>
 
-### Subpart 1 Separation of distribution from certain generation and retailing
+### Subpart 1 Separation of distribution from certain generation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: replaced, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 ### Purpose and outline of Part
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
 <a id="DLM2634416"></a>
 
-#### 72 Purpose and outline of this Part
+#### 72 Purpose of this Part
 
-(1) The purpose of this Part is to promote competition in the electricity industry—
+The purpose of this Part is to prohibit a person who is involved in a distributor from being involved in a generator where that may create incentives and opportunities to inhibit competition in the electricity industry.
 
-- (a) by prohibiting a person who is involved in a distributor from being involved in a generator where that may create incentives and opportunities to inhibit competition in the electricity industry; and
-- (b) by restricting relationships between a distributor and a generator or a retailer, where those relationships may not otherwise be at arm's length.
+<details><summary>Amendment history</summary>
 
-(2) In general terms, this Part imposes rules in respect of distributors as follows:
+- Section 72: replaced, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-- (a) ownership separation, if a person is involved both in a distributor and in a generator with more than 250 MW of generation directly connected to the national grid:
-- (b) corporate separation and arm's-length rules, if a person is involved both in a distributor and in either or both of—
-  - (i) a generator that generates more than 50 MW of generation connected to the distributor's network:
-  - (ii) a retailer that retails more than 75 GWh per year to customers connected to the distributor's network:
-- (c) use-of-systems agreement rules, if a connected retailer retails more than 5 GWh per year to customers connected to the distributor's local network:
-- (d) rules preventing persons involved in distributors from paying retailers in respect of the transfer of retail customers:
-- (e) no-discrimination rules that apply when distributors, or electricity trusts or customer co-operatives involved in distributors, pay dividends or rebates.
-
-(3) Subsection (2) is intended only as a guide to the general scheme and effect of this Part.
-
-1998 No 88 [s 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+</details>
 
 ### Interpretation of Part
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
 <a id="DLM2634418"></a>
 
-#### 73 Interpretation in this Part
-
-In this Part and [Schedules 2](#DLM2510077) and [3](#DLM2634653), unless the context otherwise requires,—
-
-**arm’s-length rules** means the objective and rules set out in [Schedule 3](#DLM2634653)
-
-**assets** includes property of any kind, whether tangible or intangible, and includes rights, interests, and claims of every kind however they arise
-
-**associate** has the meaning given in [clause 8](#DLM2510089) of Schedule 2
-
-**business** means any undertaking that is carried on whether for gain or reward or not
-
-**control right** has the meaning given in [clause 5](#DLM2510081) of Schedule 2
-
-**customer**, in respect of a retailer, means a consumer to whom that retailer sells electricity
-
-**director**, in relation to a body corporate, means a person occupying the position of director of the body corporate by whatever name called
-
-**equity return right** has the meaning given in [clause 6](#DLM2510084) of Schedule 2
-
-**financial year** means a period of 12 months ending with 31 March
-
-**involved in** has the meaning given in [section 74](#DLM2634457)
-
-**manager** has the meaning given in [clause 10](#DLM2510092) of Schedule 2
-
-**material influence** has the meaning given in [clause 7](#DLM2510088) of Schedule 2
-
-**nameplate** means the full-load continuous rating of a generating plant under specific conditions as designated by its manufacturer and measured in megawatts in accordance with International Electrotechnical Commission Standard 60034-1 or any successor to that standard or any recognised equivalent standard
-
-**person** includes the trustees of a trust acting in that capacity
-
-**rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
-
-**subsidiary** has the meaning given in [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993
-
-**total capacity** means the total nominal capacity of a generator in a financial year (determined according to the nameplates of all of the generator's generating plants).
-
-<a id="DLM2634457"></a>
-
-#### 74 Meaning of involved in
-
-(1) For the purposes of this Act, a person is **involved in** a distributor, a generator, or a retailer if the person—
-
-- (a) carries on a business that does any of those things, either alone or together with its associates and either on its own or another’s behalf; or
-- (b) exceeds the 10% threshold in respect of a business that does any of those things; or
-- (c) has material influence over a business that does any of those things.
-
-(2) A person exceeds the 10% threshold in respect of a business if the person—
-
-- (a) has more than 10% of the control rights in the business; or
-- (b) has more than 10% of the equity return rights in the business; or
-- (c) is one of 2 or more associates who, in aggregate, have more than 10% of the control rights in the business; or
-- (d) is one of 2 or more associates who, in aggregate, have more than 10% of the equity return rights in the business.
-
-(3) **Involvement** has a corresponding meaning.
-
-(4) This section is subject to [Schedule 2](#DLM2510077).
-
-1998 No 88 [ss 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
-
-### Ownership separation
-
-<a id="DLM2634461"></a>
-
-#### 75 Ownership separation
+#### 73 Ownership separation
 
 (1) A person who is involved in a distributor must not be involved in 1 or more generators that have a total capacity of more than 250 MW that is generated by 1 or more generating plants that are directly connected to the national grid.
 
 (2) To avoid doubt, generation connected to a distribution network is not directly connected to the national grid.
 
-1998 No 88 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+(3) In this section,—
+
+**nameplate** means the full-load continuous rating of a generating plant under specific conditions as designated by its manufacturer and measured in megawatts in accordance with International Electrotechnical Commission Standard 60034-1 or any successor to that standard or any recognised equivalent standard
+
+**total capacity** means the total nominal capacity of a generator in a financial year (determined according to the nameplates of all of the generator’s generating plants).
+
+2010 No 116 [s 75](#DLM2634461)
+
+<details><summary>Amendment history</summary>
+
+- Section 73: replaced, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="DLM2634457"></a>
+
+#### 74 Meaning of involved in
+
+<details><summary>Amendment history</summary>
+
+- Section 74: repealed, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+*\[Repealed\]*
+
+### Ownership separation
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="DLM2634461"></a>
+
+#### 75 Ownership separation
+
+<details><summary>Amendment history</summary>
+
+- Section 75: repealed, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+*\[Repealed\]*
 
 ### Corporate separation and arm's-length rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634463"></a>
 
 #### 76 Corporate separation and arm's-length rules applying to distributors and connected generators and connected retailers
 
-(1) The person or persons who carry on the business of distribution must carry on that business in a different company from the company that carries on the business of a connected generator or a connected retailer.
+<details><summary>Amendment history</summary>
 
-(2) Every person who is involved in a distributor, and every person who is involved in a connected generator or a connected retailer, must comply, and ensure that the person's businesses comply, with the arm's-length rules.
+- Section 76: repealed, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-(3) In this section, unless the context otherwise requires,—
+</details>
 
-**connected generator**, in relation to a distributor, means a generator—
-
-- (a) that has a total capacity of more than 50 MW of generation that is connected to any of the distributor's networks; and
-- (b) in respect of which the distributor, or any other person involved in the distributor, is involved
-
-**connected retailer**, in relation to a distributor, means a retailer—
-
-- (a) that is involved in retailing more than 75 GWh of electricity in a financial year to customers who are connected to any of the distributor's networks; and
-- (b) in respect of which the distributor, or any other person involved in the distributor, is involved.
-
-1998 No 88 [ss 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md), [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+*\[Repealed\]*
 
 ### Other rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634469"></a>
 
 #### 77 Use-of-systems agreements
 
-(1) Every director of a distributor in respect of which there is a connected retailer or a connected generator must ensure that—
-
-- (a) the distribution business has a comprehensive, written use-of-systems agreement that provides for the supply of line function services and information to the connected retailer or connected generator (as the case may be); and
-- (b) the terms of that use-of-systems agreement do not discriminate in favour of 1 business and do not contain arrangements that include elements that the business usually omits, or omit elements that the business usually includes, in use-of-systems agreements with parties that are—
-  - (i) connected or related only by the transaction or dealing in question; and
-  - (ii) acting independently; and
-  - (iii) each acting in its own best interests; and
-- (c) the business operates in accordance with that use-of-systems agreement; and
-- (d) the business publicises that use-of-systems agreement and provides it to the Authority.
-
-(2) A use-of-systems agreement required by subsection (1)(a) must be entered into, in the case of a business to which the corporate separation rule does not apply, as if the distribution business and the connected retailer or connected generator were separate legal persons.
-
-(3) In this section, unless the context otherwise requires,—
-
-**connected generator**, in relation to a distributor, means a generator—
-
-- (a) that has a total capacity of more than 10 MW of generation that is connected to any of the distributor's networks; and
-- (b) in respect of which the distributor, or any other person involved in the distributor, is involved
-
-**connected retailer**, in relation to a distributor, means a retailer—
-
-- (a) that is involved in retailing more than 5 GWh of electricity on the distributor's local network in a financial year to customers who are connected to that network; and
-- (b) in respect of which the distributor, or any other person involved in the distributor, is involved
-
-**local network** means a network operated by a distributor in a contiguous geographic area or areas.
-
-(4) The directors of the distributor must ensure that there is also publicised, and provided to the Authority, a certificate signed by those directors stating whether or not, in the preceding calendar year,—
-
-- (a) the terms in the use-of-systems agreement are a true and fair view of the terms on which line function services and information were supplied in respect of the retailing or generating to which the agreement relates during that year; and
-- (b) this section was otherwise fully complied with during that year.
-
-(5) Every director commits an offence who—
-
-- (a) refuses or knowingly fails to comply with this section; or
-- (b) allows a use-of-systems agreement or a certificate to be publicised or provided to the Authority knowing that it is false or misleading in a material particular.
-
-(6) Every director who commits an offence under subsection (5) is liable on conviction to a fine not exceeding $200,000.
-
-1998 No 88 [s 17F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 77(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 77: repealed, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2634470"></a>
 
 #### 78 Person involved in distributor must not pay for transfer of retail customers to connected retailers
 
-(1) A distributor, and any other person listed in subsection (2), must not pay, or offer to pay, any consideration to a retailer in respect of the transfer to a connected retailer of any retail customers who are connected to the distributor’s networks.
-
-(2) The persons are—
-
-- (a) the distributor or any other person involved in the distributor:
-- (b) a connected generator in respect of the distributor or any other person involved in the connected generator:
-- (c) a connected retailer in respect of the distributor or any other person involved in the connected retailer.
-
-(3) In this section, **connected retailer** and **connected generator** have the same meaning as in [section 77](#DLM2634469).
-
-(4) To avoid doubt, subsection (1) includes a prohibition on—
-
-- (a) any agreement to acquire the assets or voting securities of another retailer (regardless of whether any, or only nominal, consideration is attributed to customers) as a result of which there is a transfer of responsibility for retailing electricity to customers; and
-- (b) any consideration that is directly or indirectly or in whole or in part in respect of the transfer of any of another retailer's customers or customer accounts.
-
-(5) Every person commits an offence who knowingly fails to comply with this section and is liable on conviction to a fine not exceeding $500,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 78(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 78: repealed, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2634471"></a>
 
 #### 79 No discrimination when paying rebates or dividends
 
-(1) This section applies if a distributor has a connected retailer.
-
-(2) Every person listed in subsection (3) must ensure that any rebates or dividends or other similar payments paid do not discriminate between—
-
-- (a) customers of the connected retailer; and
-- (b) customers of other retailers where those customers are connected to the distributor's networks.
-
-(3) The persons are—
-
-- (a) the directors of the distributor:
-- (b) the trustees of any customer trust or community trust that is involved in the distributor and the connected retailer:
-- (c) the directors of any customer co-operative that is involved in the distributor and the connected retailer.
-
-(4) In this section, **connected retailer** has the same meaning as in section 77.
-
-(5) Every director and trustee commits an offence who knowingly fails to comply with this section and is liable on conviction to a fine not exceeding $200,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 79(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79: repealed, on 1 September 2022, by [section 28](../2022/46-electricity-industry-amendment-act-2022.md#LMS543450) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2634472"></a>
 
@@ -1600,7 +1942,7 @@ In this Part and [Schedules 2](#DLM2510077) and [3](#DLM2634653), unless the con
 - (a) $10 million; or
 - (b) either,—
   - (i) if it can be readily ascertained and if the court is satisfied that the contravention occurred in the course of producing a commercial gain, 3 times the value of any commercial gain resulting from the contravention; or
-  - (ii) if the commercial gain cannot be readily ascertained, 10% of the turnover of the body corporate and all of its interconnected bodies corporate (within the meaning of the Commerce Act 1986 and [section 92](#DLM2634490)) (if any).
+  - (ii) if the commercial gain cannot be readily ascertained, 10% of the turnover of the body corporate and all of its interconnected bodies corporate (within the meaning of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)) (if any).
 
 (4) In any proceedings under this section for a pecuniary penalty, the standard of proof is the standard of proof applying in civil proceedings.
 
@@ -1612,6 +1954,12 @@ In this Part and [Schedules 2](#DLM2510077) and [3](#DLM2634653), unless the con
 - (d) whether the person has previously been found by the court in proceedings under this Part (or any predecessor to this Part) to have engaged in any similar conduct.
 
 1986 No 5 [s 80](../1986/5-commerce-act-1986.md#DLM89442); 1998 No 88 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 80(3)(b)(ii): amended, on 1 September 2022, by [section 29](../2022/46-electricity-industry-amendment-act-2022.md#LMS543451) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634475"></a>
 
@@ -1675,9 +2023,15 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 - (c) [section 88A](../1986/5-commerce-act-1986.md#DLM89493) (when undertaking as to damages not required by Authority):
 - (d) [section 89](../1986/5-commerce-act-1986.md#DLM89495) (other orders):
 - (e) [section 90](../1986/5-commerce-act-1986.md#DLM89496) (conduct by servants or agents):
-- (f) [Part 7](../1986/5-commerce-act-1986.md#DLM89916) (except [sections 98H](../1986/5-commerce-act-1986.md#DLM89934), [99A](../1986/5-commerce-act-1986.md#DLM89941), [104](../1986/5-commerce-act-1986.md#DLM89955), [105](../1986/5-commerce-act-1986.md#DLM89957), [106](../1986/5-commerce-act-1986.md#DLM89961), [108](../1986/5-commerce-act-1986.md#DLM89978), [110](../1986/5-commerce-act-1986.md#DLM89982), and [111](../1986/5-commerce-act-1986.md#DLM89983)).
+- (f) [Part 7](../1986/5-commerce-act-1986.md#DLM89916) (except [sections 98H](../1986/5-commerce-act-1986.md#DLM89934), [99AA to 99P](../1986/5-commerce-act-1986.md#LMS691687), [104](../1986/5-commerce-act-1986.md#DLM89955), [105](../1986/5-commerce-act-1986.md#DLM89957), [106](../1986/5-commerce-act-1986.md#DLM89961), [108](../1986/5-commerce-act-1986.md#DLM89978), [110](../1986/5-commerce-act-1986.md#DLM89982), and [111](../1986/5-commerce-act-1986.md#DLM89983)).
 
 1998 No 88 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 85(f): amended, on 1 September 2022, by [section 30](../2022/46-electricity-industry-amendment-act-2022.md#LMS646178) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634480"></a>
 
@@ -1693,61 +2047,47 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 #### 87 Application to persons outside New Zealand
 
-This Part extends to persons outside New Zealand who are involved in a distributor, generator, or retailer in New Zealand.
+This Part extends to persons outside New Zealand who are involved in a distributor or generator in New Zealand.
 
 1986 No 5 [s 4(3)](../1986/5-commerce-act-1986.md#DLM87956); 1998 No 88 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 87: amended, on 1 September 2022, by [section 31](../2022/46-electricity-industry-amendment-act-2022.md#LMS543452) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
 ### Disclosure and reporting to Authority
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 September 2022, by [section 32](../2022/46-electricity-industry-amendment-act-2022.md#LMS543453) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634484"></a>
 
 #### 88 Disclosure of information to Authority
 
-(1) Each director of a distributor referred to in [section 77(1)](#DLM2634469) (use-of-system agreements) must ensure that the distributor discloses the quantity of electricity sold each financial year by connected retailers to customers who are connected to its local network (within the meanings in that section).
-
-(2) The disclosure must be made in a statement to the Authority within 2 months after the end of the financial year.
-
-(3) The statement must be in the form prescribed by the Authority from time to time.
-
-(4) The statement must be publicised by the Authority and the distributor.
-
-(5) Every director commits an offence who—
-
-- (a) refuses or knowingly fails to comply with this section; or
-- (b) provides the statement to the Authority knowing that it is false or misleading in a material particular.
-
-(6) Every director who commits an offence under subsection (5) is liable on conviction to a fine not exceeding $200,000.
-
-1998 No 88 [s 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 88(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 88: repealed, on 1 September 2022, by [section 32](../2022/46-electricity-industry-amendment-act-2022.md#LMS543453) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2634485"></a>
 
 #### 89 Directors must report compliance with arm’s-length rules
 
-(1) Each director of a business to which the arm’s-length rules apply must provide to the Authority, no later than 31 March in each year, a statement confirming whether or not the director has complied with all of the arm’s-length rules during the preceding calendar year.
-
-(2) The directors and the Authority must ensure that the statement is publicised.
-
-(3) Every director commits an offence who—
-
-- (a) refuses or knowingly fails to comply with this section; or
-- (b) provides the statement to the Authority knowing that it is false or misleading in a material particular.
-
-(4) Every person who commits an offence under subsection (3) is liable on conviction to a fine not exceeding $200,000.
-
-1998 No 88 [s 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 89(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 89: repealed, on 1 September 2022, by [section 32](../2022/46-electricity-industry-amendment-act-2022.md#LMS543453) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
+
+*\[Repealed\]*
 
 ### Exemptions
 
@@ -1763,7 +2103,7 @@ This Part extends to persons outside New Zealand who are involved in a distribut
 (2) The Authority may grant an exemption only if it is satisfied that—
 
 - (a) the exemption will either promote, or not inhibit, competition in the electricity industry; and
-- (b) the exemption will not permit an involvement in a distributor and a generator or a retailer that may create incentives and opportunities to inhibit competition in the electricity industry.
+- (b) the exemption will not permit an involvement in a distributor and a generator that may create incentives and opportunities to inhibit competition in the electricity industry.
 
 (3) The exemption takes effect from the date specified in the exemption (which may not be earlier than the date of the *Gazette* notice).
 
@@ -1779,6 +2119,7 @@ This Part extends to persons outside New Zealand who are involved in a distribut
 
 <details><summary>Amendment history</summary>
 
+- Section 90(2)(b): amended, on 1 September 2022, by [section 33](../2022/46-electricity-industry-amendment-act-2022.md#LMS543454) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 90(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1789,19 +2130,27 @@ This Part extends to persons outside New Zealand who are involved in a distribut
 
 #### 91 Application of Commerce Act 1986
 
-Except as provided in [section 92](#DLM2634490), nothing in this Part overrides or limits the provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
+Nothing in this Part overrides or limits the provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
 
 1998 No 88 [s 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 91: amended, on 1 September 2022, by [section 34](../2022/46-electricity-industry-amendment-act-2022.md#LMS543455) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634490"></a>
 
 #### 92 Not interconnected under Commerce Act 1986
 
-(1) For the purposes of [Part 2](../1986/5-commerce-act-1986.md#DLM88261) of the Commerce Act 1986, businesses to which [section 76](#DLM2634463) (corporate separation and arm’s-length rules) applies are deemed to be separate bodies corporate that are not interconnected, despite the fact that they may have a common owner.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) applies despite [section 2(7)](../1986/5-commerce-act-1986.md#DLM87631) of the Commerce Act 1986.
+- Section 92: repealed, on 1 September 2022, by [section 35](../2022/46-electricity-industry-amendment-act-2022.md#LMS543456) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-1998 No 88 [s 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2634491"></a>
 
@@ -1823,9 +2172,15 @@ Except as provided in [section 92](#DLM2634490), nothing in this Part overrides 
 
 #### 94 Substance matters, not form
 
-Any question under this Part or [Schedule 2](#DLM2510077) or [3](#DLM2634653) is to be determined according to the nature, substance, and economic effect of the interest or relationship or other facts, and independently of form.
+Any question under this Part or [Schedule 2](#DLM2510077) is to be determined according to the nature, substance, and economic effect of the interest or relationship or other facts, and independently of form.
 
 1988 No 234 [s 5(4), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md); 1998 No 88 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 94: amended, on 1 September 2022, by [section 36](../2022/46-electricity-industry-amendment-act-2022.md#LMS543457) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634493"></a>
 
@@ -1886,7 +2241,7 @@ The dispute resolution scheme may resolve disputes between members of the disput
 - (a) has given notice of the proposed amendment or revocation to the exempt person (where possible) and given the person a reasonable opportunity to comment on the proposal; and
 - (b) is satisfied that the amendment or revocation is necessary or desirable in order to meet the purpose of the dispute resolution scheme.
 
-(6) To avoid doubt, an individual exemption notice issued under subsection (3)(b) is not a regulation for any purpose.
+(6) *\[Repealed\]*
 
 (7) The Ministry must publicise a list of all current class and individual exemptions.
 
@@ -1894,6 +2249,7 @@ The dispute resolution scheme may resolve disputes between members of the disput
 
 - Section 96(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 96(4): amended, on 17 June 2014, by [section 16](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787659) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 96(6): repealed, on 1 September 2022, by [section 37](../2022/46-electricity-industry-amendment-act-2022.md#LMS543458) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
 
@@ -2018,7 +2374,15 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 (4) No business may be transacted at the annual meeting if a quorum is not present.
 
+(5) Beneficiaries may attend and vote at an annual meeting in person or, subject to the approval of the trustees, by audio link, audiovisual link, or other remote access facility.
+
 1992 No 122 [s 158D](../1992/122-electricity-act-1992.md#DLM283325)
+
+<details><summary>Amendment history</summary>
+
+- Section 102(5): inserted, on 1 September 2022, by [section 38](../2022/46-electricity-industry-amendment-act-2022.md#LMS740303) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634505"></a>
 
@@ -2145,9 +2509,15 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 (2) However, regulations made under [section 113](#DLM2634528) about low fixed charge tariff options do not apply to a distributor in respect of consumers to whom the distributor supplies electricity from an alternative source.
 
-(3) If a distributor, during a trial or transition in the course of complying with [section 105(2)](#DLM2634508), both supplies a place with line function services that connect the place to a network and, at the same time, supplies the place with electricity from an alternative source, the distributor is not to be treated as thereby being involved in generation or retailing for the purposes of [Part 3](#DLM2634413).
+(3) If a distributor, during a trial or transition in the course of complying with [section 105(2)](#DLM2634508), both supplies a place with line function services that connect the place to a network and, at the same time, supplies the place with electricity from an alternative source, the distributor is not to be treated as thereby being involved in generation or retailing for the purposes of [Part 3](#DLM2634413) or the Code.
 
 (4) For the purposes of [subpart 9](../1986/5-commerce-act-1986.md#DLM1686200) of Part 4 of the Commerce Act 1986, the Commerce Commission must treat the costs of providing electricity to a place from an alternative source, and any cost arising in respect of a place from an agreement under [section 106(1)(a)](#DLM2634513), as if the costs were the cost of providing electricity lines services (as defined in [section 54C](../1986/5-commerce-act-1986.md#DLM1940014) of the Commerce Act 1986).
+
+<details><summary>Amendment history</summary>
+
+- Section 108(3): amended, on 1 September 2022, by [section 39](../2022/46-electricity-industry-amendment-act-2022.md#LMS543459) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634522"></a>
 
@@ -2164,7 +2534,16 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, given after consulting the Authority, make regulations for the following purposes:
 
 - (a) identifying which industry service providers, in addition to those listed in [section 7(2)](#DLM2634330), are industry participants:
+- (ab) identifying which other persons whose activities or roles in the electricity industry are material to the Authority’s objectives under [section 15](#DLM2634339) are industry participants:
 - (b) identifying market operation service provider roles that are additional to those listed in the definition of market operation service provider in [section 5](#DLM2634242).
+
+(1A) The Minister may make a recommendation for the purpose of subsection (1)(ab) only if the Minister is satisfied—
+
+- (a) that affected persons have been given notice of the proposed recommendation and a reasonable opportunity to comment on the recommendation; and
+- (b) that it is necessary or desirable, for the purpose of achieving the Authority’s objectives under [section 15](#DLM2634339), for the proposed recommendation to be made; and
+- (c) that the advantages and disadvantages of the proposed recommendation have been considered.
+
+(1B) Regulations under subsection (1)(ab) may identify whether the persons are industry participants for the purposes only of some of this Act, the regulations, or the Code, but if not, the persons are industry participants for all purposes.
 
 (2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -2180,6 +2559,9 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 <details><summary>Amendment history</summary>
 
+- Section 109(1)(ab): inserted, on 1 September 2022, by [section 40(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS645849) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 109(1A): inserted, on 1 September 2022, by [section 40(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS645849) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 109(1B): inserted, on 1 September 2022, by [section 40(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS645849) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 109(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2289,7 +2671,7 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister given after the consultation referred to in subsection (4), make regulations for the purpose of—
 
 - (a) regulating the type of tariffs for fixed and other charges that must or may be offered to domestic consumers; and
-- (b) promoting the fair treatment by distributors and retailers of domestic consumers and small businesses; and
+- (b) promoting the fair treatment by distributors and retailers of domestic consumers and small business consumers; and
 - (c) enabling the protection of rural consumers, and consumers supplied with electricity from an alternative source under [section 105](#DLM2634508), from unfair rates of change in the prices charged to them.
 
 (2) Regulations made under subsection (1) may, without limitation, do any of the following:
@@ -2297,9 +2679,9 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 - (a) require low fixed charge tariff options to be made available to consumers who use less than a prescribed amount of electricity, and impose requirements (including amounts, or ways of calculating amounts) on industry participants in order to ensure that those tariffs result in a benefit to domestic consumers who opt for them:
 - (b) provide for regional variations in the application of the regulations relating to low fixed charge tariff options:
 - (c) require distributors or retailers, or both, to provide information relating to the types of tariffs offered to consumers, including to low fixed charge tariffs:
-- (d) regulate distributors’ and retailers’ dealings with domestic consumers and small businesses, including requiring distributors and retailers to comply with any policies, practices, procedures, guidelines, or model contracts or clauses in contracts, that are set out or referred to in the regulations:
+- (d) regulate distributors’ and retailers’ dealings with domestic consumers and small business consumers, including requiring distributors and retailers to comply with any policies, practices, procedures, guidelines, or model contracts or clauses in contracts, that are set out or referred to in the regulations:
 - (e) regulate the rate of change in the prices charged by distributors to rural consumers on a network as compared with the rate of change in the prices charged to comparable non-rural consumers on the same network:
-- (f) regulate the rate of change in the prices charged to consumers supplied with electricity from an alternative source under section 105:
+- (f) regulate the rate of change in the prices charged to consumers supplied with electricity from an alternative source under [section 105](#DLM2634508):
 - (g) provide for offences, punishable on conviction by a fine prescribed by the regulations but not exceeding $100,000, for breaching any regulation made under this section.
 
 (3) Regulations made under this section may include any other provisions necessary or desirable for monitoring and enforcing compliance with the regulations.
@@ -2309,13 +2691,9 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 - (a) consult with the Minister of Consumer Affairs; and
 - (b) obtain and consider advice from the Authority on the impact of the proposed Order in Council on the promotion of competition in, the reliable supply by, and the efficient operation of, the electricity industry.
 
-(5) In this section,—
+(5) In this section, **rural consumer** means a consumer in a sparsely populated area.
 
-**rural consumer** means a consumer in a sparsely populated area
-
-**small business** means a non-domestic consumer that consumes less than 40 MWh per year.
-
-(6) If any material is incorporated by reference in the regulations, [Schedule 1](#DLM2634630) applies.
+(6) *\[Repealed\]*
 
 (7) The [Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md#DLM283613) are deemed to have been made under this section.
 
@@ -2335,8 +2713,36 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 <details><summary>Amendment history</summary>
 
+- Section 113(1)(b): amended, on 1 September 2022, by [section 41(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543461) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 113(2)(d): amended, on 1 September 2022, by [section 41(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543461) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 113(2)(g): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 113(5): replaced, on 1 September 2022, by [section 41(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543461) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 113(6): repealed, on 1 September 2022, by [section 41(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543461) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 113(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS748650"></a>
+
+#### 113A Regulations about small business consumers
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations specifying a class of consumers that are not domestic consumers as small business consumers.
+
+(2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 113A: inserted, on 1 September 2022, by [section 42](../2022/46-electricity-industry-amendment-act-2022.md#LMS543463) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
 
@@ -2354,7 +2760,7 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 (3) Regulations made under this section may include provisions necessary or desirable for monitoring and enforcing compliance with the regulations, including making it an offence, punishable by a fine not exceeding $10,000, to fail to comply with a requirement of the regulations.
 
-(4) If any material is incorporated by reference in the regulations, [Schedule 1](#DLM2634630) applies.
+(4) *\[Repealed\]*
 
 (5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -2372,6 +2778,7 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 <details><summary>Amendment history</summary>
 
+- Section 114(4): repealed, on 1 September 2022, by [section 43](../2022/46-electricity-industry-amendment-act-2022.md#LMS543464) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 114(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2419,7 +2826,7 @@ In this subpart, unless the context otherwise requires,—
 
 **board** means the board of directors of a State generator
 
-**consent authority** means a consent authority under the Resource Management Act 1991
+**consent authority** means a consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 **Genesis** means Genesis Energy Limited, and includes any subsidiary of that company
 
@@ -2681,6 +3088,7 @@ The purposes of [sections 121 to 126](#DLM3002223) are—
 - (d) the costs incurred by the Crown before 1 May 2014 in promoting to customers the benefits of comparing and switching retailers, subject to both of the following limits:
   - (i) a limit of $5 million per financial year; and
   - (ii) an overall limit of $15 million for the period commencing on 1 November 2010 and ending with 30 April 2014; and
+- (da) the costs incurred by the person or persons performing the function of the Small Electricity Consumers Agency, or a portion of those costs, where the size of the portion to be met by levies under this Act is determined by the Minister; and
 - (e) the costs of the Rulings Panel; and
 - (f) the costs of establishing and operating any regulated dispute resolution scheme in respect of the electricity industry under [Schedule 4](#DLM2634696); and
 - (g) the costs incurred by the Crown in relation to developing and publishing regional electricity supply and demand forecasts and scenarios, and related information and analysis, for the purpose of assisting investment planning by industry participants; and
@@ -2737,6 +3145,7 @@ The purposes of [sections 121 to 126](#DLM3002223) are—
 <details><summary>Amendment history</summary>
 
 - Section 128(3)(c): amended, on 1 July 2017, by [section 4(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005018) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 128(3)(da): inserted, on 1 September 2022, by [section 44](../2022/46-electricity-industry-amendment-act-2022.md#LMS543465) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 128(5)(aa): inserted, on 1 July 2017, by [section 4(2)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005018) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 128(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 128(10): inserted, on 28 October 2021, by [regulation 49](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526025) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
@@ -2782,6 +3191,25 @@ The purposes of [sections 121 to 126](#DLM3002223) are—
 <details><summary>Amendment history</summary>
 
 - Section 129A: inserted, on 1 July 2017, by [section 6](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005020) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+
+</details>
+
+<a id="LMS748693"></a>
+
+#### 129B Small Electricity Consumers Agency consultation about request for appropriation
+
+(1) The Small Electricity Consumers Agency must, before submitting a request to the Minister seeking an appropriation of public money for the following year, or any change to an appropriation for the current year, that relates to costs that are intended to be recovered by way of levies under [section 128(3)(da)](#DLM2634544), consult the following about that request:
+
+- (a) those industry participants who are liable to pay a levy under that section:
+- (b) any other representatives of persons whom the Small Electricity Consumers Agency believes would be significantly affected by a levy under that section.
+
+(2) The Small Electricity Consumers Agency must, when it submits the request, report to the Minister on the outcome of that consultation.
+
+(3) This section applies to requests in respect of the financial year beginning 1 July 2021 and later financial years.
+
+<details><summary>Amendment history</summary>
+
+- Section 129B: inserted, on 1 September 2022, by [section 45](../2022/46-electricity-industry-amendment-act-2022.md#LMS543467) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
 
@@ -2846,6 +3274,41 @@ No claim for damages may be made against a distributor or the owner of the natio
 <details><summary>Amendment history</summary>
 
 - Section 131A: inserted, on 1 July 2017, by [section 7](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005022) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+
+</details>
+
+<a id="LMS748698"></a>
+
+### Subpart 2B Material incorporated by reference
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2B: inserted, on 1 September 2022, by [section 46](../2022/46-electricity-industry-amendment-act-2022.md#LMS543471) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="LMS748697"></a>
+
+#### 131B Material incorporated by reference
+
+(1) This section applies for the purposes of [section 66(2)(b)](../2019/58-legislation-act-2019.md#DLM7298341) of the Legislation Act 2019.
+
+(2) If material incorporated by reference in secondary legislation made under this Act is amended or replaced by the originator of the material after the secondary legislation is made, legal effect may be given to that amendment or replacement material if—
+
+- (a) the amendment or replacement material is of the same general character as the original material; and
+- (b) the maker of the secondary legislation issues a notice to adopt the amendment or replacement material as having legal effect as part of the secondary legislation.
+
+(3) If material incorporated by reference in secondary legislation made under this Act expires, is revoked, or otherwise ceases to have effect, the material ceases to have legal effect as part of the secondary legislation if the maker of the secondary legislation issues a notice stating that the material ceases to have that legal effect.
+
+(4) A notice issued under subsection (2)(b) or (3) must be published in the *Gazette* and publicised by the maker of the secondary legislation.
+
+(5) This section does not limit [section 66(2)(a)](../2019/58-legislation-act-2019.md#DLM7298341) of the Legislation Act 2019.
+
+(6) In this section, **material** has the meaning given in [section 63](../2019/58-legislation-act-2019.md#DLM7298334) of the Legislation Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 131B: inserted, on 1 September 2022, by [section 46](../2022/46-electricity-industry-amendment-act-2022.md#LMS543471) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
 
@@ -2920,7 +3383,7 @@ In this subpart, unless the context otherwise requires,—
 - (b) in order to make a reserve supply determination, as referred to in [section 136](#DLM3207101); or
 - (c) for the purpose of effectively managing the transition of functions from the Electricity Commission to the Authority.
 
-2008 No 47 [Schedule 2 cl 26](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313715)
+2008 No 47 Schedule 2 [cl 26](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313715)
 
 <details><summary>Amendment history</summary>
 
@@ -2937,7 +3400,7 @@ On and after the commencement date, every reference in a document (other than an
 - (a) the document was written or prepared before the commencement date; and
 - (b) such a reading is consistent with this Act.
 
-2008 No 47 [Schedule 2 cl 28](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313717)
+2008 No 47 Schedule 2 [cl 28](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313717)
 
 <a id="DLM3207101"></a>
 
@@ -2979,7 +3442,7 @@ On and after the commencement date, every reference in a document (other than an
   - (i) the offer is made in the period between the date on which this Act receives the Royal assent and the earlier of 1 January 2011 and the date on which the person's employment with the Authority ceases; and
   - (ii) the offer is made for employment that commences on or after the commencement date.
 
-2008 No 47 [Schedule 2 cl 31](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313721)
+2008 No 47 Schedule 2 [cl 31](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313721)
 
 <a id="DLM2634565"></a>
 
@@ -2991,13 +3454,13 @@ On and after the commencement date, every reference in a document (other than an
 
 (3) This section is for the avoidance of doubt.
 
-2008 No 47 [Schedule 2 cl 32](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313722)
+2008 No 47 Schedule 2 [cl 32](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313722)
 
 <a id="DLM3019748"></a>
 
 #### 139 Complaints, investigations, etc, transfer to Authority
 
-(1) On and from the commencement date, the Authority takes over responsibility for dealing with every matter, such as a complaint about a breach, or possible breach, of the Electricity Governance Rules 2003, or an investigation, that was before the Electricity Commission immediately before its disestablishment, provided the matter had not, before the commencement date, been referred to the Rulings Panel (*see* section 142).
+(1) On and from the commencement date, the Authority takes over responsibility for dealing with every matter, such as a complaint about a breach, or possible breach, of the Electricity Governance Rules 2003, or an investigation, that was before the Electricity Commission immediately before its disestablishment, provided the matter had not, before the commencement date, been referred to the Rulings Panel (*see* [section 142](#DLM2634570)).
 
 (2) The processes, procedures, and rights of appeal set out in this Act and the regulations apply to—
 
@@ -3010,7 +3473,22 @@ On and after the commencement date, every reference in a document (other than an
 
 #### 140 References to Electricity Governance Rules 2003 and certain regulations
 
-Unless the context otherwise requires, a reference in any agreement, contract, or other document to the Electricity Governance Rules 2003 or to any provision of those rules, or to the regulations listed in [section 34(1)](#DLM2634367) or any provision of those regulations, must be read as a reference to the Code or to the corresponding provision of the Code, as the case requires.
+(1) Unless the context otherwise requires, a reference in any agreement, contract, or other document to the Electricity Governance Rules 2003 or to any provision of those rules, or to the regulations listed in subsection (2) or any provision of those regulations, must be read as a reference to the Code or to the corresponding provision of the Code, as the case requires.
+
+(2) The regulations are as follows:
+
+- (a) the Electricity Governance Rules made under [section 172H](../1992/122-electricity-act-1992.md#DLM283742) of the Electricity Act 1992:
+- (b) subpart 2 of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) and [Parts 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) of the Electricity Governance Regulations 2003:
+- (c) [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) of Part 10 of the Electricity Governance Regulations 2003 (the Comalco agreements exemptions):
+- (d) the [Electricity Governance (Security of Supply) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/252-electricity-governance-security-of-supply-regulations-2008.md):
+- (e) the [Electricity Governance (Connection of Distributed Generation) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/219-electricity-governance-connection-of-distributed-generation-regulations-2007.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 140(1): amended, on 1 September 2022, by [section 47(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543472) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 140(2): inserted, on 1 September 2022, by [section 47(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543472) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 ### Rulings Panel
 
@@ -3028,7 +3506,7 @@ Unless the context otherwise requires, a reference in any agreement, contract, o
 
 #### 142 Work of Rulings Panel
 
-(1) All proceedings, appeals, disputes, or other matters before the Rulings Panel immediately before the commencement date must be dealt with as if this Act had not been enacted and as if the Electricity Governance Regulations 2003 were still in force.
+(1) All proceedings, appeals, disputes, or other matters before the Rulings Panel immediately before the commencement date must be dealt with as if this Act had not been enacted and as if the [Electricity Governance Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) were still in force.
 
 (2) All matters that are referred to, or otherwise come before, the Rulings Panel after the commencement date must be dealt with under this Act and the regulations, subject to [section 139(3)](#DLM3019748).
 
@@ -3081,7 +3559,7 @@ Unless the context otherwise requires, a reference in any agreement, contract, o
 
 > **Authority** means the Electricity Authority established under the Electricity Industry Act 2010
 
-(2) Section 2(1) is amended by repealing the definition of **Electricity Commission**.
+(2) [Section 2(1)](#DLM3019705) is amended by repealing the definition of **Electricity Commission**.
 
 <a id="DLM2634580"></a>
 
@@ -3412,137 +3890,145 @@ Electricity Governance Rules 2003. These rules can be found via the Deemed Regul
 
 <a id="DLM2634630"></a>
 
-## Schedule 1 Material incorporated by reference
+## Schedule 1 Transitional, savings, and related provisions
 
-[ss 32(4)](#DLM2634364), [113(6)](#DLM2634528), [114(4)](#DLM2634530)
-
-<a id="DLM2634631"></a>
-
-#### 1 Definitions
-
-In this schedule, unless the context otherwise requires,—
-
-**Agency** means the Authority or the Ministry, as the case requires
-
-**main document** means the Code or regulations made under [section 113](#DLM2634528) or [114](#DLM2634530), as the case requires
-
-**material** means written material set out in a document other than the main document
-
-**responsible person** means the chairperson of the Authority or the chief executive of the Ministry, as the case requires.
-
-<a id="DLM2634640"></a>
-
-#### 2 Material incorporated by reference into main document
-
-(1) Material may be incorporated by reference into the main document only if—
-
-- (a) the material deals with technical matters; and
-- (b) in the opinion of the Agency,—
-  - (i) the material is too long to publish in the main document; or
-  - (ii) it is otherwise impractical to publish the material in the main document.
-
-(2) Material may be incorporated by reference into the main document—
-
-- (a) in whole or in part; and
-- (b) with any modifications, additions, or variations specified in the main document.
-
-(3) Material incorporated by reference—
-
-- (a) is the material as it exists at the time the relevant provision of the main document is published; and
-- (b) has legal effect as part of the main document for all purposes, except as provided in [clauses 7](#DLM2634645) and [8](#DLM2634646).
-
-<a id="DLM2634641"></a>
-
-#### 3 Proof of material incorporated by reference
-
-(1) A copy of any material incorporated by reference into the main document must be—
-
-- (a) certified by the responsible person as a correct copy of the material; and
-- (b) retained by the Agency.
-
-(2) The production in proceedings of a certified copy of the material is, in the absence of evidence to the contrary, sufficient evidence of the incorporation of the material into the main document.
-
-<a id="DLM2634642"></a>
-
-#### 4 Access to material incorporated by reference
-
-(1) The Agency must make copies of all material incorporated by reference publicly available, and must give notice in the *Gazette* of how the material is available for inspection and purchase.
-
-(2) Subclause (1) applies to material when it is first incorporated into the main document, and to any subsequent amendment or replacement of the material that is incorporated into the main document.
-
-(3) A failure to comply with this clause does not invalidate the main document or any part of it.
-
-<a id="DLM2634643"></a>
-
-#### 5 Power to give effect to amendments to, or replacements of, material
-
-(1) Legal effect may be given to an amendment to, or replacement of, material incorporated by reference into the main document if—
-
-- (a) the amendment or replacement material is made by the person or organisation that made the original material; and
-- (b) the amendment or replacement material is of the same general character as the original material; and
-- (c) the Agency, by notice, adopts the amendment or replacement material as having legal effect as part of the main document.
-
-(2) A notice under subclause (1)(c) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+[s 2A](#LMS747805)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 5(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 1 clause 5(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1: replaced, on 1 September 2022, by [section 48](../2022/46-electricity-industry-amendment-act-2022.md#LMS543473) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="LMS748940"></a>
+
+## Part 1 Provisions relating to Electricity Industry Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 1 September 2022, by [section 48](../2022/46-electricity-industry-amendment-act-2022.md#LMS543473) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="DLM2634631"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Electricity Industry Amendment Act 2022](../2022/46-electricity-industry-amendment-act-2022.md#LMS543353)
+
+**commencement date** means the day after the date on which the amendment Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: replaced, on 1 September 2022, by [section 48](../2022/46-electricity-industry-amendment-act-2022.md#LMS543473) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="DLM2634640"></a>
+
+#### 2 Existing material incorporated by reference
+
+(1) This clause applies in relation to any written material that was, immediately before the commencement date, incorporated by reference into—
+
+- (a) the Code; or
+- (b) regulations made under [section 113](#DLM2634528) or [114](#DLM2634530).
+
+(2) On and from the commencement date, the material must be treated as having been incorporated by reference in accordance with [section 64](../2019/58-legislation-act-2019.md#DLM7298339) of the Legislation Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: replaced, on 1 September 2022, by [section 48](../2022/46-electricity-industry-amendment-act-2022.md#LMS543473) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="DLM2634641"></a>
+
+#### 3 Existing exemptions granted under section 11
+
+An exemption granted by the Authority under [section 11](#DLM2634334) that was in force immediately before the commencement date—
+
+- (a) continues in effect until it is amended or revoked under [section 11(4)](#DLM2634334), or until it expires according to its terms; and
+- (b) must not be treated as an exemption from any provision in the Code relating to corporate separation or arm’s-length rules (as defined in [section 44C](#LMS747957)); and
+- (c) must, on and from the commencement date, be treated as having been made under [section 11](#DLM2634334) as replaced by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: replaced, on 1 September 2022, by [section 48](../2022/46-electricity-industry-amendment-act-2022.md#LMS543473) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="DLM2634642"></a>
+
+#### 4 Existing exemptions granted under section 90
+
+(1) This clause applies to an exemption granted by the Authority under [section 90](#DLM2634487) and in force immediately before the commencement date, if it is an exemption from the obligation to comply with any of the following sections:
+
+- (a) [section 76](#DLM2634463) (corporate separation and arm’s-length rules applying to distributors and connected generators and connected retailers):
+- (b) [section 77](#DLM2634469) (use-of-systems agreements):
+- (c) [section 79](#DLM2634471) (no discrimination when paying rebates or dividends):
+- (d) [section 88](#DLM2634484) (disclosure of information to Authority):
+- (e) [section 89](#DLM2634485) (directors must report compliance with arm’s-length rules).
+
+(2) On and from the commencement date, the exemption—
+
+- (a) must be treated as an exemption made under [section 11](#DLM2634334) (as replaced by the amendment Act) from the obligation to comply with the equivalent provision in the Code; and
+- (b) continues in force until it is amended or revoked under [section 11(4)](#DLM2634334), or until it expires according to its terms.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: replaced, on 1 September 2022, by [section 48](../2022/46-electricity-industry-amendment-act-2022.md#LMS543473) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+<a id="DLM2634643"></a>
+
+#### 5 Applications for exemptions received before commencement date
+
+(1) An application for an exemption made under [section 11](#DLM2634334) or [90](#DLM2634487) that is received (but not granted) by the Authority before the commencement date must be considered under the relevant section as if the amendment Act had not been enacted.
+
+(2) If the application is granted by the Authority and is an exemption of a type described in subclause (3), it must be treated, after it comes into effect, as having been made under [section 11](#DLM2634334) as inserted by the amendment Act.
+
+(3) For the purposes of subclause (2), the relevant exemptions are as follows:
+
+- (a) exemptions under [section 11](#DLM2634334):
+- (b) exemptions under [section 90(1)](#DLM2634487) that are exemptions from the obligation to comply with any of the following sections:
+  - (i) [section 76](#DLM2634463) (corporate separation and arm’s-length rules applying to distributors and connected generators and connected retailers):
+  - (ii) [section 77](#DLM2634469) (use-of-systems agreements):
+  - (iii) [section 79](#DLM2634471) (no discrimination when paying rebates or dividends):
+  - (iv) [section 88](#DLM2634484) (disclosure of information to Authority):
+  - (v) [section 89](#DLM2634485) (directors must report compliance with arm’s-length rules).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: replaced, on 1 September 2022, by [section 48](../2022/46-electricity-industry-amendment-act-2022.md#LMS543473) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
 
 <a id="DLM2634644"></a>
 
-#### 6 Effect of expiry of material incorporated by reference
+#### 6 Regulations regarding Small Electricity Consumers Agency
 
-(1) Material incorporated by reference into the main document that expires, is revoked, or ceases to have effect, ceases to have legal effect as part of the main document only if—
-
-- (a) an amendment to the main document states that the material ceases to have that legal effect; or
-- (b) the Agency, by notice, states that the material ceases to have that legal effect.
-
-(2) A notice under subclause (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+Regulations made under [section 128(3)(da)](#DLM2634544) may provide for the recovery of costs incurred in the year ending 30 June 2022, even if the regulations come into effect after that date.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 6(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 1 clause 6(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 6: replaced, on 1 September 2022, by [section 48](../2022/46-electricity-industry-amendment-act-2022.md#LMS543473) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
 
 <a id="DLM2634645"></a>
 
-#### 7 Application of Legislation Act 2019
+#### 7 References to Authority’s objectives
 
-(1) [Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material incorporated by reference into the main document, or to any amendment to, or replacement of, the material.
+(1) This clause applies before the commencement of [section 10](../2022/46-electricity-industry-amendment-act-2022.md#LMS543405) of the amendment Act.
 
-(2) *\[Repealed\]*
+(2) A reference in this Act to the Authority’s objectives under section 15 must be read as a reference to the objective set out in [section 15](#DLM2634339) before the commencement of [section 10](../2022/46-electricity-industry-amendment-act-2022.md#LMS543405) of the amendment Act.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 7: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Schedule 1 clause 7 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 1 clause 7(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 1 clause 7(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 7: replaced, on 1 September 2022, by [section 48](../2022/46-electricity-industry-amendment-act-2022.md#LMS543473) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
 
@@ -3560,13 +4046,25 @@ In this schedule, unless the context otherwise requires,—
 
 <a id="DLM2510077"></a>
 
-## Schedule 2 When person is involved in distributor, generator, or retailer for purposes of Part 3
+## Schedule 2 When person is involved in industry participant for purposes of section 6A
 
 [ss 73](#DLM2634418), [74](#DLM2634457), [94](#DLM2634492)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: replaced, on 1 September 2022, by [section 49(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
 <a id="DLM2634647"></a>
 
-##### Involvements that do not count for purposes of separation rules in Part 3
+##### Involvements that do not count for purposes of section 6A
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 September 2022, by [section 49(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634648"></a>
 
@@ -3574,14 +4072,23 @@ In this schedule, unless the context otherwise requires,—
 
 The purpose of this schedule is—
 
-- (a) to exclude certain interests from the application of the separation rules in [Part 3](#DLM2634413); and
-- (b) to help in interpreting those rules.
+- (a) to exclude certain interests from the application of Code provisions imposed under [section 32(3) and (4)](#DLM2634364); and
+- (b) to exclude certain interests from the application of the ownership separation rule in [section 73](#DLM2634418); and
+- (c) to help in interpreting—
+  - (i) any Code provisions referred to in paragraph (a); and
+  - (ii) [section 73](#DLM2634418).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1: replaced, on 1 September 2022, by [section 49(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634649"></a>
 
-#### 2 Interests in distributors that are too small to count for purposes of Part 3
+#### 2 Interests in distributors that are too small to count for purposes of section 6A
 
-No account is to be taken, for the purpose of determining under [Part 3](#DLM2634413) whether a person is involved in a distributor, of any of the following:
+No account is to be taken, for the purpose of determining under [section 6A](#LMS747846) whether a person is involved in a distributor, of any of the following:
 
 - (a) lines that are not connected, directly or indirectly, to the national grid (for example, certain lines in Haast, the Chatham Islands, and Stewart Island):
 - (b) the conveyance of electricity only from a generator to the national grid or from the national grid to a generator:
@@ -3592,11 +4099,18 @@ No account is to be taken, for the purpose of determining under [Part 3](#DLM263
 
 1988 No 234 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md); 1998 No 88 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2 heading: amended, on 1 September 2022, by [section 49(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Schedule 2 clause 2: amended, on 1 September 2022, by [section 49(4)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
 <a id="DLM2510078"></a>
 
-#### 3 Interests in generators that are too small to count for purposes of Part 3
+#### 3 Interests in generators that are too small to count for purposes of section 6A
 
-No account is to be taken, for the purpose of determining under [Part 3](#DLM2634413) whether a person is involved in a generator, of any of the following interests:
+(1) No account is to be taken, for the purpose of determining under [section 6A](#LMS747846) whether a person is involved in a generator, of any of the following interests:
 
 - (a) an interest in an irrigation scheme, where—
   - (i) that scheme is physically connected to a generator or core generation assets and was built and is operated primarily for the purpose of irrigation; and
@@ -3606,15 +4120,25 @@ No account is to be taken, for the purpose of determining under [Part 3](#DLM263
   - (ii) the output from the geothermal plant is less than 12 MW (determined according to nameplate); or
 - (c) the generation of electricity that does not have a total annual nominal capacity greater than 5 GWh per year (determined according to nameplate).
 
+(2) In this clause, **nameplate** has the meaning given in [section 73(3)](#DLM2634418).
+
 1988 No 234 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md); 1998 No 88 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3 heading: amended, on 1 September 2022, by [section 49(5)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Schedule 2 clause 3(1): amended, on 1 September 2022, by [section 49(6)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Schedule 2 clause 3(2): inserted, on 1 September 2022, by [section 49(7)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2510080"></a>
 
-#### 4 Other interests that are not counted for purposes of Part 3
+#### 4 Other interests that are not counted for purposes of section 6A
 
-(1) No account is to be taken, for the purposes of [Part 3](#DLM2634413), of a person's business or involvement if—
+(1) No account is to be taken, for the purposes of [section 6A](#LMS747846), of a person's business or involvement if—
 
-- (a) the business or involvement is exempted by the Authority under [section 90](#DLM2634487); or
+- (a) the business or involvement is exempted by the Authority under [section 90](#DLM2634487), or [section 11](#DLM2634334), if the exemption under section 11 is an exemption from a Code provision that relates to corporate separation or arm’s-length rules (as defined in [section 44C](#LMS747957)); or
 - (b) the ordinary business of the person consists of, or includes, the lending of money, and that person has the involvement only as security given for a loan or guarantee of a loan entered into in the ordinary course of the business of that person or as a result of enforcing that security; or
 - (c) that person is authorised to undertake trading activities on a licensed market (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) and has the involvement by reason only of acting for another person to acquire or dispose of a financial product on behalf of the other person in the ordinary course of business of carrying out those trading activities; or
 - (d) that person—
@@ -3633,6 +4157,9 @@ No account is to be taken, for the purpose of determining under [Part 3](#DLM263
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 4 heading: amended, on 1 September 2022, by [section 49(8)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Schedule 2 clause 4(1): amended, on 1 September 2022, by [section 49(9)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Schedule 2 clause 4(1)(a): amended, on 1 September 2022, by [section 49(10)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Schedule 2 clause 4(1)(c): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -3719,11 +4246,17 @@ where—
 
 (3) A person is deemed to have material influence over a business if the person is 1 of 2 or more associates who, together, have material influence over the business.
 
-(4) Subclause (3) does not apply to deem a person to have material influence over a business only because that person is, under clause 8(1)(b), an associate of another person, provided those associates act in accordance with the arm’s-length rules (with all necessary modifications) in respect of the business.
+(4) Subclause (3) does not apply to deem a person to have material influence over a business only because that person is, under [clause 8(1)(b)](#DLM2510089), an associate of another person, provided those associates act in accordance with the Code provisions (if any) relating to arm’s-length rules (as defined in [section 44C](#LMS747957)) in respect of the business.
 
 (5) To avoid doubt, a power to cast 1 of many votes at an election of trustees or councillors does not, of itself, constitute material influence.
 
 1998 No 88 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 7(4): amended, on 1 September 2022, by [section 49(11)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2510089"></a>
 
@@ -3760,7 +4293,7 @@ where—
 
 #### 9 Substance matters, not form, for purposes of determining level of involvement
 
-(1) Without limiting [section 74](#DLM2634457), a person may be involved in a business, or be an associate or agent, regardless of whether a right, influence, power, obligation, or agreement is—
+(1) Without limiting [section 6A](#LMS747846), a person may be involved in a business, or be an associate or agent, regardless of whether a right, influence, power, obligation, or agreement is—
 
 - (a) expressed or implied:
 - (b) direct or indirect:
@@ -3777,30 +4310,34 @@ where—
 
 1988 No 234 [s 5(4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md); 1998 No 88 [s 14(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 9(1): amended, on 1 September 2022, by [section 49(12)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
 <a id="DLM2510092"></a>
 
-#### 10 Other interpretation for purposes of separation rules
+#### 10 Other interpretation rules
 
-For the purposes of Part 3, this schedule, and Schedule 3, unless the context otherwise requires,—
+For the purposes of [section 6A](#LMS747846) and this schedule, unless the context otherwise requires,—
 
 **agreement** includes a deed, a contract, an agreement, an arrangement, and an understanding, whether oral or written, express or implied, and whether or not enforceable at law
 
 **expectancy** means, in relation to a business or any other person,—
 
 - (a) an expectancy or a contingent or unvested right to equity returns of the business or person; or
-- (b) a right to equity returns of the business or person which does not confer on the holder a certain or defined share of the equity returns available to all or to any class of persons having equity return rights in the business or person
-
-**manager**, in relation to a person,—
-
-- (a) means a person who, whether alone or jointly with any other person, manages, or directs or supervises the management of, the whole or a substantial part of the business and affairs of the person; and
-- (b) includes, to avoid doubt,—
-  - (i) in relation to a trust, a trustee:
-  - (ii) in relation to a local authority, a member; but
-- (c) does not include,—
-  - (i) in relation to a body corporate, a director of that body corporate:
-  - (ii) in relation to a business in which a local authority or any other person has an interest, a member of that local authority or manager of that person only as a result of that person having that position.
+- (b) a right to equity returns of the business or person which does not confer on the holder a certain or defined share of the equity returns available to all or to any class of persons having equity return rights in the business or person.
 
 1998 No 88 [s 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10 heading: replaced, on 1 September 2022, by [section 49(13)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Schedule 2 clause 10: amended, on 1 September 2022, by [section 49(14)(a)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Schedule 2 clause 10 **manager**: repealed, on 1 September 2022, by [section 49(14)(b)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543478) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2510098"></a>
 
@@ -3819,210 +4356,71 @@ In relation to this schedule,—
 
 [ss 73](#DLM2634418), [76](#DLM2634463)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: repealed, on 1 September 2022, by [section 50](../2022/46-electricity-industry-amendment-act-2022.md#LMS543479) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
 <a id="DLM3256916"></a>
 
 #### 1 Objective
 
-(1) The objective of this schedule is to ensure that businesses to which [section 76](#DLM2634463) apply operate at arm's length.
+<details><summary>Amendment history</summary>
 
-(2) Without limiting the ordinary meaning of the expression, **arm's length** includes having relationships, dealings, and transactions that—
+- Schedule 3 clause 1: repealed, on 1 September 2022, by [section 50](../2022/46-electricity-industry-amendment-act-2022.md#LMS543479) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-- (a) do not include elements that parties in their respective positions would usually omit; and
-- (b) do not omit elements that parties in their respective positions would usually include,—
+</details>
 
-if the parties were—
-
-- (c) connected or related only by the transaction or dealing in question; and
-- (d) acting independently; and
-- (e) each acting in its own best interests.
+*\[Repealed\]*
 
 <a id="DLM3256918"></a>
 
 #### 2 Interpretation
 
-(1) In this schedule,—
+<details><summary>Amendment history</summary>
 
-**business A** means a business that is required to be carried out in 1 company under [section 76](#DLM2634463) and the term **business B** then refers to a business that is required to be carried out in another company under that section
+- Schedule 3 clause 2: repealed, on 1 September 2022, by [section 50](../2022/46-electricity-industry-amendment-act-2022.md#LMS543479) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-**common parent**, in relation to business A and business B, means a person that is involved in both business A and business B
+</details>
 
-**electricity trust** means a community trust or a customer trust or a customer co-operative
-
-**parent**, in relation to a business, means every person that is involved in the business.
-
-(2) In this schedule, a person is **interested** in a transaction if the person, or an associate of that person,—
-
-- (a) is a party to, or will derive a material financial benefit from, the transaction; or
-- (b) has a material financial interest in a party to the transaction; or
-- (c) is a director or manager of a party to, or a person who will or may derive a material financial benefit from, the transaction; or
-- (d) is otherwise directly or indirectly materially interested in the transaction.
-
-(3) Where this schedule applies to business A, it applies equally to business B, and vice versa.
-
-(4) References to trust A and trust B have corresponding meanings and application.
+*\[Repealed\]*
 
 <a id="DLM3256928"></a>
 
 #### 3 Arm's-length rules
 
-The arm's-length rules are as follows:
+<details><summary>Amendment history</summary>
 
-### Duty to ensure arm's-length objective is met
+- Schedule 3 clause 3: repealed, on 1 September 2022, by [section 50](../2022/46-electricity-industry-amendment-act-2022.md#LMS543479) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
-<a id="DLM3256930"></a>
+</details>
 
-#### 1
-
-Business A and every parent of business A, and business B and every parent of business B, must take all reasonable steps to ensure that the arm's-length objective in clause 1 is met.
-
-### Arm's-length test
-
-<a id="DLM3256932"></a>
-
-#### 2
-
-Business A, and every parent of business A, must not enter into a transaction in which business B, or any parent of business B, is interested if the terms of the transaction are terms that unrelated parties in the position of the parties to the transaction, each acting independently and in its own best interests, would not have agreed to.
-
-### Duty not to prefer interests of business B
-
-<a id="DLM3256934"></a>
-
-#### 3
-
-A director or manager of business A must not, when exercising powers or performing duties in connection with business A, act in a manner that the director or manager knows or ought reasonably to know would prefer the interests of business B over the interests of business A.
-
-### Duty not to discriminate in favour of business B
-
-<a id="DLM3256936"></a>
-
-#### 4
-
-Business A must not, in providing services or benefits, discriminate in favour of business B or the customers, suppliers, or members of business B.
-
-### Duty to focus on interests of right ultimate owners
-
-<a id="DLM3256938"></a>
-
-#### 5
-
-A director or manager of business A must, when exercising powers or performing duties in connection with business A, act in the interests of the ultimate members of business A in their capacity as such, and must neither subordinate the interests of those members to the interests of the members of business B nor, to the extent that the members or ultimate beneficial members of each business overlap, take account of that fact or have regard to their dual capacity as members of business B and business A.
-
-### Duty of directors and managers of parents of business A
-
-<a id="DLM3256940"></a>
-
-#### 6
-
-A director or manager of a parent of business A must not, when exercising powers or performing duties in connection with business A, act in a manner that the director or manager knows or ought reasonably to know would prefer the interests of business B, or of the customers, suppliers, or members of business B in that capacity, over the interests of business A or the customers, suppliers, or members of business A.
-
-### At least 2 independent directors
-
-<a id="DLM3256942"></a>
-
-#### 7
-
-At least 2 directors of business A must—
-
-- (a) be neither a director nor a manager of business B; and
-- (b) not be an associate of business B, other than by virtue of being a director of business A.
-
-### No cross-directors who are executive directors
-
-<a id="DLM3256944"></a>
-
-#### 8
-
-A director of business A may be a director of business B, but must not—
-
-- (a) manage business B on a day-to-day basis; or
-- (b) be an associate of business B, other than by virtue of being a director of business A or business B; or
-- (c) be involved in business B (other than by having material influence over business B by virtue of being a director of business B).
-
-### Separate management rule
-
-<a id="DLM3256946"></a>
-
-#### 9(1)
-
-This clause applies if business A is involved in—
-
-- (a) a generator that has a total capacity of more than 50 MW and that is connected to any of business A's networks; or
-- (b) a retailer that retails more than 75 GWh of electricity in a financial year to customers who are connected to any of business A's networks.
-
-(2) A manager of business A must not—
-
-- (a) be a manager of business B; or
-- (b) be an associate of business B, other than by virtue of being a manager of business A; or
-- (c) be involved in the business of business B.
-
-### Directors and managers must not be placed under certain obligations
-
-<a id="DLM3256948"></a>
-
-#### 10(1)
-
-Subject to subclause (2), no person may place a director or manager of business A under an obligation, whether enforceable or not, to act in accordance with the directions, instructions, or wishes of business B, or any director or manager or associate of business B, or any parent of business B, and no director or manager may submit to any such obligation.
-
-(2) A common parent, or a cross-director or a cross-manager, of both business A and business B may place a director or manager under an obligation referred to in subclause (1) if doing so does not contravene another of the arm's-length rules.
-
-### Restriction on use of information
-
-<a id="DLM3256950"></a>
-
-#### 11(1)
-
-Business A must not disclose or permit the disclosure to business B, or use or permit the use for the purposes of business B, of restricted information of business A.
-
-An electricity trust that is a parent of business A (**trust A**), business A, and every parent of trust A, must not disclose or permit the disclosure to business B, an electricity trust that is a parent of business B (**trust B**), or any parent of trust B, or use or permit the use for the purposes of business B or trust B, of restricted information of business A or trust A.
-
-In these rules, **restricted information** is information received or generated, and held, by business A or trust A that is connected with its business, being information that—
-
-- (a) is not available to the competitors or potential competitors of business B or trust B; and
-- (b) if disclosed to business B or trust B, would put, or be likely to put, business B or trust B in a position of material advantage in relation to any competitor or potential competitor.
-
-(2) This rule does not prevent cross-directors under rule 8 from having access to normal board information.
-
-(3) A manager of business A who is not prohibited from being a manager of business B under rule 9 may use restricted information of both business A and business B, but only to the extent that the use does not contravene another of the arm’s-length rules.
-
-### Records
-
-<a id="DLM3256953"></a>
-
-#### 12
-
-Every business to which this schedule applies must keep at its registered office a register of transactions entered into between business A, or any parent of business A, and business B, or any parent of business B.
-
-<a id="DLM3256954"></a>
-
-#### 13
-
-Business A must, within 10 working days of entering into any such transaction, enter in its register details sufficient to identify the nature and import of the transaction.
-
-### Practical considerations
-
-<a id="DLM3256956"></a>
-
-#### 14
-
-Business A and every parent of business A must ensure that its practical arrangements, such as use of accommodation, equipment, and services, do not contravene this schedule.
-
-<a id="DLM3256957"></a>
-
-#### 15
-
-Business A and every parent of business A must ensure that its selection and appointment of advisors does not prejudice compliance with rules 7 to 11.
+*\[Repealed\]*
 
 <a id="DLM3256958"></a>
 
 #### 4 Rules do not limit objective
 
-The arm's-length rules in [clause 3](#DLM3256928) do not limit the generality of the arm's-length objective in [clause 1](#DLM3256916).
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 4: repealed, on 1 September 2022, by [section 50](../2022/46-electricity-industry-amendment-act-2022.md#LMS543479) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3256959"></a>
 
 #### 5 These duties are additional to other duties
 
-The requirements of this schedule are additional to the requirements of any provisions of the Code or regulations made under this Act.
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5: repealed, on 1 September 2022, by [section 50](../2022/46-electricity-industry-amendment-act-2022.md#LMS543479) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2634696"></a>
 
@@ -4703,6 +5101,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Electricity Industry Amendment Act 2022 (2022 No 46): [Part 1](../2022/46-electricity-industry-amendment-act-2022.md#LMS543480)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 49](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526025)
 
