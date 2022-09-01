@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Mental Health and Wellbeing Commission Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/32/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/32/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 30 June 2020
 
@@ -276,7 +276,7 @@ The Commission has the power to—
 (1) The Commission must not request, and an entity must not supply, information that is—
 
 - (a) personal information as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
-- (b) information held by the Government Statistician that was collected under the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md); or
+- (b) information held by the Government Statistician that was collected under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572); or
 - (c) information that a revenue officer must keep confidential under [section 18](../1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994.
 
 (2) An entity may refuse a request for information if—
@@ -285,6 +285,12 @@ The Commission has the power to—
 - (b) the supply of the information would limit the ability of the entity, or of any of its employees, members, or office holders, to act judicially, or to carry out the statutorily independent functions of the entity, in relation to a particular matter.
 
 2019 No 51 [s 24](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS170142)
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 <a id="LMS281191"></a>
 
@@ -445,6 +451,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
