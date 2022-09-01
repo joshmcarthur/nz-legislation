@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 28 September 2018
 
@@ -9110,9 +9110,11 @@ This order is deemed revoked on the close of 30 June 2023 unless confirmed prior
 
 (6) In this section,—
 
-**average ordinary time weekly earnings** means average ordinary time weekly earnings (per full-time equivalent) as determined by the Quarterly Employment Survey of wages published (as original, or revised, statistics) by Statistics New Zealand (after the deduction of standard tax, and the earner levies, payable as at 1 April of the following year, on those earnings)
+**average ordinary time weekly earnings** means average ordinary time weekly earnings (per full-time equivalent) as determined by the QES (after the deduction of standard tax, and the earner levies, payable as at 1 April of the following year, on those earnings)
 
 **earner levies** means the levies payable under [section 219(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the Accident Compensation Act 2001
+
+**QES** means the Quarterly Employment Survey of wages published (as original, or revised, statistics) by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being equivalent to that survey
 
 **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994.
 
@@ -9130,6 +9132,8 @@ This order is deemed revoked on the close of 30 June 2023 unless confirmed prior
 
 - Section 452A: inserted, on 6 June 2019, by [section 8](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206301) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 452A(5A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 452A(6) **average ordinary time weekly earnings**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 452A(6) **QES**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -9150,8 +9154,8 @@ This order is deemed revoked on the close of 30 June 2023 unless confirmed prior
 
 (3) The adjustments (by any percentage movement upwards in the CPI) required under subsection (1) as at 1 April in any year from 2018 to 2021 (inclusive) must, despite subsections (1) and (2), be calculated,—
 
-- (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the Consumers Price Index (All Groups) published by Statistics New Zealand; and
-- (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the Consumers Price Index (All Groups Excluding Cigarettes and Other Tobacco Products) published by Statistics New Zealand.
+- (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the CPI; and
+- (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the Consumers Price Index (less cigarettes and tobacco subgroup) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 (4) An adjustment under subsection (1) must not reduce the weekly amounts of benefits payable under those Parts of [Schedule 4](#DLM6784849).
 
@@ -9160,7 +9164,7 @@ This order is deemed revoked on the close of 30 June 2023 unless confirmed prior
 - (a) comes into force or is considered to come into force on 1 April of the calendar year in which it is made; and
 - (b) applies to benefits payable on and after that date.
 
-(6) In this section, **CPI** means the Consumers Price Index (All Groups) published by Statistics New Zealand.
+(6) In this section, **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 (7) An order under this section—
 
@@ -9183,7 +9187,10 @@ This order is deemed revoked on the close of 30 June 2023 unless confirmed prior
 
 - Section 453 heading: amended, on 6 June 2019, by [section 9(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206302) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 453(2): replaced, on 6 June 2019, by [section 9(2)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206302) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 453(3)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 453(3)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 453(4): amended, on 6 June 2019, by [section 9(3)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206302) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 453(6): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 453(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -16116,6 +16123,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
