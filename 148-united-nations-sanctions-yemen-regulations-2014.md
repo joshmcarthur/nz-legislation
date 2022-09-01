@@ -10,9 +10,9 @@ gazetted: "2014-05-15"
 
 # United Nations Sanctions (Yemen) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/148/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/148/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 September 2022
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 12th day of May 2014
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
@@ -145,11 +145,18 @@ These regulations come into force on 16 May 2014.
 
 #### 3A Prohibition on exporting arms intended for designated persons
 
-A person must not directly or indirectly export arms that are intended to be sold or transferred to a designated person or an agent of a designated person.
+(1) A person must not directly or indirectly export arms knowing that the arms are intended to be sold or transferred to a designated person or an agent of a designated person.
+
+(2) Subclause (1) does not apply if the intended sale or transfer has been exempted by the Committee from the sanctions measures in resolution 2216—
+
+- (a) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
+- (b) for any other purpose consistent with the objectives of resolution 2216.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: inserted, on 6 August 2015, by [regulation 4](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513837) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
+- Regulation 3A(1): amended, on 1 September 2022, by [regulation 4(1)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726155) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
+- Regulation 3A(2): inserted, on 1 September 2022, by [regulation 4(2)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726155) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
 
 </details>
 
@@ -157,11 +164,18 @@ A person must not directly or indirectly export arms that are intended to be sol
 
 #### 3B Prohibition on loading arms onto craft
 
-The master or pilot of a craft must not allow arms to be loaded onto the craft if he or she knows that the arms are intended to be exported in breach of [regulation 3A](#DLM6554849).
+(1) The master or pilot of a craft must not allow arms to be loaded onto the craft if he or she knows that the arms are intended to be sold or transferred to a designated person or an agent of a designated person.
+
+(2) Subclause (1) does not apply if the intended sale or transfer to the designated person or agent has been exempted by the Committee from the sanctions measures in resolution 2216—
+
+- (a) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
+- (b) for any other purpose consistent with the objectives of resolution 2216.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3B: inserted, on 6 August 2015, by [regulation 4](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513837) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
+- Regulation 3B(1): amended, on 1 September 2022, by [regulation 5(1)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726156) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
+- Regulation 3B(2): inserted, on 1 September 2022, by [regulation 5(2)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726156) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
 
 </details>
 
@@ -169,11 +183,18 @@ The master or pilot of a craft must not allow arms to be loaded onto the craft i
 
 #### 3C Customs must not grant certificate of clearance
 
-The Customs must not grant a certificate of clearance in respect of a craft that a Customs officer has reasonable cause to suspect is loaded with arms whose exportation is prohibited by [regulation 3A](#DLM6554849).
+(1) The Customs must not grant a certificate of clearance in respect of a craft that a Customs officer has reasonable cause to suspect is loaded with prohibited arms.
+
+(2) In this regulation, **prohibited arms** means arms that are intended to be sold or transferred to a designated person or an agent of a designated person, except where the intended sale or transfer has been exempted by the Committee from the sanctions measures in resolution 2216—
+
+- (a) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
+- (b) for any other purpose consistent with the objectives of resolution 2216.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3C: inserted, on 6 August 2015, by [regulation 4](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513837) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
+- Regulation 3C(1): amended, on 1 September 2022, by [regulation 6(1)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726158) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
+- Regulation 3C(2): inserted, on 1 September 2022, by [regulation 6(2)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726158) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
 
 </details>
 
@@ -181,13 +202,20 @@ The Customs must not grant a certificate of clearance in respect of a craft that
 
 #### 3D Application of Customs and Excise Act 2018
 
-(1) The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b), 188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858), and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140), [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143), and [6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040145) of Schedule 5) apply to arms whose exportation is prohibited by [regulation 3A](#DLM6554849) as if they were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
+(1) The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b), 188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858), and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140), [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143), and [6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040145) of Schedule 5) apply to arms intended to be sold or transferred to a designated person or an agent of a designated person as if they were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
+
+(1A) Subclause (1) does not apply if the intended sale or transfer to the designated person or agent has been exempted by the Committee from the sanctions measures in resolution 2216—
+
+- (a) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
+- (b) for any other purpose consistent with the objectives of resolution 2216.
 
 (2) The Comptroller of Customs must give any of those arms to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs to receive the arms (instead of disposing of the arms under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3D: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 3D(1): amended, on 1 September 2022, by [regulation 7(1)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726159) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
+- Regulation 3D(1A): inserted, on 1 September 2022, by [regulation 7(2)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726159) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
 
 </details>
 
@@ -207,9 +235,15 @@ The Customs must not grant a certificate of clearance in respect of a craft that
 
 (2) Subclause (1) applies both to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
 
+(3) Subclause (1) does not apply if the intended sale or transfer to the designated person or agent has been exempted by the Committee from the sanctions measures in resolution 2216—
+
+- (a) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
+- (b) for any other purpose consistent with the objectives of resolution 2216.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 3E: inserted, on 6 August 2015, by [regulation 4](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513837) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
+- Regulation 3E(3): inserted, on 1 September 2022, by [regulation 8](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726160) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
 
 </details>
 
@@ -218,6 +252,11 @@ The Customs must not grant a certificate of clearance in respect of a craft that
 #### 3F Prohibition on New Zealand craft carrying arms intended for designated persons
 
 (1) A New Zealand craft must not be used to carry arms that are intended to be sold or transferred to a designated person or an agent of a designated person.
+
+(1A) Subclause (1) does not apply if the intended sale or transfer has been exempted by the Committee from the sanctions measures in resolution 2216—
+
+- (a) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
+- (b) for any other purpose consistent with the objectives of resolution 2216.
 
 (2) Each of the following persons is guilty of an offence if a New Zealand craft is used in breach of subclause (1):
 
@@ -228,7 +267,7 @@ The Customs must not grant a certificate of clearance in respect of a craft that
   - (i) the charterer of the craft; and
   - (ii) the master or pilot in command of the craft, so long as the master or pilot is a New Zealand citizen.
 
-(3) It is a defence to a prosecution under this regulation if the defendant proves that he or she did not know and had no reason to suspect—
+(3) However, a person is not guilty of an offence under subclause (1) unless they knew—
 
 - (a) that the craft was carrying arms; or
 - (b) that the arms were intended to be sold or transferred to a designated person or an agent of a designated person.
@@ -238,6 +277,8 @@ The Customs must not grant a certificate of clearance in respect of a craft that
 <details><summary>Amendment history</summary>
 
 - Regulation 3F: inserted, on 6 August 2015, by [regulation 4](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513837) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
+- Regulation 3F(1A): inserted, on 1 September 2022, by [regulation 9(1)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726161) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
+- Regulation 3F(3): amended, on 1 September 2022, by [regulation 9(2)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726161) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
 
 </details>
 
@@ -253,16 +294,23 @@ The Customs must not grant a certificate of clearance in respect of a craft that
 
 #### 3G Prohibition on providing training or assistance to designated persons
 
-(1) A person must not provide the following training or assistance to, or at the request of, a designated person or an agent of a designated person:
+(1) A person must not provide the following training or assistance, knowing that it is provided to, or at the request of, a designated person or an agent of a designated person:
 
 - (a) training or assistance related to military activities; or
 - (b) training or assistance related to the provision, manufacture, maintenance, or use of arms.
 
 (2) Subclause (1) applies both to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
 
+(3) Subclause (1) does not apply to any provision of training or assistance that has been exempted by the Committee from the sanctions measures in resolution 2216—
+
+- (a) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
+- (b) for any other purpose consistent with the objectives of resolution 2216.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 3G: inserted, on 6 August 2015, by [regulation 4](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513837) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
+- Regulation 3G(1): amended, on 1 September 2022, by [regulation 10(1)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726162) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
+- Regulation 3G(3): inserted, on 1 September 2022, by [regulation 10(2)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726162) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
 
 </details>
 
@@ -280,7 +328,10 @@ The Customs must not grant a certificate of clearance in respect of a craft that
 
 - (a) the Committee has determined that the entry or transit is justified on the grounds of humanitarian need, including religious obligation; or
 - (b) the entry or transit is necessary to give effect to a judicial process; or
-- (c) the Committee or the Minister has determined that the entry or transit would further the objectives of resolution 2140.
+- (c) the Committee or the Minister has determined that the entry or transit would further the objectives of resolution 2140; or
+- (d) the entry or transit has been exempted by the Committee from the sanctions measures in resolution 2140—
+  - (i) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
+  - (ii) for any other purpose consistent with the objectives of resolution 2140.
 
 (4) If the Minister has determined that the entry or transit would be justified under subclause (3)(c), the Minister must notify the Committee of that decision within 48 hours after the decision is made.
 
@@ -292,6 +343,7 @@ The Customs must not grant a certificate of clearance in respect of a craft that
 
 - Regulation 4 heading: replaced, on 6 August 2015, by [regulation 5(1)](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513889) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
 - Regulation 4(1): replaced, on 6 August 2015, by [regulation 5(2)](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513889) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
+- Regulation 4(3)(d): inserted, on 1 September 2022, by [regulation 11](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726163) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
 
 </details>
 
@@ -307,21 +359,26 @@ The Customs must not grant a certificate of clearance in respect of a craft that
 
 #### 5 Prohibition on dealing with property of designated persons
 
-(1) A person must not knowingly transfer, sell, assign, dispose of, pay for, or otherwise deal with any property located in New Zealand that is owned or controlled, directly or indirectly,—
+(1) A person must not transfer, sell, assign, dispose of, pay for, or otherwise deal with any property located in New Zealand knowing that it is owned or controlled, directly or indirectly,—
 
 - (a) by a designated person; or
 - (b) by an agent of a designated person.
 
-(2) Subclause (1) does not apply if the Minister has consented to the dealing in accordance with [regulation 7](#DLM6094227).
+(2) Subclause (1) does not apply if—
 
-(3) It is a defence to a prosecution under this regulation if the defendant proves that he or she dealt with the property in good faith—
+- (a) the dealing has been exempted by the Committee from the sanctions measures in resolution 2140—
+  - (i) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
+  - (ii) for any other purpose consistent with the objectives of resolution 2140; or
+- (b) the Minister has consented to the dealing in accordance with [regulation 7](#DLM6094227).
 
-- (a) at a time when he or she did not know that the property was property of the kind specified in subclause (1); or
-- (b) for the purpose of, or in connection with, the enforcement or intended enforcement of these regulations.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5: replaced, on 6 August 2015, by [regulation 6](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513890) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
+- Regulation 5(1): amended, on 1 September 2022, by [regulation 12(1)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726164) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
+- Regulation 5(2): replaced, on 1 September 2022, by [regulation 12(2)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726164) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
+- Regulation 5(3): revoked, on 1 September 2022, by [regulation 12(3)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726164) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
 
 </details>
 
@@ -329,18 +386,25 @@ The Customs must not grant a certificate of clearance in respect of a craft that
 
 #### 6 Prohibition on sending property to designated persons
 
-(1) A person must not knowingly send, transfer, or deliver any property, or knowingly cause any property to be sent, transferred, or delivered, whether directly or indirectly,—
+(1) A person must not send, transfer, or deliver any property, or cause any property to be sent, transferred, or delivered, whether directly or indirectly, knowing that it is being sent, transferred, or delivered—
 
 - (a) to a designated person; or
 - (b) for the benefit of a designated person.
 
 (2) Subclause (1) applies both to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
 
-(3) Subclause (1) does not apply if the Minister has consented to the sending, transfer, or delivery of the property in accordance with [regulation 7](#DLM6094227).
+(3) Subclause (1) does not apply if—
+
+- (a) the sending, transfer, or delivery of the property has been exempted by the Committee from the sanctions measures in resolution 2140—
+  - (i) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
+  - (ii) for any other purpose consistent with the objectives of resolution 2140; or
+- (b) the Minister has consented to the sending, transfer, or delivery of the property in accordance with [regulation 7](#DLM6094227).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6: replaced, on 6 August 2015, by [regulation 6](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513890) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
+- Regulation 6(1): amended, on 1 September 2022, by [regulation 13(1)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726165) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
+- Regulation 6(3): replaced, on 1 September 2022, by [regulation 13(2)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726165) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
 
 </details>
 
@@ -423,25 +487,29 @@ If an offence against these regulations is alleged to have been committed outsid
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 15 May 2014.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the United Nations Sanctions (Yemen) Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the United Nations Sanctions (Yemen) Regulations 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[United Nations Sanctions (Yemen) Amendment Regulations 2022](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726149) (SL 2022/224)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
