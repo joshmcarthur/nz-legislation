@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 29 September 2008
 
@@ -1492,7 +1492,7 @@ A may be required to produce a document relating to ABC Limited’s business or 
 
 (3) Any person who exercises powers under subsection (1) must make his or her authorisation from the Registrar available on request.
 
-(4) Nothing in this section limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
+(4) Nothing in this section limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
 
 (5) A person must not obstruct or hinder the exercise of a power conferred by subsection (1).
 
@@ -1531,6 +1531,7 @@ A may be required to produce a document relating to ABC Limited’s business or 
 - Section 37(2)(ab): inserted, on 1 July 2014, by [section 25(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 37(2)(ac): inserted, on 1 July 2014, by [section 25(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109848) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 37(2A): inserted, on 15 March 2021, by [section 86(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386601) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 37(4): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 37(6): replaced, on 15 March 2021, by [section 86(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386601) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 37(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -3132,6 +3133,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 13](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694880)
 
