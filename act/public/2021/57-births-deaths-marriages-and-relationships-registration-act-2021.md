@@ -9,11 +9,19 @@ assent: "2021-12-15"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/57/en/2021-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/57/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2022
 
 **Assent:** 15 December 2021
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2480,9 +2488,15 @@ The Registrar-General may publish or otherwise disclose statistical information 
 
 #### 122 Provision of information to Statistics New Zealand
 
-This Act does not limit the provision of information under the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
+This Act does not limit the provision of information under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
 
 1995 No 16 [s 87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 122: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 <a id="DLM7340337"></a>
 
@@ -3771,20 +3785,22 @@ In [clause 3(1)](../../../secondary-legislation/pco-drafted/2020/133-privacy-inf
 
 In Schedule 2, [clause 1](../../../secondary-legislation/pco-drafted/2020/133-privacy-information-sharing-agreement-facilitating-customer-nominated-services.md#LMS356055), item 2, replace “sections 63 to 66” with “sections 27, 75 to 77, and 81 to 83”.
 
-**Legislative history**
+**Notes**
 
-2017-08-10 Introduction (Bill 296–1)
+### 1 General
 
-2017-12-05 First reading and referral to Governance and Administration Committee
+This is a consolidation of the Births, Deaths, Marriages, and Relationships Registration Act 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2018-08-10 Reported from Governance and Administration Committee (Bill 296–2)
+### 2 Legal status
 
-2021-08-11 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2021-12-07 Committee of the whole House (Bill 296–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2021-12-09 Third reading
+### 3 Editorial and format changes
 
-2021-12-15 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Department of Internal Affairs.
+### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
