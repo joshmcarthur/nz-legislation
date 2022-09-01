@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 20 December 1994
 
@@ -104,10 +104,9 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 - (b) whose members—
   - (i) typically provide trustee services in the course of their business activities:
   - (ii) satisfy other criteria acceptable to the Commissioner; and
+- (c) that has been approved by the Commissioner for the purposes of this definition
 
 **approved research and development cap** means the approved research and development cap described in [section 68CD](#LMS200912)
-
-- (c) that has been approved by the Commissioner for the purposes of this definition
 
 **approved research provider** means an approved research provider described in [section 124ZH](#LMS200914)
 
@@ -2121,7 +2120,7 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 <details><summary>Amendment history</summary>
 
 - Section 6I: inserted (with effect on 17 March 2020), on 30 April 2020, by [section 18](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340944) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
-- Section 6I: extended for a further period that starts on 1 October 2021 and ends on 30 September 2022, on 30 September 2021, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/234-tax-administration-covid-19-response-variations-order-2021.md) of the Tax Administration (COVID-19 Response Variations) Order 2021 (LI 2021/234).
+- Section 6I: extended for a further period that starts on 1 October 2022 and ends on 30 September 2023, on 30 September 2022, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/245-tax-administration-covid-19-response-variations-order-2022.md) of the Tax Administration (COVID-19 Response Variations) Order 2022 (SL 2022/245).
 - Section 6I(1)(a): amended (with effect on 17 March 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 6I(1B) heading: inserted (with effect on 17 March 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 6I(1B): inserted (with effect on 17 March 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
@@ -9951,7 +9950,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - (c) there is no material change in the provisions in [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of that Act and any associated provisions; and
 - (d) if the Commissioner approves a person and their activities for more than 1 income year, the person has given the Commissioner, on or before the 7th day of the 2nd month after the end of the relevant income year, notice that there have been no material changes for their business for the relevant income year.
 
-(2) The Commissioner may, in accordance with this section, approve a person’s research and development activities for an income year (the **first income year**), the income year immediately before (the **prior year**), and up to 2 income years immediately after, if the person makes an application in accordance with subsection (3) on or before the 7th day of the 2nd month after the end of the first income year. For a prior year, the Commissioner may only approve supporting research and development activities described in [section LY 5(1)(ab)(i)](../2007/97-income-tax-act-2007.md#LMS199242) of the Income Tax Act 2007..
+(2) The Commissioner may, in accordance with this section, approve a person’s research and development activities for an income year (the **first income year**), the income year immediately before (the **prior year**), and up to 2 income years immediately after, if the person makes an application in accordance with subsection (3) on or before the 7th day of the 2nd month after the end of the first income year. For a prior year, the Commissioner may only approve supporting research and development activities described in [section LY 5(1)(ab)(i)](../2007/97-income-tax-act-2007.md#LMS199242) of the Income Tax Act 2007.
 
 (3) A person must apply to the Commissioner for approval in the form prescribed by the Commissioner, including—
 
@@ -9976,6 +9975,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 <details><summary>Amendment history</summary>
 
 - Section 68CB: replaced, on 1 April 2020, by [section 45](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110369) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CB(1)(d): deadline to submit a notice extended to 30 April 2023, on 1 September 2022, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2022/244-tax-administration-extension-of-notification-deadline-for-research-and.md#LMS738825) (and see [clause 3(1)](../../../secondary-legislation/pco-drafted/2022/244-tax-administration-extension-of-notification-deadline-for-research-and.md#LMS738825) for application) of the Tax Administration (Extension of Notification Deadline for Research and Development Tax Credits) Order 2022 (SL 2022/244).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by [section 195(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by [section 195(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by [section 195(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -27780,15 +27780,11 @@ This schedule contains the following parts:
 
 #### 20 Statistics New Zealand
 
-[Section 18](#DLM350412) does not prevent the Commissioner communicating to any officer, being an employee of Statistics New Zealand, any information, being information that—
-
-- (a) the officer is authorised by that department to receive; and
-- (b) the disclosure of which is made for the purposes of the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md); and
-- (c) the Commissioner considers is not undesirable to disclose.
+[Section 18](#DLM350412) does not prevent the Commissioner disclosing information to the Government Statistician for the production of official statistics or research under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572) if the Commissioner considers that it is not undesirable to disclose the information.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 20: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 20: replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -29774,6 +29770,12 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Tax Administration (COVID-19 Response Variations) Order 2022 (SL 2022/245): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/245-tax-administration-covid-19-response-variations-order-2022.md)
+
+[Tax Administration (Extension of Notification Deadline for Research and Development Tax Credits) Order 2022](../../../secondary-legislation/pco-drafted/2022/244-tax-administration-extension-of-notification-deadline-for-research-and.md#LMS738819) (SL 2022/244)
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
+
 Income Insurance Scheme (Enabling Development) Act 2022 (SL 2022 No 26): [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/26-income-insurance-scheme-enabling-development-act-2022.md)
 
 Taxation (Cost of Living Payments) Act 2022 (2022 No 25): [Part 1](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695017)
@@ -29785,8 +29787,6 @@ Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 
 Russia Sanctions Act 2022 (2022 No 6): [section 35](../2022/6-russia-sanctions-act-2022.md#LMS655367)
 
 Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52): [Part 1](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602692)
-
-Tax Administration (COVID-19 Response Variations) Order 2021 (LI 2021/234): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/234-tax-administration-covid-19-response-variations-order-2021.md)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
