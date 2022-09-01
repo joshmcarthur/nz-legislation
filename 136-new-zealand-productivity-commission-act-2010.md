@@ -9,11 +9,19 @@ assent: "2010-12-20"
 
 # New Zealand Productivity Commission Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/136/en/2010-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/136/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2022
 
 **Assent:** 20 December 2010
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -172,9 +180,13 @@ The principal purpose of the Commission is to provide advice to the Government o
 
 #### 15 Access to statistical information
 
-(1) Despite anything in the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md), the Government Statistician may disclose individual schedules (as referred to in [section 37C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975) to any member of the Commission solely for bona fide research or statistical purposes pursuant to the functions of the Commission.
+<details><summary>Amendment history</summary>
 
-(2) [Section 37C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) to (4) of the Statistics Act 1975 apply as if disclosure authorised by this section were disclosure to a government department under section 37C of that Act.
+- Section 15: repealed, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3104343"></a>
 
@@ -194,28 +206,32 @@ The enactments in the [Schedule](#DLM2832700) are amended in the manner indicate
 
 <a id="DLM3104344"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 [Part 3](../2004/115-crown-entities-act-2004.md#DLM331121) of Schedule 1: insert in its appropriate alphabetical order “New Zealand Productivity Commission”.
 
 <a id="DLM3104345"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1: insert in its appropriate alphabetical order “New Zealand Productivity Commission”.
 
-**Legislative history**
+**Notes**
 
-2010-07-16 Introduction (Bill 179–1)
+### 1 General
 
-2010-07-22 First reading and referral to Commerce Committee
+This is a consolidation of the New Zealand Productivity Commission Act 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2010-11-15 Reported from Commerce Committee (Bill 179–2)
+### 2 Legal status
 
-2010-11-24 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2010-12-09 Committee of the whole House, third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2010-12-20 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Treasury.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
