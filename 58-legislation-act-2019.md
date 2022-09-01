@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 28 October 2019
 
@@ -54,9 +54,9 @@ This Act is the Legislation Act 2019.
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](#DLM7298431), [116](#DLM7298432) |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
@@ -320,7 +320,7 @@ In legislation,—
 
 **Minister**, in relation to any legislation, means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the legislation
 
-**Ministry**, in relation to any legislation, means the department, departmental agency, or interdepartmental venture (as named in Part 1, 2, or 4 of [Schedule 2](../2020/40-public-service-act-2020.md#LMS207451) of the Public Service Act 2020) that, with the authority of the Prime Minister, is responsible for the administration of the legislation
+**Ministry**, in relation to any legislation, means the department, departmental agency, or interdepartmental venture (as named in [Part 1](../2020/40-public-service-act-2020.md#LMS207452), [2](../2020/40-public-service-act-2020.md#LMS207453), or [4](../2020/40-public-service-act-2020.md#LMS207455) of Schedule 2 of the Public Service Act 2020) that, with the authority of the Prime Minister, is responsible for the administration of the legislation
 
 **month** means a calendar month
 
@@ -1850,18 +1850,27 @@ In this subpart, unless the context otherwise requires,—
 (3) A revision Bill may also—
 
 - (a) make minor amendments to clarify Parliament’s intent, to resolve ambiguity, or to reconcile inconsistencies between provisions (or to do all of those things):
-- (b) update any monetary amount (other than an amount specified for the purpose of jurisdiction or an offence or penalty), having regard to movements in the New Zealand Consumers Price Index over the relevant period, or provide for the amount to be prescribed by Order in Council:
+- (b) update any monetary amount (other than an amount specified for the purpose of jurisdiction or an offence or penalty), having regard to movements in the Consumers Price Index over the relevant period, or provide for the amount to be prescribed by Order in Council:
 - (c) make minor amendments to update how provisions can be complied with, or operate, in a way that takes account of changes in technology if those amendments are consistent with the spirit and meaning of the law:
 - (d) for the purpose of enabling matters of general principle to be contained in Acts and matters of detail to be contained in secondary legislation,—
   - (i) omit forms, schedules, or other matters of detail from the Acts or parts of Acts revised, and instead authorise those matters to be prescribed by or under secondary legislation:
   - (ii) include matters currently prescribed in secondary legislation made under the Acts or parts of Acts revised:
   - (iii) make any other change that is necessary for the purpose of implementing subparagraph (i) or (ii) or that is consequential on doing so.
 
+(3A) In subsection (3)(b), **Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
+
 (4) A revision Bill must not change the effect of the law, except as authorised by subsection (3).
 
 (5) The changes that may be made in a revision Bill include (without limitation) any of the changes that may be made under [subpart 2](#DLM7298371).
 
 2012 No 119 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 96(3)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 96(3A): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 <a id="DLM7298395"></a>
 
@@ -3689,7 +3698,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Energy Resources Levy Act 1976 | [5(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439852) |  |
 | Fisheries Act 1996 | [74(7)](../1996/88-fisheries-act-1996.md#DLM396517) |  |
 | Food Act 2014 | [207](../2014/32-food-act-2014.md#DLM2996317) |  |
-| Forests Act 1949 | 63ZZI |  |
+| Forests Act 1949 | [63ZZI](../1949/19-forests-act-1949.md#LMS727579) |  |
 | Forests Act 1949 | [67ZM](../1949/19-forests-act-1949.md#DLM257145) |  |
 | Gambling Act 2003 | [319(1)](../2003/51-gambling-act-2003.md#DLM210257) |  |
 | KiwiSaver Act 2006 | [65(1)](../2006/40-kiwisaver-act-2006.md#DLM379039) |  |
@@ -3759,6 +3768,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
