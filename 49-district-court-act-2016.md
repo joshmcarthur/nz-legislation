@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 17 October 2016
 
@@ -4066,11 +4066,17 @@ The court may, on application by a party to a civil proceeding or on its own ini
 
 (3) Any person may have access to any Ministry of Justice information to the extent provided by, and in accordance with, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528), or any other enactment providing for or regulating access to the information.
 
+(3A) For the purposes of [sections 29](../2022/39-data-and-statistics-act-2022.md#LMS421143), [30](../2022/39-data-and-statistics-act-2022.md#LMS510843), and [32](../2022/39-data-and-statistics-act-2022.md#LMS511515) of the Data and Statistics Act 2022,—
+
+- (a) the provision of court information (other than permitted information in accordance with [section 237](#DLM6942641)) and judicial information to the Government Statistician is expressly prevented; but
+- (b) nothing in this Act limits or prevents the provision of Ministry of Justice information to the Government Statistician for the production of official statistics or research.
+
 (4) In this section, **court information**, **judicial information**, and **Ministry of Justice information** mean the information described as such in [Schedule 1](#DLM6942683).
 
 <details><summary>Amendment history</summary>
 
 - Section 236(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 236(3A): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -9772,6 +9778,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
