@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/206/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/206/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 September 2022
 
 Jerry Mateparae, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 105](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227240) and [105A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5237833) of the Crown Minerals Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources, makes the following regulations.
+Pursuant to [sections 105](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) and [105A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5237833) of the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources, makes the following regulations.
 
 **Regulations**
 
@@ -214,7 +214,7 @@ These regulations come into force on 24 May 2013.
 
 **point of valuation** has the meaning given in [regulation 19](#DLM5211641)
 
-**PPI** means the producers price index as specified in the *All industries excluding administration, health, and education index* (SN8) published by Statistics New Zealand
+**PPI** means the producers price index as specified in the *All industries excluding administration, health, and education index* (SN8) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
 **pre-production costs** means exploration costs, land access costs, permit maintenance and consent costs, development costs, feasibility study costs, and construction costs
 
@@ -241,9 +241,9 @@ These regulations come into force on 24 May 2013.
 
 **Tier 2 exploration or mining permit** means an exploration or a mining permit that falls within the definition of Tier 2 permit
 
-**Tier 1 permit** has the same meaning as in section 2B(1) of the Act
+**Tier 1 permit** has the same meaning as in [section 2B(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5224035) of the Act
 
-**Tier 2 permit** has the same meaning as in section 2B(2) of the Act
+**Tier 2 permit** has the same meaning as in [section 2B(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5224035) of the Act
 
 **unclaimed restoration costs** means costs described in [regulation 28](#DLM5211536).
 
@@ -253,6 +253,7 @@ These regulations come into force on 24 May 2013.
 
 - Regulation 4(1) **auditor**: replaced, on 1 April 2014, by [regulation 5(1)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
 - Regulation 4(1) **GAAP**: amended, on 1 April 2014, by [regulation 5(2)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Regulation 4(1) **PPI**: amended, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Regulation 4(1) **specific rate royalty** paragraph (a): amended, on 1 April 2014, by [regulation 5(3)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
 
 </details>
@@ -684,8 +685,8 @@ where—
 (1) Exploration costs that are allowable APR deductions (as pre-production costs) are the following costs incurred by the permit holder (but not previously claimed against another mining permit):
 
 - (a) in respect of the area defined in the mining permit, the costs incurred after the date on which the mining permit was granted; and
-- (b) in respect of any area defined in the prospecting permit from which the mining permit was derived, the costs incurred after the date on which the prospecting permit was granted and before the exploration permit from which the mining permit was derived was granted (including prospecting costs within any part of the prospecting permit area, even if the area was relinquished in accordance with section 35C of the Act); and
-- (c) in respect of any area defined in the exploration permit from which the mining permit was derived, the costs incurred after the date on which the exploration permit was granted and before the mining permit was granted (including exploration costs within any part of the exploration permit area, even if the area was relinquished in accordance with section 35C of the Act); and
+- (b) in respect of any area defined in the prospecting permit from which the mining permit was derived, the costs incurred after the date on which the prospecting permit was granted and before the exploration permit from which the mining permit was derived was granted (including prospecting costs within any part of the prospecting permit area, even if the area was relinquished in accordance with [section 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228929) of the Act); and
+- (c) in respect of any area defined in the exploration permit from which the mining permit was derived, the costs incurred after the date on which the exploration permit was granted and before the mining permit was granted (including exploration costs within any part of the exploration permit area, even if the area was relinquished in accordance with [section 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228929) of the Act); and
 - (d) in respect of any area added by way of an extension to the mining permit, the costs incurred before the inclusion of that area in the mining permit; and
 - (e) any costs incurred in purchasing the results of a speculative study or of a survey carried out by a previous prospecting permit holder—
   - (i) in an area that includes the area defined in the mining permit; and
@@ -739,7 +740,7 @@ where—
 
 (5) The estimates of economically recoverable reserves used for the purposes of subclause (4)—
 
-- (a) must agree with the proved plus probable reserves reported in the annual report on mining activities for the permit provided under regulation 38 of the Crown Minerals (Minerals Other than Petroleum) Regulations 2007; and
+- (a) must agree with the proved plus probable reserves reported in the annual report on mining activities for the permit provided under [regulation 38](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120099) of the Crown Minerals (Minerals Other than Petroleum) Regulations 2007; and
 - (b) must be related to any reserve estimates contained in any financial reporting information that the permit holder is required to provide to other persons or entities (for example, the New Zealand Stock Exchange or the Australian Stock Exchange).
 
 (6) If a permit holder has developed several mining permits from an exploration permit area on the basis of information gained during the term of the exploration permit, the Minister and the permit holder must, before the filing of the first annual royalty return, reach agreement on the allocation of pre-production costs between the first mining permit and any additional mining permits.
@@ -1272,24 +1273,28 @@ In [clause 2](#DLM6078444), **amendment regulations** means the [Crown Minerals 
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 May 2013.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 [Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939021) (LI 2014/56)
