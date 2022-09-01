@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 3 December 2013
 
@@ -1691,12 +1691,13 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 
 (4) The Minister may, in making a recommendation, make any rounding adjustments that he or she thinks fit.
 
-(5) In this section, **CPI** means the Consumers Price Index (All Groups) published by Statistics New Zealand.
+(5) In this section, **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 <details><summary>Amendment history</summary>
 
 - Section 48(1)(a): amended, on 1 July 2015, by [section 11](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188326) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 48(3): amended, on 28 October 2021, by [section 44(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479795) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 48(5): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -2259,6 +2260,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [Part 3](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479800)
 
