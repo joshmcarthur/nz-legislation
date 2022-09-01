@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -11750,18 +11750,18 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 - (a) the child or young person is or was a child or young person to whom [section 361](#DLM154309) applies or applied; and
 - (b) under [section 362](#DLM154313), the child or young person is or was placed in the charge of the parent.
 
-(5) The minimum rates of payment determined under subsection (1) in respect of the board and lodgings of children and young persons must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate as at that date adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
+(5) The minimum rates of payment determined under subsection (1) in respect of the board and lodgings of children and young persons must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate as at that date adjusted by any percentage movement upwards in the Consumers Price Index (all groups) between the Consumers Price Index (all groups) for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the Consumers Price Index (all groups) for the quarter ended with the immediately preceding 31 December.
 
-(6) The adjustments (by any percentage movement upwards in the CPI) required under subsection (5) as at 1 April in any year from 2011 to 2021 (inclusive) must, despite subsections (5) and (9), be calculated,—
+(6) The adjustments (by any percentage movement upwards in the Consumers Price Index (all groups)) required under subsection (5) as at 1 April in any year from 2011 to 2021 (inclusive) must, despite subsections (5) and (9), be calculated,—
 
-- (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
-- (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the consumers price index-all groups excluding cigarettes and other tobacco products published by Statistics New Zealand.
+- (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the Consumers Price Index (all groups); and
+- (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the Consumers Price Index (less cigarettes and tobacco subgroup) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 (7) An adjustment under subsection (5) must not reduce the weekly amounts payable under subsection (1) in respect of the board and lodgings of children and young persons.
 
 (8) Every Order in Council made under subsection (5) comes into force or is considered to have come into force on 1 April of the calendar year in which it is made, and applies to the rates payable in respect of the board and lodgings of children and young persons on and after that date.
 
-(9) In this section, **CPI** means the consumers price index-all groups published by Statistics New Zealand.
+(9) In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 (10) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
@@ -11803,12 +11803,16 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 - Section 363(4): inserted, on 24 August 2010, by [section 4(1)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
 - Section 363(4): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 363(5): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(5): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 363(6): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(6): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 363(6): amended, on 31 May 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 363(6): amended, on 24 October 2012, by [section 3](../2012/78-children-young-persons-and-their-families-indexationbudget-measures-amendment.md#DLM4766806) of the Children, Young Persons, and Their Families (Indexation—Budget Measures) Amendment Act 2012 (2012 No 78).
+- Section 363(6)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 363(6)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 363(7): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
 - Section 363(8): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
-- Section 363(9): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(9): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 363(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 363(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -15845,6 +15849,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
