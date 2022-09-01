@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 7 November 2006
 
@@ -85,6 +85,8 @@ In this Part and [Parts 2 to 7](#DLM385864), unless the context otherwise requir
 - (c) a registered society within the meaning of the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405):
 - (d) a society incorporated or registered overseas that is similar to any society in paragraphs (a) to (c)
 
+**Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
+
 **court** means the High Court
 
 **current debt repayment order** has the meaning set out in [section 355](#DLM387700)
@@ -150,6 +152,7 @@ In this Part and [Parts 2 to 7](#DLM385864), unless the context otherwise requir
 
 - Section 3 **audio link**: inserted, on 16 December 2017, by [section 70](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962225) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 3 **audiovisual link**: inserted, on 16 December 2017, by [section 70](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962225) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 3 **Consumers Price Index**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 3 **current debt repayment order**: inserted, on 13 January 2020, by [section 50(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 3 **current summary instalment order**: repealed, on 13 January 2020, by [section 50(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 3 **excluded debt**: inserted, on 13 January 2020, by [section 50(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
@@ -2356,7 +2359,7 @@ If the bankrupt defaults in making a payment required under [section 147](#DLM38
 
 (3) The fact that the value of the motor vehicle is less than the maximum value specified in subsection (1)(c) does not give the bankrupt rights in relation to other assets in the bankrupt’s estate.
 
-(4) The Governor-General may, by Order in Council, amend subsection (1)(c) by increasing the maximum value to take account of any rise in the all groups index number of the New Zealand Consumers Price Index.
+(4) The Governor-General may, by Order in Council, amend subsection (1)(c) by increasing the maximum value to take account of any rise in the all groups index number of the Consumers Price Index.
 
 (5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -2373,6 +2376,7 @@ If the bankrupt defaults in making a payment required under [section 147](#DLM38
 <details><summary>Amendment history</summary>
 
 - Section 158: replaced, on 13 January 2020, by [section 56](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85633) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 158(4): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 158(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2443,7 +2447,7 @@ The Assignee may make an allowance out of the property of the bankrupt to the ba
 
 (1) The Assignee may allow the bankrupt to retain, for the immediate maintenance of the bankrupt and his or her relatives and dependants, any money up to a maximum of $1,300 that the bankrupt has in the bankrupt's possession or in a bank account at the time of adjudication.
 
-(2) The Governor-General may, by Order in Council, amend subsection (1) by increasing the maximum amount that the Assignee may allow the bankrupt to retain, to take account of any rise in the Consumer Price Index.
+(2) The Governor-General may, by Order in Council, amend subsection (1) by increasing the maximum amount that the Assignee may allow the bankrupt to retain, to take account of any rise in the Consumers Price Index.
 
 (3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -2462,6 +2466,7 @@ The Assignee may make an allowance out of the property of the bankrupt to the ba
 <details><summary>Amendment history</summary>
 
 - Section 164(1): amended, on 13 January 2020, by [section 60](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS209318) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 164(2): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 164(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4353,11 +4358,11 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 - (a) subject to paragraph (d), an adjustment must be made, by the Governor-General by Order in Council, after the 3-year period starting on 1 July 2006 and ending on 30 June 2009 and after every 3-year period following that (an **adjustment period**):
 - (b) subject to paragraph (d), the Order in Council must be made within 3 months of the end of an adjustment period:
-- (c) each adjustment must reflect any overall percentage increase, over the relevant adjustment period, in average weekly earnings (total, private sector), calculated by reference to the last Quarterly Employment Survey published by Statistics New Zealand (or, if that survey ceases to be published, a survey certified by the Government Statistician as an equivalent to that survey) within the relevant adjustment period:
+- (c) each adjustment must reflect any overall percentage increase, over the relevant adjustment period, in average weekly earnings (total, private sector), calculated by reference to the last QES within the relevant adjustment period:
 - (d) if, in an adjustment period, there is no change, or an overall decrease, in the percentage movement in average weekly earnings (total, private sector), as so calculated, no adjustment may be made for that adjustment period:
 - (e) if, in accordance with paragraph (d), no adjustment is made, the next adjustment made for any succeeding adjustment period must reflect any overall percentage increase in average weekly earnings (total, private sector) between the date of the last adjustment and the end of the relevant adjustment period for which the adjustment is to be made:
 - (f) all adjustments are cumulative and must be rounded to the nearest $20:
-- (g) any correction to the Quarterly Employment Survey on which an adjustment is based must be disregarded until the adjustment that takes effect in the following adjustment period, which must reflect the corrected information in the calculation of that adjustment and must otherwise be made in accordance with this subsection.
+- (g) any correction to the QES on which an adjustment is based must be disregarded until the adjustment that takes effect in the following adjustment period, which must reflect the corrected information in the calculation of that adjustment and must otherwise be made in accordance with this subsection.
 
 (3) The sum stated in subsection (1), or any greater amount prescribed under subsection (2) that applies on the date on which a debtor is adjudicated bankrupt, continues to apply to that bankruptcy regardless of any change to that sum that is prescribed after the date on which the debtor is adjudicated bankrupt.
 
@@ -4365,7 +4370,8 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 - (a) remuneration in respect of a period of holiday or of absence from work through sickness or other good cause is to be treated as wages in respect of services rendered to the bankrupt during that period:
 - (b) **employee** means any person of any age employed by an employer to do any work for hire or reward under a contract of service (including a homeworker as defined in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000):
-- (c) **holiday pay**, in relation to a person, means all sums payable to that person by the bankrupt under [subpart 1](../2003/129-holidays-act-2003.md#DLM236870) of Part 2 of the Holidays Act 2003, and includes all sums that by or under any other enactment or any award, agreement, or contract of service are payable to that person by the bankrupt as holiday pay.
+- (c) **holiday pay**, in relation to a person, means all sums payable to that person by the bankrupt under [subpart 1](../2003/129-holidays-act-2003.md#DLM236870) of Part 2 of the Holidays Act 2003, and includes all sums that by or under any other enactment or any award, agreement, or contract of service are payable to that person by the bankrupt as holiday pay:
+- (d) **QES** means the Quarterly Employment Survey published by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being equivalent to that survey.
 
 (5) An order under subsection (2)(a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -4384,6 +4390,9 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 <details><summary>Amendment history</summary>
 
 - Section 276(1): $25,480 is the maximum priority amount, on 30 September 2021, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md) of the Insolvency (Maximum Priority Amount) Order 2021 (LI 2021/257).
+- Section 276(2)(c): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 276(2)(g): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 276(4)(d): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 276(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -5447,7 +5456,7 @@ The Assignee may make a debt repayment order on the application of—
 - (a) the supervisor appointed under [section 345](#DLM387589) may refer the matter to the Assignee; and
 - (b) the Assignee may, if the Assignee thinks appropriate, cancel the order.
 
-(4) The amount in subsection (1)(a) may be varied by the Governor-General by Order in Council to take account of increases in the all groups index number of the New Zealand Consumers Price Index.
+(4) The amount in subsection (1)(a) may be varied by the Governor-General by Order in Council to take account of increases in the all groups index number of the Consumers Price Index.
 
 (5) An order under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -5464,6 +5473,7 @@ The Assignee may make a debt repayment order on the application of—
 <details><summary>Amendment history</summary>
 
 - Section 343: replaced, on 13 January 2020, by [section 73](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85671) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 343(4): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 343(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -5911,7 +5921,7 @@ This subpart sets out a procedure for dealing with a debtor who has no realisabl
 - (a) excludes the assets that a bankrupt is allowed to retain under [section 158](#DLM386496); but
 - (b) includes any assets (for example, gifted assets) that might be recoverable by the Assignee if the debtor were adjudicated bankrupt on the date of application for entry to the no asset procedure and if the irregular transaction provisions in [subpart 7](#DLM386946) of Part 3 applied.
 
-(3) The amounts in subsection (1)(d) may be varied by the Governor-General by Order in Council to take account of increases in the all groups index number of the Consumer Price Index.
+(3) The amounts in subsection (1)(d) may be varied by the Governor-General by Order in Council to take account of increases in the all groups index number of the Consumers Price Index.
 
 (4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -5931,6 +5941,7 @@ This subpart sets out a procedure for dealing with a debtor who has no realisabl
 - Section 363(1)(e): amended, on 13 January 2020, by [section 89(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85692) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 363(1)(f): inserted, on 13 January 2020, by [section 89(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85692) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 363(2): replaced, on 13 January 2020, by [section 89(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85692) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 363(3): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 363(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -7885,11 +7896,12 @@ If a person is adjudicated bankrupt before the commencement date,—
 
 #### 12 First Order in Council under section 158(4) after commencement date
 
-The first Order in Council made under [section 158(4)](#DLM386496) after the commencement date may take into account any rise in the all groups index number of the New Zealand Consumers Price Index that occurred on or after 1 July 2019.
+The first Order in Council made under [section 158(4)](#DLM386496) after the commencement date may take into account any rise in the all groups index number of the Consumers Price Index that occurred on or after 1 July 2019.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 12: inserted, on 13 January 2020, by [section 98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Schedule 1AA clause 12: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -8781,6 +8793,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Insolvency (Maximum Priority Amount) Order 2021 (LI 2021/257): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md)
 
