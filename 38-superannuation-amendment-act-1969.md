@@ -9,15 +9,13 @@ assent: "1969-09-18"
 
 # Government Superannuation Fund Amendment Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/38-superannuation-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/38/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/38-superannuation-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/38/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 September 2022
 
 **Assent:** 18 September 1969
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered in the Treasury.
 
@@ -25,7 +23,7 @@ An Act to amend the Government Superannuation Fund Act 1956
 
 <details><summary>Amendment history</summary>
 
-- In the Long Title of the Act, the reference to the Government Superannuation Fund Act 1956 was substituted for a reference to the Superannuation Act 1956, as from 1 November 1976, pursuant to section [3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- In the Long Title of the Act, the reference to the Government Superannuation Fund Act 1956 was substituted for a reference to the Superannuation Act 1956, as from 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
 </details>
 
@@ -41,7 +39,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the reference to the Government Superannuation Fund Amendment Act 1969 was substituted for a reference to the Superannuation Amendment Act 1969, as from 1 November 1976, pursuant to section [3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30). In this subsection the reference to the Government Superannuation Fund Act 1956 was substituted for a reference to the Superannuation Act 1956, as from 1 November 1976, pursuant to section [3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- In subsection (1) the reference to the Government Superannuation Fund Amendment Act 1969 was substituted for a reference to the Superannuation Amendment Act 1969, as from 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30). In this subsection the reference to the Government Superannuation Fund Act 1956 was substituted for a reference to the Superannuation Act 1956, as from 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
 </details>
 
@@ -65,13 +63,13 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 - (a) Any contributions payable by that person while he continues to be a contributor shall be payable in accordance with his election; and
 - (b) Any retiring allowance payable to that person, and any allowance payable to an approved dependant of that person, and any annuity payable to the surviving spouse or partner of that person, in respect of his current period of contributory service, shall be computed and paid as if this Act and the [Government Superannuation Fund Amendment Act 1972](../1972/33-superannuation-amendment-act-1972.md#DLM406574) had not been passed.
 
-(6) Where any person has made an election under subsection [(4)](#DLM392068) of this section, that election may, with the consent of the Superintendent, be revoked by writing delivered to the Superintendent before the 1st day of July 1971.
+(6) Where any person has made an election under subsection (4) of this section, that election may, with the consent of the Superintendent, be revoked by writing delivered to the Superintendent before the 1st day of July 1971.
 
-(7) Notwithstanding anything in subsection [(4)](#DLM392068) or subsection [(5)](#DLM392068) of this section, any contributor who has made an election pursuant to the said subsection [(4)](#DLM392068), and whose contributory service has not terminated before the 1st day of April 1975, shall, on and after that date while he remains a contributor, be liable to contribute to the Fund at a rate 1 percent higher than the rate that he was contributing previously, and any such contributor who is affected by this subsection may, at the discretion of the Superintendent, elect to contribute in respect of previous service upon such terms and conditions as the Superintendent may determine:
+(7) Notwithstanding anything in subsection (4) or subsection (5) of this section, any contributor who has made an election pursuant to the said subsection (4), and whose contributory service has not terminated before the 1st day of April 1975, shall, on and after that date while he remains a contributor, be liable to contribute to the Fund at a rate 1 percent higher than the rate that he was contributing previously, and any such contributor who is affected by this subsection may, at the discretion of the Superintendent, elect to contribute in respect of previous service upon such terms and conditions as the Superintendent may determine:
 
 Provided that the additional contribution of 1 percent shall be proportionately adjusted in the case of any contributor who (under the provisions of subsection [(7)](../1956/47-superannuation-act-1956.md#DLM446487) of section 30 of the principal Act, as substituted by section [6](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439005) of the [Government Superannuation Fund Amendment Act 1976](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM438794), or under the provisions of subsection [(7)](../1956/47-superannuation-act-1956.md#DLM447034) of section 63B of the principal Act, as inserted by section [21](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439024) of the [Government Superannuation Fund Amendment Act 1976](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM438794)) continues to contribute to the Fund on the basis of an election under section [30](../1956/47-superannuation-act-1956.md#DLM446487) of the principal Act.
 
-(8) Where any contributor who has not made an election under subsection [(7)](#DLM392068) has made an election under subsection [(4)](#DLM392068), and the contributor's contributory service has not terminated before 1 April 1975, the proportion of the percentage to be applied to any retiring allowance, annual allowance, or annuity in accordance with section [5](#DLM392085) must be the higher of—
+(8) Where any contributor who has not made an election under subsection (7) has made an election under subsection (4), and the contributor's contributory service has not terminated before 1 April 1975, the proportion of the percentage to be applied to any retiring allowance, annual allowance, or annuity in accordance with section [5](#DLM392085) must be the higher of—
 
 - (a) 90%; and
 - (b) 80% plus a percentage calculated in accordance with the following formula:
@@ -85,24 +83,24 @@ Provided that the additional contribution of 1 percent shall be proportionately 
 
   the calculation to be the nearest whole number percent unless the application of the formula gives a figure exactly 0.5% below a whole number percent, in which case the calculation must be to the nearest whole number percent above.
 
-(9) Nothing in subsection [(8)](#DLM392068) of this section shall apply in respect of any contributor under Part [2A](../1956/47-superannuation-act-1956.md#DLM446842), Part [3A](../1956/47-superannuation-act-1956.md#DLM447122), Part [6A](../1956/47-superannuation-act-1956.md#DLM447722), or Part [6B](../1956/47-superannuation-act-1956.md#DLM447789) of this Act or any contributor in respect of whom an election is made under section [16](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100514) or section [17](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100516) of the [Government Superannuation Fund Amendment Act 1986](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM99993).
+(9) Nothing in subsection (8) of this section shall apply in respect of any contributor under Part [2A](../1956/47-superannuation-act-1956.md#DLM446842), Part [3A](../1956/47-superannuation-act-1956.md#DLM447122), Part [6A](../1956/47-superannuation-act-1956.md#DLM447722), or Part [6B](../1956/47-superannuation-act-1956.md#DLM447789) of this Act or any contributor in respect of whom an election is made under section [16](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100514) or section [17](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100516) of the [Government Superannuation Fund Amendment Act 1986](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM99993).
 
 (10) Inserted, as from 29 March 1985, by s [8(1)](../1985/63-government-superannuation-fund-amendment-act-no-2-1985.md#DLM75921) [Government Superannuation Fund Amendment Act 1985](../1985/63-government-superannuation-fund-amendment-act-no-2-1985.md#DLM75906) (No 2) (1985 No 63) and repealed, as from 25 December 1986, by s [33(1)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) [Government Superannuation Fund Amendment Act 1986](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM99993).
 
 <details><summary>Amendment history</summary>
 
 - Subsections (3) and (4) were amended, as from 1 October 1995, by substituting the word “Superintendent” for the word “Board”.
-- Subsection (5) was amended, as from 26 April 2005, by section [10(3)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335539) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words “surviving spouse or partner” for the words “widow or dependent widower”.
-- Subsection (5)(b) was amended, as from 20 April 1972, by section [2(2)](../1972/33-superannuation-amendment-act-1972.md#DLM406581) Government Superannuation Fund Amendment Act 1972 (1972 No 33) by inserting the words “and the Superannuation Amendment Act 1972”. In this subsection the reference to the Government Superannuation Fund Amendment Act 1972 was substituted for a reference to the Superannuation Amendment Act 1972, as from 1 November 1976, pursuant to section [3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Subsection (6) was inserted, as from 27 November 1970, by section [4](../1970/116-superannuation-amendment-act-1970.md#DLM395733) Government Superannuation Fund Amendment Act 1970 (1970 No 116).
+- Subsection (5) was amended, as from 26 April 2005, by [section 10(3)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335539) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words “surviving spouse or partner” for the words “widow or dependent widower”.
+- Subsection (5)(b) was amended, as from 20 April 1972, by [section 2(2)](../1972/33-superannuation-amendment-act-1972.md#DLM406581) Government Superannuation Fund Amendment Act 1972 (1972 No 33) by inserting the words “and the Superannuation Amendment Act 1972”. In this subsection the reference to the Government Superannuation Fund Amendment Act 1972 was substituted for a reference to the Superannuation Amendment Act 1972, as from 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Subsection (6) was inserted, as from 27 November 1970, by [section 4](../1970/116-superannuation-amendment-act-1970.md#DLM395733) Government Superannuation Fund Amendment Act 1970 (1970 No 116).
 - Subsection (6) was amended, as from 1 October 1995, by substituting the word “Superintendent” for the word “Board”.
-- Subsection (7) was inserted, as from 1 April 1975, by section [11](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439012) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Subsection (7) was inserted, as from 1 April 1975, by [section 11](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439012) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Subsection (7) was amended, as from 1 October 1995, by substituting the word “Superintendent” for the word “Board”.
-- Subsection (8) was inserted, as from 1 April 1975, by section [11](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439012) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Subsection (8) was substituted, as from 25 December 1986, by section [33(1)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Subsection (8) was substituted, as from 1 July 2006, by section [3](../2005/105-government-superannuation-fund-amendment-act-no-3-2005.md#DLM361770) Government Superannuation Fund Amendment Act (No 3) 2005 (2005 No 105).
-- Subsection (9) was inserted, as from 29 March 1985, by section [19(1)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75696) Government Superannuation Fund Amendment Act 1985 (1985 No 62).
-- Subsection (9) was substituted, as from 25 December 1986, by section [33(1)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Subsection (8) was inserted, as from 1 April 1975, by [section 11](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439012) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Subsection (8) was substituted, as from 25 December 1986, by [section 33(1)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Subsection (8) was substituted, as from 1 July 2006, by [section 3](../2005/105-government-superannuation-fund-amendment-act-no-3-2005.md#DLM361770) Government Superannuation Fund Amendment Act (No 3) 2005 (2005 No 105).
+- Subsection (9) was inserted, as from 29 March 1985, by [section 19(1)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75696) Government Superannuation Fund Amendment Act 1985 (1985 No 62).
+- Subsection (9) was substituted, as from 25 December 1986, by [section 33(1)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 
 </details>
 
@@ -114,7 +112,7 @@ Every retiring allowance, annual allowance, and annuity payable under the princi
 
 <details><summary>Amendment history</summary>
 
-- Section 3 was substituted, as from 25 December 1986, by section [34](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100537) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 3 was substituted, as from 25 December 1986, by [section 34](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100537) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 
 </details>
 
@@ -153,7 +151,7 @@ Provided that the adjustment in the year 1969 shall be made on and after the com
 - (a) any person in respect of whom the initial adjustment under [section 7](#DLM392096) is required to be made on or after 1 April 2009:
 - (b) any person to whom [clause 3](#DLM392324) of Schedule 2 applies.
 
-(1A) If this subsection applies, the aggregate percentage of increase to be applied to a basic allowance in accordance with [section 6](#DLM392093) for the purpose of determining the annual adjustment for any year must be the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician, by which the all groups index number of the New Zealand Consumers Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the basic index number.
+(1A) If this subsection applies, the aggregate percentage of increase to be applied to a basic allowance in accordance with [section 6](#DLM392093) for the purpose of determining the annual adjustment for any year must be the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician, by which the index number of the Consumers Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the basic index number.
 
 (1B) Subsection (1C) applies to any person—
 
@@ -166,9 +164,9 @@ Provided that the adjustment in the year 1969 shall be made on and after the com
 
 where—
 
-*P1* is the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician and proportionately adjusted (where appropriate) in accordance with [clauses 1](#DLM392324) and 2 of Schedule 2 or [section 2(8)](#DLM392068) by which the all groups index number of the New Zealand Consumers Price Index for the December 2007 quarter exceeds the basic index number; and
+*P1* is the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician and proportionately adjusted (where appropriate) in accordance with [clauses 1](#DLM392324) and 2 of Schedule 2 or [section 2(8)](#DLM392068) by which the index number of the Consumers Price Index for the December 2007 quarter exceeds the basic index number; and
 
-*P2* is the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician, by which the all groups index number of the New Zealand Consumers Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the all groups index number of the New Zealand Consumers Price Index for the December 2007 quarter.
+*P2* is the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician, by which the index number of the Consumers Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the index number of the Consumers Price Index for the December 2007 quarter.
 
 (1D) In this section, unless the context otherwise requires,—
 
@@ -177,7 +175,7 @@ where—
 - (a) in any case where the second proviso to [section 7(2)](#DLM392096) applies, the basic index number for the December quarter of the calendar year immediately preceding the calendar year in which the first day of the beneficiary's qualifying year (as determined under section 7(1)) falls:
 - (b) in any other case where the date of qualification determined under [Schedule 3](#DLM392331) falls between 1 October and 31 March (both days inclusive), the basic index number for the June quarter of the calendar year in which the first day of the beneficiary's qualifying year (as determined under [section 7(1)](#DLM392096)) falls:
 - (c) in any case where neither paragraph (a) nor (b) applies, the basic index number for the December quarter of the calendar year immediately preceding the calendar year in which the date of qualification (as determined under [Schedule 3](#DLM392331)) falls:
-- (d) in any case where the date of qualification is 31 March 1956, the annual all groups index number of the New Zealand Consumers Price Index for the calendar year 1955, despite anything to the contrary in paragraphs (a) to (c).
+- (d) in any case where the date of qualification is 31 March 1956, the annual index number of the Consumers Price Index for the calendar year 1955, despite anything to the contrary in paragraphs (a) to (c).
 
 (1E) Subsections (1) to (1D) are subject to subsections (2) to (5).
 
@@ -189,22 +187,29 @@ where—
 
 (5) No person is entitled, because of the amendments made to this Act by [section 3](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009, to any increased payment for any retiring allowance, annual allowance, or annuity that was paid or is payable for any period before 1 April 2009.
 
+(6) In this section, **Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
+
 <details><summary>Amendment history</summary>
 
 - Section 5(1): substituted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
-- Subsection (1) was substituted, as from 15 April 1976, by section [12(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) Government Superannuation Fund Amendment Act 1976 (1976 No 30). *See* also section [12(4)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) of that Act.
+- Subsection (1) was substituted, as from 15 April 1976, by [section 12(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) Government Superannuation Fund Amendment Act 1976 (1976 No 30). *See* also section [12(4)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) of that Act.
 - Section 5(1A): substituted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
-- Subsection (1A) was inserted, as from 20 April 1972, by section [5](../1972/33-superannuation-amendment-act-1972.md#DLM406584) Government Superannuation Fund Amendment Act 1972 (1972 No 33), and repealed, as from 1 April 1988, by section [2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Subsection (1A) was inserted, as from 20 April 1972, by [section 5](../1972/33-superannuation-amendment-act-1972.md#DLM406584) Government Superannuation Fund Amendment Act 1972 (1972 No 33), and repealed, as from 1 April 1988, by [section 2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 5(1A): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 5(1B): substituted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
-- Subsection (1B) was inserted, as from 20 April 1972, by section [5](../1972/33-superannuation-amendment-act-1972.md#DLM406584) Government Superannuation Fund Amendment Act 1972 (1972 No 33). This subsection was substituted, as from 25 December 1986, by section [33(3)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Subsection (1B) was repealed, as from 1 April 1988, by section [2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Subsection (1B) was inserted, as from 20 April 1972, by [section 5](../1972/33-superannuation-amendment-act-1972.md#DLM406584) Government Superannuation Fund Amendment Act 1972 (1972 No 33). This subsection was substituted, as from 25 December 1986, by [section 33(3)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Subsection (1B) was repealed, as from 1 April 1988, by [section 2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 5(1C): substituted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
-- Subsection (1C) was inserted, as from 20 April 1972, by section [5](../1972/33-superannuation-amendment-act-1972.md#DLM406584) Government Superannuation Fund Amendment Act 1972 (1972 No 33) and repealed, as from 25 December 1986, by section [33(3)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Subsection (1C) was inserted, as from 20 April 1972, by [section 5](../1972/33-superannuation-amendment-act-1972.md#DLM406584) Government Superannuation Fund Amendment Act 1972 (1972 No 33) and repealed, as from 25 December 1986, by [section 33(3)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 5(1C) formula item P1: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 5(1C) formula item P2: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 5(1D): inserted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
+- Section 5(1D)(d): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 5(1E): inserted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
-- Subsection (3) was inserted, as from 15 April 1976, by section [12(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) Government Superannuation Fund Amendment Act 1976 (1976 No 30). *See* also section [12(4)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) of that Act as to the savings provisions. As to the date of qualification and qualifying year; see section [6(6)](../1972/33-superannuation-amendment-act-1972.md#DLM406586) [Government Superannuation Fund Amendment Act 1972](../1972/33-superannuation-amendment-act-1972.md#DLM406574).
-- Subsection (4) was inserted, as from 1 July 2006, by section [4](../2005/105-government-superannuation-fund-amendment-act-no-3-2005.md#DLM361772) Government Superannuation Fund Amendment Act (No 3) 2005 (2005 No 105).
+- Subsection (3) was inserted, as from 15 April 1976, by [section 12(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) Government Superannuation Fund Amendment Act 1976 (1976 No 30). *See* also [section 12(4)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) of that Act as to the savings provisions. As to the date of qualification and qualifying year; see [section 6(6)](../1972/33-superannuation-amendment-act-1972.md#DLM406586) [Government Superannuation Fund Amendment Act 1972](../1972/33-superannuation-amendment-act-1972.md#DLM406574).
+- Subsection (4) was inserted, as from 1 July 2006, by [section 4](../2005/105-government-superannuation-fund-amendment-act-no-3-2005.md#DLM361772) Government Superannuation Fund Amendment Act (No 3) 2005 (2005 No 105).
 - Section 5(5): added, on 1 April 2009, by [section 3(3)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
+- Section 5(6): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -220,7 +225,7 @@ Provided that the annual amount of any retiring allowance as so determined, to b
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were amended, as from 25 December 1986, by section [28(2)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100530) Government Superannuation Fund Amendment Act 1986 (1986 No 132) by inserting the words “or section 91B”.
+- Subsections (1) and (2) were amended, as from 25 December 1986, by [section 28(2)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100530) Government Superannuation Fund Amendment Act 1986 (1986 No 132) by inserting the words “or section 91B”.
 
 </details>
 
@@ -228,13 +233,13 @@ Provided that the annual amount of any retiring allowance as so determined, to b
 
 #### 7 Initial adjustments
 
-(1) For the purposes of subsection [(2)](#DLM392096) of this section,—
+(1) For the purposes of subsection (2) of this section,—
 
 **Date of qualification**, in relation to any beneficiary, means his date of qualification as determined under the [Third](#DLM392331) Schedule to this Act
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) date of qualification: the proviso was amended, as from 27 November 1970, by sections [5(6)](../1970/116-superannuation-amendment-act-1970.md#DLM395734) and [6(8)](../1970/116-superannuation-amendment-act-1970.md#DLM395740) Government Superannuation Amendment Act 1970 (1970 No 116). It was further amended as from 1 January 1981, by section 6(2) Government Superannuation Fund Amendment Act 1980 (1980 No 163). It was further amended, as from 26 December 1986, by section [33(2)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132). The proviso was omitted, as from 1 April 1988, by section [2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Amendment Act 1988 (1988 No 19).
+- Subsection (1) date of qualification: the proviso was amended, as from 27 November 1970, by [sections 5(6)](../1970/116-superannuation-amendment-act-1970.md#DLM395734) and [6(8)](../1970/116-superannuation-amendment-act-1970.md#DLM395740) Government Superannuation Amendment Act 1970 (1970 No 116). It was further amended as from 1 January 1981, by section 6(2) Government Superannuation Fund Amendment Act 1980 (1980 No 163). It was further amended, as from 26 December 1986, by [section 33(2)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132). The proviso was omitted, as from 1 April 1988, by [section 2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Amendment Act 1988 (1988 No 19).
 
 </details>
 
@@ -261,13 +266,13 @@ Provided that no increased payment shall be made in respect of any period before
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was repealed by section [33(4)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) of the Government Superannuation Fund Amendment Act 1986.
-- Subsection (5) was repealed by section [2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) of 1988 No 19.
-- Subsection (6) was repealed by section [2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) of 1988 No 19.
-- Subsection (2), excluding the provisos, was substituted, as from 15 April 1976, section [13(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439015) Government Superannuation Fund Amendment Act 1976 (1976 No 30). The first proviso was amended, as from 15 April 1976, by section [13(2)(a)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439015) Government Superannuation Fund Amendment Act 1976 (1976 No 30), by substituting the word “spouse” for the words “widow or dependent widower”. The second proviso was amended, as from 15 April 1976, by section [13(2)(b)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439015) Government Superannuation Fund Amendment Act 1976 (1976 No 30) by substituting the word “spouse” for the words “widow or the dependent widower”. The third proviso was amended, as from 15 April 1976, by section [13(2)(c)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439015) Government Superannuation Fund Amendment Act 1976 (1976 No 30). The third proviso was omitted, as from 1 April 1988, by section [2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Amendment Act 1988 (1988 No 19).
-- Subsection (2) was amended, as from 26 April 2005, by section [4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by inserting the words “or partner” after the word “spouse”.
-- Subsections (4) and (5) were inserted, as from 15 April 1976, by section [13(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439015) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Subsection (6) was inserted, as from 25 December 1986, by section [15(2)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100513) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Subsection (4) was repealed by [section 33(4)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) of the Government Superannuation Fund Amendment Act 1986.
+- Subsection (5) was repealed by [section 2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) of 1988 No 19.
+- Subsection (6) was repealed by [section 2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) of 1988 No 19.
+- Subsection (2), excluding the provisos, was substituted, as from 15 April 1976, [section 13(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439015) Government Superannuation Fund Amendment Act 1976 (1976 No 30). The first proviso was amended, as from 15 April 1976, by [section 13(2)(a)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439015) Government Superannuation Fund Amendment Act 1976 (1976 No 30), by substituting the word “spouse” for the words “widow or dependent widower”. The second proviso was amended, as from 15 April 1976, by [section 13(2)(b)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439015) Government Superannuation Fund Amendment Act 1976 (1976 No 30) by substituting the word “spouse” for the words “widow or the dependent widower”. The third proviso was amended, as from 15 April 1976, by [section 13(2)(c)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439015) Government Superannuation Fund Amendment Act 1976 (1976 No 30). The third proviso was omitted, as from 1 April 1988, by [section 2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Amendment Act 1988 (1988 No 19).
+- Subsection (2) was amended, as from 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by inserting the words “or partner” after the word “spouse”.
+- Subsections (4) and (5) were inserted, as from 15 April 1976, by [section 13(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439015) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Subsection (6) was inserted, as from 25 December 1986, by [section 15(2)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100513) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 
 </details>
 
@@ -289,10 +294,10 @@ Provided that no increased payment shall be made in respect of any period before
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c) was amended, as from 19 April 1973, by section [7(1)](../1972/33-superannuation-amendment-act-1972.md#DLM406597) Government Superannuation Fund Amendment Act 1972 (1972 No 33) by substituting the words “any adjustments to be made in April 1971 and April 1972” for the words “subsequent adjustments”.
-- Subsection (1)(d) was inserted, as from 19 April 1973, by section [7(2)](../1972/33-superannuation-amendment-act-1972.md#DLM406597) Government Superannuation Fund Amendment Act 1972 (1972 No 33).
-- Subsection (1)(f) and the original subsection (1)(g) was inserted, as from 18 April 1974, by section [3](../1974/138-superannuation-amendment-act-1974.md#DLM425996) Government Superannuation Fund Amendment Act 1974 (1974 No 138). Subsection (1)(g) was substituted, as from 1 November 1976, by section [14(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439016) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Subsection (2) was inserted, as from 1 November 1976, by section [14(2)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439016) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Subsection (1)(c) was amended, as from 19 April 1973, by [section 7(1)](../1972/33-superannuation-amendment-act-1972.md#DLM406597) Government Superannuation Fund Amendment Act 1972 (1972 No 33) by substituting the words “any adjustments to be made in April 1971 and April 1972” for the words “subsequent adjustments”.
+- Subsection (1)(d) was inserted, as from 19 April 1973, by [section 7(2)](../1972/33-superannuation-amendment-act-1972.md#DLM406597) Government Superannuation Fund Amendment Act 1972 (1972 No 33).
+- Subsection (1)(f) and the original subsection (1)(g) was inserted, as from 18 April 1974, by [section 3](../1974/138-superannuation-amendment-act-1974.md#DLM425996) Government Superannuation Fund Amendment Act 1974 (1974 No 138). Subsection (1)(g) was substituted, as from 1 November 1976, by [section 14(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439016) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Subsection (2) was inserted, as from 1 November 1976, by [section 14(2)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439016) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
 </details>
 
@@ -304,8 +309,8 @@ Where any annuity payable to a spouse or partner under section [45](../1956/47-s
 
 <details><summary>Amendment history</summary>
 
-- The original section 9 was amended, as from 27 November 1970, by section [8(1)](../1970/116-superannuation-amendment-act-1970.md#DLM395750) of the Government Superannuation Fund Amendment Act 1970 (1970 No 116). This section was substituted, as from 29 March 1985, by section [22(2)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75902) Government Superannuation Fund Amendment Act 1985 (1985 No 62).
-- Section 9 was amended, as from 26 April 2005, by section [4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by inserting the words “or partner” after the word “spouse”.
+- The original section 9 was amended, as from 27 November 1970, by [section 8(1)](../1970/116-superannuation-amendment-act-1970.md#DLM395750) of the Government Superannuation Fund Amendment Act 1970 (1970 No 116). This section was substituted, as from 29 March 1985, by [section 22(2)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75902) Government Superannuation Fund Amendment Act 1985 (1985 No 62).
+- Section 9 was amended, as from 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by inserting the words “or partner” after the word “spouse”.
 
 </details>
 
@@ -333,9 +338,9 @@ Notwithstanding anything in this Act, if at any time it appears to the Superinte
 <details><summary>Amendment history</summary>
 
 - Section 11: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 11 was amended, as from 1 November 1976, by section [16](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439019) Government Superannuation Fund Amendment Act 1976 (1976 No 30) by substituting the word “spouse” for the words “widow or dependent widower”.
+- Section 11 was amended, as from 1 November 1976, by [section 16](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439019) Government Superannuation Fund Amendment Act 1976 (1976 No 30) by substituting the word “spouse” for the words “widow or dependent widower”.
 - This section was amended, as from 1 October 1995, by substituting the word “Superintendent” for the word “Board”.
-- Section 11 was amended, as from 26 April 2005, by section [4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by inserting the words “or partner” after the word “spouse”.
+- Section 11 was amended, as from 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by inserting the words “or partner” after the word “spouse”.
 
 </details>
 
@@ -353,10 +358,10 @@ s [5](#DLM392085)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 was substituted for the Schedule 2 (as variously amended), as from 24 December 1986 by section [33(5)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Clause 3(b) was amended, as from 1 April 1988, by section [5](../1989/23-government-superannuation-fund-amendment-act-1989.md#DLM147083) Government Superannuation Fund Amendment Act 1989 (1989 No 23) by inserting the expression “Part 4, Part 5A”.
-- Subclause (ba) was inserted, as from 8 May 1992, by section [11(1)](../1992/40-government-superannuation-fund-amendment-act-1992.md#DLM261624) Government Superannuation Fund Amendment Act 1992 (1992 No 40).
-- Schedule 2 was substituted, as from 1 July 2006, by section [5](../2005/105-government-superannuation-fund-amendment-act-no-3-2005.md#DLM361773) Government Superannuation Fund Amendment Act (No 3) 2005 (2005 No 105).
+- Schedule 2 was substituted for the Schedule 2 (as variously amended), as from 24 December 1986 by [section 33(5)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Clause 3(b) was amended, as from 1 April 1988, by [section 5](../1989/23-government-superannuation-fund-amendment-act-1989.md#DLM147083) Government Superannuation Fund Amendment Act 1989 (1989 No 23) by inserting the expression “Part 4, Part 5A”.
+- Subclause (ba) was inserted, as from 8 May 1992, by [section 11(1)](../1992/40-government-superannuation-fund-amendment-act-1992.md#DLM261624) Government Superannuation Fund Amendment Act 1992 (1992 No 40).
+- Schedule 2 was substituted, as from 1 July 2006, by [section 5](../2005/105-government-superannuation-fund-amendment-act-no-3-2005.md#DLM361773) Government Superannuation Fund Amendment Act (No 3) 2005 (2005 No 105).
 
 </details>
 
@@ -384,7 +389,7 @@ Section [7](#DLM392096)
 
 <details><summary>Amendment history</summary>
 
-- The original Schedule 3 was substituted, as from 25 December 1986, by section [33(6)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132). The former Schedule was amended, as from 1 April 1987, by section [7](../1987/187-government-superannuation-fund-amendment-act-1987.md#DLM125352) Government Superannuation Fund Amendment Act 1987 (1987 No 187). This Schedule was substituted, as from 1 April 1988, by section [2(1)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- The original Schedule 3 was substituted, as from 25 December 1986, by [section 33(6)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132). The former Schedule was amended, as from 1 April 1987, by [section 7](../1987/187-government-superannuation-fund-amendment-act-1987.md#DLM125352) Government Superannuation Fund Amendment Act 1987 (1987 No 187). This Schedule was substituted, as from 1 April 1988, by [section 2(1)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 
 </details>
 
@@ -402,24 +407,24 @@ Section [7](#DLM392096)
 
 <details><summary>Amendment history</summary>
 
-- Clause 1B was inserted, as from 8 May 1992, by section [11(2)](../1992/40-government-superannuation-fund-amendment-act-1992.md#DLM261624) Government Superannuation Fund Amendment Act 1992 (1992 No 40).
-- Clause 2B was inserted, as from 8 May 1992, by section [11(3)](../1992/40-government-superannuation-fund-amendment-act-1992.md#DLM261624) Government Superannuation Fund Amendment Act 1992 (1992 No 40).
+- Clause 1B was inserted, as from 8 May 1992, by [section 11(2)](../1992/40-government-superannuation-fund-amendment-act-1992.md#DLM261624) Government Superannuation Fund Amendment Act 1992 (1992 No 40).
+- Clause 2B was inserted, as from 8 May 1992, by [section 11(3)](../1992/40-government-superannuation-fund-amendment-act-1992.md#DLM261624) Government Superannuation Fund Amendment Act 1992 (1992 No 40).
 
 </details>
 
-**Notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Government Superannuation Fund Amendment Act 1969. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+This is a consolidation of the Government Superannuation Fund Amendment Act 1969 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+### 2 About this consolidation
 
-### 2 About this eprint
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+### 3 Amendments incorporated in this consolidation
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
