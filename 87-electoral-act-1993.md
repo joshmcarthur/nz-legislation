@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 17 August 1993
 
@@ -85,7 +85,7 @@ This Act may be cited as the Electoral Act 1993.
 - (a) to vote for a constituency candidate (whether or not the name of the candidate is stated):
 - (b) not to vote for a constituency candidate (whether or not the name of the candidate is stated)
 
-**census** means the census of population and dwellings carried out by the Department of Statistics pursuant to the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
+**census** means the census of population and dwellings carried out by Statistics New Zealand under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572)
 
 **Chief Electoral Officer** means the Chief Electoral Officer appointed under this Act; and includes any person authorised to exercise the powers, duties, and functions of the Chief Electoral Officer
 
@@ -299,6 +299,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **approved electronic medium**: inserted, on 25 March 2014, by [section 4](../2014/8-electoral-amendment-act-2014.md#DLM5559714) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **candidate**: substituted, on 1 January 2011, by [section 4(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **candidate advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 3(1) **census**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 3(1) **Chief Registrar**: repealed, on 1 July 2012, by [section 52(1)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) **Clerk of the Writs**: repealed, on 28 February 2002, by [section 3(1)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **component party**: inserted, on 6 December 1995, by [section 2(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370809) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
@@ -1431,13 +1432,13 @@ There shall be paid out of money appropriated by Parliament for the purpose to t
 
 (2) The Deputy Surveyor-General appointed pursuant to section 8 of the Survey Act 1986 shall have and may exercise, subject to the control of the Surveyor-General, all the functions, duties, and powers of the Surveyor-General in his or her capacity as a member of the Commission.
 
-(3) Any Deputy Government Statistician appointed pursuant to [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975 shall have and may exercise, subject to the control of the Government Statistician, all the functions, duties, and powers of the Government Statistician in his or her capacity as a member of the Commission.
+(3) The Statistician may appoint a deputy to perform all the functions, duties, and powers of the chief executive in his or her capacity as a member of the Representation Commission.
 
 (4) The Deputy Electoral Commissioner appointed under [section 4I](#DLM2997508) as the deputy for the Chief Electoral Officer has and may exercise, subject to the control of the Chief Electoral Officer, all the functions, duties, and powers of the Chief Electoral Officer in his or her capacity as a member of the Commission.
 
 (5) Where the chief executive who holds office under [section 28(3)(a)](#DLM308185) as a member of the Commission is unable or likely to be unable to perform his or her duties as such a member because of illness, absence, or any other reason, or where there is a vacancy in the position of that chief executive, that chief executive or any acting chief executive acting under [clause 9(1) to (3)](../2020/40-public-service-act-2020.md#LMS175252) of Schedule 7 of the Public Service Act 2020 may appoint a deputy nominated by the chief executive to perform all the functions, duties, and powers of the chief executive in his or her capacity as a member of the Representation Commission.
 
-(6) Every deputy appointed under subsection (1) or subsection (5) shall hold office during the pleasure of the person by which that deputy was appointed.
+(6) Every deputy appointed under subsection (1), (3), or (5) shall hold office during the pleasure of the person by which that deputy was appointed.
 
 (7) No act done by any deputy to which this section applies and no act done by the Commission while any such deputy is so acting, shall in any proceedings be questioned on the ground that the occasion for so acting had not arisen or had ceased.
 
@@ -1447,9 +1448,11 @@ There shall be paid out of money appropriated by Parliament for the purpose to t
 
 <details><summary>Amendment history</summary>
 
+- Section 33(3): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 33(4): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 33(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 33(5): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 33(6): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 33(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -4952,6 +4955,36 @@ but shall not include any request for a random sample of electors.
 - Section 112(5)(e): amended, on 1 July 2012, by [section 52(18)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 112(5)(f): substituted, on 18 March 2002, by [section 36(2)](../2002/1-electoral-amendment-act-2002.md#DLM130273) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 112(5)(f): amended, on 1 July 2012, by [section 52(18)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
+
+<a id="LMS746176"></a>
+
+#### 112A Provision of electoral information to Government Statistician
+
+(1) Nothing in this Act limits or prevents the provision of any of the following information to the Government Statistician for the production of official statistics or research under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572):
+
+- (a) a list of electors in a particular age group as defined in [section 114(9)](#DLM309195):
+- (b) a list of electors of Māori descent:
+- (c) a list of electors whose birthdays fall within a period of 12 months:
+- (d) a list of electors as at a date specified by the Statistician:
+- (e) a list of electors on the dormant roll:
+- (f) in relation to each elector on a list described in paragraphs (a) to (e), the elector’s name, date of birth, postal address, residential address, occupation (if any), preferred honorific (if any), and meshblock:
+- (g) information about any elector appearing to be entitled to vote in—
+  - (i) 1 or more named electoral districts; or
+  - (ii) all electoral districts; or
+  - (iii) 1 or more named regions or constituencies of a region; or
+  - (iv) 1 or more named territorial authority districts; or
+  - (v) 1 or more named wards; or
+  - (vi) 1 or more named community board areas; or
+  - (vii) 1 or more named local board areas:
+- (h) any other information that the Electoral Commission agrees to provide to the Government Statistician for the production of official statistics or research.
+
+(2) Despite subsection (1), the Electoral Commission must not provide to the Government Statistician information that is subject to a direction under [section 115(1)](#DLM309404).
+
+<details><summary>Amendment history</summary>
+
+- Section 112A: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -13497,7 +13530,7 @@ provided that this section shall not apply with respect to the presentation of a
 - (a) the adjustments to the amounts referred to in subsection (1) made by the Order in Council that commences on 1 July of that year do not apply in respect of that election or by-election; and
 - (b) the adjustments to the amounts referred to in subsection (1) made by the Order in Council of the previous year apply to that election or by-election.
 
-(7) In this section **CPI** means the Consumers Price Index All Groups published by Statistics New Zealand.
+(7) In this section, **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 (8) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -13517,6 +13550,7 @@ provided that this section shall not apply with respect to the presentation of a
 
 - Section 266A: inserted, on 1 January 2011, by [section 34](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926449) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 266A(6A): inserted, on 25 March 2014, by [section 43](../2014/8-electoral-amendment-act-2014.md#DLM5559850) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 266A(7): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 266A(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -14694,6 +14728,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 [Electoral (Expenditure Limit) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) (SL 2022/153)
 
