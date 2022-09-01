@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Residential Care and Disability Support Services Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 28 September 2018
 
@@ -117,7 +117,7 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 
 **hospital** means a hospital care institution as defined in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
-**income** has, for the purpose of a person’s income assessment under [section 37](#LMS41598), the meaning given in [clause 5](#LMS41529) of Schedule 2
+**income** has, for the purpose of a person’s income assessment under [section 37](#LMS41598), the meaning given in [clause 5](#LMS41717) of Schedule 2
 
 **long-term residential care** or **LTR care** has the meaning given in [section 11](#LMS41551)
 
@@ -1275,16 +1275,16 @@ Regulations may be made under [section 74](#LMS41682) that provide for payment o
 
 <a id="LMS41683"></a>
 
-#### 75 Annual adjustments for increase in New Zealand Consumers Price Index
+#### 75 Annual adjustments for increase in Consumers Price Index
 
-(1) The applicable asset thresholds set out in [Part 1](#LMS41536) of Schedule 2 must be increased on 1 July 2019, and on every following 1 July, by an amount that reflects the upwards movement (if any) in the index number of the Consumers Price Index (All Groups) published by Statistics New Zealand for the year ending on the previous 31 March.
+(1) The applicable asset thresholds set out in [Part 1](#LMS41536) of Schedule 2 must be increased on 1 July 2019, and on every following 1 July, by an amount that reflects the upwards movement (if any) in the index number of the Consumers Price Index (all groups) for the year ending on the previous 31 March.
 
-(2) The income-from-assets exemption (as defined in [Part 3](#LMS41721) of Schedule 2) must be increased on 1 July 2019, and on every following 1 July, by an amount that reflects the upwards movement (if any) in the index number of the Consumers Price Index (All Groups) published by Statistics New Zealand for the year ending on the previous 31 March.
+(2) The income-from-assets exemption (as defined in [Part 3](#LMS41721) of Schedule 2) must be increased on 1 July 2019, and on every following 1 July, by an amount that reflects the upwards movement (if any) in the index number of the Consumers Price Index (all groups) for the year ending on the previous 31 March.
 
 (3) The adjustments (by any percentage movement in the index number of the Consumers Price Index (All Groups)) required under subsection (2) as at 1 July in any year from 2019 to 2021 (inclusive) for the income-from-assets exemption must, despite subsection (2), be calculated,—
 
-- (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the Consumers Price Index (All Groups) published by Statistics New Zealand; and
-- (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the Consumers Price Index (All Groups Excluding Cigarettes and Other Tobacco Products) published by Statistics New Zealand.
+- (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the Consumers Price Index (all groups); and
+- (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the Consumers Price Index (less cigarettes and tobacco subgroup) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 (4) If the adjusted amount of an applicable asset threshold or, as the case requires, of the income-from-assets exemption is not a whole number of dollars,—
 
@@ -1293,7 +1293,20 @@ Regulations may be made under [section 74](#LMS41682) that provide for payment o
 
 (5) This section does not limit [section 452](32-social-security-act-2018.md#DLM6784026) of the Social Security Act 2018 (about orders making discretionary increases to specified amounts in [Schedule 2](#LMS41722) of this Act).
 
+(6) In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
+
 1964 No 136 [s 155(2)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 75 heading: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 75(1): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 75(2): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 75(3)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 75(3)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 75(6): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 <a id="LMS41684"></a>
 
@@ -1620,6 +1633,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 [Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692673) (SL 2022/149)
 
