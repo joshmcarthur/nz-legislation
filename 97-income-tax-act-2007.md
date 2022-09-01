@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 1 November 2007
 
@@ -49248,11 +49248,13 @@ other profit × gate ÷ (1 + gate).
 
 - (a) issued on or before 30 June 2009:
 - (b) issued after 30 June 2009, if—
-  - (i) issued on the same substantial and material terms, conditions, and bonus entitlements as profit participation policies that the life insurer issued on or before 30 June 2009, ignoring any annual increase in life insurance cover that is less than 10% or less than annual percentage change in the consumer price index:
+  - (i) issued on the same substantial and material terms, conditions, and bonus entitlements as profit participation policies that the life insurer issued on or before 30 June 2009, ignoring any annual increase in life insurance cover that is less than 10% or less than annual percentage change in the Consumers Price Index (all groups):
   - (ii) issued as the result of conversion rights in a policy issued on or before 30 June 2009:
 - (c) the replacement of another policy (the **replaced policy**) caused by a life insurer being sold, or selling or transferring its rights and obligations under the replaced policy, and—
   - (i) the replaced policy was existing business under this subsection; and
-  - (ii) the replaced policy and the policy have the same substantial and material terms, conditions, and bonus entitlements ignoring any annual increase in life insurance cover that is less than 10% or is less than the annual percentage change in the consumer price index.
+  - (ii) the replaced policy and the policy have the same substantial and material terms, conditions, and bonus entitlements ignoring any annual increase in life insurance cover that is less than 10% or is less than the annual percentage change in the Consumers Price Index (all groups).
+
+(9) In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 actuarially determined, amount, best estimate assumptions, claim, existing business, income year, life insurance, life insurance policy, life insurer, life reinsurance, premium, profit participation policy
 
@@ -49269,8 +49271,11 @@ actuarially determined, amount, best estimate assumptions, claim, existing busin
 - Section EY 28(6): replaced, on 30 March 2017 (applying for income years beginning on or after this date), by [section 89(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832430) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EY 28(7): amended, on 30 March 2017 (applying for income years beginning on or after this date), by [section 89(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832430) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EY 28(8) **existing business** paragraph (a): amended (with effect on 1 July 2010), on 2 November 2012, by [section 54(1)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985851) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 28(8) **existing business** paragraph (b)(i): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 28(8) **existing business** paragraph (b)(ii): amended (with effect on 1 July 2010), on 2 November 2012, by [section 54(1)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985851) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 28(8) **existing business** paragraph (c): inserted (with effect on 1 July 2010), on 2 November 2012, by [section 54(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985851) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 28(8) **existing business** paragraph (c)(ii): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section EY 28(9): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 28 list of defined terms **present value (net)**: repealed, on 30 March 2017, by [section 89(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832430) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -49386,7 +49391,7 @@ actuarially determined, amount, best estimate assumptions, claim, existing busin
 
 - (a) the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 - (b) the policy meets the relevant requirements for the relevant period described in subsection (5)(a) to (c); and
-- (c) the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period, if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; and
+- (c) the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period, if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the Consumers Price Index (all groups) for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; and
 - (d) no new or replacement individual life is covered for a period beginning after the grandparenting start day.
 
 **Multiple life policies**
@@ -49400,7 +49405,7 @@ actuarially determined, amount, best estimate assumptions, claim, existing busin
   - (ii) the multiple life policy is a life reinsurance policy that was first in place before the grandparenting start day; and
 - (d) the substantial and material terms and conditions of the policy do not change on or after the grandparenting start day; and
 - (e) either—
-  - (i) to the extent to which, looking through to the individual lives covered, the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; or
+  - (i) to the extent to which, looking through to the individual lives covered, the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the Consumers Price Index (all groups) for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; or
   - (ii) in the case of a policy that is life reinsurance, to the extent to which a relevant underlying life insurance policy is, or would be ignoring [section EY 10(2)](#DLM1515794), one that this subsection or subsection (2) applies to.
 
 **Credit card repayment insurance and workplace group policies**
@@ -49435,7 +49440,7 @@ actuarially determined, amount, best estimate assumptions, claim, existing busin
 
 - (a) the increase is made under an agreement entered into before the grandparenting start day; and
 - (b) the increase arises from a policy benefit that produces an increase, under a formula in the agreement, in the sum assured under the policy; and
-- (c) the increase in the sum assured under the policy during the year does not exceed the greater of 3% and the percentage change in the consumer price index during the period that is the basis for the calculation, under the formula referred to in paragraph (b), of the increase in the sum assured.
+- (c) the increase in the sum assured under the policy during the year does not exceed the greater of 3% and the percentage change in the Consumers Price Index (all groups) during the period that is the basis for the calculation, under the formula referred to in paragraph (b), of the increase in the sum assured.
 
 **When this section does not apply: life insurance cover increase for whole cover review period**
 
@@ -49511,6 +49516,8 @@ premiums − total net reserving amounts − (1.2 × expected death strain).
   - (i) the employer is required to offer an employee who is a member of the relevant class the opportunity to join the life insurance policy; and
   - (ii) the life insurer and the employer have entered an agreement about who pays the premium.
 
+(16) In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
+
 amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurance policy, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, premium, shareholder base allowable deduction, shareholder base income, workplace group policy, year
 
 <details><summary>Amendment history</summary>
@@ -49524,6 +49531,7 @@ amount, apply, Commissioner, cover review period, credit card repayment insuranc
 - Section EY 30(2): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(2): amended, on 1 July 2010, by [section 38(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(2)(c): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(2)(c): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 30(2)(d): added (with effect on 1 July 2010), on 7 September 2010, by [section 50(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(3) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(4)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(3): amended (with effect on 1 July 2010), on 2 November 2012, by [section 55(3)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985854) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -49534,6 +49542,7 @@ amount, apply, Commissioner, cover review period, credit card repayment insuranc
 - Section EY 30(3)(b): amended, on 1 July 2010, by [section 38(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(3)(c): replaced (with effect on 1 July 2010), on 2 November 2012, by [section 55(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985854) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 30(3)(e): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 59(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353309) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 30(3)(e)(i): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 30(4) heading: amended, on 1 July 2010, by [section 38(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(4): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(4): amended, on 1 July 2010, by [section 38(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -49545,6 +49554,7 @@ amount, apply, Commissioner, cover review period, credit card repayment insuranc
 - Section EY 30(5)(d): added, on 1 July 2010, by [section 38(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5BA) heading: inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) (and see [section 65(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30(5BA): inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) (and see [section 65(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EY 30(5BA)(c): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 30(5BA)(c): amended (with effect on 1 July 2010), on 23 March 2020, by [section 114(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259723) (and see [section 114(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259723) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section EY 30(5B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5B): inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -49565,6 +49575,7 @@ amount, apply, Commissioner, cover review period, credit card repayment insuranc
 - Section EY 30(14): amended, on 1 July 2010, by [section 38(10)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15) heading: added, on 1 July 2010, by [section 38(11)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(15)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(16): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section EY 30 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms **employer sponsored group policy**: repealed, on 1 July 2010, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30 list of defined terms **life insurance policy**: inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -86975,7 +86986,7 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 (1) The Governor-General may, by Order in Council,—
 
 - (a) increase the amounts in [section MD 3(4)(a) and (b)](#DLM1518515) (Calculation of family tax credit) by amounts that—
-  - (i) correspond to the movement in the New Zealand Consumers Price Index after the quarter ended with 30 September 2021 that has not yet been taken into account by an increase:
+  - (i) correspond to the movement in the Consumers Price Index (all groups) after the quarter ended with 30 September 2021 that has not yet been taken into account by an increase:
   - (ii) are rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 - (ab) *\[Repealed\]*
 - (b) increase the amounts appearing as items in the formula for the in-work tax credit set out in [section MD 10(3)](#DLM1518534) (Calculation of in-work tax credit):
@@ -86983,7 +86994,7 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 - (cb) increase the amounts appearing as the amount of the threshold set out in [section MD 13(3)](#DLM1518553):
 - (d) increase the amount appearing as an item in the formula for the minimum family tax credit in [section ME 1(3)](#DLM1518564) (Minimum family tax credit):
 - (db) change the amounts in [section MG 2(2)(a)](#LMS63785) (Best Start tax credit) by an amount that—
-  - (i) corresponds to the movement in the New Zealand Consumers Price Index after the quarter ended with 30 September 2021 that has not yet been taken into account by an increase:
+  - (i) corresponds to the movement in the Consumers Price Index (all groups) after the quarter ended with 30 September 2021 that has not yet been taken into account by an increase:
   - (ii) is rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 - (dc) change the amounts in [section MG 3(2)(a)](#LMS63788) (Best Start tax credit abatement):
 - (e) replace [schedule 31](#DLM1523391) (Annualised equivalent amount for [Part M](#DLM1518405)).
@@ -86993,22 +87004,22 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 (2) An Order in Council under subsection (1)(a),—
 
 - (a) *\[Repealed\]*
-- (b) in the case of the first Order in Council made under subsection (1)(a) after the date on which the [Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602669) receives the Royal assent, must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2021 is 5% or more:
-- (c) in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
+- (b) in the case of the first Order in Council made under subsection (1)(a) after the date on which the [Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602669) receives the Royal assent, must be made when the total percentage increase in the movement in the Consumers Price Index (all groups) measured from that applying on 1 October 2021 is 5% or more:
+- (c) in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the Consumers Price Index (all groups) measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
 
 **Order in Council under subsection (1)(db): requirements**
 
 (2BA) An Order in Council under subsection (1)(db),—
 
-- (a) in the case of the first Order in Council made under subsection (1)(db) after the date on which the [Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602669) receives the Royal assent, must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2021 is 5% or more:
-- (b) in the case of a subsequent Order in Council under subsection (1)(db), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
+- (a) in the case of the first Order in Council made under subsection (1)(db) after the date on which the [Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602669) receives the Royal assent, must be made when the total percentage increase in the movement in the Consumers Price Index (all groups) measured from that applying on 1 October 2021 is 5% or more:
+- (b) in the case of a subsequent Order in Council under subsection (1)(db), must be made when the total percentage increase in the movement in the Consumers Price Index (all groups) measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
 
 **How movement in CPI determined**
 
-(2B) For the purposes of subsections (1)(a)(i) and (db)(i), (2), and (2BA), a movement in the New Zealand Consumers Price Index over a period is determined by comparing the following numbers:
+(2B) For the purposes of subsections (1)(a)(i) and (db)(i), (2), and (2BA), a movement in the Consumers Price Index (all groups) over a period is determined by comparing the following numbers:
 
-- (a) the number that, when the period started, was the most recent quarterly index number of the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand:
-- (b) the number that, when the period ended, was the most recent quarterly index number of the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand.
+- (a) the number that, when the period started, was the most recent quarterly index number of the Consumers Price Index (all groups):
+- (b) the number that, when the period ended, was the most recent quarterly index number of the Consumers Price Index (all groups).
 
 **Order in Council under subsection (1)(ab)**
 
@@ -87033,6 +87044,10 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 - (a) in the case of the first review, not later than 30 June 2008; and
 - (b) in the case of subsequent reviews, not later than 30 June in the third year after each preceding review.
 
+**Definitions**
+
+(6) In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
+
 amount, family tax credit, in-work tax credit, minimum family tax credit, quarter
 
 2004 No 35 s [KD 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -87054,6 +87069,7 @@ amount, family tax credit, in-work tax credit, minimum family tax credit, quarte
 - Section MF 7(1)(a): amended (with effect on 20 May 2010), on 28 May 2010, by [section 94(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(a): amended, on 1 April 2008, by [section 489(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(a)(i): replaced, on 25 November 2021, by [section 13(1)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section MF 7(1)(a)(i): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section MF 7(1)(ab): repealed (with effect on 1 July 2018), on 18 March 2019, by [section 241(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55570) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(1)(b): amended, on 1 April 2008, by [section 489(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(c): repealed, on 30 March 2021, by [section 123(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352660) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -87061,18 +87077,26 @@ amount, family tax credit, in-work tax credit, minimum family tax credit, quarte
 - Section MF 7(1)(d): amended, on 1 April 2008, by [section 489(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(db): inserted, on 1 July 2018, by [section 21(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(1)(db)(i): replaced, on 25 November 2021, by [section 13(2)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section MF 7(1)(db)(i): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section MF 7(1)(dc): inserted, on 1 July 2018, by [section 21(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2)(a): repealed, on 25 November 2021, by [section 13(3)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MF 7(2)(b): replaced, on 25 November 2021, by [section 13(3)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section MF 7(2)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section MF 7(2)(c): inserted, on 1 April 2018, by [section 56(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2)(c): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section MF 7(2BA) heading: inserted, on 1 July 2018, by [section 21(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2BA): inserted, on 1 July 2018, by [section 21(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2BA)(a): replaced, on 25 November 2021, by [section 13(4)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section MF 7(2BA)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section MF 7(2BA)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section MF 7(2B) heading: replaced, on 1 April 2018, by [section 56(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2B): replaced, on 1 April 2018, by [section 56(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2B): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section MF 7(2B): amended, on 1 July 2018, by [section 21(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2B)(a): replaced, on 25 November 2021, by [section 13(5)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section MF 7(2B)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section MF 7(2B)(b): replaced, on 25 November 2021, by [section 13(5)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section MF 7(2B)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section MF 7(2C) heading: repealed (with effect on 1 July 2018), on 18 March 2019, pursuant to [section 241(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55570) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(2C): repealed (with effect on 1 July 2018), on 18 March 2019, by [section 241(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55570) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -87083,6 +87107,8 @@ amount, family tax credit, in-work tax credit, minimum family tax credit, quarte
 - Section MF 7(4): amended, on 30 March 2021, by [section 123(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352660) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 7(4): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MF 7(4): amended, on 1 April 2008, by [section 489(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(6) heading: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section MF 7(6): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section MF 7 list of defined terms **family support**: repealed, on 1 April 2008, by [section 489(6)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 489(6)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 489(6)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -139472,6 +139498,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
