@@ -9,9 +9,9 @@ assent: "2000-05-15"
 
 # Energy Efficiency and Conservation Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/14/en/2022-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/14/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 February 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 15 May 2000
 
@@ -564,10 +564,13 @@ Every transferred employee becomes, on his or her transfer, an employee of the A
 - (a) that person has consented to the publication of the information in that manner, or has already permitted its publication in that manner; or
 - (b) the publication of the information in that manner could not reasonably have been foreseen by the Authority or any employee of the Authority.
 
+(5A) Nothing in this section limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
+
 (6) Nothing in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) requires the Authority to disclose information to which this section applies.
 
 <details><summary>Amendment history</summary>
 
+- Section 38(5A): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 38(6): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
@@ -1152,6 +1155,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [section 24](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536400)
 
