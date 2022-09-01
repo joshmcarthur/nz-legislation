@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 5 April 2012
 
@@ -1020,7 +1020,7 @@ Nothing in this Part affects the common law defence of necessity as it applies t
   - (i) to suspect that any 1 or more of the circumstances set out in [section 18(2)](#DLM2136653) exist; and
   - (ii) to believe that use of the surveillance device is necessary to facilitate the seizure of the arms:
 - (d) the enforcement officer has reasonable grounds—
-  - (i) to suspect that a category 3 or 4 offence in relation to arms or an offence against the Arms Act 1983 has been committed, or is being committed, or is about to be committed; and
+  - (i) to suspect that a category 3 or 4 offence in relation to arms or an offence against the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) has been committed, or is being committed, or is about to be committed; and
   - (ii) to believe that use of the surveillance device would obtain evidential material in relation to the offence:
 - (e) the enforcement officer has reasonable grounds—
   - (i) to suspect that an offence has been committed, or is being committed, or is about to be committed in relation to a controlled drug specified or described in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576), [Part 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436587) of Schedule 2, or [Part 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436724) of Schedule 3 of the Misuse of Drugs Act 1975, or to a precursor substance specified or described in [Part 3](../1975/116-misuse-of-drugs-act-1975.md#DLM436780) of Schedule 4 of that Act; and
@@ -1156,7 +1156,7 @@ The conditions for issuing a surveillance device warrant are that—
 
 #### 53 Who may issue surveillance device warrant
 
-A surveillance device warrant may be issued by a Judge, on application under [section 49](#DLM2136703), if he or she is satisfied that the conditions set out in[section 51](#DLM3330215) are met.
+A surveillance device warrant may be issued by a Judge, on application under [section 49](#DLM2136703), if he or she is satisfied that the conditions set out in [section 51](#DLM3330215) are met.
 
 <a id="DLM2136708"></a>
 
@@ -1522,7 +1522,7 @@ A production order is in force for the period specified in the order (not exceed
 
 #### 77 Other provisions applying to production orders
 
-Section 105 (relating to the transmission of search warrants) and [section 107](#DLM2136799) (relating to when a search warrant is invalid) apply to production orders as if any reference in those provisions to a warrant or search warrant were a reference to a production order.
+[Section 105](#DLM2136797) (relating to the transmission of search warrants) and [section 107](#DLM2136799) (relating to when a search warrant is invalid) apply to production orders as if any reference in those provisions to a warrant or search warrant were a reference to a production order.
 
 <a id="DLM2136753"></a>
 
@@ -1627,7 +1627,7 @@ A person to whom this subpart applies who has arrested a person and who has reas
 
 #### 86 Things that can be done to facilitate rub-down search
 
-(1) For the purpose of facilitating any of the actions referred to in any of paragraphs (a) to (c) of section 85(2), the person conducting a rub-down search may require the person being searched—
+(1) For the purpose of facilitating any of the actions referred to in any of paragraphs (a) to (c) of [section 85(2)](#DLM2136765), the person conducting a rub-down search may require the person being searched—
 
 - (a) to remove, raise, lower, or open any outer clothing (including (without limitation) any coat, jacket, jumper, or cardigan) being worn by the person being searched, except where that person has no other clothing, or only underclothing, under that outer clothing; and
 - (b) to remove any head covering, gloves, or footwear (including socks or stockings) being worn by that person.
@@ -4338,7 +4338,7 @@ OIC SR 2012/229 2012-10-01
 
 > (5) The provisions of Part 4 of the Search and Surveillance Act 2012 (except sections 118 and 119) apply, with any necessary modifications.
 
-(8) Schedule 2 is repealed.
+(8) [Schedule 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232238) is repealed.
 
 OIC SR 2012/229 2012-10-01
 
@@ -4354,7 +4354,7 @@ OIC SR 2012/229 2012-10-01
 
 (2) [Section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by omitting “Any District Court Judge, Justice, or Community Magistrate, or any Registrar (not being a member of the Police), who, on an application in writing made on oath” and substituting “An issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who, on an application made in the manner provided in subpart 3 of Part 4 of that Act”.
 
-(3) Section 44 is amended by adding the following subsection as subsection (2):
+(3) [Section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by adding the following subsection as subsection (2):
 
 > (2) The provisions of Part 4 of the Search and Surveillance Act 2012 apply.
 
@@ -4432,7 +4432,7 @@ Applies to amendments by sections 249, 250, 251(1), (2) & (4) and 252.
 
 #### 249 New section 199B inserted
 
-The following section is inserted after section 199A:
+The following section is inserted after [section 199A](../1996/88-fisheries-act-1996.md#DLM4428301):
 
 > #### 199B Application of Part 4 of Search and Surveillance Act 2012
 >
@@ -6584,8 +6584,8 @@ In the period commencing on the date of commencement of [section 98(3)(a)](#DLM2
 (1) Despite the repeal of [Part 11A](../1961/43-crimes-act-1961.md#DLM5789500) of the Crimes Act 1961 by this Act,—
 
 - (a) where an application has been made under that Part before 18 April 2012, and the application is not finally determined before that date, that Part continues to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section) had not been enacted; and
-- (b) that Part (except for section 312F) continues to apply to a continuing warrant or permit and to any matter or obligation relating to the continuing warrant or permit in all respects as if this Act (other than this section) had not been enacted; and
-- (c) section 312M of that Act continues to apply to private communications intercepted before 18 April 2012 in all respects as if this Act (other than this section) had not been enacted.
+- (b) that Part (except for [section 312F](../1961/43-crimes-act-1961.md#DLM330968)) continues to apply to a continuing warrant or permit and to any matter or obligation relating to the continuing warrant or permit in all respects as if this Act (other than this section) had not been enacted; and
+- (c) [section 312M](../1961/43-crimes-act-1961.md#DLM330994) of that Act continues to apply to private communications intercepted before 18 April 2012 in all respects as if this Act (other than this section) had not been enacted.
 
 (2) In this section, **continuing warrant or permit** means an interception warrant or emergency permit issued under [Part 11A](../1961/43-crimes-act-1961.md#DLM5789500) of the Crimes Act 1961—
 
@@ -6697,7 +6697,7 @@ Section 348 expires.
 
 #### 353 Certain provisions limited to matters covered in subpart 1 of Part 3 during transitional period
 
-(1) Until the date on which provisions of this Act are, for the first time, brought into force under [section 2(2)](#DLM4355300) or (3), any provision specified in subsection (2) (a **specified provision**) applies only to the extent that it is applicable to matters covered in [subpart 1](#DLM2136694) of Part 3.
+(1) Until the date on which provisions of this Act are, for the first time, brought into force under [section 2(2) or (3)](#DLM4355300), any provision specified in subsection (2) (a **specified provision**) applies only to the extent that it is applicable to matters covered in [subpart 1](#DLM2136694) of Part 3.
 
 (2) The specified provisions are [sections 148](#DLM2136859), [162](#DLM2136875), [165](#DLM2136879), [166](#DLM2136880), [167](#DLM2136881), [168](#DLM2136882), [169](#DLM2136884), [170](#DLM3330254), [171](#DLM2136885), [172](#DLM2136887), [175](#DLM2136891), [179](#DLM2136895), and [180](#DLM2136897).
 
@@ -6842,6 +6842,8 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [243](../2018/4-customs-and-excise-act-2018.md#DLM7039535) | Customs officer may seize and detain goods or documents that he or she has cause to suspect on reasonable grounds are evidence of certain offences under [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) or [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894), if those goods or documents are presented or located in the course of exercising powers of inspection, search, or examination under [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) (except that [sections 125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839) and [subpart 6](#DLM2136860) do not apply to forfeited goods) |
 |  | [clause 9(2) to (5)](../2018/4-customs-and-excise-act-2018.md#LMS94625) of Schedule 5A | Customs officer may exercise search powers in dealing with drugs smuggling outside New Zealand, etc | [Subparts 1](#DLM2136771), [2](#DLM4355336), and [4 to 10](#DLM2136801) (except that [sections 125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839) and [subparts 6](#DLM2136860) and [8](#DLM2136883) do not apply to forfeited goods) |
 | [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) | [29I(1)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM1125401) | Constable or chief executive of Ministry of Agriculture and Forestry or person authorised by chief executive may obtain and execute search warrant to search for evidence of offence against [section 31(3)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM108997) of Dairy Industry Restructuring Act 2001 | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
+| [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572) | [section 57](../2022/39-data-and-statistics-act-2022.md#LMS437465) | Statistician or authorised employee may enter and inspect any place of business (other than private dwelling or marae) or require records to be produced for the purpose of obtaining any data that the Statistician considers necessary or desirable to enable the Statistician to produce official statistics | [Subparts 1](#DLM2136771), [2](#DLM4355336), [4](#DLM2136801), [5](#DLM2136842), [7](#DLM2136877), and [10](#DLM2136896) (except for [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+|  | [section 58](../2022/39-data-and-statistics-act-2022.md#LMS437466) | Statistician or authorised employee may obtain a search warrant in relation to a place of business or enterprise if satisfied that there are reasonable grounds for believing that it is necessary or desirable for the purpose of enabling the Statistician to produce official statistics | [Subpart 3](#DLM2136781) |
 | [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) | [14(1) to (3)](../1996/13-dog-control-act-1996.md#DLM374811) | Dog control officer who has good cause to suspect that offence against [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) or bylaw under that Act is being committed may enter land or premises, and inspect any dog, and, if authorised by that Act, seize or take custody of dog (note: warrant must be obtained to enter dwellinghouse) | [Subparts 1](#DLM2136771), [2](#DLM4355336), [4](#DLM2136801), and [7 to 10](#DLM2136877) (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 |  | [56(3)](../1996/13-dog-control-act-1996.md#DLM375408) | Dog ranger or dog control officer may enter dwellinghouse to remove barking dog (following non-compliance with remedial notice) if he or she obtains warrant to enter | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  | [57(6)(b)](../1996/13-dog-control-act-1996.md#DLM375410) | Dog ranger or dog control officer may enter dwellinghouse to seize dog that has attacked persons or animals if he or she has warrant to enter (note: entry may be without warrant in exigent circumstances) | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
@@ -6888,7 +6890,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [329](../2014/32-food-act-2014.md#DLM1369904) | Documents relating to search warrant must be retained | [Section 101](#DLM2136792) |
 | [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) | [67D(1)(e)](../1949/19-forests-act-1949.md#DLM256611) | Timber seized by Secretary (chief executive of Ministry of Agriculture and Forestry) or forestry officer may be disposed of in accordance with [Part 4](#DLM2136770) of the Search and Surveillance Act 2012 | [Subparts 1](#DLM2136771), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  | [67R](../1949/19-forests-act-1949.md#DLM256679) | Secretary (chief executive of Ministry of Agriculture and Forestry) and any forestry officer may enter various places to inspect indigenous timber from indigenous forest land and may seize indigenous timber involved in a contravention of [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), [5](#DLM2136842), and [8](#DLM2136883) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
-|  | [71B(1)](../1949/19-forests-act-1949.md#DLM257401) | Various powers of entry conferred by Forests Act 1949 are subject to specified statutory restrictions (including all of [Part 4](#DLM2136770) of Search and Surveillance Act 2012) | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
+|  | [71B(1)](../1949/19-forests-act-1949.md#DLM257401) | Various powers of entry conferred by [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) are subject to specified statutory restrictions (including all of [Part 4](#DLM2136770) of Search and Surveillance Act 2012) | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) | [335(1)](../2003/51-gambling-act-2003.md#DLM210283) | Gambling inspector may, while in casino, seize any gambling equipment, device, or thing that inspector has reasonable grounds to believe is evidence of offence against [sections 351 to 353](../2003/51-gambling-act-2003.md#DLM210705) of Gambling Act 2003 | All (except [subpart 3](#DLM2136781)) |
 |  | [336(1)](../2003/51-gambling-act-2003.md#DLM210284) | Gambling inspector may, while in public place, seize any equipment, device, or thing that inspector has reasonable grounds to believe is evidence of offence against [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) or related offence involving gambling | All (except [subpart 3](#DLM2136781)) |
 |  | [340(3)](../2003/51-gambling-act-2003.md#DLM210290) | Gambling inspector or constable may obtain and execute search warrant to search for evidence of offence against [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) or related offence involving gambling | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
@@ -6928,7 +6930,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 | [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) | [65ZH](../2003/118-land-transport-management-act-2003.md#LMS56398) | Enforcement officer may obtain and execute warrant to search for evidence of offences against [section 65ZI](../2003/118-land-transport-management-act-2003.md#LMS56400) of Land Transport Management Act 2003 | All |
 | [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) | [165](../2002/84-local-government-act-2002.md#DLM173427) | Enforcement officer may obtain and execute warrant to enter private land involved in commission of offence and seize and impound property | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [172](../2002/84-local-government-act-2002.md#DLM173447) | Warranted enforcement officer may enter land for purpose of detecting breach of bylaw or commission of offence against [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), if officer has reasonable grounds for suspecting such breach or offence has occurred, or is occurring, on the land (note: warrant must be obtained before this power can be exercised in respect of dwellinghouse) | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
-|  | [173(1)](../2002/84-local-government-act-2002.md#DLM173448) | Local authority, for purposes of doing anything it is authorised to do under [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), may enter property without giving prior notice in certain circumstances involving sudden emergency or if there is danger to any works or to adjoining property | All (except [subparts 2](#DLM4355336) and [3](#DLM2136781) and sections 118 and 119) |
+|  | [173(1)](../2002/84-local-government-act-2002.md#DLM173448) | Local authority, for purposes of doing anything it is authorised to do under [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), may enter property without giving prior notice in certain circumstances involving sudden emergency or if there is danger to any works or to adjoining property | All (except [subparts 2](#DLM4355336) and [3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Major Events Management Act 2007](../2007/35-major-events-management-act-2007.md#DLM411986) | [67(1)](../2007/35-major-events-management-act-2007.md#DLM413238) | Constable or enforcement officer may obtain and execute search warrant to search for evidence of offence against [Major Events Management Act 2007](../2007/35-major-events-management-act-2007.md#DLM411986) or for any related thing | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) | [13(1)](../1978/80-marine-mammals-protection-act-1978.md#DLM25343) | Marine mammals officer who has reason to believe or suspect that offence against [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) has been committed may enter, inspect, and examine any vehicle, vessel, aircraft, or hovercraft | All (except [subpart 3](#DLM2136781)) |
 |  | [13(5)](../1978/80-marine-mammals-protection-act-1978.md#DLM25343) | Marine mammal officers may exercise certain powers of seizure | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
@@ -6963,7 +6965,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 | [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) | [56(3)](../2005/82-overseas-investment-act-2005.md#DLM358078) | Regulator may obtain search warrant to search place or thing if there are reasonable grounds to believe offence under [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) has been, or is being, committed at place or thing or there is on, under, or over place or thing evidence of offence against that Act | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468) | [23(1)](../1996/40-ozone-layer-protection-act-1996.md#DLM391922) | Constable may obtain and execute search warrant to search for evidence of offence against [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [25](../1996/40-ozone-layer-protection-act-1996.md#DLM391927) | If any constable or officer seizes any substance or goods under [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468), [subparts 1](#DLM2136771), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) of Part 4 of Search and Surveillance Act 2012 apply | [Subparts 1](#DLM2136771), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
-| [Pork Industry Board Act 1997](../1997/106-pork-industry-board-act-1997.md#DLM421797) | [44(2)](../1997/106-pork-industry-board-act-1997.md#DLM422430) | Authorised person may enter and inspect place of business to ascertain whether requirements of [Part 4](../1997/106-pork-industry-board-act-1997.md#DLM422420) of Pork Industry Board Act 1997 are being complied with or to obtain evidence that any of those requirements are not being met | All (except [subpart 2](#DLM4355336), sections 118 and 119, and [subpart 8](#DLM2136883)) |
+| [Pork Industry Board Act 1997](../1997/106-pork-industry-board-act-1997.md#DLM421797) | [44(2)](../1997/106-pork-industry-board-act-1997.md#DLM422430) | Authorised person may enter and inspect place of business to ascertain whether requirements of [Part 4](../1997/106-pork-industry-board-act-1997.md#DLM422420) of Pork Industry Board Act 1997 are being complied with or to obtain evidence that any of those requirements are not being met | All (except [subpart 2](#DLM4355336), [sections 118](#DLM2136813) and [119](#DLM2136815), and [subpart 8](#DLM2136883)) |
 |  | [45(1)](../1997/106-pork-industry-board-act-1997.md#DLM422432) | Authorised person may obtain and execute warrant to enter and inspect place that is not place of business if issuing officer is satisfied that offence against [section 49(1) or (2)](../1997/106-pork-industry-board-act-1997.md#DLM422437) of Pork Industry Board Act 1997 has been committed and that there are or are likely to be at the place certain documents relating to levy money or slaughter of pigs, or pork products subject to that levy, that are evidence of commission of offence | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [45(2)](../1997/106-pork-industry-board-act-1997.md#DLM422432) | Authorised person may obtain and execute warrant to enter and inspect place that is not place of business if issuing officer is satisfied that, as consequence of inspection of place of business under [section 44](../1997/106-pork-industry-board-act-1997.md#DLM422430) of Pork Industry Board Act 1997, there are reasonable grounds to believe that there are certain documents relating to levy money or slaughter of pigs, or pork products from pigs subject to that levy, at that place | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) | [30(1)](../2003/28-prostitution-reform-act-2003.md#DLM197885) | Constable may obtain warrant to enter and search place if issuing officer is satisfied that there is good cause to suspect offence against section [23](../2003/28-prostitution-reform-act-2003.md#DLM197876) or [34](../2003/28-prostitution-reform-act-2003.md#DLM197890) of Prostitution Reform Act 2003 has been or is likely to be committed at that place, or that it is necessary for constable to enter place to prevent or investigate such offence | All |
@@ -7003,6 +7005,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Schedule: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule: amended, on 21 May 2022, by [section 59](../2022/23-maritime-powers-act-2022.md#LMS424647) of the Maritime Powers Act 2022 (2022 No 23).
 - Schedule: amended, on 2 December 2021, by [section 29](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508750) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
@@ -7058,6 +7061,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Maritime Powers Act 2022 (2022 No 23): [section 59](../2022/23-maritime-powers-act-2022.md#LMS424647)
 
