@@ -10,9 +10,9 @@ gazetted: "2015-03-05"
 
 # Land Transport Management (Road Tolling Scheme for Tauranga Eastern Link) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/43-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/43-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/43-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/43/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/43-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/43-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/43-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/43/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 September 2022
 
 Jerry Mateparae, Governor-General
 
@@ -159,7 +159,7 @@ The Agency may toll the TEL during the period—
 
 (5) In this clause,—
 
-**CPI** means the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand
+**CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
 **relative percentage increase in the CPI**, in relation to increasing an existing toll, means the percentage rise in the CPI as measured between—
 
@@ -185,6 +185,7 @@ The Agency may toll the TEL during the period—
 
 - Clause 8(4): replaced, on 28 October 2021, by [regulation 134](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473445) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Clause 8(4A): inserted, on 28 October 2021, by [regulation 134](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473445) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 8(5) **CPI**: amended, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -324,5 +325,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 134](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473445), [135](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509256)
