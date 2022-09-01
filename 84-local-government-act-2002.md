@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 24 December 2002
 
@@ -4295,7 +4295,7 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 (2C) A development contribution may be increased under subsection (2B) only if—
 
 - (a) the increase does not exceed the result of multiplying together—
-  - (i) the rate of increase (if any), in the Producers Price Index Outputs for Construction provided by Statistics New Zealand since the development contribution was last set or increased; and
+  - (i) the rate of increase (if any), in the PPI since the development contribution was last set or increased; and
   - (ii) the proportion of the total costs of capital expenditure to which the development contribution will be applied that does not relate to interest and other financing costs; and
 - (b) before any increase takes effect, the territorial authority makes publicly available information setting out—
   - (i) the amount of the newly adjusted development contribution; and
@@ -4312,7 +4312,11 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 
 (6) A policy adopted under [section 102(1)](#DLM172359) must be reviewed at least once every 3 years using a consultation process that gives effect to the requirements of [section 82](#DLM172327).
 
-(7) In this section, **capital expenditure** includes any funding provided by a responsible levy authority to contribute to the construction costs of eligible infrastructure that has been, or is intended to be, transferred to the authority under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020.
+(7) In this section,—
+
+**capital expenditure** includes any funding provided by a responsible levy authority to contribute to the construction costs of eligible infrastructure that has been, or is intended to be, transferred to the authority under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020
+
+**PPI** means the Producers Price Index Outputs for Construction provided by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 <details><summary>Amendment history</summary>
 
@@ -4326,8 +4330,9 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 - Section 106(2A): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(2B): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(2C): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2C)(a)(i): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 106(6): replaced, on 8 August 2014, by [section 38(5)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 106(7): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 106(7): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -9736,7 +9741,7 @@ The Minister must notify any change in the membership of a Ministerial body by n
 
 - (a) prescribe parameters or benchmarks in any manner, including by—
   - (i) reference to fixed terms (for example, the debt of a local authority in a financial year, generally, should not exceed a fixed sum per resident):
-  - (ii) the use of ratios, factors, or other relative terms (for example, the expenditure of a local authority in a financial year, generally, should not increase by more than the ratio of population growth multiplied by the rate of increase of the Consumers Price Index):
+  - (ii) the use of ratios, factors, or other relative terms (for example, the expenditure of a local authority in a financial year, generally, should not increase by more than the ratio of population growth multiplied by the rate of increase of the Consumers Price Index (all groups) or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index) :
   - (iii) reference to circumstances, statistics, or other publicly available information, whether only concerning local authorities and their districts and regions or otherwise; and
 - (b) prescribe parameters or benchmarks in a way that differentiates between different types or classes of local authority (for example, regional councils, territorial authorities, and local authorities with a population, assets, or an average income of its population over or under a specified figure); and
 - (c) prescribe parameters or benchmarks in a way that includes or excludes subsidiaries, including council-controlled organisations, council-controlled trading organisations, and council organisations, of a local authority.
@@ -9770,6 +9775,7 @@ The Minister must notify any change in the membership of a Ministerial body by n
 - Section 259(1)(g): inserted, on 8 August 2014, by [section 67](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707301) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 259(2): added, on 27 November 2010, by [section 39(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922463) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 259(3): inserted, on 5 December 2012, by [section 32(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259(3)(a)(ii): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 259(4): inserted, on 5 December 2012, by [section 32(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 259(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -14802,11 +14808,11 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 (7) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2022-09-16
+2022-10-20
 
 [Local Government Act 2002](#DLM170872)
 
-Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 16 June 2022 and now expires on 16 September 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022) (https://gazette.govt.nz/notice/id/2022-sl2326), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Schedule 7 clause 25B: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022 (https://gazette.govt.nz/notice/id/2022-sl3849) comes into force on 15 September 2022 and sets a new expiry date of 20 October 2022. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless an earlier expiry date is notified; or the notice is renewed under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -21620,6 +21626,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
