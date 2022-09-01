@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2022-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 28 April 1986
 
@@ -92,6 +92,8 @@ The purpose of this Act is to promote competition in markets for the long-term b
 
 - (a) means the Commerce Commission established under [Part 1](#DLM87969); or
 - (b) for the purposes of determining any matter or class of matter specified in a direction under [section 16(1)](#DLM88215), means the Division of the Commission specified in the direction in accordance with section 16(5)
+
+**Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
 **court** means the High Court of New Zealand
 
@@ -288,6 +290,7 @@ and **interconnected bodies corporate** has a corresponding meaning.
 - Section 2(1) **collaborative activity**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(1) **Commission**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **Commissioner**: repealed, on 26 October 2018, by [section 17(1)](../2018/42-commerce-amendment-act-2018.md#LMS25579) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 2(1) **Consumers Price Index**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 2(1) **covenant**: amended, on 15 August 2017, by [section 32(2)(d)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(1) **deputy chairman**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **deputy chairperson**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -1185,7 +1188,7 @@ This section repeals itself (see 28B(5))
 (2) The provisions are—
 
 - (a) [sections 27](#DLM88263), [28](#DLM88264), [28A](#LMS713157), [36](#DLM88281), and [47](#DLM88421) of this Act; and
-- (b) [sections 7](121-fair-trading-act-1986.md#DLM96497), [8](121-fair-trading-act-1986.md#DLM96499), [23](121-fair-trading-act-1986.md#DLM96949), and 26B of the Fair Trading Act 1986.
+- (b) [sections 7](121-fair-trading-act-1986.md#DLM96497), [8](121-fair-trading-act-1986.md#DLM96499), [23](121-fair-trading-act-1986.md#DLM96949), and [26B](121-fair-trading-act-1986.md#LMS736908) of the Fair Trading Act 1986.
 
 (3) [Part 7](#DLM89916) applies to a notice under subsection (1) as if it were a notice given under [section 98](#DLM89917).
 
@@ -3332,7 +3335,7 @@ For the purpose of monitoring compliance with a price-quality path (whether a de
 If default price-quality regulation applies to regulated goods or services, the [section 52P](#DLM1685455) determination must set out a default price-quality path that includes—
 
 - (a) the starting prices that apply to the supply of the goods or services during the first regulatory period; and
-- (b) the rate or rates of change in prices, relative to the Consumer Price Index, allowed during the first regulatory period; and
+- (b) the rate or rates of change in prices, relative to the Consumers Price Index, allowed during the first regulatory period; and
 - (c) the quality standards that apply during the first regulatory period; and
 - (d) the date or dates on which the default price-quality path (or any part of it) takes effect; and
 - (e) the annual date by which any proposal for a customised price-quality path must be received; and
@@ -3341,6 +3344,7 @@ If default price-quality regulation applies to regulated goods or services, the 
 <details><summary>Amendment history</summary>
 
 - Section 53O: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 53O(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -4424,33 +4428,42 @@ The Commission must promote incentives, and must avoid imposing disincentives, f
 
 #### 54V Impact of certain decisions made under Electricity Industry Act 2010
 
-(1) The Electricity Authority must consult with the Commission before amending the Electricity Industry Participation Code (the **Code**) in a manner that will, or is likely to, affect the Commission in the performance of its functions or exercise of its powers under this Part.
+(1) The Electricity Authority must consult with the Commission before amending the Electricity Industry Participation Code (the **Code**) in a manner that will, or is likely to, affect the Commission in the performance of its functions or exercise of its powers in relation to electricity lines services under this Part.
 
-(2) The Electricity Authority must advise the Commission as soon as practicable after doing any of the following things that is likely to be relevant to the powers or functions of the Commission under this Part:
+(2) The Electricity Authority must advise the Commission as soon as practicable after doing any of the following things that are likely to be relevant to the powers or functions of the Commission in relation to electricity lines services under this Part:
 
 - (a) making any provision of the Code:
 - (b) making any decision under the Code:
-- (c) issuing any guidelines:
-- (d) giving a direction to Transpower and 1 or more industry participants to enter into 1 or more transmission agreements under [section 44](../2010/116-electricity-industry-act-2010.md#DLM2634381) of the Electricity Industry Act 2010.
+- (c) undertaking any market-facilitation measures.
+- (d) *\[Repealed\]*
 
-(3) The Electricity Authority must advise the Commission, as soon as practicable, following any change in the Code that results in increased costs to Transpower or to any distributor or class of distributors.
+(3) The Electricity Authority must advise the Commission, as soon as practicable, following any change in the Code that results in increased costs to a supplier of electricity lines services.
 
-(4) The Commission must take into account, before exercising any of its powers or performing any of its functions under this Part,—
+(4) The Commission must take into account, before exercising any of its powers or performing any of its functions in relation to electricity lines services under this Part,—
 
-- (a) any provision of the Code, or decision made under it, that relates to or affects the pricing methodologies or performance requirements applicable to Transpower:
-- (b) any provision of the Code, or decision made under it, that relates to or affects the pricing methodologies applicable to any other line owner:
-- (c) any guidelines of which it receives advice under subsection (2)(c) that are likely to be relevant to the exercise of the powers or performance of the duties or functions of the Commission under this Part:
-- (d) any directions of which it receives advice under subsection (2)(d):
-- (e) the levy payable by Transpower or any other line owner under [section 128](../2010/116-electricity-industry-act-2010.md#DLM2634544) of the Electricity Industry Act 2010:
-- (f) the continuance of supply obligations imposed by [section 105](../2010/116-electricity-industry-act-2010.md#DLM2634508) of the Electricity Industry Act 2010.
+- (a) any provision of the Code, or decision made under it, that relates to or affects—
+  - (i) pricing methodologies that apply to a supplier of electricity lines services; or
+  - (ii) quality or information requirements that apply to a supplier of electricity lines services:
+- (b) any market-facilitation measures of which it receives advice under subsection (2)(c):
+- (c) the levy payable by a supplier of electricity lines services under [section 128](../2010/116-electricity-industry-act-2010.md#DLM2634544) of the Electricity Industry Act 2010:
+- (d) the continuance of supply obligations imposed by [section 105](../2010/116-electricity-industry-act-2010.md#DLM2634508) of the Electricity Industry Act 2010.
 
-(5) The Commission must, if asked by the Electricity Authority to do so, reconsider a [section 52P](#DLM1685455) determination and, to the extent that the Commission considers it necessary or desirable to do so, amend the determination, to take account of any matter referred to in subsection (4).
+(5) The Commission must, if asked by the Electricity Authority to do so, reconsider a [section 52P](#DLM1685455) determination and, to the extent that the Commission considers it necessary or desirable to do so, amend the determination, to take account of any matter referred to in subsection (3) or (4).
 
-(6) Requirements relating to quality standards for Transpower in a [section 52P](#DLM1685455) determination must be based on, and be consistent with, quality standards for Transpower that are set by the Electricity Authority; but the Commission may prescribe them in any way it considers appropriate, as authorised by [section 53M(3)](#DLM1685617).
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 54V: substituted, on 1 November 2010, by [section 156](../2010/116-electricity-industry-act-2010.md#DLM2634592) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 54V(1): amended, on 1 September 2022, by [section 52(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54V(2): amended, on 1 September 2022, by [section 52(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54V(2): amended, on 1 September 2022, by [section 52(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54V(2)(c): replaced, on 1 September 2022, by [section 52(4)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54V(2)(d): repealed, on 1 September 2022, by [section 52(4)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54V(3): amended, on 1 September 2022, by [section 52(5)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54V(4): replaced, on 1 September 2022, by [section 52(6)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54V(5): amended, on 1 September 2022, by [section 52(7)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54V(6): repealed, on 1 September 2022, by [section 52(8)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
 </details>
 
@@ -4655,7 +4668,7 @@ Gas pipeline services are subject to default/customised price-quality regulation
 
 (1) The Commission must use the processes set out in [section 53P](#DLM1685621) in making the first [section 52P](#DLM1685455) determinations that set out how default price-quality regulation applies to suppliers of gas pipeline services as if 30 June 2010 were the end of the previous regulatory period.
 
-(2) However, if a supplier has increased its weighted average prices by more than the movement, or forecast movement, in the all groups index number of the New Zealand Consumer Price Index in the period beginning 1 January 2008 and ending with the date that the determination is made, the Commission may apply claw-back to the extent of requiring the supplier to lower its prices in order to compensate consumers for some or all of any over-recovery of revenues that occurred during that period.
+(2) However, if a supplier has increased its weighted average prices by more than the movement, or forecast movement, in the all groups index number of the Consumers Price Index in the period beginning 1 January 2008 and ending with the date that the determination is made, the Commission may apply claw-back to the extent of requiring the supplier to lower its prices in order to compensate consumers for some or all of any over-recovery of revenues that occurred during that period.
 
 (3) The Commission may set a default price-quality path in respect of suppliers of gas pipeline services even if all or any of the relevant input methodologies have not been determined.
 
@@ -4666,6 +4679,7 @@ Gas pipeline services are subject to default/customised price-quality regulation
 <details><summary>Amendment history</summary>
 
 - Section 55F: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 55F(2): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -6396,11 +6410,11 @@ as the case may be, to which the application relates, will in all the circumstan
 
 This section and [sections 65AA to 65AD](#LMS348997) are repealed immediately after the expiry of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2023-03-16
+2023-04-20
 
 [Commerce Act 1986](#DLM87622)
 
-Sections 65AA to 65AE are repealed six months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) (16 September 2022 (renewed by https://gazette.govt.nz/notice/id/2022-sl2326)), UNLESS an earlier expiry or revocation date is notified; OR the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006))
+Sections 65AA to 65AE are repealed six months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), which was renewed on 20 October 2022 (by https://gazette.govt.nz/notice/id/2022-sl3849)). UNLESS an earlier expiry or revocation date is notified; OR the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006))
 
 <details><summary>Amendment history</summary>
 
@@ -9856,6 +9870,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Electricity Industry Amendment Act 2022 (2022 No 46): [section 52](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483)
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 [Commerce (Grocery Sector Covenants) Amendment Act 2022](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694308) (2022 No 35)
 
