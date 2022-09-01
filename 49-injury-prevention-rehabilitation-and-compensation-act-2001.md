@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -153,6 +153,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (b) includes any amendments to the Code approved under [section 47](#DLM100971)
 
 **Commissioner** means the Commissioner of Inland Revenue, and has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
+**Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
 **Corporation** means the Accident Compensation Corporation continued by [section 259](#DLM103134)
 
@@ -457,6 +459,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **claimant**: amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Section 6(1) **clinical dental technician**: repealed, on 1 October 2019, by [section 3(2)(d)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **close company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **Consumers Price Index**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 6(1) **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 6(1) **Crown funding agreement**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -3147,16 +3150,24 @@ I = $2.14
 
 (2) Any adjustments required by subsection (1) must—
 
-- (a) be in accordance with a prescribed formula or prescribed formulas relating to movements in the Consumer Price Index; and
+- (a) be in accordance with a prescribed formula or prescribed formulas relating to movements in the Consumers Price Index; and
 - (b) have effect from the prescribed date or dates; and
 - (c) must be published by the Corporation in such manner as it thinks appropriate to bring the adjustments to the attention of claimants and the general public.
 
 (3) The Corporation is not required to adjust any amount under subsection (1) if—
 
-- (a) the prescribed formula specifies a minimum movement in the Consumer Price Index; and
-- (b) the movement in the Consumer Price Index is less than the minimum movement specified.
+- (a) the prescribed formula specifies a minimum movement in the Consumers Price Index; and
+- (b) the movement in the Consumers Price Index is less than the minimum movement specified.
 
 1998 No 114 s 103
+
+<details><summary>Amendment history</summary>
+
+- Section 116(2)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 116(3)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 116(3)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 ### Powers of Corporation
 
@@ -7426,9 +7437,15 @@ The purpose of this Part is—
 
 <a id="DLM103416"></a>
 
-#### 288 Injury-related statistics are classified under Statistics Act 1975
+#### 288 Injury-related statistics are official statistics under Data and Statistics Act 2022
 
-Injury-related statistics are a separate class of official statistics under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975 and the appropriate classification under that section must be used for the purposes of the administration of this Part.
+Injury-related statistics are official statistics for the purposes of the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
+
+<details><summary>Amendment history</summary>
+
+- Section 288: replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 <a id="DLM103417"></a>
 
@@ -7457,18 +7474,20 @@ Injury-related statistics are a separate class of official statistics under [sec
 
 - (a) comply with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) and the Health Information Privacy Code and any other codes issued under that Act; and
 - (b) ensure that standards set for the purpose of this Part are complied with; and
-- (c) comply with [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975.
+- (c) comply with the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
 
 (7) A manager may delegate any of the manager's functions.
 
 (8) If Statistics New Zealand is designated as an information manager,—
 
 - (a) subsections (2) to (7) and [sections 290](#DLM103418) and [292](#DLM103421) do not apply; but
-- (b) nothing in this section limits or affects anything in the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
+- (b) nothing in this section limits or affects anything in the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
 
 <details><summary>Amendment history</summary>
 
 - Section 289(6)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 289(6)(c): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 289(8)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -9884,10 +9903,16 @@ Section 447 of the Accident Insurance Act 1998 continues to apply in respect of 
 
 (4) An adjustment required by subsection (3)—
 
-- (a) must be in accordance with a prescribed formula or prescribed formulas relating to movements in the Consumer Price Index; and
+- (a) must be in accordance with a prescribed formula or prescribed formulas relating to movements in the Consumers Price Index; and
 - (b) has effect on and from the prescribed date or dates.
 
 1998 No 114 s 460
+
+<details><summary>Amendment history</summary>
+
+- Section 388(4)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 ### Disentitlements
 
@@ -14083,6 +14108,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
