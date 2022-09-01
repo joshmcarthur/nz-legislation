@@ -10,7 +10,9 @@ gazetted: "2018-05-17"
 
 # United Nations Sanctions (Somalia) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/68/en/2018-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/68/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2022
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 14th day of May 2018
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
 These regulations are made under [section 2(1)](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501) on the advice and with the consent of the Executive Council.
 
@@ -51,25 +59,26 @@ In these regulations, unless the context otherwise requires,—
   - (ii) another person who, directly or indirectly, acts on behalf of the designated person; or
 - (b) any entity owned or controlled by a designated person or by a person described in paragraph (a)
 
-**AMISOM** means the African Union Mission in Somalia
+**arms** means weapons and military equipment, including—
 
-**arms** includes—
+- (a) related materiel; and
+- (b) spare parts (including spare parts for related materiel)
 
-- (a) any related materiel; and
-- (b) any item specified in the annex to resolution 2111; and
-- (c) spare parts for any arms or for any materiel or item specified in paragraph (a) or (b)
+**ATMIS** means the African Union Transition Mission in Somalia
 
-**certificate of clearance** means a certificate of clearance granted under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**certificate of clearance** means a certificate of clearance granted under the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
 **charterer**, in relation to a craft, includes a person acting as the agent of the charterer of the craft
 
 **Committee** means the committee established under paragraph 11 of resolution 751
 
-**craft** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**component** means an improvised explosive device component
+
+**craft** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **Customs** means the New Zealand Customs Service
 
-**Customs officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**Customs officer** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **designated person** means an individual or entity designated by the Committee or Security Council as—
 
@@ -78,6 +87,15 @@ In these regulations, unless the context otherwise requires,—
 - (c) an individual to whom travel ban measures set out in resolution 1844 apply
 
 **EUTM** means the European Union Training Mission
+
+**improvised explosive device component** or **IED component** means any of the following:
+
+- (a) nitrocellulose containing more than 12.5% nitrogen weight for weight:
+- (b) trinitrophenylmethylnitramine (tetryl):
+- (c) nitroglycerin, except when packaged or prepared in individual medicinal doses:
+- (d) a mixture containing 1 or more components listed in paragraphs (a) to (c):
+- (e) any equipment or device specially designed to initiate an explosive by electrical or non-electrical means, including a firing set, a detonator, an igniter, or a detonating cord:
+- (f) technology required for the production or use of a component listed in paragraphs (a) to (e)
 
 **Minister** means the Minister of Foreign Affairs
 
@@ -95,6 +113,8 @@ In these regulations, unless the context otherwise requires,—
   - (ii) a ship required or entitled to be registered in New Zealand under the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026)
 
 **owner**, in relation to a craft, includes a person acting as the agent of the owner
+
+**prohibited arms** means arms other than those described in [regulation 6(2)](#LMS39582)
 
 **property**—
 
@@ -114,9 +134,26 @@ In these regulations, unless the context otherwise requires,—
 
 **resolution 2182** means resolution 2182 (2014) of the Security Council of the United Nations, adopted on 24 October 2014
 
+**resolution 2607** means resolution 2607 (2021) of the Security Council of the United Nations, adopted on 15 November 2021
+
 **Secretary** means the Secretary of Foreign Affairs and Trade
 
 **UNSOM** means the United Nations Assistance Mission in Somalia.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **AMISOM**: revoked, on 1 September 2022, by [regulation 4(1)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 3 **arms**: replaced, on 1 September 2022, by [regulation 4(2)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 3 **ATMIS**: inserted, on 1 September 2022, by [regulation 4(6)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 3 **certificate of clearance**: amended, on 1 September 2022, by [regulation 4(3)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 3 **component**: inserted, on 1 September 2022, by [regulation 4(6)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 3 **craft**: amended, on 1 September 2022, by [regulation 4(4)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 3 **Customs officer**: amended, on 1 September 2022, by [regulation 4(5)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 3 **improvised explosive device component or IED component**: inserted, on 1 September 2022, by [regulation 4(6)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 3 **prohibited arms**: inserted, on 1 September 2022, by [regulation 4(6)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 3 **resolution 2607**: inserted, on 1 September 2022, by [regulation 4(6)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
 
 <a id="LMS39579"></a>
 
@@ -142,21 +179,77 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (2) Subclause (1) does not apply to the following:
 
-- (a) arms (other than any arms that are specified in the annex to resolution 2111) that are intended solely for the development of the security forces of the Federal Government of Somalia to provide security for the Somali people:
-- (b) supplies of arms that are specified in the annex to resolution 2111 to the Federal Government of Somalia by New Zealand or an international, regional, or sub-regional organisation with the approval in advance of the Committee:
-- (c) arms that are intended solely for support of or use by UNSOM, AMISOM (or AMISOM’s strategic partners acting solely under the African Union Strategic Concept and in concert with AMISOM), or EUTM:
+- (a) arms intended solely for the development of the security forces of the Federal Government of Somalia to provide security for the Somali people, if—
+  - (i) the arms are not arms specified in Annex A or B of resolution 2607; or
+  - (ii) in the case of arms specified in Annex A of resolution 2607, the arms are supplied by New Zealand or an international, regional, or sub-regional organisation and the Committee has approved the exportation in advance; or
+  - (iii) in the case of arms specified in Annex B of resolution 2607, the arms are supplied by New Zealand or an international, regional, or sub-regional organisation and the Committee has been notified of the exportation in advance:
+- (b) *\[Revoked\]*
+- (c) arms that are intended solely for support of or use by United Nations personnel (including UNSOM), ATMIS (or the strategic partners of ATMIS acting solely under the African Union Strategic Concept and in concert with ATMIS), or EUTM:
 - (d) arms that are intended solely for use by a member State or an international, regional, or sub-regional organisation to take measures to suppress acts of piracy and armed robbery at sea off the coast of Somalia, if those measures are—
   - (i) taken at the request of the Federal Government of Somalia (notified to the Secretary-General of the United Nations); and
   - (ii) in accordance with international law:
-- (e) supplies of arms to Somali security sector institutions by New Zealand or an international, regional, or sub-regional organisation, if—
-  - (i) the intention to export the arms for that purpose is notified to the Committee; and
-  - (ii) the Committee has not, within 5 working days after receiving the notification, made a negative decision on the exportation:
+- (e) arms intended solely for the development of Somali security sector institutions to provide security for the Somali people, if—
+  - (i) the arms are not arms specified in Annex A or B of resolution 2607; or
+  - (ii) in the case of arms specified in Annex A of resolution 2607, the arms are supplied by New Zealand or an international, regional, or sub-regional organisation and the Committee has approved the exportation in advance; or
+  - (iii) in the case of arms specified in Annex B of resolution 2607,—
+    - (A) the arms are supplied by New Zealand or an international, regional, or sub-regional organisation; and
+    - (B) the Committee and the Federal Government of Somalia have been notified of the exportation in advance; and
+    - (C) the Committee has not, within 5 working days after receiving the notification, made a negative decision on the exportation:
 - (f) protective clothing (including flak jackets and military helmets) temporarily exported to Somalia by the following persons for their own personal use in that country:
-  - (i) UNSOM:
+  - (i) United Nations personnel (including UNSOM):
   - (ii) representatives of the media, humanitarian and development workers, and associated personnel:
-- (g) non-lethal military equipment exported by New Zealand or an international, regional, or sub-regional organisation, if—
+- (g) non-lethal military equipment supplied by New Zealand or an international, regional, or sub-regional organisation, if—
   - (i) that equipment is intended solely for self-protection or humanitarian aid; and
-  - (ii) the intention to export the equipment for that purpose has been notified to the Committee 5 working days in advance.
+  - (ii) the Committee has been notified of the exportation in advance:
+- (h) arms carried for defensive purposes on vessels, if the vessels are intended to enter Somali ports on temporary visits only and the arms are intended to remain aboard at all times.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2)(a): replaced, on 1 September 2022, by [regulation 5(1)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724516) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 6(2)(b): revoked, on 1 September 2022, by [regulation 5(1)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724516) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 6(2)(c): replaced, on 1 September 2022, by [regulation 5(1)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724516) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 6(2)(e): replaced, on 1 September 2022, by [regulation 5(2)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724516) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 6(2)(f)(i): replaced, on 1 September 2022, by [regulation 5(3)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724516) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 6(2)(g): amended, on 1 September 2022, by [regulation 5(4)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724516) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 6(2)(g)(ii): replaced, on 1 September 2022, by [regulation 5(5)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724516) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 6(2)(h): inserted, on 1 September 2022, by [regulation 5(6)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724516) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
+
+<a id="LMS741755"></a>
+
+#### 6A Notification and approval in advance for exempt supplies of arms
+
+(1) Any request for approval or notification under [regulation 6](#LMS39582) in relation to a supply of arms must be made or given—
+
+- (a) by the supplier of the arms (in the case of [regulation 6(2)(a)](#LMS39582)) or by the supplier or the Federal Government of Somalia (in any other case); and
+- (b) at least 5 working days before the arms are delivered.
+
+(2) If the request or notification is under [regulation 6(2)(a)](#LMS39582), it must include all of the following information that applies in relation to the arms:
+
+- (a) a description of the arms, including the type, calibre, and ammunition:
+- (b) details of the manufacturer and supplier:
+- (c) the proposed date and place of delivery:
+- (d) all relevant information concerning the intended destination unit or the intended place of storage.
+
+(3) If the request or notification is under [regulation 6(2)(e)](#LMS39582),—
+
+- (a) it must include all the information listed in subclause (2)(a) to (d) that applies in relation to the arms, including serial numbers; and
+- (b) the supplier must provide the Committee and the Federal Government of Somalia, within 30 days after delivery, with written confirmation that the delivery has been completed.
+
+(4) Confirmation of delivery under subclause (3)(b) must include all of the following information that applies in relation to the arms:
+
+- (a) serial numbers:
+- (b) shipping information:
+- (c) the bill of lading:
+- (d) cargo manifests or packing lists:
+- (e) the specific place of storage.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 1 September 2022, by [regulation 6](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724518) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
 
 <a id="LMS39583"></a>
 
@@ -165,27 +258,52 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 The master or pilot-in-command of a craft must not allow arms to be loaded onto the craft knowing that the arms are—
 
 - (a) intended to be sold or transferred to a designated person or an agent of a designated person; or
-- (b) intended to be exported to Somalia, or are intended for use in, or for the benefit of, Somalia in contravention of regulation 6.
+- (b) prohibited arms intended—
+  - (i) to be exported to Somalia; or
+  - (ii) for use in, or for the benefit of, Somalia.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(b): replaced, on 1 September 2022, by [regulation 7](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724519) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
 
 <a id="LMS39584"></a>
 
-#### 8 Customs may refuse certificate of clearance
+#### 8 Arms: Customs may refuse certificate of clearance
 
 Customs may refuse to grant a certificate of clearance for a craft that a Customs officer has reasonable cause to suspect is loaded with arms that are—
 
 - (a) intended to be sold or transferred to a designated person or an agent of a designated person; or
-- (b) intended to be exported to Somalia, or are intended for use in, or for the benefit of, Somalia in contravention of regulation 6.
+- (b) prohibited arms intended—
+  - (i) to be exported to Somalia; or
+  - (ii) for use in, or for the benefit of, Somalia.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8 heading: amended, on 1 September 2022, by [regulation 8(1)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724520) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 8(b): replaced, on 1 September 2022, by [regulation 8(2)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724520) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
 
 <a id="LMS39585"></a>
 
-#### 9 Application of Customs and Excise Act 1996
+#### 9 Arms: application of Customs and Excise Act 2018
 
-(1) The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to the following arms as if they were goods the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act:
+(1) The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858), and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140), [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143), and [6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040145) of [Schedule 5](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040139)) apply in relation to the following arms as if they were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act:
 
 - (a) arms that are intended to be sold or transferred to a designated person or an agent of a designated person:
-- (b) arms that are intended to be exported to Somalia, or are intended for use in, or for the benefit of, Somalia in contravention of regulation 6.
+- (b) prohibited arms intended—
+  - (i) to be exported to Somalia; or
+  - (ii) for use in, or for the benefit of, Somalia.
 
-(2) The Comptroller of Customs must give any of those arms to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs to receive the arms (instead of disposing of the arms under [section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)).
+(2) The Comptroller of Customs must give any of those arms to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the arms (instead of disposing of the arms under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 1 September 2022, by [regulation 9](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724522) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
 
 <a id="LMS39586"></a>
 
@@ -194,12 +312,20 @@ Customs may refuse to grant a certificate of clearance for a craft that a Custom
 (1) A person must not sell, transfer, or otherwise deal with any arms knowing that they are—
 
 - (a) intended to be sold or transferred to a designated person or an agent of a designated person; or
-- (b) intended to be exported to Somalia, or are intended for use in, or for the benefit of, Somalia in contravention of [regulation 6](#LMS39582).
+- (b) prohibited arms intended—
+  - (i) to be exported to Somalia; or
+  - (ii) for use in, or for the benefit of, Somalia.
 
 (2) Subclause (1) applies to—
 
 - (a) a person in New Zealand; and
 - (b) a New Zealand citizen in any place outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(b): replaced, on 1 September 2022, by [regulation 10](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724523) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
 
 <a id="LMS39587"></a>
 
@@ -208,9 +334,11 @@ Customs may refuse to grant a certificate of clearance for a craft that a Custom
 (1) A person must not use a New Zealand craft to carry arms knowing that—
 
 - (a) the craft is carrying arms; and
-- (b) the carriage is, or forms part of, the carriage of the arms—
-  - (i) from any place to Somalia in contravention of [regulation 6](#LMS39582); or
-  - (ii) to any place where a designated person is located.
+- (b) the carriage is, or forms part of, the carriage of—
+  - (i) arms to any place where a designated person is located; or
+  - (ii) prohibited arms intended—
+    - (A) to be exported to Somalia; or
+    - (B) for use in, or for the benefit of, Somalia.
 
 (2) Subclause (1) applies,—
 
@@ -220,6 +348,12 @@ Customs may refuse to grant a certificate of clearance for a craft that a Custom
 - (b) in the case of a New Zealand chartered craft, to—
   - (i) the charterer of the craft; and
   - (ii) the master or pilot-in-command of the craft, if the master or pilot is a New Zealand citizen.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1)(b): replaced, on 1 September 2022, by [regulation 11](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724524) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
 
 <a id="LMS39588"></a>
 
@@ -235,7 +369,177 @@ Customs may refuse to grant a certificate of clearance for a craft that a Custom
 - (a) a person in New Zealand; and
 - (b) a New Zealand citizen in any place outside New Zealand.
 
-(3) Subclause (1)(b) does not apply if the training or assistance is provided in circumstances that correspond with the exceptions described in [regulation 6(2)(a), (c), and (e)](#LMS39582) to the prohibition on the exportation of arms described in regulation 6(1).
+(3) Subclause (1)(b) does not apply to assistance or training intended solely for—
+
+- (a) the development of the security forces of the Federal Government of Somalia to provide security for the Somali people; or
+- (b) support of or use by United Nations personnel (including UNSOM), ATMIS (or the strategic partners of ATMIS acting solely under the African Union Strategic Concept and in concert with ATMIS), or EUTM; or
+- (c) the development of Somali security sector institutions to provide security for the Somali people if—
+  - (i) the provider of the assistance or training has notified the Committee and the Federal Government of Somalia of the provision at least 5 working days in advance; and
+  - (ii) the Committee has not, within 5 working days after receiving the notification, made a negative decision on the provision of the assistance or training.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(3): replaced, on 1 September 2022, by [regulation 12](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724525) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
+
+### Improvised explosive devices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2022, by [regulation 13](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724535) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
+
+<a id="LMS741783"></a>
+
+#### 12A Exporting IED components
+
+A person must not directly or indirectly export IED components if the person knows that—
+
+- (a) the components are intended to be used in Somalia to manufacture improvised explosive devices; or
+- (b) there is a significant risk that the components will be used in Somalia to manufacture improvised explosive devices.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12A: inserted, on 1 September 2022, by [regulation 13](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724535) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
+
+<a id="LMS741784"></a>
+
+#### 12B Loading IED components onto craft
+
+The master or pilot-in-command of a craft must not allow IED components to be loaded onto the craft if the master or pilot-in-command knows that—
+
+- (a) the components are intended to be used in Somalia to manufacture improvised explosive devices; or
+- (b) there is a significant risk that the components will be used in Somalia to manufacture improvised explosive devices.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12B: inserted, on 1 September 2022, by [regulation 13](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724535) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
+
+<a id="LMS741785"></a>
+
+#### 12C IED components: Customs may refuse certificate of clearance
+
+Customs may refuse to grant a certificate of clearance for a craft if a Customs officer has reasonable cause to suspect that the craft is loaded with IED components and that—
+
+- (a) the components are intended to be used in Somalia to manufacture improvised explosive devices; or
+- (b) there is a significant risk that the components will be used in Somalia to manufacture improvised explosive devices.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12C: inserted, on 1 September 2022, by [regulation 13](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724535) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
+
+<a id="LMS741786"></a>
+
+#### 12D IED components: application of Customs and Excise Act 2018
+
+(1) The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858), and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140), [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143), and [6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040145) of [Schedule 5](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040139)) apply in relation to the following IED components as if they were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act:
+
+- (a) components intended to be used in Somalia to manufacture improvised explosive devices; or
+- (b) components at significant risk of being used in Somalia to manufacture improvised explosive devices.
+
+(2) The Comptroller of Customs must give any of those components to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the components (instead of disposing of the components under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12D: inserted, on 1 September 2022, by [regulation 13](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724535) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
+
+<a id="LMS741787"></a>
+
+#### 12E Dealing with IED components
+
+(1) A person must not sell, transfer, or otherwise deal with any IED components if the person knows that—
+
+- (a) the components are intended to be used in Somalia to manufacture improvised explosive devices; or
+- (b) there is a significant risk that the components will be used in Somalia to manufacture improvised explosive devices.
+
+(2) Subclause (1) applies to—
+
+- (a) a person in New Zealand; and
+- (b) a New Zealand citizen in any place outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12E: inserted, on 1 September 2022, by [regulation 13](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724535) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
+
+<a id="LMS741788"></a>
+
+#### 12F Carrying IED components on New Zealand craft
+
+(1) A person must not use a New Zealand craft to carry IED components if the person—
+
+- (a) knows that the craft is carrying IED components; and
+- (b) knows that the carriage is, or forms part of, the carriage of the IED components from any place to Somalia in contravention of [regulation 12A](#LMS741783).
+
+(2) Subclause (1) applies,—
+
+- (a) in the case of a New Zealand registered craft, to—
+  - (i) the owner of the craft; and
+  - (ii) the master or pilot-in-command of the craft:
+- (b) in the case of a New Zealand chartered craft, to—
+  - (i) the charterer of the craft; and
+  - (ii) the master or pilot-in-command of the craft, if the master or pilot is a New Zealand citizen.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12F: inserted, on 1 September 2022, by [regulation 13](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724535) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
+
+<a id="LMS741790"></a>
+
+#### 12G Notification of dealings with IED components and other explosive precursors and materials
+
+(1) A person who directly or indirectly exports, sells, or transfers any IED components to Somalia (otherwise than in breach of [regulation 12A](#LMS741783) or [12E](#LMS741787)) must notify the Secretary of Foreign Affairs and Trade of the exportation, sale, or transfer no later than 5 working days after it takes place.
+
+(2) A notification under subclause (1) must include the following information:
+
+- (a) the proposed use of the components:
+- (b) their end user:
+- (c) the technical specifications of the components:
+- (d) the quantity of components being exported, sold, or transferred.
+
+(3) A person in the business of exporting, selling, or transferring explosive precursors or materials must—
+
+- (a) keep a record of any transaction with, or inquiry from, an individual in Somalia regarding explosive precursors or materials; and
+- (b) notify the Secretary of Foreign Affairs and Trade of the transaction or inquiry no later than 5 working days after it takes place.
+
+(4) This regulation applies to—
+
+- (a) a person in New Zealand; and
+- (b) a New Zealand citizen in any place outside New Zealand.
+
+(5) In this regulation, **explosive precursor or material** means any of the following:
+
+- (a) ammonium nitrate fuel oil (ANFO):
+- (b) nitroglycol:
+- (c) pentaerythritol tetranitrate (PETN):
+- (d) picryl chloride:
+- (e) 2,4,6-trinitrotoluene (TNT):
+- (f) a mixture containing 1 or more materials listed in paragraphs (a) to (e):
+- (g) ammonium nitrate:
+- (h) potassium nitrate:
+- (i) sodium chlorate:
+- (j) nitric acid:
+- (k) sulphuric acid:
+- (l) any other explosive precursor or material that may be used in the manufacture of improvised explosive devices.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12G: inserted, on 1 September 2022, by [regulation 13](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724535) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
 
 ### Charcoal
 
@@ -265,9 +569,15 @@ A person must not directly or indirectly import charcoal into New Zealand knowin
 
 <a id="LMS39592"></a>
 
-#### 15 Application of Customs and Excise Act 1996
+#### 15 Charcoal: application of Customs and Excise Act 2018
 
-The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to charcoal that is imported into New Zealand from Somalia as if the charcoal were goods the importation of which is prohibited under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858), and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140), [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143), and [6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040145) of [Schedule 5](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040139)) apply in relation to charcoal that is imported into New Zealand from Somalia as if the charcoal were goods the importation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: replaced, on 1 September 2022, by [regulation 14](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724537) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+
+</details>
 
 <a id="LMS39593"></a>
 
@@ -393,69 +703,26 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS39607"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 14 June 2018, replace the [United Nations Sanctions (Somalia) Regulations 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/42-united-nations-sanctions-somalia-regulations-1992.md). They give effect to the following resolutions of the Security Council of the United Nations, adopted pursuant to the United Nations Charter:
-
-- resolution 733 (1992), adopted on 23 January 1992:
-- resolution 1356 (2001), adopted on 19 June 2001:
-- resolution 1425 (2002), adopted on 22 July 2002:
-- resolution 1725 (2006), adopted on 6 December 2006:
-- resolution 1744 (2007), adopted on 20 February 2007:
-- resolution 1772 (2007), adopted on 20 August 2007:
-- resolution 1844 (2008), adopted on 20 November 2008:
-- resolution 2036 (2012), adopted on 22 February 2012:
-- resolution 2111 (2013), adopted on 24 July 2013:
-- resolution 2142 (2014), adopted on 5 March 2014:
-- resolution 2182 (2014), adopted on 24 October 2014:
-- resolution 2184 (2014), adopted on 12 November 2014:
-- resolution 2244 (2015), adopted on 23 October 2015:
-- resolution 2317 (2016), adopted on 10 November 2016:
-- resolution 2385 (2017), adopted on 14 November 2017.
-
-These regulations give effect to the prohibitions established and amended by those resolutions, including arms embargoes and asset freezes. The sanctions implemented by these regulations relate to export of arms, import of charcoal, property of designated persons, and entry and transit of designated persons in New Zealand.
-
-*[Regulation 1](#LMS39524)* names these regulations as the United Nations Sanctions (Somalia) Regulations 2018.
-
-*[Regulation 2](#LMS39525)* provides that these regulations commence on 14 June 2018.
-
-*[Regulation 3](#LMS39578)* contains necessary definitions, including definitions of arms, designated person, and property.
-
-*[Regulation 4](#LMS39579)* gives effect to *[Schedule 1](#LMS39606)* (transitional, savings, and related provisions). *Schedule 1* does not contain any provisions at present.
-
-The arms embargo provisions (*[regulations 5 to 12](#LMS39581)*) prohibit—
-
-- the exportation of arms to Somalia, subject to specified exceptions:
-- the exportation of arms to persons designated by the relevant Committee of the United Nations Security Council, or to agents of those designated persons:
-- persons in New Zealand, and New Zealand citizens outside New Zealand, from selling, transferring, or otherwise dealing with arms that are covered by the prohibitions on the exportation of arms:
-- New Zealand craft from carrying arms that are covered by the prohibitions on the exportation of arms:
-- the provision of military training or assistance to any person in Somalia or to any designated person (or agent of a designated person).
-
-The charcoal embargo provisions (*[regulations 13 to 16](#LMS39590)*) prohibit—
-
-- the importation of charcoal from Somalia:
-- the use of a New Zealand craft to carry charcoal from Somalia:
-- any dealing with charcoal that is being supplied, sold, or transferred to any place from Somalia.
-
-The property provisions (*[regulations 17 to 19](#LMS39595)*) prohibit—
-
-- any dealing with property located in New Zealand that is owned or controlled by a designated person or their agent, subject to stated exceptions (including the consent of the Minister of Foreign Affairs):
-- the sending, transfer, or delivery of any property to or for the benefit of a designated person, subject to stated exceptions (including the Minister’s consent).
-
-*[Regulation 20](#LMS39599)* prohibits designated individuals from entering or transiting through New Zealand, subject to stated exceptions.
-
-*[Regulation 21](#LMS39601)* provides that a contravention of or failure to comply with a provision of these regulations is an offence.
-
-*[Regulation 22](#LMS39602)* provides that the consent and certificate of the Attorney-General are required before a person can be prosecuted for an offence committed outside New Zealand.
-
-*[Regulation 23](#LMS39603)* revokes the regulations that these regulations replace.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 May 2018.
 
-These regulations are administered by the Ministry of Foreign Affairs and Trade.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the United Nations Sanctions (Somalia) Regulations 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[United Nations Sanctions (Somalia) Amendment Regulations 2022](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724491) (SL 2022/222)
