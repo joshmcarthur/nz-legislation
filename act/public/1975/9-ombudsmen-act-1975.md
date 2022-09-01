@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 26 June 1975
 
@@ -1562,6 +1562,8 @@ Reserve Bank of New Zealand and any subsidiary of the Reserve Bank of New Zealan
 
 Retirement Commissioner
 
+Small Electricity Consumers Agency
+
 Social Workers Registration Board
 
 Sport and Recreation New Zealand
@@ -1880,6 +1882,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Royal New Zealand Air Force: repealed, on 1 July 1993, by section 5(2)(e) of the Ombudsmen Amendment Act 1993 (1993 No 34).
 - Schedule 1 Part 2 Securities Commission: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 1 Part 2 Skill New Zealand: repealed, on 1 January 2003, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Schedule 1 Part 2 Small Electricity Consumers Agency: inserted, on 1 September 2022, by [section 55](../2022/46-electricity-industry-amendment-act-2022.md#LMS543488) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Schedule 1 Part 2 Social Security Commission: repealed, on 21 December 1989, by [clause 3](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134799) of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
 - Schedule 1 Part 2 Social Welfare Commission: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Social Workers Registration Board: inserted, on 1 November 2003, by [section 149](../2003/17-social-workers-registration-act-2003.md#DLM190655) of the Social Workers Registration Act 2003 (2003 No 17).
@@ -2244,6 +2247,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Electricity Industry Amendment Act 2022 (2022 No 46): [section 55](../2022/46-electricity-industry-amendment-act-2022.md#LMS543488)
 
 Education and Training Amendment Act 2022 (2022 No 38): [section 78](../2022/38-education-and-training-amendment-act-2022.md#LMS608113)
 
