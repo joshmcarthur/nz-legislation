@@ -9,9 +9,9 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 17 September 1965
 
@@ -3489,7 +3489,7 @@ must not issue from the court without the leave of the court and, if it does, it
 - (c) inspect and make records of any such registers, records, accounts, books, or papers; and
 - (d) for the purpose of making records thereof, take possession of and remove from the premises where they are kept, for such period of time as is reasonable in the circumstances, any such registers, records, accounts, books, or papers.
 
-(2) Nothing in subsection (1) limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
+(2) Nothing in subsection (1) limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
 
 (3) Subsection (1) shall apply also in relation to any registers, records, accounts, books, or papers of a person carrying on the business of banking so far as they relate to the society's affairs.
 
@@ -3517,6 +3517,7 @@ must not issue from the court without the leave of the court and, if it does, it
 <details><summary>Amendment history</summary>
 
 - Section 122A: inserted, on 1 September 1987, by [section 29](../1987/175-building-societies-amendment-act-1987.md#DLM123693) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 122A(2): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 122A(2): amended, on 1 April 1995 (applying with respect to the tax on income derived in the 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 122A(4)(b): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 122A(5)(b): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
@@ -4367,6 +4368,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 7](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694856)
 
