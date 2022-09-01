@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 30 October 2003
 
@@ -2156,7 +2156,7 @@ In any application for an order against a person under [section 82](#DLM220944),
   - (ii) take possession of relevant documents and remove them from the place where they are kept, and retain them for a reasonable time, for the purpose of taking copies; or
   - (iii) retain relevant documents for a period that is, in all the circumstances reasonable, if there are reasonable grounds for believing that they are evidence of the commission of an offence.
 
-(2) Nothing in this section affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
+(2) Nothing in this section affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
 
 (3) A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection (1).
 
@@ -2172,6 +2172,7 @@ In any application for an order against a person under [section 82](#DLM220944),
 - Section 97(1)(a)(i): amended, on 1 April 2014, by [section 116](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740637) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 97(1)(a)(ii): amended, on 1 April 2014, by [section 116](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740637) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 97(1)(a)(iii): amended, on 1 April 2014, by [section 116](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740637) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 97(2): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -3177,6 +3178,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 25](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694931)
 
