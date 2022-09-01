@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 26 August 1993
 
@@ -6362,9 +6362,12 @@ The purpose of this Part is to provide a framework that enables the government a
 
 (5) The payee may recover a levy from a person responsible for paying it as a debt due in a court of competent jurisdiction.
 
+(6) Nothing in a readiness or response levy order limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
+
 <details><summary>Amendment history</summary>
 
 - Section 100ZC: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100ZC(6): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -7745,11 +7748,11 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 (6) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2022-09-16
+2022-10-20
 
 [Biosecurity Act 1993](#DLM314622)
 
-Section 130A is repealed: this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 16 June 2022 and now expires on 16 September 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022) (https://gazette.govt.nz/notice/id/2022-sl2326), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Section 130A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022 (https://gazette.govt.nz/notice/id/2022-sl3849) comes into force on 15 September 2022 and sets a new expiry date of 20 October 2022. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless an earlier expiry date is notified; or the notice is renewed under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -8406,7 +8409,8 @@ Every order under [section 137](#DLM316373) shall provide for—
   - (ii) is not published in any form that could reasonably be expected to identify any person:
 - (h) to authorise other persons to access and use it for statistical or research purposes, provided that the information used—
   - (i) does not identify any person; and
-  - (ii) is not published in any form that could reasonably be expected to identify any person.
+  - (ii) is not published in any form that could reasonably be expected to identify any person:
+- (i) to provide it to the Government Statistician for the production of official statistics or research under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
 
 (3) The references to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (**OIA**) in subsection (2)(c) and (d) mean that the OIA cannot be used to access information in the biosecurity database, whether or not the OIA can be used to access the same information from another source.
 
@@ -8447,6 +8451,7 @@ Every order under [section 137](#DLM316373) shall provide for—
 - Section 142C(2): amended, on 26 March 2015, by [section 7(4)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(2)(g): inserted, on 26 March 2015, by [section 7(5)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(2)(h): inserted, on 26 March 2015, by [section 7(5)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2)(i): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 142C(4): amended, on 26 March 2015, by [section 7(4)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(5): amended, on 26 March 2015, by [section 7(4)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(7) heading: inserted, on 26 March 2015, by [section 7(6)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403211) of the Biosecurity Amendment Act 2015 (2015 No 8).
@@ -12239,6 +12244,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
