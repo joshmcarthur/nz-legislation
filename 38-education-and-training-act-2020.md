@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 31 July 2020
 
@@ -16076,7 +16076,7 @@ The right of parents who have children in early childhood centres to enter the p
 
 (10) In this section,—
 
-**CPI** means the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand
+**CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
 **standard tax** means the amount of tax calculated on a weekly basis that would be withholdable in accordance with tax code M stated in [Schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590), Part A, clause 4, row 1 of the table of the Tax Administration Act 1994.
 
@@ -16095,6 +16095,7 @@ The right of parents who have children in early childhood centres to enter the p
 <details><summary>Amendment history</summary>
 
 - Section 645(9A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 645(10) **CPI**: replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -25173,6 +25174,18 @@ Despite anything in this schedule, a person may use or disclose their own nation
 
 1989 No 80 [s 345](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<a id="LMS746747"></a>
+
+#### 6 National student numbers may be provided to Government Statistician
+
+Nothing in this schedule limits or prevents the provision of information (including national student numbers) to the Government Statistician for the production of official statistics or research under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 24 clause 6: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
+
 <a id="LMS339282"></a>
 
 ## Schedule 25 Directions relating to COVID-19
@@ -27917,6 +27930,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 [Education and Training Amendment Act 2022](../2022/38-education-and-training-amendment-act-2022.md#LMS607970) (2022 No 38)
 
