@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2022-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 April 2022
+**Version as at:** 1 September 2022
 
 Jerry Mateparae, Governor-General
 
@@ -279,7 +279,7 @@ where—
 
 *c* is the LCI figure for the March quarter prior to the quarter referred to in item b.
 
-(3) In subclause (2), **LCI** means the Labour Cost Index (Salary and Wage rates) (including overtime) published by Statistics New Zealand.
+(3) In subclause (2), **LCI** means the *Labour Cost Index All Salary and Wage Rates (including overtime), all industries and sectors combined* published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 (4) For the purposes of applying the formula in subclause (2),—
 
@@ -295,6 +295,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 15A: inserted, on 7 December 2015, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) of the Veterans' Support Amendment Regulations (No 3) 2015 (LI 2015/251).
+- Regulation 15A(3): replaced, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -336,7 +337,7 @@ where—
 
 *c* is the CPI figure for the December quarter prior to the quarter referred to in item b.
 
-(3) In subclause (2), **CPI** means the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand.
+(3) In subclause (2), **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 (4) For the purposes of applying the formula in subclause (2),—
 
@@ -353,7 +354,7 @@ where—
 
 - Regulation 16(1): replaced, on 7 December 2015, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) of the Veterans' Support Amendment Regulations (No 3) 2015 (LI 2015/251).
 - Regulation 16(2) formula: replaced, on 7 December 2015, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) of the Veterans' Support Amendment Regulations (No 3) 2015 (LI 2015/251).
-- Regulation 16(3): replaced, on 1 April 2022, by [regulation 4](../2022/72-veterans-support-amendment-regulations-2022.md#LMS653396) of the Veterans' Support Amendment Regulations 2022 (SL 2022/72).
+- Regulation 16(3): replaced, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -379,7 +380,7 @@ where—
 
 *c* is the CPI figure for the March quarter prior to the quarter referred to in item b.
 
-(3) In subclause (2), **CPI** means the Consumers Price Index (All Groups) published by Statistics New Zealand.
+(3) In subclause (2), **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 (4) For the purposes of applying the formula in subclause (2),—
 
@@ -395,6 +396,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 16A: inserted, on 7 December 2015, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) of the Veterans' Support Amendment Regulations (No 3) 2015 (LI 2015/251).
+- Regulation 16A(3): replaced, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -2341,9 +2343,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Veterans’ Support Amendment Regulations (No 2) 2022](../2022/80-veterans-support-amendment-regulations-no-2-2022.md#LMS657885) (SL 2022/80)
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634)
 
-[Veterans' Support Amendment Regulations 2022](../2022/72-veterans-support-amendment-regulations-2022.md#LMS653389) (SL 2022/72)
+[Veterans’ Support Amendment Regulations (No 2) 2022](../2022/80-veterans-support-amendment-regulations-no-2-2022.md#LMS657885) (SL 2022/80)
 
 [Veterans’ Support Amendment Regulations (No 6) 2021](../2021/437-veterans-support-amendment-regulations-no-6-2021.md#LMS614138) (SL 2021/437)
 
