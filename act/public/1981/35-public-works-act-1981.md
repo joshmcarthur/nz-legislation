@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 3 October 1981
 
@@ -2206,7 +2206,7 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 
 - (a) the purposes of the compensation payable under [sections 72](#DLM46393) and [72C](#DLM7237243) (including the differences between the acquisition of land that includes the owner’s home and the acquisition of land that does not include the owner’s home):
 - (b) national average land and house sale prices:
-- (c) the New Zealand Consumer Price Index:
+- (c) the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index:
 - (d) the level of solatium or similar compensation payable in comparable circumstances in jurisdictions outside New Zealand that have similar property rights and land acquisition regimes:
 - (e) changes to the matters referred to in paragraphs (b) to (d) since the compensation limits and percentages were last changed:
 - (f) comments received in response to public consultation under subsection (3).
@@ -2233,6 +2233,7 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 <details><summary>Amendment history</summary>
 
 - Section 72E: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72E(2)(c): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 72E(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -6731,6 +6732,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
