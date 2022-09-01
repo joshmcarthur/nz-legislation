@@ -9,9 +9,9 @@ assent: "1908-09-15"
 
 # Incorporated Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 15 September 1908
 
@@ -694,7 +694,7 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 
 (1A) To avoid doubt, in subsection (1) **registers, records, accounts, books, or papers** includes any of those things in an electronic form.
 
-(2) Nothing in subsection (1) limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
+(2) Nothing in subsection (1) limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
 
 (3) *\[Repealed\]*
 
@@ -726,7 +726,8 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 <details><summary>Amendment history</summary>
 
 - Section 34A: replaced, on 6 December 1983, by section 2 of the Incorporated Societies Amendment Act 1983 (1983 No 54).
-- Section 34(1A): inserted, on 7 July 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/68-incorporated-societies-amendment-act-2010.md) of the Incorporated Societies Amendment Act 2010 (2010 No 68).
+- Section 34A(1A): inserted, on 7 July 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/68-incorporated-societies-amendment-act-2010.md) of the Incorporated Societies Amendment Act 2010 (2010 No 68).
+- Section 34A(2): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 34A(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 34A(3): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 34A(5)(a): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
@@ -1095,6 +1096,8 @@ This is a consolidation of the Incorporated Societies Act 1908 that incorporates
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 17](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694896)
 
