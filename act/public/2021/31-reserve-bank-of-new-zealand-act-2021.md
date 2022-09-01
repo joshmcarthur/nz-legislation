@@ -9,9 +9,9 @@ assent: "2021-08-16"
 
 # Reserve Bank of New Zealand Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 16 August 2021
 
@@ -204,7 +204,7 @@ The purposes of this Act are to—
 
 - (a) any department that, with the authority of the Prime Minister, is responsible for the administration of any part of this Act, the prudential legislation, the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511):
 - (b) the Inland Revenue Department:
-- (c) Statistics New Zealand:
+- (c) *\[Repealed\]*
 - (d) the Treasury:
 - (e) the Financial Markets Authority:
 - (f) the Commerce Commission:
@@ -259,6 +259,12 @@ The purposes of this Act are to—
 (2) In this Act, unless the context otherwise requires, references to a person performing functions and exercising powers, or carrying out responsibilities, includes carrying out duties.
 
 2004 No 115 [s 10](../2004/115-crown-entities-act-2004.md#DLM329649)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **law enforcement or regulatory agency** paragraph (c): repealed, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 <a id="LMS287013"></a>
 
@@ -4371,6 +4377,14 @@ A person who is required to supply information under [section 262](#LMS287198) h
 
 (6) The Bank may make information to which this section applies available under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) only if 1 or more grounds under subsection (2) apply.
 
+(7) Nothing in this section limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
+
+<details><summary>Amendment history</summary>
+
+- Section 269(7): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
+
 <a id="LMS320923"></a>
 
 #### 270 Offence of unauthorised publication or disclosure
@@ -6959,5 +6973,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Reserve Bank of New Zealand Act 2021 Commencement Order 2022 (SL 2022/145): [clause 2](../../../secondary-legislation/pco-drafted/2022/145-reserve-bank-of-new-zealand-act-2021-commencement-order-2022.md#LMS684340)
