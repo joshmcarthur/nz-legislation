@@ -9,9 +9,9 @@ assent: "2015-09-28"
 
 # Environmental Reporting Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/87-environmental-reporting-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/87-environmental-reporting-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/87-environmental-reporting-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/87/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/87-environmental-reporting-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/87-environmental-reporting-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/87-environmental-reporting-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/87/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 September 2022
 
 **Assent:** 28 September 2015
 
@@ -121,7 +121,7 @@ In this Act, unless the context otherwise requires,—
 
 **Minister for the Environment** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974)
 
-**Minister of Statistics** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
+**Minister of Statistics** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572)
 
 **Ministers** means the Minister for the Environment and the Minister of Statistics
 
@@ -133,7 +133,7 @@ In this Act, unless the context otherwise requires,—
 
 **Secretary** means the chief executive of the Ministry
 
-**Statistics New Zealand** means the department of State established under that name by the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
+**Statistics New Zealand** means the department of State continued by the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572)
 
 **structure** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
@@ -146,6 +146,8 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **Government Statistician**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **Minister of Statistics**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 4 **Statistics New Zealand**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -408,6 +410,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
