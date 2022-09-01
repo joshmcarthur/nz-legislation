@@ -10,9 +10,9 @@ gazetted: "2005-04-14"
 
 # Land Transport Management (Road Tolling Scheme for Northern Gateway) Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/92/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/92/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 September 2022
 
 **Former title:** Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005
 
@@ -36,7 +36,7 @@ This order is administered by the Ministry of Transport.
 
 </details>
 
-Pursuant to [section 46(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227550) of the Land Transport Management Act 2003, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Transport made in accordance with [section 48](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227552) of that Act, makes the following order.
+Pursuant to [section 46(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227550) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Transport made in accordance with [section 48](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227552) of that Act, makes the following order.
 
 **Order**
 
@@ -205,7 +205,7 @@ In this order, unless the context otherwise requires,—
 
 (4) In this clause,—
 
-**CPI** means the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand
+**CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
 **total percentage increase in the CPI** means the percentage rise in the CPI as measured between—
 
@@ -227,6 +227,7 @@ In this order, unless the context otherwise requires,—
 - Clause 9: replaced, on 1 August 2015, by [clause 8](../2015/161-land-transport-management-road-tolling-scheme-for-northern-gateway-amendment.md#DLM6509939) of the Land Transport Management (Road Tolling Scheme for Northern Gateway) Amendment Order 2015 (LI 2015/161).
 - Clause 9(3): replaced, on 28 October 2021, by [regulation 128](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509254) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Clause 9(3A): inserted, on 28 October 2021, by [regulation 128](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509254) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 9(4) **CPI**: amended, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -477,6 +478,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 128](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509254), [129](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473443)
 
