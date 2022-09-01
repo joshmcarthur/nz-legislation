@@ -9,9 +9,9 @@ assent: "1977-12-01"
 
 # Citizenship Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 September 2022
 
 **Assent:** 1 December 1977
 
@@ -820,6 +820,18 @@ Nothing in this Act limits access to information that is recorded under this Act
 
 </details>
 
+<a id="LMS746241"></a>
+
+#### 26D Provision of information to Government Statistician
+
+Nothing in this Act limits or prevents the provision of information recorded under this Act to the Government Statistician for the production of official statistics or research under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
+
+<details><summary>Amendment history</summary>
+
+- Section 26D: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
+
 <a id="DLM444025"></a>
 
 #### 27 Offences and penalties
@@ -1179,6 +1191,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
