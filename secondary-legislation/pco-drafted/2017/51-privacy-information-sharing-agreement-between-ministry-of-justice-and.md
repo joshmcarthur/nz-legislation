@@ -10,7 +10,9 @@ gazetted: "2017-03-30"
 
 # Privacy (Information Sharing Agreement Between Ministry of Justice and Statistics New Zealand) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/51/en/2017-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/51/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2022
 
 Patsy Reddy, Governor-General
 
@@ -20,10 +22,16 @@ At Wellington this 27th day of March 2017
 
 Present:<br>The Right Hon Bill English presiding in Council
 
-This order is made under [section 174(2)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM6143310) of the Senior Courts Act 2016, [section 237(2)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942641) of the District Court Act 2016, and [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Justice.
+
+This order is made under [section 174(2)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM6143310) of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202), [section 237(2)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942641) of the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200), and [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister of Justice made in accordance with [section 96N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+- (b) on the recommendation of the Minister of Justice made in accordance with [section 96N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
 **Order**
 
@@ -92,8 +100,14 @@ In this order, unless the context otherwise requires,—
 
 The agreement authorises the sharing of personal information to enable Statistics New Zealand to collect permitted information that may then be—
 
-- (a) disclosed to researchers using the integrated data infrastructure, or as otherwise permitted under the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md):
+- (a) disclosed to researchers using the integrated data infrastructure, or as otherwise permitted under the [Data and Statistics Act 2022](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418572):
 - (b) used for the production of official statistics.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(a): amended, on 1 September 2022, by [section 107(2)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 ### Public services that agreement facilitates
 
@@ -175,20 +189,26 @@ cl [12](#DLM7182133)
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7182137"></a>
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
-## Explanatory note
+Date of notification in *Gazette*: 30 March 2017.
 
-**This note is not part of the order, but is intended to indicate its general effect.**
+**Notes**
 
-This order, which comes into force on 27 April 2017, approves an information sharing agreement entered into under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (the **Act**) between the Ministry of Justice and Statistics New Zealand.
+### 1 General
 
-Under the agreement, the Ministry of Justice will supply to Statistics New Zealand personal information that is permitted information described in [Schedule 2](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5760342) of the Senior Courts Act 2016 and [Schedule 1](../../../act/public/2016/49-district-court-act-2016.md#DLM6942683) of the District Court Act 2016. The personal information will not, however, include any information suppressed by or under a court order or any enactment. Statistics New Zealand will link this information with other administrative data it holds collected from other government agencies, Statistics New Zealand surveys, and non-government organisations. The resulting information will then be available under the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) to researchers for bona fide research in relation to matters of public interest and also for the production of official statistics by Statistics New Zealand.
+This is a consolidation of the Privacy (Information Sharing Agreement Between Ministry of Justice and Statistics New Zealand) Order 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This order inserts into [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act information regarding the agreement that is required to be inserted under [section 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
+### 2 Legal status
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Date of notification in *Gazette*: 30 March 2107.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This order is administered by the Ministry of Justice.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(2)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634)
