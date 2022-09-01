@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 September 2022
 
 **Former title:** Superannuation Act 1956
 
@@ -74,6 +74,8 @@ An Act to consolidate and amend the law relating to superannuation
 
 **Commonwealth** means the British Commonwealth of Nations; and includes every territory for whose international relations the Government of any country of the Commonwealth is responsible
 
+**Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
+
 **contributor** means a contributor to the Fund
 
 **contributory service**, in relation to any contributor,—
@@ -113,7 +115,7 @@ An Act to consolidate and amend the law relating to superannuation
 
 **Fund** means the Government Superannuation Fund established under this Act
 
-**Government service** means the service of Her Majesty in respect of the Government of New Zealand, not being honorary service, or service as a member of the House of Representatives within the meaning of [Part 6](#DLM447560); and includes the education service, the health service, and the Cook Islands Public Service and the Niue Public Service; and, subject to [section 2C(3)](#DLM446192), also includes the Tokelau Public Service (in respect of service before or after the commencement of [section 3](../1999/49-tokelau-amendment-act-1999.md#DLM25201) of the Tokelau Amendment Act 1999); and also includes the Western Samoan Public Service in respect of service before the termination on 1 January 1962 of the Trusteeship Agreement for the Territory of Western Samoa; and also includes the service in any capacity of the Government of Western Samoa or of the Western Samoa Trust Estates Corporation in those cases where under [section 4](../1961/111-superannuation-amendment-act-1961.md#DLM337542) of the Government Superannuation Fund Amendment Act 1961 it is deemed to be Government service; and also includes service under the State Advances Corporation of New Zealand before as well as after 15 June 1936 (being the date of the commencement of the State Advances Corporation Act 1936); but, subject to subsection (2), does not include service in any of Her Majesty's forces except as a permanent member of the regular forces or a regular serviceman within the meaning of [Part 3](#DLM446995)
+**Government service** means the service of the Sovereign in respect of the Government of New Zealand, not being honorary service, or service as a member of the House of Representatives within the meaning of [Part 6](#DLM447560); and includes the education service, the health service, and the Cook Islands Public Service and the Niue Public Service; and, subject to [section 2C(3)](#DLM446192), also includes the Tokelau Public Service (in respect of service before or after the commencement of [section 3](../1999/49-tokelau-amendment-act-1999.md#DLM25201) of the Tokelau Amendment Act 1999); and also includes the Western Samoan Public Service in respect of service before the termination on 1 January 1962 of the Trusteeship Agreement for the Territory of Western Samoa; and also includes the service in any capacity of the Government of Western Samoa or of the Western Samoa Trust Estates Corporation in those cases where under [section 4](../1961/111-superannuation-amendment-act-1961.md#DLM337542) of the Government Superannuation Fund Amendment Act 1961 it is deemed to be Government service; and also includes service under the State Advances Corporation of New Zealand before as well as after 15 June 1936 (being the date of the commencement of the State Advances Corporation Act 1936); but, subject to subsection (2), does not include service in any of His Majesty's forces except as a permanent member of the regular forces or a regular serviceman within the meaning of [Part 3](#DLM446995)
 
 **Government Superannuation Fund Authority** or **Authority** means the entity established under [section 15A](#DLM446282)
 
@@ -165,7 +167,7 @@ An Act to consolidate and amend the law relating to superannuation
 - (a) any training as the holder of a scholarship or bursary approved for the purposes of this paragraph by a controlling authority:
 - (b) any training as a student at a library school:
 - (c) any service or training performed or undergone by a contributor before or after he became a contributor:
-- (d) any service in any of Her Majesty's forces:
+- (d) any service in any of His Majesty's forces:
 
 provided that this subsection shall not apply with respect to any contributor who retired before 5 December 1951.
 
@@ -188,6 +190,7 @@ provided that this subsection shall not apply with respect to any contributor wh
 - Section 2(1) **Board**: repealed, on 2 October 2001, by [section 4(3)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98396) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) **child**: inserted, on 29 March 1985, by [section 2(1)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75675) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 2(1) **child**: amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 2(1) **Consumers Price Index**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 2(1) **contributory service**: replaced, on 1 April 1988, by [section 5](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128792) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 2(1) **contributory service** paragraph (b)(ii): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) **controlling authority**: replaced, on 1 April 1988, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
@@ -211,6 +214,7 @@ provided that this subsection shall not apply with respect to any contributor wh
 - Section 2(1) **education service**: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) **education service**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **financial year**: replaced, on 1 July 1992, by [section 2(2)](../1992/61-government-superannuation-fund-amendment-act-no-2-1992.md#DLM268513) of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
+- Section 2(1) **Government service**: editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a) and (d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **Government service**: amended, on 1 July 2001, by [section 5(1)](../1999/49-tokelau-amendment-act-1999.md#DLM25204) of the Tokelau Amendment Act 1999 (1999 No 49).
 - Section 2(1) **Government service**: amended, on 29 March 1985, by [section 2(2)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75675) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 2(1) **Government service**: amended, on 1 April 1984, by section 65(1) of the Health Service Personnel Act 1983 (1983 No 135).
@@ -241,6 +245,7 @@ provided that this subsection shall not apply with respect to any contributor wh
 - Section 2(1) **subsidiary**: inserted, on 2 October 2001, by [section 4(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98396) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) **Superintendent**: replaced, on 2 October 2001, by [section 4(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98396) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(2): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 2(2)(d): editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(2A): inserted, on 29 March 1985, by [section 2(4)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75675) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 2(3): inserted, on 14 December 1962, by [section 2(2)](../1962/130-superannuation-amendment-act-1962.md#DLM340772) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
 - Section 2(3): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
@@ -3356,15 +3361,15 @@ where—
 
   *E1* is the earnings of the contributor in respect of the 12 months immediately before E2:
 
-  *P5* is the all groups index number of the New Zealand Consumer Price Index for the second quarter preceding the quarter in which the contributor retires:
+  *P5* is the index number of the Consumers Price Index for the second quarter preceding the quarter in which the contributor retires:
 
-  *P4* is the all groups index number of the New Zealand Consumer Price Index for the quarter that occurred 4 quarters before the quarter from which P5 is derived:
+  *P4* is the index number of the Consumers Price Index for the quarter that occurred 4 quarters before the quarter from which P5 is derived:
 
-  *P3* is the all groups index number of the New Zealand Consumer Price Index for the quarter that occurred 4 quarters before the quarter from which P4 is derived:
+  *P3* is the index number of the Consumers Price Index for the quarter that occurred 4 quarters before the quarter from which P4 is derived:
 
-  *P2* is the all groups index number of the New Zealand Consumer Price Index for the quarter that occurred 4 quarters before the quarter from which P3 is derived:
+  *P2* is the index number of the Consumers Price Index for the quarter that occurred 4 quarters before the quarter from which P3 is derived:
 
-  *P1* is the all groups index number of the New Zealand Consumer Price Index for the quarter that occurred 4 quarters before the quarter from which P2 is derived; or
+  *P1* is the index number of the Consumers Price Index for the quarter that occurred 4 quarters before the quarter from which P2 is derived; or
 
 - (b) the earnings of the contributor in respect of the 12 months ending with the day before the day on which the contributor is entitled to receive a retiring allowance—
 
@@ -3373,16 +3378,16 @@ whichever is the lesser.
 (7) Notwithstanding subsection (6), where a contributor's contributory service has not been continuous during the 5 years immediately before the day on which the contributor becomes entitled to receive a retiring allowance, and the contributor has paid contributions in respect of all or part of the period of 12 months immediately before that day, the contributor's final average earnings shall comprise—
 
 - (a) the contributor's final average earnings as determined under paragraph (a) of the definition of the term final average earnings in subsection (6); and
-- (b) one-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service, as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) for the adjustment of earnings by reference to appropriate quarters of the all groups index number of the New Zealand Consumer Price Index—
+- (b) one-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service, as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) for the adjustment of earnings by reference to appropriate quarters of the index number of the Consumers Price Index—
 
 but shall not exceed the earnings of the contributor during the 12 months immediately before the day on which the contributor is entitled to receive a retiring allowance, increased to an annual basis in any case where the contributor did not pay contributions in respect of the whole of that period.
 
 (8) Notwithstanding subsection (6), where a contributor's contributory service has not been continuous during the 5 years immediately before the day on which the contributor becomes entitled to receive a retiring allowance, and the contributor has not paid contributions in respect of any part of the 12 months immediately preceding that day, the contributor's final average earnings shall comprise—
 
 - (a) the contributor's final average earnings as determined under paragraph (a) of the definition of the term final average earnings in subsection (6); and
-- (b) one-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) for the adjustment of earnings by reference to appropriate quarters of the all groups index number of the New Zealand Consumer Price Index,—
+- (b) one-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) for the adjustment of earnings by reference to appropriate quarters of the index number of the Consumers Price Index,—
 
-but shall not in any event exceed the earnings of the contributor during the 12 months immediately before the day on which the last interruption to the contributor's contributory service commenced, increased to an annual basis in any case where the contributor did not pay contributions in respect of the whole of that period; and further increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date on which contributions were last paid.
+but shall not in any event exceed the earnings of the contributor during the 12 months immediately before the day on which the last interruption to the contributor's contributory service commenced, increased to an annual basis in any case where the contributor did not pay contributions in respect of the whole of that period; and further increased by the percentage (if any) as certified by the Government Statistician by which the index number of the Consumers Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date on which contributions were last paid.
 
 (9) Where a contributor's contributory service is less than 5 years, the formula in subsection (6)(a) shall apply as if the expression “÷ 5” were omitted and the expression “× a/b” were substituted; and in any such case “a” shall be 365 and “b” shall be the number of days of the contributor's contributory service.
 
@@ -3397,7 +3402,11 @@ but shall not in any event exceed the earnings of the contributor during the 12 
 - Section 61L(4): replaced, on 2 October 2001, by [section 13](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98867) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61L(5): repealed, on 1 April 1988, by [section 12(2)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128799) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61L(6) **appropriate percentage**: repealed, on 1 April 1990, by [section 13(3)](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207555) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Section 61L(6) **final average earnings** paragraph (a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 61L(7)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 61L(7)(b): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61L(8): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 61L(8)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 61L(8)(b): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61L(9): inserted, on 25 December 1986, by [section 12(3)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100510) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 
@@ -3539,9 +3548,9 @@ $1,000 × (A ÷ B)
 
 where—
 
-*A* is the all groups index number of the New Zealand Consumer Price Index for the December quarter preceding the financial year in respect of which the allowance is payable:
+*A* is the index number of the Consumers Price Index for the December quarter preceding the financial year in respect of which the allowance is payable:
 
-*B* is the all groups index number of the Consumer Price Index for the December quarter in the year 1982.
+*B* is the index number of the Consumers Price Index for the December quarter in the year 1982.
 
 <details><summary>Amendment history</summary>
 
@@ -3551,6 +3560,7 @@ where—
 - Section 61Q(5): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 61Q(5): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61Q(6): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61Q(7): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -3601,7 +3611,7 @@ where—
 (9) For the purposes of determining the retiring allowance that would have been payable to any person in any case to which subsection (8) applies, the retiring allowance shall be calculated under [section 61L](#DLM446896) as if the person was entitled to a retiring allowance under [section 61I(4)](#DLM446884), except that—
 
 - (a) the contributor's final average earnings shall be determined under [section 61L](#DLM446896) as if the date on which the contributor ceased Government service was the date of the contributor's retirement:
-- (b) the final average earnings shall be increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date of resignation:
+- (b) the final average earnings shall be increased by the percentage (if any) as certified by the Government Statistician by which the index number of the Consumers Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date of resignation:
 - (c) for the purposes of the definition of appropriate percentage in [section 61L(1A)](#DLM446896), the date of the contributor's death shall be treated as the date of the contributor's retirement.
 
 (10) Where any contributions are refunded under this section the refund shall include any amount payable to or in respect of the contributor under [section 35(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439041) of the Government Superannuation Fund Amendment Act 1976.
@@ -3627,6 +3637,7 @@ where—
 - Section 61R(8)(a)(ii): amended, on 1 April 1988, by [section 10(1)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128797) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61R(8)(b): amended, on 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 61R(9): amended, on 1 April 1988, by [section 10(2)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128797) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 61R(9)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 61R(9)(c): replaced, on 1 April 1988, by [section 10(3)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128797) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61R(9)(c): amended, on 1 April 1990, by [section 13(4)](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207555) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 
@@ -3669,7 +3680,7 @@ whichever is the lesser, and the amount that would be included in any refund of 
 (7) For the purposes of determining the retiring allowance payable to a person who has made an election under subsection (1)(d) to receive a retiring allowance, the retiring allowance shall be calculated under [section 61L](#DLM446896) as if the person was entitled to a retiring allowance under [section 61I(4)](#DLM446884), except that—
 
 - (a) the contributor's final average earnings shall be determined under [section 61L](#DLM446896) as if the date on which the contributor ceased Government service was the date of the contributor's retirement:
-- (b) the final average earnings shall be increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date of resignation:
+- (b) the final average earnings shall be increased by the percentage (if any) as certified by the Government Statistician by which the index number of the Consumers Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date of resignation:
 - (c) for the purposes of the definition of appropriate percentage in [section 61L(1A)](#DLM446896), the date upon which the retiring allowance is first to be paid shall be treated as the date of the contributor's retirement.
 
 (8) For the purposes of determining the amount of any refund of contributions payable to or in respect of any contributor under any provision of this section other than subsection (6), the amount of the refund shall include any amount payable to or in respect of the contributor under [section 35(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439041) of the Government Superannuation Fund Amendment Act 1976.
@@ -3688,6 +3699,7 @@ whichever is the lesser, and the amount that would be included in any refund of 
 - Section 61S(4)(a)(ii): amended, on 1 April 1988, by [section 11(2)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128798) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61S(4)(b): amended, on 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 61S(7): amended, on 1 April 1988, by [section 11(3)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128798) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 61S(7)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 61S(7)(c): replaced, on 1 April 1988, by [section 11(4)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128798) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61S(7)(c): amended, on 1 April 1990, by [section 13(5)](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207555) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 
@@ -3729,9 +3741,9 @@ whichever is the lesser, and the amount that would be included in any refund of 
 
 **contributing member** means a contributor to the Fund who is a permanent member of the regular forces or who is a regular serviceman
 
-**Her Majesty's forces** means any of Her Majesty's naval, military, or air forces, whether established before or after the commencement of this Act, and whether established in New Zealand or elsewhere
+**His Majesty's forces** means any of His Majesty's naval, military, or air forces, whether established before or after the commencement of this Act, and whether established in New Zealand or elsewhere
 
-**New Zealand forces** means any of Her Majesty's forces that have been established in New Zealand, whether before or after the commencement of this Act
+**New Zealand forces** means any of His Majesty's forces that have been established in New Zealand, whether before or after the commencement of this Act
 
 **permanent member of the regular forces** or **permanent member** means any person who is a member of any of the regular forces by virtue of a contract to serve therein for a specified period not being less than 2 years or for any subsequent period or periods continuous with any such specified period
 
@@ -3748,6 +3760,8 @@ whichever is the lesser, and the amount that would be included in any refund of 
 <details><summary>Amendment history</summary>
 
 - Section 62(1) **contributing member**: amended, on 1 November 1976, by [section 18(a)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439021) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 62(1) **His Majesty’s forces**: editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 62(1) **New Zealand forces**: editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 62(1) **regular forces**: replaced, on 1 November 1976, by [section 18(b)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439021) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 62(1) **regular serviceman**: inserted, on 1 November 1976, by [section 18(b)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439021) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 62(1) **Service Board**: repealed, on 1 April 1972, by section 89(1) of the Defence Act 1971 (1971 No 52).
@@ -3914,9 +3928,9 @@ not being in any case a date before the day on which he attains the age of 17 ye
 
 <a id="DLM447043"></a>
 
-#### 65 Election to contribute in respect of previous service in Her Majesty's forces
+#### 65 Election to contribute in respect of previous service in His Majesty's forces
 
-(1) Subject to the provisions of this Part, where any contributing member has served as a member of any of Her Majesty's forces for any period or periods before the commencement of his contributory service as a permanent member of the regular forces or regular serviceman, he may elect to contribute to the Fund in respect of the whole or any part of that period or those periods of previous service.
+(1) Subject to the provisions of this Part, where any contributing member has served as a member of any of His Majesty's forces for any period or periods before the commencement of his contributory service as a permanent member of the regular forces or regular serviceman, he may elect to contribute to the Fund in respect of the whole or any part of that period or those periods of previous service.
 
 (2) Every election under this section shall be made within 6 months after the contributing member has become a permanent member of the regular forces or regular serviceman or, with the consent of the Authority, at any time thereafter.
 
@@ -3937,6 +3951,8 @@ provided that paragraph (c) shall not apply to any election in so far as it rela
 
 <details><summary>Amendment history</summary>
 
+- Section 65 heading: editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 65(1): editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 65(1): amended, on 1 November 1976, by [section 23](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439026) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 65(2): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 65(2): amended, on 1 November 1976, by [section 23](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439026) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
@@ -3950,7 +3966,7 @@ provided that paragraph (c) shall not apply to any election in so far as it rela
 
 <a id="DLM447052"></a>
 
-#### 66 Provisions as to previous contributory service otherwise than in Her Majesty's forces
+#### 66 Provisions as to previous contributory service otherwise than in His Majesty's forces
 
 (1) Where any contributing member was a contributor to the Fund, otherwise than as a permanent member of the regular forces or regular serviceman, in respect of a previous period of contributory service in the Government service which is continuous with his current period and in respect of which he has not received any retiring allowance, he may, with the consent of the Authority, elect to count the whole or any part of his previous period of contributory service (computed backwards from the end thereof), but not exceeding 10 years, in which case the amount of his contributions to the Fund in respect of the balance of his previous period of contributory service shall be refunded to him without interest:
 
@@ -3966,6 +3982,7 @@ provided that where he has become a permanent member or regular serviceman by vi
 
 <details><summary>Amendment history</summary>
 
+- Section 66 heading: editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 66(1): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 66(1): amended, on 1 November 1976, by [section 24(a)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439027) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 66(1) proviso: amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
@@ -4203,7 +4220,7 @@ provided that where his retirement was on the ground of being medically unfit fo
 
 (3) Where a contributor compulsorily retires from the regular forces by reason of the termination of his engagement by the Chief of Defence Force before he has attained the appropriate age for retirement, and there has been any reduction of his salary within 5 years before the date of his retirement by reason of his ceasing to hold higher rank or seniority than his substantive rank or seniority, the Authority, in its discretion, may direct that the contributor shall receive a refund, without interest, of his contributions to the Fund in respect of the excess of his salary over the salary for the rank or seniority to which he reverted, and in any such case the amount of that excess shall not be deemed to form part of his salary for the purposes of this Act.
 
-(4) Where any permanent member or regular serviceman is or has been a deserter or is or has been absent without leave from Her Majesty's Forces for a continuous period of not less than 3 months commencing on or after 1 April 1947, that permanent member or regular serviceman shall not be entitled to receive a retiring allowance under this Part nor shall any spouse or partner or children of that permanent member or regular serviceman be entitled to any annuity or allowance under [section 45](#DLM446623) or [section 47](#DLM446661):
+(4) Where any permanent member or regular serviceman is or has been a deserter or is or has been absent without leave from His Majesty's Forces for a continuous period of not less than 3 months commencing on or after 1 April 1947, that permanent member or regular serviceman shall not be entitled to receive a retiring allowance under this Part nor shall any spouse or partner or children of that permanent member or regular serviceman be entitled to any annuity or allowance under [section 45](#DLM446623) or [section 47](#DLM446661):
 
 provided that, with the consent of the Chief of Defence Force, this subsection shall cease to apply in any case where the period of desertion or absence without leave has terminated or in the case of a deceased permanent member or regular serviceman is deemed by the Chief of Defence Force to have terminated before his death.
 
@@ -4214,6 +4231,7 @@ provided that, with the consent of the Chief of Defence Force, this subsection s
 - Section 71(3): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 71(3): amended, on 1 April 1990, pursuant to [section 102(5)](../1990/28-defence-act-1990.md#DLM206942) of the Defence Act 1990 (1990 No 28).
 - Section 71(4): inserted, on 14 December 1962, by [section 13](../1962/130-superannuation-amendment-act-1962.md#DLM340789) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
+- Section 71(4): editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 71(4): amended, on 26 April 2005, by [section 9](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335538) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 71(4): amended, on 29 March 1985, by [section 22(1)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75902) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 71(4): amended, on 1 November 1976, by [section 29](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439032) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
@@ -4558,7 +4576,7 @@ whichever is the lesser, and the amount that would be included in any refund of 
 - (a) a refund of the contributor's contributions to the Fund increased in respect of contributions paid in respect of any period of contributory service under [Part 3](#DLM446995) or this Part by 0.25% for every month between the date of commencement of the contributor's contributory service under Part 3 or this Part and the date of the contributor's death; or
 - (b) an annuity of one-half of the rate of the retiring allowance to which the deceased contributor would have been entitled if the contributor had become entitled to a retiring allowance calculated under [section 71G](#DLM447161) on the date of the contributor's death as if—
   - (i) the date on which the contributor was discharged or released from the regular forces was the date of the contributor's retirement; and
-  - (ii) the final average earnings of the contributor were increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date of the contributor's death exceeds the index number for the quarter immediately following the date on which the contributor was discharged or released from the regular forces—
+  - (ii) the final average earnings of the contributor were increased by the percentage (if any) as certified by the Government Statistician by which the index number of the Consumers Price Index for the quarter which immediately precedes the date of the contributor's death exceeds the index number for the quarter immediately following the date on which the contributor was discharged or released from the regular forces—
 
 and the entitlement of the spouse or partner to the refund or annuity shall not be affected by any change in the relationship status of that spouse or partner.
 
@@ -4593,6 +4611,7 @@ and the entitlement of the spouse or partner to the refund or annuity shall not 
 - Section 71K(9): inserted, on 1 April 1988, by [section 14](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129101) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71K(9): amended, on 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 71K(9): amended, on 26 April 2005, by [section 4(3)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 71K(9)(b)(ii): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 71K(10): inserted, on 1 April 1988, by [section 14](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM129101) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71K(10): amended, on 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 71K(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -5926,9 +5945,9 @@ $1,000 × (A ÷ B)
 
 where—
 
-*A* is the all groups index number of the New Zealand Consumer Price Index for the December quarter preceding the financial year in respect of which the allowance is payable:
+*A* is the index number of the Consumers Price Index for the December quarter preceding the financial year in respect of which the allowance is payable:
 
-*B* is the all groups index number of the Consumer Price Index for the December quarter in the year 1982.
+*B* is the index number of the Consumers Price Index for the December quarter in the year 1982.
 
 (7) Nothing in this section shall apply to a Judge who dies before becoming entitled to a retiring allowance if the Judge's judicial service had already ceased before the Judge dies.
 
@@ -5941,6 +5960,7 @@ where—
 - Section 81O(4)(b): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 81O(4)(c): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 81O(5): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 81O(6): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -6055,12 +6075,13 @@ whichever is the lesser, increased by the amount that would be included in any r
 
 For the purposes of determining the retiring allowance payable to a person who has made an election under [section 81P(1)(c)](#DLM447483) to receive a retiring allowance, the retiring allowance shall be calculated under [section 81I](#DLM447437), except that—
 
-- (a) the Judge's salary at the date of retirement or resignation shall be determined as the salary at the date on which the judicial service ceased, increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter that immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date on which the judicial service ceased:
+- (a) the Judge's salary at the date of retirement or resignation shall be determined as the salary at the date on which the judicial service ceased, increased by the percentage (if any) as certified by the Government Statistician by which the index number of the Consumers Price Index for the quarter that immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date on which the judicial service ceased:
 - (b) the date upon which the retiring allowance is first to be paid shall be treated as the date of the person's retirement or resignation.
 
 <details><summary>Amendment history</summary>
 
 - Section 81T: inserted (with effect on 1 April 1988), on 8 May 1989, by [section 4](../1989/23-government-superannuation-fund-amendment-act-1989.md#DLM147082) of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
+- Section 81T(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -6983,9 +7004,9 @@ $1,000 × (A ÷ B)
 
 where—
 
-*A* is the all groups index number of the New Zealand Consumer Price Index for the December quarter preceding the year in respect of which the allowance is payable:
+*A* is the index number of the Consumers Price Index for the December quarter preceding the year in respect of which the allowance is payable:
 
-*B* is the all groups index number of the New Zealand Consumer Price Index for the December quarter in the year 1982.
+*B* is the index number of the Consumers Price Index for the December quarter in the year 1982.
 
 <details><summary>Amendment history</summary>
 
@@ -6997,6 +7018,7 @@ where—
 - Section 86E(6)(b): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 86E(6)(c): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 86E(7): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 86E(8): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -7681,7 +7703,7 @@ this Part shall apply to that person as if his or her service as an employee of 
 (2) The retiring allowance of any person who has made an election under subsection (1) shall be calculated under [section 61L](#DLM446896) (as applied by [section 88Z](#DLM447848)) except that—
 
 - (a) the contributor's final average earnings shall be determined under [section 61L](#DLM446896) as if the date on which the contributor ceased contributions was the date of the contributor's retirement:
-- (b) the final average earnings shall be increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date upon which the retiring allowance is to be paid exceeds the index number for the quarter immediately following the date on which the contributor ceased contributions:
+- (b) the final average earnings shall be increased by the percentage (if any) as certified by the Government Statistician by which the index number of the Consumers Price Index for the quarter which immediately precedes the date upon which the retiring allowance is to be paid exceeds the index number for the quarter immediately following the date on which the contributor ceased contributions:
 - (c) for the purposes of [section 88T](#DLM447815), the date upon which the allowance is to be paid shall be treated as the date of the contributor's retirement.
 
 (3) Where any contributor who has made an election under subsection (1) dies before becoming entitled to receive a retiring allowance, that person shall be deemed to have been a contributor to the Fund on the date of the person's death.
@@ -7689,6 +7711,7 @@ this Part shall apply to that person as if his or her service as an employee of 
 <details><summary>Amendment history</summary>
 
 - Section 88P: inserted, on 25 December 1986, by [section 23](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100524) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 88P(2)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -10399,7 +10422,7 @@ provided that the adjustment in the year 1969 shall be made on and after the com
 - (a) any person in respect of whom the initial adjustment under section 7 is required to be made on or after 1 April 2009:
 - (b) any person to whom clause 3 of Schedule 2 applies.
 
-(1A) If this subsection applies, the aggregate percentage of increase to be applied to a basic allowance in accordance with section 6 for the purpose of determining the annual adjustment for any year must be the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician, by which the all groups index number of the New Zealand Consumers Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the basic index number.
+(1A) If this subsection applies, the aggregate percentage of increase to be applied to a basic allowance in accordance with section 6 for the purpose of determining the annual adjustment for any year must be the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician, by which the index number of the Consumers Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the basic index number.
 
 (1B) Subsection (1C) applies to any person—
 
@@ -10412,9 +10435,9 @@ provided that the adjustment in the year 1969 shall be made on and after the com
 
 where—
 
-*P1* is the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician and proportionately adjusted (where appropriate) in accordance with clauses 1 and 2 of Schedule 2 or section 2(8) by which the all groups index number of the New Zealand Consumers Price Index for the December 2007 quarter exceeds the basic index number; and
+*P1* is the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician and proportionately adjusted (where appropriate) in accordance with clauses 1 and 2 of Schedule 2 or section 2(8) by which the index number of the Consumers Price Index for the December 2007 quarter exceeds the basic index number; and
 
-*P2* is the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician, by which the all groups index number of the New Zealand Consumers Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the all groups index number of the New Zealand Consumers Price Index for the December 2007 quarter.
+*P2* is the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician, by which the index number of the Consumers Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the index number of the Consumers Price Index for the December 2007 quarter.
 
 (1D) In this section, unless the context otherwise requires,—
 
@@ -10423,7 +10446,7 @@ where—
 - (a) in any case where the second proviso to section 7(2) applies, the basic index number for the December quarter of the calendar year immediately preceding the calendar year in which the first day of the beneficiary's qualifying year (as determined under section 7(1)) falls:
 - (b) in any other case where the date of qualification determined under Schedule 3 falls between 1 October and 31 March (both days inclusive), the basic index number for the June quarter of the calendar year in which the first day of the beneficiary's qualifying year (as determined under section 7(1)) falls:
 - (c) in any case where neither paragraph (a) nor (b) applies, the basic index number for the December quarter of the calendar year immediately preceding the calendar year in which the date of qualification (as determined under Schedule 3) falls:
-- (d) in any case where the date of qualification is 31 March 1956, the annual all groups index number of the New Zealand Consumers Price Index for the calendar year 1955, despite anything to the contrary in paragraphs (a) to (c).
+- (d) in any case where the date of qualification is 31 March 1956, the annual index number of the Consumers Price Index for the calendar year 1955, despite anything to the contrary in paragraphs (a) to (c).
 
 (1E) Subsections (1) to (1D) are subject to subsections (2) to (5).
 
@@ -10435,17 +10458,24 @@ where—
 
 (5) No person is entitled, because of the amendments made to this Act by section 3 of the Government Superannuation Fund Amendment Act 2009, to any increased payment for any retiring allowance, annual allowance, or annuity that was paid or is payable for any period before 1 April 2009.
 
+(6) In this section, **Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
+
 <details><summary>Amendment history</summary>
 
 - Section 5(1): replaced, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Section 5(1A): replaced, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
+- Section 5(1A): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 5(1B): replaced, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Section 5(1C): replaced, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
+- Section 5(1C) formula item P1: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 5(1C) formula item P2: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 5(1D): inserted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
+- Section 5(1D)(d): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 5(1E): inserted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Section 5(3): inserted (with effect on 15 April 1976), on 1 November 1976, by [section 12(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 5(4): inserted, on 1 July 2006, by section 4 of the Government Superannuation Fund Amendment Act (No 3) 2005 (2005 No 105).
 - Section 5(5): inserted, on 1 April 2009, by [section 3(3)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
+- Section 5(6): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -12396,6 +12426,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
