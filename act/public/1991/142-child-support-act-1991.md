@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 18 December 1991
 
@@ -99,6 +99,8 @@ Title
 
 **Commissioner** means the Commissioner of Inland Revenue as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
+**Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
+
 **COVID-19 New Zealanders Stranded Overseas Support Programme** means the welfare programme of that name approved and established under [section 101](../2018/32-social-security-act-2018.md#DLM6783311) of the Social Security Act 2018 on 17 April 2020
 
 **domestic maintenance** means any payment required to be made under this Act by any person towards the support of another person under [section 58(2)](#DLM254094) or [section 68(2)](#DLM254321)
@@ -142,7 +144,7 @@ Title
 
 **income percentage** means, in relation to a parent of a qualifying child, that parent's percentage of the combined child support income amounts of all the child's parents, as determined under [section 33](#DLM253958)
 
-**inflation percentage** means, in relation to a child support year, the movement in the all groups index number of the New Zealand Consumers Price Index during the 12-month period that ends with 31 December before the start of the child-support year
+**inflation percentage** means, in relation to a child support year, the movement in the all groups index number of the Consumers Price Index during the 12-month period that ends with 31 December before the start of the child-support year
 
 **last relevant tax year** means,—
 
@@ -256,6 +258,7 @@ Title
 - Section 2(1) **child support percentage**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **Commissioner**: amended, on 23 September 1997, by [section 2(1)](../1997/76-child-support-amendment-act-no-3-1997.md#DLM413131) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
 - Section 2(1) **Commissioner**: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **Consumers Price Index**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 2(1) **COVID-19 New Zealanders Stranded Overseas Support Programme**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 25(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340966) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(1) **domestic maintenance**: inserted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **election period**: repealed, on 1 April 2015, by [section 206](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736327) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -282,6 +285,7 @@ Title
 - Section 2(1) **income percentage**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **inflation percentage**: replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **inflation percentage**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 2(1) **last relevant income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **last relevant tax year**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **last relevant tax year** paragraph (a): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
@@ -5823,7 +5827,7 @@ to make the order.
 (4) The court shall not, by any order under this section, vary an order unless it is also satisfied—
 
 - (a) that making the variation is justified because of a change in the circumstances of the child, the receiving carer, or a liable parent concerned since the order was made or last varied; or
-- (b) that making the variation is justified because of a change in the all groups index number of the New Zealand Consumer Price Index since the order was made or last varied; or
+- (b) that making the variation is justified because of a change in the all groups index number of the Consumers Price Index since the order was made or last varied; or
 - (c) in a case where the order was made by consent, that the order is not proper or adequate; or
 - (d) that material facts were withheld from the court that made the order or from a court that varied the order, or that material evidence previously given before such a court was false.
 
@@ -5833,7 +5837,7 @@ to make the order.
 
 (7) The court may have regard to other matters beyond those specified in subsection (6).
 
-(8) The court must not, in considering the variation of an order, have regard to a change in the all groups index number of the New Zealand Consumer Price Index unless at least 12 months have elapsed since the order was made, or was last varied having regard to such a change.
+(8) The court must not, in considering the variation of an order, have regard to a change in the all groups index number of the Consumers Price Index unless at least 12 months have elapsed since the order was made, or was last varied having regard to such a change.
 
 (9) In satisfying itself for the purposes of subsection (4)(c), the court must have regard to any payments, and any transfer or settlement of property, previously made by the liable parent to the child, to the receiving carer, or to any other person for the benefit of the child.
 
@@ -5851,6 +5855,8 @@ Child Support (Assessment) Act 1989 s 129 (Aust)
 - Section 112(2)(d)(ii): substituted, on 7 November 2001, by [section 5(2)](../2001/90-child-support-amendment-act-2001.md#DLM119913) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 112(3)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 112(4)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 112(4)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 112(8): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 112(9): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -9251,21 +9257,24 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 
 (1) This section applies to publication by Statistics New Zealand of—
 
-- (a) the ordinary time average weekly earnings (for males and females combined); or
-- (b) the all groups index number of the Consumer Price Index.
+- (a) the ordinary time average weekly earnings (for males and females combined) or any measure certified by the Government Statistician as being equivalent to that index; or
+- (b) the index number of the Consumers Price Index.
 
 (2) A correction to those statistics that is published by that department must be disregarded for the purposes of this Act if—
 
 - (a) the correction is published at any time after 1 January immediately preceding the start of a child support year; and
 - (b) the statistics corrected are—
   - (i) as at mid-February immediately preceding the start of the most recent tax year in relation to the ordinary time average weekly earnings (for males and females combined); or
-  - (ii) for the year ending on 31 December immediately preceding the start of the child support year in relation to the all groups index number of the Consumer Price Index.
+  - (ii) for the year ending on 31 December immediately preceding the start of the child support year in relation to the index number of the Consumers Price Index.
 
 <details><summary>Amendment history</summary>
 
 - Section 236: substituted, on 24 July 1999, by [section 36(1)](../1999/81-child-support-amendment-act-1999.md#DLM31266) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 236(1): amended, on 15 December 1994, pursuant to [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
+- Section 236(1)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 236(1)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 236(2)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 236(2)(b)(ii): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -10665,11 +10674,12 @@ This table sets out percentages of child support income amounts that are expende
 | More than 1.5 but no more than 2 | 10% | 18% | 24% | 10% | 20% | 29% |
 | More than 2 but no more than 2.5 | 7% | 10% | 18% | 9% | 13% | 20% |
 | More than 2.5 | † | † | † | † | † | † |
-| \*Average weekly earnings, as published by Statistics New Zealand (for all industries, males and females combined) for the June quarter in the immediately preceding child support year. The weekly earnings are annualised. |  |  |  |  |  |  |
+| \* Average weekly earnings (for all industries, males and females combined), published by Statistics New Zealand (or if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index) for the June quarter in the immediately preceding child support year. The weekly earnings are annualised. |  |  |  |  |  |  |
 | †For child support income amounts that exceed 2.5 times AWE, the marginal expenditure on children does not increase. The relevant amounts to be inserted in a child expenditure table in this row are therefore the maximum amounts from the row immediately above it. |  |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Schedule 3: amended, on 1 April 2022, by [section 244](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544274) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 3: amended, on 1 April 2022, by [section 58](../2021/6-child-support-amendment-act-2021.md#LMS302065) of the Child Support Amendment Act 2021 (2021 No 6).
 
@@ -11188,6 +11198,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [sections 234–244](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544261)
 
