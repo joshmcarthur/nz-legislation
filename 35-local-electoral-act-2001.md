@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 29 May 2001
 
@@ -130,7 +130,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - (a) means a person who has been nominated as a candidate in any election; and
 - (b) includes, in [Parts 5](#DLM94742) and [5A](#DLM5324018), a person who has declared his or her intention of becoming a candidate
 
-**census** means the census of population and dwellings carried out by Statistics New Zealand under the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
+**census** means the census of population and dwellings carried out by Statistics New Zealand under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572)
 
 **close of nominations**, in relation to any election, means 12 noon on nomination day
 
@@ -263,6 +263,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - Section 5(1) **anonymous**: repealed, on 29 June 2013, by [section 4(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) **candidate**: inserted, on 29 June 2013, by [section 4(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) **census**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **census**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 5(1) **Chief Registrar of Electors**: repealed, on 1 July 2012, by [section 58(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 5(1) **Commission**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **community**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -838,7 +839,7 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 - (a) be members of, and must be appointed by, the territorial authority for the district in respect of which the community is constituted; and
 - (b) if the territorial authority is divided into wards, also be members of the territorial authority representing a ward in which the community is situated.
 
-1974 No 66 s [101ZQ(1), (2), (5)](../1974/66-local-government-act-1974.md#DLM417913)
+1974 No 66 [s 101ZQ(1), (2), (5)](../1974/66-local-government-act-1974.md#DLM417913)
 
 <details><summary>Amendment history</summary>
 
@@ -3222,11 +3223,11 @@ Any 10 or more electors who are in favour of or opposed to any one proposal at a
 
 (3) Subsection (2) does not limit [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
 
-2022-09-16
+2022-10-20
 
 [Local Electoral Act 2001](#DLM93300)
 
-Sections 73AB and 73AC are repealed (and any orders made are revoked) this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 16 June 2022 and now expires on 16 September 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022) (https://gazette.govt.nz/notice/id/2022-sl2326), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Sections 73AB and 73AC are repealed (and any orders made are revoked): when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022 (https://gazette.govt.nz/notice/id/2022-sl3849) comes into force on 15 September 2022 and sets a new expiry date of 20 October 2022. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless an earlier expiry date is notified; or the notice is renewed under section 7 of that Act..
 
 <details><summary>Amendment history</summary>
 
@@ -5053,11 +5054,11 @@ If, under [section 117(3)(b)](#DLM94773), a local authority or local board or co
 
 (3) Subsection (2) does not limit [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
 
-2022-09-16
+2022-10-20
 
 [Local Electoral Act 2001](#DLM93300)
 
-Sections 120A, 120B and 120C are repealed: this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 16 June 2022 and now expires on 16 September 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022) (https://gazette.govt.nz/notice/id/2022-sl2326), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Sections 120A, 120B and 120C are repealed: when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022 (https://gazette.govt.nz/notice/id/2022-sl3849) comes into force on 15 September 2022 and sets a new expiry date of 20 October 2022. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless an earlier expiry date is notified; or the notice is renewed under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -6415,6 +6416,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 [Local Electoral (Advertising) Amendment Act 2022](../2022/37-local-electoral-advertising-amendment-act-2022.md#LMS701906) (2022 No 37)
 
