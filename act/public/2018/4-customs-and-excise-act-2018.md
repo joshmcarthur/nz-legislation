@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 29 March 2018
 
@@ -11899,9 +11899,9 @@ a ÷ b × c
 
 where—
 
-*a* is the Index number of the Consumers Price Index All Groups excluding credit services issued by the Government Statistician for—<br>- (a) the quarter ending on 31 March in the calendar year in which the new rate is to come into force, if the rate applies to an alcoholic product; or<br>- (b) the quarter ending on 30 September immediately before the calendar year in which the new rate is to come into force, if the rate applies to a tobacco product
+*a* is the index number of the Consumers Price Index (less credit services subgroup) for—<br>- (a) the quarter ending on 31 March in the calendar year in which the new rate is to come into force, if the rate applies to an alcoholic product; or<br>- (b) the quarter ending on 30 September immediately before the calendar year in which the new rate is to come into force, if the rate applies to a tobacco product
 
-*b* is the Index number of the quarterly Consumers Price Index All Groups excluding credit services issued by the Government Statistician for the quarter ending 12 months before, and expressed on the same base quarter as, the relevant quarter specified in item a of this formula
+*b* is the index number of the Consumers Price Index (less credit services subgroup) for the quarter ending 12 months before, and expressed on the same base quarter as, the relevant quarter specified in item a of this formula
 
 *c* is the current rate.
 
@@ -11916,6 +11916,8 @@ where—
 - (a) any of items 99.05 to 99.50 in Part A of the Excise and Excise-equivalent Duties Table; or
 - (b) any of items 21.05 to 22.08 and 33.02 in Part B of that table
 
+**Consumers Price Index (less credit services subgroup)** means the Consumers Price Index (less credit services subgroup) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
+
 **tobacco product** means any goods specified in—
 
 - (a) item 99.60, 99.65, or 99.67 in Part A of the Excise and Excise-equivalent Duties Table; or
@@ -11925,9 +11927,12 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 21(4) formula item a: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Schedule 3 clause 21(4) formula item b: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Schedule 3 clause 21(5): repealed, on 1 January 2020 (but without affecting any new rates imposed before or on that date by any Orders in Council to which it applies), by Schedule 1 [clause 33(1)](#DLM7039977).
 - Schedule 3 clause 21(5A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 3 clause 21(6) **tobacco product** paragraph (a): amended, on 25 May 2022, by [section 6(1)](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694777) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
+- Schedule 3 clause 21(6) **Consumers Price Index (less credit services subgroup)**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Schedule 3 clause 21(6) **tobacco product** paragraph (b): amended, on 25 May 2022, by [section 6(2)](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694777) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
 
 </details>
@@ -16363,6 +16368,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
