@@ -9,17 +9,17 @@ assent: "2019-09-25"
 
 # New Zealand Infrastructure Commission/Te Waihanga Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/51/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/51/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 1 September 2022
 
 **Assent:** 25 September 2019
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Treasury.
 
@@ -310,7 +310,7 @@ The Commission must publish every report that is provided to the Minister under 
 (7) In subsection (1), **information** does not include—
 
 - (a) personal information as defined in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020; or
-- (b) information held by the Government Statistician that was collected under the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md); or
+- (b) information held by the Government Statistician that was collected under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572); or
 - (c) information that a revenue officer must keep confidential under [section 18(1)](../1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994.
 
 1989 No 44 [s 19](../1989/44-public-finance-act-1989.md#DLM161631)
@@ -320,6 +320,7 @@ The Commission must publish every report that is provided to the Minister under 
 - Section 23(6)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 23(6)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 23(7)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 23(7)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -483,21 +484,25 @@ In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, insert in it
 
 > New Zealand Infrastructure Commission/Te Waihanga
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
