@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 7 August 2014
 
@@ -288,6 +288,8 @@ In this Act, unless the context otherwise requires,—
 
 **partner** means a civil union partner or a de facto partner
 
+**QES** means the Quarterly Employment Survey of wages published by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being equivalent to that survey
+
 **review decision** means a decision made by a review officer, a review panel, or the general manager under [subpart 2](#DLM5559109) of Part 7
 
 **review officer** means a member or a contractor of the Defence Force appointed by the general manager (or by the Chief of Defence Force if [section 219(2)(b)](#DLM5559113) applies) to conduct reviews under [subpart 2](#DLM5559109) of Part 7
@@ -345,6 +347,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **long-term residential care**: inserted, on 1 October 2020, by [section 5(5)](../2020/54-veterans-support-amendment-act-2020.md#LMS324709) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 7 **medical practitioner**: replaced, on 12 April 2019, by [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 - Section 7 **other claimants**: replaced, on 1 October 2020, by [section 5(3)](../2020/54-veterans-support-amendment-act-2020.md#LMS324709) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 7 **QES**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 7 **veteran** paragraph (aa): inserted, on 1 October 2020, by [section 5(4)](../2020/54-veterans-support-amendment-act-2020.md#LMS324709) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 7 **whāngai**: inserted, on 1 October 2020, by [section 5(5)](../2020/54-veterans-support-amendment-act-2020.md#LMS324709) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 7 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
@@ -905,7 +908,7 @@ The production in proceedings of a statement of principles or an amendment of a 
 
 <a id="DLM5639034"></a>
 
-#### 31 Indexation of certain entitlements in relation to New Zealand Consumers Price Index
+#### 31 Indexation of certain entitlements in relation to Consumers Price Index
 
 (1) VANZ must adjust the following in the manner specified in subsection (3):
 
@@ -931,20 +934,27 @@ The production in proceedings of a statement of principles or an amendment of a 
 
 (3) Any adjustments under subsection (1) or (2)—
 
-- (a) must be made in accordance with a prescribed formula or prescribed formulas relating to any movement in the New Zealand Consumers Price Index or any group or subgroup within the Index; and
+- (a) must be made in accordance with a prescribed formula or prescribed formulas relating to any movement in the Consumers Price Index or any group or subgroup within the Index; and
 - (b) have effect from the prescribed date or dates; and
 - (c) must be published by VANZ on an Internet site maintained by or on behalf of VANZ and published in any other manner that VANZ thinks appropriate to bring the adjustments to the attention of claimants and the general public.
 
 (4) VANZ is not required to adjust any amount under subsection (1) if—
 
-- (a) the prescribed formula specifies a minimum movement in the New Zealand Consumers Price Index or any group or subgroup within the Index; and
-- (b) the movement in the New Zealand Consumers Price Index, group, or subgroup is less than the minimum movement specified.
+- (a) the prescribed formula specifies a minimum movement in the Consumers Price Index or any group or subgroup within the Index; and
+- (b) the movement in the Consumers Price Index, group, or subgroup is less than the minimum movement specified.
+
+(5) In this section, **Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 <details><summary>Amendment history</summary>
 
+- Section 31 heading: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 31(1)(j): replaced, on 1 October 2020, by [section 13](../2020/54-veterans-support-amendment-act-2020.md#LMS324729) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 31(1)(k): replaced, on 1 October 2020, by [section 13](../2020/54-veterans-support-amendment-act-2020.md#LMS324729) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 31(1)(la): inserted, on 24 October 2019, by [section 174](../2019/56-statutes-amendment-act-2019.md#LMS59152) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 31(3)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 31(4)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 31(4)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 31(5): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -1402,14 +1412,11 @@ VANZ must, in consultation with a veteran whose disablement pension is temporary
 
 (1) Weekly income compensation is payable at the rate that is 80% of the average wage.
 
-(2) **Average wage**, in subsection (1), means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 April each year, as specified in—
-
-- (a) the latest Quarterly Employment Survey published by Statistics New Zealand; or
-- (b) if the survey referred to in paragraph (a) ceases to be published, a survey certified by the Government Statistician as an equivalent survey to the survey referred to in that paragraph.
+(2) In this section, **average wage** means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 April each year, as specified in the latest QES.
 
 <details><summary>Amendment history</summary>
 
-- Section 61(2): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 61(2): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -3283,20 +3290,20 @@ A veteran’s pension commences on the later of—
 
 (2) In this section,—
 
-**average wage** means the average ordinary time weekly earnings (males and females combined) as determined by the last Quarterly Employment Survey of wages published by Statistics New Zealand before 1 March in each year (after the deduction of standard tax and the earner levy payable on those earnings)
+**average wage** means the average ordinary time weekly earnings (males and females combined) as determined by the last QES before 1 March in each year (after the deduction of standard tax and the earner levy payable on those earnings)
 
-**CPI** means the Consumers Price Index All Groups published by Statistics New Zealand
+**Consumers Price Index (all groups)** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
 **earner levy** means the levy payable under [section 219(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the Accident Compensation Act 2001
 
 **standard tax** means the amount of tax, calculated on a weekly basis, that would be deductible in accordance with tax code M specified in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994.
 
-(3) Subject to subsections (5) and (6), the relationship rate, the single living alone rate, and the single sharing accommodation rate must be adjusted upwards to reflect any percentage movement upwards in the CPI between—
+(3) Subject to subsections (5) and (6), the relationship rate, the single living alone rate, and the single sharing accommodation rate must be adjusted upwards to reflect any percentage movement upwards in the Consumers Price Index (all groups) between—
 
-- (a) the CPI for the quarter that ends on 31 December 1 year before the immediately preceding 31 December; and
-- (b) the CPI for the quarter that ends on the immediately preceding 31 December.
+- (a) the Consumers Price Index (all groups) for the quarter that ends on 31 December 1 year before the immediately preceding 31 December; and
+- (b) the Consumers Price Index (all groups) for the quarter that ends on the immediately preceding 31 December.
 
-(4) The adjustments (by any percentage movements upwards in the CPI) required under subsection (3) as at 1 April in any year from 2015 to 2021 (inclusive) must, despite subsections (2) and (3), be calculated using index numbers of the CPI, excluding cigarettes and other tobacco products, published by Statistics New Zealand.
+(4) The adjustments (by any percentage movements upwards in the CPI) required under subsection (3) as at 1 April in any year from 2015 to 2021 (inclusive) must, despite subsection (3), be calculated using index numbers of the Consumers Price Index less cigarettes and tobacco subgroup published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
 
 (5) If the relationship rate, the single living alone rate, or the single sharing accommodation rate does not meet the relevant criteria described in subsection (6), the rate must be adjusted to meet the criteria.
 
@@ -3331,7 +3338,14 @@ A veteran’s pension commences on the later of—
 <details><summary>Amendment history</summary>
 
 - Section 170(1): amended, on 1 October 2020, by [section 28(1)](../2020/54-veterans-support-amendment-act-2020.md#LMS324755) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 170(2) **average wage**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 170(2) **Consumers Price Index (all groups)**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 170(2) **CPI**: repealed, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 170(2) **standard tax**: amended, on 1 April 2019, by [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 170(3): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 170(3)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 170(3)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 170(4): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 170(4): amended, on 31 May 2016, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 170(6)(a): amended, on 9 November 2020, by [section 29](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242846) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 170(7): amended, on 1 October 2020, by [section 28(2)](../2020/54-veterans-support-amendment-act-2020.md#LMS324755) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
@@ -6394,14 +6408,11 @@ If VANZ is determining earnings under this Part in relation to a self-employed p
 
 (1) Despite the other provisions of this Part, the weekly compensation payable under this Part must not be less than 80% of the average wage.
 
-(2) **Average wage**, in subclause (1), means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 July each year, as specified in—
-
-- (a) the latest Quarterly Employment Survey published by Statistics New Zealand; or
-- (b) if the survey referred to in paragraph (a) ceases to be published, a survey certified by the Government Statistician as an equivalent survey to the survey referred to in that paragraph.
+(2) In this clause, **average wage** means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 July each year, as specified in the latest QES.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 25(2): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Schedule 2 clause 25(2): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -6774,14 +6785,11 @@ VANZ must increase the weekly compensation.
 
 (5) A veteran to whom this subclause applies is entitled to weekly compensation at a rate that is not less than 80% of the average wage.
 
-(6) **Average wage**, in this clause, means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 July each year, as specified in—
-
-- (a) the latest Quarterly Employment Survey published by Statistics New Zealand; or
-- (b) if the survey referred to in paragraph (a) ceases to be published, a survey certified by the Government Statistician as an equivalent survey to the survey referred to in that paragraph.
+(6) In this clause, **average wage** means the before tax average ordinary time weekly wage (all sectors, male and female combined) as at 1 July each year, as specified in the latest QES.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 37(6): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Schedule 2 clause 37(6): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -7996,6 +8004,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
