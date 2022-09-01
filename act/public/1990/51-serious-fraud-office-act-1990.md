@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Serious Fraud Office Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 September 2022
 
 **Assent:** 3 July 1990
 
@@ -659,7 +659,7 @@ SR 1985/259 r 33; 1988 No 2 [s 32](../1988/2-police-complaints-authority-act-198
 
 <a id="DLM211473"></a>
 
-#### 37 Secrecy of information protected under Inland Revenue Department Act 1974
+#### 37 Secrecy of information protected under Tax Administration Act 1994
 
 (1) Every member of the Serious Fraud Office shall observe the strictest secrecy in relation to revenue information.
 
@@ -681,6 +681,7 @@ SR 1985/259 r 33; 1988 No 2 [s 32](../1988/2-police-complaints-authority-act-198
 
 <details><summary>Amendment history</summary>
 
+- Section 37 heading: editorial change made by the PCO, on 8 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 37(2)(a): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 37(3): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 37(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -691,7 +692,7 @@ SR 1985/259 r 33; 1988 No 2 [s 32](../1988/2-police-complaints-authority-act-198
 
 #### 38 Disclosure to Serious Fraud Office of information protected under other Acts
 
-(1) Any information which is protected under any Act other than the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) may, notwithstanding any provision of that Act, be disclosed to any member of the Serious Fraud Office for the purpose of investigating or prosecuting any offence involving serious or complex fraud.
+(1) Any information which is protected under any Act other than the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572) may, notwithstanding any provision of that Act, be disclosed to any member of the Serious Fraud Office for the purpose of investigating or prosecuting any offence involving serious or complex fraud.
 
 (2) No person shall be liable to prosecution for an offence by reason of disclosing information pursuant to this section.
 
@@ -699,6 +700,7 @@ SR 1985/259 r 33; 1988 No 2 [s 32](../1988/2-police-complaints-authority-act-198
 
 <details><summary>Amendment history</summary>
 
+- Section 38(1): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 38(1): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
@@ -1026,6 +1028,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
