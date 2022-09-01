@@ -9,9 +9,9 @@ assent: "2018-12-20"
 
 # Child Poverty Reduction Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/57-child-poverty-reduction-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/57/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/57-child-poverty-reduction-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/57/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 September 2022
 
 **Assent:** 20 December 2018
 
@@ -135,11 +135,11 @@ In this Act, unless the context otherwise requires,—
 
 **severe material hardship**, in a financial year, for the purposes of [section 19](#LMS8379), has the meaning given to it by the Statistician’s definition
 
-**Statistician** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975
+**Statistician** has the meaning given to it by [section 6](../2022/39-data-and-statistics-act-2022.md#LMS418588) of the Data and Statistics Act 2022
 
 **Statistician’s definition**, for a concept or term, means the concept or term as it is defined by a written decision of the Statistician made under [section 34](#LMS8395)
 
-**Statistics New Zealand** means the department of State established under that name by the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
+**Statistics New Zealand** means the department of State continued by the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572)
 
 **strategy** means the strategy under the [Children’s Act 2014](../2014/40-vulnerable-children-act-2014.md#DLM5501600)
 
@@ -156,6 +156,13 @@ In this Act, unless the context otherwise requires,—
 
 - (a) in a visible and tangible form by any means and in any medium; or
 - (b) in a visible form in any medium by electronic means that enables them to be stored in permanent form and be retrieved and read.
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **Statistician**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 5 **Statistics New Zealand**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 <a id="LMS8363"></a>
 
@@ -485,13 +492,14 @@ The Minister must ensure that each current target is reviewed—
 (3) Subsection (2)—
 
 - (a) applies despite [section 52](../2020/40-public-service-act-2020.md#LMS179758) of the Public Service Act 2020 or any other legislation to the contrary; and
-- (b) applies to the Statistician, in performing duties or functions under this Act, instead of [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975.
+- (b) applies to the Statistician, in performing duties or functions under this Act, instead of [section 16](../2022/39-data-and-statistics-act-2022.md#LMS418596) of the Data and Statistics Act 2022.
 
 1975 No 1 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 33(3)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 33(3)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -506,9 +514,15 @@ The Minister must ensure that each current target is reviewed—
 
 (2) Before making the decisions required by subsection (1), the Statistician must consult the chief executive on the Statistician’s proposed decisions.
 
-(3) The provisions of the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) that relate to official statistics apply to the Statistician, in performing duties or functions under this Act, unless this Act provides otherwise or those provisions are inconsistent with this Act.
+(3) The provisions of the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572) that relate to official statistics apply to the Statistician, in performing duties or functions under this Act, unless this Act provides otherwise or those provisions are inconsistent with this Act.
 
 1975 No 1 [s 14(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(3): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 <a id="LMS8396"></a>
 
@@ -870,6 +884,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
