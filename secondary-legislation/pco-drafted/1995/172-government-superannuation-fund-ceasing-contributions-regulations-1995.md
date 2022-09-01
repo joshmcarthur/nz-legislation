@@ -10,9 +10,9 @@ gazetted: "1995-08-31"
 
 # Government Superannuation Fund (Ceasing Contributions) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/172/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/172/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 September 2022
 
 Catherine A Tizard, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 28th day of August 1995
 
 Present:<br>The Right Hon D C McKinnon presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Treasury.
 
-Pursuant to [section 97](../../../act/public/1956/47-superannuation-act-1956.md#DLM448024) of the Government Superannuation Fund Act 1956, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 97](../../../act/public/1956/47-superannuation-act-1956.md#DLM448024) of the [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md#DLM446000), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -50,6 +50,8 @@ Pursuant to [section 97](../../../act/public/1956/47-superannuation-act-1956.md#
 
 **cessation election** means any election under [section 28(1)(b)](../../../act/public/1956/47-superannuation-act-1956.md#DLM446468) or [section 61R(1)(b)](../../../act/public/1956/47-superannuation-act-1956.md#DLM446956) or [section 71JA](../../../act/public/1956/47-superannuation-act-1956.md#DLM447188) or [section 81OA](../../../act/public/1956/47-superannuation-act-1956.md#DLM447480) or [section 86FA](../../../act/public/1956/47-superannuation-act-1956.md#DLM447700) or [section 88HA](../../../act/public/1956/47-superannuation-act-1956.md#DLM447765) of the Act, but does not include an election to transfer to the Police Superannuation Scheme under section 88HA(aa) of the Act
 
+**Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
+
 **contributing employer**, in relation to a person, means—
 
 - (a) any department, Crown entity, or Office of Parliament (as those terms are defined in the [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md#DLM160808)) or other entity referred to in [section 95(1)](../../../act/public/1956/47-superannuation-act-1956.md#DLM447993) of the Act; and
@@ -59,7 +61,7 @@ Pursuant to [section 97](../../../act/public/1956/47-superannuation-act-1956.md#
 
 **fund** includes the Judges Superannuation Account and the Parliamentary Superannuation Account
 
-**increased in accordance with CPI** means increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date upon which the pension is first to be paid or the date on which the lump sum is to be paid, as the case may be, exceeds the index number for the quarter immediately following the effective date of the election
+**increased in accordance with CPI** means increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the Consumers Price Index for the quarter which immediately precedes the date upon which the pension is first to be paid or the date on which the lump sum is to be paid, as the case may be, exceeds the index number for the quarter immediately following the effective date of the election
 
 **qualifying scheme**, in relation to a person, means a registered superannuation scheme (other than a scheme under the Act) that is to be subsidised for the benefit of the person by a contributing employer, or, in the case of a person who is a contributor under [Part 5A](../../../act/public/1956/47-superannuation-act-1956.md#DLM447398) or [Part 6](../../../act/public/1956/47-superannuation-act-1956.md#DLM447560) of the Act, out of public money in accordance with a determination of the Remuneration Authority
 
@@ -75,7 +77,9 @@ Pursuant to [section 97](../../../act/public/1956/47-superannuation-act-1956.md#
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **cessation election**: amended, on 1 August 2005, by [regulation 3](../2005/146-government-superannuation-fund-ceasing-contributions-amendment-regulations-2005.md#DLM332211) of the Government Superannuation Fund (Ceasing Contributions) Amendment Regulations 2005 (SR 2005/146).
+- Regulation 2(1) **Consumers Price Index**: inserted, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Regulation 2(1) **effective date**: substituted, on 2 October 2001, by [section 41(1)](../../../act/public/2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99005) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Regulation 2(1) **increased in accordance with CPI**: amended, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Regulation 2(1) **qualifying scheme**: amended, on 1 April 2003, pursuant to [section 3(3)](../../../act/public/2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Regulation 2(1) **registered superannuation scheme**: amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
@@ -643,7 +647,7 @@ calculated at the effective date of the cessation election and increased in acco
 
 - (a) the person had ceased to be a member of the prisons service and retired and become entitled to a pension on the effective date of the cessation election; and
 - (b) [section 88R](../../../act/public/1956/47-superannuation-act-1956.md#DLM447810) of the Act applies in determining the contributor's contributory service; and
-- (c) the person was aged 58 at the effective date of the cessation election for the purpose of the definition of appropriate percentage in  [section 88T(2A)](../../../act/public/1956/47-superannuation-act-1956.md#DLM447815) of the Act.
+- (c) the person was aged 58 at the effective date of the cessation election for the purpose of the definition of appropriate percentage in [section 88T(2A)](../../../act/public/1956/47-superannuation-act-1956.md#DLM447815) of the Act.
 
 (5) If the person dies before becoming entitled to the lump sum, the lump sum shall be payable to the person's spouse or partner or, if the person does not leave a spouse or partner, to that person's personal representatives in trust for the persons entitled to receive it under that person's will or under the Acts relating to the distribution of intestate estates.
 
@@ -689,7 +693,7 @@ In this Part, unless the context otherwise requires,—
 
 **earlier cessation election** means a cessation election that was made under [section 88HA(a) or (b)](../../../act/public/1956/47-superannuation-act-1956.md#DLM447765) of the Act before a transfer election was made
 
-**Police Superannuation Scheme** means the Police Superannuation Scheme registered under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) on 20 November 1992
+**Police Superannuation Scheme** means the Police Superannuation Scheme registered under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 on 20 November 1992
 
 **transfer date** means the date on which the transfer value is paid to the Police Superannuation Scheme under [regulation 34](#DLM203777)
 
@@ -871,12 +875,13 @@ A person may only make a transfer election,—
 - (a) accrued employer contributions at the appropriate rate of the person's gross salary that the the Authority determines under [section 95](../../../act/public/1956/47-superannuation-act-1956.md#DLM447993) of the Act; and
 - (b) accrued employee contributions of 7.5% of the person's gross salary.
 
-(5) **Increased by CPI** means increased by the percentage increase (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter that was published most recently before the transfer date exceeds the index number for the quarter ending immediately following the person's 50th birthday.
+(5) **Increased by CPI** means increased by the percentage increase (if any) as certified by the Government Statistician by which the all groups index number of the Consumers Price Index for the quarter that was published most recently before the transfer date exceeds the index number for the quarter ending immediately following the person's 50th birthday.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 36: added, on 1 August 2005, by [regulation 6](../2005/146-government-superannuation-fund-ceasing-contributions-amendment-regulations-2005.md#DLM332215) of the Government Superannuation Fund (Ceasing Contributions) Amendment Regulations 2005 (SR 2005/146).
 - Regulation 36(4)(a): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 36(5): amended, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -901,11 +906,12 @@ A person may only make a transfer election,—
 - (a) if the person had ceased to be a member of the Police by voluntary disengagement under [section 28D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958 on the effective date of the earlier cessation election; and
 - (b) if the person had elected to receive a refund payable under [section 88G(1)](../../../act/public/1956/47-superannuation-act-1956.md#DLM447757) of the Act.
 
-(4) **Increased by CPI** means increased by the percentage increase (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter that was published most recently before the transfer date exceeds the index number for the quarter ending immediately following the effective date of the earlier cessation election.
+(4) **Increased by CPI** means increased by the percentage increase (if any) as certified by the Government Statistician by which the all groups index number of the Consumers Price Index for the quarter that was published most recently before the transfer date exceeds the index number for the quarter ending immediately following the effective date of the earlier cessation election.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 37: added, on 1 August 2005, by [regulation 6](../2005/146-government-superannuation-fund-ceasing-contributions-amendment-regulations-2005.md#DLM332215) of the Government Superannuation Fund (Ceasing Contributions) Amendment Regulations 2005 (SR 2005/146).
+- Regulation 37(4): amended, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -927,12 +933,13 @@ A person may only make a transfer election,—
 - (a) accrued employer contributions at the appropriate rate of the person's gross salary that the the Authority determines under [section 95](../../../act/public/1956/47-superannuation-act-1956.md#DLM447993) of the Act; and
 - (b) accrued employee contributions of 7.5% of the person's gross salary.
 
-(5) **Increased by CPI** means increased by the percentage increase (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter that was published most recently before the transfer date exceeds the index number for the quarter ending immediately following the earlier of the date of the person's 50th birthday or the effective date of the earlier cessation election.
+(5) **Increased by CPI** means increased by the percentage increase (if any) as certified by the Government Statistician by which the all groups index number of the Consumers Price Index for the quarter that was published most recently before the transfer date exceeds the index number for the quarter ending immediately following the earlier of the date of the person's 50th birthday or the effective date of the earlier cessation election.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 38: added, on 1 August 2005, by [regulation 6](../2005/146-government-superannuation-fund-ceasing-contributions-amendment-regulations-2005.md#DLM332215) of the Government Superannuation Fund (Ceasing Contributions) Amendment Regulations 2005 (SR 2005/146).
 - Regulation 38(4)(a): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 38(5): amended, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -953,25 +960,29 @@ For the purpose of calculating the refund payable under [section 88G(1)](../../.
 
 Diane Wilderspin,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 31 August 1995.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Government Superannuation Fund (Ceasing Contributions) Regulations 1995 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Government Superannuation Fund (Ceasing Contributions) Regulations 1995 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
