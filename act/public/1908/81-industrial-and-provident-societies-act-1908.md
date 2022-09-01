@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 4 August 1908
 
@@ -788,7 +788,7 @@ With respect to the inspection of the affairs of registered societies the follow
 - (c) inspect and make records of any such registers, records, accounts, books, or papers; and
 - (d) for the purposes of making records thereof, take possession of and remove from the premises where they are kept, for such period of time as is reasonable in the circumstances, any such registers, records, accounts, books, or papers.
 
-(2) Nothing in subsection (1) limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
+(2) Nothing in subsection (1) limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
 
 (3) *\[Repealed\]*
 
@@ -821,6 +821,7 @@ With respect to the inspection of the affairs of registered societies the follow
 
 - Sections 13A and 13B were inserted, as from 14 October 1981, by section 5 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
 - This section was substituted, as from 6 December 1983, by section 2 Industrial and Provident Societies Amendment Act 1983 (1983 No 55).
+- Section 13A(2): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
 - Subsections (3), (6) and (8) were repealed, as from 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8).
 - Subsections (5)(a), (5)(b), and (7) were substituted, as from 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
@@ -1428,6 +1429,8 @@ This is a consolidation of the Industrial and Provident Societies Act 1908 that 
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
