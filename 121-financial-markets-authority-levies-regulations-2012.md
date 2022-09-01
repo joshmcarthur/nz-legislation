@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # Financial Markets Authority (Levies) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -52,22 +52,30 @@ These regulations come into force on 1 August 2012.
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**annual gross premium revenue** has the meaning given in [regulation 5](#DLM4491347)
+**annual gross premium revenue**, in relation to a person in class 3 or 3A, has the meaning given in [regulation 5](#DLM4491347)
 
 **authorised body** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act
 
+**balance date** has the same meaning as in [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**building society** has the same meaning as in [section 2(1)](../../../act/public/1965/22-building-societies-act-1965.md#DLM367774) of the Building Societies Act 1965
+
 **class** means a class of specified persons described in column 2, and identified by a number given in column 1, of the levies table
+
+**climate reporting entity** has the same meaning as in [section 461O(1) and (2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775093) of the FMC Act
 
 **conventional market** means a financial product market if—
 
 - (a) the operator has a licence to operate the market issued under [section 316](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091466) of the FMC Act; and
 - (b) the market is not a growth market
 
+**credit union** has the same meaning as in [section 2](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982
+
 **custodian** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act
 
 **debt collection costs**, in relation to a person, means costs actually incurred by the FMA in recovering, or attempting to recover, unpaid levy money that is payable by the person
 
-**debt security** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act
+**debt security** has the same meaning as in [section 8(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the FMC Act
 
 **DIMS** means a discretionary investment management service (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act)
 
@@ -77,6 +85,8 @@ These regulations come into force on 1 August 2012.
 
 - (a) provides a DIMS; but
 - (b) is not a licensed DIMS retail provider nor an authorised body providing the DIMS under a market services licence
+
+**equity security** has the same meaning as in [section 8(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the FMC Act
 
 **financial product market** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act
 
@@ -109,6 +119,8 @@ These regulations come into force on 1 August 2012.
 **licensed DIMS retail provider** means a person that holds a market services licence that covers the service of acting as a provider of a DIMS (including a person treated as holding a licence under [clause 84](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS466686) of Schedule 4 of the FMC Act) if that person provides a DIMS retail service (whether or not they also provide a DIMS that is not a retail service)
 
 **licensed financial advice provider** means a person that holds a market services licence that covers the service of acting as a provider of a financial advice service
+
+**licensed insurer** has the same meaning as in [section 6(1)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
 
 **licensed market operator** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act
 
@@ -153,7 +165,7 @@ These regulations come into force on 1 August 2012.
 - (a) issued to an auditor by an accredited body (under [section 11](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231440) of the Auditor Regulation Act 2011) or to an overseas auditor by the FMA (under [section 12](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231442) of that Act); and
 - (b) in respect of which information supplied to the Registrar of Companies is, or will be, confirmed by the accredited body or the FMA (as the case may be) in an annual confirmation made under [section 43](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231478) of the Auditor Regulation Act 2011
 
-**total assets** has the meaning given in [regulation 4](#DLM4491344)
+**total assets**, in relation to a person in class 2 or 2A, has the meaning given in [regulation 4](#DLM4491344)
 
 **total supervised interests** has the meaning given in [regulation 6](#DLM4491350).
 
@@ -164,18 +176,23 @@ These regulations come into force on 1 August 2012.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **annual gross premium revenue**: replaced, on 1 September 2022, by [regulation 4(2)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723199) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 3(1) **authorised body**: inserted, on 15 March 2021, by [regulation 4(2)](../2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md#LMS431884) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020 (LI 2020/318).
 - Regulation 3(1) **authorised dealer**: revoked, on 8 September 2017, by [regulation 4(1)](../2017/211-financial-markets-authority-levies-amendment-regulations-no-2-2017.md#DLM7384308) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2017 (LI 2017/211).
 - Regulation 3(1) **authorised futures dealer**: revoked, on 8 September 2017, by [regulation 4(1)](../2017/211-financial-markets-authority-levies-amendment-regulations-no-2-2017.md#DLM7384308) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2017 (LI 2017/211).
+- Regulation 3(1) **balance date**: inserted, on 1 September 2022, by [regulation 4(1)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723199) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Regulation 3(1) **building society**: inserted, on 1 September 2022, by [regulation 4(1)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723199) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Regulation 3(1) **climate reporting entity**: inserted, on 1 September 2022, by [regulation 4(1)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723199) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 3(1) **conventional market**: inserted, on 1 July 2020, by [regulation 4(3)](../2020/100-financial-markets-authority-levies-amendment-regulations-2020.md#LMS338267) of the Financial Markets Authority (Levies) Amendment Regulations 2020 (LI 2020/100).
+- Regulation 3(1) **credit union**: inserted, on 1 September 2022, by [regulation 4(1)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723199) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 3(1) **custodian**: replaced, on 15 March 2021, by [regulation 4(2)](../2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md#LMS431884) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020 (LI 2020/318).
 - Regulation 3(1) **debt collection costs**: inserted, on 8 September 2017, by [regulation 4(2)](../2017/211-financial-markets-authority-levies-amendment-regulations-no-2-2017.md#DLM7384308) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2017 (LI 2017/211).
-- Regulation 3(1) **debt security**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Regulation 3(1) **debt security**: amended, on 1 July 2020, by [regulation 4(4)](../2020/100-financial-markets-authority-levies-amendment-regulations-2020.md#LMS338267) of the Financial Markets Authority (Levies) Amendment Regulations 2020 (LI 2020/100).
+- Regulation 3(1) **debt security**: replaced, on 1 September 2022, by [regulation 4(3)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723199) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 3(1) **DIMS**: replaced, on 15 March 2021, by [regulation 4(2)](../2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md#LMS431884) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020 (LI 2020/318).
 - Regulation 3(1) **DIMS retail provider**: revoked, on 15 March 2021, by [regulation 4(1)](../2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md#LMS431884) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020 (LI 2020/318).
 - Regulation 3(1) **DIMS retail service**: replaced, on 15 March 2021, by [regulation 4(2)](../2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md#LMS431884) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020 (LI 2020/318).
 - Regulation 3(1) **DIMS wholesale provider**: replaced, on 15 March 2021, by [regulation 4(2)](../2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md#LMS431884) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020 (LI 2020/318).
+- Regulation 3(1) **equity security**: inserted, on 1 September 2022, by [regulation 4(1)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723199) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 3(1) **financial product market**: inserted, on 1 July 2020, by [regulation 4(3)](../2020/100-financial-markets-authority-levies-amendment-regulations-2020.md#LMS338267) of the Financial Markets Authority (Levies) Amendment Regulations 2020 (LI 2020/100).
 - Regulation 3(1) **FMC Act**: inserted, on 1 July 2020, by [regulation 4(3)](../2020/100-financial-markets-authority-levies-amendment-regulations-2020.md#LMS338267) of the Financial Markets Authority (Levies) Amendment Regulations 2020 (LI 2020/100).
 - Regulation 3(1) **FMC offer**: revoked, on 1 July 2020, by [regulation 4(1)](../2020/100-financial-markets-authority-levies-amendment-regulations-2020.md#LMS338267) of the Financial Markets Authority (Levies) Amendment Regulations 2020 (LI 2020/100).
@@ -190,6 +207,7 @@ These regulations come into force on 1 August 2012.
 - Regulation 3(1) **levies table**: amended, on 1 April 2014, by [regulation 4(2)](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942608) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
 - Regulation 3(1) **licensed DIMS retail provider**: inserted, on 15 March 2021, by [regulation 4(2)](../2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md#LMS431884) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020 (LI 2020/318).
 - Regulation 3(1) **licensed financial advice provider**: inserted, on 15 March 2021, by [regulation 4(2)](../2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md#LMS431884) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020 (LI 2020/318).
+- Regulation 3(1) **licensed insurer**: inserted, on 1 September 2022, by [regulation 4(1)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723199) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 3(1) **licensed market operator**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3(1) **licensed market operator**: amended, on 1 July 2020, by [regulation 4(4)](../2020/100-financial-markets-authority-levies-amendment-regulations-2020.md#LMS338267) of the Financial Markets Authority (Levies) Amendment Regulations 2020 (LI 2020/100).
 - Regulation 3(1) **licensed NBDT**: inserted, on 1 May 2015, by [regulation 13(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288755) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
@@ -218,6 +236,7 @@ These regulations come into force on 1 August 2012.
 - Regulation 3(1) **security**: revoked, on 1 December 2014, by [regulation 4(4)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3(1) **STSS Act**: revoked, on 1 December 2014, by [regulation 4(5)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3(1) **superannuation trustee**: revoked, on 8 September 2017, by [regulation 4(1)](../2017/211-financial-markets-authority-levies-amendment-regulations-no-2-2017.md#DLM7384308) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2017 (LI 2017/211).
+- Regulation 3(1) **total assets**: replaced, on 1 September 2022, by [regulation 4(4)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723199) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 3(1) **total managed assets**: revoked, on 15 March 2021, by [regulation 4(1)](../2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md#LMS431884) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020 (LI 2020/318).
 - Regulation 3(2): inserted, on 1 July 2020, by [regulation 4(5)](../2020/100-financial-markets-authority-levies-amendment-regulations-2020.md#LMS338267) of the Financial Markets Authority (Levies) Amendment Regulations 2020 (LI 2020/100).
 - Regulation 3(2): amended, on 15 March 2021, by [regulation 4(4)](../2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md#LMS431884) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020 (LI 2020/318).
@@ -226,12 +245,12 @@ These regulations come into force on 1 August 2012.
 
 <a id="DLM4491344"></a>
 
-#### 4 Meaning of total assets (class 2)
+#### 4 Meaning of total assets (classes 2 and 2A)
 
 (1) In these regulations, **total assets**,—
 
-- (a) in relation to a registered bank in class 2, means the total assets of the banking group of the bank as reported in the bank's most recent disclosure statement published for the purpose of [section 81](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387) of the Banking (Prudential Supervision) Act 1989; and
-- (b) in relation to a licensed NBDT in class 2, means the total assets of the licensed NBDT and its guaranteeing subsidiaries (if any) as reported in the most recent audited financial statements (which may be interim financial statements), prepared in accordance with GAAP, for the licensed NBDT and its guaranteeing subsidiaries (if any).
+- (a) in relation to a registered bank in class 2 or 2A, means the total assets of the banking group of the bank as reported in the bank's most recent disclosure statement published for the purpose of [section 81](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387) of the Banking (Prudential Supervision) Act 1989; and
+- (b) in relation to a licensed NBDT in class 2 or 2A, means the total assets of the licensed NBDT and its guaranteeing subsidiaries (if any) as reported in the most recent audited financial statements (which may be interim financial statements), prepared in accordance with GAAP, for the licensed NBDT and its guaranteeing subsidiaries (if any).
 
 (2) If the licensed NBDT is an overseas company, the financial statements referred to in subclause (1)(b) must be financial statements for the licensed NBDT’s New Zealand business prepared, in accordance with GAAP, as if the licensed NBDT and its guaranteeing subsidiaries (if any) were companies formed and registered in New Zealand.
 
@@ -239,7 +258,10 @@ These regulations come into force on 1 August 2012.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4 heading: amended, on 1 September 2022, by [regulation 5(1)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723200) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Regulation 4(1)(a): amended, on 1 September 2022, by [regulation 5(2)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723200) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 4(1)(a): amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Regulation 4(1)(b): amended, on 1 September 2022, by [regulation 5(2)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723200) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 4(1)(b): amended, on 1 May 2015, by [regulation 14(1)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288759) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 4(1)(b): amended, on 1 May 2015, by [regulation 14(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288759) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 4(2): amended, on 1 May 2015, by [regulation 14(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288759) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
@@ -250,9 +272,9 @@ These regulations come into force on 1 August 2012.
 
 <a id="DLM4491347"></a>
 
-#### 5 Meaning of annual gross premium revenue (class 3)
+#### 5 Meaning of annual gross premium revenue (classes 3 and 3A)
 
-(1) In these regulations, **annual gross premium revenue**, in relation to a person in class 3, means the premium revenue for a financial year, before the deduction of any reinsurance premiums, of the person and its subsidiaries (if any)—
+(1) In these regulations, **annual gross premium revenue**, in relation to a person in class 3 or 3A, means the premium revenue for a financial year, before the deduction of any reinsurance premiums, of the person and its subsidiaries (if any)—
 
 - (a) as reported in the most recent audited financial statements, prepared in accordance with GAAP, for the person and its subsidiaries (if any); or
 - (b) if there are no such financial statements, as calculated—
@@ -265,6 +287,8 @@ These regulations come into force on 1 August 2012.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5 heading: amended, on 1 September 2022, by [regulation 6(1)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723201) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Regulation 5(1): amended, on 1 September 2022, by [regulation 6(2)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723201) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 5(3): replaced, on 1 April 2014, by [regulation 5](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942614) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
 
 </details>
@@ -455,25 +479,76 @@ A person that is included in 2 or more classes must, under [section 68(7)](../..
 
 #### 12 Payment of levies by persons in group
 
-(1) This regulation applies to—
+(1) This regulation applies to each of the following:
 
 - (a) a person in class 2 that is in a group that includes 1 or more other persons that are also in class 2:
-- (b) a person in class 3 that is in a group that includes 1 or more other persons that are also in class 3.
+- (b) a person in class 2A that is in a group that includes 1 or more other persons that are also in class 2A:
+- (c) a person in class 3 that is in a group that includes 1 or more other persons that are also in class 3:
+- (d) a person in class 3A that is in a group that includes 1 or more other persons that are also in class 3A.
 
 (2) Despite [regulation 8](#DLM4491356),—
 
 - (a) the persons in the group are jointly and severally liable to pay only 1 levy in the class; and
 - (b) the amount of the levy is,—
-  - (i) for class 2, the amount that would be payable by a person in class 2 if the person's total assets equalled the consolidated total assets of all the persons in the group that are included in class 2; and
-  - (ii) for class 3, the amount that would be payable by a person in class 3 if the person's annual gross premium revenue equalled the consolidated annual gross premium revenue of all the persons in the group that are included in class 3; and
+  - (i) for class 2, the amount that would be payable by a person in class 2 if the person’s total assets equalled the consolidated total assets of all the persons in the group that are included in class 2; and
+  - (ii) for class 2A, the amount that would be payable by a person in class 2A if the person’s total assets equalled the consolidated total assets of all the persons in the group that are included in class 2A; and
+  - (iii) for class 3, the amount that would be payable by a person in class 3 if the person’s annual gross premium revenue equalled the consolidated annual gross premium revenue of all the persons in the group that are included in class 3; and
+  - (iv) for class 3A, the amount that would be payable by a person in class 3A if the person’s annual gross premium revenue equalled the consolidated annual gross premium revenue of all the persons in the group that are included in class 3A; and
 - (c) the levy must be paid at the time of the leviable event for whichever person in the class is to pay the levy on behalf of the group (as notified to the Registrar of Financial Service Providers under the [Financial Service Providers (Registration) Regulations 2020](../2020/316-financial-service-providers-registration-regulations-2020.md#LMS252643)).
 
 (3) In this regulation, **group** has the same meaning as in [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(2)(c): amended, on 15 March 2021, by [regulation 9](../2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md#LMS431898) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020 (LI 2020/318).
-- Regulation 12(3): replaced, on 1 April 2014, by [regulation 6](../2014/49-financial-markets-authority-levies-amendment-regulations-2014.md#DLM5942616) of the Financial Markets Authority (Levies) Amendment Regulations 2014 (LI 2014/49).
+- Regulation 12: replaced, on 1 September 2022, by [regulation 7](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723210) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+
+</details>
+
+<a id="LMS834502"></a>
+
+#### 12A Levy calculation for climate reporting entities (class 16)
+
+(1) This regulation applies to a person in class 16.
+
+(2) The amount of the levy is one of the following amounts (whichever applicable amount is the greatest):
+
+- (a) if the person is a registered bank, credit union, or building society (**A**) that is large in respect of its most recently completed accounting period (as determined under [section 461Q](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775150) of the FMC Act),—
+  - (i) $50,600 if, as at the balance date of either of the 2 accounting periods that precede A’s most recently completed accounting period, A’s relevant total assets exceeded $10 billion; or
+  - (ii) if subparagraph (i) does not apply, $24,150:
+- (b) if the person is a large manager (**A**) in respect of its most recently completed accounting period (as determined under [section 461S](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775154) of the FMC Act),—
+  - (i) $39,100 if, as at the balance date of either of the 2 accounting periods that precede A’s most recently completed accounting period, the total assets of the schemes referred to in [section 461S(1)(a) and (b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775154) of the FMC Act exceeded $10 billion; or
+  - (ii) if subparagraph (i) does not apply, $17,250:
+- (c) if the person is a large licensed insurer (**A**) in respect of its most recently completed accounting period (as determined under [section 461Q](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775150) of the FMC Act),—
+  - (i) $6,670 if either of the circumstances set out in subclause (3) apply; or
+  - (ii) if subparagraph (i) does not apply, $3,105:
+- (d) if the person is a large listed issuer in respect of its most recently completed accounting period (as determined under [section 461P(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775095) of the FMC Act), $1,840.
+
+(3) For the purposes of subclause (2)(c)(i), the circumstances are that,—
+
+- (a) as at the balance date of either of the 2 accounting periods that precede A’s most recently completed accounting period, A’s relevant total assets exceeded $1 billion; or
+- (b) in either of the 2 accounting periods that precede A’s most recently completed accounting period, A’s annual gross premium revenue exceeded $1 billion.
+
+(4) For the purposes of subclauses (2)(a)(i) and (3), **relevant total assets** means—
+
+- (a) the total assets of A and A’s subsidiaries (if any); or
+- (b) if A is an overseas company, the total assets of A’s New Zealand business or its group’s New Zealand business, calculated as if the New Zealand business were an entity (and determined after applying the financial reporting standard (or part of a standard) referred to in [section 461Q(5)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775150) of the FMC Act (if any)).
+
+(5) For the purposes of subclause (3), **annual gross premium revenue** means—
+
+- (a) the annual gross premium revenue of A and A’s subsidiaries (if any); or
+- (b) if A is an overseas company, the annual gross premium revenue of A’s New Zealand business or its group’s New Zealand business, calculated as if the New Zealand business were an entity (and determined after applying the financial reporting standard (or part of a standard) referred to in [section 461Q(5)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775150) of the FMC Act (if any)).
+
+(6) For the purposes of subclause (2)(b),—
+
+**scheme** has the same meaning as in [section 461S(7)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775154) of the FMC Act
+
+**total assets** has the same meaning as in [section 461S(6)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775154) of the FMC Act.
+
+(7) Subclause (2)(d) does not apply to a listed issuer (**A**) that is, in respect of A’s most recently completed accounting period, an excluded listed issuer (as defined in [section 461P(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775095) of the FMC Act).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12A: inserted, on 1 September 2022, by [regulation 7](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723210) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 
 </details>
 
@@ -481,17 +556,22 @@ A person that is included in 2 or more classes must, under [section 68(7)](../..
 
 #### 13 Requirements relating to FMA invoicing for levies
 
-(1) This regulation applies to a levy, or any part of a levy, payable by a person in class 8, 8A, 10, 10A, or 13 on being issued with an invoice under this regulation.
+(1) This regulation applies to a levy, or any part of a levy, payable by a person in class 8, 8A, 10, 10A, 13, or 16 on being issued with an invoice under this regulation.
 
 (2) The FMA must issue an annual invoice to a person in class 8 or 8A for the levy (other than any debt collection costs) as soon as practicable after the end of a financial year of the licensed market operator with which the person has a listing agreement.
 
 (3) The FMA must issue an annual invoice to a person in class 13 for the levy (other than any debt collection costs), and the invoice may be issued before or after the FMA makes the annual confirmation required by [section 43](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231478) of the Auditor Regulation Act 2011.
 
-(4) The FMA may issue 1 or more invoices to a person in class 8, 8A, 10, 10A, or 13 for any debt collection costs included in the levy at any time after the costs to which the invoice relates have been incurred.
+(4) The FMA must issue an invoice to a person in class 16 for the levy (other than any debt collection costs) as soon as practicable after 31 December each year.
+
+(5) The FMA may issue 1 or more invoices to a person in class 8, 8A, 10, 10A, 13, or 16 for any debt collection costs included in the levy at any time after the costs to which the invoice relates have been incurred.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13: replaced, on 1 July 2020, by [regulation 10](../2020/100-financial-markets-authority-levies-amendment-regulations-2020.md#LMS337825) of the Financial Markets Authority (Levies) Amendment Regulations 2020 (LI 2020/100).
+- Regulation 13(1): amended, on 1 September 2022, by [regulation 8(1)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723211) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Regulation 13(4): replaced, on 1 September 2022, by [regulation 8(2)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723211) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Regulation 13(5): inserted, on 1 September 2022, by [regulation 8(2)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723211) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 
 </details>
 
@@ -499,7 +579,7 @@ A person that is included in 2 or more classes must, under [section 68(7)](../..
 
 #### 14 FMA may waive levy in whole or in part
 
-(1) This regulation applies to a levy payable by a person in any of classes 1 to 13.
+(1) This regulation applies to a levy payable by a person in any of classes 1 to 13 and 16.
 
 (2) The FMA may waive the levy, in whole or in part, if the FMA is satisfied that the exceptional circumstances or characteristics of the person, when compared with the circumstances or characteristics of other persons in the class of specified persons for which the levy is payable, would make it inequitable for the person to pay the levy.
 
@@ -511,6 +591,12 @@ A person that is included in 2 or more classes must, under [section 68(7)](../..
 - (b) publish the decision, and the FMA's reasons for the decision (including why the waiver is appropriate), on an Internet site maintained by or on behalf of the FMA.
 
 (5) A notification in the *Gazette* for the purposes of subclause (4)(a) need not include the reasons for the decision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): amended, on 1 September 2022, by [regulation 9](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723212) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+
+</details>
 
 <a id="DLM6357905"></a>
 
@@ -605,6 +691,72 @@ In [clause 2](#DLM6077631), **amendment regulations** means the [Financial Marke
 
 </details>
 
+### Provisions relating to Financial Markets Authority (Levies) Amendment Regulations 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: inserted, on 1 September 2022, by [regulation 10](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723223) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+
+</details>
+
+<a id="LMS834526"></a>
+
+#### 4 Interpretation
+
+In this clause and [clauses 5](#LMS834527) and [6](#LMS834528),—
+
+**amendment Act** means the [Financial Markets (Conduct of Institutions) Amendment Act 2022](../../../act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262878)
+
+**financial institution** has the same meaning as in section 446E of the FMC Act (as to be inserted by [section 12](../../../act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the amendment Act)
+
+**Lloyd’s underwriter** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act (as to be amended by [section 5(2)](../../../act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the amendment Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 1 September 2022, by [regulation 10](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723223) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+
+</details>
+
+<a id="LMS834527"></a>
+
+#### 5 Liability for class 2A levy before main commencement of Financial Markets (Conduct of Institutions) Amendment Act 2022
+
+(1) This clause applies to a registered FSP that is—
+
+- (a) a registered bank or licensed NBDT; and
+- (b) a financial institution.
+
+(2) On and after 1 September 2022, a person to whom this clause applies is liable to pay the levy for class 2A.
+
+(3) For the purposes of subclause (2), any provisions of the amendment Act relevant to class 2A that are not yet in force must be treated as if they were in force (including the requirement to hold, or be authorised under, a market services licence to act as a financial institution).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 1 September 2022, by [regulation 10](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723223) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+
+</details>
+
+<a id="LMS834528"></a>
+
+#### 6 Liability for class 3A levy before main commencement of Financial Markets (Conduct of Institutions) Amendment Act 2022
+
+(1) This clause applies to a registered FSP that is—
+
+- (a) a licensed insurer; and
+- (b) a financial institution.
+
+(2) However, this clause does not apply to a licensed insurer in its capacity as a Lloyd’s underwriter.
+
+(3) On and after 1 September 2022, a person to whom this clause applies is liable to pay the levy for class 3A.
+
+(4) For the purposes of subclause (2), any provisions of the amendment Act relevant to class 3A that are not yet in force must be treated as if they were in force (including the requirement to hold, or be authorised under, a market services licence to act as a financial institution).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 1 September 2022, by [regulation 10](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723223) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+
+</details>
+
 <a id="DLM4491364"></a>
 
 ## Schedule 2 Levies
@@ -620,8 +772,10 @@ In [clause 2](#DLM6077631), **amendment regulations** means the [Financial Marke
 | **Column 1**<br>**Class** | **Column 2**<br>**Description** | **Column 3**<br>**Leviable event** | **Column 4**<br>**Collector** | **Column 5**<br>**Amount of levy** |
 | --- | --- | --- | --- | --- |
 | 1 | Persons that apply under [section 15](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109513) of the FSP Act to be a registered FSP | Making the application | Registrar of Financial Service Providers | $690 |
-| 2 | Registered FSPs that are registered banks or licensed NBDTs | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the person's total assets—<br>- (a) exceed $50 billion, $1,299,500; or<br>- (b) exceed $10 billion but do not exceed $50 billion, $402,500; or<br>- (c) exceed $2 billion but do not exceed $10 billion, $109,250; or<br>- (d) exceed $1 billion but do not exceed $2 billion, $52,900; or<br>- (e) exceed $500 million but do not exceed $1 billion, $19,550; or<br>- (f) exceed $40 million but do not exceed $500 million, $12,075; or<br>- (g) do not exceed $40 million, $3,450 |
-| 3 | Registered FSPs that are licensed insurers (as defined in the [Insurance (Prudential Supervision) Act 2010](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100)) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the person's annual gross premium revenue—<br>- (a) exceeds $1 billion, $552,000; or<br>- (b) exceeds $500 million but does not exceed $1 billion, $425,500; or<br>- (c) exceeds $250 million but does not exceed $500 million, $156,400; or<br>- (d) exceeds $100 million but does not exceed $250 million, $108,100; or<br>- (e) exceeds $50 million but does not exceed $100 million, $57,500; or<br>- (f) exceeds $10 million but does not exceed $50 million, $23,000; or<br>- (g) does not exceed $10 million, $5,980 |
+| 2 | Registered FSPs that are registered banks or licensed NBDTs (other than persons included in class 2A) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the person's total assets—<br>- (a) exceed $50 billion, $1,299,500; or<br>- (b) exceed $10 billion but do not exceed $50 billion, $402,500; or<br>- (c) exceed $2 billion but do not exceed $10 billion, $109,250; or<br>- (d) exceed $1 billion but do not exceed $2 billion, $52,900; or<br>- (e) exceed $500 million but do not exceed $1 billion, $19,550; or<br>- (f) exceed $40 million but do not exceed $500 million, $12,075; or<br>- (g) do not exceed $40 million, $3,450 |
+| 2A | Registered FSPs that—<br>- (a) are registered banks or licensed NBDTs; and<br>- (b) in order to provide the service referred to in [section 388(ca)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the FMC Act, are required to hold, or be authorised to provide the service under, a market services licence | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the person’s total assets—<br>- (a) exceed $50 billion, $2,121,750; or<br>- (b) exceed $10 billion but do not exceed $50 billion, $644,000; or<br>- (c) exceed $2 billion but do not exceed $10 billion, $169,050; or<br>- (d) exceed $1 billion but do not exceed $2 billion, $71,300; or<br>- (e) exceed $500 million but do not exceed $1 billion, $25,990; or<br>- (f) exceed $40 million but do not exceed $500 million, $13,340; or<br>- (g) do not exceed $40 million, $3,818 |
+| 3 | Registered FSPs that are licensed insurers (other than persons included in class 3A) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the person's annual gross premium revenue—<br>- (a) exceeds $1 billion, $552,000; or<br>- (b) exceeds $500 million but does not exceed $1 billion, $425,500; or<br>- (c) exceeds $250 million but does not exceed $500 million, $156,400; or<br>- (d) exceeds $100 million but does not exceed $250 million, $108,100; or<br>- (e) exceeds $50 million but does not exceed $100 million, $57,500; or<br>- (f) exceeds $10 million but does not exceed $50 million, $23,000; or<br>- (g) does not exceed $10 million, $5,980 |
+| 3A | Registered FSPs that—<br>- (a) are licensed insurers; and<br>- (b) in order to provide the service referred to in [section 388(ca](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564)) of the FMC Act, are required to hold, or be authorised to provide the service under, a market services licence | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the person’s annual gross premium revenue—<br>- (a) exceeds $1 billion, $776,250; or<br>- (b) exceeds $500 million but does not exceed $1 billion, $568,100; or<br>- (c) exceeds $250 million but does not exceed $500 million, $205,850; or<br>- (d) exceeds $100 million but does not exceed $250 million, $141,450; or<br>- (e) exceeds $50 million but does not exceed $100 million, $72,450; or<br>- (f) exceeds $10 million but does not exceed $50 million, $26,450; or<br>- (g) does not exceed $10 million, $6,946 |
 | 4 | Registered FSPs that are supervisors licensed under the FMS Act in respect of the supervision of debt securities or managed investment products in registered schemes (or both) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the person's total supervised interests—<br>- (a) exceed $5 billion, $304,750; or<br>- (b) exceed $1 billion but do not exceed $5 billion, $140,300; or<br>- (c) exceed $100 million but do not exceed $1 billion, $44,850; or<br>- (d) do not exceed $100 million, $13,800 |
 | 5 | Registered FSPs that are managers<br>This class does not apply to the extent that the manager is an authorised body providing the service referred to in [section 388(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the FMC Act under a market services licence held by another person (but subject to [regulation 7(1)(a)(ii)](#DLM4491353)) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the relevant total managed assets—<br>- (a) exceed $15 billion, $770,500; or<br>- (b) exceed $10 billion but do not exceed $15 billion, $649,750; or<br>- (c) exceed $5 billion but do not exceed $10 billion, $460,000; or<br>- (d) exceed $2 billion but do not exceed $5 billion, $235,750; or<br>- (e) exceed $1 billion but do not exceed $2 billion, $149,500; or<br>- (f) exceed $500 million but do not exceed $1 billion, $86,250; or<br>- (g) exceed $250 million but do not exceed $500 million, $50,600; or<br>- (h) exceed $100 million but do not exceed $250 million, $36,800; or<br>- (i) exceed $20 million but do not exceed $100 million, $10,350; or<br>- (j) exceed $1 but do not exceed $20 million, $2,415 |
 | 6 | Registered FSPs that are—<br>- (a) entities (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act) that undertook trading activities on licensed markets in the year ending on the date of the leviable event; or<br>- (b) contributory mortgage brokers (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978); or<br>- (c) persons registered for the financial service described in [section 5(1)(k)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the FSP Act, other than—<br>- (i) persons included in class 6A, 6B, 6C, or 6D; and<br>- (ii) authorised bodies that only provide the service under a market services licence held by a person in class 6A or 6D; and<br>- (iii) DIMS wholesale providers; or<br>- (d) persons that hold a market services licence that covers the service of acting as a derivatives issuer in respect of a regulated offer of derivatives (as those terms are defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | One of the following amounts (being whichever applicable amount is the greatest):<br>- (a) if the person is an entity authorised to undertake trading activities on licensed markets, $9,545:<br>- (b) if the person is a contributory mortgage broker, $4,025:<br>- (c) if the person is registered for the financial service described in [section 5(1)(k)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the FSP Act, $11,960 (but this paragraph does not apply to entities authorised to undertake trading activities on licensed markets):<br>- (d) if the person holds a market service licence that covers the service of acting as a derivatives issuer in respect of a regulated offer of derivatives, $20,930 |
@@ -644,6 +798,17 @@ In [clause 2](#DLM6077631), **amendment regulations** means the [Financial Marke
 | 13 | Overseas auditors holding a specified licence (as defined in [regulation 3(1)](#DLM4491307)) | Being issued with an invoice under [regulation 13](#DLM4491362) | FMA | $6,555 plus any debt collection costs incurred in relation to the person |
 | 14 | Persons that make an application for registration or incorporation under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the application | The person to whom the application is made | $25 |
 | 15 | Persons that are registered or incorporated, and required to make an annual return, under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the annual return | The person to whom the annual return is made | $25 |
+| 16 | Persons that are climate reporting entities in respect of their most recently completed accounting period | Being issued with an invoice under [regulation 13](#DLM4491362) | FMA | The amount calculated in accordance with [regulation 12A](#LMS834502) plus any debt collection costs incurred in relation to the person |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 September 2022, by [regulation 11(a)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723224) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Schedule 2: amended, on 1 September 2022, by [regulation 11(b)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723224) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Schedule 2: amended, on 1 September 2022, by [regulation 11(c)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723224) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Schedule 2: amended, on 1 September 2022, by [regulation 11(d)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723224) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Schedule 2: amended, on 1 September 2022, by [regulation 11(e)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723224) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -668,6 +833,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Financial Markets Authority (Levies) Amendment Regulations 2022](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723172) (SL 2022/230)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
