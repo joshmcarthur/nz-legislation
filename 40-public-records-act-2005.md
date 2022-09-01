@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Public Records Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 September 2022
 
 **Assent:** 20 April 2005
 
@@ -210,7 +210,7 @@ In this Act, unless the context otherwise requires,—
 
 **standards** means the standards issued by the Chief Archivist under [section 27](#DLM345747)
 
-**Statistician** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975
+**Statistician** has the meaning given to it in [section 6](../2022/39-data-and-statistics-act-2022.md#LMS418588) of the Data and Statistics Act 2022
 
 **student** means a person enrolled at a tertiary education institution
 
@@ -228,6 +228,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **public office** paragraph (c)(ia): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **public office** paragraph (c)(x): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **public office** paragraph (c)(xa): inserted, on 21 November 2016, by [section 28](../2015/63-harmful-digital-communications-act-2015.md#DLM6124419) of the Harmful Digital Communications Act 2015 (2015 No 63).
+- Section 4 **Statistician**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
 
@@ -623,20 +624,16 @@ In relation to the performance of his or her functions and duties and to the exe
 
 (1) The requirement to transfer public records under [section 21(1)](#DLM345737) does not apply—
 
-- (a) to public records that are individual schedules provided to the Statistician under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975; or
+- (a) *\[Repealed\]*
 - (b) if the administrative head of the controlling public office and the Chief Archivist have agreed in writing that the transfer of the public records may be deferred for a specified period on any conditions that the administrative head and the Chief Archivist consider appropriate; or
 - (c) to public records that are in electronic form, if the Chief Archivist instructs the controlling public office in writing to continue to maintain and control those records after the expiry of the 25-year period; or
 - (d) if a responsible Minister, after consultation with the Minister, certifies that—
   - (i) 1 or more of the circumstances referred to in subsection (6) applies in respect of a public record; and
   - (ii) the transfer of the public record may be deferred for a specified period.
 
-(2) In subsection (1)(a), **schedule** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975.
+(2) *\[Repealed\]*
 
-(3) In the case of public records referred to in subsection (1)(a), the records—
-
-- (a) must be transferred to the control of the Chief Archivist and the possession of Archives New Zealand after a period of 100 years from the day appointed by the Governor-General by Proclamation under [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975; and
-- (b) are subject to [sections 37D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) and [37DA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975; and
-- (c) are not subject to [Part 3](#DLM345769).
+(3) *\[Repealed\]*
 
 (4) An agreement entered into under subsection (1)(b) may be renewed for further specified periods by agreement between the administrative head of the controlling public office and the Chief Archivist.
 
@@ -662,6 +659,9 @@ In relation to the performance of his or her functions and duties and to the exe
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1)(a): repealed, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 22(2): repealed, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 22(3): repealed, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 22(5)(b): amended, on 1 February 2011, by [section 13](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431130) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 
 </details>
@@ -1660,6 +1660,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
