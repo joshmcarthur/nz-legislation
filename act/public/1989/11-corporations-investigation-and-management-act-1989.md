@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 22 March 1989
 
@@ -1552,7 +1552,7 @@ Every person who commits an offence against this Act for which no penalty is pro
 
 (6) Nothing in the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) shall apply to a company that is subject to statutory management.
 
-(7) Nothing in any enactment other than the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) shall require a corporation that is subject to statutory management or a statutory manager to file any annual or other return.
+(7) Nothing in any enactment other than the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572) shall require a corporation that is subject to statutory management or a statutory manager to file any annual or other return.
 
 <details><summary>Amendment history</summary>
 
@@ -1563,6 +1563,7 @@ Every person who commits an offence against this Act for which no penalty is pro
 - Section 71(4): repealed, on 1 July 1994, by section 4 of the Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
 - Section 71(5): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 71(5): amended, on 18 June 2007, by [section 17](../2006/62-companies-amendment-act-no-2-2006.md#DLM392177) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 71(7): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 71(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -1573,7 +1574,7 @@ Every person who commits an offence against this Act for which no penalty is pro
 
 (1) The Governor-General may, from time to time, by Order in Council, declare that the provisions of any enactment that require a corporation that is subject to statutory management, or a statutory manager, to file any annual or other return shall not apply to that corporation or statutory manager.
 
-(2) No such order shall exclude the application of any provision of the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+(2) No such order shall exclude the application of any provision of the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572) or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 (3) Any such order may apply—
 
@@ -1606,6 +1607,7 @@ Every person who commits an offence against this Act for which no penalty is pro
 <details><summary>Amendment history</summary>
 
 - Section 71A: inserted, on 1 July 1994, by section 5 of the Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
+- Section 71A(2): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 71A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 71A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -1753,6 +1755,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
