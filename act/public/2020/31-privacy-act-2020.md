@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 30 June 2020
 
@@ -774,7 +774,7 @@ An action taken by an agency in relation to information held overseas does not b
 
 (2) An action taken by an agency does not breach IPPs 1 to 5, 7 to 10, or 13 if the action is authorised or required by or under New Zealand law.
 
-1993 No 28 s 7(1), (2), (4)
+1993 No 28 [s 7(1), (2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <a id="LMS265985"></a>
 
@@ -782,7 +782,7 @@ An action taken by an agency in relation to information held overseas does not b
 
 IPPs 1 to 4 do not apply to personal information collected before 1 July 1993.
 
-1993 No 28 s 8(1)
+1993 No 28 [s 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <a id="LMS265445"></a>
 
@@ -792,7 +792,7 @@ IPPs 1 to 4 do not apply to personal information collected before 1 July 1993.
 
 (2) However, IPP 13(2) applies to the assignment of a unique identifier on or after 1 July 1993 even if the unique identifier assigned is the same as that assigned by another agency before that date.
 
-1993 No 28 s 8(5), (6)
+1993 No 28 [s 8(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <a id="LMS23347"></a>
 
@@ -810,7 +810,7 @@ IPPs 1 to 4 do not apply to personal information collected before 1 July 1993.
 
 (3) However, the exemptions in subsections (1) and (2) do not apply if the collection, use, or disclosure of the personal information would be highly offensive to a reasonable person.
 
-1993 No 28 s 56
+1993 No 28 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <a id="LMS23348"></a>
 
@@ -818,7 +818,7 @@ IPPs 1 to 4 do not apply to personal information collected before 1 July 1993.
 
 IPPs 2, 3, and 4(b) do not apply to personal information collected by an intelligence and security agency.
 
-1993 No 28 s 57
+1993 No 28 [s 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <a id="LMS23349"></a>
 
@@ -839,9 +839,15 @@ IPPs 2, 3, and 4(b) do not apply to personal information collected by an intelli
   - (iii) a person or body appointed under any Act to inquire into a specified matter; or
 - (e) personal information contained in a video record made under the [Evidence Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) or any copy or transcript of the video record.
 
-(2) IPP 7 does not apply to personal information collected by Statistics New Zealand under the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
+(2) IPP 7 does not apply to personal information collected by the Government Statistician under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
 
 1993 No 28 [ss 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 <a id="LMS23350"></a>
 
@@ -5131,6 +5137,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
