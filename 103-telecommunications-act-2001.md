@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 September 2022
 
 **Assent:** 19 December 2001
 
@@ -159,7 +159,7 @@ In this Act, unless the context otherwise requires,—
 - (a) Chorus’s unbundled bitstream access:
 - (b) Chorus’s unbundled copper low frequency service
 
-**CPI** means the Consumers Price Index (All Groups) published by Statistics New Zealand
+**CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
 
 **deemed TSO instrument** has the meaning set out in [section 71](#DLM126862)
 
@@ -432,7 +432,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **Commission’s Internet site**: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5 **constitution of Telecom**: repealed, on 1 July 2011, by [section 4(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387322) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 **copper fixed line access services**: inserted, on 13 November 2018, by [section 4(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111362) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
-- Section 5 **CPI**: inserted, on 1 July 2011, by [section 4(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387322) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 **CPI**: replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 5 **document**: inserted, on 13 November 2018, by [section 4(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111362) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 **Estimates**: inserted, on 13 November 2018, by [section 4(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111362) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 **existing residential line**: inserted, on 1 July 2011, by [section 4(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387322) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
@@ -14293,7 +14293,7 @@ In this schedule, unless the context otherwise requires,—
 - (e) efficiency:
 - (f) effectiveness.
 
-2010 No 116 s 5
+2010 No 116 Schedule 4 [cl 5](../2010/116-electricity-industry-act-2010.md#DLM2634713)
 
 <details><summary>Amendment history</summary>
 
@@ -14319,7 +14319,7 @@ In this schedule, unless the context otherwise requires,—
 
 (4) The Minister may approve a scheme if there is already another approved scheme, but in that case the approval does not take effect until the approval of the other scheme is withdrawn.
 
-2010 No 116 s 6
+2010 No 116 Schedule 4 [cl 6](../2010/116-electricity-industry-act-2010.md#DLM2634714)
 
 <details><summary>Amendment history</summary>
 
@@ -14336,7 +14336,7 @@ The Minister must, as soon as practicable after deciding an application,—
 - (a) notify the applicant of the decision; and
 - (b) if the decision is to approve the application, ensure that the approval is publicised.
 
-2010 No 116 s 7
+2010 No 116 Schedule 4 [cl 7](../2010/116-electricity-industry-act-2010.md#DLM2634715)
 
 <details><summary>Amendment history</summary>
 
@@ -14359,7 +14359,7 @@ The Minister must, as soon as practicable after deciding an application,—
 
 (4) The Minister may decline approval for a rule change only on the grounds that, if the rules were changed as proposed, they would not comply with the principles listed in [clause 4(2)](#DLM7243024) or the purpose in [clause 1](#DLM7243005).
 
-2010 No 116 s 8
+2010 No 116 Schedule 4 [cl 8](../2010/116-electricity-industry-act-2010.md#DLM3019770)
 
 <details><summary>Amendment history</summary>
 
@@ -14397,7 +14397,7 @@ The Minister must, as soon as practicable after deciding an application,—
 - (a) notify all members of the Minister's intention to withdraw approval of the scheme; or
 - (b) provide the Minister with a list of the names and business addresses of current members so that the Minister can, if the Minister wishes, notify all members of the Minister's intention to withdraw the scheme's approval.
 
-2010 No 116 s 9
+2010 No 116 Schedule 4 [cl 9](../2010/116-electricity-industry-act-2010.md#DLM2634716)
 
 <details><summary>Amendment history</summary>
 
@@ -14413,7 +14413,7 @@ The Minister must, as soon as practicable after deciding an application,—
 
 (2) The Minister must consider any objection that is received before the end of the notice period.
 
-2010 No 116 s 10
+2010 No 116 Schedule 4 [cl 10](../2010/116-electricity-industry-act-2010.md#DLM2634717)
 
 <details><summary>Amendment history</summary>
 
@@ -14431,7 +14431,7 @@ The Minister must, as soon as practicable after deciding an application,—
 
 (3) The Minister must, as soon as practicable, withdraw the approval of an approved dispute resolution scheme if the provider requests that it be withdrawn, in which case the scheme is no longer approved from the date that is 6 months after the date of withdrawal of approval.
 
-2010 No 116 s 11
+2010 No 116 Schedule 4 [cl 11](../2010/116-electricity-industry-act-2010.md#DLM2634718)
 
 <details><summary>Amendment history</summary>
 
@@ -14448,7 +14448,7 @@ On the date that the withdrawal of approval of a scheme takes effect, the member
 - (a) any other approved scheme that is approved with effect from that date; or
 - (b) the regulated scheme.
 
-2010 No 116 s 12
+2010 No 116 Schedule 4 [cl 12](../2010/116-electricity-industry-act-2010.md#DLM2634719)
 
 <details><summary>Amendment history</summary>
 
@@ -14489,7 +14489,7 @@ On the date that the withdrawal of approval of a scheme takes effect, the member
 
 (2) The responsible person of the approved scheme must publicise the rules.
 
-2010 No 116 s 13
+2010 No 116 Schedule 4 [cl 13](../2010/116-electricity-industry-act-2010.md#DLM2634721)
 
 <details><summary>Amendment history</summary>
 
@@ -14503,7 +14503,7 @@ On the date that the withdrawal of approval of a scheme takes effect, the member
 
 The provider of the approved scheme must maintain and publicise a list of current members of the scheme.
 
-2010 No 116 s 14
+2010 No 116 Schedule 4 [cl 14](../2010/116-electricity-industry-act-2010.md#DLM2634722)
 
 <details><summary>Amendment history</summary>
 
@@ -14519,7 +14519,7 @@ The provider of the approved scheme must maintain and publicise a list of curren
 
 (2) The report may be of an independent review or a review by the provider, whichever the Minister thinks appropriate, having regard to all the circumstances at the time, including the likely costs associated with an independent review and whether those are justified, having regard to the scheme’s operations and performance.
 
-2010 No 116 s 15
+2010 No 116 Schedule 4 [cl 15](../2010/116-electricity-industry-act-2010.md#DLM2634723)
 
 <details><summary>Amendment history</summary>
 
@@ -14538,7 +14538,7 @@ The provider of the approved scheme must maintain and publicise a list of curren
 
 (2) Nothing in this clause or [clause 14](#DLM7243035) authorises a breach of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any obligation of confidentiality.
 
-2010 No 116 s 17
+2010 No 116 Schedule 4 [cl 17](../2010/116-electricity-industry-act-2010.md#DLM2634725)
 
 <details><summary>Amendment history</summary>
 
@@ -14575,7 +14575,7 @@ The provider of the approved scheme must maintain and publicise a list of curren
 
 (5) Regulations under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-2010 No 116 [s 18](../2010/116-electricity-industry-act-2010.md#DLM2634342)
+2010 No 116 Schedule 4 [cl 18](../2010/116-electricity-industry-act-2010.md#DLM3252404)
 
 **Example**
 
@@ -14607,7 +14607,7 @@ The provider of the approved scheme must maintain and publicise a list of curren
 
 (3) An order under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-2010 No 116 [s 19](../2010/116-electricity-industry-act-2010.md#DLM2634345)
+2010 No 116 Schedule 4 [cl 19](../2010/116-electricity-industry-act-2010.md#DLM3252405)
 
 **Example**
 
@@ -14634,7 +14634,7 @@ The provider of the approved scheme must maintain and publicise a list of curren
 
 (2) Nothing in this clause limits the grounds on which the Minister may otherwise recommend the revocation of any appointment.
 
-2010 No 116 s 20
+2010 No 116 Schedule 4 [cl 20](../2010/116-electricity-industry-act-2010.md#DLM3252406)
 
 <details><summary>Amendment history</summary>
 
@@ -15225,6 +15225,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
