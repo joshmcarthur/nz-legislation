@@ -9,11 +9,25 @@ assent: "2011-08-29"
 
 # Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/64/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/64/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2022
 
 **Assent:** 29 August 2011
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by Statistics New Zealand and the Parliamentary Counsel Office.
+
+<details><summary>Amendment history</summary>
+
+- Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011: repealed, on 1 September 2022, pursuant to [section 102](../2022/39-data-and-statistics-act-2022.md#LMS450682) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -109,12 +123,22 @@ The following sections are inserted after [section 8A](https://github.com/joshmc
 >
 > (3) A delegation made by a Chief Parliamentary Counsel who has ceased to hold office continues to have effect as if made by the successor in office of that Chief Parliamentary Counsel.
 
-**Legislative history**
+**Notes**
 
-2011-08-09 Introduction (Bill 313–1)
+### 1 General
 
-2011-08-16 First reading, second reading, committee of the whole House, and third reading
+This is a consolidation of the Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2011-08-29 Royal assent
+### 2 Legal status
 
-This Act is administered by Statistics New Zealand and the Parliamentary Counsel Office.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 102](../2022/39-data-and-statistics-act-2022.md#LMS450682)
