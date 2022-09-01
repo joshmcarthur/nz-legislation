@@ -9,9 +9,9 @@ assent: "1990-09-07"
 
 # Commodity Levies Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2022-09-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 September 2022
 
 **Assent:** 7 September 1990
 
@@ -157,17 +157,53 @@ This Act binds the Crown.
 - (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
 - (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
-2023-07-01
+2027-07-01
 
-[Commodity Levies (Winegrapes) Order 2022](../../../secondary-legislation/pco-drafted/2022/110-commodity-levies-winegrapes-order-2022.md#LMS668657)
+[Commodity Levies (Passionfruit) Order 2026](../../../secondary-legislation/pco-drafted/2026/203-commodity-levies-passionfruit-order-2026.md#LMS1608226)
 
-Must be confirmed before the close of 30th June 2023.
+This order deemed revoked on the close of 30 June 2027 unless confirmed prior to that date.
 
-2023-07-01
+2027-07-01
 
-[Wine (Grape Wine Levy) Order 2022](../../../secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md#LMS668543)
+[Commodity Levies (Summerfruit) Order 2026](../../../secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md#LMS1623054)
 
-Must be confirmed by an Act of Parliament before the close of 30th June 2023; see subpart 3 of part 5 of the Legislation Act 2019.
+This order deemed revoked on the close of 30 June 2027 unless confirmed prior to that date.
+
+2027-01-01
+
+[Commodity Levies (Citrus Fruit) Order 2025](../../../secondary-legislation/pco-drafted/2025/254-commodity-levies-citrus-fruit-order-2025.md#LMS1469263)
+
+This order deemed revoked on the close of 31 December 2026 unless confirmed prior to that date.
+
+2027-01-01
+
+[Commodity Levies (Harvested Wood Material) Order 2025](../../../secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md#LMS1510843)
+
+This order deemed revoked on the close of 31 December 2026 unless confirmed prior to that date.
+
+2027-01-01
+
+[Commodity Levies (Blackcurrants) Order 2025](../../../secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md#LMS1465388)
+
+This order deemed revoked on the close of 31 December 2026 unless confirmed prior to that date.
+
+2027-07-01
+
+[Commodity Levies (Strawberries) Order 2026](../../../secondary-legislation/pco-drafted/2026/28-commodity-levies-strawberries-order-2026.md#LMS1572466)
+
+This order deemed revoked on the close of 30 June 2027 unless confirmed prior to that date.
+
+2027-07-01
+
+[Commodity Levies (Wheat Grain) Order 2026](../../../secondary-legislation/pco-drafted/2026/193-commodity-levies-wheat-grain-order-2026.md#LMS1621732)
+
+This order deemed revoked on the close of 30 June 2027 unless confirmed prior to that date.
+
+2027-07-01
+
+[Commodity Levies (Non-proprietary Herbage Seeds) Order 2026](../../../secondary-legislation/pco-drafted/2026/194-commodity-levies-non-proprietary-herbage-seeds-order-2026.md#LMS1621933)
+
+This order deemed revoked on the close of 30 June 2027 unless confirmed prior to that date.
 
 **Example**
 
@@ -343,7 +379,7 @@ Must be confirmed by an Act of Parliament before the close of 30th June 2023; se
 
 #### 7 Effect of orders
 
-Where a levy order has been made imposing on any commodity a levy payable to any industry organisation, the following provisions shall, in accordance with the order, apply:
+(1) Where a levy order has been made imposing on any commodity a levy payable to any industry organisation, the following provisions shall, in accordance with the order, apply:
 
 - (a) every person responsible for paying the levy to the organisation shall do so:
 - (b) the organisation may recover the levy from any person responsible for paying it to the organisation—
@@ -365,6 +401,14 @@ Where a levy order has been made imposing on any commodity a levy payable to any
 - (e) where a person who has paid the levy to the organisation is not the person primarily responsible for paying it, the former may recover the amount paid from the latter—
   - (i) by deducting it from any amount the former owes the latter; or
   - (ii) as a debt due in any court of competent jurisdiction.
+
+(2) Nothing in a levy order limits or prevents the provision of information to the Government Statistician for the production of official statistics or research under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+
+</details>
 
 <a id="DLM227333"></a>
 
@@ -448,18 +492,6 @@ Every levy order shall provide for—
 (1) The Minister on whose recommendation a levy order was made must indicate the Minister's intentions with regard to the levy order continuing in force by publishing a notice in the *Gazette* at least 6 months before the deadline that applies under [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019 (the **6-month date**).
 
 (2) However, subsection (1) does not apply if the levy order has already been revoked, disallowed under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298430) of Part 5 of the Legislation Act 2019, or confirmed by an Act before the 6-month date.
-
-2023-01-01
-
-[Wine (Non-grape Wine Levy) Order 2021](../../../secondary-legislation/pco-drafted/2021/273-wine-non-grape-wine-levy-order-2021.md#LMS546189)
-
-This order deemed revoked on close of 31 December 2022 unless confirmed prior to that date.
-
-2023-01-01
-
-[Commodity Levies (Meat) Order 2021](../../../secondary-legislation/pco-drafted/2021/336-commodity-levies-meat-order-2021.md#LMS553250)
-
-This order deemed revoked on close of 31 December 2022 unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -667,11 +699,11 @@ If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Conf
 
 If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(k)\] this order will be deemed to be revoked on 9 June 2025, unless revoked earlier or further extended.
 
-2025-06-14
+2030-06-14
 
 [Commodity Levies (Mussels, Oysters, and Salmon) Order 2019](../../../secondary-legislation/pco-drafted/2019/100-commodity-levies-mussels-oysters-and-salmon-order-2019.md#LMS193715)
 
-If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(l)\] this order will be deemed to be revoked on the close of 13 June 2025, unless revoked earlier or further extended.
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(l)\] this order will be deemed to be revoked on the close of 13 June 2025, unless revoked earlier or further extended. Extended by SL 2024/69 (inserting clause 2A in principal).
 
 2025-09-30
 
@@ -737,7 +769,181 @@ If confirmed this order will be deemed to be revoked on the close of 6 January 2
 
 [Wine (Non-grape Wine Levy) Order 2021](../../../secondary-legislation/pco-drafted/2021/273-wine-non-grape-wine-levy-order-2021.md#LMS546189)
 
-If confirmed, this order will be deemed to be revoked on the close of 8 November 2027 (6 years from the date of commencement), unless revoked earlier or further extended \[note: differs from exp note wording; interpretation of Act took precedence\].
+If confirmed, this order will be deemed to be revoked on the close of 8 November 2027 (6 years from the date of commencement), unless revoked earlier or further extended \[note: differs from exp note wording; interpretation of Act took precedence\]. Order confirmed on 17 December 2022 by section 13 of the Secondary Legislation Confirmation Act 2022. Checked date of 9/11/2027 of being revoked and this date is correct (Doreen 13/1/23)
+
+2027-12-07
+
+[Commodity Levies (Meat) Order 2021](../../../secondary-legislation/pco-drafted/2021/336-commodity-levies-meat-order-2021.md#LMS553250)
+
+If confirmed, this order will be deemed to be revoked on the close of 7 December 2027 (6 years from the date of commencement), unless revoked earlier or further extended. Order confirmed on 17 December 2022 by section 9 of the Secondary Legislation Confirmation Act 2022.
+
+2028-05-30
+
+[Commodity Levies (Winegrapes) Order 2022](../../../secondary-legislation/pco-drafted/2022/110-commodity-levies-winegrapes-order-2022.md#LMS668657)
+
+If confirmed, this order will be deemed to be revoked on the close of 29 May 2028 (6 years from the date of commencement), unless revoked earlier or further extended. Order confirmed on 17 December 2022 by section 17 of the Secondary Legislation Confirmation Act 2022.
+
+2028-05-30
+
+[Wine (Grape Wine Levy) Order 2022](../../../secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md#LMS668543)
+
+If confirmed, this order will be deemed to be revoked on the close of 29 May 2028 (6 years from the date of commencement), unless revoked earlier or further extended. Order confirmed on 17 December 2022 by section 24(a) of the Secondary Legislation Confirmation Act 2022. Checked date of 30/05/2028 of being revoked and this date is correct (Doreen 13/1/23)
+
+2028-09-19
+
+[Commodity Levies (Eggs) Order 2022](../../../secondary-legislation/pco-drafted/2022/228-commodity-levies-eggs-order-2022.md#LMS723006)
+
+If confirmed, this order will be deemed to be revoked on the close of 18 September 2028 (6 years from the date of commencement), unless revoked earlier or further extended. Order confirmed on 23 December 2023 by section 8(a) of the Secondary Legislation Confirmation Act 2023. Checked date of 19/9/2028 of being revoked and this date is correct (Doreen 4/1/23)
+
+2029-02-01
+
+[Commodity Levies (Paua) Amendment Order 2022](../../../secondary-legislation/pco-drafted/2022/305-commodity-levies-paua-amendment-order-2022.md#LMS782575)
+
+If confirmed, this order will be deemed to be revoked on the close of 31 January 2029 (6 years from the date of commencement (1 February 2023)), unless revoked earlier or further extended. Order confirmed on 23 December 2023 by section 8(b) of the Secondary Legislation Confirmation Act 2023. Checked date of 1/2/2029 of being revoked and this date is correct (Doreen 4/1/23)
+
+2029-10-01
+
+[Commodity Levies (Rock Lobster) Order 2023](../../../secondary-legislation/pco-drafted/2023/138-commodity-levies-rock-lobster-order-2023.md#LMS851424)
+
+If confirmed, this order will be deemed to be revoked on the close of 30 September 2029 (6 years from the date of commencement — 1 October 2023), unless revoked earlier or further extended. Order confirmed on 23 December 2023 by section 8(c) of the Secondary Legislation Confirmation Act 2023. revoked date of 1 October 2029 has been checked and it is correct (Doreen 4/1/23)
+
+2030-02-28
+
+[Commodity Levies (Kiwifruit) Order 2024](../../../secondary-legislation/pco-drafted/2024/1-commodity-levies-kiwifruit-order-2024.md#LMS932170)
+
+If confirmed, \[order confirmed 24 December 2024 by Subordinate Legislation Confirmation Act 2024 by section 8(c)\] this order will be deemed to be revoked on the close of 27 February 2030 (6 years from the date of commencement — 28 February 2024), unless revoked earlier or further extended.
+
+2030-07-01
+
+[Commodity Levies (Arable Crops) Order 2024](../../../secondary-legislation/pco-drafted/2024/66-commodity-levies-arable-crops-order-2024.md#LMS942429)
+
+If confirmed, \[order confirmed 24 December 2024 by Subordinate Legislation Confirmation Act 2024 by section 8(a)\] this order will be deemed to be revoked on the close of 30 June 2030 (6 years from the date of commencement — 1 July 2024), unless revoked earlier or further extended.
+
+2030-07-01
+
+[Commodity Levies (Maize) Order 2024](../../../secondary-legislation/pco-drafted/2024/67-commodity-levies-maize-order-2024.md#LMS956644)
+
+If confirmed, \[order confirmed 24 December 2024 by Subordinate Legislation Confirmation Act 2024 by section 8(d)\] this order will be deemed to be revoked on the close of 30 June 2030 (6 years from the date of commencement — 1 July 2024), unless revoked earlier or further extended.
+
+2030-07-01
+
+[Commodity Levies (Cereal Silage) Order 2024](../../../secondary-legislation/pco-drafted/2024/68-commodity-levies-cereal-silage-order-2024.md#LMS957263)
+
+If confirmed, \[order confirmed 24 December 2024 by Subordinate Legislation Confirmation Act 2024 by section 8(b)\] this order will be deemed to be revoked on the close of 30 June 2030 (6 years from the date of commencement — 1 July 2024), unless revoked earlier or further extended.
+
+2030-06-13
+
+[Commodity Levies (Mussels, Oysters, and Salmon) Amendment Order 2024](../../../secondary-legislation/pco-drafted/2024/69-commodity-levies-mussels-oysters-and-salmon-amendment-order-2024.md#LMS944285)
+
+If confirmed, \[order confirmed 24 December 2024 by Subordinate Legislation Confirmation Act 2024 by section 8(e)\] this order will be deemed to be revoked on 13 June 2030 (6 years from the date of commencement — 13 June 2024), unless revoked earlier or further extended.
+
+2030-09-07
+
+[Commodity Levies (Paeonies) Order 2024](../../../secondary-legislation/pco-drafted/2024/132-commodity-levies-paeonies-order-2024.md#LMS969346)
+
+If confirmed, this order will be deemed to be revoked on the close of 6 September 2030 (6 years from the date of commencement —7 September 2024), unless revoked earlier or further extended.
+
+2030-10-01
+
+[Commodity Levies (Foveaux Strait Dredge Oysters) Order 2024](../../../secondary-legislation/pco-drafted/2024/147-commodity-levies-foveaux-strait-dredge-oysters-order-2024.md#LMS978646)
+
+If confirmed, this order will be deemed to be revoked on the close of 30 September 2030 (6 years from the date of commencement —1 October 2024), unless revoked earlier or further extended.
+
+2031-01-17
+
+[Commodity Levies (Apples and Pears) Order 2024](../../../secondary-legislation/pco-drafted/2024/233-commodity-levies-apples-and-pears-order-2024.md#LMS999376)
+
+If confirmed, this order will be deemed to be revoked on the close of 16 January 2031 (6 years from the date of commencement —17 January 2025), unless revoked earlier or further extended.
+
+2031-04-01
+
+[Commodity Levies (Fresh Tomatoes) Order 2024](../../../secondary-legislation/pco-drafted/2024/256-commodity-levies-fresh-tomatoes-order-2024.md#LMS1010567)
+
+If confirmed, this order will be deemed to be revoked on the close of 31 March 2031 (6 years from the date of commencement —1 April 2025), unless revoked earlier or further extended.
+
+2031-04-01
+
+[Commodity Levies (Fresh Vegetables) Order 2024](../../../secondary-legislation/pco-drafted/2024/257-commodity-levies-fresh-vegetables-order-2024.md#LMS1009477)
+
+If confirmed, this order will be deemed to be revoked on the close of 31 March 2031 (6 years from the date of commencement —1 April 2025), unless revoked earlier or further extended.
+
+2031-04-01
+
+[Commodity Levies (Process Vegetables) Order 2024](../../../secondary-legislation/pco-drafted/2024/258-commodity-levies-process-vegetables-order-2024.md#LMS1011311)
+
+If confirmed, this order will be deemed to be revoked on the close of 31 March 2031 (6 years from the date of commencement —1 April 2025), unless revoked earlier or further extended.
+
+2031-04-01
+
+[Commodity Levies (Vegetables and Fruit) Order 2024](../../../secondary-legislation/pco-drafted/2024/259-commodity-levies-vegetables-and-fruit-order-2024.md#LMS1010689)
+
+If confirmed, this order will be revoked on the close of 12 May 2031 (6 years from the date of commencement —1 April 2025), unless revoked earlier or further extended.
+
+2031-05-13
+
+[Commodity Levies (Onions) Order 2025](../../../secondary-legislation/pco-drafted/2025/57-commodity-levies-onions-order-2025.md#LMS1031829)
+
+If confirmed, this order will be revoked on the close of 12 May 2031 (6 years from commencement), unless sooner revoked/extended.
+
+2031-06-10
+
+[Commodity Levies (Avocados) Order 2025](../../../secondary-legislation/pco-drafted/2025/58-commodity-levies-avocados-order-2025.md#LMS1032640)
+
+If confirmed, this order will be revoked on the close of 9 June 2031 (6 years from commencement), unless sooner revoked/extended.
+
+2031-06-10
+
+[Commodity Levies (Potatoes) Order 2025](../../../secondary-legislation/pco-drafted/2025/59-commodity-levies-potatoes-order-2025.md#LMS1032110)
+
+If confirmed, this order will be revoked on the close of 9 June 2031 (6 years from commencement), unless sooner revoked/extended.
+
+2031-10-01
+
+[Commodity Levies (Blackcurrants) Order 2025](../../../secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md#LMS1465388)
+
+If confirmed, this order will be revoked on the close of 30 September 2031 (6 years from commencement), unless sooner revoked/extended.
+
+2031-11-18
+
+[Commodity Levies (Harvested Wood Material) Order 2025](../../../secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md#LMS1510843)
+
+If confirmed, this order will be revoked on the close of 17 November 2031 (6 years from commencement), unless sooner revoked/extended.
+
+2032-02-24
+
+[Commodity Levies (Citrus Fruit) Order 2025](../../../secondary-legislation/pco-drafted/2025/254-commodity-levies-citrus-fruit-order-2025.md#LMS1469263)
+
+If confirmed, this order will be revoked on the close of 23 February 2032 (6 years from commencement), unless sooner revoked/extended.
+
+2032-04-01
+
+[Commodity Levies (Strawberries) Order 2026](../../../secondary-legislation/pco-drafted/2026/28-commodity-levies-strawberries-order-2026.md#LMS1572466)
+
+If confirmed, this order will be revoked on the close of 31 March 2032 (6 years from commencement), unless sooner revoked/extended.
+
+2032-08-11
+
+[Commodity Levies (Wheat Grain) Order 2026](../../../secondary-legislation/pco-drafted/2026/193-commodity-levies-wheat-grain-order-2026.md#LMS1621732)
+
+If confirmed, this order will be revoked on the close of 10 August 2032 (6 years from commencement), unless sooner revoked/extended.
+
+2032-08-11
+
+[Commodity Levies (Passionfruit) Order 2026](../../../secondary-legislation/pco-drafted/2026/203-commodity-levies-passionfruit-order-2026.md#LMS1608226)
+
+If confirmed, this order will be revoked on the close of 10 August 2032 (6 years from commencement), unless sooner revoked/extended.
+
+2032-08-18
+
+[Commodity Levies (Summerfruit) Order 2026](../../../secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md#LMS1623054)
+
+If confirmed, this order will be revoked on the close of 17 August 2032 (6 years from commencement), unless sooner revoked/extended.
+
+2032-12-08
+
+[Commodity Levies (Non-proprietary Herbage Seeds) Order 2026](../../../secondary-legislation/pco-drafted/2026/194-commodity-levies-non-proprietary-herbage-seeds-order-2026.md#LMS1621933)
+
+If confirmed, this order will be revoked on the close of 7 December 2032 (6 years from commencement), unless sooner revoked/extended.
 
 **Example**
 
@@ -1076,6 +1282,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
