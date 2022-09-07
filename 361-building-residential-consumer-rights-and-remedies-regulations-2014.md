@@ -10,7 +10,9 @@ gazetted: "2014-12-04"
 
 # Building (Residential Consumer Rights and Remedies) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/361/en/2017-01-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/361/en/2022-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 September 2022
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 1st day of December 2014
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Pursuant to [sections 362D](../../../act/public/2004/72-building-act-2004.md#DLM6371121), [362F](../../../act/public/2004/72-building-act-2004.md#DLM6371124), [362G](../../../act/public/2004/72-building-act-2004.md#DLM6371125), [362T](../../../act/public/2004/72-building-act-2004.md#DLM6371148), and [402](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building and Housing, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+Pursuant to [sections 362D](../../../act/public/2004/72-building-act-2004.md#DLM6371121), [362F](../../../act/public/2004/72-building-act-2004.md#DLM6371124), [362G](../../../act/public/2004/72-building-act-2004.md#DLM6371125), [362T](../../../act/public/2004/72-building-act-2004.md#DLM6371148), and [402](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building and Housing, makes the following regulations.
 
 **Regulations**
 
@@ -46,6 +54,18 @@ In these regulations, unless the context otherwise requires,—
 
 **prescribed minimum price** means the amount specified in [regulation 4](#DLM6322575).
 
+<a id="LMS749234"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions (if any) set out in [Schedule 1AA](#LMS750127) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 7 September 2022, by [regulation 4](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698552) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
+
+</details>
+
 ### Residential building contracts
 
 <a id="DLM6322575"></a>
@@ -70,7 +90,13 @@ In these regulations, unless the context otherwise requires,—
 - (a) the price for the building work is not less than the prescribed minimum price; or
 - (b) the client requests either the disclosure information or the checklist.
 
-(3) Despite [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999, the forms of the prescribed disclosure information and prescribed checklist may not contain any differences from the forms that are prescribed in [Schedules 1](#DLM6322521) and [2](#DLM6322523).
+(3) Despite [section 52](../../../act/public/2019/58-legislation-act-2019.md#DLM7298312) of the Legislation Act 2019, the forms of the prescribed disclosure information and prescribed checklist may not contain any differences from the forms that are prescribed in [Schedules 1](#DLM6322521) and [2](#DLM6322523).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3): amended, on 7 September 2022, by [regulation 5](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698553) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
+
+</details>
 
 <a id="DLM6322532"></a>
 
@@ -110,6 +136,19 @@ In these regulations, unless the context otherwise requires,—
 - (o) dispute resolution procedures; and
 - (p) an acknowledgement that the building contractor has supplied, and the client has received, the disclosure information and checklist prescribed in [regulation 5](#DLM6322528).
 
+(3) However, if the only building work that is the subject of the residential building contract is the manufacture of a modular component,—
+
+- (a) subclause (2)(c) and (e) does not apply; but
+- (b) the contract must contain—
+  - (i) the address of the place where the modular component will be manufactured (if different to the physical address of the manufacturer required by subclause (2)(b)(i)); and
+  - (ii) the address (or location description) of the site where the modular component will be installed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(3): inserted, on 7 September 2022, by [regulation 6](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698554) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
+
+</details>
+
 <a id="DLM6322548"></a>
 
 #### 7 Prescribed clauses deemed to be included in oral residential building contracts for prescribed minimum price or more
@@ -117,6 +156,14 @@ In these regulations, unless the context otherwise requires,—
 (1) This regulation applies to a residential building contract where the price for the building work is not less than the prescribed minimum price if there is no written contract as required under [section 362F](../../../act/public/2004/72-building-act-2004.md#DLM6371124) of the Act.
 
 (2) The contract is deemed to include the terms prescribed in [Schedule 3](#DLM6322530).
+
+(3) However, if the only building work that is the subject of the residential building contract is the manufacture of a modular component, [clauses 1](#DLM6322534) and [2](#DLM6322579) of Schedule 3 are not deemed to be included in that contract.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(3): inserted, on 7 September 2022, by [regulation 7](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698555) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
+
+</details>
 
 <a id="DLM6322558"></a>
 
@@ -132,6 +179,14 @@ In these regulations, unless the context otherwise requires,—
 - (d) the terms in [clause 5](#DLM6322544) of Schedule 3 if the contract does not contain terms specifying which person or persons will carry out or supervise the building work:
 - (e) the terms in [clause 6](#DLM6322546) of Schedule 3 if the contract does not contain dispute resolution procedures:
 - (f) the terms in [clause 7](#DLM6322548) of Schedule 3 if the contract does not contain terms prescribing how notices are to be given under the contract.
+
+(3) Subclause (2)(a) does not apply if the only building work that is the subject of the residential building contract is the manufacture of a modular component.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(3): inserted, on 7 September 2022, by [regulation 8](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698556) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
+
+</details>
 
 <a id="DLM6322576"></a>
 
@@ -149,6 +204,18 @@ For the purposes of [section 362T](../../../act/public/2004/72-building-act-2004
 - (c) information about the processes and materials that must be used to maintain elements of the building work if—
   - (i) maintenance is required to meet the durability requirements of the building code; or
   - (ii) the validity of any applicable guarantee or warranty could be affected by how and whether maintenance is carried out.
+
+<a id="LMS750127"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS749234)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 7 September 2022, by [regulation 9](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698557) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
+
+</details>
 
 <a id="DLM6322521"></a>
 
@@ -180,6 +247,8 @@ Email address:
 | --- |
 | \*Select one. |
 
+<a id="LMS750170"></a>
+
 ###### Key contact person (if identified at the time when this information is provided)
 
 *(Information about the key contact person, being a person who will manage or supervise the building work and who is available to the client to discuss any aspect of the building project)*
@@ -190,13 +259,22 @@ Telephone number:
 
 Mobile telephone number:
 
-Role in the building project (for example, “project manager”, “site foreman”):
+\*Role in the building project (for example, “project manager”, “site foreperson”):
 
-Relevant qualifications, skills, and experience:
+\*Relevant qualifications, skills, and experience:
 
-Licensed building practitioner number (if any):
+\*Licensed building practitioner number (if any):
+
+†MCM registration number:
+
+†\[Postal\] address of manufacturing site:
 
 **Note**: The building contractor must notify the client if the key contact person changes.
+
+|  |
+| --- |
+| \*Omit if the only building work that is the subject of the residential building contract is the manufacture of a modular component. |
+| †Include only if the building work that is the subject of the residential building contract includes the manufacture of a modular component. |
 
 ###### Insurance policies
 
@@ -224,6 +302,12 @@ Period of guarantee or warranty cover:
 
 Limits or exclusions on cover, if any:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 7 September 2022, by [regulation 10](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698560) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
+
+</details>
+
 <a id="DLM6322523"></a>
 
 ## Schedule 2 Prescribed checklist
@@ -239,7 +323,7 @@ A building contractor is required to provide you with this checklist and other p
 
 The building contractor is the person or company you have asked to do building work for you.
 
-The building contractor may not be an actual builder. The building contractor could be a plumber, an electrician, or any other tradesperson who is doing some building work for you and whom you are dealing with directly.
+The building contractor may not be an actual builder. The building contractor could be a plumber, an electrician, or any other tradesperson who is doing some building work for you and whom you are dealing with directly. If the building work is or includes the manufacture of a modular component, the building contractor will be the modular component manufacturer.
 
 | **Steps**<br>(*See notes below*) |  | **Completed**<br>(*Tick when completed*) |
 | --- | --- | --- |
@@ -257,15 +341,17 @@ The building contractor may not be an actual builder. The building contractor co
 
 *All building work must comply with the provisions of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035). You can find a copy of the Building Act 2004 on the New Zealand Legislation website: http://www.legislation.govt.nz*
 
-Building work is any work done in relation to the construction or alteration of a building. This includes any work done on your home or other structure, such as a garage, retaining walls, and fences. It also includes work like painting, decorating, and landscaping if it is part of the construction or alteration of a building.
+Building work is any work done in relation to the construction or alteration of a building. This includes any work done on your home or other structure, such as a garage, retaining walls, and fences. It includes the manufacture of a modular component. It also includes work like painting, decorating, and landscaping if it is part of the construction or alteration of a building.
 
 However, if the only work you are getting done is redecorating and there is no construction or alteration work involved, it is not building work. If landscaping work does not include any structures (eg, pergolas or retaining walls), it is also not building work.
 
-###### All building work requires a building consent unless it is exempt under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035).
+###### All building work requires a building consent unless it is exempt under the Building Act 2004.
 
 Generally, only simple or low-risk work is exempt from the requirement to have a building consent. Certain gas and electrical work is also exempt. For more information, go to http://www.building.govt.nz
 
 Building work that is significant or of higher risk (such as structural alterations) requires a building consent and must be carried out or supervised by a licensed building practitioner. For more information on these requirements, go to http://www.building.govt.nz
+
+Modular components manufactured by a registered MCM still require a consent if they are designed by someone other than the registered MCM (for example, by an architect or a draftsperson). If a modular component is designed and manufactured by a registered MCM who is certified to design and manufacture the component then building consent is not required. Building consent will be required for the installation of the modular component on the site. For more information on the modular component manufacturer scheme, go to https://www.building.govt.nz
 
 ###### Step 2—Agree on project structure and management
 
@@ -294,7 +380,8 @@ You should—
 - find out if the building contractor is a licensed building practitioner or has other appropriate qualifications. For more information about licensed building practitioners, go to http://www.building.govt.nz
 - determine whether the building contractor has sufficient insurance to cover the work while it is being carried out:
 - ask about the building contractor’s employees and what sub-contractors the building contractor will use on the project:
-- if the building contractor is a company, look up its company records on the Companies Office’s Internet site. If your search raises concerns, ask the building contractor to explain.
+- if the building contractor is a company, look up its company records on the Companies Office’s Internet site. If your search raises concerns, ask the building contractor to explain:
+- if the building work is or includes the manufacture of a modular component, look up the details of the modular component manufacturer on the register of modular component manufacturers.
 
 ###### Step 4—Agree on price and payments
 
@@ -345,6 +432,15 @@ If you fail to make a payment when it is due, the building contractor might star
 ###### Further information
 
 For more information, go to http://www.building.govt.nz or call the Ministry of Business, Innovation, and Employment on 0800 242 243.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 7 September 2022, by [regulation 11(1)](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698561) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
+- Schedule 2: amended, on 7 September 2022, by [regulation 11(2)](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698561) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
+- Schedule 2: amended, on 7 September 2022, by [regulation 11(3)](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698561) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
+- Schedule 2: amended, on 7 September 2022, by [regulation 11(4)](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698561) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
+
+</details>
 
 <a id="DLM6322530"></a>
 
@@ -475,35 +571,26 @@ the building contractor must, within 10 working days after receiving the client'
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6322584"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 January 2015, are the Building (Residential Consumer Rights and Remedies) Regulations 2014. For the purposes of [Part 4A](../../../act/public/2004/72-building-act-2004.md#DLM6371106) of the Building Act 2004 (the **Act**), which concerns consumer rights and remedies in relation to residential building work, these regulations prescribe—
-
-- the minimum price for residential building contracts for building work that must be in writing, must be dated, and must contain certain minimum content:
-- a checklist and certain disclosure information that must be provided by a building contractor to a client—
-  - if the client requests it; or
-  - if the building work is for not less than the prescribed minimum price:
-- minimum content for residential building contracts for not less than the prescribed minimum price:
-- implied terms for residential building contracts for not less than the prescribed minimum price where the contract does not contain the prescribed minimum content:
-- information and documentation that must be provided by a building contractor to a client on the completion of building work.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced regulatory impact statements in July and November 2010 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-Copies of these regulatory impact statements can be found at—
-
-- http://www.mbie.govt.nz/publications-research/publications/building-and-construction/ris-bar-proposals-for-reform-agency.pdf
-- http://www.mbie.govt.nz/publications-research/publications/building-and-construction/ris-dbh-bar-ensuring-complaince-consumer-protection-nov10.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris/pdfs/ris-dbh-bar2-jul10.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris/pdfs/ris-dbh-barcp2-nov10.pdf
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 December 2014.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Building (Residential Consumer Rights and Remedies) Regulations 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698545) (SL 2022/174)
