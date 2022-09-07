@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2022-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 7 September 2022
 
 **Assent:** 5 April 2012
 
@@ -6806,6 +6806,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [118(1)](../1993/95-biosecurity-act-1993.md#DLM316318) | Person exercising power of search conferred by [section 111](../1993/95-biosecurity-act-1993.md#DLM316300) of Biosecurity Act 1993 may seize things | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 | [Boxing and Wrestling Act 1981](../1981/28-boxing-and-wrestling-act-1981.md#DLM44851) | [9](../1981/28-boxing-and-wrestling-act-1981.md#DLM44873) | Constable may obtain and execute search warrant to obtain evidence of offence against [Boxing and Wrestling Act 1981](../1981/28-boxing-and-wrestling-act-1981.md#DLM44851) | [Subparts 1](#DLM2136771), [3](#DLM2136781), [4](#DLM2136801), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 | [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) | [133BQ](../2004/72-building-act-2004.md#LMS297716) | Responsible person may obtain and execute a warrant to enter a building to inspect the building and prepare a post-event assessment of risks posed by the building | [Subpart 3](#DLM2136781) |
+|  | [207BC](../2004/72-building-act-2004.md#LMS751706) | Chief executive may obtain and execute a warrant to enter a household unit or marae and exercise powers of inspection | [Subpart 3](#DLM2136781) |
 |  | [207I](../2004/72-building-act-2004.md#LMS299297) | Chief executive may obtain and execute a warrant to enter a household unit and exercise powers of investigation when investigating a building failure | [Subpart 3](#DLM2136781) |
 |  | [207J](../2004/72-building-act-2004.md#LMS299298) | Chief executive may take samples or other evidence from the investigation site when investigating a building failure | [Sections 152](#DLM2136864), [154](#DLM2136866), [155](#DLM2136867), and [159](#DLM2136872) |
 | [Chemical Weapons (Prohibition) Act 1996](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386863) | [23](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388306) | Constable or appointed person may apply for search warrant | [Subparts 3](#DLM2136781) and [4](#DLM2136801) |
@@ -6987,9 +6988,9 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 | [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800) | [79(1)](../2008/89-waste-minimisation-act-2008.md#DLM1154666) | Enforcement officer may enter land or buildings to inspect property and obtain information | All (except [subpart 3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [80(3)](../2008/89-waste-minimisation-act-2008.md#DLM1154667) | Enforcment officer may enter a dwellinghouse or marae with a warrant | All ([sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [82(1)](../2008/89-waste-minimisation-act-2008.md#DLM1154673) | Enforcement officer may enter private land with warrant and seize property materially involved in commission of offence | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
-| [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529) | [108](../2021/36-water-services-act-2021.md#LMS374810) | Compliance officer may inspect and copy documents and direct person to produce documents, and may take photographs and make recordings and electronic records | [Subpart 4](#DLM2136801) |
-|  | [109](../2021/36-water-services-act-2021.md#LMS374811) | Compliance officer may require person to provide person’s name and residential address | [Subpart 4](#DLM2136801) |
-|  | [110](../2021/36-water-services-act-2021.md#LMS374812) | Compliance officer may direct drinking water supplier to answer questions | [Subpart 4](#DLM2136801) |
+| [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529) | [108](../2021/36-water-services-act-2021.md#LMS374810) | Compliance officer may inspect and copy documents and direct person to produce documents, and may take photographs and make recordings and electronic records | [Subpart 5](#DLM2136842) |
+|  | [109](../2021/36-water-services-act-2021.md#LMS374811) | Compliance officer may require person to provide person’s name and residential address | [Subpart 5](#DLM2136842) |
+|  | [110](../2021/36-water-services-act-2021.md#LMS374812) | Compliance officer may direct drinking water supplier to answer questions | [Subpart 5](#DLM2136842) |
 |  | [112](../2021/36-water-services-act-2021.md#LMS374813) | Compliance officer may, without warrant, enter and search place and may exercise powers under [sections 104 to 110](../2021/36-water-services-act-2021.md#LMS374802) of that Act if officer believes, on reasonable grounds, that is required in relation to serious risk to public health | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), [6](#DLM2136860), and [8](#DLM2136883) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241) | [28(3)](../1987/15-weights-and-measures-act-1987.md#DLM102900) | Inspector of Weights and Measures may obtain and execute search warrant if issuing officer is satisfied that it is necessary for inspector to enter dwellinghouse to exercise certain entry, examination, and related powers conferred by [section 28(1)](../1987/15-weights-and-measures-act-1987.md#DLM102900) of Weights and Measures Act 1987 | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 | [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) | [12(10)](../1977/111-wild-animal-control-act-1977.md#DLM17209) | Warranted officer may enter land or premises of licence or permit holder under [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), or any other land or premises on which he or she suspects animal is being kept in breach of [section 12](../1977/111-wild-animal-control-act-1977.md#DLM17209) of that Act, in order to ascertain whether conditions of licence or permit are being complied with, or whether animal is being kept in contravention of section 12 (note: a dwellinghouse may not be entered without obtaining a warrant) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
@@ -7005,6 +7006,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 7 September 2022, by [section 101](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS310563) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Schedule: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Schedule: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule: amended, on 21 May 2022, by [section 59](../2022/23-maritime-powers-act-2022.md#LMS424647) of the Maritime Powers Act 2022 (2022 No 23).
@@ -7073,6 +7075,8 @@ Counter-Terrorism Legislation Act 2021 (2021 No 37): Part 2 [subpart 1](../2021/
 Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
+
+Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21): Part 2 [subpart 1](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS310561)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
