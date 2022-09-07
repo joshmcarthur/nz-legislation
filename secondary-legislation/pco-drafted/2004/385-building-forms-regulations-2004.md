@@ -10,9 +10,9 @@ gazetted: "2004-11-11"
 
 # Building (Forms) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2020-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2022-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 January 2020
+**Version as at:** 7 September 2022
 
 Silvia Cartwright, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 8th day of November 2004
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Department of Building and Housing.
+These regulations are administered by the Ministry of Business, Innovation and Employment.
 
 Pursuant to [section 402](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building Issues, makes the following regulations.
 
@@ -57,6 +57,18 @@ These regulations are the Building (Forms) Regulations 2004.
 **form** means a form set out in the [Schedule](#DLM296493).
 
 (2) A reference to a numbered form in these regulations is a reference to that form set out in the [Schedule](#DLM296493).
+
+<a id="LMS751479"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS751582) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 7 September 2022, by [regulation 4](../2022/175-building-forms-amendment-regulations-2022.md#LMS697661) of the Building (Forms) Amendment Regulations 2022 (SL 2022/175).
+
+</details>
 
 ### Forms
 
@@ -142,11 +154,53 @@ The forms specified in the first column of the following table must be used in r
 - (a) [regulation 3](../1992/150-building-regulations-1992.md#DLM162574) and [Schedule 1](../1992/150-building-regulations-1992.md#DLM162576) of those regulations continue in force; and
 - (b) so much of [regulation 4](../1992/150-building-regulations-1992.md#DLM1937420) and [Schedule 2](../1992/150-building-regulations-1992.md#DLM1977192) of those regulations as relate to forms 16 (application for approval as an individual building certifier) and 17 (application for approval as a corporate building certifier) continue in force and apply for the purposes of [section 441](../../../act/public/2004/72-building-act-2004.md#DLM309327) of the Act until 31 May 2006.
 
+<a id="LMS751582"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#LMS751479)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 7 September 2022, by [regulation 5](../2022/175-building-forms-amendment-regulations-2022.md#LMS697662) of the Building (Forms) Amendment Regulations 2022 (SL 2022/175).
+
+</details>
+
+<a id="LMS751581"></a>
+
+## Part 1 Provision relating to Building (Forms) Amendment Regulations 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 7 September 2022, by [regulation 5](../2022/175-building-forms-amendment-regulations-2022.md#LMS697662) of the Building (Forms) Amendment Regulations 2022 (SL 2022/175).
+
+</details>
+
+<a id="LMS751580"></a>
+
+#### 1 Amendments to forms do not apply to applications for building consent made before 7 September 2022
+
+(1) An application for a building consent made before 7 September 2022 must be dealt with as if the [Building (Forms) Amendment Regulations 2022](../2022/175-building-forms-amendment-regulations-2022.md#LMS697654) had not been made.
+
+(2) An application for a code compliance certificate made before 7 September 2022 must be dealt with as if the [Building (Forms) Amendment Regulations 2022](../2022/175-building-forms-amendment-regulations-2022.md#LMS697654) had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 7 September 2022, by [regulation 5](../2022/175-building-forms-amendment-regulations-2022.md#LMS697662) of the Building (Forms) Amendment Regulations 2022 (2022/175).
+
+</details>
+
 <a id="DLM296493"></a>
 
-## Schedule Forms
+## Schedule 2 Forms
 
 [rr 4](#DLM296483), [5](#DLM296484)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule number: replaced, on 7 September 2022, by [clause 6(1)](../2022/175-building-forms-amendment-regulations-2022.md#LMS697663) of the Building (Forms) Amendment Regulations 2022 (SL 20022/175).
+
+</details>
 
 <a id="DLM1904103"></a>
 
@@ -230,11 +284,11 @@ The parties wish to enter into this agreement under [section 362V(2)](../../../a
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(a)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
-- Schedule Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(b)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
-- Schedule Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(c)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
-- Schedule Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(d)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
-- Schedule Part 1 form 1: amended, on 21 July 2005, by [regulation 4](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334362) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+- Schedule 2 Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(a)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule 2 Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(b)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule 2 Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(c)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule 2 Part 1 form 1: amended, on 10 January 2020, by [regulation 6(2)(d)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule 2 Part 1 form 1: amended, on 21 July 2005, by [regulation 4](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334362) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
 
 </details>
 
@@ -419,6 +473,12 @@ The following documents are attached to this application:
 
 †Plans and specifications \[*list*\]
 
+†Current product certificate(s)
+
+†Current manufacturer’s certificate(s) referred to in [section 45(1)(bb)](../../../act/public/2004/72-building-act-2004.md#DLM306381) of the Act
+
+†Current manufacturer’s certificate(s) referred to in [section 45(1)(bc)](../../../act/public/2004/72-building-act-2004.md#DLM306381) of the Act
+
 †Memoranda from licensed building practitioner(s) who carried out or supervised any design work that is restricted building work
 
 †Project information memorandum
@@ -441,11 +501,12 @@ The following documents are attached to this application:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 2: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Schedule Part 2 form 2: amended, on 1 March 2012, by [regulation 4(1)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154528) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
-- Schedule Part 2 form 2: amended, on 1 March 2012, by [regulation 4(2)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154528) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
-- Schedule Part 2 form 2: amended, on 31 March 2005, by [regulation 4(1)(a)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
-- Schedule Part 2 form 2: amended, on 31 March 2005, by [regulation 4(1)(b)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+- Schedule 2 Part 2 form 2: amended, on 7 September 2022, by [regulation 6(2)](../2022/175-building-forms-amendment-regulations-2022.md#LMS697663) of the Building (Forms) Amendment Regulations 2022 (SL 2022/175).
+- Schedule 2 Part 2 form 2: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 Part 2 form 2: amended, on 1 March 2012, by [regulation 4(1)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154528) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule 2 Part 2 form 2: amended, on 1 March 2012, by [regulation 4(2)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154528) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule 2 Part 2 form 2: amended, on 31 March 2005, by [regulation 4(1)(a)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+- Schedule 2 Part 2 form 2: amended, on 31 March 2005, by [regulation 4(1)(b)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
 
 </details>
 
@@ -550,7 +611,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 2A: inserted, on 1 March 2012, by [regulation 5](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154511) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule 2 Part 2 form 2A: inserted, on 1 March 2012, by [regulation 5](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154511) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
 
 </details>
 
@@ -687,7 +748,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 2B: inserted, on 30 March 2012, by [regulation 4](../2012/58-building-forms-amendment-regulations-2012.md#DLM4362707) of the Building (Forms) Amendment Regulations 2012 (SR 2012/58).
+- Schedule 2 Part 2 form 2B: inserted, on 30 March 2012, by [regulation 4](../2012/58-building-forms-amendment-regulations-2012.md#DLM4362707) of the Building (Forms) Amendment Regulations 2012 (SR 2012/58).
 
 </details>
 
@@ -779,7 +840,7 @@ Statutory declaration as to owner-builder status ([form 2B](#DLM4384300)).
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 2C: inserted, on 30 March 2012, by [regulation 4](../2012/58-building-forms-amendment-regulations-2012.md#DLM4362707) of the Building (Forms) Amendment Regulations 2012 (SR 2012/58).
+- Schedule 2 Part 2 form 2C: inserted, on 30 March 2012, by [regulation 4](../2012/58-building-forms-amendment-regulations-2012.md#DLM4362707) of the Building (Forms) Amendment Regulations 2012 (SR 2012/58).
 
 </details>
 
@@ -811,7 +872,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 3: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 Part 2 form 3: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -932,7 +993,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 5: amended, on 31 March 2005, by [regulation 4(2)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+- Schedule 2 Part 2 form 5: amended, on 31 March 2005, by [regulation 4(2)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
 
 </details>
 
@@ -1049,6 +1110,8 @@ The following documents are attached to this application:
 
 ¶Evidence that specified systems are capable of performing to the performance standards set out in the building consent
 
+¶Current manufacturer’s certificate, if applicable
+
 \*Delete this section if details have not changed from the building consent.
 
 †Delete if owner is an individual.
@@ -1063,10 +1126,11 @@ The following documents are attached to this application:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 6: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Schedule Part 2 form 6: amended, on 1 March 2012, by [regulation 6(1)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154530) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
-- Schedule Part 2 form 6: amended, on 1 March 2012, by [regulation 6(2)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154530) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
-- Schedule Part 2 form 6: amended, on 1 March 2012, by [regulation 6(3)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154530) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule 2 Part 2 form 6: amended, on 7 September 2022, by [regulation 6(3)](../2022/175-building-forms-amendment-regulations-2022.md#LMS697663) of the Building (Forms) Amendment Regulations 2022 (SL 2022/175).
+- Schedule 2 Part 2 form 6: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 Part 2 form 6: amended, on 1 March 2012, by [regulation 6(1)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154530) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule 2 Part 2 form 6: amended, on 1 March 2012, by [regulation 6(2)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154530) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule 2 Part 2 form 6: amended, on 1 March 2012, by [regulation 6(3)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154530) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
 
 </details>
 
@@ -1157,7 +1221,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 6A: inserted, on 1 March 2012, by [regulation 5](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154511) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule 2 Part 2 form 6A: inserted, on 1 March 2012, by [regulation 5](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154511) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
 
 </details>
 
@@ -1409,8 +1473,8 @@ The following are attached to this application:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 8: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Schedule Part 2 form 8: amended, on 31 March 2005, by [regulation 4(3)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+- Schedule 2 Part 2 form 8: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 Part 2 form 8: amended, on 31 March 2005, by [regulation 4(3)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
 
 </details>
 
@@ -1554,7 +1618,7 @@ This statement is valid for 12 months after the date stated above.
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 10: amended, on 31 March 2005, by [regulation 4(4)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+- Schedule 2 Part 2 form 10: amended, on 31 March 2005, by [regulation 4(4)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
 
 </details>
 
@@ -1665,7 +1729,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 11: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 Part 2 form 11: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1769,9 +1833,9 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 12: amended, on 21 July 2005, by [regulation 5(1)](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334363) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
-- Schedule Part 2 form 12: amended, on 21 July 2005, by [regulation 5(2)](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334363) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
-- Schedule Part 2 form 12: amended, on 21 July 2005, by [regulation 5(3)](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334363) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+- Schedule 2 Part 2 form 12: amended, on 21 July 2005, by [regulation 5(1)](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334363) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+- Schedule 2 Part 2 form 12: amended, on 21 July 2005, by [regulation 5(2)](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334363) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+- Schedule 2 Part 2 form 12: amended, on 21 July 2005, by [regulation 5(3)](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334363) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
 
 </details>
 
@@ -1819,7 +1883,7 @@ Signature of licensed building practitioner:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 12A: inserted, on 31 March 2005, by [regulation 4(5)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+- Schedule 2 Part 2 form 12A: inserted, on 31 March 2005, by [regulation 4(5)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
 
 </details>
 
@@ -1875,7 +1939,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 13: amended, on 14 April 2005, by [section 15(2)](../../../act/public/2005/31-building-amendment-act-2005.md#DLM340866) of the Building Amendment Act 2005 (2005 No 31).
+- Schedule 2 Part 2 form 13: amended, on 14 April 2005, by [section 15(2)](../../../act/public/2005/31-building-amendment-act-2005.md#DLM340866) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
 
@@ -1992,11 +2056,11 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 14: amended, on 10 January 2020, by [regulation 6(3)(a)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
-- Schedule Part 2 form 14: amended, on 10 January 2020, by [regulation 6(3)(b)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
-- Schedule Part 2 form 14: amended, on 10 January 2020, by [regulation 6(4)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
-- Schedule Part 2 form 14: amended, on 21 July 2005, by [regulation 6](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334365) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
-- Schedule Part 2 form 14: amended, on 31 March 2005, by [regulation 4(6)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+- Schedule 2 Part 2 form 14: amended, on 10 January 2020, by [regulation 6(3)(a)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule 2 Part 2 form 14: amended, on 10 January 2020, by [regulation 6(3)(b)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule 2 Part 2 form 14: amended, on 10 January 2020, by [regulation 6(4)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule 2 Part 2 form 14: amended, on 21 July 2005, by [regulation 6](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334365) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+- Schedule 2 Part 2 form 14: amended, on 31 March 2005, by [regulation 4(6)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
 
 </details>
 
@@ -2115,7 +2179,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 14A: inserted, on 10 January 2020, by [regulation 6(5)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
+- Schedule 2 Part 2 form 14A: inserted, on 10 January 2020, by [regulation 6(5)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
 
 </details>
 
@@ -2225,8 +2289,8 @@ The following documents are attached to this application:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 15: added, on 21 July 2005, by [regulation 7](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334366) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
-- Schedule Part 2 form 15: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 Part 2 form 15: added, on 21 July 2005, by [regulation 7](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334366) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+- Schedule 2 Part 2 form 15: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2292,31 +2356,35 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 form 16: added, on 21 July 2005, by [regulation 7](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334366) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+- Schedule 2 Part 2 form 16: added, on 21 July 2005, by [regulation 7](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334366) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
 
 </details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 11 November 2004.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Building (Forms) Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Building (Forms) Regulations 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Building (Forms) Amendment Regulations 2022](../2022/175-building-forms-amendment-regulations-2022.md#LMS697654) (SL 2022/175)
 
 [Building (Forms) Amendment Regulations 2019](../2019/309-building-forms-amendment-regulations-2019.md#LMS288888) (LI 2019/309)
 
