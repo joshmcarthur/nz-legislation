@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2022-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 8 September 2022
 
 **Assent:** 26 June 1975
 
@@ -1288,6 +1288,7 @@ Treasury
 | --- | --- |
 | Border Executive Board | New Zealand Customs Service |
 | Climate Change Chief Executives Board | Ministry for the Environment |
+| Digital Executive Board | Department of Internal Affairs |
 | Executive Board for the Elimination of Family Violence and Sexual Violence | Ministry of Justice |
 | Strategic Planning Reform Board | Ministry for the Environment |
 
@@ -1295,6 +1296,7 @@ Treasury
 
 - Schedule 1 Part 1B Border Executive Board: inserted, on 11 January 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2020/306-ombudsmen-border-executive-board-order-2020.md#LMS436126) of the Ombudsmen (Border Executive Board) Order 2020 (LI 2020/306).
 - Schedule 1 Part 1B Climate Change Chief Executives Board: inserted, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/205-ombudsmen-climate-change-chief-executives-board-order-2022.md#LMS706295) of the Ombudsmen (Climate Change Chief Executives Board) Order 2022 (SL 2022/205).
+- Schedule 1 Part 1B Digital Executive Board: inserted, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/229-ombudsmen-digital-executive-board-order-2022.md#LMS726939) of the Ombudsmen (Digital Executive Board) Order 2022 (SL 2022/229).
 - Schedule 1 Part 1B Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/43-ombudsmen-executive-board-for-the-elimination-of-family-violence-and-sexual.md#LMS641483) of the Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/43).
 - Schedule 1 Part 1B Strategic Planning Reform Board: inserted, on 29 April 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/55-ombudsmen-strategic-planning-reform-board-order-2021.md#LMS464609) of the Ombudsmen (Strategic Planning Reform Board) Order 2021 (LI 2021/55).
 
@@ -2249,6 +2251,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Electricity Industry Amendment Act 2022 (2022 No 46): [section 55](../2022/46-electricity-industry-amendment-act-2022.md#LMS543488)
+
+[Ombudsmen (Digital Executive Board) Order 2022](../../../secondary-legislation/pco-drafted/2022/229-ombudsmen-digital-executive-board-order-2022.md#LMS726932) (SL 2022/229)
 
 Education and Training Amendment Act 2022 (2022 No 38): [section 78](../2022/38-education-and-training-amendment-act-2022.md#LMS608113)
 
