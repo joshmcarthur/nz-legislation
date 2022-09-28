@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Nga Wai o Maniapoto (Waipa River) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/29/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/29/en/2022-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 28 September 2022
 
 **Assent:** 5 April 2012
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM3335206"></a>
 
@@ -139,9 +139,15 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) In subsection (1),—
 
-- (a) the phrase “the waters that flow into and form part of the Waipa River” refers to the connected and flowing body of water that comprises the Waipa River together with all its associated waters and water columns, including those flowing through its floodplains and the Maniapoto karst, streams, waterways, tributaries, springs, geothermal springs, watercourses, and lakes but does not include any unconnected waters or artificial watercourse such as an irrigation canal, water supply race, canal for the supply of water for electricity power generation, or farm drainage canal; and
+- (a) the phrase “the waters that flow into and form part of the Waipa River” refers to the connected and flowing body of water that comprises the Waipa River together with all its associated waters and water columns, including those flowing through its floodplains and the Maniapoto karst, streams, waterways, tributaries, springs, geothermal springs, watercourses, and lakes; and
 - (b) the reference to the “mana tuku iho o Waiwaia” means the ancestral authority and prestige handed down from generation to generation in respect of Waiwaia, as described in the statements of significance set out in part 2 of the deed; and
 - (c) “Waiwaia” refers to the essence and wellbeing of the Waipa River; to Maniapoto, Waiwaia is the personification of the waters of the Waipa River, its ancient and enduring spiritual guardians.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2)(a): amended, on 28 September 2022, by [section 233(2)](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS301760) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
+
+</details>
 
 <a id="DLM3264701"></a>
 
@@ -553,14 +559,14 @@ This Act binds the Crown.
 
 (1) This section states the effects of the components of the Upper Waipa River integrated management plan.
 
-(2) The conservation component is, for the purposes of the Conservation Act 1987,—
+(2) The conservation component is, for the purposes of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609),—
 
 - (a) a conservation management plan under [section 17E](../1987/65-conservation-act-1987.md#DLM104603); and
 - (b) a freshwater fisheries management plan under [section 17J](../1987/65-conservation-act-1987.md#DLM104619).
 
 (3) The fisheries component is a fisheries plan under [section 11A](../1996/88-fisheries-act-1996.md#DLM395502) of the Fisheries Act 1996.
 
-(4) The regional council component means that a relevant local authority that is preparing, reviewing, or changing a Resource Management Act 1991 planning document must have regard to the plan.
+(4) The regional council component means that a relevant local authority that is preparing, reviewing, or changing a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document must have regard to the plan.
 
 (5) The other component has the effect agreed between the Trust and the appropriate agency.
 
@@ -681,7 +687,7 @@ In working together to develop the joint management agreement, and in working to
 
 #### 22 Preparation, review, change, or variation of Resource Management Act 1991 planning document
 
-(1) This section applies to preparing, reviewing, changing, or varying a Resource Management Act 1991 planning document to the extent to which those processes relate to the vision and strategy.
+(1) This section applies to preparing, reviewing, changing, or varying a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document to the extent to which those processes relate to the vision and strategy.
 
 (2) The part of the joint management agreement on preparing, reviewing, changing, or varying a Resource Management Act 1991 planning document must provide—
 
@@ -982,8 +988,8 @@ The provisions of this Act relating to joint management agreements do not preclu
 
 (2) The Trust—
 
-- (a) is a public authority for the purposes of paragraph (a) of the definition of public authority in the Resource Management Act 1991; and
-- (b) is a public authority for the purposes of paragraph (b) of the definition of public authority in the Resource Management Act 1991 only when it makes a joint management agreement under the Resource Management Act 1991 that is not a joint management agreement under any other Act.
+- (a) is a public authority for the purposes of paragraph (a) of the definition of public authority in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (b) is a public authority for the purposes of paragraph (b) of the definition of public authority in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) only when it makes a joint management agreement under the Resource Management Act 1991 that is not a joint management agreement under any other Act.
 
 ### Transitional provision
 
@@ -1093,7 +1099,7 @@ The following process applies to the preparation of a draft of the integrated ma
 
 #### 3 Approval of plan
 
-(1) The Trust and the relevant departments, relevant local authorities, and appropriate agencies must consider submissions made under clause 2, to the extent to which they are consistent with the purpose of the plan.
+(1) The Trust and the relevant departments, relevant local authorities, and appropriate agencies must consider submissions made under [clause 2](#DLM3269602), to the extent to which they are consistent with the purpose of the plan.
 
 (2) The Trust and, as applicable, the relevant Minister or the Council or the appropriate agency may then approve the plan.
 
@@ -1150,6 +1156,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Maniapoto Claims Settlement Act 2022 (2022 No 50): [section 233](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS301760)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
