@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 28 September 2022
 
 **Assent:** 22 July 1991
 
@@ -32115,6 +32115,8 @@ Hineuru Claims Settlement Act 2016
 
 Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018
 
+Maniapoto Claims Settlement Act 2022
+
 Maraeroa A and B Blocks Claims Settlement Act 2012
 
 Maungaharuru-Tangitū Hapū Claims Settlement Act 2014
@@ -32232,6 +32234,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Heretaunga Tamatea Claims Settlement Act 2018: inserted, on 27 June 2018, by [section 34(2)](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317768) of the Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14).
 - Schedule 11 Hineuru Claims Settlement Act 2016: inserted, on 5 July 2016, by [section 46(2)](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491800) of the Hineuru Claims Settlement Act 2016 (2016 No 33).
 - Schedule 11 Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018: inserted, on 14 September 2018, by [section 40(2)](../2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md#DLM7072488) of the Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018 (2018 No 28).
+- Schedule 11 Maniapoto Claims Settlement Act 2022: inserted, on 28 September 2022, by [section 44(2)](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS295831) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
 - Schedule 11 Maraeroa A and B Blocks Claims Settlement Act 2012: inserted, on 31 July 2012, by [section 36](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329092) of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
 - Schedule 11 Maungaharuru-Tangitū Hapū Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 50](../2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5323134) of the Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12).
 - Schedule 11 Moriori Claims Settlement Act 2021: inserted, on 26 November 2021, by [section 40(2)](../2021/49-moriori-claims-settlement-act-2021.md#LMS238218) of the Moriori Claims Settlement Act 2021 (2021 No 49).
@@ -33523,6 +33526,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Maniapoto Claims Settlement Act 2022 (2022 No 50): [section 44](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS295831)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
