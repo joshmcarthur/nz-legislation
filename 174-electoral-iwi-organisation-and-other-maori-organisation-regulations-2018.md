@@ -10,7 +10,9 @@ gazetted: "2018-09-27"
 
 # Electoral (Iwi Organisation and Other Māori Organisation) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/174-electoral-iwi-organisation-and-other-maori-organisation-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/174-electoral-iwi-organisation-and-other-maori-organisation-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/174-electoral-iwi-organisation-and-other-maori-organisation-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/174/en/2018-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/174-electoral-iwi-organisation-and-other-maori-organisation-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/174-electoral-iwi-organisation-and-other-maori-organisation-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/174-electoral-iwi-organisation-and-other-maori-organisation-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/174/en/2022-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 September 2022
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 24th day of September 2018
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
 
 These regulations are made under [section 267(ca)](../../../act/public/1993/87-electoral-act-1993.md#DLM310486) of the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md#DLM307518) on the advice and with the consent of the Executive Council.
 
@@ -77,8 +85,6 @@ Kahukuraariki Trust
 Mana Ahuriri Incorporated
 
 Mana Ahuriri Trust
-
-Maniapoto Māori Trust Board
 
 Maraeroa A & B Trust
 
@@ -282,6 +288,8 @@ Te Mana o Ngāti Rangitihi Trust
 
 Te Maru o Ngāti Rangiwewehi
 
+Te Nehenehenui
+
 Te Ohu Tiaki o Rangitāne Te Ika a Māui Trust
 
 Te Pātaka a Ngāti Koata
@@ -380,18 +388,35 @@ Waitaha Raupatu Trust
 
 Whakatōhea Māori Trust Board
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 28 September 2022, by [section 234(2)](../../../act/public/2022/50-maniapoto-claims-settlement-act-2022.md#LMS428365) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
+- Schedule: amended, on 28 September 2022, by [section 234(3)](../../../act/public/2022/50-maniapoto-claims-settlement-act-2022.md#LMS428365) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS78978"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 26 October 2018, define iwi organisation and other Māori organisation for the purposes of [sections 111A to 111F](../../../act/public/1993/87-electoral-act-1993.md#DLM309152) of the Electoral Act 1993 (the **Act**). Sections 111A to 111F of the Act allow the Electoral Commission to seek the consent of Māori electors to supply certain electoral information to the Tūhono Trust, which supplies the information to iwi organisations and other Māori organisations specified by the electors for the purpose of establishing and maintaining registers of iwi affiliations. The regulations revoke and replace the [Electoral (Iwi Organisation and Other Māori Organisation) Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/3-electoral-iwi-organisation-and-other-maori-organisation-regulations-2012.md) to update the definition of iwi organisation and other Māori organisation by adding 47 new organisations to, and deleting 5 from, the list in existence immediately before the commencement of these regulations.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 27 September 2018.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Electoral (Iwi Organisation and Other Māori Organisation) Regulations 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Maniapoto Claims Settlement Act 2022 (2022 No 50): [section 234](../../../act/public/2022/50-maniapoto-claims-settlement-act-2022.md#LMS428365)
