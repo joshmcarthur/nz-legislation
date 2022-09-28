@@ -9,11 +9,25 @@ assent: "2008-05-22"
 
 # Maniapoto Maori Trust Board Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/32-maniapoto-maori-trust-board-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/32-maniapoto-maori-trust-board-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/32-maniapoto-maori-trust-board-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/32/en/2008-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/32-maniapoto-maori-trust-board-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/32-maniapoto-maori-trust-board-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/32-maniapoto-maori-trust-board-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/32/en/2022-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 September 2022
 
 **Assent:** 22 May 2008
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by Te Puni Kokiri.
+
+<details><summary>Amendment history</summary>
+
+- Maniapoto Maori Trust Board Amendment Act 2008: repealed, on 28 September 2022, pursuant to [section 232](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS428362) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -87,12 +101,22 @@ The following orders are revoked:
 
 [Maniapoto Maori Trust Board Order 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/26-maniapoto-maori-trust-board-order-1999.md) [Maniapoto Maori Trust Board Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/354-maniapoto-maori-trust-board-order-2002.md)
 
-**Legislative history**
+**Notes**
 
-2008-04-17 Divided from Māori Purposes Bill (No 2) (Bill 178–1) by committee of the whole House (Bill 178–2A)
+### 1 General
 
-2008-05-15 Third reading
+This is a consolidation of the Maniapoto Maori Trust Board Amendment Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2008-05-22 Royal assent
+### 2 Legal status
 
-This Act is administered by Te Puni Kokiri.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Maniapoto Claims Settlement Act 2022 (2022 No 50): [section 232](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS428362)
