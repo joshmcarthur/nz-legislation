@@ -10,9 +10,9 @@ gazetted: "1985-10-03"
 
 # Maori Trust Boards Regulations 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2022-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2017
+**Version as at:** 28 September 2022
 
 David Beattie, Governor-General
 
@@ -22,13 +22,13 @@ At the Government Buildings at Wellington this 30th day of September 1985
 
 Present:<br>The Hon K T Wetere presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by Te Puni Kōkiri.
 
-Pursuant to [section 56](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289711) of the Maori Trust Boards Act 1955, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 56](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289711) of the [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289314), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -375,63 +375,6 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 |  | 1 | The Ngati Tamatera division principally located in the Paeroa district and the eastern side of Hauraki Gulf |
 |  | 1 | The Ngati Tara Tokanui division principally located in the Paeroa district |
 |  | 1 | The Ngati Whanaunga division principally located in the districts of Manaia and Coromandel |
-| Maniapoto Maori Trust Board | 1 | Rereahu Regional Management Committee, comprising the following marae: |
-|  |  | Te Miringa Te Kakara |
-|  |  | Mangapeehi |
-|  |  | Te Hape |
-|  |  | Te Ihingarangi |
-|  | 1 | Mokau Ki Runga Regional Management Committee, comprising the following marae: |
-|  |  | Maniaroa |
-|  |  | Mokau Kohunui |
-|  |  | Napinapi |
-|  |  | Paemate |
-|  |  | Te Kawau Papakainga |
-|  | 1 | Tuhua/Hikurangi Regional Management Committee, comprising the following marae: |
-|  |  | Nga Hapu (Ohura) |
-|  |  | Kaitupeka |
-|  |  | Te Koura |
-|  |  | Manu Ariki |
-|  |  | Te Rongoroa |
-|  |  | Waipu |
-|  |  | Tuwhenua |
-|  |  | Peetania |
-|  |  | Wharauroa |
-|  | 1 | Hauauru Ki Uta Regional Management Committee, comprising the following marae: |
-|  |  | Marokopa |
-|  |  | Pohatuiri |
-|  |  | Tokikapu |
-|  |  | Kapatuhi |
-|  |  | Te Kauae |
-|  |  | Te Korapatu |
-|  |  | Rere a Manu |
-|  | 1 | Nehenehenui Regional Management Committee, comprising the following marae: |
-|  |  | Purekireki |
-|  |  | Te Kopua |
-|  |  | Mangatoatoa |
-|  |  | Kahotea |
-|  |  | Te Keeti |
-|  |  | Tarewaanga |
-|  |  | Turitea |
-|  |  | Te Kohitanga |
-|  |  | Ko Te Hokingamai ki te Nehenehenui |
-|  |  | Te Whakaaro Kotahi Hiona |
-|  |  | Kakepuku Papakainga |
-|  | 1 | Te Tokanganui a Noho Regional Management Committee, comprising the following marae: |
-|  |  | Te Kumi |
-|  |  | Oparure |
-|  |  | Te Tokanganui a noho |
-|  |  | Motiti |
-|  |  | Tomotuki |
-|  |  | Mangarama |
-|  |  | Te Ahoroa |
-|  |  | Te Piruru |
-|  |  | Tane Hopuwai |
-|  | 1 | Ngā Tai o Kawhia Regional Management Committee, comprising the following marae: |
-|  |  | Te Mahoe |
-|  |  | Tokopiko |
-|  |  | Mokoroa |
-|  |  | Mokai Kainga |
-|  |  | Rakaunui |
 | Taitokerau Maori Trust Board | 1 | Te Aupouri division, comprising all beneficiaries wherever residing who belong to tribal groups principally located in the Houhora and Awanui Ridings of the County of Mangonui, including boroughs and town districts within or adjoining the said boundaries |
 |  | 1 | Te Rarawa division, comprising all beneficiaries wherever residing who belong to tribal groups principally located in the Kaitaia and Ahipara Ridings of the County of Mangonui and the Whangape, Motukaraka, Kohukohu, and Mangamuka Ridings of the County of Hokianga, including boroughs and town districts within or adjoining the said boundaries |
 |  | 1 | The Ngatikahu division, comprising all beneficiaries wherever residing who belong to tribal groups principally located within the boundaries of the Awanui, Victoria Valley, Oturu, and Mangonui Ridings of the County of Mangonui, including boroughs and town districts within or adjoining the said boundaries |
@@ -498,17 +441,15 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 28 September 2022, by [section 235(2)](../../../act/public/2022/50-maniapoto-claims-settlement-act-2022.md#LMS437188) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
 - Schedule 2: amended, on 21 March 2017, by [section 126(2)](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831745) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Schedule 2: amended, on 23 September 2015, by [regulation 207(4)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
 - Schedule 2: amended, on 28 July 2014, by [section 108(3)](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
 - Schedule 2: amended, on 6 April 2012, by [section 156(3)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
-- Schedule 2: amended, on 23 May 2008, by [section 7](../../../act/public/2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297516) of the Maori Trust Boards Amendment Act 2008 (2008 No 33).
 - Schedule 2: amended, on 26 September 2006, by [section 100(1)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Schedule 2: amended, on 25 March 2005, by [section 13(2)](../../../act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md#DLM122742) of the Te Runanga o Ngati Awa Act 2005 (2005 No 1 (P)).
-- Schedule 2: amended, on 1 November 2002, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/354-maniapoto-maori-trust-board-order-2002.md) of the Maniapoto Maori Trust Board Order 2002 (SR 2002/354).
-- Schedule 2: amended, on 14 September 2001, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/236-whanganui-river-maori-trust-board-order-2001.md) of the Whanganui River Maori Trust Board Order 2001 (SR 2001/236).
-- Schedule 2: amended, on 30 April 1999, pursuant to [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259)of the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
-- Schedule 2: amended, on 24 April 1996, by [section 36(1)](../../../act/private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117271) of Te Runanga a Ngai Tahu Act 1996 (1996 No 1 (P)).
+- Schedule 2: amended, on 30 April 1999, pursuant to [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259) of the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
+- Schedule 2: amended, on 24 April 1996, by [section 36(1)](../../../act/private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117271) of Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
 - Schedule 2: amended, on 27 August 1993, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 6 (SR 1993/249).
 - Schedule 2: amended, on 28 September 1990, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 4 (SR 1990/257).
 - Schedule 2: amended, on 16 August 1990, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 3 (SR 1990/167).
@@ -844,25 +785,29 @@ Scrutineers (if any):
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 3 October 1985.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Maori Trust Boards Regulations 1985 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Maori Trust Boards Regulations 1985 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Maniapoto Claims Settlement Act 2022 (2022 No 50): [section 235](../../../act/public/2022/50-maniapoto-claims-settlement-act-2022.md#LMS437188)
 
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 126](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831745)
 
@@ -878,13 +823,9 @@ Te Arawa Lakes Settlement Act 2006 (2006 No 43): [section 100(1)](../../../act/p
 
 Te Runanga o Ngati Awa Act 2005 (2005 No 1 (P)): [section 13(1), (2)](../../../act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md#DLM122742)
 
-Maniapoto Maori Trust Board Order 2002 (SR 2002/354): [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/354-maniapoto-maori-trust-board-order-2002.md)
-
-Whanganui River Maori Trust Board Order 2001 (SR 2001/236): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/236-whanganui-river-maori-trust-board-order-2001.md)
-
 Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110): [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259)
 
-Maori Trust Boards Amendment Regulations 1999 (SR 1999/275)
+[Maori Trust Boards Amendment Regulations 1999](../1999/275-maori-trust-boards-amendment-regulations-1999.md#DLM291456) (SR 1999/275)
 
 Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)): [section 36(1)](../../../act/private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117271)
 
