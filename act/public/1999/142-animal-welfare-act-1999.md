@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2022-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 October 2022
 
 **Assent:** 14 October 1999
 
@@ -516,13 +516,13 @@ the ownership of the animal or wildlife, or the responsibility of administering 
 
 <a id="DLM6475325"></a>
 
-#### 8A Transitional and savings provisions relating to amendments to Act
+#### 8A Transitional, savings, and related provisions
 
-The transitional and savings provisions set out in [Schedule 4](#DLM52506), which relate to amendments made to this Act by the [Animal Welfare Amendment Act (No 2) 2015](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174801), have effect for the purposes of this Act.
+The transitional, savings, and related provisions set out in [Schedule 4](#DLM52506) have effect according to their terms.
 
 <details><summary>Amendment history</summary>
 
-- Section 8A: inserted, on 10 May 2015, by [section 10](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174830) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 8A: replaced, on 1 October 2022, by [section 4](../2022/53-animal-welfare-amendment-act-2022.md#LMS531235) of the Animal Welfare Amendment Act 2022 (2022 No 53).
 
 </details>
 
@@ -1284,7 +1284,7 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 <a id="DLM50451"></a>
 
-#### 40 Animal welfare export certificate
+#### 40 Animal export requires animal welfare export certificate
 
 (1) A person commits an offence who exports an animal from New Zealand to another country on a ship or aircraft other than under the authority, and in accordance with the conditions, of an animal welfare export certificate.
 
@@ -1293,6 +1293,8 @@ The provisions of this Part do not limit the other provisions of this Act.
 - (a) is exempted from the requirements of that subsection by a notice published under [section 48(1)](#DLM50459); or
 - (b) is being effected under the authority of a permit, certificate, or other authorisation issued under the Conservation Act 1987 or any Act listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act.
 
+(2A) However, the exception in subsection (2) does not apply to the exportation of cattle, deer, goats, or sheep by ship if the animals would leave New Zealand on or after 30 April 2023.
+
 (3) A person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $25,000 or to both; or
@@ -1300,7 +1302,23 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 40 heading: replaced, on 1 October 2022, by [section 5(1)](../2022/53-animal-welfare-amendment-act-2022.md#LMS540092) of the Animal Welfare Amendment Act 2022 (2022 No 53).
+- Section 40(2A): inserted, on 1 October 2022, by [section 5(2)](../2022/53-animal-welfare-amendment-act-2022.md#LMS540092) of the Animal Welfare Amendment Act 2022 (2022 No 53).
 - Section 40(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="LMS769829"></a>
+
+#### 41 Animal welfare export certificate must not be issued for certain animals
+
+(1) A person must not apply for, and the Director-General must not issue, an animal welfare export certificate for the export of cattle, deer, goats, or sheep by ship.
+
+(2) However, subsection (1) applies only if the intended date for the cattle, deer, goats, or sheep to leave New Zealand is on or after 30 April 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 41: inserted, on 1 October 2022, by [section 7](../2022/53-animal-welfare-amendment-act-2022.md#LMS531238) of the Animal Welfare Amendment Act 2022 (2022 No 53).
 
 </details>
 
@@ -1320,7 +1338,7 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 #### 42 Application for animal welfare export certificate
 
-(1) Any person may apply to the Director-General for the issue of an animal welfare export certificate.
+(1) Any person may apply to the Director-General for the issue of an animal welfare export certificate, unless restricted by [section 41](#LMS769829).
 
 (2) The application must—
 
@@ -1336,6 +1354,12 @@ The provisions of this Part do not limit the other provisions of this Act.
 (5) If the deficiencies are made good at least 20 working days before the date on which the applicant proposes that the animal leave New Zealand, the Director-General must proceed to deal with the application.
 
 (6) If the deficiencies are not made good at least 20 working days before the date on which the applicant proposes that the animal leave New Zealand, the Director-General may deal with the application only if he or she is satisfied that there is sufficient time to give proper consideration to the application before that date.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 1 October 2022, by [section 9](../2022/53-animal-welfare-amendment-act-2022.md#LMS539976) of the Animal Welfare Amendment Act 2022 (2022 No 53).
+
+</details>
 
 <a id="DLM50454"></a>
 
@@ -1463,6 +1487,8 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 if he or she is satisfied that the risk to the welfare of the animals is minimal.
 
+(1A) However, the Director-General must not exempt the export of cattle, deer, goats, or sheep by ship if the animals would leave New Zealand on or after 30 April 2023.
+
 (2) A notice under subsection (1) may—
 
 - (a) restrict the exemption to particular modes of transport or to particular destinations; and
@@ -1491,6 +1517,7 @@ if he or she is satisfied that the risk to the welfare of the animals is minimal
 <details><summary>Amendment history</summary>
 
 - Section 48(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(1A): inserted, on 1 October 2022, by [section 10](../2022/53-animal-welfare-amendment-act-2022.md#LMS541953) of the Animal Welfare Amendment Act 2022 (2022 No 53).
 - Section 48(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -5380,13 +5407,24 @@ New Zealand Police.
 
 <a id="DLM52506"></a>
 
-## Schedule 4 Codes continued in force as codes of welfare issued under this Act
+## Schedule 4 Transitional, savings, and related provisions
 
 [s 8A](#DLM6475325)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4: replaced, on 10 May 2015, by [section 71](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174909) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Schedule 4 heading: replaced, on 1 October 2022, by [section 12(1)](../2022/53-animal-welfare-amendment-act-2022.md#LMS531239) of the Animal Welfare Amendment Act 2022 (2022 No 53).
+
+</details>
+
+<a id="LMS769834"></a>
+
+## Part 1 Provisions relating to Animal Welfare Amendment Act (No 2) 2015
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1 heading: inserted, on 1 October 2022, by [section 12(2)](../2022/53-animal-welfare-amendment-act-2022.md#LMS531239) of the Animal Welfare Amendment Act 2022 (2022 No 53).
 
 </details>
 
@@ -5394,7 +5432,13 @@ New Zealand Police.
 
 #### 1 Interpretation
 
-In this schedule, **amendment Act** means the [Animal Welfare Amendment Act (No 2) 2015](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174801).
+In this Part, **amendment Act** means the [Animal Welfare Amendment Act (No 2) 2015](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174801).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1: amended, on 1 October 2022, by [section 12(3)](../2022/53-animal-welfare-amendment-act-2022.md#LMS531239) of the Animal Welfare Amendment Act 2022 (2022 No 53).
+
+</details>
 
 <a id="DLM6476366"></a>
 
@@ -5426,6 +5470,75 @@ In this schedule, **amendment Act** means the [Animal Welfare Amendment Act (No 
 (2) The terms of appointment of inspectors to whom this clause applies may be amended to specifically authorise them to issue any person with an infringement notice under this Act for breach of a compliance notice.
 
 (3) An inspector to whom this clause applies may not issue an infringement notice for breach of a compliance notice unless the terms of his or her appointment have been amended to authorise him or her to issue such infringement notices.
+
+<a id="LMS769840"></a>
+
+## Part 2 Provisions relating to Animal Welfare Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2: inserted, on 1 October 2022, by [section 12(4)(a)](../2022/53-animal-welfare-amendment-act-2022.md#LMS531239) of the Animal Welfare Amendment Act 2022 (2022 No 53).
+
+</details>
+
+<a id="LMS769837"></a>
+
+#### 5 Animal welfare export certificates issued before 30 April 2023
+
+(1) This clause applies to an animal welfare export certificate that—
+
+- (a) authorises the export of cattle, deer, goats, or sheep by ship; and
+- (b) is issued before 30 April 2023.
+
+(2) The animal welfare export certificate is revoked on 30 April 2023 to the extent that it—
+
+- (a) authorises the export of cattle, deer, goats, or sheep by ship; and
+- (b) relates to an export by a ship that starts its voyage from a New Zealand port on or after 30 April 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 5: inserted, on 1 October 2022, by [section 12(4)(a)](../2022/53-animal-welfare-amendment-act-2022.md#LMS531239) of the Animal Welfare Amendment Act 2022 (2022 No 53).
+
+</details>
+
+<a id="LMS769838"></a>
+
+#### 6 Applications for animal welfare export certificates made before 30 April 2023
+
+(1) This clause applies to an application for an animal welfare export certificate that—
+
+- (a) relates to the export of cattle, deer, goats, or sheep by ship; and
+- (b) is made before 30 April 2023.
+
+(2) If the Director-General does not decide whether to grant or refuse the application before 30 April 2023, the application must be treated as withdrawn to the extent that it relates to the export of cattle, deer, goats, or sheep by ship.
+
+(3) If the Director-General grants the application but does not issue or refuse to issue the animal welfare export certificate before 30 April 2023, the Director-General must be treated as refusing to issue the certificate to the extent that it relates to the export of cattle, deer, goats, or sheep by ship.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6: inserted, on 1 October 2022, by [section 12(4)(a)](../2022/53-animal-welfare-amendment-act-2022.md#LMS531239) of the Animal Welfare Amendment Act 2022 (2022 No 53).
+
+</details>
+
+<a id="LMS769839"></a>
+
+#### 7 Other instruments published or issued before 30 April 2023
+
+(1) This clause applies to any instrument referred to in [section 40(2)](#DLM50451) that—
+
+- (a) applies to the export of cattle, deer, goats, or sheep by ship; and
+- (b) is published or issued before 30 April 2023.
+
+(2) The instrument ceases to have effect for the purpose of [section 40(2)](#DLM50451) (that is, as an exception to the offence created by section 40(1)) to the extent that the instrument—
+
+- (a) applies to the export of cattle, deer, goats, or sheep by ship; and
+- (b) relates to an export by a ship that starts its voyage from a New Zealand port on or after 30 April 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 7: inserted, on 1 October 2022, by [section 12(4)(a)](../2022/53-animal-welfare-amendment-act-2022.md#LMS531239) of the Animal Welfare Amendment Act 2022 (2022 No 53).
+
+</details>
 
 <a id="DLM52513"></a>
 
@@ -5586,6 +5699,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Animal Welfare Amendment Act 2022](../2022/53-animal-welfare-amendment-act-2022.md#LMS531226) (2022 No 53)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
