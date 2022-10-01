@@ -10,9 +10,9 @@ gazetted: "1993-10-22"
 
 # Earthquake Commission Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/345/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/345/en/2022-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 October 2022
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 20th day of October 1993
 
 Present:<br>The Right Hon W F Birch presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Treasury.
 
@@ -62,13 +62,25 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM74
 
 </details>
 
+<a id="LMS765089"></a>
+
+#### 2B Residential building cover cap
+
+For the purposes of [section 18(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act, $300,000 is fixed as the higher amount to apply under that paragraph (instead of the $150,000 stated in that paragraph).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2B: inserted, on 1 October 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/295-earthquake-commission-building-cover-cap-and-premium-amendment-regulations-2021.md) of the Earthquake Commission (Building Cover Cap and Premium) Amendment Regulations 2021 (LI 2021/295).
+
+</details>
+
 <a id="DLM183243"></a>
 
 #### 3 Premiums
 
 (1) The premium payable in respect of the insurance of any residential building under the Act is,—
 
-- (a) where the period of insurance is 1 year, 20 cents (plus goods and services tax) for every $100 of the relevant amount:
+- (a) where the period of insurance is 1 year, 16 cents (plus goods and services tax) for every $100 of the relevant amount:
 - (b) in the case of any other period of insurance, a pro rata proportion (on a daily basis) of the amount calculated in accordance with paragraph (a), rounded to the nearest 5 cents.
 
 (1A) *\[Revoked\]*
@@ -83,7 +95,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM74
 
 - Regulation 3(1): substituted, on 1 December 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/379-earthquake-commission-amendment-regulations-2011.md) of the Earthquake Commission Amendment Regulations 2011 (SR 2011/379).
 - Regulation 3(1): amended, on 1 July 2019, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) of the Earthquake Commission Amendment Regulations 2019 (LI 2019/50).
-- Regulation 3(1)(a): amended, on 7 September 2017, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/170-earthquake-commission-amendment-regulations-2017.md) of the Earthquake Commission Amendment Regulations 2017 (LI 2017/170).
+- Regulation 3(1)(a): amended, on 1 October 2022, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/295-earthquake-commission-building-cover-cap-and-premium-amendment-regulations-2021.md) of the Earthquake Commission (Building Cover Cap and Premium) Amendment Regulations 2021 (LI 2021/295).
 - Regulation 3(1A): revoked, on 7 September 2017, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/170-earthquake-commission-amendment-regulations-2017.md) of the Earthquake Commission Amendment Regulations 2017 (LI 2017/170).
 - Regulation 3(2): replaced, on 1 July 2019, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) of the Earthquake Commission Amendment Regulations 2019 (LI 2019/50).
 
@@ -194,27 +206,76 @@ where—
 
 </details>
 
+<a id="LMS765105"></a>
+
+## Part 3 Provisions relating to Earthquake Commission (Building Cover Cap and Premium) Amendment Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 October 2022, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/295-earthquake-commission-building-cover-cap-and-premium-amendment-regulations-2021.md) of the Earthquake Commission (Building Cover Cap and Premium) Amendment Regulations 2021 (LI 2021/295).
+
+</details>
+
+<a id="LMS765104"></a>
+
+#### 3 Changes to cap and premiums phased in over 12 months
+
+(1) The new regime applies in relation to all contracts on and after 1 October 2022 unless subclause (2) provides otherwise.
+
+(2) If the period of cover under a contract (the **existing contract**) began before 1 October 2022,—
+
+- (a) the old regime continues to apply in relation to the existing contract; and
+- (b) if the existing contract is renewed 1 or more times after 1 October 2022, the old regime also applies in relation to each renewed contract.
+
+(3) However, subclause (2) ceases to have effect (and the old regime therefore ceases to apply) in relation to the existing contract and each renewed contract at the beginning of the first anniversary date of the existing contract after 1 October 2022.
+
+(4) In this clause,—
+
+**anniversary date**, in relation to the existing contract, means the anniversary of the first day of the period of cover under,—
+
+- (a) if the existing contract was not a renewal of a previous contract, the existing contract; or
+- (b) if the existing contract was a renewal in a series of 1 or more previous contracts, the first contract in the series
+
+**contract** means—
+
+- (a) a contract of fire insurance of a kind referred to in [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act; or
+- (b) a contract entered into by the Commission under [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act
+
+**new regime** means the Act and these regulations as amended by the [Earthquake Commission (Building Cover Cap and Premium) Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/295-earthquake-commission-building-cover-cap-and-premium-amendment-regulations-2021.md)
+
+**old regime** means the Act and these regulations as in force immediately before 1 October 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 1 October 2022, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/295-earthquake-commission-building-cover-cap-and-premium-amendment-regulations-2021.md) of the Earthquake Commission (Building Cover Cap and Premium) Amendment Regulations 2021 (LI 2021/295).
+
+</details>
+
 Diane Wilderspin,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 October 1993.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Earthquake Commission Regulations 1993 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Earthquake Commission Regulations 1993 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Earthquake Commission (Building Cover Cap and Premium) Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/295-earthquake-commission-building-cover-cap-and-premium-amendment-regulations-2021.md) (LI 2021/295)
 
 [Earthquake Commission Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) (LI 2019/50)
 
