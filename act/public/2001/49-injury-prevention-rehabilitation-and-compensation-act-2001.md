@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2022-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 1 October 2022
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -1202,7 +1202,8 @@ This Part uses and defines the following key terms:
 - (d) the absorption of any chemical through the skin within a defined period of time not exceeding 1 month:
 - (e) any exposure to the elements, or to extremes of temperature or environment, within a defined period of time not exceeding 1 month, that,—
   - (i) for a continuous period exceeding 1 month, results in any restriction or lack of ability that prevents the person from performing an activity in the manner or within the range considered normal for the person; or
-  - (ii) causes death.
+  - (ii) causes death:
+- (f) an application of a force or resistance internal to the human body at any time from the onset of labour to the completion of delivery that results in an injury described in [Schedule 3A](#LMS766895) to a person who gives birth.
 
 (2) However, **accident** does not include—
 
@@ -1211,6 +1212,8 @@ This Part uses and defines the following key terms:
   - (ii) outside New Zealand, by or at the direction of a person who has qualifications that are the same as or equivalent to those of a registered health professional; or
 - (b) any ecto-parasitic infestation (such as scabies), unless it is work-related; or
 - (c) the contraction of any disease carried by an arthropod as an active vector (such as malaria that results from a mosquito bite), unless it is work-related.
+
+(2A) Subsection (2)(a) does not apply to an accident of the kind described in subsection (1)(f).
 
 (3) The fact that a person has suffered a personal injury is not of itself to be construed as an indication or presumption that it was caused by an accident.
 
@@ -1221,6 +1224,8 @@ This Part uses and defines the following key terms:
 - Section 25(1)(a): substituted, on 1 July 2005, by [section 10(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347081) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 25(1)(b): substituted, on 1 July 2005, by [section 10(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347081) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 25(1)(ba): inserted, on 1 July 2005, by [section 10(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347081) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 25(1)(f): inserted, on 1 October 2022, by [section 6(1)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564297) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+- Section 25(2A): inserted, on 1 October 2022, by [section 6(2)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564297) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 
 </details>
 
@@ -12648,6 +12653,33 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 </details>
 
+<a id="LMS766895"></a>
+
+## Schedule 3A Maternal birth injuries
+
+[s 25(1)(f)](#DLM100904)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A: inserted, on 1 October 2022, by [section 18](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564313) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+
+</details>
+
+|  |
+| --- |
+| **Birth injuries** |
+| Anterior wall prolapse, posterior wall prolapse, or uterine prolapse |
+| Coccyx fracture or dislocation |
+| Levator avulsion |
+| Obstetric anal sphincter injury tears or tears to the perineum, labia, vagina, vulva, clitoris, cervix, rectum, anus, or urethra |
+| Obstetric fistula (including vesicovaginal, colovaginal, and ureterovaginal) |
+| Obstetric haematoma of pelvis |
+| Post-partum uterine inversion |
+| Pubic ramus fracture |
+| Pudendal neuropathy |
+| Ruptured uterus during labour |
+| Symphysis pubis capsule or ligament tear |
+
 <a id="DLM105479"></a>
 
 ## Schedule 4 Deductions on account of earner levies
@@ -14108,6 +14140,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564273) (2022 No 51)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
