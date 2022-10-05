@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2022-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 5 October 2022
 
 **Assent:** 28 April 1986
 
@@ -9421,6 +9421,62 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 15: inserted, on 30 June 2022, by [section 5](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694333) of the Commerce (Grocery Sector Covenants) Amendment Act 2022 (2022 No 35).
+
+</details>
+
+<a id="LMS780883"></a>
+
+## Part 5 Provisions relating to Commerce Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 5 October 2022, by [section 48(2)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS780881"></a>
+
+#### 16 Interpretation
+
+(1) In this Part,—
+
+**1-year transitional period** means the period that starts on the commencement date and ends at the close of the first anniversary of the commencement date
+
+**Amendment Act** means the [Commerce Amendment Act 2022](../2022/11-commerce-amendment-act-2022.md#LMS412126)
+
+**commencement date** means the first anniversary of Royal assent for the Amendment Act.
+
+(2) In this Part,—
+
+- (a) a reference to a section or Part (for example, [section 36](#DLM88281)) is a reference to that section as in force on and from the commencement date; and
+- (b) a reference to a former section or Part (for example, former Part 2) is a reference to that section or Part as in force immediately before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 5 October 2022, by [section 48(2)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS780882"></a>
+
+#### 17 Authorisation under new section 58(6A) to (6D) may be granted before that section comes into force
+
+(1) This clause applies—
+
+- (a) before the commencement date; but
+- (b) as if [sections 30](#DLM88271), [36](#DLM88281), [36A](#DLM88284), [58(6A) to (6D)](#DLM89031), [58B](#DLM89035), [59](#DLM89037), [59A](#DLM89040), and [61](#DLM89045) were in force.
+
+(2) A person may apply to the Commission under [section 58(6A) to (6D)](#DLM89031) for an authorisation.
+
+(3) The Commission may grant the authorisation.
+
+(4) [Sections 58B](#DLM89035), [59](#DLM89037), [59A](#DLM89040), and [61](#DLM89045) apply in relation to an application made under this clause.
+
+(5) An authorisation granted under this clause may only take effect on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 17: inserted, on 5 October 2022, by [section 48(2)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
