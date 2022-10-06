@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2022-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 6 October 2022
 
 **Assent:** 21 December 2004
 
@@ -4476,7 +4476,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 Note: A tick alongside the name of a Crown entity company means that the Crown entity company is granted an exemption from the section of this Act that appears above the tick.
 
-| **Name** | **Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
+| **Name**<br>Auckland Light Rail Limited | **Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
 | Crown Irrigation Investments Limited | ✓ |  |  |  |  |
 | Crown Research Institutes | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -4487,6 +4487,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 <details><summary>Amendment history</summary>
 
 - Schedule 2 table heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 2: amended, on 6 October 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/271-crown-entities-auckland-light-rail-limited-order-2022.md#LMS758033) of the Crown Entities (Auckland Light Rail Limited) Order 2022 (SL 2022/271).
 - Schedule 2: amended, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Schedule 2: amended, on 8 August 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/290-crown-entities-crown-irrigation-investments-limited-order-2013.md#DLM5314106) of the Crown Entities (Crown Irrigation Investments Limited) Order 2013 (SR 2013/290).
 - Schedule 2: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/353-crown-entities-new-zealand-fast-forward-fund-limited-order-2009.md#DLM2540010) of the Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009 (SR 2009/353).
@@ -5286,6 +5287,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crown Entities (Auckland Light Rail Limited) Order 2022](../../../secondary-legislation/pco-drafted/2022/271-crown-entities-auckland-light-rail-limited-order-2022.md#LMS758027) (SL 2022/271)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
