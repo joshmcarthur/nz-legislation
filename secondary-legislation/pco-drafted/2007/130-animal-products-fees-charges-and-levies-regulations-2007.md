@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Fees, Charges, and Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2022-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 6 October 2022
 
 Anand Satyanand, Governor-General
 
@@ -327,6 +327,7 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 33 | Application to renew listing of a hunter under [Part 10](../2021/400-animal-products-regulations-2021.md#LMS521375) of the Animal Products Regulations 2021 | $135 per application |
 | 34 | Application to list a further petfood processor as required under [Part 7](../2021/400-animal-products-regulations-2021.md#LMS521280) of the Animal Products Regulations 2021 | $135 per application |
 | 35 | Application to renew listing of a further petfood processor under [Part 10](../2021/400-animal-products-regulations-2021.md#LMS521375) of the Animal Products Regulations 2021 | $67.50 per application |
+| 35A | Application to list an animal product business as required of a chicken producer under [clause 19](../2021/400-animal-products-regulations-2021.md#LMS768484) of Schedule 1 of the Animal Products Regulations 2021 | $135 per application |
 | 36 | Notification of change of a recognised agency on a risk management programme under [sections 16(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34325) and [19(g)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34341) | $67.50 per notification |
 | 37 | Application to list as an approved halal premises under the Animal Products (Overseas Market Access Requirements for Halal Assurances) Notice 2015 or any replacement notice | $135 per application |
 | 38 | Application to list as an approved halal organisation under the Animal Products (Overseas Market Access Requirements for Halal Assurances) Notice 2015 or any replacement notice | $135 per application |
@@ -356,6 +357,7 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 - Schedule 1 Part 1 item 33: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
 - Schedule 1 Part 1 item 34: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
 - Schedule 1 Part 1 item 35: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
+- Schedule 1 Part 1 item 35A: inserted, on 6 October 2022, by [regulation 20(1)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744550) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
 - Schedule 1 Part 1 item 44: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
 - Schedule 1 Part 1 item 45: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
 
@@ -730,11 +732,15 @@ The levies set out in this schedule are payable by—
 
 #### 1A
 
-However, the levies set out in this schedule are not payable by germplasm processors and poultry hatcheries.
+However, the levies set out in this schedule are not payable by—
+
+- (a) chicken producers:
+- (b) germplasm processors:
+- (c) poultry hatcheries that are not chicken producers.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1A: inserted, on 1 July 2019, by [regulation 6(2)](../2019/123-animal-products-fees-charges-and-levies-amendment-regulations-2019.md#LMS202519) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/123).
+- Schedule 2 clause 1A: replaced, on 6 October 2022, by [regulation 21(1)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744561) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
 
 </details>
 
@@ -760,7 +766,21 @@ In any case, a minimum levy of $77.50 (excluding goods and services tax) is paya
 
 #### 5
 
-In this schedule, **dual operator butcher**, **homekill**, and **recreational catch** have the meanings given to them in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999.
+In this schedule,—
+
+**chicken producer** has the meaning given in [regulation 3A](../2021/400-animal-products-regulations-2021.md#LMS768287) of the Animal Products Regulations 2021
+
+**dual operator butcher** has the meaning given in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999
+
+**homekill** has the meaning given in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999
+
+**recreational catch** has the meaning given in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: replaced, on 6 October 2022, by [regulation 21(2)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744561) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -849,6 +869,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Animal Products Amendment Regulations 2022 (SL 2022/252): [regulations 20(1)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744550), [21](../2022/252-animal-products-amendment-regulations-2022.md#LMS744561)
 
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692345) (SL 2022/158)
 
