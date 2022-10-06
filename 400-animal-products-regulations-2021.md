@@ -10,7 +10,9 @@ gazetted: "2021-12-02"
 
 # Animal Products Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/400/en/2021-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/400/en/2022-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 October 2022
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 29th day of November 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 These regulations are made under [sections 9](../../../act/public/1999/93-animal-products-act-1999.md#DLM34305), [15](../../../act/public/1999/93-animal-products-act-1999.md#DLM34321), [40](../../../act/public/1999/93-animal-products-act-1999.md#DLM34394), [44](../../../act/public/1999/93-animal-products-act-1999.md#DLM34399), [49](../../../act/public/1999/93-animal-products-act-1999.md#DLM34809), [77C](../../../act/public/1999/93-animal-products-act-1999.md#LMS18555), [77F](../../../act/public/1999/93-animal-products-act-1999.md#LMS18559), [77H](../../../act/public/1999/93-animal-products-act-1999.md#LMS18566), [117](../../../act/public/1999/93-animal-products-act-1999.md#DLM35723), [166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129), and [166A](../../../act/public/1999/93-animal-products-act-1999.md#LMS19693) and [clause 5](../../../act/public/1999/93-animal-products-act-1999.md#LMS19822) of Schedule 1 of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501)—
 
@@ -55,6 +63,17 @@ In these regulations, unless the context otherwise requires,—
 
 **agricultural compound** has the meaning given in [section 2(1)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414583) of the Agricultural Compounds and Veterinary Medicines Act 1997
 
+**breeder chicken** means a sexually mature chicken that is produced for breeding
+
+**broiler (meat) chicken** means a chicken that is—
+
+- (a) produced for its meat; and
+- (b) farmed from when it is a day-old chick until it is supplied for primary processing
+
+**chicken** means a member of the species *Gallus gallus domesticus*
+
+**chicken producer** has the meaning given in [regulation 3A](#LMS768287)
+
 **corrective action** includes an action—
 
 - (a) to restore control; or
@@ -80,6 +99,8 @@ In these regulations, unless the context otherwise requires,—
 - (c) the integrity of the official assurance system is threatened:
 - (d) the integrity of test results is threatened
 
+**day-old chick** means a chicken that is less than 72 hours old and not yet fed
+
 **essential services** includes gases for processing, lighting, refrigeration, ventilation, water, waste management, and other services essential to the production or processing and handling of animal material and animal product
 
 **evaluator** means a recognised person or recognised agency who is recognised under the Act to carry out independent evaluations of the validity of risk management programmes and the validity of significant amendments to those programmes
@@ -97,6 +118,8 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) relates to any animal material or animal product; and
 - (b) appears on, is attached to, or is associated with that animal material or animal product, or its packaging
+
+**layer chicken** means a chicken that produces non-fertile eggs for primary processing
 
 **loss of control** means that the operator of an animal product business or a risk management programme—
 
@@ -134,6 +157,13 @@ In these regulations, unless the context otherwise requires,—
 - (a) animals used under direct supervision or control for the purpose of maintaining security; or
 - (b) animals being processed or intended for processing
 
+**production area** means a place in which discrete populations of chickens or fertile eggs are produced
+
+**rearer laying chicken** means a chicken that is—
+
+- (a) produced to become a layer chicken or a breeder chicken; and
+- (b) farmed from when it is a day-old chick until it reaches sexual maturity
+
 **recognised laboratory** means a person recognised under the Act as an agency to carry out laboratory functions and activities in relation to animal material or animal product
 
 **regulatory limit** means a measurable regulatory requirement that is critical to the fitness for intended purpose of animal material or animal product
@@ -151,6 +181,43 @@ In these regulations, unless the context otherwise requires,—
 **veterinary medicine** has the meaning given in [section 2(1)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414583) of the Agricultural Compounds and Veterinary Medicines Act 1997
 
 **waste** means any unwanted animal material, animal product, or associated things, including solids, liquids, and gases.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **breeder chicken**: inserted, on 6 October 2022, by [regulation 4](../2022/252-animal-products-amendment-regulations-2022.md#LMS744523) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Regulation 3 **broiler (meat) chicken**: inserted, on 6 October 2022, by [regulation 4](../2022/252-animal-products-amendment-regulations-2022.md#LMS744523) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Regulation 3 **chicken**: inserted, on 6 October 2022, by [regulation 4](../2022/252-animal-products-amendment-regulations-2022.md#LMS744523) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Regulation 3 **chicken producer**: inserted, on 6 October 2022, by [regulation 4](../2022/252-animal-products-amendment-regulations-2022.md#LMS744523) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Regulation 3 **day-old chick**: inserted, on 6 October 2022, by [regulation 4](../2022/252-animal-products-amendment-regulations-2022.md#LMS744523) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Regulation 3 **layer chicken**: inserted, on 6 October 2022, by [regulation 4](../2022/252-animal-products-amendment-regulations-2022.md#LMS744523) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Regulation 3 **production area**: inserted, on 6 October 2022, by [regulation 4](../2022/252-animal-products-amendment-regulations-2022.md#LMS744523) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Regulation 3 **rearer laying chicken**: inserted, on 6 October 2022, by [regulation 4](../2022/252-animal-products-amendment-regulations-2022.md#LMS744523) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768287"></a>
+
+#### 3A Meaning of chicken producer
+
+(1) In these regulations, unless the context otherwise requires, **chicken producer** means a person who produces 1 or more of the following:
+
+- (a) breeder chickens:
+- (b) broiler (meat) chickens:
+- (c) day-old chicks:
+- (d) fertile eggs:
+- (e) layer chickens:
+- (f) rearer laying chickens.
+
+(2) However, subclause (1) does not include a person who—
+
+- (a) farms 100 chickens or fewer; and
+- (b) sells chickens or fertile eggs direct to the consumer or end user.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 6 October 2022, by [regulation 5](../2022/252-animal-products-amendment-regulations-2022.md#LMS744526) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
 
 <a id="LMS521067"></a>
 
@@ -671,6 +738,20 @@ SR 2000/209 [cl 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2000/209 [cl 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md)
 
+<a id="LMS768392"></a>
+
+#### 40A Chicken producers required to operate under registered risk management programme
+
+(1) A chicken producer must operate under a registered risk management programme.
+
+(2) A reference in this Part to the processing of animal material includes, with the necessary modifications, the production of animal material by an operator of a risk management programme who is a chicken producer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40A: inserted, on 6 October 2022, by [regulation 6](../2022/252-animal-products-amendment-regulations-2022.md#LMS744528) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
 <a id="LMS521118"></a>
 
 #### 41 Certain exemptions from requirements to have registered risk management programme
@@ -890,7 +971,13 @@ For the purposes of [regulations 45](#LMS521125) to [48](#LMS521128), supplement
 
 **Supplementary notices**
 
-(6) Supplementary notices may, for the purposes of this regulation, specify detailed requirements for the prevention and management of contamination relating to personal hygiene at premises or places, illnesses and conditions, and appropriate clothing and equipment.
+(6) Supplementary notices may, for the purposes of this regulation, specify detailed requirements for the prevention and management of contamination relating to people at premises or places, illnesses and conditions, and appropriate clothing and equipment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55(6): amended, on 6 October 2022, by [regulation 7](../2022/252-animal-products-amendment-regulations-2022.md#LMS744529) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
 
 <a id="LMS521145"></a>
 
@@ -965,9 +1052,17 @@ The operator of a risk management programme must not process animal material or 
 
 (1) The operator of a risk management programme must ensure that premises, places, facilities, equipment, essential services, animal material, animal product, and associated things are examined, sampled, and tested where necessary to ensure the suitability of animal material for processing and the fitness for intended purpose of animal product.
 
+(1A) The operator of a risk management programme who is a chicken producer must also ensure that anything in the environment at the operator’s premises or place is examined, sampled, and tested where necessary to ensure the suitability of the animal material for production.
+
 (2) The Director-General may exempt an operator from 1 or more of the requirements of subclause (1) if the Director-General considers that the risks to animal or human health of doing so are negligible.
 
 (3) The exemption may be subject to conditions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62(1A): inserted, on 6 October 2022, by [regulation 8](../2022/252-animal-products-amendment-regulations-2022.md#LMS744530) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
 
 <a id="LMS541969"></a>
 
@@ -1005,7 +1100,13 @@ For the purposes of [regulations 62](#LMS521146) to [64](#LMS541970), supplement
 - (f) required competencies for persons carrying out examination, sampling, and testing; and
 - (g) whether an operator must have a particular sampling or testing plan; and
 - (h) requirements for samples, including identification, packaging, storage, and time frames; and
-- (i) any particular actions that must be taken that are necessary to ensure that risks to human and animal health identified as a result of examination, sampling, and testing are managed and minimised.
+- (i) any particular actions (for example, any further sampling, testing, and examination and any additional reporting) that must be taken to manage and minimise risks to human and animal health, or risks to the suitability of animal material for production, that are identified as a result of examination, sampling, and testing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65(i): replaced, on 6 October 2022, by [regulation 9](../2022/252-animal-products-amendment-regulations-2022.md#LMS744531) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
 
 <a id="LMS521156"></a>
 
@@ -1072,6 +1173,100 @@ Supplementary notices may, for the purposes of [regulation 70](#LMS521158), spec
 - (b) requiring the written consent of the Director-General (which may be subject to conditions) or a recognised agency or recognised person before disposal of or dealing with non-conforming animal material or animal product; and
 - (c) identification requirements for non-conforming animal material or animal product; and
 - (d) requirements or procedures for processing, such as when, where, and how reprocessing may be carried out.
+
+<a id="LMS768416"></a>
+
+### Subpart 9 Good operating practices for chicken producers
+
+<details><summary>Amendment history</summary>
+
+- Subpart 9: inserted, on 6 October 2022, by [regulation 10](../2022/252-animal-products-amendment-regulations-2022.md#LMS744538) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768411"></a>
+
+#### 71A Application of Part 2 to chicken producers
+
+(1) This Part, except for the regulations specified in subclause (2), applies to an operator of a risk management programme who is a chicken producer and the animal material produced by the operator, with the following modifications:
+
+- (a) the suitability of animal material for processing includes the suitability of animal material for production:
+- (b) the processing environment includes the production area.
+
+(2) [Regulations 56 to 61](#LMS521139) do not apply to an operator of a risk management programme who is a chicken producer or to the animal material produced by the operator.
+
+(3) [Regulations 71B to 71E](#LMS768412) do not limit other regulations in this Part.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71A: inserted, on 6 October 2022, by [regulation 10](../2022/252-animal-products-amendment-regulations-2022.md#LMS744538) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768412"></a>
+
+#### 71B Feed management by chicken producer
+
+(1) An operator of a risk management programme who is a chicken producer must ensure that feed that is produced by the operator or received from a supplier—
+
+- (a) is fit for purpose; and
+- (b) does not contaminate a production area, an area associated with a production area, or equipment; and
+- (c) is stored in a manner that minimises the risk of contamination of feed, a production area, and equipment.
+
+(2) Supplementary notices may specify detailed requirements relating to feed management by chicken producers.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71B: inserted, on 6 October 2022, by [regulation 10](../2022/252-animal-products-amendment-regulations-2022.md#LMS744538) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768413"></a>
+
+#### 71C Cleaning and sanitising vehicles
+
+(1) An operator of a risk management programme who is a chicken producer must ensure that any vehicle entering the place is managed in a way that minimises the risk of contamination of animal material and a production area.
+
+(2) Supplementary notices may specify detailed requirements relating to managing the risk of contamination of animal material and a production area by vehicles.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71C: inserted, on 6 October 2022, by [regulation 10](../2022/252-animal-products-amendment-regulations-2022.md#LMS744538) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768414"></a>
+
+#### 71D Cleaning and sanitising equipment and production area
+
+(1) An operator of a risk management programme who is a chicken producer must ensure that equipment and a production area are cleaned and sanitised to manage the risk of contamination of animal material.
+
+(2) Supplementary notices may specify detailed requirements relating to cleaning and sanitising of equipment and a production area to manage the risk of contamination of animal material.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71D: inserted, on 6 October 2022, by [regulation 10](../2022/252-animal-products-amendment-regulations-2022.md#LMS744538) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768415"></a>
+
+#### 71E Minimising contamination by animals and animal material
+
+(1) An operator of a risk management programme who is a chicken producer must manage the risk of contamination of animal material by animals and animal material in a production area.
+
+(2) An operator of a risk management programme who is a chicken producer must manage the risk of contamination related to the movement of animals and animal material within and between production areas at the operator’s premises or place.
+
+(3) Supplementary notices may specify detailed requirements to manage the risk of contamination—
+
+- (a) of animal material by animals and animal material in a production area:
+- (b) related to the movement of animals and animal material within and between production areas at an operator’s premises or place.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71E: inserted, on 6 October 2022, by [regulation 10](../2022/252-animal-products-amendment-regulations-2022.md#LMS744538) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
 
 <a id="LMS521170"></a>
 
@@ -2310,11 +2505,17 @@ This subpart—
 
 - (a) imposes powers and duties in respect of monitoring; and
 - (b) provides for monitoring, which may include—
-  - (i) a sampling regime imposing requirements for the sampling of animal material or animal product:
+  - (i) a sampling regime imposing requirements for the sampling of animal material, animal product, or anything in the environment:
   - (ii) a sampling plan:
   - (iii) systems for monitoring.
 
 SR 2004/396 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/396-animal-products-regulated-control-schemecontaminant-monitoring-and-surveillance.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 159(b)(i): amended, on 6 October 2022, by [regulation 11](../2022/252-animal-products-amendment-regulations-2022.md#LMS744539) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
 
 <a id="LMS521285"></a>
 
@@ -2322,12 +2523,18 @@ SR 2004/396 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 This subpart applies to—
 
-- (a) persons in charge of animal material or animal product from which samples are to be taken; and
+- (a) persons in charge of animal material, animal product, or the place from which samples are to be taken; and
 - (b) recognised agencies (including recognised laboratories) and recognised persons; and
 - (c) animal product officers; and
 - (d) persons authorised by the Director-General to take samples.
 
 SR 2004/396 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/396-animal-products-regulated-control-schemecontaminant-monitoring-and-surveillance.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 160(a): replaced, on 6 October 2022, by [regulation 12](../2022/252-animal-products-amendment-regulations-2022.md#LMS744540) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
 
 <a id="LMS521286"></a>
 
@@ -2361,8 +2568,11 @@ The substances, animal material, and animal product that may be monitored are—
 
 For the purposes of [regulations 161](#LMS521286) and [162](#LMS551418), supplementary notices may—
 
-- (a) list the substances or group of substances that may be monitored under this subpart; and
-- (b) list the types of animal material and animal product that may be monitored under this subpart; and
+- (a) list 1 or more of the following that may be monitored under this subpart:
+  - (i) substances or groups of substances:
+  - (ii) types of animal material and animal product:
+  - (iii) anything in the environment; and
+- (b) *\[Revoked\]*
 - (c) specify other requirements in relation to monitoring, including—
   - (i) how and what sampling must be done and by whom; and
   - (ii) how and what testing must be done and by whom; and
@@ -2370,30 +2580,47 @@ For the purposes of [regulations 161](#LMS521286) and [162](#LMS551418), supplem
 
 SR 2004/396 Schedule 1 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/396-animal-products-regulated-control-schemecontaminant-monitoring-and-surveillance.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 163(a): replaced, on 6 October 2022, by [regulation 13](../2022/252-animal-products-amendment-regulations-2022.md#LMS744541) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Regulation 163(b): revoked, on 6 October 2022, by [regulation 13](../2022/252-animal-products-amendment-regulations-2022.md#LMS744541) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
 <a id="LMS521288"></a>
 
 #### 164 Issuing of sampling regime for monitoring
 
-(1) For the purposes of [regulation 161](#LMS521286), supplementary notices may specify 1 or more sampling regimes imposing requirements for the sampling of animal material or animal product for monitoring purposes.
+(1) For the purposes of [regulation 161](#LMS521286), supplementary notices may specify 1 or more sampling regimes imposing requirements for the sampling of animal material, animal product, or anything in the environment for monitoring purposes.
 
 (2) A sampling regime must include requirements for—
 
 - (a) the commencement date and the expiry date (where appropriate) of the regime; and
 - (b) a general description of the animal material or animal product or the class of animal material or animal product from which samples will be taken; and
+- (ba) a general description of anything in the environment—
+  - (i) that may be in contact with the animal material or animal product; and
+  - (ii) from which samples will be taken; and
 - (c) a general description of the types of samples to be taken and the approximate total number of samples to be taken; and
 - (d) a general description of the nature of the substances being monitored.
 
 SR 2004/396 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/396-animal-products-regulated-control-schemecontaminant-monitoring-and-surveillance.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 164(1): amended, on 6 October 2022, by [regulation 14(1)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744542) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Regulation 164(2)(ba): inserted, on 6 October 2022, by [regulation 14(2)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744542) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
 <a id="LMS521289"></a>
 
 #### 165 Issuing of sampling plan for monitoring
 
-(1) The Director-General may issue, in writing, 1 or more sampling plans to an animal product officer, a recognised person, a recognised agency, or other person authorised to collect samples, for the purpose of monitoring animal material or animal product.
+(1) The Director-General may issue, in writing, 1 or more sampling plans to an animal product officer, a recognised person, a recognised agency, or other person authorised to collect samples, for the purpose of monitoring animal material, animal product, or substances.
 
 (2) A sampling plan may set out—
 
-- (a) a sampling pattern to be used by the person issued with the plan to determine which particular animal material or animal product will be sampled; or
+- (a) a sampling pattern to be used by the person issued with the plan to determine which particular animal material, animal product, place, or thing in the environment will be sampled; or
 - (b) a sampling selection process to be used by the person issued with the plan in order to determine a sampling pattern.
 
 (3) A sampling plan may also include other matters for the purposes of a sampling regime, including—
@@ -2403,6 +2630,13 @@ SR 2004/396 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (c) the laboratory or intermediate facility to which samples must be sent for testing.
 
 SR 2004/396 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/396-animal-products-regulated-control-schemecontaminant-monitoring-and-surveillance.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 165(1): amended, on 6 October 2022, by [regulation 15(1)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744543) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Regulation 165(2)(a): amended, on 6 October 2022, by [regulation 15(2)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744543) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
 
 <a id="LMS521305"></a>
 
@@ -2743,8 +2977,14 @@ SR 2004/396 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 The operator of an animal product business must, on request by the Director-General, a person authorised by the Director-General, an animal products officer, a recognised agency, or a recognised person,—
 
 - (a) supply samples in the manner and time specified by that person or agency; and
-- (b) take all reasonable steps to co-operate with and assist persons carrying out monitoring and surveillance under this Part, including by providing access to animal material or animal product to be sampled; and
+- (b) take all reasonable steps to co-operate with and assist persons carrying out monitoring and surveillance under this Part, including by providing access to animal material, animal product, or anything in the environment to be sampled; and
 - (c) provide any facilities that are required by supplementary notices.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 186(b): amended, on 6 October 2022, by [regulation 16](../2022/252-animal-products-amendment-regulations-2022.md#LMS744544) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
 
 <a id="LMS521313"></a>
 
@@ -4170,6 +4410,281 @@ In this Part, unless the context otherwise requires,—
 
 (2) The initial frequency with which the animal product business must be verified under these regulations is the frequency closest to the frequency with which the business was verified before commencement.
 
+<a id="LMS768488"></a>
+
+## Part 2 Provisions relating to Animal Products Amendment Regulations 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768470"></a>
+
+#### 10 Interpretation
+
+In this Part, unless the context otherwise requires, **commencement date** means 6 October 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768472"></a>
+
+### Subpart 1 Requirement for chicken producers to operate under registered risk management programme
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Subpart 1: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768471"></a>
+
+#### 11 Application of regulation 40A
+
+A chicken producer must begin operating under a registered risk management programme no later than 1 November 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768487"></a>
+
+### Subpart 2 Interim requirements for chicken producers
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Subpart 2: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+### Application of this subpart
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768474"></a>
+
+#### 12 Application of this subpart
+
+(1) This subpart, except [clause 18(2) to (4)](#LMS768482) (storage of records), applies to a chicken producer on and from the commencement date until the earlier of—
+
+- (a) the date on which they begin operating under a registered risk management programme:
+- (b) the close of 31 October 2023.
+
+(2) [Clause 18(2) to (4)](#LMS768482) applies to a chicken producer—
+
+- (a) on and from the commencement date; and
+- (b) until the date that is 4 years after the record under [clause 18(1)](#LMS768482) is made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+### Good operating practices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768476"></a>
+
+#### 13 Good operating practices that apply generally
+
+(1) The regulations listed in subclauses (2) and (3) apply to a chicken producer and the animal material produced by the chicken producer, with the following modifications:
+
+- (a) “the operator of a risk management programme” is to be read as “the chicken producer”:
+- (b) the suitability of animal material for processing includes the suitability of animal material for production:
+- (c) the processing environment includes the production area.
+
+(2) Subclause (1) applies to the following regulations:
+
+- (a) [regulation 43](#LMS550689):
+- (b) [regulation 44](#LMS521123):
+- (c) [regulation 45](#LMS521125):
+- (d) [regulation 46](#LMS521126):
+- (e) [regulation 47](#LMS521127):
+- (f) [regulation 49](#LMS550748):
+- (g) [regulation 54](#LMS521134):
+- (h) [regulation 55](#LMS521137):
+- (i) [regulation 62](#LMS521146):
+- (j) [regulation 63](#LMS541969):
+- (k) [regulation 64](#LMS541970):
+- (l) [regulation 65](#LMS521148).
+
+(3) Subclause (1) also applies to [regulation 50](#LMS521130), with the further modification that “cleaning and sanitising procedures” is to be read as “cleaning and sanitising” in each place.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768477"></a>
+
+#### 14 Good operating practices that apply specifically to chicken producers
+
+The following regulations apply to a chicken producer and the animal material produced by the chicken producer, as if the producer were an operator of a risk management programme:
+
+- (a) [regulation 71B](#LMS768412):
+- (b) [regulation 71C](#LMS768413):
+- (c) [regulation 71D](#LMS768414):
+- (d) [regulation 71E](#LMS768415).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+### Verification, traceability, and record keeping
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768479"></a>
+
+#### 15 Regulated person
+
+A chicken producer is a regulated person for purposes of [section 77A](../../../act/public/1999/93-animal-products-act-1999.md#LMS18553) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768480"></a>
+
+#### 16 Chicken producer must be verified
+
+A chicken producer is an animal product business that is subject to the verification requirements and must be verified as set out in Part 4 and any relevant supplementary notices.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768481"></a>
+
+#### 17 Traceability procedures and information
+
+(1) The regulations set out in subclause (2) apply to a chicken producer and the animal material produced by the chicken producer.
+
+(2) The regulations are the following:
+
+- (a) [regulation 103(1), (2), and (4)](#LMS552263):
+- (b) [regulation 104](#LMS552265).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768482"></a>
+
+#### 18 Chicken producer must keep records
+
+(1) A chicken producer must keep the following records:
+
+- (a) a summary of sampling and testing completed:
+- (b) laboratory test results traceable to a production area or animal material as appropriate:
+- (c) cleaning and sanitation records:
+- (d) employee training records:
+- (e) records of all personnel entering the premises:
+- (f) identification and tracing of chickens and eggs:
+- (g) biosecurity records:
+- (h) risk assessment and disposition records:
+- (i) any verification reports:
+- (j) records of non-compliance or corrective actions.
+
+(2) The chicken producer must store the records for at least 4 years.
+
+(3) The chicken producer must ensure that all records are legible and are stored—
+
+- (a) in a manner that protects the records from damage, deterioration, or loss; and
+- (b) in a manner so that they may be available, upon request, within a time frame specified by the Director-General, an animal products officer, or a verifier; and
+- (c) in an easily accessible form (whether in hard copy or electronic form).
+
+(4) Supplementary notices may specify detailed requirements for record keeping by a chicken producer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+### Listing
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768484"></a>
+
+#### 19 Chicken producer must be listed
+
+(1) A chicken producer must list their animal product business with the Director-General under [Part 10](#LMS521375).
+
+(2) A person who fails to comply with subclause (1) commits an offence for the purposes of [section 135(1)(b)](../../../act/public/1999/93-animal-products-act-1999.md#DLM35758) of the Act.
+
+(3) The following persons are considered to be listed under subclause (1) on the commencement date:
+
+- (a) a chicken producer whose business is listed with the Director-General under the Animal Products Order: Emergency Control Scheme–Managing *Salmonella* Enteritidis in Commercial Chicken Flocks immediately before the commencement date:
+- (b) a chicken producer whose business is approved under the Animal Products Notice: Export Approved Premises immediately before the commencement date.
+
+(4) Despite [regulation 223(5)](#LMS521357), the address or location of a chicken producer’s premises (as entered in the list) must not be available for public inspection or otherwise disclosed unless the animal product business is approved under the Animal Products Notice: Export Approved Premises.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+### Revocation of this subpart
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS768486"></a>
+
+#### 20 Revocation of this subpart
+
+This subpart is revoked on 1 November 2027.
+
+2027-11-01
+
+[Animal Products Regulations 2021](#LMS520971)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20: inserted, on 6 October 2022, by [regulation 17(a)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744545) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
 <a id="LMS521452"></a>
 
 ## Schedule 2 Product-specific exemptions from requirement to have registered risk management programme
@@ -4550,7 +5065,7 @@ SR 2000/209 [cls 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 [Regulation 61](#LMS551014) (restriction on processing animal material or animal product from animals imported live)
 
-[Regulation 62(1)](#LMS521146) (general testing)
+[Regulation 62(1) and (1A)](#LMS521146) (general testing)
 
 [Regulation 63](#LMS541969) (operator must take corrective action)
 
@@ -4561,6 +5076,14 @@ SR 2000/209 [cls 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 [Regulation 68](#LMS521154) (packaging requirements for animal material and animal product)
 
 [Regulation 70(1)](#LMS521158) (processing non-conforming animal material or animal product)
+
+[Regulation 71B(1)](#LMS768412) (feed management by chicken producer)
+
+[Regulation 71C(1)](#LMS768413) (cleaning and sanitising vehicles)
+
+[Regulation 71D(1)](#LMS768414) (cleaning and sanitising equipment and production area)
+
+[Regulation 71E(1) and (2)](#LMS768415) (minimising contamination by animals and animal material)
 
 [Regulation 74](#LMS551029) (evaluator restrictions and requirements)
 
@@ -4680,57 +5203,35 @@ SR 2000/209 [cls 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 [Regulation 240](#LMS529632) (reporting conflict of interest after appointment)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 6 October 2022, by [regulation 18(1)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744546) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Schedule 4: amended, on 6 October 2022, by [regulation 18(2)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744546) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="LMS521491"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations are made under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) (the **Act**). These regulations reflect changes made to the Act as part of the new food safety regime established by the [Food Safety Law Reform Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md).
-
-Most of these regulations come into force on 1 July 2022. *Clause 3 of Schedule 1* comes into force on 28 February 2022. It saves certain existing notices from being revoked under [clause 4](../../../act/public/1999/93-animal-products-act-1999.md#LMS19821) of Schedule 1 of the Act by declaring them to be continuing notices. *Regulations 107 and 108*, which relate to the simulated recall of animal material and animal product, come into force on 1 July 2023.
-
-Under the Act, most persons in control of an animal product business are required to operate under a risk management programme. The programme is intended to ensure that animal product resulting from the production and processing of animal material is fit for its intended purpose. *Part 1* deals with the required content of risk management programmes, other general and further requirements, registering risk management programmes, and some specific inclusions in the requirement to have a risk management programme. *Part 1* and *Schedules 2 and 3* also provide product-specific and general exemptions from the requirement to have a registered risk management programme.
-
-Good operating practices are dealt with in *Part 2*, including aspects of those practices such as the design and operation of animal processing premises, cleaning and maintenance, and ensuring fitness of animal material and animal product for its intended purpose.
-
-A risk management programme and any significant amendment to a registered risk management programme must be evaluated for its validity in terms of [sections 12](../../../act/public/1999/93-animal-products-act-1999.md#DLM34310) and [17](../../../act/public/1999/93-animal-products-act-1999.md#DLM34328) of the Act, and *Part 3* applies to evaluators and the independent evaluation reports that they provide.
-
-Verification is a function carried out periodically by verifiers or verifying agencies to give assurance about matters such as compliance with risk management programmes by animal product businesses, and *Part 4* relates to aspects of verification.
-
-*Part 5* provides for tracing and recall of animal material and animal product by operators of risk management programmes and operators of animal product businesses that export animal material or animal product. Traceability and recall requirements are essential to food safety.
-
-Suppliers of certain animals or animal material for primary processing must meet requirements set out in *Part 6* that relate to the circumstances of supply, the animals or animal material involved, and the intended use of the animal material or animal product.
-
-The requirements for some particular groups and activities are dealt with in *Part 7*. Operators of depots for storing animal material, transporters, further petfood processors, beekeepers, and dairy processors have specific obligations under that Part.
-
-*Part 8* imposes a regulated control scheme for animal material and animal product, including dairy material and dairy product. The scheme provides for the risk management measures of monitoring, surveillance, and the control of specified agricultural compounds, as specified in that Part.
-
-Recognised agencies and persons carry out many specified functions and activities under the Act. The regulations related to their recognition, and how they must perform duties once recognised and maintain recognition, are set out in *Part 9*.
-
-The listing of persons, premises, and things is the subject matter of *Part 10*. That Part includes the listing process, some duties once listed, the renewal of listing, and its ending, voluntarily or otherwise.
-
-The qualities necessary for appointment as an official assessor and for performing the roles of an official assessor are set out in *Part 11*.
-
-*Part 12* and *Schedule 4* set out regulations that are offences for the purposes of [section 135(1)(b)](../../../act/public/1999/93-animal-products-act-1999.md#DLM35758) of the Act. *Part 12* also includes offences, in relation to animals, under the [National Animal Identification and Tracing Act 2012](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202).
-
-*Part 13* provides for miscellaneous matters, such as maintenance compounds, some exemptions, and amendments and revocations.
-
-*Schedule 1* provides for transitional, savings, and related matters including, in particular, for the transition to the requirements of these regulations from those of the [Animal Products Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/207-animal-products-regulations-2000.md), which these regulations replace.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 23 August 2019 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mpi.govt.nz/dmsdocument/48532-Impact-Summary-strengthening-food-recalls-and-risk-management-programmes
-- https://treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 2 December 2021.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Animal Products Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Animal Products Amendment Regulations 2022](../2022/252-animal-products-amendment-regulations-2022.md#LMS744500) (SL 2022/252)
