@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2022-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 10 October 2022
 
 Patsy Reddy, Governor-General
 
@@ -83,6 +83,15 @@ These regulations are the Social Security Regulations 2018.
 
 **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
 
+**public transport service** means a service for the carriage of passengers for hire or reward by means of—
+
+- (a) a large passenger service vehicle (as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998):
+- (b) a small passenger service vehicle (as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998):
+- (c) a ferry:
+- (d) a hovercraft:
+- (e) a rail vehicle (as defined in [section 4(1)](../../../act/public/2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005):
+- (f) any other mode of transport (other than air transport) that is available to the public generally
+
 **reciprocity agreement** means an agreement (for example, one entitled a Convention), or an alteration to an agreement, with the Government of another country providing for reciprocity in respect of matters relating to social security monetary benefits
 
 **Special Needs Grants Programme** means the Special Needs Grants Programme—
@@ -102,6 +111,7 @@ These regulations are the Social Security Regulations 2018.
 
 - Regulation 3(1) **emergency housing contribution**: inserted, on 30 March 2020, by [regulation 4](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311273) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 - Regulation 3(1) **family violence**: amended, on 1 July 2019, by [regulation 4](../2019/99-social-security-family-violence-amendment-regulations-2019.md#LMS193938) of the Social Security (Family Violence) Amendment Regulations 2019 (LI 2019/99).
+- Regulation 3(1) **public transport service**: inserted, on 10 October 2022, by [regulation 4](../2022/251-social-security-amendment-regulations-no-2-2022.md#LMS741995) of the Social Security Amendment Regulations (No 2) 2022 (SL 2022/251).
 - Regulation 3(1) **Special Needs Grants Programme**: inserted, on 30 March 2020, by [regulation 4](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311273) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 - Regulation 3(1) **transitional housing contribution**: inserted, on 30 March 2020, by [regulation 4](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311273) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 
@@ -6276,6 +6286,10 @@ SR 2007/209 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (i) any services provided under a service agreement funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), other than treatment paid for (in whole or in part) by the Accident Compensation Corporation or an insurer under the Accident Insurance Act 1998; or
   - (ii) any exemption from a charge or part of a charge for any such service; or
   - (iii) any prescribed maximum amount of charge applicable to people of the class or classes of which the cardholder, or the cardholder’s dependent children, form part, in relation to any such service:
+- (ea) if the card bears a code indicating the cardholder is eligible for a community services card, to provide evidence to any of the following persons, for the purposes of receiving a discounted public transport fare (including validation of the fare and of the cardholder’s entitlement to the discount), that the cardholder is eligible for a community services card:
+  - (i) a person collecting fares for, or issuing tickets to, travel on a public transport service, including any ticketing agent; or
+  - (ii) a person operating a public transport service; or
+  - (iii) any person carrying out the work specified, and for a person specified, in subparagraph (i) or (ii):
 - (f) to obtain a service, discount, or concession available to cardholders (or to cardholders of a particular kind or description).
 
 (2) The persons referred to in subclause (1)(e) are—
@@ -6291,6 +6305,7 @@ SR 2007/209 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 290(1)(ea): inserted, on 10 October 2022, by [regulation 5](../2022/251-social-security-amendment-regulations-no-2-2022.md#LMS741996) of the Social Security Amendment Regulations (No 2) 2022 (SL 2022/251).
 - Regulation 290(2)(d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -6314,7 +6329,10 @@ SR 2007/209 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) Only an employee of MSD is entitled to demand or request a SuperGold Card as evidence that the cardholder is eligible for it.
 
-(5) Only a person described in [regulation 290(2)](#LMS96960) is entitled to demand or request a SuperGold Card as evidence that the cardholder is eligible for a community services card.
+(5) Only the following persons are entitled to demand or request a SuperGold Card as evidence that the cardholder is eligible for a community services card:
+
+- (a) a person described in [regulation 290(1)(ea)](#LMS96960):
+- (b) a person described in [regulation 290(2)](#LMS96960).
 
 (6) A person (**C**) required or requested to produce C’s SuperGold Card by a person entitled to require or request its production may be treated as if C does not hold a SuperGold Card (or, as the case requires, is not eligible for a community services card) if C does not produce it within a reasonable time.
 
@@ -6326,6 +6344,12 @@ SR 2007/209 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (8) It is not a breach of subclause (1) or (2) for a cardholder to lend the cardholder’s SuperGold Card temporarily to another person for the purpose only of obtaining a service, discount, or concession for the cardholder.
 
 SR 2007/209 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 291(5): replaced, on 10 October 2022, by [regulation 6](../2022/251-social-security-amendment-regulations-no-2-2022.md#LMS741997) of the Social Security Amendment Regulations (No 2) 2022 (SL 2022/251).
+
+</details>
 
 <a id="LMS96963"></a>
 
@@ -8113,6 +8137,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security Amendment Regulations (No 2) 2022](../2022/251-social-security-amendment-regulations-no-2-2022.md#LMS741987) (SL 2022/251)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634)
 
