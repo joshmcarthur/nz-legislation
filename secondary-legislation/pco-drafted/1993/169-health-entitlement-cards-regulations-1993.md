@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2022-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 10 October 2022
 
 Catherine A Tizard, Governor-General
 
@@ -145,6 +145,15 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 **provider** means a provider of services funded under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)
 
+**public transport service** means a service for the carriage of passengers for hire or reward by means of—
+
+- (a) a large passenger service vehicle (as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998):
+- (b) a small passenger service vehicle (as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998):
+- (c) a ferry:
+- (d) a hovercraft:
+- (e) a rail vehicle (as defined in [section 4(1)](../../../act/public/2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005):
+- (f) any other mode of transport (other than air transport) that is available to the public generally
+
 **recognised course of study** has the meaning given to it by [regulation 2(1)](../1998/277-student-allowances-regulations-1998.md#DLM259355) of the Student Allowances Regulations 1998 (SR 1998/277)
 
 **residential care disability services** has the meaning given to residential care services in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
@@ -231,6 +240,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - Regulation 2(1) **primary health organisation**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **provider**: substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 2(1) **provider**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 2(1) **public transport service**: inserted, on 10 October 2022, by [regulation 4](../2022/250-health-entitlement-cards-amendment-regulations-no-2-2022.md#LMS741644) of the Health Entitlement Cards Amendment Regulations (No 2) 2022 (SL 2022/250).
 - Regulation 2(1) **residential care disability services**: replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **service agreement**: substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 2(1) **single**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -613,6 +623,10 @@ Every cardholder may use the community services card issued to that person for 1
     - (A) any 1 or more services provided under a service agreement funded under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
     - (B) any exemption from a charge or part of a charge for any 1 or more such services; or
     - (C) any prescribed maximum amount of charge applicable to persons of the class or classes of which the cardholder, or that person's dependent children, form part, in relation to any 1 or more such services:
+- (ba) to provide evidence to any of the following persons, for the purpose of receiving a discounted public transport fare (including validation of the fare and of the cardholder’s entitlement to the discount), that the cardholder has been issued with a community services card:
+  - (i) a person collecting fares for, or issuing tickets to, travel on a public transport service, including any ticketing agent; or
+  - (ii) a person operating a public transport service; or
+  - (iii) any person carrying out the work specified, and for a person specified, in subparagraph (i) or (ii):
 - (c) As a form of identification or as evidence that he or she is eligible for the community services card.
 
 <details><summary>Amendment history</summary>
@@ -620,6 +634,7 @@ Every cardholder may use the community services card issued to that person for 1
 - Regulation 12(a): amended, on 1 July 1999, by [regulation 2(1)](../1999/144-health-entitlement-cards-amendment-regulations-1999.md#DLM285608) of the Health Entitlement Cards Amendment Regulations 1999 (SR 1999/144).
 - Regulation 12(b): substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 12(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 12(ba): inserted, on 10 October 2022, by [regulation 5](../2022/250-health-entitlement-cards-amendment-regulations-no-2-2022.md#LMS741645) of the Health Entitlement Cards Amendment Regulations (No 2) 2022 (SL 2022/250).
 - Regulation 12(b)(ii)(A): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 12(b)(ii)(A): amended, on 1 December 2018, by [regulation 7](../2018/205-health-entitlement-cards-amendment-regulations-no-2-2018.md#LMS95296) of the Health Entitlement Cards Amendment Regulations (No 2) 2018 (LI 2018/205).
 
@@ -636,7 +651,7 @@ Every cardholder may use the community services card issued to that person for 1
 - (a) assign, transfer, lend, bail, gift, sell, pledge, or mortgage the card to any person, or deal with the card in any manner that allows any person to make an unauthorised use of the card; or
 - (b) use the card after being served with a notice, issued under [regulation 11](#DLM177223), demanding the return of the card.
 
-(3) No person, other than an employee of the department or the Ministry of Health or a pharmacist or any person (other than the cardholder) mentioned in [regulation 12(b)](#DLM177225) shall demand or request a community services card as a form of identification of the cardholder or as evidence that the cardholder is eligible for that community services card.
+(3) No person, other than an employee of the department or the Ministry of Health or a pharmacist or any person (other than the cardholder) mentioned in [regulation 12(b)](#DLM177225)or (ba) shall demand or request a community services card as a form of identification of the cardholder or as evidence that the cardholder is eligible for that community services card.
 
 (3A) If a person who is required or requested to produce a community services card under subclause (3) fails to produce a community services card, the person may be treated as if he or she is not the holder of a community services card.
 
@@ -657,6 +672,7 @@ shall not be a breach of subclause (2) or subclause (4).
 
 - Regulation 13(1): revoked, on 22 December 1994, by regulation 4(1) of the Health Entitlement Cards Regulations 1993, Amendment No 3 (SR 1994/259).
 - Regulation 13(2): amended, on 22 December 1994, by regulation 4(2) of the Health Entitlement Cards Regulations 1993, Amendment No 3 (SR 1994/259).
+- Regulation 13(3): amended, on 10 October 2022, by [regulation 6](../2022/250-health-entitlement-cards-amendment-regulations-no-2-2022.md#LMS741646) of the Health Entitlement Cards Amendment Regulations (No 2) 2022 (SL 2022/250).
 - Regulation 13(3): amended, on 1 July 1999, by [regulation 3(1)](../1999/144-health-entitlement-cards-amendment-regulations-1999.md#DLM285609) of the Health Entitlement Cards Amendment Regulations 1999 (SR 1999/144).
 - Regulation 13(3): amended, on 1 February 1999, by [regulation 9](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271844) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 13(3A): inserted, on 1 July 1999, by [regulation 3(2)](../1999/144-health-entitlement-cards-amendment-regulations-1999.md#DLM285609) of the Health Entitlement Cards Amendment Regulations 1999 (SR 1999/144).
@@ -1024,6 +1040,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Health Entitlement Cards Amendment Regulations (No 2) 2022](../2022/250-health-entitlement-cards-amendment-regulations-no-2-2022.md#LMS741636) (SL 2022/250)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
