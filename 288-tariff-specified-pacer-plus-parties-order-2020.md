@@ -10,9 +10,9 @@ gazetted: "2020-11-26"
 
 # Tariff (Specified PACER Plus Parties) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/288-tariff-specified-pacer-plus-parties-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/288-tariff-specified-pacer-plus-parties-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/288-tariff-specified-pacer-plus-parties-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/288/en/2022-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/288-tariff-specified-pacer-plus-parties-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/288-tariff-specified-pacer-plus-parties-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/288-tariff-specified-pacer-plus-parties-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/288/en/2022-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 April 2022
+**Version as at:** 11 October 2022
 
 Patsy Reddy, Governor-General
 
@@ -57,11 +57,13 @@ The following countries that are parties to PACER Plus are declared to be specif
 - (e) Samoa:
 - (f) Solomon Islands:
 - (g) Tonga:
-- (h) Tuvalu.
+- (h) Tuvalu:
+- (i) Vanuatu.
 
 <details><summary>Amendment history</summary>
 
 - Clause 3(h): inserted, on 3 April 2022, by [clause 4](../2022/73-tariff-specified-pacer-plus-partiestuvalu-amendment-order-2022.md#LMS653371) of the Tariff (Specified PACER Plus Parties—Tuvalu) Amendment Order 2022 (SL 2022/73).
+- Clause 3(i): inserted, on 11 October 2022, by [clause 4](../2022/258-tariff-specified-pacer-plus-partiesvanuatu-amendment-order-2022.md#LMS747790) of the Tariff (Specified PACER Plus Parties—Vanuatu) Amendment Order 2022 (SL 2022/258).
 
 </details>
 
@@ -88,5 +90,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Tariff (Specified PACER Plus Parties—Vanuatu) Amendment Order 2022](../2022/258-tariff-specified-pacer-plus-partiesvanuatu-amendment-order-2022.md#LMS747784) (SL 2022/258)
 
 [Tariff (Specified PACER Plus Parties—Tuvalu) Amendment Order 2022](../2022/73-tariff-specified-pacer-plus-partiestuvalu-amendment-order-2022.md#LMS653365) (SL 2022/73)
