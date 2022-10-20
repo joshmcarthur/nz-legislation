@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 20 October 2022
 
 **Assent:** 17 July 1987
 
@@ -1326,12 +1326,6 @@ The only provisions of this Part that apply to the following local authorities a
 
 #### 46B Modifications to section 46A while epidemic notice in force for COVID-19
 
-(1) Despite [section 46A(2), (3), and (10)](#DLM123087), an agenda and any associated report referred to in that section may be made available free of charge on the local authority’s Internet site (instead of at the locations referred to in that section).
-
-(2) A member of the public may still request a copy of the agenda or report in accordance with [section 46A(5)](#DLM123087) (and that copy must be provided by post).
-
-(3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
 2022-10-20
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
@@ -1340,9 +1334,11 @@ Section 46B: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 e
 
 <details><summary>Amendment history</summary>
 
-- Section 46B: inserted, on 26 March 2020, by [section 10](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327142) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Section 46B: repealed, on 20 October 2022, by section 46B(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM123094"></a>
 
@@ -1356,17 +1352,6 @@ Except as otherwise provided by this Part, every meeting of a local authority sh
 
 #### 47A Modifications to section 47 while epidemic notice in force for COVID-19
 
-(1) For the purposes of [section 47](#DLM123094), **open to the public** means that the local authority,—
-
-- (a) if it is reasonably practicable, enables access to the meeting by broadcasting live the audio or video of the meeting (for example, by broadcasting it on an Internet site); and
-- (b) does 1 or both of the following as soon as practicable after the meeting ends:
-  - (i) makes an audio or a video recording of the meeting available on its Internet site:
-  - (ii) makes a written summary of the business of the meeting available on its Internet site.
-
-(2) The local authority must provide the live broadcast, and make the recording or summary available, free of charge.
-
-(3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
 2022-10-20
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
@@ -1375,9 +1360,11 @@ Section 47A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 e
 
 <details><summary>Amendment history</summary>
 
-- Section 47A: inserted, on 26 March 2020, by [section 11](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327146) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Section 47A: repealed, on 20 October 2022, by section 47A(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM123095"></a>
 
@@ -1473,12 +1460,6 @@ and shall be dealt with by that local authority accordingly.
 
 #### 51AA Modifications to section 51 while epidemic notice in force for COVID-19
 
-(1) Despite [section 51(1)](#DLM123600), meeting minutes referred to in that section may be made available free of charge on the local authority’s Internet site (instead of at the local authority’s office).
-
-(2) A member of the public may still request a copy of the minutes in accordance with [section 51(2)](#DLM123600) (and, subject to section 51(3), that copy must be provided by post).
-
-(3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
 2022-10-20
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
@@ -1487,9 +1468,11 @@ Section 51AA: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 
 
 <details><summary>Amendment history</summary>
 
-- Section 51AA: inserted, on 26 March 2020, by [section 12](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327148) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Section 51AA: repealed, on 20 October 2022, by section 51AA(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM123601"></a>
 
@@ -2132,8 +2115,6 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 
 Resource Management Amendment Act 2020 (2020 No 30): [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278)
 
-COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327138)
-
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 5](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49087)
@@ -2210,4 +2191,4 @@ Local Government Official Information and Meetings Amendment Act 1991 (1991 No 5
 
 Local Government Official Information and Meetings Amendment Act (No 2) 1989 (1989 No 123)
 
-Local Government Official Information and Meetings Act 1987 (1987 No 174): [section 2A(4)](#LMS351249)
+Local Government Official Information and Meetings Act 1987 (1987 No 174): [sections 2A(4)](#LMS351249), [46B(3)](#LMS329254), [47A(3)](#LMS329260), [51AA(3)](#LMS329265)
