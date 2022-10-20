@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 20 October 2022
 
 **Assent:** 26 August 1993
 
@@ -7736,18 +7736,6 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 #### 130A Modifications to section 130 while epidemic notice in force for COVID-19
 
-(1) [Section 130(3)](#DLM316351) is modified as set out in subsections (2) to (5) while the Epidemic Preparedness (COVID-19) Notice 2020 is in force.
-
-(2) An inspector or authorised person may serve a notice declaring a place to be a restricted place by giving notice in accordance with [section 164A(1)](#DLM316747) (which includes delivery by sending the notice by fax or email to the person’s fax number or email address).
-
-(3) The notice must be given by serving a copy on the occupier of each place included in the area of the restricted place or by delivering a copy of the notice to the occupier in accordance with [section 164A(1)](#DLM316747).
-
-(4) However, a notice may be given in accordance with [section 164A(2)](#DLM316747) if the inspector or authorised person cannot with reasonable diligence discover an occupier of the place who can be found quickly.
-
-(5) [Section 164A(3)](#DLM316747), which provides for when a notice delivered by post is deemed to be given or made, applies to a written notice that is delivered in accordance with this section by post.
-
-(6) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
 2022-10-20
 
 [Biosecurity Act 1993](#DLM314622)
@@ -7756,9 +7744,11 @@ Section 130A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 
 
 <details><summary>Amendment history</summary>
 
-- Section 130A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 130A: repealed, on 20 October 2022, by section 130A(6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM316356"></a>
 
@@ -12261,8 +12251,6 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 3](../2018/27-statutes-amendment-act-2018.md#DLM7227050)
@@ -12359,4 +12347,4 @@ Chatham Islands Council Act 1995 (1995 No 41): [section 36](../1995/41-chatham-i
 
 Biosecurity Amendment Act 1993 (1993 No 129)
 
-Biosecurity Act 1993 (1993 No 95): [section 41GAA(3)](#DLM6173638)
+Biosecurity Act 1993 (1993 No 95): [sections 41GAA(3)](#DLM6173638), [130A(6)](#LMS348030)
