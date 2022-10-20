@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 20 October 2022
 
 **Assent:** 11 May 2017
 
@@ -1188,9 +1188,9 @@ The authorised person may, instead of acting personally, direct any personnel to
 - (a) fire risk conditions exist or are likely to exist in the area; and
 - (b) the prohibition or restriction is necessary or desirable for fire control.
 
-(2A) At any time while the Epidemic Preparedness (COVID-19) Notice 2020 is in force, FENZ may also prohibit the lighting of fires in open air in any area without needing to consider the matters in [section 52(2)](#DLM6888226).
+(2A) *\[Repealed\]*
 
-(2B) This subsection and subsection (2A) are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+(2B) *\[Repealed\]*
 
 (3) FENZ may not prohibit a person who resides or works in an area from accessing the area.
 
@@ -1211,8 +1211,8 @@ Subsections (2A) and (2B) are repealed: when the Epidemic Preparedness (COVID-19
 
 <details><summary>Amendment history</summary>
 
-- Section 52(2A): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 52(2B): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 52(2A): repealed, on 21 October 2022, by section 52(2B).
+- Section 52(2B): repealed, on 21 October 2022, by section 52(2B).
 
 </details>
 
@@ -4087,7 +4087,7 @@ Section 200 — refer s 2(4)(b) for commencement
 
 ## Schedule 1 Transitional, savings, and related provisions
 
-s [4](#DLM6678610)
+[s 4](#DLM6678610)
 
 <a id="DLM6712745"></a>
 
@@ -5506,6 +5506,6 @@ Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 [Fire and Emergency New Zealand (Levy) Amendment Act 2019](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116980) (2019 No 16)
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 52(2B)](#DLM6888226)
