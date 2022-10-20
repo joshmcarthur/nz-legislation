@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 20 October 2022
 
 **Assent:** 20 February 2012
 
@@ -2985,14 +2985,6 @@ Any duty imposed on a NAIT officer under this Part may be carried out instead by
 
 #### 22A Modifications to clause 22 while epidemic notice in force for COVID-19
 
-(1) [Clause 22](#LMS299653) is modified as set out in subclauses (2) and (3) while the Epidemic Preparedness (COVID-19) Notice 2020 is in force.
-
-(2) Despite [clause 22(5)](#LMS299653), an infringement notice or a cancellation notice referred to in that subclause may be served by sending it by email or other electronic means to the person, instead of the notice being personally delivered or served by post.
-
-(3) [Clause 22(6)](#LMS299653) is modified so that if an infringement notice or a cancellation notice is served under clause 22(5) by sending it by email or other electronic means to a person, for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), the notice is treated as being served on the person at the time the email or other electronic communication first enters an information system that is outside the control of the NAIT officer or NAIT authorised person.
-
-(4) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
 2022-10-20
 
 [National Animal Identification and Tracing Act 2012](#DLM3430202)
@@ -3001,9 +2993,11 @@ Schedule 2 clause 22A: is repealed when the Epidemic Preparedness (COVID-19) Not
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 22A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 2 clause 22A: repealed, on 20 October 2022, by clause 22A(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS299654"></a>
 
@@ -3362,8 +3356,6 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 [National Animal Identification and Tracing Amendment Act 2019](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS230961) (2019 No 74)
 
 [National Animal Identification and Tracing Amendment Act 2018](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72266) (2018 No 26)
@@ -3376,4 +3368,4 @@ Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcart
 
 [National Animal Identification and Tracing Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/113-national-animal-identification-and-tracing-act-commencement-order-2012.md#DLM4499919) (SR 2012/113)
 
-National Animal Identification and Tracing Act 2012 (2012 No 2): [section 2(3)(b)](#DLM3752700)
+National Animal Identification and Tracing Act 2012 (2012 No 2): [section 2(3)(b)](#DLM3752700), Schedule 2 [clause 22A(4)](#LMS348146)
