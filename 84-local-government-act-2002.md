@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 20 October 2022
 
 **Assent:** 24 December 2002
 
@@ -14790,24 +14790,6 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 #### 25B Modifications to clause 25A while epidemic notice in force for COVID-19
 
-(1) Subclauses (2) to (4) apply instead of [clause 25A(1)](#DLM6242063).
-
-(2) A member of a local authority, or of a committee of a local authority, has, unless lawfully excluded, the right to attend any meeting of the local authority or committee by means of audio link or audiovisual link.
-
-(3) To that end, a member may attend a meeting by means of audio link or audiovisual link despite—
-
-- (a) [clause 27(5)(a)](#DLM175695); and
-- (b) any limitation or condition on the use of an audio link or audiovisual link that is contained in the local authority’s standing orders; and
-- (c) anything else to the contrary in the local authority’s standing orders.
-
-(4) For a Civil Defence Emergency Management Group, the reference in subclause (3) to a local authority’s standing orders includes any standing orders that apply to the Group under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
-
-(5) Subclause (6) applies instead of [clause 25A(4)](#DLM6242063).
-
-(6) A member of the local authority or committee who attends a meeting by means of audio link or audiovisual link, in accordance with this clause, is to be counted as present for the purposes of [clause 23](#DLM175683).
-
-(7) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
 2022-10-20
 
 [Local Government Act 2002](#DLM170872)
@@ -14816,9 +14798,11 @@ Schedule 7 clause 25B: is repealed when the Epidemic Preparedness (COVID-19) Not
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 25B: inserted, on 26 March 2020, by [section 8](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327137) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 7 clause 25B: repealed, on 20 October 2022, by clause 25B(7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM175691"></a>
 
@@ -21649,8 +21633,6 @@ Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
-COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 3](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327133)
-
 [Local Government (Ōpōtiki District Council) Order 2019](../../../secondary-legislation/pco-drafted/2019/331-local-government-opotiki-district-council-order-2019.md#LMS291894) (LI 2019/331)
 
 [Local Government (Ōtorohanga District Council) Order 2019](../../../secondary-legislation/pco-drafted/2019/330-local-government-otorohanga-district-council-order-2019.md#LMS291879) (LI 2019/330)
@@ -21751,6 +21733,6 @@ Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 48(1)(b)](
 
 Local Government (Tauranga City Council) Order 2003 (SR 2003/275): [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811)
 
-Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203), [67A(2)](#LMS400392), [83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253), [98A(2)](#LMS402327), [160B(3)](#LMS350266), and Schedule 1AA [clause 24](#LMS350281)
+Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203), [67A(2)](#LMS400392), [83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253), [98A(2)](#LMS402327), [160B(3)](#LMS350266), Schedule 1AA [clause 24](#LMS350281), Schedule 7 [clause 25B(7)](#LMS328875)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
