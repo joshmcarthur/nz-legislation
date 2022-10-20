@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 20 October 2022
 
 **Assent:** 3 June 2004
 
@@ -4490,19 +4490,6 @@ Any hearing or application under any of [sections 133 to 138](#DLM296508) may be
 
 #### 139A Mode of hearing or reaching decisions
 
-(1) This section applies instead of [section 139](#DLM296514), while the Epidemic Preparedness (COVID-19) Notice 2020 is in force.
-
-(2) Any hearing or application under any of [sections 133 to 138](#DLM296508) may be conducted or, as the case requires, determined with all or any of the interested persons participating in one of the following ways, rather than by being present in person:
-
-- (a) by video link; or
-- (b) if it is not reasonably practicable for the participant to attend in person and video link is unavailable or unable to be used, by audio link unless the hearing adjudicator or Visiting Justice considers that it is contrary to the interests of justice to use audio link.
-
-(3) To avoid doubt, a motion to determine whether the use of audio link is contrary to the interests of justice may be made by the participant or the hearing adjudicator or Visiting Justice (as the case may be).
-
-(4) In this section, **audio link**, in relation to an interested person’s appearance at any proceeding, means facilities that enable audio communication between the interested persons when some or all of them are not physically present at the place of hearing for all or part of the proceeding.
-
-(5) This section is repealed on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
 2022-10-20
 
 [Corrections Act 2004](#DLM294848)
@@ -4511,9 +4498,11 @@ Section 139A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 
 
 <details><summary>Amendment history</summary>
 
-- Section 139A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 139A: repealed, on 20 October 2022, by section 139A(5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM296515"></a>
 
@@ -7834,8 +7823,6 @@ Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education
 
 Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664), [217](../2020/31-privacy-act-2020.md#LMS23706)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 [Corrections Amendment Act 2019](../2019/57-corrections-amendment-act-2019.md#LMS23078) (2019 No 57)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
@@ -7911,5 +7898,7 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](113-public-finance-amendment-act-2004.md#DLM328867)
 
 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67): [section 14](67-parole-extended-supervision-amendment-act-2004.md#DLM304525)
+
+Corrections Act 2004 (2004 No 50): [section 139A(5)](#LMS349385)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
