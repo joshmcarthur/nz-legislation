@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 20 October 2022
 
 **Assent:** 8 December 1998
 
@@ -9612,19 +9612,17 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (7) For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under [section 9(1)(e) or (g)](../1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.
 
-**Temporary extension owing to COVID-19**
+(8) *\[Repealed\]*
 
-(8) An infringement notice may also be served by sending the notice by email to a person referred to in subsection (2)(c) or (d) at the person’s email address.
+(9) *\[Repealed\]*
 
-(9) If an infringement notice is served under subsection (8) by sending it to a person by email, unless the contrary is shown, the notice is treated as being served on the person at the time the email first enters an information system that is outside the control of the enforcement officer.
+(10) *\[Repealed\]*
 
-(10) In subsection (9), **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
+(11) *\[Repealed\]*
 
-(11) A reminder notice may be served by sending the reminder notice by email to a person referred to in subsection (2)(c) or (d) at the person’s email address.
+(12) *\[Repealed\]*
 
-(12) Subsection (11) overrides [section 24(1)(e)](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957.
-
-(13) This subsection, subsections (8) to (12), and the heading above subsection (8) are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+(13) *\[Repealed\]*
 
 1993 No 88 s 32
 
@@ -9645,13 +9643,13 @@ Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by
 - Section 139(6): added, on 10 May 2011, by [section 75](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231254) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 139(6)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(7): added, on 10 May 2011, by [section 75](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231254) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 139(8) heading: inserted, on 3 November 2021, by Schedule 7 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558301) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
-- Section 139(8): inserted, on 3 November 2021, by Schedule 7 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558301) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
-- Section 139(9): inserted, on 3 November 2021, by Schedule 7 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558301) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
-- Section 139(10): inserted, on 3 November 2021, by Schedule 7 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558301) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
-- Section 139(11): inserted, on 3 November 2021, by Schedule 7 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558301) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
-- Section 139(12): inserted, on 3 November 2021, by Schedule 7 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558301) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
-- Section 139(13): inserted, on 3 November 2021, by Schedule 7 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558301) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 139(8) heading: repealed, on 20 October 2022, by section 139(13).
+- Section 139(8): repealed, on 20 October 2022, by section 139(13).
+- Section 139(9): repealed, on 20 October 2022, by section 139(13).
+- Section 139(10): repealed, on 20 October 2022, by section 139(13).
+- Section 139(11): repealed, on 20 October 2022, by section 139(13).
+- Section 139(12): repealed, on 20 October 2022, by section 139(13).
+- Section 139(13): repealed, on 20 October 2022, by section 139(13).
 
 </details>
 
@@ -13515,15 +13513,13 @@ OIC
 
 (3) This section does not apply to an infringement notice or a copy of the notice.
 
-**Temporary extension owing to COVID-19**
+(4) *\[Repealed\]*
 
-(4) A notice referred to in subsection (1) may also be given by sending the notice by email to the person’s email address.
+(5) *\[Repealed\]*
 
-(5) If a notice is given under subsection (4) by sending it to a person by email, unless the contrary is shown, the notice is treated as being served on the person at the time the email first enters an information system that is outside the control of the person giving the notice.
+(6) *\[Repealed\]*
 
-(6) In subsection (5), **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
-
-(7) This subsection, subsections (4) to (6), and the heading above subsection (4) are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+(7) *\[Repealed\]*
 
 1962 No 135 [s 192](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -13535,11 +13531,11 @@ Subsections 210(4) to (7) and the heading above subsection (4) are repealed (by 
 
 <details><summary>Amendment history</summary>
 
-- Section 210(4) heading: inserted, on 3 November 2021, by Schedule 7 [clause 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558303) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
-- Section 210(4): inserted, on 3 November 2021, by Schedule 7 [clause 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558303) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
-- Section 210(5): inserted, on 3 November 2021, by Schedule 7 [clause 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558303) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
-- Section 210(6): inserted, on 3 November 2021, by Schedule 7 [clause 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558303) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
-- Section 210(7): inserted, on 3 November 2021, by Schedule 7 [clause 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558303) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 210(4) heading: repealed, on 20 October 2022, by section 210(7).
+- Section 210(4): repealed, on 20 October 2022, by section 210(7).
+- Section 210(5): repealed, on 20 October 2022, by section 210(7).
+- Section 210(6): repealed, on 20 October 2022, by section 210(7).
+- Section 210(7): repealed, on 20 October 2022, by section 210(7).
 
 </details>
 
@@ -16125,11 +16121,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Land Transport Act 1998 (1998 No 110): [sections 139(13)](#DLM435155), [210(7)](#DLM435644)
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [Part 1](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536384)
-
-COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): [Schedule 7](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558304)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 91](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504311)
 
