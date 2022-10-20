@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 20 October 2022
 
 **Assent:** 15 June 1992
 
@@ -2948,22 +2948,6 @@ in respect of such locations as the Minister may specify in the instrument of ap
 
 #### 97A Visitations by remote technology permitted while epidemic notice in force for COVID-19
 
-(1) A district inspector or an official visitor may make a visit required by [section 96](#DLM263843) using remote technology, if the district inspector or official visitor considers that it is not practicable to make the visit in person.
-
-(2) If a district inspector or an official visitor makes a visit required by [section 96](#DLM263843) using remote technology,—
-
-- (a) the hospital or service must provide them with the means to—
-  - (i) visually inspect all areas of the hospital or service; and
-  - (ii) communicate with every person in the hospital or service, whether detained or not; and
-- (b) any information required to be provided under [section 97(2)](#DLM263847) may be provided by electronic means.
-
-(3) In this section, **remote technology** means technology that enables a person to—
-
-- (a) view a place at which they are not physically present; and
-- (b) communicate with a person at that place.
-
-(4) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
 2022-10-20
 
 [Mental Health (Compulsory Assessment and Treatment) Act 1992](#DLM262175)
@@ -2972,9 +2956,11 @@ Section 97A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 e
 
 <details><summary>Amendment history</summary>
 
-- Section 97A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 97A: repealed, on 20 October 2022, by section 97A(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263850"></a>
 
@@ -4694,3 +4680,5 @@ Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](htt
 Health Amendment Act 1993 (1993 No 24): [section 38(3)(a)](../1993/24-health-amendment-act-1993.md#DLM296637)
 
 Health Sector (Transfers) Act 1993 (1993 No 23): [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182)
+
+Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): [section 97A(4)](#LMS348180)
