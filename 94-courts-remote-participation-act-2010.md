@@ -9,9 +9,9 @@ assent: "2010-07-06"
 
 # Courts (Remote Participation) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/94-courts-remote-participation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/94/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/94-courts-remote-participation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/94/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 20 October 2022
 
 **Assent:** 6 July 2010
 
@@ -168,15 +168,6 @@ A judicial officer or Registrar must also consider, when he or she is required t
 
 #### 7A Use of audio links in civil proceedings
 
-(1) In any circumstances in which a judicial officer or a Registrar would otherwise have determined under [section 7](#DLM2600759) that AVL be used for the appearance of a participant in a civil proceeding, the judicial officer or Registrar may determine that AL be used instead of AVL if—
-
-- (a) the judicial officer or Registrar considers the criteria set out in [section 5](#DLM2600757) (which applies as if the reference to AVL were a reference to AL) in deciding whether the use of AL is appropriate in the circumstances; and
-- (b) the judicial officer or Registrar determines that it is not contrary to the interests of justice to use AL instead of AVL.
-
-(2) For the purposes of this section and [section 8A](#LMS350176), **audio link** or **AL**, in relation to a participant’s appearance at any proceeding, means facilities that enable audio communication between participants when some or all of them are not physically present at the place of hearing for all or part of the proceeding.
-
-(3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
 2022-10-20
 
 [Courts (Remote Participation) Act 2010](#DLM2600700)
@@ -185,9 +176,11 @@ Section 7A is repealed: when the Epidemic Preparedness (COVID-19) Notice 2020 ex
 
 <details><summary>Amendment history</summary>
 
-- Section 7A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 7A: repealed, on 20 October 2022, by section 7A(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2600760"></a>
 
@@ -223,16 +216,6 @@ Section 7A is repealed: when the Epidemic Preparedness (COVID-19) Notice 2020 ex
 
 #### 8A Use of audio links in criminal procedural matters
 
-(1) In any circumstances in which AVL must or may be used in accordance with [section 8](#DLM2600760) for the appearance of a participant in a criminal procedural matter, the judicial officer or Registrar may determine that AL be used instead of AVL if—
-
-- (a) the judicial officer or Registrar considers the criteria set out in [sections 5](#DLM2600757) and [6](#DLM2600758) (which apply as if the reference to AVL were a reference to AL) in deciding whether the use of AL is appropriate in the circumstances; and
-- (b) the defendant is not required to attend the hearing; and
-- (c) the judicial officer or Registrar determines that it is not contrary to the interests of justice to use AL instead of AVL.
-
-(2) To avoid doubt, a motion to determine whether AL is contrary to the interests of justice may be made by the participant or the judicial officer or Registrar (as the case may be).
-
-(3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
 2022-10-20
 
 [Courts (Remote Participation) Act 2010](#DLM2600700)
@@ -241,9 +224,11 @@ Section 8A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 ex
 
 <details><summary>Amendment history</summary>
 
-- Section 8A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 8A: repealed, on 20 October 2022, by section 8A(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2600761"></a>
 
@@ -396,8 +381,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 3](../2018/50-courts-matters-act-2018.md#LMS38671)
 
 [Courts (Remote Participation) Amendment Act 2016](../2016/60-courts-remote-participation-amendment-act-2016.md#DLM6944400) (2016 No 60)
@@ -405,3 +388,5 @@ Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 3](../2018/50-courts-matte
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+
+Courts (Remote Participation) Act 2010 (2010 No 94): [sections 7A(3)](#LMS350171), [8A(3)](#LMS350176)
