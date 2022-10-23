@@ -10,9 +10,23 @@ gazetted: "2017-10-05"
 
 # Financial Markets Conduct (Multiple-participant Schemes—Participation Agreements) Exemption Notice 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/277-financial-markets-conduct-multiple-participant-schemesparticipation-agreements.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/277-financial-markets-conduct-multiple-participant-schemesparticipation-agreements.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/277-financial-markets-conduct-multiple-participant-schemesparticipation-agreements.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/277/en/2017-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/277-financial-markets-conduct-multiple-participant-schemesparticipation-agreements.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/277-financial-markets-conduct-multiple-participant-schemesparticipation-agreements.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/277-financial-markets-conduct-multiple-participant-schemesparticipation-agreements.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/277/en/2022-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Financial Markets Conduct Act 2013, the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
+**Version as at:** 23 October 2022
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Financial Markets Conduct (Multiple-participant Schemes—Participation Agreements) Exemption Notice 2017: revoked, on the close of 22 October 2022, by [clause 3](#DLM7451540).
+
+</details>
+
+Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
 **Notice**
 
@@ -96,7 +110,7 @@ The exemption in [clause 5](#DLM7451512) is subject to the condition that the ma
 
 #### 7 Exemption in relation to lodging of changes to governing document for new or existing schemes
 
-Every manager of a multiple-participant scheme is exempted from [section 141(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091111) of the Act to the extent that that provision requires the manager to lodge with the Registrar documents relating to an amendment to, or a replacement of, a governing document of a registered multiple-participant scheme that is caused by entry into a participation agreement or an amendment to a participation agreement.
+Every manager of a multiple-participant scheme is exempted from [section 141(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091132) of the Act to the extent that that provision requires the manager to lodge with the Registrar documents relating to an amendment to, or a replacement of, a governing document of a registered multiple-participant scheme that is caused by entry into a participation agreement or an amendment to a participation agreement.
 
 <a id="DLM7451555"></a>
 
@@ -196,8 +210,26 @@ The FMA, after satisfying itself as to the matters set out in [section 557](../.
 - for these reasons, the FMA is satisfied that the exemptions are desirable in order to promote the purposes of the Act, specifically avoiding unnecessary compliance costs and promoting fair and efficient financial markets while continuing to ensure the provision of timely, accurate, and understandable information to assist decision making by investors:
 - given the application of the exemptions is limited to multiple-participant schemes, and in view of the requirement to continue to make the participation agreements available as prescribed by the conditions of the notice, the FMA is also satisfied that the exemptions are not broader than is reasonably necessary to address the matters that give rise to the exemptions.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 5 October 2017.
 
-This notice is administered by the Financial Markets Authority.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Financial Markets Conduct (Multiple-participant Schemes—Participation Agreements) Exemption Notice 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Financial Markets Conduct (Multiple-participant Schemes—Participation Agreements) Exemption Notice 2017 (LI 2017/277): [clause 3](#DLM7451540)
