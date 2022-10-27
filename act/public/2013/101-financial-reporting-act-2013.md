@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2022-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 27 October 2022
 
 **Assent:** 3 December 2013
 
@@ -149,7 +149,7 @@ The purpose of this Act is to—
 
 **climate-related disclosure framework** has the meaning set out in [section 9AA](#LMS592158)
 
-**climate reporting entity** has the same meaning as in section 461O of the Financial Markets Conduct Act 2013
+**climate reporting entity** has the same meaning as in [section 461O](69-financial-markets-conduct-act-2013.md#LMS775093) of the Financial Markets Conduct Act 2013
 
 **climate standard** means a climate standard issued by the Board under [section 12](#DLM4632900); and includes an amendment to a climate standard that is issued by the Board
 
@@ -1682,7 +1682,7 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 
 (1) The Minister—
 
-- (a) must review the monetary amounts specified in [sections 45](#DLM5206501) and [46](#DLM4632962) of this Act, [section 42D](../2005/39-charities-act-2005.md#DLM6439444) of the Charities Act 2005, [section 204(3)](../1993/105-companies-act-1993.md#DLM320899) of the Companies Act 1993, and [section 64(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60214) of the Friendly Societies and Credit Unions Act 1982 for the purpose of determining whether or not to recommend that an adjustment be made to those amounts in order to take into account any increase in the CPI during the period to which the review relates; and
+- (a) must review the monetary amounts specified in [sections 45](#DLM5206501) and [46](#DLM4632962) of this Act, [section 42D](../2005/39-charities-act-2005.md#DLM6439444) of the Charities Act 2005, [section 204(3)](../1993/105-companies-act-1993.md#DLM320899) of the Companies Act 1993, [section 64(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60214) of the Friendly Societies and Credit Unions Act 1982, and [sections 461Q](69-financial-markets-conduct-act-2013.md#LMS775150) and [461S](69-financial-markets-conduct-act-2013.md#LMS775154) of the Financial Markets Conduct Act 2013 for the purpose of determining whether or not to recommend that an adjustment be made to those amounts in order to take into account any increase in the CPI during the period to which the review relates; and
 - (b) may, after conducting a review, make a recommendation for the purposes of [section 49](#DLM4632967).
 
 (2) The first review under this section must be completed on or before the date that is 8 years after the date on which this section comes into force.
@@ -1695,6 +1695,7 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 
 <details><summary>Amendment history</summary>
 
+- Section 48(1)(a): amended, on 27 October 2022, by [section 44(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479795) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 48(1)(a): amended, on 1 July 2015, by [section 11](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188326) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 48(3): amended, on 28 October 2021, by [section 44(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479795) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 48(5): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
@@ -1715,7 +1716,9 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 - (e) amending the amount specified in [section 45(2)(b)](#DLM5206501):
 - (f) amending the amount specified in [section 46](#DLM4632962):
 - (g) amending the amounts specified in [section 204(3)](../1993/105-companies-act-1993.md#DLM320899) of the Companies Act 1993:
-- (h) amending the amount in [section 64(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60214) of the Friendly Societies and Credit Unions Act 1982.
+- (h) amending the amount in [section 64(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60214) of the Friendly Societies and Credit Unions Act 1982:
+- (i) amending the amounts specified in [sections 461Q](69-financial-markets-conduct-act-2013.md#LMS775150) and [461S](69-financial-markets-conduct-act-2013.md#LMS775154) of the Financial Markets Conduct Act 2013:
+- (j) amending the amounts in the example in [section 461S](69-financial-markets-conduct-act-2013.md#LMS775154) of the Financial Markets Conduct Act 2013.
 
 (2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -1732,6 +1735,8 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 <details><summary>Amendment history</summary>
 
 - Section 49(1)(ca): inserted, on 1 July 2015, by [section 12](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188327) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 49(1)(i): inserted, on 27 October 2022, by [section 45](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479796) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 49(1)(j): inserted, on 27 October 2022, by [section 45](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479796) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 49(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2228,11 +2233,11 @@ Guidance issued by the Board in accordance with [section 19A](#LMS592168) (as in
 
 (1) Subclause (2) applies if [section 44(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479795) of the 2021 Amendment Act (which amends [section 48(1)(a)](#DLM4632965) of this Act) comes into force before 1 April 2022.
 
-(2) The monetary amounts in sections 461Q and 461S of the Financial Markets Conduct Act 2013 do not need to form part of the first review under [section 48(2)](#DLM4632965) of this Act.
+(2) The monetary amounts in [sections 461Q](69-financial-markets-conduct-act-2013.md#LMS775150) and [461S](69-financial-markets-conduct-act-2013.md#LMS775154) of the Financial Markets Conduct Act 2013 do not need to form part of the first review under [section 48(2)](#DLM4632965) of this Act.
 
 (3) Subclause (4) applies—
 
-- (a) if the monetary amounts in sections 461Q and 461S of the Financial Markets Conduct Act 2013 do not form part of the first review under [section 48(2)](#DLM4632965) of this Act:
+- (a) if the monetary amounts in [sections 461Q](69-financial-markets-conduct-act-2013.md#LMS775150) and [461S](69-financial-markets-conduct-act-2013.md#LMS775154) of the Financial Markets Conduct Act 2013 do not form part of the first review under [section 48(2)](#DLM4632965) of this Act:
 - (b) despite the date on which [section 45](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479796) of the 2021 Amendment Act (which amends [section 49](#DLM4632967) of this Act) comes into force.
 
 (4) The Minister’s recommendation (if any) under [section 48(1)(b)](#DLM4632965), after conducting the first review, must not include a recommendation for the purposes of [section 49(i) or (j)](#DLM4632967).
