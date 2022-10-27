@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2022-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 27 October 2022
 
 **Assent:** 13 September 2013
 
@@ -128,6 +128,7 @@ This Act has the following additional purposes:
   - (iii) imposing other conduct obligations on providers of discretionary investment management services and on their custodians:
   - (iv) providing for the making of regulations regulating the holding and application of investor funds and property by issuers of derivatives:
 - (g) [Part 7](#DLM4702238) provides for financial reporting obligations:
+- (ga) [Part 7A](#LMS775089) provides for climate-related disclosure obligations:
 - (h) [Part 8](#DLM4091662) provides for enforcement and liability matters and for appeals, including—
   - (i) providing the FMA and the High Court with certain powers to avoid, remedy, or mitigate any actual or likely adverse effects of contraventions of this Act or the regulations:
   - (ii) the imposition of civil liability (including pecuniary penalty orders and compensation orders):
@@ -146,6 +147,7 @@ This Act has the following additional purposes:
 - Section 5(1)(f)(i): amended, on 15 March 2021, by [section 4(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)(f)(iia): inserted, on 15 March 2021, by [section 4(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)(f)(iib): inserted, on 15 March 2021, by [section 4(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)(ga): inserted, on 27 October 2022, by [section 4](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479638) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1)(h)(iv): amended, on 15 March 2021, by [section 4(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
@@ -184,6 +186,8 @@ This Act has the following additional purposes:
 
 **applicable financial reporting standard** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
+**applicable climate standard** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **application**, in relation to financial products, includes an offer to acquire the financial products whether in writing or otherwise
 
 **associated person** or **associated** has the meaning set out in [section 12(1)](#DLM4090933)
@@ -191,6 +195,8 @@ This Act has the following additional purposes:
 **audio or visual service** means an audio or visual service provided to users of the service by means of telecommunications
 
 **authorised body**, in relation to a market services licence, means an entity that is authorised under [section 400](#DLM4702235) to provide a market service under the licence
+
+**authoritative notice** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **balance date** has the same meaning as in [section 41](101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013
 
@@ -213,6 +219,12 @@ This Act has the following additional purposes:
 **client**, in relation to a financial advice service or client money or property service, has the meaning set out in [clause 2](#LMS465850) of Schedule 5
 
 **client money or property service** has the meaning set out in [section 431W(1)](#LMS465973)
+
+**climate-related disclosure framework** has the same meaning as in [section 9AA](101-financial-reporting-act-2013.md#LMS592158) of the Financial Reporting Act 2013
+
+**climate reporting entity** has the meaning set out in [section 461O](#LMS775093)
+
+**climate statements** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **code of conduct** or **code** means the code of professional conduct in force under [clause 39](#LMS465916) of Schedule 5
 
@@ -259,6 +271,8 @@ This Act has the following additional purposes:
 **co-operative company** means a company registered as a co-operative company under the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809)
 
 **court** means, in relation to any matter, the court before which the matter is to be determined (*see* [section 538](#DLM4091793), which confers exclusive jurisdiction on the High Court in proceedings other than proceedings for offences)
+
+**CRD records** means the records that a climate reporting entity is required to keep by [subpart 2](#LMS775168) of Part 7A
 
 **credit union** has the same meaning as in [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982
 
@@ -414,7 +428,12 @@ This Act has the following additional purposes:
 - (b) means (in the case of a managed investment scheme constituted as a trust) the 1 or more trust deeds that constitutes the scheme or (in the case of any other managed investment scheme) the 1 or more deeds, agreements, or instruments that constitute or govern the scheme (for example, a partnership agreement):
 - (c) includes (in each case) any amendments to a document referred to in paragraph (a) or (b)
 
-**group**, in [Part 7](#DLM4702238), means a group comprising an FMC reporting entity and its subsidiaries
+**group**,—
+
+- (a) in [Part 7](#DLM4702238) and [subpart 1](#LMS775166) of Part 7A, means a group comprising an FMC reporting entity and its subsidiaries:
+- (b) in [Part 7A](#LMS775089) (other than [subpart 1](#LMS775166)), means a group comprising a climate reporting entity and its subsidiaries
+
+**group climate statements** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **group financial statements** has the same meaning as in [section 7](101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013
 
@@ -492,7 +511,8 @@ This Act has the following additional purposes:
 **licensed insurer**—
 
 - (a) has the same meaning as in [section 6](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010; but
-- (b) in [Part 7](#DLM4702238), does not include a Lloyd's underwriter (within the meaning of that Act) or an insurer that is included in a class of insurers that is the subject of an exemption under [section 238(1)(b)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM3005141) of that Act
+- (b) in [Part 7](#DLM4702238), does not include a Lloyd's underwriter (within the meaning of that Act) or an insurer that is included in a class of insurers that is the subject of an exemption under [section 238(1)(b)(i)(A) or (ii)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM3005141) of that Act; and
+- (c) in [Part 7A](#LMS775089), does not include a Lloyd’s underwriter (within the meaning of that Act) or an insurer that is included in a class of insurers that is the subject of an exemption under [section 238(1)(b)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM3005141) of that Act
 
 **licensed market** means a financial product market that is licensed under [Part 5](#DLM4091279) (subject to any regulations made under [section 351(1)(d)](#DLM4091513))
 
@@ -587,6 +607,11 @@ This Act has the following additional purposes:
 - (a) in relation to an offer of financial products for issue, the issuer; or
 - (b) in any other case of an offer of financial products, the person who has the capacity, or who agrees, to transfer the financial products if the offer is accepted
 
+**overseas climate reporting entity**, in [Part 7A](#LMS775089), means a body corporate that—
+
+- (a) is incorporated outside New Zealand; and
+- (b) is a climate reporting entity under [section 461O(1)(b) to (e)](#LMS775093) (*see* [section 461Q(3) and (4)](#LMS775150))
+
 **Part 2 fair dealing provision** means any of the provisions specified in [section 38(1)](#DLM4702185)
 
 **Part 3 offer provision** means any of the provisions specified in [section 101(3) or (4)](#DLM4091072)
@@ -598,6 +623,8 @@ This Act has the following additional purposes:
 **Part 6 services provision** means any of the provisions specified in [section 449(3) or (4)](#DLM4091661)
 
 **Part 7 financial reporting provision** means any of the provisions specified in [section 461M(3) or (4)](#DLM6027088)
+
+**Part 7A climate-related disclosure provision** means any of the provisions specified in [section 461ZK(3) or (4)](#LMS775449)
 
 **participant** means, in relation to a licensed market, a person authorised by the licensed market operator to participate in that market
 
@@ -729,6 +756,8 @@ This Act has the following additional purposes:
 
 **senior manager**, in relation to a person (**A**), means a person who is not a director but occupies a position that allows that person to exercise significant influence over the management or administration of A (for example, a chief executive or a chief financial officer)
 
+**separate fund**, in [Parts 7](#DLM4702238) and [7A](#LMS775089), has the meaning set out in [section 461A(2)](#DLM6027067)
+
 **service provider** or **provider**, in relation to a financial service, means a person who supplies a financial service
 
 **special resolution**, in relation to—
@@ -743,7 +772,7 @@ This Act has the following additional purposes:
 **subsidiary**—
 
 - (a) has the meaning set out in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; and
-- (b) in [Part 7](#DLM4702238), includes any entity that is classified as a subsidiary in any applicable financial reporting standard
+- (b) in [Parts 7](#DLM4702238) and [7A](#LMS775089), includes any entity that is classified as a subsidiary in any applicable financial reporting standard
 
 **substantial holding** has the meaning set out in [section 274](#DLM4091394)
 
@@ -842,18 +871,24 @@ This Act has the following additional purposes:
 - Section 6(1) **acquire** paragraph (d): inserted, on 15 March 2021, by [section 5(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **administrator of a financial benchmark**: inserted, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **applicable climate standard**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **authorised body**: replaced, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **authorised financial adviser**: repealed, on 15 March 2021, by [section 5(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **authoritative notice**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **balance date**: replaced, on 1 April 2014, by [section 46(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **category 2 product**: repealed, on 15 March 2021, by [section 5(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **chartered accountant**: repealed, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) **client**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **client money or property service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **climate-related disclosure framework**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 6(1) **climate reporting entity**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 6(1) **climate statements**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **code of conduct** or **code**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **consumer credit contract**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **contract of insurance**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **contributor**: replaced, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 6(1) **CRD records**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **custodial service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **DIMS facility**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **DIMS licensee**: amended, on 15 March 2021, by [section 5(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -874,18 +909,23 @@ This Act has the following additional purposes:
 - Section 6(1) **financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **FMC reporting entity**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 6(1) **group**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **group**: replaced, on 27 October 2022, by [section 5(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 6(1) **group climate statements**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **group financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **investment authority**: amended, on 15 March 2021, by [section 5(8)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **issuer obligation** paragraph (f): replaced, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **licensed insurer**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **licensed insurer** paragraph (b): amended, on 27 October 2022, by [section 5(3)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 6(1) **licensed insurer** paragraph (c): inserted, on 27 October 2022, by [section 5(4)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **limited disclosure document**: inserted, on 9 August 2017, by [section 47(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) **market service** paragraph (ea): inserted, on 15 March 2021, by [section 5(9)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **market service** paragraph (eb): inserted, on 15 March 2021, by [section 5(9)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **market service** paragraph (g): inserted, on 14 March 2021, by [section 33(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **NBDT**: inserted, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **nominated representative**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **overseas climate reporting entity**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **Part 7 financial reporting provision**: replaced, on 1 April 2014, by [section 46(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **Part 7A climate-related disclosure provision**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **product provider**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **provider of a discretionary investment management service**: amended, on 15 March 2021, by [section 5(10)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **QFE** or **qualifying financial entity**: repealed, on 15 March 2021, by [section 5(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -897,7 +937,9 @@ This Act has the following additional purposes:
 - Section 6(1) **regulated client money or property service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **regulated financial advice**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **retail client**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **separate fund**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **subsidiary**: replaced, on 1 April 2014, by [section 46(5)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **subsidiary**: amended, on 27 October 2022, by [section 5(5)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **wholesale client**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(6): inserted, on 14 March 2021, by [section 33(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(7): inserted, on 14 March 2021, by [section 33(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
@@ -7056,12 +7098,14 @@ To avoid doubt, market rules are not—
 
 <a id="DLM4091513"></a>
 
-#### 351 Regulations modifying this Part or Part 7 for licensed markets
+#### 351 Regulations modifying this Part or Part 7 or 7A for licensed markets
 
 (1) The Governor-General may, on the recommendation of the Minister in accordance with subsection (3), make regulations for any 1 or more of the following purposes:
 
 - (a) providing that any 1 or more of the provisions in [subparts 2 to 8](#DLM4091307) of this Part (including any definitions in this Act as they apply in the relevant provisions, but excluding the obligations in [section 314](#DLM4091463)) do not apply in respect of a licensed market or class of licensed markets (and accordingly do not apply in relation to any issuers listed or financial products quoted on those markets):
-- (ab) providing that [section 451(1)(d)](#DLM4702241) does not apply in respect of persons that are listed issuers only in respect of a licensed market or class of licensed markets, and providing for replacement or modified requirements to apply relating to accounting records and financial reporting:
+- (ab) providing that [section 451(1)(d)](#DLM4702241) does not apply in respect of persons that are listed issuers only in respect of a licensed market or class of licensed markets, and providing for replacement or modified requirements to apply relating to—
+  - (i) accounting records and financial reporting:
+  - (ii) CRD records and climate-related disclosures (for those listed issuers that would otherwise be climate reporting entities under [section 461O(1)(a)](#LMS775093)):
 - (b) providing for replacement or modified provisions to apply in respect of the licensed market or class of licensed markets (for example, instead of having continuous disclosure provisions in the listing rules and requiring listed issuers to comply with those provisions, having periodic or event-based disclosure or some other way of dealing with any information asymmetries in the market):
 - (c) stating which provisions of the regulations (if any) are Part 5 market provisions for the purposes of this Act and, if so, whether the provisions give rise to civil liability under [section 385(3) or (4)](#DLM4091560) (*see* [Part 8](#DLM4091662), in which Part 5 market provisions are specified to be civil liability provisions), including which provisions are alternative disclosure obligations for the purposes of [section 314](#DLM4091463):
 - (d) providing that a financial product market must not be treated as a licensed market for the purposes of any provision or provisions of this Act or any other specified enactment:
@@ -7090,9 +7134,9 @@ To avoid doubt, market rules are not—
 
 <details><summary>Amendment history</summary>
 
+- Section 351 heading: amended, on 27 October 2022, by [section 6(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479665) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 351 heading: amended, on 1 April 2014, by [section 47(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740326) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 351(1)(ab): inserted, on 1 April 2014, by [section 47(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740326) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 351(1)(ab): amended, on 14 March 2021, by [section 35](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS201344) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 351(1)(ab): replaced, on 27 October 2022, by [section 6(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479665) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 351(1)(e): inserted, on 9 August 2017, by [section 71(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971741) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 351(1)(f): inserted, on 9 August 2017, by [section 71(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971741) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 351(3)(b): amended, on 9 August 2017, by [section 71(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971741) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
@@ -10418,11 +10462,12 @@ Accounting records kept under this subpart, or copies of them, must be retained 
 
 (2) A pecuniary penalty order may not be made under [section 489](#DLM4091709) in relation to the failure to comply with the authoritative notice.
 
-(3) In this section, **authoritative notice** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 461C: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 461C(3): repealed, on 27 October 2022, by [section 7](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS525462) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 
 </details>
 
@@ -10676,6 +10721,668 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 
 </details>
 
+<a id="LMS775089"></a>
+
+## Part 7A Climate-related disclosures for certain FMC reporting entities with higher level of public accountability
+
+<details><summary>Amendment history</summary>
+
+- Part 7A: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775166"></a>
+
+### Subpart 1 Overview, application, and interpretation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775091"></a>
+
+#### 461N Overview
+
+(1) This Part provides for climate reporting entities to—
+
+- (a) keep proper records relating to their obligations to make climate-related disclosures; and
+- (b) prepare climate statements; and
+- (c) lodge those statements.
+
+(2) This section is only a guide to the general scheme and effect of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 461N: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775093"></a>
+
+#### 461O Meaning of climate reporting entity
+
+(1) In this Act, a person who is an FMC reporting entity that, under [section 461K](#DLM6027086), is considered to have a higher level of public accountability than other FMC reporting entities is a **climate reporting entity** if that person is 1 or more of the following:
+
+- (a) a listed issuer that—
+  - (i) is a large listed issuer; and
+  - (ii) is not an excluded listed issuer:
+- (b) a registered bank that is large:
+- (c) a licensed insurer that is large:
+- (d) a credit union that is large:
+- (e) a building society that is large.
+
+(2) In this Act, a manager of a registered scheme (other than a restricted scheme) is a **climate reporting entity** in respect of the scheme if—
+
+- (a) the manager is a large manager; and
+- (b) [section 461K(1)(b)](#DLM6027086) applies to the manager in respect of the scheme.
+
+(3) In this section,—
+
+**excluded listed issuer** has the meaning set out in [section 461P](#LMS775095)
+
+**large**, in relation to a registered bank, licensed insurer, credit union, or building society, has the meaning set out in [section 461Q](#LMS775150)
+
+**large listed issuer** has the meaning set out in [section 461P](#LMS775095)
+
+**large manager** has the meaning set out in [section 461S](#LMS775154).
+
+<details><summary>Amendment history</summary>
+
+- Section 461O: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775095"></a>
+
+#### 461P Definitions relating to listed issuers
+
+(1) For the purposes of this Part, a listed issuer is a **large listed issuer** in respect of an accounting period if at least 1 of the following applies to the listed issuer:
+
+- (a) the listed issuer,—
+  - (i) at any time in the accounting period, has quoted equity securities; and
+  - (ii) as at the balance date of each of the 2 preceding accounting periods, has equity securities (whether quoted or unquoted) that have a total value, as implied by the market price or fair value of those equity securities, that exceeds $60 million:
+- (b) the listed issuer,—
+  - (i) at any time in the accounting period, has quoted debt securities; and
+  - (ii) at any time in the 2 preceding accounting periods, has quoted debt securities with a total face value that exceeds $60 million:
+- (c) the listed issuer is large after amalgamation (within the meaning of [section 461R](#LMS775152)) in respect of the accounting period.
+
+(2) For the purposes of this Part, a listed issuer is an **excluded listed issuer** in respect of an accounting period if, at all times during the accounting period,—
+
+- (a) any equity securities of the issuer and any debt securities of the issuer that are quoted are quoted only on a growth market; or
+- (b) the issuer has no quoted equity securities and no quoted debt securities.
+
+(3) *And see* [section 351(1)(ab)](#DLM4091513) (which may allow for some listed issuers not to be FMC reporting entities and, consequentially, not climate reporting entities under [section 461O(1)(a)](#LMS775093)).
+
+(4) For the purposes of subsection (1)(a)(ii), fair value must be determined in accordance with generally accepted accounting practice.
+
+(5) In this section, **growth market** means a financial product market if—
+
+- (a) the operator has a licence to operate the market issued under section 316; and
+- (b) either or both of the following apply:
+  - (i) the licence is subject to a condition that limits the size of issuers that are eligible to become, or to remain, listed issuers on the financial product market (for example, a limit based on the issuer’s market capitalisation):
+  - (ii) the market is otherwise designed for, and clearly targeted at, small- and medium-sized entities.
+
+<details><summary>Amendment history</summary>
+
+- Section 461P: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775150"></a>
+
+#### 461Q Meaning of large (in relation to registered banks, licensed insurers, credit unions, and building societies)
+
+(1) For the purposes of this Part, a registered bank, credit union, or building society (**A**) is **large** in respect of an accounting period if either or both of the following apply:
+
+- (a) as at the balance date of each of the 2 preceding accounting periods, the total assets of A and A’s subsidiaries (if any) exceed $1 billion:
+- (b) A is large after amalgamation (within the meaning of [section 461R](#LMS775152)) in respect of the accounting period.
+
+(2) For the purposes of this Part, a licensed insurer is **large** in respect of an accounting period if at least 1 of the following paragraphs applies to the licensed insurer:
+
+- (a) as at the balance date of each of the 2 preceding accounting periods, the total assets of the licensed insurer and its subsidiaries (if any) exceed $1 billion:
+- (b) in each of the 2 preceding accounting periods, the annual gross premium revenue of the licensed insurer and its subsidiaries (if any) exceeds $250 million:
+- (c) the licensed insurer is large after amalgamation (within the meaning of [section 461R](#LMS775152)) in respect of the accounting period.
+
+(3) However, if a registered bank, credit union, building society, or licensed insurer is an overseas company,—
+
+- (a) subsections (1) and (2) do not apply; and
+- (b) the overseas company is large for the purposes of [section 461O(1)(b) to (e)](#LMS775093) if its New Zealand business, or its group’s New Zealand business, is large under subsection (4).
+
+(4) The New Zealand business of an overseas company or its group is **large** in respect of an accounting period if at least 1 of the following paragraphs applies (calculated as if the New Zealand business were an entity):
+
+- (a) as at the balance date of each of the 2 preceding accounting periods, the total assets of the New Zealand business exceed $1 billion:
+- (b) the overseas company is a licensed insurer and, in each of the 2 preceding accounting periods, the annual gross premium revenue of the New Zealand business exceeds $250 million.
+
+(5) A financial reporting standard (or a part of a standard) issued by the External Reporting Board that is expressed as applying for the purposes of subsection (4) must be applied in determining whether that provision applies.
+
+(6) In this section, **overseas company** means a body corporate that is incorporated outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 461Q: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775152"></a>
+
+#### 461R Meaning of large after amalgamation
+
+(1) For the purposes of this Part, a person (**A**) is **large after amalgamation** in respect of an accounting period if—
+
+- (a) A amalgamated with a large entity during the accounting period; or
+- (b) A is a new entity formed on the amalgamation of 2 or more entities during the accounting period, and at least 1 of those entities was a large entity.
+
+(2) If A is large after amalgamation under subsection (1) in respect of an accounting period, A continues to be **large after amalgamation** in respect of the next accounting period.
+
+(3) In this section, **large entity** means an entity that, in respect of the accounting period, was any of—
+
+- (a) a large listed issuer under [section 461P(1)](#LMS775095) (other than an issuer described in section 461P(2)(a) or (b) for the accounting period up to the time of amalgamation):
+- (b) a registered bank, licensed insurer, credit union, or building society that is large under [section 461Q](#LMS775150).
+
+<details><summary>Amendment history</summary>
+
+- Section 461R: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775154"></a>
+
+#### 461S Meaning of large manager
+
+(1) For the purposes of this Part, a manager (**A**) that holds a market services licence that covers the service referred to in section 388(a) is a **large manager** in respect of an accounting period of A if, as at the balance date of each of A’s 2 preceding accounting periods, the total assets of the following schemes exceed $1 billion:
+
+- (a) all schemes for which A is manager; and
+- (b) all schemes for which the manager is an authorised body that provides the service of acting as a manager of a registered scheme under A’s market services licence.
+
+(2) If A is a large manager, every manager described in subsection (1)(b) is also a **large manager**.
+
+**Example**
+
+**Example**
+
+Company A holds a licence that covers acting as a manager of registered schemes. A’s subsidiaries, B and C, also provide this service under A’s licence (as authorised bodies).
+
+The assets of the schemes for which A is manager total $700 million on the balance date of each of A’s 2 preceding accounting periods (the **relevant balance dates**).
+
+The assets of the schemes managed by B total a further $300 million, and the assets of the schemes managed by C total $200 million, on each of the relevant balance dates.
+
+The total assets therefore exceed $1 billion. A is a large manager. B and C are also large managers.
+
+(3) Subsections (4) and (5) apply if—
+
+- (a) a manager and a scheme managed by the manager have different balance dates; and
+- (b) the manager becomes, or ceases to be, a large manager.
+
+(4) If the manager was not a large manager in respect of an accounting period (**AP1**) but becomes a large manager in respect of the next accounting period (**AP2**), the manager—
+
+- (a) is not treated as a large manager in respect of the scheme in relation to the accounting period of the scheme that starts in AP1 and ends in AP2 unless paragraph (b) applies:
+- (b) must be treated as a large manager in respect of the scheme in relation to the accounting period of the scheme that starts in AP1 and ends in AP2 if—
+  - (i) the manager was not the manager of the scheme at the start of that accounting period of the scheme; and
+  - (ii) the manager at the start of that accounting period of the scheme was a climate reporting entity in respect of the scheme.
+
+(5) If the manager was a large manager in respect of an accounting period (**AP3**) but ceases to be a large manager in the next accounting period (**AP4**), the manager must be treated as a large manager in respect of the scheme in relation to the accounting period of the scheme that starts in AP3 and ends in AP4.
+
+(6) In this section, the **total assets** of a scheme are—
+
+- (a) as reported in the most recent audited financial statements, prepared in accordance with generally accepted accounting practice, for the scheme; or
+- (b) if there are no such statements, as calculated—
+  - (i) for a date as near as possible to the balance date of the manager; and
+  - (ii) as if for the purpose of preparing financial statements for the scheme in accordance with generally accepted accounting practice.
+
+(7) In this section, **scheme** means a registered scheme (other than a restricted scheme).
+
+<details><summary>Amendment history</summary>
+
+- Section 461S: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775156"></a>
+
+#### 461T Application if person’s status changes during accounting period
+
+(1) If a person ceases to be a climate reporting entity during an accounting period, that person is treated as continuing to be a climate reporting entity in relation to that accounting period for the purposes of this Act and every other enactment.
+
+(2) However, subsection (3) applies if the person (**A**)—
+
+- (a) ceased to be a climate reporting entity under [section 461O(1)](#LMS775093); and
+- (b) on the balance date, is not a climate reporting entity under [section 461O(1)](#LMS775093) (disregarding the rule in subsection (1)).
+
+(3) If this subsection applies,—
+
+- (a) A is not required to ensure the completion of climate statements or group climate statements under any of [sections 461Z to 461ZB](#LMS775181) and the lodgement of those climate statements in relation to the accounting period:
+- (b) records required to be kept by A up to the date that A ceased to be a climate reporting entity under [section 461O(1)](#LMS775093) are CRD records for the purposes of [sections 461W to 461Y](#LMS775172).
+
+(4) In any case where a person is, or was, the manager of a registered scheme (and a climate reporting entity under [section 461O(2)](#LMS775093) in respect of the scheme), subsection (1) does not limit—
+
+- (a) [section 461S(5)](#LMS775154) (which applies if the manager and the scheme have different balance dates); or
+- (b) [section 461ZD](#LMS775346) (which may apply if the manager of a scheme changes during an accounting period).
+
+<details><summary>Amendment history</summary>
+
+- Section 461T: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775163"></a>
+
+#### 461U Miscellaneous provision relating to application
+
+Nothing in this Part requires a climate reporting entity to ensure the completion of climate statements or group climate statements and the lodgement of those climate statements in relation to an accounting period that ended before the accounting period in which that person became a climate reporting entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 461U: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775168"></a>
+
+### Subpart 2 CRD records
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775170"></a>
+
+#### 461V Climate reporting entities must keep proper CRD records
+
+(1) Every climate reporting entity under [section 461O(1)](#LMS775093) must ensure that there are kept at all times records that will enable the climate reporting entity to ensure that the climate statements of the climate reporting entity comply with the climate-related disclosure framework.
+
+(2) Every manager that is a climate reporting entity in respect of a registered scheme must ensure that there are kept at all times records that will enable the manager to ensure that the climate statements relating to the registered scheme comply with the climate-related disclosure framework.
+
+(3) Every climate reporting entity must establish and maintain a satisfactory system of control of the records that it is required to keep under this section.
+
+(4) In this section,—
+
+**climate statements of the climate reporting entity** means the climate statements or group climate statements that are required to be prepared under any of [sections 461Z to 461ZB](#LMS775181)
+
+**climate statements relating to the registered scheme** means the climate statements of the separate funds of the scheme or the climate statements of the scheme that are required to be prepared under [section 461ZC](#LMS775344).
+
+<details><summary>Amendment history</summary>
+
+- Section 461V: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775172"></a>
+
+#### 461W Manner in which CRD records to be kept
+
+(1) Every climate reporting entity must keep the CRD records in the prescribed manner (if any).
+
+(2) A climate reporting entity that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+(3) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
+
+<details><summary>Amendment history</summary>
+
+- Section 461W: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775174"></a>
+
+#### 461X Period for which CRD records to be kept
+
+CRD records, or copies of them, must be retained by the climate reporting entity for a period of at least 7 years after the date the records are made.
+
+<details><summary>Amendment history</summary>
+
+- Section 461X: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775176"></a>
+
+#### 461Y Inspection of CRD records
+
+(1) Every climate reporting entity must make the CRD records available, in the prescribed manner at all reasonable times for inspection without charge, to—
+
+- (a) the directors of the climate reporting entity; and
+- (b) any supervisor (if the climate reporting entity is an issuer of debt securities or the manager of a registered scheme); and
+- (c) the FMA; and
+- (d) any other persons authorised or permitted by an enactment to inspect the CRD records of the climate reporting entity or scheme.
+
+(2) A climate reporting entity that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+(3) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
+
+<details><summary>Amendment history</summary>
+
+- Section 461Y: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775177"></a>
+
+### Subpart 3 Preparation of climate statements
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+### Climate statements of climate reporting entities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775181"></a>
+
+#### 461Z Climate statements must be prepared
+
+(1) Every climate reporting entity must ensure that, within 4 months after the balance date of the entity, climate statements that comply with the climate-related disclosure framework are—
+
+- (a) completed in relation to the entity and that balance date; and
+- (b) dated and signed on behalf of the entity by 2 directors of the entity or, if the entity has only 1 director, by that director.
+
+(2) However, subsection (1) does not apply to—
+
+- (a) a climate reporting entity that, on the balance date referred to in subsection (1), has 1 or more subsidiaries; or
+- (b) an overseas climate reporting entity, unless it is a climate reporting entity under [section 461O(1)(a)](#LMS775093); or
+- (c) a person that is a climate reporting entity only under [section 461O(2)](#LMS775093).
+
+**Example**
+
+**Example**
+
+A company (incorporated in New Zealand and with no subsidiaries) is a large manager of 2 registered schemes.
+
+The company is also a large registered bank, so subsection (2)(c) does not apply. Subsection (1) applies to the company (and *see* section 461ZC, which also applies to the company in respect of its registered schemes).
+
+<details><summary>Amendment history</summary>
+
+- Section 461Z: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775338"></a>
+
+#### 461ZA Group climate statements must be prepared
+
+(1) Subsection (2) applies to every climate reporting entity in relation to a balance date of the entity if the entity has, on that balance date, 1 or more subsidiaries.
+
+(2) The climate reporting entity must ensure that, within 4 months after that balance date, group climate statements that comply with the climate-related disclosure framework are—
+
+- (a) completed in relation to the group and that balance date; and
+- (b) dated and signed on behalf of the entity by 2 directors of the entity or, if the entity has only 1 director, by that director.
+
+(3) However, subsection (2) does not apply to—
+
+- (a) an overseas climate reporting entity, unless it is a climate reporting entity under [section 461O(1)(a)](#LMS775093); or
+- (b) a person that is a climate reporting entity only under [section 461O(2)](#LMS775093).
+
+<details><summary>Amendment history</summary>
+
+- Section 461ZA: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775340"></a>
+
+#### 461ZB Climate statements for overseas climate reporting entities
+
+(1) This section applies to every overseas climate reporting entity, unless it is a climate reporting entity under [section 461O(1)(a)](#LMS775093).
+
+(2) The climate reporting entity must ensure that, within 4 months after the balance date of the entity, climate statements that comply with the climate-related disclosure framework are—
+
+- (a) prepared for its New Zealand business as if that business were conducted by a company formed and registered in New Zealand; and
+- (b) dated and signed on behalf of the entity by 2 directors of the entity or, if the entity has only 1 director, by that director.
+
+(3) However, if the climate reporting entity has, on that balance date, 1 or more subsidiaries, subsection (2) does not apply and instead the entity must ensure that, within 4 months after the balance date of the entity, climate statements that comply with the climate-related disclosure framework are—
+
+- (a) prepared for the group’s New Zealand business as if the members of the group were companies formed and registered in New Zealand; and
+- (b) dated and signed on behalf of the entity by 2 directors of the entity or, if the entity has only 1 director, by that director.
+
+(4) Subsection (3) does not limit any obligation under this subpart of a subsidiary of the climate reporting entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 461ZB: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+### Climate statements relating to registered schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775344"></a>
+
+#### 461ZC Climate statements for separate funds of registered schemes, etc
+
+(1) This section applies to every manager of a registered scheme that is a climate reporting entity in respect of the scheme.
+
+(2) The manager must ensure that, within 4 months after the balance date of the scheme, climate statements that comply with the climate-related disclosure framework are—
+
+- (a) completed in relation to each separate fund of the scheme and that balance date; and
+- (b) if any liabilities of the manager and the scheme are not limited to a separate fund, completed in relation to the scheme and that balance date; and
+- (c) dated and signed on behalf of the manager by 2 directors of the manager or, if the manager has only 1 director, by that director.
+
+(3) However, if the manager was not the manager of the scheme at the start of the scheme’s accounting period, subsection (2) applies to the manager only if the manager of the scheme at the start of the scheme’s accounting period was a climate reporting entity in respect of the scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 461ZC: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775346"></a>
+
+#### 461ZD Application if manager of registered scheme changes and new manager is not large manager
+
+(1) This section applies if—
+
+- (a) the manager of a registered scheme changes during an accounting period of the scheme; and
+- (b) the person who was the manager of the scheme at the start of the accounting period (the **old manager**) was a climate reporting entity in respect of the scheme; and
+- (c) the person who is the manager of the scheme at the end of the accounting period (the **new manager**) is not a large manager (within the meaning of [section 461S](#LMS775154)).
+
+(2) If this section applies, the new manager is not required to ensure the completion of climate statements under [section 461ZC(2)](#LMS775344) and the lodgement of those climate statements in relation to the accounting period.
+
+(3) Records kept by the old manager up to the date that the old manager ceased to hold office as manager of the scheme are CRD records for the purposes of [sections 461W to 461Y](#LMS775172).
+
+<details><summary>Amendment history</summary>
+
+- Section 461ZD: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775350"></a>
+
+#### 461ZE Climate statements may be combined in single document
+
+Nothing in this Part prevents any of the following from being combined in a single document:
+
+- (a) climate statements and group climate statements that are required to be prepared under any of [sections 461Z to 461ZB](#LMS775181) in relation to an accounting period and 1 or more members of a group:
+- (b) climate statements that are required to be prepared under [section 461ZC](#LMS775344) in relation to an accounting period and a registered scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 461ZE: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775352"></a>
+
+#### 461ZF Failure to comply with authoritative notice does not give rise to pecuniary penalty
+
+(1) This section applies if climate statements or group climate statements referred to in this subpart fail to comply with the climate-related disclosure framework as a result of a failure to comply with an authoritative notice.
+
+(2) A pecuniary penalty order may not be made under [section 489](#DLM4091709) in relation to the failure to comply with the authoritative notice.
+
+[s 461C](#DLM6027070)
+
+<details><summary>Amendment history</summary>
+
+- Section 461ZF: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+### Offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775357"></a>
+
+#### 461ZG Offence to knowingly fail to comply with climate standards
+
+(1) A climate reporting entity and every director of the entity commit an offence if—
+
+- (a) any of the following fail to comply with an applicable climate standard:
+  - (i) the climate statements of the entity prepared under [section 461Z](#LMS775181):
+  - (ii) group climate statements in relation to a group comprising the entity and its subsidiaries prepared under [section 461ZA](#LMS775338):
+  - (iii) the climate statements or group climate statements prepared by the entity under [section 461ZB](#LMS775340):
+  - (iv) in the case of a manager of a registered scheme, the climate statements for any separate fund or for the scheme prepared under [section 461ZC](#LMS775344); and
+- (b) the entity or the director (as the case may be) knows that the climate statements or group climate statements fail to so comply when those statements are lodged.
+
+(2) A person who commits an offence under subsection (1) is liable on conviction,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 5 years, a fine not exceeding $500,000, or both; and
+- (b) in any other case, to a fine not exceeding $2.5 million.
+
+[s 461I](#DLM6027083)
+
+<details><summary>Amendment history</summary>
+
+- Section 461ZG: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775433"></a>
+
+### Subpart 4 Assurance engagements
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775436"></a>
+
+#### 461ZH No requirement for assurance of climate statements on commencement of Part
+
+(1) A climate reporting entity is not required to obtain an assurance engagement in relation to the climate statements or group climate statements that are required to be prepared under any of [sections 461Z to 461ZC](#LMS775181).
+
+(2) *See* [Part 2](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507799) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021, which sets out assurance requirements to apply from a later date.
+
+<details><summary>Amendment history</summary>
+
+- Section 461ZH: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775438"></a>
+
+### Subpart 5 Lodgement of climate statements
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775440"></a>
+
+#### 461ZI Lodgement of climate statements
+
+(1) Every climate reporting entity that is required to prepare climate statements or group climate statements under any of [sections 461Z to 461ZB](#LMS775181) must ensure that, within 4 months after the balance date of the entity, copies of those statements are delivered to the Registrar for lodgement.
+
+(2) Every manager that is a climate reporting entity in respect of a registered scheme must ensure that, within 4 months after the balance date of the scheme, copies of the climate statements that are required to be prepared under [section 461ZC](#LMS775344) are delivered to the Registrar for lodgement.
+
+(3) A climate reporting entity that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+(4) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
+
+<details><summary>Amendment history</summary>
+
+- Section 461ZI: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775443"></a>
+
+#### 461ZJ Information about climate statements of climate reporting entities to be made available in annual report
+
+(1) This section applies to every climate reporting entity that is required to prepare—
+
+- (a) climate statements or group climate statements under any of [sections 461Z to 461ZB](#LMS775181); and
+- (b) an annual report under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any other enactment.
+
+(2) The climate reporting entity must include, in its annual report for the period ending on the balance date,—
+
+- (a) a statement that the entity is a climate reporting entity for the purposes of this Act; and
+- (b) a copy of the climate statements or group climate statements prepared by the entity under any of [sections 461Z to 461ZB](#LMS775181), or the address of (or a link to) the Internet site where a copy of those statements can be accessed.
+
+(3) A climate reporting entity that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+(4) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
+
+(5) In this section, **annual report** includes a concise annual report.
+
+<details><summary>Amendment history</summary>
+
+- Section 461ZJ: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775447"></a>
+
+### Subpart 6 Civil liability for certain contraventions of this Part
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775449"></a>
+
+#### 461ZK Part 7A climate-related disclosure provisions
+
+(1) All of the provisions specified in subsections (3) and (4) are [Part 7A](#LMS775089) climate-related disclosure provisions.
+
+(2) A contravention of any of the provisions listed in subsection (3) may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding $1 million in the case of an individual or $5 million in any other case.
+
+(3) For the purposes of subsection (2), the provisions are the following:
+
+- (a) [section 461V](#LMS775170) (climate reporting entities must keep proper CRD records):
+- (b) [sections 461Z to 461ZC](#LMS775181) (climate statements and group climate statements must be prepared):
+- (c) [section 461ZI](#LMS775440) (climate statements must be lodged).
+
+(4) A contravention of [section 461X](#LMS775174) (CRD records to be kept for 7 years) may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding $200,000 in the case of an individual or $600,000 in any other case.
+
+<details><summary>Amendment history</summary>
+
+- Section 461ZK: inserted, on 27 October 2022, by [section 8](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479740) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
 <a id="DLM4091662"></a>
 
 ## Part 8 Enforcement, liability, and appeals
@@ -10709,7 +11416,7 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
   - (i) is false or misleading, or is likely to mislead or confuse, in a material particular; or
   - (ii) contains any material misdescription or material error or any material matter that is not clearly legible; or
   - (iii) does not comply with this Act or the regulations; or
-- (ga) an issuer of financial products, or a person that provides a licensed market service, has contravened any provision of [Part 7](#DLM4702238); or
+- (ga) an issuer of financial products, or a person that provides a licensed market service, has contravened any provision of [Part 7](#DLM4702238) or 7A; or
 - (h) any provision of [section 388](#DLM4091564), [391](#DLM4091568), [423](#DLM4091612), [431G](#LMS465798), [431O](#LMS465822), or [431X](#LMS465975) has been, or is likely to be, contravened in respect of the supply of market services.
 
 (2) If the FMA is satisfied that a provision referred to in subsection (1)(b) to (d) or (h) is likely to be contravened by a person (**A**) in the future, the FMA may make a stop order—
@@ -10722,6 +11429,7 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 - Section 462(1)(a): amended, on 9 August 2017, by [section 83](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971758) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 462(1)(g): replaced, on 15 March 2021, by [section 35(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386505) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 462(1)(ga): inserted, on 1 April 2014, by [section 49](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740375) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 462(1)(ga): amended, on 27 October 2022, by [section 9](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479741) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 462(1)(h): amended, on 15 March 2021, by [section 35(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386505) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
@@ -10816,12 +11524,13 @@ A stop order may, in relation to the offer, financial products, registered schem
 
 (1) The FMA may make a direction order if it is satisfied that, by engaging in any conduct, a person (**the relevant person**) has contravened, or is likely to contravene,—
 
-- (a) a Part 2 fair dealing provision:
-- (b) a Part 3 offer provision:
-- (c) a Part 4 governance provision:
-- (d) a Part 5 market provision:
-- (e) a Part 6 services provision:
-- (f) a Part 7 financial reporting provision:
+- (a) a [Part 2](#DLM4090947) fair dealing provision:
+- (b) a [Part 3](#DLM4090967) offer provision:
+- (c) a [Part 4](#DLM4091073) governance provision:
+- (d) a [Part 5](#DLM4091279) market provision:
+- (e) a [Part 6](#DLM4091561) services provision:
+- (f) a [Part 7](#DLM4702238) financial reporting provision:
+- (fa) a [Part 7A](#LMS775089) climate-related disclosure provision:
 - (g) an infringement offence provision:
 - (h) an obligation under [Schedule 3](#DLM4092522) or under a trust deed for a Schedule 3 scheme:
 - (i) [clause 21](#DLM4702401), [22(1)(b) or (c)](#DLM4702402), [25](#DLM4702405), or [39](#DLM4702430) of Schedule 4 (transitional requirements):
@@ -10833,6 +11542,12 @@ A stop order may, in relation to the offer, financial products, registered schem
 - (b) whether or not there is an imminent danger of substantial damage to any person if the provision is contravened.
 
 (3) In this section, an **infringement offence provision** is a provision in respect of which a contravention is an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 468(1)(fa): inserted, on 27 October 2022, by [section 10](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479742) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 <a id="DLM4091681"></a>
 
@@ -10872,11 +11587,18 @@ A stop order may, in relation to the offer, financial products, registered schem
 
 - (a) a continuous disclosure obligation:
 - (b) any provision under [Part 7](#DLM4702238):
+- (ba) any provision under [Part 7A](#LMS775089):
 - (c) any prescribed provision.
 
 (2) In this section, **simplified disclosure PDS** means a PDS of a class that is declared by the regulations as being a class of simplified disclosure PDSs.
 
 (3) Subsection (1) does not limit any other power of the FMA by or under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 470(1)(ba): inserted, on 27 October 2022, by [section 11](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479743) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 ### Order to prohibit offer under recognition regime
 
@@ -10936,9 +11658,16 @@ Corporations Act 2001 s 1200P(1) (Aust); SR 2008/153 r 13(4)
 
 - (a) a continuous disclosure obligation:
 - (b) any provision under [Part 7](#DLM4702238):
+- (ba) any provision under [Part 7A](#LMS775089):
 - (c) any prescribed provision.
 
 (2) Subsection (1) does not limit any other power of the FMA by or under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 474(1)(ba): inserted, on 27 October 2022, by [section 12](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479744) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 ### Process for FMA's orders
 
@@ -11107,10 +11836,17 @@ In this subpart, a **civil liability provision** is—
 - (e) an unsolicited offer provision:
 - (f) a Part 6 services provision:
 - (g) a Part 7 financial reporting provision:
+- (ga) a Part 7A climate-related disclosure provision:
 - (h) [section 479(1)](#DLM4091692) (failing to comply with FMA's orders):
 - (i) [clause 21](#DLM4702401), [22(1)(b) or (c)](#DLM4702402), [25](#DLM4702405), or [39](#DLM4702430) of Schedule 4 (transitional requirements).
 
 1988 No 234 [s 42S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 485(ga): inserted, on 27 October 2022, by [section 13](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479745) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 ### Declarations of contravention and pecuniary penalty orders
 
@@ -11163,7 +11899,7 @@ A declaration of contravention must state the following:
 (3) However, a pecuniary penalty order may not be made—
 
 - (a) for a contravention, or involvement in a contravention, of [section 19](#DLM4090948):
-- (b) in the circumstances referred to in [section 431U](#LMS465834) or [461C](#DLM6027070).
+- (b) in the circumstances referred to in [section 431U](#LMS465834), [461C](#DLM6027070), or [461ZF](#LMS775352).
 
 (4) The court may make a pecuniary penalty order against a director who is treated as contravening a civil liability provision under [section 534](#DLM4702285) (but only if the FMA has applied for the order against the director).
 
@@ -11172,6 +11908,7 @@ A declaration of contravention must state the following:
 <details><summary>Amendment history</summary>
 
 - Section 489(3): replaced, on 1 April 2014, by [section 50](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740376) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 489(3)(b): amended, on 27 October 2022, by [section 14](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS525392) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 489(3)(b): amended, on 15 March 2021, by [section 38](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386510) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
@@ -11193,7 +11930,8 @@ A declaration of contravention must state the following:
 - (c) a Part 4 governance provision (other than a provision specified in [section 228(4)](#DLM4091278)):
 - (d) a Part 5 market provision (other than a provision specified in [section 385(4)](#DLM4091560)):
 - (e) a Part 6 services provision (other than a provision specified in [section 449(4)](#DLM4091661)):
-- (f) a Part 7 financial reporting provision (other than a provision specified in [section 461M(4)](#DLM6027088)):
+- (f) a [Part 7](#DLM4702238) financial reporting provision (other than a provision specified in [section 461M(4)](#DLM6027088)):
+- (fa) a [Part 7A](#LMS775089) climate-related disclosure provision (other than [section 461X](#LMS775174)):
 - (g) an unsolicited offer provision:
 - (h) [clause 21](#DLM4702401), [22(1)(b) or (c)](#DLM4702402), or [25](#DLM4702405) of Schedule 4 (transitional requirements).
 
@@ -11207,6 +11945,7 @@ A declaration of contravention must state the following:
 <details><summary>Amendment history</summary>
 
 - Section 490(2)(f): amended, on 1 April 2014, by [section 51](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740377) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 490(2)(fa): inserted, on 27 October 2022, by [section 15](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479746) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 
 </details>
 
@@ -11395,11 +12134,11 @@ Corporations Act 2001 ss 731, 733(4) (Aust)
 
 <a id="DLM4702265"></a>
 
-#### 501 Additional disclosure or financial reporting defence for directors who are treated as contravening
+#### 501 Additional disclosure or financial reporting or climate-related disclosure defence for directors who are treated as contravening
 
 (1) This section applies if—
 
-- (a) a person (**A**) contravenes any of [sections 82](#DLM4091033), [99](#DLM4091069), [427](#DLM4091616), [460 to 461B](#DLM4702253), [461D](#DLM6027073), and [461H](#DLM6027081) or [clause 27](#DLM4092438) of Schedule 1; and
+- (a) a person (**A**) contravenes any of [sections 82](#DLM4091033), [99](#DLM4091069), [427](#DLM4091616), [460 to 461B](#DLM4702253), [461D](#DLM6027073), [461H](#DLM6027081), [461Z to 461ZC](#LMS775181), and [461ZI](#LMS775440) or [clause 27](#DLM4092438) of Schedule 1; and
 - (b) a person (**B**) is a director of A who is treated as being in contravention under [section 534](#DLM4702285).
 
 (2) In any proceeding under this subpart against B, it is a defence if B proves that B took all reasonable steps to ensure that A complied with the provision referred to in subsection (1)(a).
@@ -11408,7 +12147,9 @@ Corporations Act 2001 ss 731, 733(4) (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 501 heading: amended, on 27 October 2022, by [section 16(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479747) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 501 heading: amended, on 1 April 2014, by [section 52(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740378) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 501(1)(a): amended, on 27 October 2022, by [section 16(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479747) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 501(1)(a): amended, on 1 April 2014, by [section 52(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740378) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 501(2): amended, on 15 March 2021, by [section 41](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386513) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 501(3): amended, on 9 August 2017, by [section 86](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971761) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
@@ -12093,7 +12834,7 @@ Corporations Act 2001 s 79 (Aust)
 
 <a id="DLM4702285"></a>
 
-#### 534 Directors treated as having contravened in case of defective disclosure or financial reporting contravention
+#### 534 Directors treated as having contravened in case of defective disclosure, financial reporting contravention, or climate-related disclosure contravention
 
 (1) This section applies if, in a proceeding under [subpart 3](#DLM4091700), the court is satisfied that—
 
@@ -12101,25 +12842,30 @@ Corporations Act 2001 s 79 (Aust)
 - (b) an issuer has contravened [section 99](#DLM4091069) (defective ongoing disclosure); or
 - (c) a licensee or an authorised body has contravened [section 427](#DLM4091616) (defective disclosure statement); or
 - (ca) an FMC reporting entity has contravened any of [sections 460 to 461B](#DLM4702253), [461D](#DLM6027073), and [461H](#DLM6027081) (financial reporting obligations); or
+- (cb) a climate reporting entity has contravened any of [sections 461Z to 461ZC](#LMS775181) and [461ZI](#LMS775440) (climate-related disclosure obligations); or
 - (d) an entity that provided a limited disclosure document under [clause 26](#DLM4092435) of Schedule 1 has contravened [clause 27](#DLM4092438) of that schedule (defective disclosure).
 
 (2) However, this section does not apply in the prescribed circumstances.
 
-(3) For the purposes of [subpart 3](#DLM4091700), every director of the offeror, issuer, licensee, authorised body, FMC reporting entity, or entity at the time of the contravention must be treated as also having contravened the provision referred to in subsection (1)(a), (b), (c), (ca), or (d) (as the case may be).
+(3) For the purposes of [subpart 3](#DLM4091700), every director of the offeror, issuer, licensee, authorised body, FMC reporting entity, climate reporting entity, or entity at the time of the contravention must be treated as also having contravened the provision referred to in subsection (1)(a), (b), (c), (ca), (cb), or (d) (as the case may be).
 
 (4) Every director that is treated as contravening a provision under this section may, under [subpart 3](#DLM4091700), be ordered to pay to the Crown a pecuniary penalty, ordered to pay compensation under [section 495](#DLM4091718), or subject to any other order under subpart 3.
 
-(5) Nothing in this section limits the liability of the offeror, issuer, licensee, authorised body, FMC reporting entity, or entity referred to in subsection (1).
+(5) Nothing in this section limits the liability of the offeror, issuer, licensee, authorised body, FMC reporting entity, climate reporting entity, or entity referred to in subsection (1).
 
 (6) *See* [sections 499(1)(a)](#DLM4702260), [500](#DLM4702261), and [501](#DLM4702265), which provide defences to a director.
 
 <details><summary>Amendment history</summary>
 
-- Section 534 heading: amended, on 1 April 2014, by [section 53(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 534 heading: amended, on 27 October 2022, by [section 17(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479748) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 534(1)(ca): inserted, on 1 April 2014, by [section 53(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 534(1)(cb): inserted, on 27 October 2022, by [section 17(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479748) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 534(1)(d): replaced, on 9 August 2017, by [section 89](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971767) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 534(3): amended, on 27 October 2022, by [section 17(3)(a)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479748) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 534(3): amended, on 27 October 2022, by [section 17(3)(b)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479748) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 534(3): amended, on 1 April 2014, by [section 53(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 534(3): amended, on 1 April 2014, by [section 53(4)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 534(5): amended, on 27 October 2022, by [section 17(4)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479748) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 534(5): amended, on 1 April 2014, by [section 53(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -13031,16 +13777,18 @@ Any provision that is implied into a deed or an agreement by or under this Act�
 
 <a id="DLM4091814"></a>
 
-#### 554 Regulations or exemptions may require compliance with generally accepted accounting practice, standards, or FMA frameworks or methodologies
+#### 554 Regulations or exemptions may require compliance with generally accepted accounting practice, standards, frameworks, or FMA methodologies
 
 (1) Regulations, notices issued under [subpart 4](#DLM4091832), or exemptions granted by the FMA may require any person, class of persons, information, or class of information to comply with any of the following:
 
 - (a) generally accepted accounting practice, either generally or in specified circumstances:
 - (b) a financial reporting standard:
+- (baaa) the climate-related disclosure framework, either generally or in specified circumstances:
+- (ba) a climate standard:
 - (c) an auditing and assurance standard:
 - (d) a notice issued under [subpart 4](#DLM4091832).
 
-(2) Regulations, a notice issued under [subpart 4](#DLM4091832), or an exemption granted by the FMA may require compliance with generally accepted accounting practice, a financial reporting standard, an auditing and assurance standard, or a notice issued under subpart 4—
+(2) Regulations, a notice issued under [subpart 4](#DLM4091832), or an exemption granted by the FMA may require compliance with generally accepted accounting practice, a financial reporting standard, the climate-related disclosure framework, a climate standard, an auditing and assurance standard, or a notice issued under subpart 4—
 
 - (a) in whole or in part; and
 - (b) with modifications, additions, or variations specified in the regulations, notice, or exemption.
@@ -13049,11 +13797,18 @@ Any provision that is implied into a deed or an agreement by or under this Act�
 
 **auditing and assurance standard** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
+**climate standard** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **financial reporting standard** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
 
 <details><summary>Amendment history</summary>
 
+- Section 554 heading: amended, on 27 October 2022, by [section 18(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479753) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 554(1)(baaa): inserted, on 27 October 2022, by [section 18(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479753) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 554(1)(ba): inserted, on 27 October 2022, by [section 18(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479753) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 554(2): amended, on 27 October 2022, by [section 18(3)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479753) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 554(3): replaced, on 1 April 2014, by [section 56](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740383) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 554(3) **climate standard**: inserted, on 27 October 2022, by [section 18(4)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479753) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 
 </details>
 
@@ -13073,7 +13828,7 @@ Different matters may be prescribed, prohibited, restricted, specified, or requi
 
 (1) The FMA may, on the terms and conditions (if any) that it thinks fit, exempt any person or class of persons or any transaction or class of transactions from compliance with any provision or provisions of—
 
-- (a) [Parts 2 to 7](#DLM4090947), [subpart 8](#DLM4091771) of Part 8, and any of the schedules; or
+- (a) [Parts 2 to 7A](#DLM4090947), [subpart 8](#DLM4091771) of Part 8, and any of the schedules; or
 - (b) any regulations.
 
 (2) To avoid doubt, an exemption may extend to exempt from compliance with any provision that is implied into a deed or an agreement by or under any other provision referred to in subsection (1).
@@ -13091,6 +13846,7 @@ Different matters may be prescribed, prohibited, restricted, specified, or requi
 
 <details><summary>Amendment history</summary>
 
+- Section 556(1)(a): amended, on 27 October 2022, by [section 19](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479754) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 556(1)(a): amended, on 9 August 2017, by [section 94](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971772) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 556(3A): inserted, on 30 January 2021, by [section 173](../2019/38-trusts-act-2019.md#LMS60708) of the Trusts Act 2019 (2019 No 38).
 
@@ -13149,11 +13905,13 @@ The breach of a term or condition of an exemption granted under this subpart is 
 
 <a id="DLM6028707"></a>
 
-#### 561A Financial reporting exemptions
+#### 561A Financial reporting and climate-related disclosure exemptions
 
 (1) An exemption granted under this subpart in relation to any provision of [Part 7](#DLM4702238) may, if the FMA thinks fit, apply to an accounting period that commenced before the exemption is granted (including an accounting period that ended before the exemption is granted) if the exemption is granted before the financial statements or group financial statements for that period are required to be lodged under that Part.
 
-(2) In deciding whether to grant, amend, or revoke an exemption under this subpart in relation to any provision of [Part 7](#DLM4702238), the FMA must consult the Reserve Bank if the exemption concerns any of the following:
+(1A) An exemption granted under this subpart in relation to any provision of [Part 7A](#LMS775089) may, if the FMA thinks fit, apply to an accounting period that commenced before the exemption is granted (including an accounting period that ended before the exemption is granted) if the exemption is granted before the climate statements or group climate statements for that period are required to be lodged under that Part.
+
+(2) In deciding whether to grant, amend, or revoke an exemption under this subpart in relation to any provision of [Part 7 or 7A](#DLM4702238), the FMA must consult the Reserve Bank if the exemption concerns any of the following:
 
 - (a) a registered bank:
 - (b) a licensed insurer:
@@ -13162,6 +13920,9 @@ The breach of a term or condition of an exemption granted under this subpart is 
 <details><summary>Amendment history</summary>
 
 - Section 561A: inserted, on 1 April 2014, by [section 57](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740388) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 561A heading: replaced, on 27 October 2022, by [section 20(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479755) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 561A(1A): inserted, on 27 October 2022, by [section 20(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479755) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 561A(2): amended, on 27 October 2022, by [section 20(3)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479755) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 
 </details>
 
@@ -15386,7 +16147,8 @@ The trustees of an approved [Schedule 3](#DLM4092522) scheme must, at the prescr
 - (c) [Part 3](#DLM4702416) provides for miscellaneous transitional provisions relating to the enactment of this Act (for example, provisions relating to the licensing of financial product markets):
 - (d) [Part 4](#DLM7398868) provides for a transitional provision relating to the [Regulatory Systems (Commercial Matters) Amendment Act 2017](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971601):
 - (e) [Part 5](#DLM7398870) provides for transitional provisions relating to the [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900):
-- (f) [Part 6](#LMS189565) provides for transitional provisions relating to the [Financial Services Legislation Amendment Act 2019](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386302).
+- (f) [Part 6](#LMS189565) provides for transitional provisions relating to the [Financial Services Legislation Amendment Act 2019](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386302):
+- (g) [Part 7](#DLM4702238) provides for transitional provisions relating to [Part 1](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479757) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021.
 
 (2) Subclause (1) is only a guide to the general scheme and effect of this schedule.
 
@@ -15395,6 +16157,7 @@ The trustees of an approved [Schedule 3](#DLM4092522) scheme must, at the prescr
 - Schedule 4 clause 1(1)(d): inserted, on 9 August 2017, by [section 97(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971780) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Schedule 4 clause 1(1)(e): inserted, on 9 August 2017, by [section 97(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971780) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Schedule 4 clause 1(1)(f): inserted, on 9 April 2019, by [section 59(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 4 clause 1(1)(g): inserted, on 27 October 2022, by [section 21(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479756) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 
 </details>
 
@@ -17034,6 +17797,76 @@ See 90(3)-(5). Section 16 of 2019 No 8 may come into force on 2021–05–01, or
 
 </details>
 
+<a id="LMS775591"></a>
+
+## Part 7 Provisions relating to Part 1 of Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 7: inserted, on 27 October 2022, by [section 21(2)(a)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479756) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775593"></a>
+
+#### 91 Interpretation in this Part
+
+In this Part, **climate standard** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 91: inserted, on 27 October 2022, by [section 21(2)(a)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479756) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775595"></a>
+
+#### 92 Definitions of large listed issuer, large, and large manager may take into account accounting periods that commence before commencement of clause
+
+In [sections 461P(1)](#LMS775095), [461Q](#LMS775150), and [461S](#LMS775154), a reference to preceding accounting periods may include an accounting period regardless of whether the accounting period commenced before, on, or after the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 92: inserted, on 27 October 2022, by [section 21(2)(a)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479756) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775597"></a>
+
+#### 93 Climate-related disclosures for climate reporting entities under section 461O(1)
+
+(1) The following provisions of this Act apply to a climate reporting entity under [section 461O(1)](#LMS775093) in respect of accounting periods of the entity that commence on or after the date on which the External Reporting Board issues the first climate standard that applies to the entity:
+
+- (a) [subpart 2](#LMS775168) of Part 7A (which relates to CRD records):
+- (b) [subpart 3](#LMS775177) of Part 7A (which relates to preparation of climate statements):
+- (c) [subpart 5](#LMS775438) of Part 7A (which relates to lodgement of climate statements).
+
+(2) The provisions listed in subclause (1) do not apply to a climate reporting entity under [section 461O(1)](#LMS775093) in respect of accounting periods of the entity that commence before the date on which the External Reporting Board issues the first climate standard that applies to the entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 93: inserted, on 27 October 2022, by [section 21(2)(a)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479756) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS775599"></a>
+
+#### 94 Climate-related disclosures relating to registered schemes
+
+(1) The following provisions of this Act apply to a climate reporting entity under [section 461O(2)](#LMS775093) in respect of accounting periods of a registered scheme that commence on or after the date on which the External Reporting Board issues the first climate standard that applies to the scheme:
+
+- (a) [subpart 2](#LMS775168) of Part 7A (which relates to CRD records):
+- (b) [subpart 3](#LMS775177) of Part 7A (which relates to preparation of climate statements):
+- (c) [subpart 5](#LMS775438) of Part 7A (which relates to lodgement of climate statements).
+
+(2) The provisions listed in subclause (1) do not apply to a climate reporting entity under [section 461O(2)](#LMS775093) in respect of accounting periods of a registered scheme that commence before the date on which the External Reporting Board issues the first climate standard that applies to the scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 94: inserted, on 27 October 2022, by [section 21(2)(a)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479756) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
 <a id="LMS465957"></a>
 
 ## Schedule 5 Other provisions relating to financial advice services and client money or property services
@@ -18591,6 +19424,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): [sections 21](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953), [22](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS263077)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 11](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694872)
+
+Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [Part 1](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479757)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
