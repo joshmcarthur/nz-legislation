@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2022-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 27 October 2022
 
 **Assent:** 18 April 2011
 
@@ -83,6 +83,7 @@ The purpose of this Act is to—
   - (iiia) a listed issuer (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
   - (iiib) an operator of an FMI within the meaning of [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021 (other than a pure payment system within the meaning of [section 10(2)](../2021/13-financial-market-infrastructures-act-2021.md#LMS114317) of that Act):
   - (iv) an FMC reporting entity (within the meaning of [section 451](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of the Financial Markets Conduct Act 2013); and
+  - (v) a climate reporting entity (within the meaning of [section 461O](../2013/69-financial-markets-conduct-act-2013.md#LMS775093) of the Financial Markets Conduct Act 2013); and
 - (c) also includes any of the following:
   - (i) a body corporate that is related to a person referred to in paragraph (a) or (b) (within the meaning of [section 12(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013); or
   - (ii) a director or senior manager of a person referred to in paragraph (a) or (b) (within the meaning of those terms in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 but applied even if the person referred to in those paragraphs is not a financial service provider); or
@@ -151,6 +152,7 @@ The purpose of this Act is to—
 - Section 4(1) **financial markets participant** paragraph (b)(iiia): inserted, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **financial markets participant** paragraph (b)(iiib): inserted, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 4(1) **financial markets participant** paragraph (b)(iv): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4(1) **financial markets participant** paragraph (b)(v): inserted, on 27 October 2022, by [section 55(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4(1) **financial markets participant** paragraph (c)(i): replaced, on 1 December 2014, by [section 63(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **financial markets participant** paragraph (d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) **financial products**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -2697,7 +2699,7 @@ Item relating to Securities Commission in [Schedule 4](../1977/110-higher-salari
 
 #### Reserve Bank of New Zealand Act 1989 (1989 No 157)
 
-[Section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1608215): insert in its appropriate alphabetical order:
+[Section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370): insert in its appropriate alphabetical order:
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
@@ -3796,11 +3798,11 @@ Heading to [section 200](../2006/40-kiwisaver-act-2006.md#DLM379437) and section
 
 [Section 228(c)](../2006/40-kiwisaver-act-2006.md#DLM379479)
 
-Clause 5 of [Part 1](../2006/40-kiwisaver-act-2006.md#DLM379715) of Schedule 2
+Clause 5 of Part 1 of [Schedule 2](../2006/40-kiwisaver-act-2006.md#DLM379715)
 
-Clause 3 of [Part 2](../2006/40-kiwisaver-act-2006.md#DLM379715) of Schedule 2
+Clause 3 of Part 2 of [Schedule 2](../2006/40-kiwisaver-act-2006.md#DLM379715)
 
-Clause 3 of [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379715) of Schedule 2
+Clause 3 of Part 3 of [Schedule 2](../2006/40-kiwisaver-act-2006.md#DLM379715)
 
 <a id="DLM3232447"></a>
 
@@ -3931,6 +3933,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [section 55(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 51](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508193), [52](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506586)
 
