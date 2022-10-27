@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2022-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 27 October 2022
 
 **Assent:** 28 September 1993
 
@@ -5705,6 +5705,7 @@ The Registrar must pay all infringement fees received into a Crown Bank Account.
   - (ii) the classes of business in which the company has an interest, whether as a shareholder of another company or otherwise; and
 - (b) include any financial statements or group financial statements for the accounting period that are required to be prepared under [Part 11](#DLM320872), [Part 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4702238) of the Financial Markets Conduct Act 2013, or any other enactment (if any); and
 - (c) if an auditor's report is required under [Part 11](#DLM320872), [Part 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4702238) of the Financial Markets Conduct Act 2013, or any other enactment in relation to the financial statements or group financial statements included in the report, include that auditor's report; and
+- (ca) if the company is required to prepare climate statements or group climate statements under [section 461Z](../2013/69-financial-markets-conduct-act-2013.md#LMS775181) or [461ZA](../2013/69-financial-markets-conduct-act-2013.md#LMS775338) of the Financial Markets Conduct Act 2013 for the accounting period, include the matters required by [section 461ZJ(2)](../2013/69-financial-markets-conduct-act-2013.md#LMS775443) of that Act; and
 - (d) *\[Repealed\]*
 - (e) state particulars of entries in the interests register made during the accounting period; and
 - (f) state, in respect of each director or former director of the company, the total of the remuneration and the value of other benefits received by that director or former director from the company during the accounting period; and
@@ -5725,6 +5726,7 @@ The Registrar must pay all infringement fees received into a Crown Bank Account.
 - Section 211(1): amended, on 1 July 1994, by section 25 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 211(1)(b): replaced, on 1 April 2014, by [section 34(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740281) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 211(1)(c): replaced, on 1 April 2014, by [section 34(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740281) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 211(1)(ca): inserted, on 27 October 2022, by [section 55(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 211(1)(d): repealed, on 3 June 1998, by [section 6(1)(a)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 211(1)(f): amended, on 3 June 1998, by [section 6(1)(b)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 211(1)(h): amended, on 3 June 1998, by [section 6(1)(c)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
@@ -18742,6 +18744,8 @@ Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 9]
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Russia Sanctions Act 2022 (2022 No 6): [section 34](../2022/6-russia-sanctions-act-2022.md#LMS655363)
+
+Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [section 55(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816)
 
 Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): [regulation 9](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549141)
 
