@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2022-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2022-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2022
+**Version as at:** 30 October 2022
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -268,16 +268,13 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **Māori Health Authority** means the Māori Health Authority established by [section 17](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575497) of the Pae Ora (Healthy Futures) Act 2022
 
-**medical practitioner** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; and
-- (b) holds a current practising certificate
+**medical practitioner** means a medical practitioner of a type defined in regulations made under this Act
 
 **mental injury** has the meaning set out in [section 27](#DLM100916)
 
 **Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**moped** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+**moped** has the meaning given to it in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **motor vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
@@ -285,7 +282,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **motor vehicle injury** has the meaning set out in [sections 29](#DLM100925) and [35](#DLM100947)
 
-**motorcycle** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+**motorcycle** has the meaning given to it in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Motorcycle Safety levy** means the levy payable under [section 214(3)](#DLM102821)
 
@@ -491,12 +488,14 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **medical laboratory technologist**: repealed, on 1 October 2019, by [section 3(2)(h)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **Medical Misadventure Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **medical mishap**: repealed, on 1 July 2005, by [section 3(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 6(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **medical practitioner**: replaced, on 30 October 2022, by [section 4(1)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564294) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Section 6(1) **medical radiation technologist**: repealed, on 1 October 2019, by [section 3(2)(j)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **midwife**: repealed, on 1 October 2019, by [section 3(2)(k)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **moped**: inserted, on 3 March 2010, by [section 6(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 6(1) **moped**: amended, on 30 October 2022, by [section 4(2)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564294) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Section 6(1) **Motor Vehicle Account Residual levy**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **motorcycle**: inserted, on 3 March 2010, by [section 6(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 6(1) **motorcycle**: amended, on 30 October 2022, by [section 4(3)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564294) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Section 6(1) **Motorcycle Safety levy**: inserted, on 3 March 2010, by [section 6(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **New Zealand superannuation qualification age**: substituted, on 12 October 2001, by [section 77](84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 6(1) **New Zealand superannuation qualification age** paragraph (b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -833,6 +832,22 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 
 (5) A person is not ordinarily resident in New Zealand if he or she is in New Zealand unlawfully within the meaning of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300). Any period during which a person is in New Zealand unlawfully is not counted as time spent in New Zealand for the purposes of subsection (3).
 
+(6) In this section,—
+
+**child**, in relation to any person referred to in subsection (1)(b)(i) or (ii) or (4)(a),—
+
+- (a) means a child who, at the date of that child’s injury,—
+  - (i) was aged under 18, or was aged under 21 and was in full-time study at a place of education; and
+  - (ii) either—
+    - (A) was that person’s natural or adopted child; or
+    - (B) would ordinarily have been regarded as that person’s child because they were the child of that person’s spouse or partner, and that person acted as their parent; and
+- (b) does not include an other dependant of that person
+
+**other dependant**, in relation to any person referred to in subsection (1)(b)(i) or (ii) or (4)(a), means a dependant who, at the date of that dependant’s injury,—
+
+- (a) was financially dependent on that person because of the dependant’s mental or physical condition; and
+- (b) was not that person’s spouse, partner, or child.
+
 1998 No 114 s 24
 
 <details><summary>Amendment history</summary>
@@ -840,6 +855,7 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 - Section 17(1)(b): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 17(4): replaced, on 12 April 2019, by [section 4](../2019/10-accident-compensation-amendment-act-2019.md#LMS31097) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 - Section 17(5): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 17(6): inserted, on 30 October 2022, by [section 5](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564296) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 
 </details>
 
@@ -1229,6 +1245,24 @@ This Part uses and defines the following key terms:
 
 </details>
 
+<a id="LMS776425"></a>
+
+#### 25A Review of operation of Schedule 3A
+
+(1) As soon as practicable after 1 October 2025, the Minister must,—
+
+- (a) for the purpose of determining whether any amendments to [Schedule 3A](#LMS766895) are necessary or desirable, review the operation of Schedule 3A in relation to [section 25(1)(f)](#DLM100904) since the date of that commencement; and
+- (b) prepare a report of the review that includes recommendations on whether any amendments to [Schedule 3A](#LMS766895) are necessary or desirable; and
+- (c) present a copy of the report to the House of Representatives.
+
+(2) In preparing the report, the Minister must consult the parties the Minister thinks appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 25A: inserted, on 30 October 2022, by [section 7](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS695128) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+
+</details>
+
 <a id="DLM100910"></a>
 
 #### 26 Personal injury
@@ -1242,7 +1276,7 @@ This Part uses and defines the following key terms:
 - (da) work-related mental injury that is suffered by a person in the circumstances described in [section 21B](#DLM1671503); or
 - (e) damage (other than wear and tear) to dentures or prostheses that replace a part of the human body.
 
-(1A) **Personal injury** includes any degree of hearing loss that is 6% or more of binaural hearing loss caused by a personal injury described in [section 20(2)](#DLM100687).
+(1A) **Personal injury** includes any degree of hearing loss that is 5% or more of binaural hearing loss caused by a personal injury described in [section 20(2)](#DLM100687).
 
 (1B) **Personal injury** does not include any degree of hearing loss caused by—
 
@@ -1267,6 +1301,7 @@ This Part uses and defines the following key terms:
 
 - Section 26(1)(da): inserted, on 1 October 2008, by [section 8](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107507) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 26(1A): inserted, on 1 July 2010, by [section 8](../2010/1-accident-compensation-amendment-act-2010.md#DLM2738200) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 26(1A): amended, on 30 October 2022, by [section 8](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564298) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Section 26(1B): inserted, on 1 July 2010, by [section 8](../2010/1-accident-compensation-amendment-act-2010.md#DLM2738200) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
@@ -1358,6 +1393,8 @@ This Part uses and defines the following key terms:
 - (b) caused by a gradual process, disease, or infection; and
 - (c) caused in the circumstances described in subsection (2).
 
+(1A) Subsection (1)(c) is subject to subsection (2A).
+
 (1A) *\[Repealed\]*
 
 (2) The circumstances are—
@@ -1367,11 +1404,14 @@ This Part uses and defines the following key terms:
   - (ii) is employed in an environment that has a particular property or characteristic; and
 - (b) the particular property or characteristic—
   - (i) causes, or contributes to the cause of, the personal injury; and
-  - (ii) is not found to any material extent in the non-employment activities or environment of the person; and
+  - (ii) *\[Repealed\]*
   - (iii) may or may not be present throughout the whole of the person's employment; and
-- (c) the risk of suffering the personal injury—
-  - (i) is significantly greater for persons who perform the employment task than for persons who do not perform it; or
-  - (ii) is significantly greater for persons who are employed in that type of environment than for persons who are not.
+- (c) that, if the particular property or characteristic is present in both the person’s employment tasks or environment and non-employment activities or environment, it is more likely that the person’s personal injury was caused as a result of the employment tasks or environment rather than the non-employment activities or environment.
+
+(2A) However, even if it is established that a claimant’s personal injury was caused in the circumstances described in subsection (2), the Corporation may decline the claim if the Corporation establishes that the risk of suffering the personal injury is not significantly greater for persons who—
+
+- (a) perform the employment task than it is for persons who do not perform it; or
+- (b) are employed in that type of environment than it is for persons who are not.
 
 (2A) *\[Repealed\]*
 
@@ -1407,9 +1447,11 @@ This Part uses and defines the following key terms:
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1A): inserted, on 30 October 2022, by [section 9(1)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564299) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Section 30(1A): repealed, on 1 July 2010, by [section 9(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417515) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 30(2)(b)(ii): substituted, on 1 July 2010, by [section 9(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417515) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 30(2)(c): substituted, on 1 July 2010, by [section 9(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417515) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 30(2)(b)(ii): repealed, on 30 October 2022, by [section 9(2)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564299) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+- Section 30(2)(c): replaced, on 30 October 2022, by [section 9(3)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564299) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+- Section 30(2A): inserted, on 30 October 2022, by [section 9(4)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564299) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Section 30(2A): repealed, on 1 July 2010, by [section 9(4)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417515) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 30(3): substituted, on 1 August 2008, by [section 10(5)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107510) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 30(3A): inserted, on 1 August 2008, by [section 10(6)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107510) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
@@ -2563,7 +2605,7 @@ An occupational assessment must be undertaken by an assessor whom the Corporatio
 - (b) discuss with the claimant all the types of work that are available in New Zealand and suitable for the claimant; and
 - (c) consider any comments the claimant makes to the assessor about those types of work.
 
-(1A) In considering the suitability of the types of work referred to in subsection (1)(b), the occupational assessor may take into account, among other things, the claimant’s earnings before the claimant’s incapacity.
+(1A) In considering the suitability of the types of work referred to in subsection (1)(b), the occupational assessor must take into account, among other things, the claimant’s earnings before the claimant’s incapacity.
 
 (2) The Corporation must provide to an occupational assessor all information the Corporation has that is relevant to an initial occupational assessment.
 
@@ -2572,6 +2614,7 @@ An occupational assessment must be undertaken by an assessor whom the Corporatio
 <details><summary>Amendment history</summary>
 
 - Section 91(1A): inserted, on 1 October 2008, by [section 17](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107518) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 91(1A): amended, on 30 October 2022, by [section 10](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564300) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Section 91(1A): amended, on 1 July 2010, by [section 11](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417517) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
@@ -3274,9 +3317,12 @@ I = $2.14
 - (a) mental injury suffered because of physical injuries suffered by the claimant for which he or she had cover; or
 - (b) mental injury suffered by the claimant in the circumstances described in [section 21](#DLM100693) or [21B](#DLM1671503).
 
+(4) Subsection (1) does not apply if the death was the result of assisted dying in accordance with the [End of Life Choice Act 2019](../2019/67-end-of-life-choice-act-2019.md#DLM7285902).
+
 <details><summary>Amendment history</summary>
 
 - Section 119: substituted, on 1 July 2010, by [section 12](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417518) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 119(4): inserted, on 30 October 2022, by [section 11](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564301) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 
 </details>
 
@@ -4641,12 +4687,18 @@ Nothing in this Act requires a self-employed person to pay a Work Account levy o
 
 (2) In that event, the Corporation must, as soon as practicable after the end of the period to which the Corporation's requirement relates, calculate the amount of levy actually payable by the employer for the part or all of the prescribed period and—
 
-- (a) refund any amount greater than $20 that is overpaid, together with (if that amount exceeds $1,000) interest on that amount at the rate prescribed by regulations made under this Act; or
+- (a) refund any amount greater than $20 that is overpaid, together with (if that amount exceeds $1,000) interest on that amount at the rate prescribed by regulations or the rate as calculated by the method prescribed by regulations made under this Act; or
 - (b) require the employer to pay any amount greater than $20 that is outstanding.
 
 (3) The Corporation must not issue an invoice arising from a recalculation under subsection (2) unless the amount invoiced is greater than $20.
 
 1998 No 114 s 281F
+
+<details><summary>Amendment history</summary>
+
+- Section 173(2)(a): amended, on 30 October 2022, by [section 12](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564302) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+
+</details>
 
 <a id="DLM102414"></a>
 
@@ -6861,7 +6913,7 @@ All money received by the Corporation for injury prevention purposes under [sect
 
 #### 267 Board of Corporation
 
-(1) The Board of the Corporation consists of not more than 8 members appointed by the Minister under [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
+(1) The Board of the Corporation consists of not more than 9 members appointed by the Minister under [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
 
 (2) A person is not interested in a matter for the purposes of [section 62(2)](../2004/115-crown-entities-act-2004.md#DLM329995) of the Crown Entities Act 2004 only because he or she is a taxpayer or private motorist.
 
@@ -6877,6 +6929,7 @@ All money received by the Corporation for injury prevention purposes under [sect
 
 <details><summary>Amendment history</summary>
 
+- Section 267(1): amended, on 30 October 2022, by [section 14](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564304) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Section 267(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 267(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 267(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -8607,6 +8660,7 @@ A person who commits an offence against this Act or any regulations made under i
 - (f) prescribing classifications, and categories of earners, for levy purposes:
 - (g) prescribing classifications of industries and risks for the purposes of [section 170](#DLM101890):
 - (h) specifying the threshold that must be met for the purpose of multiple classification in [section 170](#DLM101890), being a threshold based on the liable earnings of groups of employees or the overall levy payable by the employer:
+- (ha) prescribing the rate of interest payable on any amount exceeding $1,000 under [section 173(2)(a)](#DLM102413) or the method by which the rate is to be calculated:
 - (i) prescribing the rate of interest payable on any amount under [section 250(3)](#DLM103117) and the method by which the prescribed rate is to be applied (for example, 7.5% compounding monthly on the outstanding amount unpaid):
 - (j) providing for levy adjustments and any matters relating to audits of safety management practices referred to in [section 175(7)](#DLM102418):
 - (k) prescribing, in relation to the levy payable under [section 213(2)(c)](#DLM102817),—
@@ -8656,6 +8710,7 @@ A person who commits an offence against this Act or any regulations made under i
 - Section 329(1)(ca): inserted, on 3 March 2010, by [section 45(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 329(1)(g): amended, on 3 March 2010, by [section 45(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 329(1)(h): amended, on 3 March 2010, by [section 45(4)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 329(1)(ha): inserted, on 30 October 2022, by [section 15](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564305) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Section 329(1)(j): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 329(1)(k): substituted, on 28 June 2003, by [section 12](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198342) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 329(1)(l): substituted, on 3 March 2010, by [section 45(5)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -10297,6 +10352,76 @@ In this Part, **2019 Act** means the [Accident Compensation Amendment Act 2019](
 
 </details>
 
+<a id="LMS776772"></a>
+
+## Part 3 Provisions relating to Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 30 October 2022, by [section 16(a)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564312) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+
+</details>
+
+<a id="LMS776768"></a>
+
+#### 8 Interpretation
+
+In this Part, **amendment Act** means the [Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564273).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 30 October 2022, by [section 16(a)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564312) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+
+</details>
+
+<a id="LMS776769"></a>
+
+#### 9 Assessment of vocational independence
+
+An assessment of a claimant’s vocational independence that has been commenced, but not determined, before the commencement of this clause must, on or after that commencement, be considered and determined as if [sections 10](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564300) and [17(1)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564311) of the amendment Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 30 October 2022, by [section 16(a)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564312) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+
+</details>
+
+<a id="LMS776770"></a>
+
+#### 10 Claims for personal injury including hearing loss that have been lodged but not decided
+
+(1) This clause applies if, before the commencement of this clause,—
+
+- (a) a person has suffered a personal injury that includes any degree of hearing loss caused by a personal injury described in [section 20(2)](#DLM100687); and
+- (b) the person has lodged a claim with the Corporation under [section 48](#DLM100973) in respect of the personal injury; and
+- (c) the Corporation has not made a decision on the claim.
+
+(2) On or after the commencement of this clause, the Corporation must make a decision on the claim as if [section 8](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564298) of the amendment Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 30 October 2022, by [section 16(a)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564312) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+
+</details>
+
+<a id="LMS776771"></a>
+
+#### 11 Claims for personal injury caused by work-related gradual process, disease, or infection that have been lodged but not decided
+
+(1) This clause applies if, before the commencement of this clause,—
+
+- (a) a person has suffered a personal injury caused by work-related gradual process, disease, or infection described in [section 30](#DLM100926); and
+- (b) the person has lodged a claim with the Corporation under [section 48](#DLM100973) in respect of the personal injury; and
+- (c) the Corporation has not made a decision on the claim.
+
+(2) On or after the commencement of this clause, the Corporation must make a decision on the claim as if [section 9](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564299) of the amendment Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 30 October 2022, by [section 16(a)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564312) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+
+</details>
+
 <a id="DLM104541"></a>
 
 ## Schedule 1 Entitlements
@@ -10961,14 +11086,14 @@ An occupational assessment must be undertaken by an assessor whom the Corporatio
 - (c) discuss with the claimant all the types of work that the assessor identifies as suitable for the claimant; and
 - (d) consider any comments the claimant makes to the assessor about those types of work.
 
-(1A) In considering the suitability of the types of work referred to in subclause (1)(c), the occupational assessor may take into account, among other things, the claimant’s earnings before the claimant’s incapacity.
+(1A) In considering the suitability of the types of work referred to in subclause (1)(c), the occupational assessor must take into account, among other things, the claimant’s earnings before the claimant’s incapacity.
 
 (2) The Corporation must provide to an occupational assessor all information the Corporation has that is relevant to an occupational assessment.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 25(1A): inserted, on 1 October 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
-- Schedule 1 clause 25(1A): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Schedule 1 clause 25(1A): amended, on 30 October 2022, by [section 17(1)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564311) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 
 </details>
 
@@ -11090,6 +11215,24 @@ If the Corporation is determining earnings under this Part in relation to a self
   - (ii) the effects or likely effects of the incapacity on the claimant's income or business activities.
 
 1998 No 114 Schedule 1 cl 6
+
+<a id="LMS776723"></a>
+
+#### 31A Use of employment income information in determining earnings
+
+(1) The Corporation, for the purposes of calculating a claimant’s earnings for any period under this Part, may take into account the claimant’s most recent pre-incapacity employment income information available from the Inland Revenue Department.
+
+(2) Subclause (1) applies even if that information does not relate to the period immediately before the claimant’s incapacity commenced.
+
+(3) Subclauses (1) and (2) do not affect a claimant’s right under [section 134](#DLM101820) to apply for a review of the Corporation’s decision as to the amount payable to the claimant for weekly compensation, based on their actual earnings.
+
+(4) In this Part, **employment income information** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 31A: inserted, on 30 October 2022, by [section 17(2)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564311) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+
+</details>
 
 ### Corporation to pay weekly compensation after first week of incapacity
 
@@ -11516,16 +11659,22 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 (2) For the purpose of calculating weekly compensation for loss of earnings payable to the claimant for any period after the 5-week period, the claimant is deemed to have had, immediately before his or her incapacity commenced, the minimum weekly earnings as determined under subclause (3).
 
-(3) The minimum weekly earnings are—
+(3) The minimum weekly earnings are,—
 
-- (a) for a person under 18 years of age, the amount as at 1 July each year which is the greater of—
-  - (i) the minimum weekly adult rate prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414) of the Minimum Wage Act 1983; or
-  - (ii) 125% of the rate for a single person under the age of 18 years and without dependent children of supported living payment under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); or
-  - (iii) the higher of the amounts calculated under subparagraphs (i) and (ii) as at 1 July in the preceding year.
-- (b) for a person 18 years of age or over, the amount as at 1 July each year which is the greater of—
-  - (i) the minimum weekly adult rate prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414) of the Minimum Wage Act 1983; or
-  - (ii) 125% of the rate for a single person over the age of 18 years and without dependent children of supported living payment under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); or
-  - (iii) the higher of the amounts calculated under subparagraphs (i) and (ii) as at 1 July in the preceding year.
+- (a) for a person under the age of 18 years, the amount as at each assessment date that is the greatest of—
+  - (i) the minimum weekly adult rate prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414) of the Minimum Wage Act 1983; and
+  - (ii) 125% of the rate of the supported living payment for a single person under the age of 18 years without dependent children under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); and
+  - (iii) the greater of the amounts calculated under subparagraphs (i) and (ii) as at the date of the preceding assessment.
+- (b) for a person 18 years of age or over, the amount as at each assessment date that is the greatest of—
+  - (i) the minimum weekly adult rate prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414) of the Minimum Wage Act 1983; and
+  - (ii) 125% of the rate of the supported living payment for any other single person without dependent children under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); and
+  - (iii) the greater of the amounts calculated under subparagraphs (i) and (ii) as at the date of the preceding assessment.
+
+(4) In subclause (3), **assessment date** means the most recent of the following dates that results in a greater amount being calculated under paragraph (a) or (b) of that subclause (as applicable):
+
+- (a) the date on which the current order prescribing the rate of the supported living payment for a single person under the age of 18 years without dependent children under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) came into force; and
+- (b) the date on which the current order prescribing the rate of the supported living payment for any other single person without dependent children under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) came into force; and
+- (c) the date on which the current order prescribing the minimum wage made under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414) of the Minimum Wage Act 1983 came into force.
 
 (4) *\[Repealed\]*
 
@@ -11547,14 +11696,8 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - Schedule 1 clause 42(1)(b): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 clause 42(1)(c): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 clause 42(2): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Schedule 1 clause 42(3): substituted, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Schedule 1 clause 42(3)(a)(i): replaced, on 1 May 2013, by [section 6(2)](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
-- Schedule 1 clause 42(3)(a)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Schedule 1 clause 42(3)(a)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Schedule 1 clause 42(3)(b): amended, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
-- Schedule 1 clause 42(3)(b)(i): replaced, on 1 May 2013, by [section 6(3)](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
-- Schedule 1 clause 42(3)(b)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Schedule 1 clause 42(3)(b)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 1 clause 42(3): replaced, on 30 October 2022, by [section 17(3)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564311) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+- Schedule 1 clause 42(4): inserted, on 30 October 2022, by [section 17(3)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564311) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Schedule 1 clause 42(4): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 42(5): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 42(6): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -11828,6 +11971,8 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 (6) In [clause 51(2)](#DLM105402), **earnings** includes payments of earnings compensation under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824).
 
+(7) In [clause 51(2)](#DLM105402), **earnings** does not include payments of weekly compensation and weekly income compensation under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772).
+
 1998 No 114 Schedule 1 cl 23
 
 <details><summary>Amendment history</summary>
@@ -11837,6 +11982,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - Schedule 1 clause 49(3): substituted, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 clause 49(4): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Schedule 1 clause 49(6): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+- Schedule 1 clause 49(7): inserted, on 30 October 2022, by [section 17(4)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564311) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 
 </details>
 
@@ -14141,7 +14287,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564273) (2022 No 51)
+Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51): [Part 1](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564314)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
@@ -14206,8 +14352,6 @@ Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 
 Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 45](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683018)
-
-Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8): [section 6](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
