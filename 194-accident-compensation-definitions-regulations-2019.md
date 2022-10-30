@@ -10,7 +10,9 @@ gazetted: "2019-08-15"
 
 # Accident Compensation (Definitions) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/194/en/2019-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/194/en/2022-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 October 2022
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Helen Winkelmann, Administrator of the Government
 At Wellington this 12th day of August 2019
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [sections 322](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103482) and [333(1)(d)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)—
 
@@ -116,6 +124,11 @@ These regulations come into force on 1 October 2019.
 - (a) is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued in existence by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science; and
 - (b) holds a current practising certificate
 
+**medical practitioner** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; and
+- (b) holds a current practising certificate
+
 **medical radiation technologist** means a person who—
 
 - (a) is, or is deemed to be, registered with the Medical Radiation Technologists Board continued in existence by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical radiation technology; and
@@ -188,6 +201,12 @@ These regulations come into force on 1 October 2019.
 - (b) holds a current practising certificate.
 
 (2) Unless the context otherwise requires, any term or expression that is defined in the Act and used, but not defined, in these regulations has the meaning given by the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **medical practitioner**: inserted, on 30 October 2022, by [section 20](../../../act/public/2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS598586) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+
+</details>
 
 <a id="LMS89662"></a>
 
@@ -281,25 +300,26 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Rachel Hayward,<br>for the Clerk of the Executive Council.
 
-<a id="LMS89682"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 October 2019, state who is a registered health professional or a treatment provider for the purposes of the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
-
-**Regulatory impact assessment**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact assessment on 29 March 2018 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://www.mbie.govt.nz/dmsdocument/5329-impact-summary-adding-new-health-practitioner-groups-to-the-definition-of-registered-health-professional
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 15 August 2019.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Accident Compensation (Definitions) Regulations 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51): [section 20](../../../act/public/2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS598586)
