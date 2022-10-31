@@ -10,7 +10,21 @@ gazetted: "2022-10-21"
 
 # COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Annual Hui) Notice 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/278-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/278-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/278-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/278/en/2022-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/278-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/278-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/278-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/278/en/2022-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 October 2022
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Annual Hui) Notice 2022: revoked, on the close of 30 October 2022, by [clause 3](#LMS762376).
+
+</details>
 
 This notice is made by the Minister for Māori Development under [section 26A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) of the [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) after satisfying the requirements in [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) of that Act.
 
@@ -103,4 +117,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 21 October 2022.
 
-This notice is administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Annual Hui) Notice 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Annual Hui) Notice 2022 (SL 2022/278): [clause 3](#LMS762376)
