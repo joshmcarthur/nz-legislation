@@ -10,7 +10,9 @@ gazetted: "2022-06-16"
 
 # Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/187/en/2022-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/187/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2022
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 13th day of June 2022
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 These regulations are made under [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) on the advice and with the consent of the Executive Council.
 
@@ -141,10 +149,17 @@ In [regulation 7](../2017/156-fisheries-electronic-monitoring-on-vessels-regulat
 
 > (1) The electronic monitoring equipment on a vessel must be used to—
 >
-> - (a) record the monitored fishing done from the vessel; and
-> - (b) record any fish, aquatic life, or seaweed taken by the monitored fishing; and
-> - (c) record any transportation on the vessel of fish, aquatic life, or seaweed taken by the monitored fishing (whether or not it was taken under the permit holder’s permit); and
-> - (d) detect and record associated information in accordance with any requirements specified in a circular.
+> - (a) record monitored fishing and related activities, including—
+>   - (i) the taking, return, abandonment, processing, or sorting of fish or other animals that are aquatic life; and
+>   - (ii) transportation connected with monitored fishing; and
+>   - (iii) measures to avoid, remedy, or mitigate fishing-related mortality; and
+> - (b) detect and record associated information in accordance with any requirements specified in a circular.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2): replaced, on 1 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 <a id="LMS700947"></a>
 
@@ -290,36 +305,26 @@ Replace [Schedule 1](../2017/156-fisheries-electronic-monitoring-on-vessels-regu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS700968"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations amend the [Fisheries (Electronic Monitoring on Vessels) Regulations 2017](../2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md#DLM7329211) (the **principal regulations**). *Regulation 15* comes into force on 14 July 2022. The rest of these regulations come into force on 30 November 2022.
-
-Under the principal regulations, vessels will need to have and operate electronic equipment to monitor all fishing on and from 1 October 2022. These regulations amend the principal regulations so that only specific kinds of fishing (and associated transportation) need to be monitored. As amended, the principal regulations will apply to—
-
-- bottom longlining:
-- Danish seining:
-- purse seining:
-- set netting, but only if done from a vessel that is 8 metres or more in overall length:
-- surface longlining:
-- trawling, unless done for the purpose of targeting scampi, and only if done from a vessel that is 32 metres or less in overall length.
-
-*New Schedule 1* provides for the principal regulations to apply in a staged way, depending on the kind of fishing and where it is done.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 23 March 2022 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mpi.govt.nz/dmsdocument/51484-Regulatory-Impact-Statement-Wider-Rollout-of-On-board-Cameras
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 16 June 2022.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Act 2022 (2022 No 56): [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096)
