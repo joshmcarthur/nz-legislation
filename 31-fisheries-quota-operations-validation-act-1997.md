@@ -9,9 +9,9 @@ assent: "1997-07-14"
 
 # Fisheries (Quota Operations Validation) Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/31-fisheries-quota-operations-validation-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/31-fisheries-quota-operations-validation-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/31-fisheries-quota-operations-validation-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/31/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/31-fisheries-quota-operations-validation-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/31-fisheries-quota-operations-validation-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/31-fisheries-quota-operations-validation-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/31/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 November 2022
 
 **Assent:** 14 July 1997
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Quota Operations Validation) Act 1997: repealed, on 1 November 2022, pursuant to [section 22](../2022/56-fisheries-amendment-act-2022.md#LMS675094) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 An Act to confirm and validate certain matters in relation to the quota management system
 
@@ -140,7 +146,7 @@ The purpose of this Act is to confirm and validate—
 
 #### 7 Advice given and other actions taken in reliance on matters specified in sections 4 to 6
 
-All advice given on quota balances to fishers and others, and any other advice given and actions taken (including the assessment and collection of deemed value amounts), in reliance on the matters confirmed and validated by [sections 4 to 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), are for all purposes deemed to the extent of that reliance to have been validly given and taken.
+All advice given on quota balances to fishers and others, and any other advice given and actions taken (including the assessment and collection of deemed value amounts), in reliance on the matters confirmed and validated by [sections 4 to 6](#DLM409903), are for all purposes deemed to the extent of that reliance to have been validly given and taken.
 
 <a id="DLM409907"></a>
 
@@ -195,6 +201,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Act 2022 (2022 No 56): [section 22](../2022/56-fisheries-amendment-act-2022.md#LMS675094)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
