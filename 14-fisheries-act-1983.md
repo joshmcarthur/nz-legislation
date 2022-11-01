@@ -9,19 +9,25 @@ assent: "1983-09-23"
 
 # Fisheries Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/14-fisheries-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/14-fisheries-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/14/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/14-fisheries-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/14-fisheries-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/14/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 November 2022
 
 **Assent:** 23 September 1983
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries Act 1983: repealed, on 1 November 2022, by [section 22](../2022/56-fisheries-amendment-act-2022.md#LMS675094) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 An Act to consolidate and reform the law relating to the management and conservation of fisheries and fishery resources within New Zealand and New Zealand fisheries waters
 
@@ -39,7 +45,7 @@ An Act to consolidate and reform the law relating to the management and conserva
 
 (1) In this Act, unless the context otherwise requires,—
 
-**annual allowable catch**, in relation to scallops in the Southern Scallop Fishery, means the annual allowable catch specified in [Part 3](#DLM70565) of Schedule 1D
+**annual allowable catch**, in relation to scallops in the Southern Scallop Fishery, means the annual allowable catch specified in Part 3 of [Schedule 1D](#DLM70565)
 
 **approved**,—
 
@@ -150,7 +156,7 @@ and **to farm** has a corresponding meaning which includes any operation in supp
 
 **owner**, in relation to any fishing vessel, includes any body of persons, whether incorporated or not, by which the vessel is owned and except as provided in [section 57(9)(c)](#DLM69445), includes any charterer, sub-charterer, lessee, or sub-lessee of the vessel
 
-**PAU 5A** or **Quota management area PAU 5A—Fiordland**, **PAU 5B** or **Quota management area PAU 5B—Stewart Island**, or **PAU 5D** or **Quota management area PAU 5D—Southland and Otago** means the area having that name and reference number and described in [Part 3](../1996/88-fisheries-act-1996.md#DLM401418)  of Schedule 1 of the Fisheries Act 1996
+**PAU 5A** or **Quota management area PAU 5A—Fiordland**, **PAU 5B** or **Quota management area PAU 5B—Stewart Island**, or **PAU 5D** or **Quota management area PAU 5D—Southland and Otago** means the area having that name and reference number and described in [Part 3](../1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996
 
 **paua** means a fish of the species *Haliotis iris* or *Haliotis australis*; but does not include a fish of the species *Haliotis virginea*
 
@@ -233,7 +239,7 @@ and **to farm** has a corresponding meaning which includes any operation in supp
 - Section 2(1)  **Commission**: inserted, on 23 December 1992, by [section 22](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281486) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121).
 - Section 2(1)  **Director-General**: amended, on 1 July 1995, pursuant to [section 6(1)(a)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - Section 2(1)  **district anglers notice**: repealed, on 10 April 1990, by [section 129(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209426) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1)  **dredge oyster**: inserted, on 1 April 1988, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1)  **dredge oyster**: inserted, on 1 April 1988, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1)  **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2(1)  **exclusive economic zone**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **Fish and Game Council**: inserted, on 10 April 1990, by [section 129(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209426) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -243,8 +249,8 @@ and **to farm** has a corresponding meaning which includes any operation in supp
 - Section 2(1) **fishing year** paragraph (a): amended, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **fishing year** paragraph (a): amended, on 1 October 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992 (1992 No 90).
 - Section 2(1) **foreign owned New Zealand fishing vessel**: inserted, on 1 August 1986, by section 2(3) of the Fisheries Amendment Act 1986 (1986 No 34).
-- Section 2(1) **Foveaux Strait dredge oyster**: inserted, on 1 April 1998, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 2(1)  **Foveaux Strait dredge oyster fishery**: inserted, on 1 April 1998, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) **Foveaux Strait dredge oyster**: inserted, on 1 April 1998, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1)  **Foveaux Strait dredge oyster fishery**: inserted, on 1 April 1998, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) **freshwater eel**: inserted, on 9 September 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/105-fisheries-act-1983-amendment-act-no-2-1999.md) of the Fisheries Act 1983 Amendment Act (No 2) 1999 (1999 No 105).
 - Section 2(1)  **internal waters**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1)  **lease**: substituted, on 1 April 1990, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990 (1990 No 29).
@@ -1041,7 +1047,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 28OB: repealed, on 1 October 2001, by[section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+- Section 28OB: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
 </details>
 
@@ -4093,23 +4099,25 @@ see section 1(2)–(3)
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): section 314(1)(e) brought into force for all purposes, on 11 July 2002, by the [Fisheries Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/167-fisheries-act-commencement-order-2002.md#DLM130973) (SR 2002/167).
-- Section 1(2): sections 17, 20–24, 42, 43, 50, 59–61, 66, 67, 68, 72, 74, 76, 80–89, 91–93, 94, 96–98, 102–108, 110–113, 124, 127–130, 132–138, 139, 140, 141–152, 153–166, 168–173, 191, 192, 193–198, 199–217, 219–222, 229–239, 241, 244, 245, 247–254, 256–260, 314(1)(d), (f), (g), (j)–(n), (q), (r), (t)–(v), (y)–(zd), (zf)–(zj), (zl), (zn), (2), (4), 319–321, 323, 325, 326, 328, 331(1)–(3), 336, 339, 344, 345, 347, 348–352, 357, 359, Schedules 5, 6, and 7, and Parts 4–6 and 8 of Schedule 12 brought into force, on 1 October 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
-- Section 1(2): section 337 brought into force, on 30 September 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
-- Section 1(2): section 343 brought into force, on 30 September 2001, by the [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
-- Section 1(2): section 342 brought into force, on 1 September 2001, by the [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
-- Section 1(2): sections 77 and 77A brought into force, on 1 August 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
-- Section 1(2): sections 18, 19, 75, 75A, 75B, 113A, Part 6A, sections 299A, 362, and Schedules 1A and 11 brought into force on 1 May 2001, by the [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
-- Section 1(2): section 67B, Part 12, sections 228, 314(1)(w), 341, and Schedule 4 brought into force, on 1 October 2000, by the [Fisheries Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/182-fisheries-act-commencement-order-2000.md#DLM7921) (SR 2000/182).
-- Section 1(2): section 314(1)(zo) and (3) brought into force, on 1 December 1999, by the [Fisheries Act 1996 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/380-fisheries-act-1996-commencement-order-1999.md#DLM302381) (SR 1999/380).
-- Section 1(2): sections 312 and 313 brought into force, on 1 October 1998, by the [Fisheries Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/251-fisheries-act-commencement-order-1998.md#DLM258036) (SR 1998/251).
-- Section 1(2): sections 30–41, 44–49, 51–55, Part 7, sections 283–293, 356, 363, 364, and Part 9 of Schedule 12 brought into force, on 1 October 1997, by the [Fisheries Act Commencement Order (No 2) 1997](../../../secondary-legislation/pco-drafted/1997/171-fisheries-act-commencement-order-no-2-1997.md#DLM238091) (SR 1997/171).
-- Section 1(2): section 369 and Part 4 of Schedule 9 brought into force, on 1 April 1997, by the [Fisheries Act Commencement Order 1997](../../../secondary-legislation/pco-drafted/1997/40-fisheries-act-commencement-order-1997.md#DLM228400) (SR 1997/40).
-- Section 1(2): Parts 1, 2, 3, and 9, sections 187–190, Part 14, sections 276–282, 294–311, 314(1)(h), (i), (o), (p), (s), (ze), (zk), (zm), 316–318, 322, 324, 327, 329, 330, 334, 335, 353, 360, 361, 365–368, 370, Schedules 1, 2, and 3, Parts 1–3 of Schedule 9, Schedule 10, and Parts 1–3 and 7 of Schedule 12 brought into force, on 1 October 1996, by the [Fisheries Act Commencement Order (No 2) 1996](../../../secondary-legislation/pco-drafted/1996/255-fisheries-act-commencement-order-no-2-1996.md#DLM224022) (SR 1996/255).
-- Section 1(2): sections 354 and 355 brought into force, on 23 August 1996, by the [Fisheries Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/235-fisheries-act-commencement-order-1996.md#DLM223364) (SR 1996/235).
+- Section 1(2): section 314(1)(e) brought into force for all purposes, on 11 July 2002, by [clause 2](../../../secondary-legislation/pco-drafted/2002/167-fisheries-act-commencement-order-2002.md#DLM130978) of the Fisheries Act Commencement Order 2002 (SR 2002/167).
+- Section 1(2): sections 17, 20–24, 42, 43, 50, 59–61, 66, 67, 68, 72, 74, 76, 80–89, 91–93, 94, 96–98, 102–108, 110–113, 124, 127–130, 132–138, 139, 140, 141–152, 153–166, 168–173, 191, 192, 193–198, 199–217, 219–222, 229–239, 241, 244, 245, 247–254, 256–260, 314(1)(d), (f), (g), (j)–(n), (q), (r), (t)–(v), (y)–(zd), (zf)–(zj), (zl), (zn), (2), (4), 319–321, 323, 325, 326, 328, 331(1)–(3), 336, 339, 344, 345, 347, 348–352, 357, 359, Schedules 5, 6, and 7, and Parts 4–6 and 8 of Schedule 12 brought into force, on 1 October 2001, by [clause 2(4)](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) of the Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 1(2): section 337 brought into force, on 30 September 2001, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) of the Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 1(2): section 343 brought into force, on 30 September 2001, by [clause 2(3)](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23111) the Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Section 1(2): section 342 brought into force, on 1 September 2001, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23111) the Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Section 1(2): sections 77 and 77A brought into force, on 1 August 2001, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) of the Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 1(2): sections 18, 19, 75, 75A, 75B, 113A, Part 6A, sections 299A, 362, and Schedules 1A and 11 brought into force on 1 May 2001, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23111) of the Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Section 1(2): section 67B, Part 12, sections 228, 314(1)(w), 341, and Schedule 4 brought into force, on 1 October 2000, by [clause 2](../../../secondary-legislation/pco-drafted/2000/182-fisheries-act-commencement-order-2000.md#DLM7926) of the Fisheries Act Commencement Order 2000 (SR 2000/182).
+- Section 1(2): section 314(1)(zo) and (3) brought into force, on 1 December 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/380-fisheries-act-1996-commencement-order-1999.md#DLM302386) of the Fisheries Act 1996 Commencement Order 1999 (SR 1999/380).
+- Section 1(2): sections 312 and 313 brought into force, on 1 October 1998, by [clause 2](../../../secondary-legislation/pco-drafted/1998/251-fisheries-act-commencement-order-1998.md#DLM258041) of the Fisheries Act Commencement Order 1998 (SR 1998/251).
+- Section 1(2): sections 30–41, 44–49, 51–55, Part 7, sections 283–293, 356, 363, 364, and Part 9 of Schedule 12 brought into force, on 1 October 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/171-fisheries-act-commencement-order-no-2-1997.md#DLM238096) of the Fisheries Act Commencement Order (No 2) 1997 (SR 1997/171).
+- Section 1(2): section 369 and Part 4 of Schedule 9 brought into force, on 1 April 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/40-fisheries-act-commencement-order-1997.md#DLM228405) of the Fisheries Act Commencement Order 1997 (SR 1997/40).
+- Section 1(2): Parts 1, 2, 3, and 9, sections 187–190, Part 14, sections 276–282, 294–311, 314(1)(h), (i), (o), (p), (s), (ze), (zk), (zm), 316–318, 322, 324, 327, 329, 330, 334, 335, 353, 360, 361, 365–368, 370, Schedules 1, 2, and 3, Parts 1–3 of Schedule 9, Schedule 10, and Parts 1–3 and 7 of Schedule 12 brought into force, on 1 October 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/255-fisheries-act-commencement-order-no-2-1996.md#DLM224027) of the Fisheries Act Commencement Order (No 2) 1996 (SR 1996/255).
+- Section 1(2): sections 354 and 355 brought into force, on 23 August 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/235-fisheries-act-commencement-order-1996.md#DLM223369) of the Fisheries Act Commencement Order 1996 (SR 1996/235).
 - Section 1(2A): inserted, on 9 September 1999, by [section 1(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39253) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 </details>
+
+<a id="LMS77463"></a>
 
 ## Part 17 Repeals, amendments, validations, savings, and transitional provisions
 
@@ -4119,49 +4127,49 @@ see section 1(2)–(3)
 
 #### 314 Repeals of provisions of Fisheries Act 1983
 
-(1) The following provisions of the [Fisheries Act 1983](#DLM66581) are hereby repealed:
+(1) The following provisions of the Fisheries Act 1983 are hereby repealed:
 
-- (a) [section 2](#DLM66587) (the interpretation section):
-- (b) [section 2A](#DLM67619) (as inserted by section 3 of the Fisheries Amendment Act 1986) (which provides that the Act binds the Crown):
-- (c) [section 3](#DLM67621) (which relates to the application of the Act to the exclusive economic zone):
-- (d)–(zo) *Amendment(s) incorporated in the [Act(s)](#DLM66581)*.
+- (a) section 2 (the interpretation section):
+- (b) section 2A (as inserted by section 3 of the Fisheries Amendment Act 1986) (which provides that the Act binds the Crown):
+- (c) section 3 (which relates to the application of the Act to the exclusive economic zone):
+- (d)–(zo) *Amendment(s) incorporated in the Act(s)*.
 
 (2) The following enactments are hereby consequentially repealed:
 
 - (a) *Amendment(s) incorporated in the Act(s)*:
 - (b) the Territorial Sea and Exclusive Economic Zone Amendment Act 1980:
 - (c) the Territorial Sea and Exclusive Economic Zone Amendment Act 1985:
-- (d) *Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM107215)*:
+- (d) *Amendment(s) incorporated in the Act(s)*:
 - (e) the Fisheries Amendment Act 1986:
 - (f) *Amendment(s) incorporated in the Act(s)*:
-- (g) *Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM163182)*:
+- (g) *Amendment(s) incorporated in the Act(s)*:
 - (h) *Amendment(s) incorporated in the Act(s)*:
 - (i) *Amendment(s) incorporated in the Act(s)*:
-- (j) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)*:
-- (k) *Amendment(s) incorporated in the [Act(s)](../1990/31-conservation-law-reform-act-1990.md#DLM209422)*:
-- (l) the [Fisheries Amendment Act (No 2) 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/85-fisheries-amendment-act-no-2-1990.md):
-- (m) *Amendment(s) incorporated in the [Act(s)](../1991/69-resource-management-act-1991.md#DLM242024)*:
-- (n) the [Fisheries Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md):
-- (o) the [Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md):
-- (p) *Amendment(s) incorporated in the [Act(s)](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281484)*:
-- (q) the [Fisheries Amendment Act (No 3) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/137-fisheries-amendment-act-no-3-1992.md):
+- (j) *Amendment(s) incorporated in the Act(s)*:
+- (k) *Amendment(s) incorporated in the Act(s)*:
+- (l) the Fisheries Amendment Act (No 2) 1990:
+- (m) *Amendment(s) incorporated in the Act(s)*:
+- (n) the Fisheries Amendment Act 1991:
+- (o) the Fisheries Amendment Act (No 2) 1992:
+- (p) *Amendment(s) incorporated in the Act(s)*:
+- (q) the Fisheries Amendment Act (No 3) 1992:
 - (r) the Fisheries Amendment Act 1993:
-- (s) the [Fisheries Amendment Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md):
-- (t) *Amendment(s) incorporated in the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM339555)*:
-- (u) the [Fisheries Amendment Act (No 2) 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/141-fisheries-amendment-act-no-2-1994.md):
-- (v) *Amendment(s) incorporated in the [Act(s)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366848)*:
-- (w) the [Fisheries Amendment Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md).
+- (s) the Fisheries Amendment Act 1994:
+- (t) *Amendment(s) incorporated in the Act(s)*:
+- (u) the Fisheries Amendment Act (No 2) 1994:
+- (v) *Amendment(s) incorporated in the Act(s)*:
+- (w) the Fisheries Amendment Act 1995.
 
 (3) The Fisheries (Crown Contribution) Order 1995 (SR 1995/205) is hereby consequentially revoked.
 
 (4) Without limiting anything in the Interpretation Act 1999, the repeal of any enactment by this section does not affect any amendment made to any enactment by any of the following enactments:
 
-- (a) [section 108(5)](#DLM70539) of the Fisheries Act 1983:
+- (a) section 108(5) of the Fisheries Act 1983:
 - (b) section 30 of the Fisheries Amendment Act 1986:
-- (c) [sections 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990:
-- (d) [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the Fisheries Amendment Act 1991:
-- (e) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992:
-- (f) [section 37](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281816) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
+- (c) sections 57 and 58 of the Fisheries Amendment Act 1990:
+- (d) section 31 of the Fisheries Amendment Act 1991:
+- (e) Part 2 of the Fisheries Amendment Act (No 2) 1992:
+- (f) section 37 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
 
 <details><summary>Amendment history</summary>
 
@@ -4175,46 +4183,21 @@ see section 1(2)–(3)
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1983. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Fisheries Act 1983 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Fisheries Amendment Act 2022 (2022 No 56): [section 22](../2022/56-fisheries-amendment-act-2022.md#LMS675094)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -4226,33 +4209,33 @@ Fisheries Amendment Act 2000 (2000 No 20): [section 31(1)](../2000/20-fisheries-
 
 [Fisheries Act 1983 Amendment Act (No 2) 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/105-fisheries-act-1983-amendment-act-no-2-1999.md) (1999 No 105)
 
-Fisheries Act 1983 Amendment Act 1999 (1999 No 102)
+[Fisheries Act 1983 Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/102-fisheries-act-1983-amendment-act-1999.md) (1999 No 102)
 
 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67): [section 35(1)–(3)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427272)
 
-Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6): [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431)
+Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6): [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431)
 
 Resource Management Amendment Act 1996 (1996 No 160): [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465)
 
-Fisheries Act 1996 (1996 No 88): [sections 314(1)(d)–(w)](../1996/88-fisheries-act-1996.md#DLM399971), (y)–(zo), [316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
+Fisheries Act 1996 (1996 No 88): [sections 314(1)(d)–(w), (y)–(zo)](../1996/88-fisheries-act-1996.md#DLM399971), [316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
-Fisheries Amendment Act 1995 (1995 No 51)
+[Fisheries Amendment Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) (1995 No 51)
 
 Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): [sections 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836), [6(1)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838)
 
-Fisheries Amendment Act 1994 (1994 No 87)
+[Fisheries Amendment Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) (1994 No 87)
 
 Fisheries Amendment Act 1993 (1993 No 67)
 
 Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121): [section 22](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281486)
 
-Fisheries Amendment Act (No 2) 1992 (1992 No 90)
+[Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) (1992 No 90)
 
-Conservation Law Reform Act 1990 (1990 No 31): [sections 3(3)](../1990/31-conservation-law-reform-act-1990.md#DLM207919), (4), [129](../1990/31-conservation-law-reform-act-1990.md#DLM209426), [136](../1990/31-conservation-law-reform-act-1990.md#DLM209440), [142](../1990/31-conservation-law-reform-act-1990.md#DLM209452)
+Conservation Law Reform Act 1990 (1990 No 31): [sections 3(3), (4)](../1990/31-conservation-law-reform-act-1990.md#DLM207919), [129](../1990/31-conservation-law-reform-act-1990.md#DLM209426), [136](../1990/31-conservation-law-reform-act-1990.md#DLM209440), [142](../1990/31-conservation-law-reform-act-1990.md#DLM209452)
 
-Fisheries Amendment Act 1990 (1990 No 29)
+[Fisheries Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) (1990 No 29)
 
 Maori Fisheries Act 1989 (1989 No 159): section 48(1), (3), (4)
 
