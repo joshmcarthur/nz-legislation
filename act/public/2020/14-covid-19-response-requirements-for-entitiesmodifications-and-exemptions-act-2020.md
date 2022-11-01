@@ -9,9 +9,9 @@ assent: "2020-05-15"
 
 # COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/14/en/2022-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/14/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2022
+**Version as at:** 1 November 2022
 
 **Assent:** 15 May 2020
 
@@ -320,45 +320,13 @@ Each of [sections 10A](#LMS589580) and [13A](#LMS589617) applies in relation to 
 
 #### 10A When electronic means permitted despite constitution or rules
 
-(1) In the relevant period, this section applies in relation to an entity—
-
-- (a) if,—
-  - (i) because of a restriction or requirement in the entity’s constitution or rules, a matter in subsection (2) may not be done by electronic means, or a majority of the entity’s governing officers, in good faith, believe that there is uncertainty as to whether the matter may be done by electronic means; or
-  - (ii) the entity’s constitution or rules are silent about whether a matter in subsection (2) may be done by electronic means; and
-- (b) if a majority of the entity’s governing officers believe, in good faith, that because of the effects of an outbreak of COVID-19 it is not reasonably practicable to do the matter by non-electronic means.
-
-(2) The matters are—
-
-- (a) having or recording information in writing:
-- (b) calling or holding meetings, including for the purpose of establishing a quorum:
-- (c) voting:
-- (d) giving or receiving information:
-- (e) making or keeping new records:
-- (f) providing access to records or information held by or on behalf of the entity:
-- (g) signing any instrument:
-- (h) retaining any information.
-
-(3) If this section applies,—
-
-- (a) the matter may be done, wholly or partly, by electronic means; and
-- (b) if done by electronic means, the matter has legal effect to the same extent as if it had been done by non-electronic means in accordance with the constitution or rules.
-
-(4) However, subsection (3)—
-
-- (a) is subject to the conditions in [section 12](#LMS344934) being, or having been, complied with as required by that section; and
-- (b) in the case of voting, is subject also to [section 11](#LMS344932).
-
-(5) In order to do the matter by electronic means, it is not necessary to comply with a paper-based format requirement within the meaning of [section 225](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844472) of the Contract and Commercial Law Act 2017.
-
-(6) This section does not affect any legal requirement to the extent that the requirement relates to the content of information.
-
-(7) Nothing in this section prevents [section 13A](#LMS589617) from being used to make modifications to allow things to be done by electronic means.
-
 <details><summary>Amendment history</summary>
 
-- Section 10A: inserted, on 3 November 2021, by Schedule 4 [clause 7](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558152) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 10A: repealed, on 1 November 2022, by [section 43(1A)](#LMS344977)
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS344932"></a>
 
@@ -444,43 +412,13 @@ Each of [sections 10A](#LMS589580) and [13A](#LMS589617) applies in relation to 
 
 #### 13A Process for modifying certain requirements or restrictions in constitution or rules
 
-(1) In the relevant period, this section applies to an entity if—
-
-- (a) the entity’s constitution or rules contain a provision that (directly or indirectly)—
-  - (i) requires a person to comply with a requirement; or
-  - (ii) restricts the manner or form in which a person may exercise a power or right, or perform a function, that the person wishes to exercise or perform; and
-- (b) in the case of paragraph (a)(i), the last date by which the person must comply with the requirement falls during the period that starts on the amendment date and ends when the relevant period ends; and
-- (c) in the case of paragraph (a)(ii), the time at which the person wishes to exercise or perform the power, right, or function is during the period that starts on the amendment date and ends when the relevant period ends.
-
-(2) The entity may, by a notice in writing that is signed by the majority of its governing officers (or signed by its governing officer if it has only 1), modify the requirement or restriction if—
-
-- (a) the modification relates to a matter in [section 14](#LMS344937) and does not relate to a matter in [section 15](#LMS344938); and
-- (b) the modification is not inconsistent with any enactment or rule of law or equity; and
-- (c) a majority of the entity’s governing officers believe, on reasonable grounds, that—
-  - (i) because of the effects of an outbreak of COVID-19, it is not, or is not likely to be, reasonably practicable for the person referred to in subsection (1) to comply (or comply fully) with the requirement or restriction; and
-  - (ii) the modification goes no further than is, or is likely to be, reasonably necessary in the circumstances; and
-- (d) the modification—
-  - (i) complies with [section 17](#LMS344940) (which relates to expiry); and
-  - (ii) if it relates to dispute resolution or disciplinary proceedings, complies with the principles of natural justice; and
-- (e) the majority of the entity’s governing officers believe, on reasonable grounds, that the modification is not oppressive, unfairly discriminatory, or unfairly prejudicial to any member, creditor, or other person; and
-- (f) if the modification relates to a method or form of voting, the majority of the entity’s governing officers believe, on reasonable grounds, that the requirements or restrictions in the entity’s constitution or rules that relate to the integrity of the voting process are substantively maintained or enhanced (and [section 11(2)](#LMS344932) applies to the forming of this belief with all necessary modifications); and
-- (g) the entity complies with the conditions in [section 18](#LMS344941).
-
-(3) A modification made by an entity in accordance with this section has legal effect to the same extent as if it were made in accordance with the constitution or rules (and the procedures for amending the constitution or rules in any enactment).
-
-(4) A modification does not actually amend the text of the constitution or rules (but has legal effect under subsection (3) as if the text were amended).
-
-(5) To the extent that the modification is inconsistent with any enactment or rule of law or equity, the modification is of no effect.
-
-(6) *See* [section 16](#LMS344939) in relation to retrospective modifications.
-
-(7) For the purposes of subsections (2)(b) and (5), provisions in other enactments (and any rules of law or equity) that relate to amending, or require compliance with, constitutions or rules are disregarded.
-
 <details><summary>Amendment history</summary>
 
-- Section 13A: inserted, on 3 November 2021, by Schedule 4 [clause 10](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558156) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 13A: repealed, on 1 November 2022, by [section 43(1A)](#LMS344977)
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS344937"></a>
 
@@ -775,43 +713,13 @@ Every power to grant exemptions under [section 26A](#LMS589697), and the power u
 
 #### 26A Responsible Registrar or Minister may grant class exemptions
 
-(1) A responsible Registrar or Minister in relation to a specified Act may exempt classes of persons from compliance with any provision of the specified Act, or of a specified enactment made under the specified Act, that relates to any matter described in [section 29(1)](#LMS344956).
-
-(2) An exemption may be granted on the terms and conditions (if any) that the responsible Registrar or Minister thinks fit.
-
-(3) An exemption must state the provision or provisions of the specified enactment to which the exemption applies.
-
-(4) To avoid doubt, an exemption may extend to exempt from compliance with any provision that is implied into a deed or an agreement by or under any provision referred to in subsection (1).
-
-(5) An exemption made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-(6) The responsible Registrar’s or Minister’s reasons for granting the exemption (including why the exemption is appropriate) must be published with the exemption.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section that is drafted by the PCO** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section that is not drafted by the PCO** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 26A: inserted, on 3 November 2021, by Schedule 4 [clause 21](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558169) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 26A: repealed, on 1 November 2022, by [section 43(1A)](#LMS344977)
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS344954"></a>
 
@@ -902,31 +810,13 @@ Every power to grant exemptions under [section 26A](#LMS589697), and the power u
 
 #### 30A Chief Judge of Māori Land Court may grant relief without application
 
-(1) The Chief Judge of the Māori Land Court may, with or without an application being made, grant relief for any person or class of persons from compliance with any of the following that relate to any matter described in [section 29(1)](#LMS344956):
-
-- (a) the terms of a trust set out by order under [section 219](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291894) of Te Ture Whenua Maori Act 1993 (relating to a Māori land trust):
-- (b) the terms of an order under [Part 13](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292146) of that Act incorporating a Māori incorporation:
-- (c) the terms of a trust set out by order under [section 338(7) and (8)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of that Act (or the corresponding provisions of any former Act) (relating to a Māori reservation).
-
-(2) Before granting relief, the Chief Judge must be satisfied that—
-
-- (a) the relief is necessary or desirable for the purpose of this Part as set out in [section 24](#LMS344950); and
-- (b) the extent of the relief is not broader than is reasonably necessary to address the matters that gave rise to the relief.
-
-(3) Relief may be granted on the terms and conditions (if any) that the Chief Judge thinks fit.
-
-(4) [Sections 29](#LMS344956), [31 to 34](#LMS344959), and [40](#LMS344972) apply to relief granted under this section with all necessary modifications, including that—
-
-- (a) references to exemptions are treated as references to relief under this section:
-- (b) references to a responsible Registrar or Minister are treated as references to the Chief Judge.
-
-(5) This section does not limit any powers of the court.
-
 <details><summary>Amendment history</summary>
 
-- Section 30A: inserted, on 3 November 2021, by Schedule 4 [clause 23](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558172) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 30A: repealed, on 1 November 2022, by [section 43(1A)](#LMS344977)
 
 </details>
+
+*\[Repealed\]*
 
 ### Time frames relevant to exemptions and relief
 
@@ -1132,111 +1022,25 @@ The breach of a term or condition of an exemption granted under this Part is a b
 
 #### 42A Regulations may change Part 2 or Part 3 matters
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the joint Ministers, make regulations that do all or any of the following:
-
-- (a) prescribe, for the purposes of [section 13A](#LMS589617),—
-  - (i) matters additional to those listed in [section 14(1)](#LMS344937) (matters that may be modified):
-  - (ii) matters additional to those listed in [section 15](#LMS344938) (matters that may not be modified):
-  - (iii) matters listed in [section 14(1)](#LMS344937) that may no longer be modified (in whole or in part):
-- (b) prescribe, for the purposes of [section 26A](#LMS589697) or [30A](#LMS589704), or both,—
-  - (i) matters additional to those listed in [section 29(1)](#LMS344956) (matters in respect of which exemptions or relief may be granted):
-  - (ii) matters listed in [section 29(1)](#LMS344956) in respect of which exemptions or relief may no longer be granted (in whole or in part):
-- (c) provide for anything incidental that is necessary for carrying out, or giving full effect to, this Act.
-
-(2) Regulations made under this section may—
-
-- (a) relate to 1 or more classes of persons:
-- (b) relate to 1 or more specified Acts (and specified enactments made under them):
-- (c) make different provision for different cases on any differential basis.
-
-(3) Before making a recommendation for regulations under subsection (1)(a)(i), the joint Ministers must be satisfied that the regulations will not be inconsistent with the matters listed in [section 15(a) to (j)](#LMS344938).
-
-(4) Before making a recommendation for regulations under subsection (1)(b), the joint Ministers must be satisfied that the regulations are necessary or desirable for the purpose of Part 3 set out in [section 24](#LMS344950).
-
-(5) The joint Ministers’ reasons for making the recommendation under subsection (1) (including why the regulations are necessary or desirable) must be published together with the regulations.
-
-(6) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 42A: inserted, on 3 November 2021, by Schedule 4 [clause 26](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558179) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 42A: repealed, on 1 November 2022, by [section 43(1A)](#LMS344977)
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS589778"></a>
 
 #### 42B Order in Council may prescribe further period
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the joint Ministers, extend all or any of the following for a further period prescribed by the order:
-
-- (a) the application of [section 10A](#LMS589580):
-- (b) the application of [section 13A](#LMS589617):
-- (c) any or all powers to grant exemptions under [section 26A](#LMS589697):
-- (d) the power to grant relief under [section 30A](#LMS589704).
-
-(2) Every further period must—
-
-- (a) start on 1 May 2022; and
-- (b) end no later than the close of 30 October 2022.
-
-(3) An order under subsection (1) may—
-
-- (a) relate to 1 or more classes of persons:
-- (b) relate to 1 or more specified Acts (and specified enactments made under them):
-- (c) make different provision (including prescribing different periods) for different cases on any differential basis.
-
-(4) The power to make an order under subsection (1) may be exercised once only in respect of each section listed in that subsection.
-
-(5) However, the Governor-General may, by Order in Council made on the recommendation of the joint Ministers,—
-
-- (a) revoke an order made under subsection (1) (in whole or in part):
-- (b) amend an order made under subsection (1) to reduce any period.
-
-(6) The joint Ministers may make a recommendation for an order under subsection (1) only if they are satisfied that—
-
-- (a) the order is necessary or desirable to address the effects of COVID-19; and
-- (b) the period of the extension or each extension recommended for that order is no longer than is reasonably necessary to address the matters that gave rise to it.
-
-(7) Subsection (8) applies to the extent that a proposed recommendation relates to any of the following in relation to a specified Act for which a joint Minister is not the responsible Minister:
-
-- (a) extending the application of [section 10A](#LMS589580) or [13A](#LMS589617) to a type of entity that is registered, incorporated, or regulated under the specified Act:
-- (b) extending a power to grant exemptions or relief in relation to the specified Act.
-
-(8) Before making the recommendation, the joint Ministers must consult the responsible Minister for the specified Act.
-
-(9) The joint Ministers’ reasons for making the recommendation (including why the order is necessary or desirable) must be published together with the order.
-
-(10) An order made under subsection (1) must be made at least 7 days before the end of the initial 2021/22 period.
-
-(11) In this section, **responsible Minister**, in relation to a specified Act, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the specified Act.
-
-(12) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 42B: inserted, on 3 November 2021, by Schedule 4 [clause 26](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558179) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 42B: repealed, on 1 November 2022, by [section 43(1A)](#LMS344977)
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS344977"></a>
 
@@ -1295,4 +1099,4 @@ COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Sched
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020 (2020 No 14): [section 43(1)](#LMS344977)
+COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020 (2020 No 14): [section 43(1),(1A)](#LMS344977)
