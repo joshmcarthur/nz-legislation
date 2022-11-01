@@ -9,13 +9,23 @@ assent: "1994-10-01"
 
 # Fisheries Amendment Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/87-fisheries-amendment-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/87-fisheries-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/87/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/87-fisheries-amendment-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/87-fisheries-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/87/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2022
 
 **Assent:** 1 October 1994
 
-This Act is administered in the Ministry of Fisheries
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-An Act to amend the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+This Act is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries Amendment Act 1994: repealed, on 1 November 2022, pursuant to [section 22](../2022/56-fisheries-amendment-act-2022.md#LMS675094) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+An Act to amend the Fisheries Act 1983
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -31,14 +41,14 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 2 Fishing permits
 
-(1) This subsection amended s [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act.
+(1) This subsection amended [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act.
 
-(2) Notwithstanding anything in section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act, in the case of any person who, at the close of the 30th day of September 1994, held a special permit referred to in subsection [(3)](#DLM333549) of this section, the following provisions shall apply:
+(2) Notwithstanding anything in [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act, in the case of any person who, at the close of the 30th day of September 1994, held a special permit referred to in subsection (3) of this section, the following provisions shall apply:
 
 - (a) The Director-General may, but is not obliged to, issue to the person an appropriate fishing permit in place of the special permit:
 - (b) Where the Director-General issues a fishing permit to any person under this subsection, the special permit held by that person shall be deemed to be revoked as from the commencement of the day on which the fishing permit becomes effective.
 
-(3) Subsection [(2)](#DLM333549) of this section applies to every special permit issued pursuant to section [64(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act during the period commencing on the 18th day of December 1992 and ending with the close of the 30th day of September 1994, being a special permit granted for one or more of the following purposes:
+(3) Subsection (2) of this section applies to every special permit issued pursuant to [section 64(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act during the period commencing on the 18th day of December 1992 and ending with the close of the 30th day of September 1994, being a special permit granted for one or more of the following purposes:
 
 - (a) To rectify an administrative error:
 - (b) To reflect a change in the holder's legal personality:
@@ -62,7 +72,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM333553"></a>
 
-#### 6 Transitional levies in respect of period before commencement of first levy order under section [107EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of principal Act
+#### 6 Transitional levies in respect of period before commencement of first levy order under section 107EA of principal Act
 
 <details><summary>Amendment history</summary>
 
@@ -74,27 +84,27 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM333555"></a>
 
-#### 7 Expiry of section [6](#DLM333553) and Schedule [2](#DLM333573)
+#### 7 Expiry of section 6 and Schedule 2
 
-Section [6](#DLM333553) of this Act and Schedule [2](#DLM333573) to this Act shall expire on a date to be appointed by the Governor-General by Order in Council and shall, as from their expiry, be deemed to have been repealed.
+[Section 6](#DLM333553) of this Act and [Schedule 2](#DLM333573) to this Act shall expire on a date to be appointed by the Governor-General by Order in Council and shall, as from their expiry, be deemed to have been repealed.
 
 <a id="DLM333556"></a>
 
 #### 8 Repeals and amendments
 
-(1) *This subsection repealed ss [28ZC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28ZZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [107F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [107G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [107H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and Schedules [1B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [1C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of Schedule 1D, of the principal Act*.
+(1) *This subsection repealed [ss 28ZC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28ZZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [107F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [107G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [107H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [Schedules 1B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [1C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of Schedule 1D, of the principal Act*.
 
 (2) The Fish Royalties Act 1985 and the Fish Royalties Amendment Act 1986 are hereby repealed.
 
 (3) The following enactments are hereby consequentially repealed:
 
 - (a) Section 28 of the Fisheries Amendment Act 1986:
-- (b) Sections [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md), and [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the [Fisheries Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md):
-- (c) Sections [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md), [6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md), [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md), [10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md), [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md), and [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the [Fisheries Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md):
-- (d) Section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the [Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md):
-- (e) Section [36](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281814) of the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432).
+- (b) [Sections 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md), and [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990:
+- (c) [Sections 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md), [6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md), [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md), [10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md), [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md), and [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the Fisheries Amendment Act 1991:
+- (d) [Section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992:
+- (e) [Section 36](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281814) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
 
-(4) *This subsection amended ss [28OF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28OJ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [28OL](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act*.
+(4) *This subsection amended [ss 28OF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28OJ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and [28OL](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act*.
 
 <a id="DLM333557"></a>
 
@@ -106,13 +116,13 @@ Nothing authorised or effected by this Act shall be regarded as making the Crown
 
 #### 10 Saving
 
-Notwithstanding the repeal of section [28ZC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act by section [8(1)](#DLM333556) of this Act, any amount payable to any person under subsection [(4A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of that section (being the remission of any part of any resource rental payment) in respect of any period ending with the close of the 30th day of September 1994 shall be paid in accordance with that section if an application in respect of the amount is received by the Director-General not later than the close of the 31st day of December 1994.
+Notwithstanding the repeal of [section 28ZC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act by [section 8(1)](#DLM333556) of this Act, any amount payable to any person under subsection (4A) of that section (being the remission of any part of any resource rental payment) in respect of any period ending with the close of the 30th day of September 1994 shall be paid in accordance with that section if an application in respect of the amount is received by the Director-General not later than the close of the 31st day of December 1994.
 
 <a id="DLM333559"></a>
 
 ## Schedule 1 New Schedule 1E inserted in principal Act
 
-Section [5](#DLM333552)
+[Section 5](#DLM333552)
 
 > ## Schedule 1E
 >
@@ -219,9 +229,9 @@ Section [5](#DLM333552)
 
 <a id="DLM333573"></a>
 
-## Schedule 2 Transitional levies payable until expiry of section [6](#DLM333553)
+## Schedule 2 Transitional levies payable until expiry of section 6
 
-Section [6](#DLM333553)
+[Section 6](#DLM333553)
 
 <details><summary>Amendment history</summary>
 
@@ -235,10 +245,24 @@ Section [6](#DLM333553)
 
 ## Schedule 3 Amendments to principal Act consequential on repeal of provisions relating to resource rentals
 
-Section [8(4)](#DLM333556)
+[Section 8(4)](#DLM333556)
 
 | Provision Amended | Amendment |
 | --- | --- |
-| 28OF | By omitting from paragraph [(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the definition of the term **compensation balance** in subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the [Fisheries Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)) the words “resource rentals”, and substituting the words “compensation levies”.<br>By inserting in subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), after the definition of the term **compensation balance**, the following definition:<br>**Compensation levy** means the compensation levy imposed by Part A of the Second Schedule to the Fisheries Amendment Act 1994<br>.<br>By repealing the definition of the term **extended compensation period** in subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as substituted by section [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the [Fisheries Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md)), and substituting the following definition:<br>**Extended compensation period** means the period commencing on the 1st day of October 1994 and ending with the close of the 30th day of September 1995<br>.<br>By inserting in subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), after the words “resource rental” in both places where they occur, the words “or compensation levy”.<br>By repealing subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as added by section [6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the [Fisheries Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md)). |
-| 28OJ | By omitting from subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the [Fisheries Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)) the word “during” where it secondly occurs, and substituting the words “in respect of”.<br>By repealing paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as so inserted), and substituting the following paragraph:<br>- (b) All compensation levies paid to the Crown during the extended compensation period (less the amount of any compensation levies refunded in respect of that period pursuant to Part A of the Second Schedule to the Fisheries Amendment Act 1994), to the extent that the total amount so paid does not exceed the amount of compensation payable under section 28OG of this Act in respect of reductions in quota for hoki as remains unpaid on the 31st day of December 1994; and<br>.<br>By omitting from subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as so inserted and as amended by section [10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the [Fisheries Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md)) the words “or (if appropriate) the extended compensation period”. |
-| 28OL | By omitting from subsection [(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the [Fisheries Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)) the words “the 30th day of September 1994”, and substituting the words “all payments by way of the remission of resource rentals, being payments made on applications lodged in accordance with section 10 of the Fisheries Amendment Act 1994, have been made”.<br>By repealing subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as so inserted), and substituting the following subsections:<br>(3) Subject to subsection (4) of this section, where the compensation balance available at the close of the 30th day of September 1994 is insufficient to pay all amounts of compensation payable under sections 28OG to 28OI of this Act that remain unpaid at that date, that balance shall, after all cases to which section 10 of the Fisheries Amendment Act 1994 apply have been determined in accordance with that section, be paid to the persons to whom compensation is due in accordance with the following priorities:<br>- (a) First, there shall be paid (if the compensation balance is sufficient), to each person who has not yet received the amount of compensation that is then due to that person under section 28OH of this Act, such amount as may be necessary to bring the level of compensation paid to that person up to that amount:<br>- (b) Secondly, there shall be paid (if the compensation balance is sufficient), to each person who has not yet received the amount of compensation that is then due to that person under section 28OI of this Act, such amount as may be necessary to bring the level of compensation paid to that person up to that amount:<br>- (c) Thirdly, there shall be paid in full (if the compensation balance is sufficient), to each person who has not yet received the agreed preliminary percentage of the amount of compensation payable to that person, such amount as may be necessary to bring the level of compensation paid to that person up to that percentage:<br>- (d) To the extent of any remaining compensation balance, the amount to be paid to each person to whom any amount of compensation is still due shall be reduced on a proportionate basis to total the amount of that remaining balance.<br>(3A) Subject to subsection (4) of this section, where the compensation balance available at the end of the extended compensation period is insufficient to pay all amounts of compensation payable under sections 28OG to 28OI of this Act that remain unpaid at that date, that balance, after all cases to which clause 4(7) of Part A of the Second Schedule to the Fisheries Amendment Act 1994 apply have been determined, shall be paid to the persons to whom compensation is due in accordance with paragraphs (a) to (d) of subsection (3) of this section. |
+| [28OF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) | By omitting from paragraph (b)(ii) of the definition of the term **compensation balance** in subsection (1) (as inserted by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) the words “resource rentals”, and substituting the words “compensation levies”.<br>By inserting in subsection (1), after the definition of the term **compensation balance**, the following definition:<br>**Compensation levy** means the compensation levy imposed by Part A of the Second Schedule to the Fisheries Amendment Act 1994<br>By repealing the definition of the term **extended compensation period** in subsection (1) (as substituted by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the Fisheries Amendment Act 1991), and substituting the following definition:<br>**Extended compensation period** means the period commencing on the 1st day of October 1994 and ending with the close of the 30th day of September 1995<br>By inserting in subsection (2), after the words “resource rental” in both places where they occur, the words “or compensation levy”.<br>By repealing subsection (3) (as added by [section 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the Fisheries Amendment Act 1991). |
+| [28OJ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) | By omitting from subsection (1)(a) (as inserted by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) the word “during” where it secondly occurs, and substituting the words “in respect of”.<br>By repealing paragraph (b) of subsection (1) (as so inserted), and substituting the following paragraph:<br>- (b) All compensation levies paid to the Crown during the extended compensation period (less the amount of any compensation levies refunded in respect of that period pursuant to Part A of the Second Schedule to the Fisheries Amendment Act 1994), to the extent that the total amount so paid does not exceed the amount of compensation payable under section 28OG of this Act in respect of reductions in quota for hoki as remains unpaid on the 31st day of December 1994; and<br>By omitting from subsection (2) (as so inserted and as amended by [section 10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the Fisheries Amendment Act 1991) the words “or (if appropriate) the extended compensation period”. |
+| [28OL](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) | By omitting from subsection (1)(b)(ii) (as inserted by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990) the words “the 30th day of September 1994”, and substituting the words “all payments by way of the remission of resource rentals, being payments made on applications lodged in accordance with section 10 of the Fisheries Amendment Act 1994, have been made”.<br>By repealing subsection (3) (as so inserted), and substituting the following subsections:<br>(3) Subject to subsection (4) of this section, where the compensation balance available at the close of the 30th day of September 1994 is insufficient to pay all amounts of compensation payable under sections 28OG to 28OI of this Act that remain unpaid at that date, that balance shall, after all cases to which section 10 of the Fisheries Amendment Act 1994 apply have been determined in accordance with that section, be paid to the persons to whom compensation is due in accordance with the following priorities:<br>- (a) First, there shall be paid (if the compensation balance is sufficient), to each person who has not yet received the amount of compensation that is then due to that person under section 28OH of this Act, such amount as may be necessary to bring the level of compensation paid to that person up to that amount:<br>- (b) Secondly, there shall be paid (if the compensation balance is sufficient), to each person who has not yet received the amount of compensation that is then due to that person under section 28OI of this Act, such amount as may be necessary to bring the level of compensation paid to that person up to that amount:<br>- (c) Thirdly, there shall be paid in full (if the compensation balance is sufficient), to each person who has not yet received the agreed preliminary percentage of the amount of compensation payable to that person, such amount as may be necessary to bring the level of compensation paid to that person up to that percentage:<br>- (d) To the extent of any remaining compensation balance, the amount to be paid to each person to whom any amount of compensation is still due shall be reduced on a proportionate basis to total the amount of that remaining balance.<br>(3A) Subject to subsection (4) of this section, where the compensation balance available at the end of the extended compensation period is insufficient to pay all amounts of compensation payable under sections 28OG to 28OI of this Act that remain unpaid at that date, that balance, after all cases to which clause 4(7) of Part A of the Second Schedule to the Fisheries Amendment Act 1994 apply have been determined, shall be paid to the persons to whom compensation is due in accordance with paragraphs (a) to (d) of subsection (3) of this section. |
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Fisheries Amendment Act 1994 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Fisheries Amendment Act 2022 (2022 No 56): [section 22](../2022/56-fisheries-amendment-act-2022.md#LMS675094)
