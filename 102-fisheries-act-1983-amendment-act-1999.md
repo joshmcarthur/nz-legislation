@@ -9,9 +9,21 @@ assent: "1999-09-08"
 
 # Fisheries Act 1983 Amendment Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/102-fisheries-act-1983-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/102-fisheries-act-1983-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/102-fisheries-act-1983-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/102/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/102-fisheries-act-1983-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/102-fisheries-act-1983-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/102-fisheries-act-1983-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/102/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2022
 
 **Assent:** 8 September 1999
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries Act 1983 Amendment Act 1999: repealed, on 1 November 2022, pursuant to [section 22](../2022/56-fisheries-amendment-act-2022.md#LMS675094) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 An Act to amend the Fisheries Act 1983
 
@@ -23,7 +35,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Fisheries Act 1983 Amendment Act 1999, and is part of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (**the principal Act**).
 
-(2) This section and sections [2](#DLM41049), [4](#DLM41053), and [6 to 10](#DLM41057) come into force on the day after the date on which this Act receives the Royal assent.
+(2) This section and [sections 2](#DLM41049), [4](#DLM41053), and [6 to 10](#DLM41057) come into force on the day after the date on which this Act receives the Royal assent.
 
 (3) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions and different purposes.
 
@@ -31,31 +43,27 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 2 Interpretation
 
-Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after the definition of the term **Authority**, the following definition:
+[Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after the definition of the term **Authority**, the following definition:
 
 > **Beach cast seaweed** means seaweed of any species that is unattached and cast ashore
-
-.
 
 <a id="DLM41052"></a>
 
 #### 3 Fishing permits
 
-(1) Section [63(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by repealing paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and substituting the following paragraph:
+(1) [Section 63(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraph:
 
 > - (a) A fishing permit must not be issued in respect of any species of fish (other than tuna), aquatic life, or seaweed (other than beach cast seaweed), that is not for the time being subject to a quota management system (being established by or under Part IIA or Part IIB), except to a person who—
 >   - (i) Held a fishing permit that was in force on 30 September 1992; and
 >   - (ii) Lawfully took fish, aquatic life, or seaweed under a fishing permit held by that person at any time during the period commencing on 1 October 1990 and ending with the close of 30 September 1992:
 
-.
-
-(2) Section [63(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after the words “subsection (13) of this section”, the words “and section 63A”.
+(2) [Section 63(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after the words “subsection (13) of this section”, the words “and section 63A”.
 
 <a id="DLM41053"></a>
 
 #### 4 New sections inserted
 
-The principal Act is amended by inserting, after section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the following sections:
+The principal Act is amended by inserting, after [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the following sections:
 
 > #### 63A Transfer of permit to estate of deceased fishing permit holder
 >
@@ -94,15 +102,15 @@ The principal Act is amended by inserting, after section [63](https://github.com
 
 #### 5 Disposal of fish by commercial fishers
 
-Section [67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after the words “dispose of fish”, the words “or beach cast seaweed”.
+[Section 67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after the words “dispose of fish”, the words “or beach cast seaweed”.
 
 <a id="DLM41057"></a>
 
 #### 6 Giving of notices, etc
 
-(1) Section [88A(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by adding the expression “; or”.
+(1) [Section 88A(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by adding the expression “; or”.
 
-(2) Section [88A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by adding the following paragraph:
+(2) [Section 88A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by adding the following paragraph:
 
 > - (f) Except in the case of any notice or document to be given or served in the course of or for the purpose of any proceedings for an offence against this Act, sent by electronic transmission to the person, or any other person authorised to act on the person's behalf, at that person's or other person's usual or last known address; and, for the purposes of this paragraph,—
 >   - (i) The term **electronic transmission** means any transmission of information sent electronically; and includes any transmission sent by fax, electronic mail, or electronic data transfer:
@@ -112,7 +120,7 @@ Section [67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 7 Electronic transmission
 
-The principal Act is amended by inserting, after section [88A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the following section:
+The principal Act is amended by inserting, after [section 88A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the following section:
 
 > #### 88B
 >
@@ -134,19 +142,17 @@ The principal Act is amended by inserting, after section [88A](https://github.co
 
 #### 8 Regulations
 
-Section [89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after paragraph [(kc)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the following paragraph:
+[Section 89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after paragraph (kc), the following paragraph:
 
 > - (kd) Setting out conditions and other provisions that apply to approvals given under section 88B for the electronic transmission of accounts, applications, information, notices, objections, records, requests, returns, transactions, or other documents:
-
-.
 
 <a id="DLM41062"></a>
 
 #### 9 Certificates and official documents
 
-(1) Section [106(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after the expression “subsection (1)”, the words “or evidence referred to in subsection (6)”.
+(1) [Section 106(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after the expression “subsection (1)”, the words “or evidence referred to in subsection (6)”.
 
-(2) Section [106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by adding the following subsection:
+(2) [Section 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by adding the following subsection:
 
 > (6) Subject to subsection (4), if, in any proceedings for an offence against this Act, the prosecution tenders evidence that has been produced wholly or partly by a machine, device, or technical process, and the machine, device, or technical process is of a kind that ordinarily does what the prosecution asserts the machine, device, or technical process has done, then, in the absence of proof to the contrary, the evidence is admissible and sufficient proof that, on the relevant occasion, the machine, device, or technical process operated in the way asserted by the prosecution.
 
@@ -154,8 +160,22 @@ Section [89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 10 Copies of accounts, records, returns, and other documents
 
-(1) Section [106A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after the expression “subsection (2)”, the words “or evidence referred to in subsection (5)”.
+(1) [Section 106A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by inserting, after the expression “subsection (2)”, the words “or evidence referred to in subsection (5)”.
 
-(2) Section [106A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by adding the following subsection:
+(2) [Section 106A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act is amended by adding the following subsection:
 
 > (5) Subject to subsection (3), if, in any proceedings for an offence against this Act, the prosecution tenders evidence that has been produced wholly or partly by a machine, device, or technical process, and the machine, device, or technical process is of a kind that ordinarily does what the prosecution asserts the machine, device, or technical process has done, then, in the absence of proof to the contrary, the evidence is admissible and sufficient proof that, on the relevant occasion, the machine, device, or technical process operated in the way asserted by the prosecution.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Fisheries Act 1983 Amendment Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Fisheries Amendment Act 2022 (2022 No 56): [section 22](../2022/56-fisheries-amendment-act-2022.md#LMS675094)
