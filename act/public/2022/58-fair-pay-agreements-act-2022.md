@@ -9,7 +9,7 @@ assent: "2022-11-01"
 
 # Fair Pay Agreements Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/58-fair-pay-agreements-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/58-fair-pay-agreements-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/58/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/58-fair-pay-agreements-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/58-fair-pay-agreements-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/58/en/2022-11-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 November 2022
 
@@ -3949,7 +3949,7 @@ Despite the expiry date specified in a fair pay agreement, if a party applies fo
 - (a) assess the application; and
 - (b) as soon as practicable, notify the applicant in writing whether or not the chief executive has approved the application.
 
-(2) For the purpose of subsection (1), [sections 31(1)(a)(i) and (1)(b)](#LMS745152), [32](#LMS656134), [33(1), (2), (2), and (3)(b)(i) and (ii)](#LMS656136), [34](#LMS745370), [35](#LMS773127), and [36](#LMS656137) apply with all necessary modifications, including that—
+(2) For the purpose of subsection (1), [sections 31(1)(a)(i) and (1)(b)](#LMS745152), [32](#LMS656134), [33(1), (2), and (3)(b)(i) and (ii)](#LMS656136), [34](#LMS745370), [35](#LMS773127), and [36](#LMS656137) apply with all necessary modifications, including that—
 
 - (a) references to the union must be read as references to the applicant; and
 - (b) the application relates to bargaining for the proposed renewal or the proposed replacement, rather than to bargaining for a proposed FPA.
@@ -3979,7 +3979,7 @@ Despite the expiry date specified in a fair pay agreement, if a party applies fo
 (2) A notification under subsection (1)(a) or (b) must comply with the requirements of [section 37](#LMS656138) with the following modifications:
 
 - (a) the references to a proposed FPA must be read as references to a proposed renewal or a proposed replacement:
-- (b) [section 37(2)(a)(ii)](#LMS656138) does not apply.
+- (b) [section 37(2)(b)](#LMS656138) does not apply.
 
 (3) The chief executive must comply with subsection (1) within 5 working days of approving the application.
 
@@ -4571,7 +4571,7 @@ When recommending terms of a proposed agreement or a proposed variation under [s
   - (ii) checked and, if applicable, assessed for coverage overlap under [subpart 4](#LMS656365) of Part 8; and
   - (iii) validated under [subpart 5](#LMS656379) of Part 8.
 
-(2) If, when the Authority assesses terms for coverage overlap as required by subsection (1)(b)(ia) and (ii), the Authority decides there is coverage overlap,—
+(2) If, when the Authority assesses terms for coverage overlap as required by subsection (1)(b)(i) and (ii), the Authority decides there is coverage overlap,—
 
 - (a) it must—
   - (i) determine, in accordance with [section 149](#LMS656340), which agreement provides the better terms overall; and
