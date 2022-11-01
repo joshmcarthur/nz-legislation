@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Electronic Monitoring on Vessels) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2022-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2022
+**Version as at:** 1 November 2022
 
 Patsy Reddy, Governor-General
 
@@ -138,20 +138,28 @@ The following persons must ensure that the obligations set out in [regulations 9
 
 (1) The electronic monitoring equipment on a vessel must be used to—
 
-- (a) record the fishing done from the vessel; and
-- (b) record any fish, aquatic life, or seaweed taken; and
-- (c) record any transportation of fish, aquatic life, or seaweed on the vessel (whether or not it was taken under the permit holder’s permit); and
-- (d) detect and record associated information in accordance with any requirements specified in a circular.
+- (a) record fishing and related activities, including—
+  - (i) the taking, return, abandonment, processing, or sorting of fish or other animals that are aquatic life; and
+  - (ii) transportation connected with fishing; and
+  - (iii) measures to avoid, remedy, or mitigate fishing-related mortality; and
+- (b) detect and record associated information in accordance with any requirements specified in a circular.
 
 (2) The video recording must enable the chief executive to, with reasonable accuracy and to the extent specified in a circular,—
 
 - (a) identify—
-  - (i) the type of fish, aquatic life, or seaweed taken or transported; and
+  - (i) the type of fish or other animal that is aquatic life taken or transported; and
   - (ii) the types and features of fishing gear used; and
   - (iii) any bycatch mitigation measures adopted or used; and
-- (b) estimate the size and quantity of the fish, aquatic life, or seaweed taken or transported.
+- (b) estimate the size and quantity of the fish or other animal that is aquatic life taken, returned, abandoned, processed, sorted, or transported.
 
 (3) Any requirements in a circular issued under [regulation 13(1)(f)](#DLM7328417) must be complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): replaced, on 1 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 9(2): replaced, on 1 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 <a id="DLM7328904"></a>
 
@@ -598,6 +606,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Act 2022 (2022 No 56): [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096)
 
 Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187): [regulation 15](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700952)
 
