@@ -10,9 +10,9 @@ gazetted: "2021-10-07"
 
 # Governor-General (Salary) Determination 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/308-governor-general-salary-determination-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/308-governor-general-salary-determination-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/308-governor-general-salary-determination-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/308/en/2022-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/308-governor-general-salary-determination-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/308-governor-general-salary-determination-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/308-governor-general-salary-determination-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/308/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2022
+**Version as at:** 1 November 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 <details><summary>Amendment history</summary>
 
-- Governor-General (Salary) Determination 2021: expired, on 31 October 2022, by [clause 3](#LMS559360).
+- Governor-General (Salary) Determination 2021: revoked (after expiring on 31 October 2022), on 1 November 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/274-governor-general-salary-determination-2022.md) of the Governor-General (Salary) Determination 2022 (SL 2022/274).
 
 </details>
 
@@ -109,5 +109,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Governor-General (Salary) Determination 2022 (SL 2022/274): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/274-governor-general-salary-determination-2022.md)
 
 Governor-General (Salary) Determination 2021 (LI 2021/308): [clause 3](#LMS559360)
