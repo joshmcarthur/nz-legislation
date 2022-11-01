@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 November 2022
 
 **Assent:** 10 June 1996
 
@@ -195,7 +195,7 @@ An Act to restate and reform the law relating to the management of hazardous sub
 - (a) means any control imposed by the Authority under this Act for the purpose of controlling the adverse effects of hazardous substances on people or on the environment; and
 - (b) includes, but is not limited to, classification controls, content controls, disposal controls, and ecotoxic controls
 
-**EPA notice** means a notice issued by the Authority under [Part 6](#DLM384461) or under any other provision of this Act that applies [section 76C](#DLM6582768)
+**EPA notice** means a notice issued in the *Gazette* by the Authority under [Part 6](#DLM384461), or under any provision of this Act that applies [section 76C](#DLM6582768), except a notice issued under [section 76E](#LMS777093)
 
 **explosive** means capable of sudden expansion owing to a release of internal energy; and includes the capability to generate—
 
@@ -282,6 +282,8 @@ and **explosion** has a corresponding meaning
 
 **inseparable organism** means any organism which is unable to be separated from any other organism
 
+**international regulator** means an overseas body recognised by a notice issued under [section 76E](#LMS777093)
+
 **intrinsic values**, in relation to ecosystems, means those aspects of ecosystems and their constituent parts which have value in their own right, including—
 
 - (a) their biological and genetic diversity; and
@@ -355,6 +357,8 @@ and **explosion** has a corresponding meaning
 **regional council** means a regional council within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
 **regulations** means regulations in force under this Act
+
+**related chemicals or substances** means chemicals or substances with the same or very similar active ingredients
 
 **release**, in relation to new organisms, means to allow the organism to move within New Zealand free of any restrictions other than those imposed in accordance with the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) or the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
@@ -438,8 +442,7 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **environmental medium**: inserted, on 22 December 2005, by [section 3(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) **environmentally sound disposal**: inserted, on 23 December 2004, by [section 4](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198992) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 2(1) **EPA control**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 2(1) **EPA notice**: inserted, on 5 September 2015, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 2(1) **EPA notice**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) **EPA notice**: replaced, on 1 November 2022, by [section 12(1)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522350) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 2(1) **exportation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **exposure limit**: inserted, on 22 December 2005, by [section 3(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) **exposure limit**: amended, on 1 December 2017, by [section 4(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -454,6 +457,7 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **incidentally imported new organism**: inserted, on 9 April 2008, by [section 4(2)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) **innovative medicine application**: inserted, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 2(1) **innovative TNP application**: inserted, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 2(1) **international regulator**: inserted, on 1 November 2022, by [section 12(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522350) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 2(1) **laboratory**: inserted, on 31 December 2000, by [section 3(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79506) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 2(1) **landfill**: repealed, on 1 December 2017, by [section 4(6)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **light rail vehicle**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
@@ -481,6 +485,7 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **rail vehicle**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **railway line**: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **regional council**: inserted, on 22 December 2005, by [section 3(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 2(1) **related chemicals or substances**: inserted, on 1 November 2022, by [section 12(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522350) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 2(1) **research and development**: substituted, on 22 December 2005, by [section 3(2)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) **responsible chief executive**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) **road**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
@@ -601,13 +606,13 @@ and **explosion** has a corresponding meaning
 
 <a id="DLM6582733"></a>
 
-#### 3A Transitional and savings provisions relating to amendments to Act
+#### 3A Transitional, savings, and related provisions
 
-The transitional and savings provisions set out in [Schedule 7](#DLM386828), which relate to amendments made to this Act by the [Hazardous Substances and New Organisms Amendment Act 2015](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564902), have effect for the purposes of this Act.
+The transitional, savings, and related provisions set out in [Schedule 7](#DLM386828) have effect according to their terms.
 
 <details><summary>Amendment history</summary>
 
-- Section 3A: inserted, on 5 September 2015, by [section 6](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564944) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 3A: replaced, on 1 November 2022, by [section 13](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522352) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -665,7 +670,7 @@ All persons exercising functions, powers, and duties under this Act including, b
 
 #### 8 Treaty of Waitangi
 
-All persons exercising powers and functions under this Act shall take into account the principles of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+All persons exercising powers and functions under this Act shall take into account the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)).
 
 <a id="DLM382998"></a>
 
@@ -746,7 +751,7 @@ and the Minister shall have regard to those submissions and comments.
   - (iii) the consideration and investigation of the use of environmental user charges in accordance with [section 96](#DLM384631):
 - (b) monitor and review—
   - (i) the extent to which the Act reduces adverse effects on the environment or people from hazardous substances or new organisms:
-  - (ii) the enforcement of this Act including, but not limited to, the exercise of any power under [section 103](#DLM384687) by any enforcement officer:
+  - (ii) the enforcement of this Act including, but not limited to, the exercise of any power under [section 103](#DLM384687) or [103A](#DLM7499986) by any enforcement officer:
 - (ba) carry out its enforcement functions under this Act:
 - (bb) issue certificates in accordance with [section 82](#DLM384492) and revoke certificates in accordance with [section 82C](#DLM384600):
 - (c) promote awareness of the adverse effects of hazardous substances and new organisms on people or the environment and awareness of the prevention or safe management of those effects:
@@ -766,6 +771,7 @@ and the Minister shall have regard to those submissions and comments.
 
 <details><summary>Amendment history</summary>
 
+- Section 11(1)(b)(ii): amended, on 1 November 2022, by [section 14](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522353) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 11(1)(ba): inserted, on 1 December 2017, by [section 7(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564946) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 11(1)(bb): inserted, on 1 December 2017, by [section 7(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564946) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 11(1)(fa): inserted, on 31 December 2000, by [section 5](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79518) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
@@ -931,6 +937,7 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
 
 - (a) the fixing of charges under [section 21](#DLM383141); and
 - (ab) the issuing of an EPA notice; and
+- (ac) the issuing of a notice under [section 76E](#LMS777093); and
 - (b) any power that may be delegated under subsection (2); and
 - (c) this power of delegation.
 
@@ -947,6 +954,7 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
   - (i) any employee of a person specified in [section 97](#DLM384649) with relevant experience; or
   - (ii) if there is no employee with relevant experience, any other person with relevant experience, whether or not that person is a member of the Authority:
 - (cb) the power to decide any application under [section 28](#DLM383190), if it is not publicly notified under [section 53(2)](#DLM384054), to its chief executive:
+- (cc) the power to decide any application under [section 63D](#LMS777075), if it is not publicly notified under [section 53(2)](#DLM384054) or required to be consulted on by [section 53AA(4)](#LMS777046), to its chief executive:
 - (d) the power to conduct a rapid assessment under [section 28A](#DLM383193) to its chief executive:
 - (e) the power to hear and decide any application made under [section 31](#DLM383510) to its chief executive:
 - (f) *\[Repealed\]*
@@ -978,6 +986,7 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
 
 - Section 19(1): amended, on 20 April 2010, by [section 7(1)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852888) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(1)(ab): inserted, on 5 September 2015, by [section 8(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564947) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 19(1)(ac): inserted, on 1 November 2022, by [section 15(1)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522354) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 19(1)(b): substituted, on 20 April 2010, by [section 7(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852888) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(2): amended, on 20 April 2010, by [section 7(3)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852888) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(2)(a): amended, on 20 April 2010, by [section 7(4)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852888) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
@@ -991,6 +1000,7 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
 - Section 19(2)(c): repealed, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 19(2)(ca): inserted, on 23 December 2004, by [section 6](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199400) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 19(2)(cb): inserted, on 20 April 2010, by [section 7(5)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852888) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 19(2)(cc): inserted, on 1 November 2022, by [section 15(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522354) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 19(2)(d): added, on 31 December 2000, by [section 6(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79519) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 19(2)(e): added, on 31 December 2000, by [section 6(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79519) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 19(2)(f): repealed, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -1070,6 +1080,51 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 20A: inserted, on 22 December 2005, by [section 7](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363416) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+
+</details>
+
+<a id="LMS776971"></a>
+
+#### 20B Publication of decisions
+
+(1) If the Authority makes a decision under [Part 5](#DLM383157) or [6A](#DLM384633) in respect of any application (including a request under [section 62](#DLM384404)), the Authority must—
+
+- (a) give its decision in writing, including reasons for the decision; and
+- (b) give a copy of the decision to the applicant and every person who made a submission; and
+- (c) give public notice of the decision as soon as practicable after the decision is made.
+
+(2) The Authority may withhold any information relating to transhipment applications from a public notice under this section if, in its opinion, the information could pose a risk to national safety and security.
+
+<details><summary>Amendment history</summary>
+
+- Section 20B: inserted, on 1 November 2022, by [section 4](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522327) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
+
+<a id="LMS777608"></a>
+
+#### 20C Reassessments work plan
+
+(1) The Authority must, within 12 months of the commencement of this section, develop a work plan that sets the priorities for reassessments of hazardous substances that are requested by the chief executive of the Authority.
+
+(2) When developing or updating a work plan, the Authority must take into account the criteria set out in [section 62(2)(a) to (d)](#DLM384404).
+
+(3) The work plan must include—
+
+- (a) a list of substances or groups of related chemicals or substances to be reassessed; and
+- (b) indicative time frames for the start of work by the Authority to reassess each of the listed substances or groups.
+
+(4) The Authority must ensure that the work plan—
+
+- (a) gives highest priority to the following:
+  - (i) hazardous substances that are prohibited from use under [section 64](#DLM384417):
+  - (ii) hazardous substances that are subject to restriction under [section 64A](#LMS777090); and
+- (b) is made available, free of charge, on an Internet site maintained by or on behalf of the Authority; and
+- (c) is updated no less than once each calendar year.
+
+<details><summary>Amendment history</summary>
+
+- Section 20C: inserted, on 1 November 2022, by [section 4](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522327) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -1509,6 +1564,7 @@ a hazardous substance otherwise than in containment shall, before importation or
 (2) The Authority may approve a hazardous substance under this section if the Authority is satisfied that—
 
 - (a) a substance having a similar composition and similar hazardous properties has been approved; or
+- (ab) the use of the same substance or a substance having a similar composition and similar hazardous properties has been lawfully authorised by an international regulator; or
 - (b) the substance has 1 or more hazardous properties and each hazardous property has the least degree of hazard for that property; or
 - (c) the substance has been formulated so that 1 or more of its hazardous properties has a lesser degree of hazard than any substance that has been approved under this Act.
 
@@ -1516,12 +1572,22 @@ a hazardous substance otherwise than in containment shall, before importation or
 
 (4) If the Authority does not approve a hazardous substance under this section, the application under [section 28](#DLM383190) may be determined under [section 29](#DLM383198).
 
+(5) An applicant relying on subsection (2)(ab) must provide the Authority with evidence of their right to use the information relied on in the application.
+
+(6) The Authority must not make a rapid assessment under subsection (2)(ab) if the Authority considers the application will have—
+
+- (a) significant cultural, economic, environmental, ethical, health, or international effects; or
+- (b) significant effects in an area in which the Authority lacks sufficient knowledge or expertise.
+
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 2 July 2001, by [section 9](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79522) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 28A(2)(ab): inserted, on 1 November 2022, by [section 5(1)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522328) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 28A(2)(b): amended, on 22 December 2005, by [section 10(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363420) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 28A(2)(c): added, on 22 December 2005, by [section 10(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363420) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 28A(3): amended, on 22 December 2005, by [section 10(2)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363420) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 28A(5): inserted, on 1 November 2022, by [section 5(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522328) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+- Section 28A(6): inserted, on 1 November 2022, by [section 5(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522328) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -1549,11 +1615,12 @@ a hazardous substance otherwise than in containment shall, before importation or
 
 (2) The provisions of [sections 77](#DLM384467), [77A](#DLM384471), and [77B](#DLM384473) shall apply to any substance approved by the Authority under subsection (1).
 
-(3) The Authority shall give its decision in writing, including reasons for the decision, give written notice of the decision to the applicant and every person who made a submission, and publicly notify it.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 29(2): amended, on 22 December 2005, by [section 11](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363421) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 29(3): repealed, on 1 November 2022, by [section 16](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522355) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -1653,11 +1720,12 @@ any hazardous substance shall, before importation or manufacture, apply to the A
 - (a) must include controls that provide for each of the applicable matters specified in [Schedule 3](#DLM386562); and
 - (b) may include controls that provide for any other matters in order to give effect to the purpose of this Act.
 
-(3) The Authority shall give its decision, in writing, including reasons for the decision, give written notice of the decision to the applicant and every person who made a submission, and publicly notify it.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 32(2): substituted, on 2 July 2001, by [section 13](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79528) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 32(3): repealed, on 1 November 2022, by [section 17](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522356) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -1818,13 +1886,14 @@ The Authority, when making a decision under [section 38](#DLM383529), shall have
 
 (4) Every person who releases an organism in accordance with an approval given under this section within 5 years after the date of that approval shall, unless the requirement is waived by the Authority, notify the Authority within 1 month after the date of release.
 
-(5) The Authority shall give its decision in writing, including reasons for the decision, give written notice of the decision to the applicant and every person who made a submission, and publicly notify it.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 38(1): amended, on 30 October 2003, by [section 19(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215420) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 38(2): substituted, on 30 October 2003, by [section 19(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215420) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 38(3A): inserted, on 30 October 2003, by [section 19(3)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215420) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 38(5): repealed, on 1 November 2022, by [section 18](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522357) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -2385,7 +2454,7 @@ The Authority, when making a decision under [section 45](#DLM383582), on an appl
 - (a) must include controls that provide for each of the applicable matters specified in [Schedule 3](#DLM386562); and
 - (b) may include controls that provide for any other matters in order to give effect to the purpose of this Act.
 
-(3) The Authority shall give its decision in writing, including reasons for the decision, give written notice of the decision to the applicant and every person who made a submission, and publicly notify the decision.
+(3) *\[Repealed\]*
 
 (4) In taking into account the adverse effects of the organism under subsection (1)(a)(ii), the Authority must take into account—
 
@@ -2398,6 +2467,7 @@ The Authority, when making a decision under [section 45](#DLM383582), on an appl
 - Section 45(1): amended, on 20 April 2010, by [section 13](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852896) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 45(1)(a)(ii): substituted, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 45(2): substituted, on 31 December 2000, by [section 17](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79533) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 45(3): repealed, on 1 November 2022, by [section 19](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522358) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 45(4): added, on 30 October 2003, by [section 26(3)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215444) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
 </details>
@@ -2516,7 +2586,13 @@ shall, before importation or release or use, apply to the Authority for approval
   - (ii) the requirements for the disposal of the hazardous substance and any waste products:
   - (iii) the requirements for the eradication or control of any new organism.
 
-(3) The Authority shall give its decision in writing, including reasons for the decision, give written notice of the decision to the applicant, and publicly notify it.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 48(3): repealed, on 1 November 2022, by [section 20](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522359) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
 
 <a id="DLM383599"></a>
 
@@ -2920,14 +2996,10 @@ On the expiry of an approval under [section 49F](#DLM384027) that relates to a h
   - (i) in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); or
   - (ii) in accordance with this Act.
 
-(4) The Authority shall, upon receipt of the application, notify—
+(4) The Authority must notify the Minister when it receives an application that—
 
-- (a) the Minister; and
-- (b) any department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020 and any Crown entity which, in the opinion of the Authority, is likely to have an interest in the application; and
-- (c) if the application is an application for approval of a new organism,—
-  - (i) the Department of Conservation; and
-  - (ii) any local authority (within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)) if, in the opinion of the Authority, the local authority is likely to have an interest in the application; and
-- (d) if the application is an application for approval of a hazardous substance, WorkSafe.
+- (a) is required to be publicly notified; or
+- (b) the Authority decides to publicly notify.
 
 <details><summary>Amendment history</summary>
 
@@ -2941,11 +3013,44 @@ On the expiry of an approval under [section 49F](#DLM384027) that relates to a h
 - Section 53(2): substituted, on 20 April 2010, by [section 14(3)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852897) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 53(3)(b): amended, on 7 May 1999, by [section 5](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23984) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 53(3)(c)(ii): amended, on 7 May 1999, by [section 15(b)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23994) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
-- Section 53(4)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 53(4)(b): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 53(4)(c)(ii): substituted, on 30 October 2003, by [section 32(5)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215477) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 53(4)(c)(ii): amended, on 5 September 2015, by [section 12(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564952) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 53(4)(d): inserted, on 5 September 2015, by [section 12(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564952) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 53(4): replaced, on 1 November 2022, by [section 6](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522329) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
+
+<a id="LMS777046"></a>
+
+#### 53AA Notification and consultation for applications under Part 5
+
+(1) The Authority must, when it receives an application made under a provision in [Part 5](#DLM383157), notify—
+
+- (a) any department or Crown entity that, in the opinion of the Authority, is likely to have an interest in the application; and
+- (b) if the application is an application for approval of a new organism,—
+  - (i) the Department of Conservation; and
+  - (ii) any local authority if, in the opinion of the Authority, the local authority is likely to have an interest in the application; and
+- (c) if the application is an application for approval of a hazardous substance, WorkSafe.
+
+(2) Subsections (3) to (6) apply to all applications under [sections 63A](#DLM384415), [63C](#DLM7498100), and [63D](#LMS777075).
+
+(3) The Authority may reassess an application under [section 63A](#DLM384415), [63C](#DLM7498100), or [63D](#LMS777075) without publicly notifying the reassessment in accordance with [section 53](#DLM384054).
+
+(4) The Authority must consult in accordance with subsection (5) if the Authority—
+
+- (a) does not publicly notify an application in accordance with [section 53](#DLM384054); and
+- (b) considers that the application will have—
+  - (i) significant cultural, economic, environmental, ethical, health, or international effects; or
+  - (ii) significant effects in an area in which the Authority lacks sufficient knowledge or expertise.
+
+(5) The Authority must—
+
+- (a) do everything reasonably practicable on its part to consult all persons who, in its opinion, are likely to be directly affected by the reassessment; and
+- (b) give those persons a reasonable opportunity to make submissions and comments to the Authority on the reassessment; and
+- (c) consider all submissions and comments received before approving or declining the application.
+
+(6) If the Authority is not required to consult by subsection (4), the Authority may consult any person before approving or declining the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 53AA: inserted, on 1 November 2022, by [section 7](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522331) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -3170,6 +3275,33 @@ but in all cases must ensure the matter is carried out as promptly as is reasona
 
 </details>
 
+<a id="LMS777072"></a>
+
+#### 59A Joint processing and decision making on related applications
+
+(1) This section applies if—
+
+- (a) the Authority receives related applications; and
+- (b) at least 1 of the applications is publicly notified in accordance with [section 53](#DLM384054) or required to be consulted on by [section 53AA(4)](#LMS777046); and
+- (c) the Authority considers that decisions on the applications should be made on the same date.
+
+(2) The Authority may extend a time period that applies to the processing of the related applications to ensure that—
+
+- (a) they are heard (if more than 1 application is to be heard) at the same time and place; and
+- (b) decisions on the applications are made on the same date.
+
+(3) However, the Authority may not extend the time period beyond the latest date that applies to the related applications.
+
+(4) In this section, **related applications** means applications in respect of hazardous substances (whether or not they have been approved or deemed to be approved) that are, or include, related chemicals or substances.
+
+2012 No 72 [s 44](#DLM383578)
+
+<details><summary>Amendment history</summary>
+
+- Section 59A: inserted, on 1 November 2022, by [section 8](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522335) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
+
 <a id="DLM384099"></a>
 
 #### 60 Obligation to hold hearing
@@ -3218,37 +3350,28 @@ A hearing of any application need not be held unless—
 
 <a id="DLM384404"></a>
 
-#### 62 Grounds for reassessment of a substance or organism
+#### 62 Grounds for reassessment of substance or organism
 
-(1) —
+(1) Any person (including the chief executive of the Authority) may at any time request the Authority to decide whether there are grounds for reassessing any of the following where the organism or substance has previously been assessed by the Authority:
 
-- (a) any person; or
-- (b) the chief executive of the Authority—
+- (a) any new organism in containment:
+- (b) any conditionally released new organism:
+- (c) any qualifying organism released with controls:
+- (d) any hazardous substance.
 
-may at any time request the Authority to decide whether there are grounds for reassessing any new organism in containment, any conditionally released new organism, any qualifying organism released with controls, or any hazardous substance where that organism or substance has previously been assessed by the Authority.
+(2) If a request has been made under subsection (1), the Authority may decide that grounds exist to reassess the organism or substance after taking into account—
 
-(2) Where any request has been made under subsection (1), the Authority may decide that grounds exist to reassess that substance or organism after taking into account that—
+- (a) that significant new information relating to the effects of the organism or substance has become available; or
+- (b) any change in controls under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602); or
+- (c) that another substance with similar or improved beneficial effects and reduced adverse effects has become available; or
+- (d) that information showing a significant change of use, or a significant change in the quantity manufactured, imported, or developed, has become available; or
+- (e) whether the substance has been included in the reassessments work plan required by [section 20C](#LMS777608).
 
-- (a) significant new information relating to the effects of the substance or the organism has become available; or
-- (aa) a change in any controls under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602); or
-- (b) another substance with similar or improved beneficial effects and reduced adverse effects has become available; or
-- (c) information showing a significant change of use, or a significant change in the quantity manufactured, imported, or developed has become available.
-
-(3) The Authority shall give its decision under subsection (2) in writing, with reasons, to the applicant.
-
-(4) For the purposes of subsection (1), **assessed by the Authority** means a decision under any of [sections 28A](#DLM383193), [29](#DLM383198), [32](#DLM383512), [38BA](#DLM2914227), [38C](#DLM383539), [38I](#DLM383553), [42](#DLM383571), [42A](#DLM383572), [42B](#DLM383574), [42C](#DLM2914239), [45](#DLM383582) or [48](#DLM383598) or a decision by the Minister under [section 73](#DLM384435), or a deemed assessment under [section 160A](#DLM385402).
+(3) For the purposes of subsection (1), **assessed by the Authority** means a decision under any of [sections 28A](#DLM383193), [29](#DLM383198), [32](#DLM383512), [38BA](#DLM2914227), [38C](#DLM383539), [38I](#DLM383553), [42](#DLM383571), [42A](#DLM383572), [42B](#DLM383574), [42C](#DLM2914239), [45](#DLM383582), and [48](#DLM383598) or a decision by the Minister under [section 73](#DLM384435), or a deemed assessment under [section 160A](#DLM385402).
 
 <details><summary>Amendment history</summary>
 
-- Section 62(1): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
-- Section 62(1): amended, on 30 October 2003, by [section 37(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215482) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 62(2)(aa): inserted, on 1 December 2017, by [section 16](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564956) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 62(4): amended, on 20 April 2010, by [section 16(a)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852899) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 62(4): amended, on 20 April 2010, by [section 16(b)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852899) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 62(4): amended, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
-- Section 62(4): amended, on 30 October 2003, by [section 37(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215482) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 62(4): amended, on 2 July 2001, by [section 24](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79541) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 62(4): amended, on 7 May 1999, by [section 15(c)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23994) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 62: replaced, on 1 November 2022, by [section 21](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522362) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -3256,7 +3379,7 @@ may at any time request the Authority to decide whether there are grounds for re
 
 #### 63 Reassessment
 
-(1) Any person or the chief executive of the Authority may request the Authority to proceed with a reassessment following a decision under [section 62(2)](#DLM384404).
+(1) Any person (including the chief executive of the Authority) may request the Authority to proceed with a reassessment following a decision under [section 62(2)](#DLM384404).
 
 (2) A reassessment under this section shall be deemed to be an application and shall be publicly notified in accordance with [section 53](#DLM384054) and—
 
@@ -3271,7 +3394,7 @@ may at any time request the Authority to decide whether there are grounds for re
 
 <details><summary>Amendment history</summary>
 
-- Section 63(1): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+- Section 63(1): replaced, on 1 November 2022, by [section 22](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522363) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 63(2)(a): amended, on 2 July 2001, by [section 25](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79542) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 63(2)(c): amended, on 20 April 2010, by [section 17](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853400) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 63(2)(ca): inserted, on 30 October 2003, by [section 38(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215483) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
@@ -3294,15 +3417,11 @@ may at any time request the Authority to decide whether there are grounds for re
 - (a) may vary the EPA controls that attach to a hazardous substance, or the description of a hazardous substance, or both; but
 - (b) may not revoke an approval given to a hazardous substance under this Act to import or manufacture the substance.
 
-(3) A reassessment under this section is deemed to be an application, and [sections 55 to 61](#DLM384069) apply with all necessary modifications.
+(3) A reassessment under this section is deemed to be an application, and [sections 53AA](#LMS777046) and [55 to 61](#DLM384069) apply with all necessary modifications.
 
-(4) The Authority may reassess a hazardous substance under this section without publicly notifying the reassessment in accordance with [section 53](#DLM384054).
+(4) *\[Repealed\]*
 
-(5) If the Authority does not publicly notify the reassessment in accordance with [section 53](#DLM384054), the Authority must—
-
-- (a) do everything reasonably practicable on its part to consult with all persons who, in its opinion, may be affected by the reassessment; and
-- (b) give those persons a reasonable opportunity to make submissions and comments to the Authority on the reassessment; and
-- (c) consider all submissions and comments received.
+(5) *\[Repealed\]*
 
 (6) The Authority may approve or decline an application for reassessment under this section as it considers appropriate after taking into account—
 
@@ -3317,6 +3436,9 @@ may at any time request the Authority to decide whether there are grounds for re
 
 - Section 63A: inserted, on 22 December 2005, by [section 16](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363428) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 63A(2)(a): amended, on 1 December 2017, by [section 17(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564957) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 63A(3): amended, on 1 November 2022, by [section 23(1)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522364) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+- Section 63A(4): repealed, on 1 November 2022, by [section 23(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522364) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+- Section 63A(5): repealed, on 1 November 2022, by [section 23(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522364) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 63A(7): replaced, on 1 December 2017, by [section 17(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564957) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
@@ -3363,15 +3485,11 @@ may at any time request the Authority to decide whether there are grounds for re
   - (iii) the hazard classification of a hazardous substance; but
 - (b) may not revoke an approval given to import or manufacture a hazardous substance under this Act.
 
-(3) A reassessment under this section is deemed to be an application, and [sections 55 to 61](#DLM384069) apply with all necessary modifications.
+(3) A reassessment under this section is deemed to be an application, and [sections 53AA](#LMS777046) and [55 to 61](#DLM384069) apply with all necessary modifications.
 
-(4) The Authority may reassess a hazardous substance under this section without publicly notifying the reassessment in accordance with [section 53](#DLM384054).
+(4) *\[Repealed\]*
 
-(5) If the Authority does not publicly notify the reassessment in accordance with [section 53](#DLM384054), the Authority must—
-
-- (a) do everything reasonably practicable on its part to consult with all persons who, in its opinion, may be affected by the reassessment; and
-- (b) give those persons a reasonable opportunity to make submissions and comments to the Authority on the reassessment; and
-- (c) consider all submissions and comments received.
+(5) *\[Repealed\]*
 
 (6) The Authority may approve or decline an application for reassessment under this section as it considers appropriate after taking into account—
 
@@ -3387,6 +3505,52 @@ may at any time request the Authority to decide whether there are grounds for re
 <details><summary>Amendment history</summary>
 
 - Section 63C: inserted, on 1 December 2017, by [section 18](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564958) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 63C(3): amended, on 1 November 2022, by [section 24(1)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522365) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+- Section 63C(4): repealed, on 1 November 2022, by [section 24(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522365) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+- Section 63C(5): repealed, on 1 November 2022, by [section 24(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522365) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
+
+<a id="LMS777075"></a>
+
+#### 63D Modified reassessment to align classifications
+
+(1) Despite anything to the contrary in this Act, the Authority may reassess a hazardous substance in accordance with this section if the Authority is satisfied that—
+
+- (a) a reassessment of the hazardous substance under [section 63](#DLM384411) is not appropriate because the reassessment will involve only a specific aspect of the approval; and
+- (b) the amendment is not a minor or technical amendment to which [section 67A](#DLM384423) applies; and
+- (c) the reassessment is necessary to change a hazard classification or control to align with—
+  - (i) the equivalent of a hazard classification or control that has been set by an international regulator; or
+  - (ii) a hazard classification or control of a related substance that was the subject of an Authority decision after the hazardous substance was approved by the Authority.
+
+(2) A reassessment under this section—
+
+- (a) may vary 1 or more of the following:
+  - (i) the EPA controls that attach to a hazardous substance:
+  - (ii) the description of a hazardous substance:
+  - (iii) the hazard classification of a hazardous substance; but
+- (b) may not revoke an approval given to import or manufacture a hazardous substance under this Act.
+
+(3) A reassessment under this section is treated as an application, and [sections 53AA](#LMS777046) and [55 to 61](#DLM384069) apply with all necessary modifications.
+
+(4) The Authority may approve or decline an application for reassessment under this section as it considers appropriate after taking into account—
+
+- (a) all the effects associated with the reassessment; and
+- (b) the best international practices and standards for the safe management of hazardous substances.
+
+(5) [Section 65(e)](#DLM384418) applies, with all necessary modifications, to a reassessment under this section.
+
+(6) [Sections 77](#DLM384467), [77A](#DLM384471), and [77B](#DLM384473) apply to any hazardous substance that is approved under this section and, for the purposes of this section, controls previously imposed under section 77A have effect as other specified controls under that section.
+
+(7) This section does not limit the operation of [section 77(2)(a)](#DLM384467).
+
+(8) An applicant relying on subsection (1)(c)(i) must provide the Authority with evidence of the right to use the information relied on in the application.
+
+(9) The Authority must not reassess a hazardous substance under this section more than once in a 12-month period.
+
+<details><summary>Amendment history</summary>
+
+- Section 63D: inserted, on 1 November 2022, by [section 9](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522337) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -3394,23 +3558,64 @@ may at any time request the Authority to decide whether there are grounds for re
 
 #### 64 Suspension of approvals during reassessment
 
-Where a decision to reassess any hazardous substance has been publicly notified under [section 63(2)](#DLM384411), and the Authority has reasonable cause to believe that there is significant actual or imminent danger to human health or safety or the environment from the continued use of the substance, the Authority, by notice in the *Gazette*, may direct that any further use of the substance is prohibited until such time as a decision has been made following the reassessment.
+Where an application to reassess any hazardous substance has been publicly notified under [section 63(2)](#DLM384411), and the Authority has reasonable cause to believe that there is significant actual or imminent danger to human health or safety or the environment from the continued use of the substance, the Authority, by notice in the *Gazette*, may direct that any further use of the substance is prohibited until such time as a decision has been made following the reassessment.
+
+<details><summary>Amendment history</summary>
+
+- Section 64: amended, on 1 November 2022, by [section 25](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS644411) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
+
+<a id="LMS777090"></a>
+
+#### 64A Temporary restriction of use during reassessment
+
+(1) The Authority may, by notice in the *Gazette*, restrict the use of a hazardous substance in accordance with this section if—
+
+- (a) a decision under [section 62(2)](#DLM384404) that grounds exist to reassess the hazardous substance has been publicly notified; and
+- (b) the Authority has not approved or declined a reassessment application relating to the decision under [section 62(2)](#DLM384404), or no application for reassessment has been made; and
+- (c) the Authority has reasonable cause to believe that there is actual or likely danger to human health or safety or the environment from the use of the substance; and
+- (d) the Authority has consulted the persons who the Authority considers are likely to be directly affected by the restriction of use.
+
+(2) The notice—
+
+- (a) may prohibit the use of a hazardous substance in specified circumstances or places, or by specified classes of persons; but
+- (b) must not prohibit the use of the hazardous substance generally.
+
+(3) The notice—
+
+- (a) must identify the nature of the restriction, including any conditions, on the use of the hazardous substance; and
+- (b) remains in force until the earliest of the following:
+  - (i) the date on which the Authority approves or declines a reassessment application relating to the hazardous substance:
+  - (ii) the date on which the applicant withdraws a reassessment application relating to the hazardous substance:
+  - (iii) the date that is 1 year after the date of notification in the *Gazette* if no reassessment application relating to the grounds decision under [section 62(2)](#DLM384404) has been lodged with the Authority for the substance by that date.
+
+(4) The Authority must publish the notice on an Internet site maintained by or on behalf of the Authority as soon as practicable after the notice has been published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 64A: inserted, on 1 November 2022, by [section 10](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522339) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
 
 <a id="DLM384418"></a>
 
 #### 65 No compensation following reassessment
 
-Where any hazardous substance or new organism is reassessed in accordance with [section 63](#DLM384411), [63A](#DLM384415), or [63C](#DLM7498100) or a group standard is amended or revoked under [section 96B(3)](#DLM384637), no compensation shall be payable to any person for any loss where the Authority—
+Where any hazardous substance or new organism is reassessed in accordance with [section 63](#DLM384411), [63A](#DLM384415), [63C](#DLM7498100), or [63D](#LMS777075), or a restriction is imposed under [section 64A](#LMS777090), or a group standard is amended or revoked under [section 96B(3)](#DLM384637), no compensation shall be payable to any person for any loss where the Authority—
 
 - (a) declines to allow any further importation or manufacture of that substance; or
 - (b) declines to approve the release of any new organism from containment; or
 - (c) declines to approve any further importation, field testing, or development of any new organism in containment; or
 - (d) suspends any approval in accordance with [section 64](#DLM384417); or
-- (e) varies the controls on any substance or organism.
+- (e) varies the controls on any substance or organism; or
+- (f) imposes a restriction under [section 64A](#LMS777090).
 
 <details><summary>Amendment history</summary>
 
+- Section 65: amended, on 1 November 2022, by [section 26(1)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522366) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 65: amended, on 1 December 2017, by [section 19](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564960) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 65(f): inserted, on 1 November 2022, by [section 26(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522366) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -3520,7 +3725,7 @@ The Authority may, of its own motion, amend any approval given by it under this 
 - (a) significant cultural, economic, environmental, ethical, health, international, or spiritual effects; or
 - (b) significant effects in an area in which the Authority lacks sufficient knowledge or experience.
 
-(1A) However, a direction under this section applies to an application that relates to any hazardous substances only if the application is one referred to in [section 53](#DLM384054).
+(1A) However, a direction under this section applies to an application that relates to any hazardous substances only if the application is one to which [section 53(4)](#DLM384054) applies.
 
 (2) The direction shall include the Minister's reasons for giving it.
 
@@ -3534,6 +3739,7 @@ The Authority may, of its own motion, amend any approval given by it under this 
 
 - Section 68(1): substituted, on 30 October 2003, by [section 39](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215484) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 68(1A): inserted, on 1 December 2017, by [section 21](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564963) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 68(1A): amended, on 1 November 2022, by [section 27](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522367) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 68(2A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(2B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -3924,6 +4130,37 @@ The Authority may, in accordance with [section 76C](#DLM6582768), issue an EPA n
 <details><summary>Amendment history</summary>
 
 - Section 76D: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS777093"></a>
+
+#### 76E Authority may recognise overseas bodies as international regulators
+
+(1) The Authority may, by notice in the *Gazette*, recognise 1 or more overseas bodies as international regulators for the purposes of [sections 28A](#DLM383193) and [63D](#LMS777075).
+
+(2) Before recognising an overseas body, the Authority must—
+
+- (a) publicly notify its intention to issue the notice; and
+- (b) give interested persons a reasonable time, which must be specified in the notification published under paragraph (a), to make submissions on the proposal; and
+- (c) consult any persons, representative groups within the hazardous substances industry or elsewhere, government departments, WorkSafe, and Crown entities whom the Authority considers appropriate in each case.
+
+(3) The Authority must not recognise an overseas body unless the Authority has considered whether—
+
+- (a) the body operates in a manner comparable to the Authority in regulating hazardous substances; and
+- (b) the legislative regime regulating hazardous substances in which the body operates is comparable to this Act; and
+- (c) the information from the body is readily accessible by the Authority.
+
+(4) The Authority may amend a notice made under this section—
+
+- (a) to recognise, or revoke recognition of, 1 or more overseas bodies as international regulators—
+  - (i) in accordance with subsections (1) and (2); and
+  - (ii) having considered the criteria in subsection (3)(a) to (c); and
+- (b) without complying with subsections (2) and (3), if it considers that the amendment is minor in effect or corrects a minor or technical error.
+
+<details><summary>Amendment history</summary>
+
+- Section 76E: inserted, on 1 November 2022, by [section 11](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522341) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -5267,6 +5504,7 @@ Subject to the rights of appeal in [section 125](#DLM384977), any person on whom
   - (iv) any prohibition specified in any regulations; or
   - (v) any controls specified in any regulations or an EPA notice relating to a hazardous substance; or
   - (vi) any requirement to obtain a certificate specified in any regulations or an EPA notice; or
+  - (vii) any restriction imposed on the use of a hazardous substance under [section 64A](#LMS777090); or
 - (ea) fails to comply with a condition on a permission granted under [section 95A](#DLM384626); or
 - (eb) fails to comply with a condition imposed under [section 96B(1)(b)](#DLM384637) on an identified group of hazardous substances or products; or
 - (f) fails to comply with any compliance order served under [section 107](#DLM384900); or
@@ -5287,6 +5525,7 @@ Subject to the rights of appeal in [section 125](#DLM384977), any person on whom
 - Section 109(1)(b): amended, on 7 May 1999, by [section 9](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23988) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 109(1)(da): inserted, on 5 September 2015, by [section 43(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565005) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 109(1)(e): replaced, on 1 December 2017, by [section 43(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565005) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 109(1)(e)(vii): inserted, on 1 November 2022, by [section 28](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522368) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 109(1)(ea): inserted, on 24 March 2004, by [section 7](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239410) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
 - Section 109(1)(ea): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 109(1)(eb): inserted, on 22 December 2005, by [section 29](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363472) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
@@ -5430,7 +5669,12 @@ In [sections 111 to 113](#DLM384915)—
 
 #### 114 Penalties
 
-(1) Every person who commits an offence against paragraph (a) or paragraph (aa) or paragraph (b) or paragraph (c) or paragraph (d) or paragraph (e) or paragraph (ea) or paragraph (eb) of [section 109(1)](#DLM384904) is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $500,000 and, if the offence is a continuing one, to a further fine not exceeding $50,000 for every day or part of a day during which the offence has continued.
+(1) Every person who commits an offence against paragraph (a) or paragraph (aa) or paragraph (b) or paragraph (c) or paragraph (d) or paragraph (da) or paragraph (e)(i) to (vi) or paragraph (ea) or paragraph (eb) of [section 109(1)](#DLM384904) is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $500,000 and, if the offence is a continuing one, to a further fine not exceeding $50,000 for every day or part of a day during which the offence has continued.
+
+(1A) Every person who commits an offence against [section 109(1)(e)(vii)](#DLM384904) is liable on conviction,—
+
+- (a) in the case of a natural person, to a fine not exceeding $50,000:
+- (b) in the case of a person other than a natural person, to a fine not exceeding $100,000.
 
 (2) Every person who commits an offence against paragraph (f) or paragraph (g) or paragraph (h) or paragraph (i) of [section 109(1)](#DLM384904), or [section 156(1)](#DLM385183), is liable on conviction to a fine not exceeding $50,000 and, if the offence is a continuing one, to a further fine not exceeding $5,000 for every day or part of a day during which the offence has continued.
 
@@ -5453,10 +5697,12 @@ or to pay the costs of doing so.
 
 <details><summary>Amendment history</summary>
 
+- Section 114(1): amended, on 1 November 2022, by [section 29(1)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522369) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 114(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 114(1): amended, on 22 December 2005, by [section 30](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363473) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 114(1): amended, on 23 December 2004, by [section 13](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199413) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 114(1): amended, on 24 March 2004, by [section 8](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239411) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 114(1A): inserted, on 1 November 2022, by [section 29(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522369) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 114(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 114(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 114(6A): inserted, on 30 October 2003, by [section 51](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215803) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
@@ -6168,8 +6414,8 @@ whichever is the sooner.
 
 (1) When a hazardous substance or new organisms emergency has been declared under [section 136](#DLM384998), any enforcement officer may—
 
-- (a) enter any premises or any dwelling at any time without complying with the provisions of [section 103](#DLM384687) or [section 119](#DLM384930):
-- (b) exercise any of the powers set out in [section 103](#DLM384687):
+- (a) enter any premises or any dwelling at any time without complying with the provisions of [section 103](#DLM384687), [103A](#DLM7499986), or [119](#DLM384930):
+- (b) exercise any of the powers set out in [section 103](#DLM384687) or [103A](#DLM7499986):
 - (c) exercise any of the powers set out in [section 119(5)](#DLM384930):
 - (d) direct any person to stop any activity which may contribute to the emergency:
 - (e) request any person, either verbally or in writing, to take any action to prevent or limit the extent of the emergency:
@@ -6183,6 +6429,8 @@ whichever is the sooner.
 
 <details><summary>Amendment history</summary>
 
+- Section 137(1)(a): amended, on 1 November 2022, by [section 30(1)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522370) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+- Section 137(1)(b): amended, on 1 November 2022, by [section 30(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522370) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 - Section 137(1)(b): amended, on 7 May 1999, by [section 15(e)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23994) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 
 </details>
@@ -10146,13 +10394,24 @@ An evaluation should be undertaken regarding possible control measures for chemi
 
 <a id="DLM386828"></a>
 
-## Schedule 7 Transitional and savings provisions relating to amendments to Act
+## Schedule 7 Transitional, savings, and related provisions
 
 [s 3A](#DLM6582733)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7: replaced, on 5 September 2015, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Schedule 7 heading: replaced, on 1 November 2022, by [section 31(1)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522374) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
+
+<a id="LMS777582"></a>
+
+## Part 1 Provisions relating to Hazardous Substances and New Organisms Amendment Act 2015
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 1 heading: inserted, on 1 November 2022, by [section 31(2)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522374) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -10338,8 +10597,6 @@ Subsections (1) and (2) of [section 76C](#DLM6582768) are satisfied in relation 
 
 #### 9 Expiry of clause 8
 
-[Clause 8](#DLM7503978) expires at the close of 3 years after the commencement of this schedule and is then repealed.
-
 2020-12-01
 
 [Hazardous Substances and New Organisms Act 1996](#DLM381221)
@@ -10348,7 +10605,67 @@ Clause 8 of Schedule 7 expires and is repealed on this date.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 9: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Schedule 7 clause 9: repealed, on 1 November 2022, by [section 31(4)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522374) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="LMS777591"></a>
+
+## Part 2 Provisions relating to Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 2: inserted, on 1 November 2022, by [section 31(3)(a)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522374) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
+
+<a id="LMS777587"></a>
+
+#### 10 Interpretation
+
+In this Part, **commencement date** means the day on which this Part comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 10: inserted, on 1 November 2022, by [section 31(3)(a)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522374) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
+
+<a id="LMS777588"></a>
+
+#### 11 Application of requirements in section 53AA
+
+[Section 53AA(2) to (6)](#LMS777046) applies only in respect of applications for reassessment lodged on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 11: inserted, on 1 November 2022, by [section 31(3)(a)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522374) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
+
+<a id="LMS777589"></a>
+
+#### 12 Pre-enactment action relating to notice made under section 76E
+
+Subsections (2) and (3) of [section 76E](#LMS777093) are satisfied in relation to a notice if the Authority took action of the kind described in those subsections before their commencement (including before their enactment) for the purpose of facilitating the issue of the notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 12: inserted, on 1 November 2022, by [section 31(3)(a)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522374) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
+
+</details>
+
+<a id="LMS777590"></a>
+
+#### 13 Penalty in respect of section 109(1)(da)
+
+A person is not liable to the penalty under [section 114(1)](#DLM384918) in respect of an offence committed against [section 109(1)(da)](#DLM384904) before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 13: inserted, on 1 November 2022, by [section 31(3)(a)](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522374) of the Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022 (2022 No 57).
 
 </details>
 
@@ -10559,6 +10876,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522316) (2022 No 57)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
