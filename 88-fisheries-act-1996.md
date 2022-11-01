@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 November 2022
 
 **Assent:** 13 August 1996
 
@@ -240,12 +240,17 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 **fisheries resources** means any 1 or more stocks or species of fish, aquatic life, or seaweed
 
-**fisheries services** means outputs produced for the purpose of this Act or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) as agreed between the Minister and the chief executive; and includes—
+**fisheries services** means outputs produced for the purpose of this Act as agreed between the Minister and the chief executive; and includes—
 
 - (a) the management of fisheries resources, fishing and fish farming:
 - (b) the enforcement of provisions relating to fisheries resources, fishing, and fish farming:
 - (c) research relating to fisheries resources, fishing, and fish farming, including stock assessment and the effects of fishing and fish farming on the aquatic environment:
-- (d) the performance or exercise, by the Minister or the chief executive or any other person, of a function, duty, or power conferred or imposed relating to fisheries resources, fishing, or fish farming (including any observer performing or exercising a function, duty, or power in accordance with the observer programme)
+- (d) the performance or exercise, by the Minister or the chief executive or any other person, of a function, duty, or power conferred or imposed relating to fisheries resources, fishing, or fish farming (including any observer performing or exercising a function, duty, or power in accordance with the observer programme):
+- (e) the provision, installation, and maintenance of electronic and other equipment on fishing vessels to observe fishing and related activities, including—
+  - (i) the return, abandonment, processing, or sorting of fish:
+  - (ii) transportation connected with fishing:
+  - (iii) measures to avoid, remedy, or mitigate fishing-related mortality:
+- (f) the submission, storage, and review of electronic and other data from activities described in paragraph (e)
 
 **fishery officer** means—
 
@@ -666,10 +671,13 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **Fish Stocks Agreement**: inserted, on 1 October 2000, by [section 2](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41070) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) **fisheries services**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **fisheries services**: amended, on 1 January 2005, by [section 4(2)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) **fisheries services**: amended, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 2(1) **fisheries services** paragraph (c): amended, on 1 January 2005, by [section 4(3)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) **fisheries services** paragraph (d): amended, on 8 August 2014, by [section 10](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794441) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 2(1) **fisheries services** paragraph (e): inserted, on 1 November 2022, by [section 4(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675040) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 2(1) **fisheries services** paragraph (f): inserted, on 1 November 2022, by [section 4(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675040) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 2(1) **fishing year** paragraph (a): amended, on 23 June 1998, by [section 2(1)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427235) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 2(1) **fishing year** paragraph(aa): inserted, on 1 July 2000, by [section 5](../2000/20-fisheries-amendment-act-2000.md#DLM56903) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 2(1) **fishing year** paragraph (aa): inserted, on 1 July 2000, by [section 5](../2000/20-fisheries-amendment-act-2000.md#DLM56903) of the Fisheries Amendment Act 2000 (2000 No 20).
 - Section 2(1) **foreign-owned New Zealand fishing vessel**: amended, on 1 May 2016, by [section 7](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794422) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) **Foveaux Strait dredge oyster**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) **Foveaux Strait dredge oyster fishery**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
@@ -3636,18 +3644,41 @@ the Minister may determine how the additional annual catch entitlement is to be 
 
 #### 72 Dumping of fish prohibited
 
-(1) No commercial fisher shall return to or abandon in the sea or any other waters any fish, aquatic life, or seaweed of legal size, or for which no legal size is set, that is subject to the quota management system.
+(1) A commercial fisher must not return to or abandon in the sea or any other waters any fish or other animal that is aquatic life that is subject to the quota management system, except as provided in subsection (2) or (3).
 
-(2) Subsection (1) does not apply if the stock is listed in [Schedule 6](#DLM401761) and the commercial fisher complies with the requirements set out in that schedule.
+(2) A commercial fisher who takes any fish or other animal that is aquatic life subject to the quota management system must, if required by an instrument made under [section 72A(2)(c)](#LMS777158),—
 
-(3) Any commercial fisher who takes any fish, aquatic life, or seaweed subject to the quota management system that is not of legal size shall immediately return that fish, aquatic life, or seaweed, whether alive or dead, to the sea or waters from which the fish, aquatic life, or seaweed was taken.
+- (a) immediately return it to, or abandon it in, the sea or waters from which it was taken; and
+- (b) comply with the conditions and requirements (if any) specified in that instrument.
 
-(4) Every person commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820) who contravenes subsection (1) or subsection (3).
+(3) A commercial fisher who takes any fish or other animal that is aquatic life subject to the quota management system may return it to, or abandon it in, the sea or waters from which it was taken if—
+
+- (a) the return is permitted by an instrument made under [section 72A(2)(a) or (b)](#LMS777158); and
+- (b) they comply with the conditions and requirements (if any) specified in that instrument.
+
+(4) Every person commits an offence and is liable to the applicable penalty imposed by [section 252(3A), (5)(ba), or (5A)](#DLM398820) if the person,—
+
+- (a) in contravention of subsection (1), in respect of fish or another animal that is aquatic life not listed in an instrument made under [section 72A(2)(c)](#LMS777158), returns or abandons—
+  - (i) 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+  - (ii) more than 50 fish or other animals that are aquatic life in any 24-hour period; or
+- (b) in contravention of subsection (2)(a), fails to return or abandon—
+  - (i) 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+  - (ii) more than 50 fish or other animals that are aquatic life in any 24-hour period; or
+- (c) in contravention of subsection (2)(b), fails to comply with conditions or requirements in respect of the return or abandonment of—
+  - (i) 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+  - (ii) more than 50 fish or other animals that are aquatic life in any 24-hour period; or
+- (d) in contravention of subsection (3)(b), fails to comply with conditions or requirements in respect of the return or abandonment of—
+  - (i) 50 or fewer fish or other animals that are aquatic life in any 24-hour period; or
+  - (ii) more than 50 fish or other animals that are aquatic life in any 24-hour period.
 
 (5) Without limiting the application of [section 241](#DLM398695), it is a defence to any offence under subsection (4) if—
 
 - (a) the return was a return of parts of fish, aquatic life, or seaweed lawfully processed on a vessel; or
 - (b) the fish, aquatic life, or seaweed was returned or abandoned to ensure the safety of the vessel or any crew member; or
+- (ba) the commercial fisher believed on reasonable grounds that the return or abandonment of the fish or other animal that is aquatic life was necessary to ensure the safety of—
+  - (i) a marine mammal (as defined in [section 2(1)](../1978/80-marine-mammals-protection-act-1978.md#DLM25116) of the Marine Mammals Protection Act 1978); or
+  - (ii) fish of the species of *Chordata* listed in [Schedule 7A](../1953/31-wildlife-act-1953.md#DLM278598) of the Wildlife Act 1953 as Chondrichthyes (cartilaginous fishes); or
+  - (iii) any other protected species specified by the Minister in an instrument made under this paragraph.
 - (c) the following provisions were complied with, namely,—
   - (i) a fishery officer or observer was present when the fish, aquatic life, or seaweed was taken; and
   - (ii) the fishery officer or observer authorised the return or abandonment of the fish, aquatic life, or seaweed; and
@@ -3656,11 +3687,24 @@ the Minister may determine how the additional annual catch entitlement is to be 
 
 (6) Any fish, aquatic life, or seaweed returned or abandoned in accordance with subsection (5)(c) shall be included in the commercial fisher's reported catch for the purposes of [section 76](#DLM396546).
 
-(7) The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, add or omit from [Schedule 6](#DLM401761) the name of any stock, or amend any provision in that schedule or add new provisions to that schedule.
+(7) In proceedings for an offence relating to a contravention of subsection (4),—
 
-(8) An order under subsection (7) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+- (a) the prosecutor need not assert in the charging document that the exceptions set out in subsection (2) or (3) or the defence in subsection (5)(ba) do not apply; and
+- (b) the burden of proving that any of the exceptions set out in subsection (2) or (3) or the defence in subsection (5)(ba) applies lies on the defendant.
+
+(8) An instrument made under subsection (5)(ba)(iii) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1983 No 14 [s 28ZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (8)** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 **Example**
 
@@ -3674,7 +3718,66 @@ the Minister may determine how the additional annual catch entitlement is to be 
 
 <details><summary>Amendment history</summary>
 
-- Section 72(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 72(1): replaced, on 1 November 2022, by [section 5(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675056) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 72(2): replaced, on 1 November 2022, by [section 5(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675056) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 72(3): replaced, on 1 November 2022, by [section 5(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675056) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 72(4): replaced, on 1 November 2022, by [section 5(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675056) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 72(5)(ba): inserted, on 1 November 2022, by [section 5(2)](../2022/56-fisheries-amendment-act-2022.md#LMS675056) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 72(7): replaced, on 1 November 2022, by [section 5(3)](../2022/56-fisheries-amendment-act-2022.md#LMS675056) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 72(8): replaced, on 1 November 2022, by [section 5(3)](../2022/56-fisheries-amendment-act-2022.md#LMS675056) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS777158"></a>
+
+#### 72A Minister may require or permit fish or other animal that is aquatic life to be returned or abandoned
+
+(1) The Minister may make instruments for the purposes of [section 72(2) or (3)](#DLM396514) in accordance with this section.
+
+(2) An instrument made under this section may—
+
+- (a) permit a stock or species to be returned to or abandoned in the sea or other waters from which it was taken if the Minister is satisfied that the stock or species has an acceptable likelihood of survival if returned or abandoned in the manner specified by the instrument; or
+- (b) permit a stock or species to be returned to or abandoned in the sea or other waters from which it was taken if the Minister is satisfied that the stock or species—
+  - (i) would damage other stocks or species taken by the commercial fisher if retained (for example, an ammoniating species); or
+  - (ii) is damaged as a result of unavoidable circumstances (for example, diseased or predated fish); or
+- (c) require a stock or species to be returned to or abandoned in the sea or other waters from which it was taken if the Minister is satisfied that the return or abandonment is for a biological, a fisheries management, or an ecosystem purpose and the stock or species has an acceptable likelihood of survival if returned or abandoned in the manner specified by the instrument.
+
+(3) In considering the acceptable likelihood of survival of a stock or species under subsection (2)(a), the Minister must have regard to—
+
+- (a) the sustainability of the stock or species; and
+- (b) the method by which the stock or species is taken; and
+- (c) the handling practices for the stock or species taken; and
+- (d) the social, cultural, and economic factors that the Minister considers relevant.
+
+(4) The instrument may also—
+
+- (a) provide that it applies to the stocks or species, or classes of stocks or species, specified in the instrument by reference to size, weight, or other physical characteristics:
+- (b) provide that it applies in relation to—
+  - (i) the fishing methods, the use of fishing gear, or in the circumstances specified in the instrument; or
+  - (ii) the classes of fishing methods, fishing gear, or circumstances specified in the instrument:
+- (c) impose conditions and requirements that the Minister considers appropriate.
+
+(5) An instrument made under this section may be amended, replaced, or revoked.
+
+(6) Before making, amending, replacing, or revoking an instrument under this section, the Minister must consult any persons or organisations that the Minister considers are representative of the classes of persons having an interest in the proposed action.
+
+(7) The decision to make an instrument under this section must be notified in the *Gazette*.
+
+(8) An instrument made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 72A: inserted, on 1 November 2022, by [section 6](../2022/56-fisheries-amendment-act-2022.md#LMS675059) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -5895,7 +5998,7 @@ An application for a high seas fishing permit—
 - (k) the conduct of specified programmes of fisheries research:
 - (l) the marking of the vessel and other means for its identification:
 - (m) the placing of observers on the vessel and the payment of any associated prescribed fees and charges by the permit holder:
-- (n) the installation and maintenance of equipment to monitor fishing or transportation under the permit and the payment of any associated prescribed fees and charges by the permit holder:
+- (n) the provision, installation, and maintenance of electronic and other equipment to observe any fishing and related activities described in paragraph (e) of the definition of fisheries services in [section 2(1)](#DLM394199), and the payment of any associated prescribed fees and charges by the permit holder:
 - (o) the installation on the vessel and the maintenance of any automatic location communicator or other equipment for the identification and location of the vessel, and of adequate navigational equipment to enable the vessel to fix its position, and the payment of any associated prescribed fees and charges by the permit holder:
 - (p) the carriage on board the vessel of specified charts, publications, and instruments:
 - (q) the disposal of fish, aquatic life, and seaweed:
@@ -5913,6 +6016,7 @@ An application for a high seas fishing permit—
 <details><summary>Amendment history</summary>
 
 - Section 113K: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113K(1)(n): replaced, on 1 November 2022, by [section 7](../2022/56-fisheries-amendment-act-2022.md#LMS675060) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -9321,7 +9425,7 @@ In this subpart, unless the context otherwise requires,—
 - (c) the day on which any observer who is present on the vessel concerned, after the owner, operator, or master is issued with the certificate or notified of the revocation, certifies that the current catch of the vessel has been recorded by that observer:
 - (d) such earlier date as may be agreed between the chief executive and the owner, operator, or master of the vessel.
 
-(5) The chief executive may, for any purpose referred to in [section 59(6A)](#DLM396334) or [section 368A(11)](#DLM400740) of this Act or [section 28W(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, by notice in the *Gazette* or where appropriate by notice to an individual fisher or other person affected,—
+(5) The chief executive may, for any purpose referred to in [section 59(6A)](#DLM396334) or [section 368A(11)](#DLM400740) of this Act, by notice in the *Gazette* or where appropriate by notice to an individual fisher or other person affected,—
 
 - (a) set conversion factors for translating numbers of Foveaux Strait dredge oysters into weights, or vice versa:
 - (b) specify the circumstances in which or purpose for which any such Foveaux Strait dredge oyster conversion factors may or must be used, including the making of returns and records.
@@ -9334,6 +9438,7 @@ In this subpart, unless the context otherwise requires,—
 
 - Section 188(1): amended, on 23 June 1998, by [section 18](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427252) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 188(5): added, on 1 April 1998, by [section 7](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424421) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 188(5): amended, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 188(6): added, on 1 April 1998, by [section 7](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424421) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 
 </details>
@@ -9409,7 +9514,11 @@ The following persons shall keep such accounts and records, and provide to the c
 
 (1A) In this section and [section 192](#DLM398390), **commercial fisher** includes a person who holds a high seas fishing permit issued under [section 113H](#DLM397340).
 
-(1) No commercial fisher may sell or otherwise dispose of fish, aquatic life, or seaweed, taken by the commercial fisher in that capacity, except to a licensed fish receiver or as provided in subsection (2) or subsection (5).
+(1) No commercial fisher may sell or otherwise dispose of fish, aquatic life, or seaweed, taken by the commercial fisher in that capacity, except—
+
+- (a) to a licensed fish receiver; or
+- (b) as provided in subsection (2) or (5); or
+- (c) by an approved alternative method of disposal in accordance with regulations made under [section 297](#DLM399599).
 
 (2) Any commercial fisher may sell or otherwise dispose of, in any one transaction, not more than—
 
@@ -9445,6 +9554,7 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 <details><summary>Amendment history</summary>
 
 - Section 191(1A): inserted, on 1 October 2001, by [section 18(1)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41959) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(1): replaced, on 1 November 2022, by [section 8](../2022/56-fisheries-amendment-act-2022.md#LMS675061) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 191(2)(b): substituted, on 1 April 1998, by [section 8](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424422) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 191(2)(ba): inserted, on 1 April 1998, by [section 8](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424422) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 191(5)(c): amended, on 1 October 2001, by [section 18(2)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41959) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
@@ -9483,7 +9593,8 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 
 - (a) a commercial fisher in a transaction referred to in [section 191(2)](#DLM398383); or
 - (b) a licensed fish receiver; or
-- (c) a fish farmer.
+- (c) a fish farmer; or
+- (d) a person using an approved method of disposal in accordance with regulations made under [section 297](#DLM399599).
 
 (6) Every person commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820) who contravenes any provision of subsections (1) to (5).
 
@@ -9519,6 +9630,7 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 <details><summary>Amendment history</summary>
 
 - Section 192(3): repealed, on 1 January 2005, by [section 9](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324307) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 192(5)(d): inserted, on 1 November 2022, by [section 9](../2022/56-fisheries-amendment-act-2022.md#LMS675062) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 192(6A): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 192(10)(b): amended, on 1 October 2001, by [section 23](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92749) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 
@@ -10368,11 +10480,15 @@ the master of the vessel or, in the case of transhipment, the master of each ves
 
 #### 227A Installation and maintenance of equipment on vessels may be required
 
-The chief executive may require, in relation to any vessel, that specified equipment to observe fishing and transportation be installed and maintained on the vessel in accordance with regulations made under [section 297(1)(ca)](#DLM399599).
+(1) The chief executive may require, in relation to any vessel, that specified equipment to observe fishing and related activities described in paragraph (e) of the definition of fisheries services in [section 2(1)](#DLM394199) be installed and maintained on the vessel in accordance with regulations made under [section 297(1)(ca)](#DLM399599).
+
+(2) Subsection (1) includes power to require that specified equipment be operated throughout or at any time during a vessel’s voyage.
 
 <details><summary>Amendment history</summary>
 
 - Section 227A: inserted, on 8 August 2014, by [section 13](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794445) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 227A(1): amended, on 1 November 2022, by [section 10(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675064) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 227A(2): inserted, on 1 November 2022, by [section 10(2)](../2022/56-fisheries-amendment-act-2022.md#LMS675064) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -10874,7 +10990,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 (3) Every person convicted of an offence against any of the following provisions of this Act is liable to a fine not exceeding $250,000:
 
 - (a) *\[Repealed\]*
-- (b) [section 72(4)](#DLM396514) (unlawfully dumping fish):
+- (b) *\[Repealed\]*
 - (c) [section 78(10)](#DLM396562) (fishing in breach of condition of permit or condition imposed by chief executive):
 - (ca) [section 78A(8)](#DLM396569) (fishing in breach of condition imposed on person who is in substance the same person):
 - (cb) [section 78A(9)](#DLM396569) (fishing under permit of different person in order to avoid conditions imposed on own permit):
@@ -10901,12 +11017,15 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - (p) [section 296ZC(3)(a)](#DLM399583) (failure by an approved service delivery organisation to supply information to the Minister):
 - (q) [section 296ZD(2)](#DLM399585) (failure by an approved service delivery organisation to have information audited).
 
+(3A) Every person convicted, whether in the same or separate proceedings, of 2 or more offences against [section 72(4)(a), (b), (c), or (d)](#DLM396514) (unlawfully returning, abandoning, or retaining fish or other animals that are aquatic life in any 24-hour period) committed within a period of 3 years is liable to a fine not exceeding $250,000 in respect of the second offence and each subsequent offence committed within that period.
+
 (4) Every person convicted of an offence against [section 257(2)](#DLM399312) (prohibition of fishing activity in case of reoffending) is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $100,000.
 
 (5) Every person convicted of an offence against any of the following provisions of this Act is liable to a fine not exceeding $100,000:
 
 - (a) [section 15(6)](#DLM395524) (fishing in contravention of a fishing-related mortality measures notice):
 - (b) [section 16(6)](#DLM395525) (fishing in contravention of emergency measures):
+- (ba) [section 72(4)(a)(ii), (b)(ii), (c)(ii), or (d)(ii)](#DLM396514) (unlawfully returning, abandoning, or retaining more than 50 fish or other animals that are aquatic life in any 24-hour period):
 - (c) [section 74(12)](#DLM396517) (fishing without a minimum holding of annual catch entitlement):
 - (d) [section 92(6)](#DLM396929) (breach of condition on fishing permit):
 - (e) [section 97(11)](#DLM396952) (breach of condition on special permit):
@@ -10926,6 +11045,8 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - (la) [sections 312](#DLM399965) and [313](#DLM399967) (taking scallops outside of season or fishery, or when fishery closed):
 - (m) [section 368A](#DLM400740) (taking Foveaux Strait dredge oyster outside season or from prohibited area):
 - (o) [section 369](#DLM400746) (taking Northland scallops outside fishery season).
+
+(5A) Every person convicted of an offence against [section 72(4)(a)(i), (b)(i), (c)(i), or (d)(i)](#DLM396514) (unlawfully returning, abandoning, or retaining 50 or fewer fish or other animals that are aquatic life in any 24-hour period) is liable to a fine not exceeding $10,000.
 
 (6) Every person convicted of an offence against any of the following provisions is liable to a fine not exceeding $5,000:
 
@@ -10947,6 +11068,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - Section 252(1)(e): added, on 1 October 2001, by [section 58(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(1)(f): added, on 1 October 2001, by [section 58(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)(a): repealed, on 1 October 2001, by [section 58(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 252(3)(b): repealed, on 1 November 2022, by [section 11(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675065) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 252(3)(c): substituted, on 1 October 2001, by [section 23(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112722) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(3)(ca): substituted, on 1 October 2001, by [section 23(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112722) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(3)(cb): inserted, on 1 October 2001, by [section 23(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112722) of the Fisheries Amendment Act 2001 (2001 No 65).
@@ -10962,6 +11084,8 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - Section 252(3)(o): added on 1 October 2001, by [section 58(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)(p): added on 1 October 2001, by [section 58(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)(q): added on 1 October 2001, by [section 58(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 252(3A): inserted, on 1 November 2022, by [section 11(2)](../2022/56-fisheries-amendment-act-2022.md#LMS675065) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 252(5)(ba): inserted, on 1 November 2022, by [section 11(3)](../2022/56-fisheries-amendment-act-2022.md#LMS675065) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 252(5)(ga): inserted, on 8 August 2014, by [section 6](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794419) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 252(5)(h): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(5)(ha): inserted, on 1 October 2001, by [section 21(2)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427255) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
@@ -10974,6 +11098,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - Section 252(5)(la): inserted, on 1 October 2001, by [section 21(3)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427255) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(5)(m): added, on 1 April 1998, by [section 9](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424423) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 252(5)(o): added, on 1 October 2001, by [section 21(4)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427255) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 252(5A): inserted, on 1 November 2022, by [section 11(4)](../2022/56-fisheries-amendment-act-2022.md#LMS675065) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 252(6): substituted, on 1 October 2001, by [section 23(3)](../2001/65-fisheries-amendment-act-2001.md#DLM112722) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(6)(c): amended, on 1 October 2004, by [section 47(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310925) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 252(6)(ca): inserted, on 1 January 2005, by [section 11(3)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324310) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
@@ -11063,7 +11188,7 @@ and those interests, rights, powers, or privileges may be determined without reg
 - Section 255: substituted, on 1 October 2001, by [section 24](../2001/65-fisheries-amendment-act-2001.md#DLM112723) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 255(4): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 255(5): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 255(6): amended, on 1 July 2022, by [section 300(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 255(6): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 255(7): inserted, on 8 September 2018, by [section 55](../2018/27-statutes-amendment-act-2018.md#DLM7227129) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
@@ -11072,7 +11197,7 @@ and those interests, rights, powers, or privileges may be determined without reg
 
 #### 255A Forfeiture for infringement offence
 
-(1) Subsection (2) applies if an infringement notice is issued to a person in respect of an infringement offence against this Act and any of the following occurs:
+(1) Subsection (2) applies if an infringement notice is issued to a person in respect of an infringement offence against this Act (other than an offence in respect of the taking or possession of fish or another animal that is aquatic life by a commercial fisher) and any of the following occurs:
 
 - (a) the infringement fee for the offence is paid; or
 - (b) a copy of a reminder notice in respect of the infringement offence is filed or a reminder notice is deemed to have been filed in a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, as the case requires, within 6 months from the time when the offence is alleged to have been committed; or
@@ -11087,6 +11212,7 @@ and those interests, rights, powers, or privileges may be determined without reg
 <details><summary>Amendment history</summary>
 
 - Section 255A: inserted, on 1 October 2001, by [section 59](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39979) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 255A(1): amended, on 1 November 2022, by section 12 of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 255A(1)(b): substituted, on 1 March 2007, by [section 33](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372296) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 
 </details>
@@ -11128,10 +11254,11 @@ and those interests, rights, powers, or privileges may be determined without reg
 
 (1) Subsection (2) applies in the following cases:
 
-- (a) on conviction for an offence referred to in [section 252(2) or (3) or (5)](#DLM398820):
-- (b) on conviction for an offence against this Act for which the person is liable to a maximum fine of $100,000:
+- (a) on conviction for an offence referred to in [section 252(2) or (3) or (5)](#DLM398820) (other than an offence referred to in [section 252(5)(ba)](#DLM398820)):
+- (aa) on conviction for a second or subsequent offence referred to in [section 252(3A)](#DLM398820):
+- (b) on conviction for an offence against this Act for which the person is liable to a maximum fine of $100,000 (other than an offence referred to in [section 252(5)(ba)](#DLM398820)):
 - (c) on conviction for a serious non-commercial offence:
-- (d) where a person has been convicted of 2 or more offences against this Act and—
+- (d) where a person has been convicted of 2 or more offences against this Act (other than an offence referred to in [section 252(5)(ba) or (5A)](#DLM398820)) and—
   - (i) the offences were committed on more than 1 occasion within a period of 3 years; and
   - (ii) the offences were offences for which the person was liable to a fine exceeding $5,000.
 
@@ -11142,12 +11269,14 @@ and those interests, rights, powers, or privileges may be determined without reg
 - (c) any property used in the commission of the offence; and.
 - (d) in the case of a conviction for an offence under [section 186P](#DLM398318), any property (excluding fish farm structures) used in the fish farm concerned.
 
-(3) On conviction of a person for an offence referred to in [section 252(2) or (3)](#DLM398820), the court may order that—
+(2A) On conviction of a person for an offence referred to in [section 252(5)(ba)](#DLM398820), the court may order that any property used in the commission of the offence is forfeit to the Crown.
+
+(3) On conviction of a person for an offence referred to in [section 252(2), (3), (3A), or (5)(ba)](#DLM398820), the court may order that—
 
 - (a) any quota is forfeit to the Crown; and
 - (b) any associated quota is forfeit to the Crown, unless the court is satisfied that [section 255E(3B)](#DLM398884) applies to preclude forfeiture.
 
-(4) Subsection (2) does not apply to require the forfeiture of—
+(4) Subsections (2) and (2A) do not apply to require the forfeiture of—
 
 - (a) any foreign flagged vessel in respect of an offence committed outside New Zealand fisheries waters; or
 - (b) any fish on board or property associated with such a vessel in respect of such an offence.
@@ -11155,11 +11284,18 @@ and those interests, rights, powers, or privileges may be determined without reg
 <details><summary>Amendment history</summary>
 
 - Section 255C: inserted, on 1 October 2001, by [section 59](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39979) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 255C(1)(a): amended, on 1 November 2022, by [section 13(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675067) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 255C(1)(aa): inserted, on 1 November 2022, by [section 13(2)](../2022/56-fisheries-amendment-act-2022.md#LMS675067) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 255C(1)(b): amended, on 1 October 2004, by [section 49(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310927) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 255C(1)(b): amended, on 1 November 2022, by [section 13(3)](../2022/56-fisheries-amendment-act-2022.md#LMS675067) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 255C(1)(d): amended, on 1 November 2022, by [section 13(4)](../2022/56-fisheries-amendment-act-2022.md#LMS675067) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 255C(2)(c): amended, on 1 January 2005, by [section 12](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324311) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 255C(2)(d): added, on 1 January 2005, by [section 12](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324311) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 255C(2A): inserted, on 1 November 2022, by [section 13(5)](../2022/56-fisheries-amendment-act-2022.md#LMS675067) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 255C(3): substituted, on 1 October 2001, by [section 25](../2001/65-fisheries-amendment-act-2001.md#DLM112739) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 255C(3): amended, on 1 November 2022, by [section 13(6)](../2022/56-fisheries-amendment-act-2022.md#LMS675067) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 255C(4): added, on 1 October 2004, by [section 49(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310927) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 255C(4): amended, on 1 November 2022, by [section 13(7)](../2022/56-fisheries-amendment-act-2022.md#LMS675067) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -11355,7 +11491,7 @@ and, subject to subsection (8), make an order or orders providing relief (either
 (1) If any person is convicted of—
 
 - (a) 2 or more offences against this Act that are offences referred to in subsection (1) or subsection (2) or subsection (3) of [section 252](#DLM398820), and are offences committed on different occasions; or
-- (b) 3 or more offences that are offences referred to in subsection (1) or subsection (2) or subsection (3) or subsection (5) of [section 252](#DLM398820), and are offences committed on different occasions,—
+- (b) 3 or more offences that are offences referred to in subsection (1) or subsection (2) or subsection (3) or subsection (5) of [section 252](#DLM398820) (other than an offence referred to in [section 252(5)(ba)](#DLM398820)), and are offences committed on different occasions,—
 
 within a period of 7 years, the court shall, in addition to any other penalty imposed, order—
 
@@ -11365,9 +11501,17 @@ within a period of 7 years, the court shall, in addition to any other penalty im
   - (ii) engaging in fishing or any activity associated with the taking of fish, aquatic life, or seaweed:
   - (iii) deriving any beneficial income from activities associated with the taking of fish, aquatic life, or seaweed.
 
-(2) Every person commits an offence and is liable to the penalty set out in [section 252(4)](#DLM398820) who knowingly contravenes or fails to comply with an order made under subsection (1).
+(1A) If a person is convicted of offences against [section 72(4)(a), (b), (c), or (d)](#DLM396514) and is liable to a fine under [section 252(3A)](#DLM398820), the court must, in addition to any other penalty imposed, make an order—
 
-(3) Notwithstanding subsection (1), the court may, in the circumstances of any particular case, and upon application being made to it by the person concerned within 30 days after the date of conviction or such extended period as the court may allow, direct that any particular licence, approval, permission, or fishing permit shall not be forfeit, or that the person shall not be prohibited from engaging in fishing or in any activity associated with the taking of fish, aquatic life, or seaweed or deriving any beneficial income from fishing or any activity associated with the taking of fish, aquatic life, or seaweed.
+- (a) that the person forfeit any licence, approval, permission, or fishing permit obtained under this Act; and
+- (b) that the person be prohibited, for a period of 3 years commencing on the date of the most recent conviction, from doing any of the following:
+  - (i) holding any licence, approval, permission, or fishing permit obtained under this Act:
+  - (ii) engaging in fishing or any activity associated with the taking of fish, aquatic life, or seaweed:
+  - (iii) deriving any beneficial income from activities associated with the taking of fish, aquatic life, or seaweed.
+
+(2) Every person commits an offence and is liable to the penalty set out in [section 252(4)](#DLM398820) who knowingly contravenes or fails to comply with an order made under subsection (1) or (1A).
+
+(3) Notwithstanding subsection (1) and (1A), the court may, in the circumstances of any particular case, and upon application being made to it by the person concerned within 30 days after the date of conviction or such extended period as the court may allow, direct that any particular licence, approval, permission, or fishing permit shall not be forfeit, or that the person shall not be prohibited from engaging in fishing or in any activity associated with the taking of fish, aquatic life, or seaweed or deriving any beneficial income from fishing or any activity associated with the taking of fish, aquatic life, or seaweed.
 
 (4) For the purposes of this section, every conviction in respect of an offence against the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) shall be deemed to be a conviction in respect of an offence against this Act that is referred to in [section 252(3)](#DLM398820).
 
@@ -11387,7 +11531,11 @@ that conviction shall be deemed to be a conviction in respect of an offence agai
 
 <details><summary>Amendment history</summary>
 
+- Section 257(1)(b): amended, on 1 November 2022, by [section 14(1)](../2022/56-fisheries-amendment-act-2022.md#LMS726971) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 257(1A): inserted, on 1 November 2022, by [section 14(2)](../2022/56-fisheries-amendment-act-2022.md#LMS726971) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 257(2): amended, on 1 October 2001, by [section 61](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39995) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 257(2): amended, on 1 November 2022, by [section 14(3)](../2022/56-fisheries-amendment-act-2022.md#LMS726971) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 257(3): amended, on 1 November 2022, by [section 14(4)](../2022/56-fisheries-amendment-act-2022.md#LMS726971) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -11642,13 +11790,15 @@ The cost recovery principles under this Part are as follows:
 Without limiting anything in [section 264](#DLM399335), but subject to [section 265A](#DLM399341), the Minister must, in recommending the making of an order under section 264, have regard to the costs of any conservation services or fisheries services incurred by the Crown in a previous financial year that—
 
 - (a) were either—
-  - (i) not recovered or not recoverable, in whole or in part, by a fee, charge, or levy relating to such services that was previously imposed under this Act or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); or
-  - (ii) over-recovered or over-recoverable, in whole or in part, by a fee, charge, or levy relating to such services that was previously imposed under this Act or the Fisheries Act 1983; and
+  - (i) not recovered or not recoverable, in whole or in part, by a fee, charge, or levy relating to such services that was previously imposed under this Act; or
+  - (ii) over-recovered or over-recoverable, in whole or in part, by a fee, charge, or levy relating to such services that was previously imposed under this Act; and
 - (b) the Minister has not previously had regard to under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 265: substituted, on 19 March 2004, by [section 9](../2004/6-fisheries-amendment-act-2004.md#DLM238675) of the Fisheries Amendment Act 2004 (2004 No 6).
+- Section 265(a)(i): amended, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 265(a)(ii): amended, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -12154,7 +12304,7 @@ Except as expressly otherwise provided in this Act, the Catch History Review Com
 
 (4A) The chief executive may, after consultation with the Minister and the other party to the arrangement or contract, amend or revoke contract standards and contract specifications set under subsection (4).
 
-(5) No arrangement or contract under subsection (1)(b) between the chief executive and any other party (other than an agency of the Crown or other instrument of the Crown) may provide for that other party (or person acting on behalf of that other party) to perform or exercise any power that is conferred or imposed on fishery officers (other than honorary fishery officers or examiners) by or under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 or by or under this Act.
+(5) No arrangement or contract under subsection (1)(b) between the chief executive and any other party (other than an agency of the Crown or other instrument of the Crown) may provide for that other party (or person acting on behalf of that other party) to perform or exercise any power that is conferred or imposed on fishery officers (other than honorary fishery officers or examiners) by or under this Act.
 
 (6) Nothing in this section or in any arrangement or contract entered into under the authority of this section relieves the chief executive of the obligation to perform or ensure the performance of any function, duty, or power imposed on the chief executive by this Act or any other Act.
 
@@ -12163,6 +12313,7 @@ Except as expressly otherwise provided in this Act, the Catch History Review Com
 - Section 294(4): amended, on 9 September 1999, by [section 64(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40314) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 294(4A): inserted, on 1 October 2004, by [section 52](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310930) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 294(5): substituted, on 9 September 1999, by [section 64(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40314) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 294(5): amended, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -12233,7 +12384,7 @@ In this Part, unless the context otherwise requires, **specified functions, duti
 - (b) includes the keeping of registers under [sections 98](#DLM396955), [124](#DLM397621), and [186K](#DLM398308); but
 - (c) does not include—
   - (i) any functions, duties, or powers of the Minister; or
-  - (ii) any power conferred on fishery officers, honorary fishery officers, or examiners by or under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or by or under this Act.
+  - (ii) any power conferred on fishery officers, honorary fishery officers, or examiners by or under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -12241,6 +12392,7 @@ In this Part, unless the context otherwise requires, **specified functions, duti
 - Section 296A(a)(ii): amended, on 1 January 2005, by [section 14(1)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324314) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 296A(a)(iii): added, on 1 January 2005, by [section 14(1)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324314) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 296A(b): amended, on 1 January 2005, by [section 14(2)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324314) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296A(c)(ii): amended, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -12301,8 +12453,8 @@ In this Part, unless the context otherwise requires, **specified functions, duti
 
 (1) On and from the date specified for the purpose in the relevant order under [section 296B](#DLM399509),—
 
-- (a) an approved service delivery organisation has the specified functions, duties, and powers under the relevant provisions of this Act or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) specified in the order, and may perform or exercise those functions, duties, or powers as if they had been conferred or imposed on the organisation directly by the relevant enactment; and
-- (b) references to the chief executive (however expressed) in the provisions of this Act or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) specified in the order must be read as references to the approved service delivery organisation.
+- (a) an approved service delivery organisation has the specified functions, duties, and powers under the relevant provisions of this Act specified in the order, and may perform or exercise those functions, duties, or powers as if they had been conferred or imposed on the organisation directly by the relevant enactment; and
+- (b) references to the chief executive (however expressed) in the provisions of this Act specified in the order must be read as references to the approved service delivery organisation.
 
 (2) An approved service delivery organisation is responsible to the Minister for ensuring that the specified functions, duties, or powers transferred to the organisation are performed or exercised in accordance with—
 
@@ -12321,6 +12473,8 @@ In this Part, unless the context otherwise requires, **specified functions, duti
 <details><summary>Amendment history</summary>
 
 - Section 296C: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296C(1)(a): amended, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 296C(1)(b): amended, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -12848,11 +13002,12 @@ Every civil penalty under [section 296W](#DLM399562) must be paid into a Crown B
 
 (2) Fees may be set at any level as specified by the organisation.
 
-(3) This section applies despite anything in this Act or in the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), but does not limit the application of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
+(3) This section applies despite anything in this Act, but does not limit the application of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
 
 <details><summary>Amendment history</summary>
 
 - Section 296Z: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296Z(3): amended, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -13021,7 +13176,7 @@ Every civil penalty under [section 296W](#DLM399562) must be paid into a Crown B
 (2) For the purposes of this Part, **a serious problem** means the organisation—
 
 - (a) is not operating, or is likely not to operate, in any material respect in accordance with—
-  - (i) the provisions of this Act or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) under which the organisation performs or exercises its functions, duties, or powers; or
+  - (i) the provisions of this Act under which the organisation performs or exercises its functions, duties, or powers; or
   - (ii) any applicable standards and specifications; or
   - (iii) an applicable direction under [section 296Q](#DLM399548); or
 - (b) is insolvent or likely to become insolvent.
@@ -13033,6 +13188,7 @@ Every civil penalty under [section 296W](#DLM399562) must be paid into a Crown B
 <details><summary>Amendment history</summary>
 
 - Section 296ZE: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296ZE(2)(a)(i): amended, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -13148,9 +13304,15 @@ An auditor must, before disclosing information to the Minister under [section 29
   - (xi) regulating the methods, equipment, and devices to be used for determining the size or weight of any fish, aquatic life, or seaweed:
   - (xii) regulating the methods, equipment, and devices that may be used to process fish, aquatic life, or seaweed; and prohibiting the processing of fish, aquatic life, or seaweed otherwise than by that method or by use of such equipment or devices:
   - (xiii) regulating the methods by, or the circumstances under which, fish, aquatic life, or seaweed may be held, stored, conveyed, or identified, including the use of any containers, marks, or labels:
+  - (xiv) for the purposes of [section 191(1)(c)](#DLM398383),—
+    - (A) authorising the chief executive to approve alternative methods of disposal of fish, aquatic life, or seaweed:
+    - (B) providing for applications to use an approved alternative method of disposal and prescribing requirements relating to applications:
+    - (C) prescribing criteria that the chief executive must take into account in considering an application:
+    - (D) prescribing requirements relating to the disposal of fish, aquatic life, or seaweed by an approved method of disposal:
+    - (E) providing for, and prescribing requirements relating to, the verification of the alternative methods of disposal of fish, aquatic life, or seaweed.
 - (b) *\[Repealed\]*
 - (c) providing for the issue, refusal, renewal, suspension, revocation, surrender, or modification of licences to receive fish, aquatic life, or seaweed by the chief executive, and the imposing of conditions on such licences, whether by the chief executive or otherwise, for persons who wish to act as fish receivers and to purchase or otherwise acquire or be in possession, in prescribed circumstances, of fish, aquatic life, or seaweed taken for the purpose of sale:
-- (ca) prescribing requirements or matters relating to the installation and maintenance of equipment (including electronic equipment) to observe fishing or transportation, and to the payment of any associated prescribed fees and charges:
+- (ca) prescribing requirements relating to the provision, installation, and maintenance of electronic and other equipment (including, for the avoidance of doubt, the requirement for a class of person to provide, install, or maintain the equipment) to observe any fishing and related activities described in paragraph (e) of the definition of fisheries services in section 2(1), and the payment of any associated prescribed fees and charges:
 - (d) requiring, or authorising the chief executive to require,—
   - (i) any applicant for any licence, permit, approval, or other authority under this Act; or
   - (ii) the holder of any such authority—
@@ -13191,10 +13353,15 @@ An auditor must, before disclosing information to the Minister under [section 29
   - (iii) specifying the period in respect of which fees and charges are payable, which period may begin when the observer is available to board the vessel concerned while it is waiting in port:
   - (iv) specifying the method by which the amount payable in any case is to be determined:
 - (n) creating offences in respect of the contravention of, or non-compliance with, any regulations made under this Act; and providing for the imposition of fines not exceeding $100,000, including the imposition of different fines in respect of a first offence, a second offence, and subsequent offences:
-- (na) prescribing infringement offences against this Act (which offences may not be offences of taking or possession of fish by a commercial fisher):
+- (na) prescribing infringement offences against this Act by commercial fishers and other persons, including—
+  - (i) offences in respect of fishing and related activities, such as offences in respect of—
+    - (A) the taking, possession, return, abandonment, processing, or sorting of fish or other animals that are aquatic life:
+    - (B) transportation connected with fishing:
+    - (C) measures to avoid, remedy, or mitigate fishing-related mortality:
+  - (ii) offences in respect of reporting and record-keeping requirements:
 - (nb) prescribing the form of infringement notices and infringement offence reminder notices:
 - (nc) setting the infringement fee payable in respect of an infringement offence, which fee may not exceed $3,000; and setting different infringement fees for different infringement offences:
-- (nd) specifying serious non-commercial offences for the purposes of this Act, which offences must be offences against regulations made under this Act or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md):
+- (nd) specifying serious non-commercial offences for the purposes of this Act, which offences must be offences against regulations made under this Act:
 - (o) implementing any provisions of, or giving effect to, any bilateral or multilateral treaty, convention, or agreement to which New Zealand is a signatory or a party, or any understanding concluded by the Government of New Zealand and the Government of any other country; and declaring any such regulations to apply beyond the outer limits of New Zealand fisheries waters in respect of any New Zealand citizen, person entitled to reside in New Zealand indefinitely, body incorporated in New Zealand, or any New Zealand ship or vessel registered under this Act:
 - (oa) implementing or giving effect to provisional measures of an international court or tribunal:
 - (p) *\[Repealed\]*
@@ -13207,6 +13374,9 @@ An auditor must, before disclosing information to the Minister under [section 29
 - (u) setting out conditions and other provisions that apply to approvals given under [section 296](#DLM399501) for the electronic transmission of accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents:
 - (v) prescribing circumstances in which, and times and places at which, a commercial fisher or a person authorised to fish in New Zealand fisheries waters under [Part 5](#DLM396589) is to notify the Ministry that the commercial fisher or person is intending to land any fish, aquatic life, or seaweed:
 - (w) closing an area or areas to commercial fishing, or prohibiting a method or methods of commercial fishing within an area or areas, for the purpose of better providing for recreational fishing for a stock under [section 311](#DLM399964):
+- (wa) authorising the Minister to set or vary management controls in respect of recreational fishing, including—
+  - (i) daily limits, maximum legal sizes, and minimum legal sizes for any stocks, species, or fisheries management areas; and
+  - (ii) conditions and requirements relating to the controls:
 - (x) prescribing the matters required to be notified to commercial fishers under [section 80(1)](#DLM396585):
 - (y) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
@@ -13219,6 +13389,11 @@ An auditor must, before disclosing information to the Minister under [section 29
 
 - (a) fishing to which [Part 5](#DLM396589) applies; and
 - (b) New Zealand nationals and New Zealand ships when they are outside New Zealand fisheries waters.
+
+(3A) If the regulations authorise the Minister under subsection (1)(wa) to set or vary management controls in respect of recreational fishing,—
+
+- (a) the instrument by which that is done is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
 
 (4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -13242,6 +13417,16 @@ An auditor must, before disclosing information to the Minister under [section 29
 
 |  |  |  |
 | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3A)** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
@@ -13260,8 +13445,9 @@ An auditor must, before disclosing information to the Minister under [section 29
 
 <details><summary>Amendment history</summary>
 
+- Section 297(1)(a)(xiv): inserted, on 1 November 2022, by [section 15(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675069) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(1)(b): repealed, on 1 October 2004, by [section 55(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310934) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 297(1)(ca): replaced, on 8 August 2014, by [section 15(1)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794448) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 279(1)(ca): replaced, on 1 November 2022, by [section 15(2)](../2022/56-fisheries-amendment-act-2022.md#LMS675069) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(1)(ga): inserted, on 9 September 1999, by [section 66(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(ha): inserted, on 1 October 2004, by [section 55(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310934) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 297(1)(hb): inserted, on 1 October 2004, by [section 55(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310934) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
@@ -13269,11 +13455,12 @@ An auditor must, before disclosing information to the Minister under [section 29
 - Section 297(1)(m): substituted, on 9 September 1999, by [section 66(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(ma): inserted, on 1 October 2011, by [section 25](../2011/68-fisheries-amendment-act-2011.md#DLM3960771) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 297(1)(mb): inserted, on 8 August 2014, by [section 15(2)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794448) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 297(1)(na): inserted, on 9 September 1999, by [section 66(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 279(1)(na): replaced, on 1 November 2022, by [section 15(3)](../2022/56-fisheries-amendment-act-2022.md#LMS675069) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(1)(nb): inserted, on 9 September 1999, by [section 66(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(nb): amended, on 1 October 2004, by [section 55(3)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310934) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 297(1)(nc): inserted, on 9 September 1999, by [section 66(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(nd): inserted, on 9 September 1999, by [section 66(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)(nd): amended, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(1)(o): amended, on 1 October 2001, by [section 30](../2001/65-fisheries-amendment-act-2001.md#DLM112744) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 297(1)(oa): inserted, on 1 May 2001, by [section 26(2)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41971) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 297(1)(p): repealed, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
@@ -13283,7 +13470,9 @@ An auditor must, before disclosing information to the Minister under [section 29
 - Section 297(1)(s): amended, on 1 May 2001, by [section 26(3)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41971) of the Fisheries Act 1996 Amendment Act (No 2) Act 1999 (1999 No 103).
 - Section 297(1)(sa): inserted, on 9 September 1999, by [section 66(6)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(t): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)(wa): inserted, on 1 November 2022, by [section 15(4)](../2022/56-fisheries-amendment-act-2022.md#LMS675069) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(3): substituted, on 1 May 2001, by [section 26(4)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41971) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 297(3A): inserted, on 1 November 2022, by [section 15(5)](../2022/56-fisheries-amendment-act-2022.md#LMS675069) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 297(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 297(5): replaced, on 28 October 2021 (immediately after being inserted by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021), by [regulation 25](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508181) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 297(6): replaced, on 28 October 2021 (immediately after being inserted by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021), by [regulation 25](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508181) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
@@ -13335,6 +13524,49 @@ An auditor must, before disclosing information to the Minister under [section 29
 
 - Section 298(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 298(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS777438"></a>
+
+#### 298A Regulations relating to demerit points
+
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) authorising the Minister or the chief executive to record demerit points against any of the following persons who commit a specified infringement offence:
+  - (i) the master of a vessel:
+  - (ii) the holder of a fishing permit:
+- (b) prescribing the number of demerit points or a graduated scale of demerit points that may be recorded for specified infringement offences (including a greater number of demerit points for committing a second or subsequent infringement offence):
+- (c) specifying different classes of infringement offence that are liable to demerit points:
+- (d) providing for the expiry of recorded demerit points no later than 3 years after the date on which the specified infringement offence is committed:
+- (e) prescribing a civil penalty not exceeding $10,000, which may be a fixed amount or a graduated scale of civil penalties for different levels of recorded demerit points:
+- (f) providing for the review of penalties imposed for recorded demerit points:
+- (g) providing for appeals against penalties imposed for recorded demerit points:
+- (h) providing for the review of video recordings and associated information made by equipment placed on a fishing vessel under [section 227A](#DLM6242512) if a specified number of demerit points is accumulated in relation to activities carried out using the vessel:
+- (i) providing for the effective operation of the demerit point system under this section, including regulations that—
+  - (i) specify how demerit points (including accumulated demerit points) are to be recorded, including the information to be recorded in connection with the recorded demerit points:
+  - (ii) authorise the chief executive to require persons to provide that specified information:
+  - (iii) provide for the giving of notices in respect of demerit points.
+
+(2) Regulations made under this section must provide for the matters specified in subsection (1)(f) and (g).
+
+(3) This section does not limit the generality of [section 297](#DLM399599).
+
+(4) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 298A: inserted, on 1 November 2022, by [section 16](../2022/56-fisheries-amendment-act-2022.md#LMS675072) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -13497,102 +13729,72 @@ An auditor must, before disclosing information to the Minister under [section 29
 
 #### 302A *Gazette* notices may be consolidated
 
-(1) The Minister may publish a notice in the *Gazette*—
-
-- (a) that revokes 1 or more notices that were given under this Act by the Minister and were required to be published in the *Gazette* and that are not secondary legislation; and
-- (b) that otherwise has the same effect as the revoked notices had immediately before they were revoked.
-
-(2) The chief executive may publish a notice in the *Gazette*—
-
-- (a) that revokes 1 or more notices that were given under this Act by the chief executive and were required to be published in the *Gazette* and that are not secondary legislation; and
-- (b) that otherwise has the same effect as the revoked notices had immediately before they were revoked.
-
-(3) Each part of the new notice that has the same effect as a part of a revoked notice that was given under a particular provision of this Act must be treated as having been given under that provision.
-
-(4) Any prerequisites for publication of the new notice must be treated as having been satisfied, but only to the extent that the prerequisites for publication of the revoked notices were satisfied when they were published.
-
-(5) A revoked notice continues to have effect, as if it had not been revoked, on any matter in a period to which the revoked notice applied.
-
-(5A) *\[Repealed\]*
-
-(6) In this section, in any particular case,—
-
-**new notice** means—
-
-- (a) the notice published by the Minister under subsection (1) to replace the revoked notices; or
-- (b) the notice published by the chief executive under subsection (2) to replace the revoked notices
-
-**revoked notices** means—
-
-- (a) the 1 or more notices revoked by the Minister's new notice under subsection (1)(a); or
-- (b) the 1 or more notices revoked by the chief executive's new notice under subsection (2)(a).
-
 <details><summary>Amendment history</summary>
 
-- Section 302A: inserted, on 31 August 2012, by [section 5](../2012/63-fisheries-amendment-act-2012.md#DLM4444108) of the Fisheries Amendment Act 2012 (2012 No 63).
-- Section 302A(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 302A(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 302A(5A): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 302A: repealed, on 1 November 2022, by [section 17](../2022/56-fisheries-amendment-act-2022.md#LMS675073) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM399927"></a>
 
-#### 303 Certain secondary legislation may be consolidated
+#### 303 Certain secondary legislation or published instruments may be consolidated
 
-(1) The Minister may make a notice under [section 11(4)(b)(i)](#DLM395397), [15(5)](#DLM395524), [16(1)](#DLM395525), [17B(5)(b)](#DLM395536), [18](#DLM395538), [19(5)(a) or (c)](#DLM395540), [19(5A)](#DLM395540), [33(1)(b)](#DLM395921), [113ZD(3)](#DLM397395), [186A](#DLM397974), [312(3)](#DLM399965), [368(6)](#DLM400739), [368A(5) or (8)](#DLM400740), or [369(6)](#DLM400746)—
+**Secondary legislation made by same maker and with same publishing requirements**
 
-- (a) that revokes 1 or more notices that were made under those sections by the Minister; and
-- (b) that otherwise has the same effect as the revoked notices had immediately before they were revoked.
+(1) The Minister or the chief executive (the **maker**) may at any time apply this section to any secondary legislation that—
 
-(2) The chief executive may make a notice under [section 186B](#DLM397977), [186Q(1)](#DLM398320), [186Q(6)(b)](#DLM398320), [192A](#DLM398393), [271](#DLM399360), [313](#DLM399967), or [368A(11)](#DLM400740)—
+- (a) the maker has made, or may make, under a provision of this Act, or of regulations made under this Act, by satisfying the same requirements for publishing the secondary legislation; and
+- (b) is not drafted by the PCO (*see* [section 67](../2019/58-legislation-act-2019.md#DLM7298346) of the Legislation Act 2019).
 
-- (a) that revokes 1 or more notices that were made under those sections by the chief executive; and
-- (b) that otherwise has the same effect as the revoked notices had immediately before they were revoked.
+**Other instruments made by same maker and with same publishing requirements**
 
-(3) Each part of the new notice that has the same effect as a part of a revoked notice that was made under a particular provision of this Act must be treated as having been made under that provision.
+(2) The Minister or the chief executive (the **maker**) may at any time apply this section to any instruments that—
 
-(4) Any prerequisites for making the new notice must be treated as having been satisfied, but only to the extent that the prerequisites for making the revoked notices were satisfied when they were made.
+- (a) the maker has made, or may make, under any provisions of this Act, or of regulations made under this Act, by satisfying the same requirements for publishing the instruments; and
+- (b) are not secondary legislation.
 
-(5) A revoked notice continues to have effect, as if it had not been revoked, on any matter in a period to which the revoked notice applied.
+**Once this section is applied to specific instruments**
 
-(6) A new notice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+(3) The powers of the maker to amend or replace the specific instruments (whether given by a specific empowering provision, [section 48](../2019/58-legislation-act-2019.md#DLM7298307) of the Legislation Act 2019, or otherwise) authorise the maker to—
 
-(7) In this section, in any particular case,—
+- (a) revoke any specific instrument that has been made (a **revoked instrument**); and
+- (b) make an instrument under any of the specific empowering provisions (the **new instrument**) that—
+  - (i) has the same effect that all or part of the revoked instrument or instruments had immediately before being revoked; and
+  - (ii) otherwise has any further effect (if any) authorised by the specific empowering provisions (the **new or amended parts**).
 
-**new notice** means—
+(4) For each part of the new instrument (the **replacement part**) that has the same effect as part of a revoked instrument (the **revoked part**),—
 
-- (a) the notice made by the Minister under subsection (1) to replace the revoked notices; or
-- (b) the notice made by the chief executive under subsection (2) to replace the revoked notices
+- (a) the replacement part must be treated as being made under the specific empowering provision under which the revoked part was made; and
+- (b) any requirements for making the replacement part or for revoking the revoked part, other than the requirements for publication, must be treated as being satisfied to the extent that the requirements for making the revoked part were satisfied when it was made.
 
-**revoked notice** means—
+(5) To avoid doubt,—
 
-- (a) a notice revoked by the Minister’s new notice under subsection (1)(a); or
-- (b) a notice revoked by the chief executive’s new notice under subsection (2)(a).
+- (a) the new or amended parts of the new instrument (if any) are made under the relevant specific empowering provisions; and
+- (b) any requirements of the relevant specific empowering provisions must be satisfied in making those parts.
 
-**Example**
+(6) A revoked instrument continues to have effect, as if it had not been revoked, in relation to any matter in a period to which the revoked instrument applied.
 
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)** |  |  |
-| **Publication** | It must be published in the same way as the notices it revokes | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | If it revokes a notice that had international transparency obligations under the CPTPP, it may also have those obligations. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+(7) In this section,—
+
+**instrument** has the meaning given in [section 5](../2019/58-legislation-act-2019.md#DLM7298133) of the Legislation Act 2019
+
+**maker**, in relation to an instrument, means the person empowered to make it, as defined by subsection (1) or (2)
+
+**specific empowering provisions** means the provisions of this Act, or of regulations, that—
+
+- (a) empower the making of the specific instruments; and
+- (b) are referred to in the subsection under which the maker applies this section to the specific instruments
+
+**specific instruments** means the 1 or more instruments to which the maker applies this section, whether the instruments—
+
+- (a) have been made (and are to be revoked); or
+- (b) are able to be made.
 
 <details><summary>Amendment history</summary>
 
-- Section 303: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 303(1): amended, on 28 October 2021, by [regulation 26(2)(a)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
-- Section 303(1)(a): amended, on 28 October 2021, by [regulation 26(2)(b)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
-- Section 303(2): amended, on 28 October 2021, by [regulation 26(2)(a)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
-- Section 303(2)(a): amended, on 28 October 2021, by [regulation 26(2)(b)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
-- Section 303(3): amended, on 28 October 2021, by [regulation 26(3)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
-- Section 303(4): amended, on 28 October 2021, by [regulation 26(4)(a)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
-- Section 303(4): amended, on 28 October 2021, by [regulation 26(4)(b)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
-- Section 303(7) **new notice** paragraph (a): amended, on 28 October 2021, by [regulation 26(5)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
-- Section 303(7) **new notice** paragraph (b): amended, on 28 October 2021, by [regulation 26(5)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 303: replaced, on 1 November 2022, by [section 18](../2022/56-fisheries-amendment-act-2022.md#LMS675090) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -13914,59 +14116,13 @@ after consulting with such persons or organisations as the Minister considers ar
 
 #### 314 Repeals of provisions of Fisheries Act 1983
 
-(1) The following provisions of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) are hereby repealed:
-
-- (a) *\[Repealed\]*
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
-- (d)–(zo) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)*.
-
-(2) The following enactments are hereby consequentially repealed:
-
-- (a) *Amendment(s) incorporated in the Act(s)*:
-- (b) the Territorial Sea and Exclusive Economic Zone Amendment Act 1980:
-- (c) the Territorial Sea and Exclusive Economic Zone Amendment Act 1985:
-- (d) *Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM107215)*:
-- (e) the Fisheries Amendment Act 1986:
-- (f) *Amendment(s) incorporated in the Act(s)*:
-- (g) *Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM163182)*:
-- (h) *Amendment(s) incorporated in the Act(s)*:
-- (i) *Amendment(s) incorporated in the Act(s)*:
-- (j) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)*:
-- (k) *Amendment(s) incorporated in the [Act(s)](../1990/31-conservation-law-reform-act-1990.md#DLM209422)*:
-- (l) the [Fisheries Amendment Act (No 2) 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/85-fisheries-amendment-act-no-2-1990.md):
-- (m) *Amendment(s) incorporated in the [Act(s)](../1991/69-resource-management-act-1991.md#DLM242024)*:
-- (n) the [Fisheries Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md):
-- (o) the [Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md):
-- (p) *Amendment(s) incorporated in the [Act(s)](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281484)*:
-- (q) the [Fisheries Amendment Act (No 3) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/137-fisheries-amendment-act-no-3-1992.md):
-- (r) the Fisheries Amendment Act 1993:
-- (s) the [Fisheries Amendment Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md):
-- (t) *Amendment(s) incorporated in the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM339555)*:
-- (u) the [Fisheries Amendment Act (No 2) 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/141-fisheries-amendment-act-no-2-1994.md):
-- (v) *Amendment(s) incorporated in the [Act(s)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366848)*:
-- (w) the [Fisheries Amendment Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md).
-
-(3) The Fisheries (Crown Contribution) Order 1995 (SR 1995/205) is hereby consequentially revoked.
-
-(4) Without limiting anything in the Interpretation Act 1999, the repeal of any enactment by this section does not affect any amendment made to any enactment by any of the following enactments:
-
-- (a) [section 108(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983:
-- (b) section 30 of the Fisheries Amendment Act 1986:
-- (c) [sections 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990:
-- (d) [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the Fisheries Amendment Act 1991:
-- (e) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992:
-- (f) [section 37](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281816) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
-
 <details><summary>Amendment history</summary>
 
-- Section 314(1)(a): repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
-- Section 314(1)(b): repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
-- Section 314(1)(c): repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
-- Section 314(1)(x): repealed (without coming into force), on 1 January 2005, by [section 19(2)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
-- Section 314(4): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
+- Section 314: repealed, on 1 November 2022, by [section 23](../2022/56-fisheries-amendment-act-2022.md#LMS675095) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM399973"></a>
 
@@ -15475,6 +15631,266 @@ This Act continues to apply, as if [Part 12](../2016/104-statutes-amendment-act-
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 2: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS781282"></a>
+
+### Part 3 Provisions relating to Fisheries Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS781283"></a>
+
+#### Subpart 1 Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3 subpart 1: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS781343"></a>
+
+#### 3 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Fisheries Amendment Act 2022](../2022/56-fisheries-amendment-act-2022.md#LMS675022)
+
+**commencement** means the date on which this Part comes into force
+
+**relevant enactment** means an enactment specified in a table in [clause 6](#LMS781347), [7](#LMS781353), or [8](#LMS781354).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS781285"></a>
+
+#### Subpart 2 Fishing year for green-lipped mussel in quota management area 9
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3 subpart 2: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS781344"></a>
+
+#### 4 2023–24 fishing year for green-lipped mussel in quota management area 9
+
+\[*Not in force*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: to be inserted on the close of 30 September 2023. See [section 2(4)(c)](../2022/56-fisheries-amendment-act-2022.md#LMS675035) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS781286"></a>
+
+#### Subpart 3 Fisheries (Amateur Fishing) Regulations 2013
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3 subpart 3: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS781345"></a>
+
+#### 5 Continuation of certain regulations
+
+(1) This clause applies to the [Fisheries (Amateur Fishing) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3629900).
+
+(2) The daily amounts, daily limits, accumulation limits, and minimum sizes specified in the regulations immediately before 29 November 2022 continue to apply until corresponding limits or sizes are enacted and brought into force by an instrument made by the Minister under the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS781287"></a>
+
+#### Subpart 4 Fisheries (Commercial Fishing) Regulations 2001 and associated enactments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3 subpart 4: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS781347"></a>
+
+#### 6 Exemptions in regulations continued for specified period for certain stocks or species
+
+(1) This clause is repealed on the earlier of—
+
+- (a) 30 September 2026:
+- (b) a date appointed by Order in Council on the recommendation of the Minister.
+
+(2) [Section 72(1)](#DLM396514) does not apply to any fish of a stock or species listed in the following table that is taken by a commercial fisher if—
+
+- (a) a relevant enactment prohibits a person from taking or possessing the fish (whether by reason of a condition, requirement, size limit, or otherwise); and
+- (b) the fish is returned to or abandoned in the sea or any other waters in accordance with the relevant enactment:
+
+  | **Stock or species** | **Relevant enactment** |
+  | --- | --- |
+  |  | *Fisheries (Commercial Fishing) Regulations 2001* |
+  | Blue cod (*Parapercis colias*) | [Regulation 31](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) |
+  | Blue moki (*Latridopsis ciliaris*) | [Regulation 31](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) |
+  | Butterfish (*Odax pullus*, *Odax cyanoallix*) | [Regulation 31](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) |
+  | Flatfishes (except sand flounder) (*Rhombosolea leporine*, *Rhombosolea retiaria*, *Rhombosolea tapirina*, *Colistium guntheri*, *Colistium nudipinnis*, *Pelotretis flavilatus*, *Peltorhamphus novaezeelandiae*) | [Regulation 31](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) |
+  | Kingfish (*Seriola lalandi*) | [Regulation 31](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) |
+  | Red cod (*Pseudophycis bachus*) | [Regulation 31](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) |
+  | Red moki (*Cheilodactylus spectabilis*) | [Regulation 31](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) |
+  | Sand flounder (*Rhombosolea plebia*) | [Regulation 31](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) |
+  | Snapper (*Pagrus auratus*) | [Regulation 31](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) |
+  | Tarakihi (*Nemadactylus macropterus*) | [Regulation 31](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) |
+  | Trevally (*Pseudocaranx dentex*) | [Regulation 31](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) |
+  | Paua (*Haliotis iris* (ordinary paua)) | [Regulation 32](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77067) |
+  | Paua (*Haliotis australis* (yellow foot paua)) | [Regulation 32](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77067) |
+  | Dredge oysters (*Tiostrea chilensis*) | [Regulation 32](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77067) |
+  | Scallops (*Pecten novaezelandiae*) | [Regulation 32](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77067) |
+  | Female spiny rock lobster (*Jasus edwardsii*) | [Regulation 37](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) |
+  | Male spiny rock lobster (*Jasus edwardsii*) | [Regulation 37](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) |
+  | Packhorse rock lobster (*Jasus verreauxi*) | [Regulation 37](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) |
+  | Rock lobster (any species of rock lobster) | [Regulation 41](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77080) |
+  | Eel (short-finned eel (*Anguilla australis*) and long-finned eel (*Anguilla dieffenbachii*)) | [Regulation 50](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77093) |
+  | Eel (short-finned eel (*Anguilla australis*) and long-finned eel (*Anguilla dieffenbachii*)) | [Regulation 51](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77096) |
+  |  | *Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986* |
+  | Coromandel scallops (*Pecten novaezelandiae*) | [Regulation 22B](../../../secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md#DLM106503) |
+  |  | *Fisheries (Central Area Commercial Fishing) Regulations 1986* |
+  | Paddle crabs (*Ovalipes catharus*) | [Regulation 14D](../../../secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md#DLM107783) |
+  | Male spiny rock Lobster (*Jasus edwardsii*) | [Regulation 14K](../../../secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md#DLM107918) |
+  |  | *Fisheries (Challenger Area Commercial Fishing) Regulations 1986* |
+  | Scallops (*Pecten novaezelandiae*) | [Regulation 12B](../../../secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md#DLM108871) |
+  | Paddle crabs (*Ovalipes catharus*) | [Regulation 14E](../../../secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md#DLM109216) |
+  |  | *Fisheries (South-East Area Commercial Fishing) Regulations 1986* |
+  | Spiny rock lobster (*Jasus edwardsii*) | [Regulation 6](../../../secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110372) |
+  | Paddle crab (*Ovalipes catharus*) | [Regulation 11J](../../../secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM110790) |
+  | Eel (short-finned eel (*Anguilla australis*) and long-finned eel (*Anguilla dieffenbachii*)) | [Regulation 11N](../../../secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM111023) |
+  | Male short-finned eel (*Anguilla australis*) | [Regulation 11O](../../../secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM111035) |
+  |  | *Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986* |
+  | Female spiny rock lobster (*Jasus edwardsii*) | [Regulation 5C](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM112400) |
+  | Paddle crab (*Ovalipes catharus*) | [Regulation 15H](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM112620) |
+
+2026-09-30
+
+[Fisheries Act 1996](#DLM394191)
+
+Clause 6 repealed by cl 6(1) on 30 September 2026 (or earlier by OiC).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS781353"></a>
+
+#### 7 Stocks or species deemed to meet criteria in section 72A
+
+(1) The Minister may make an instrument under [section 72A](#LMS777158) that has effect for a specified period or indefinitely for any stock or species listed in table 1 without further authority than this subclause and as if the statutory prerequisites for making the instrument had been complied with:
+
+**Table 1 Stocks or species deemed to meet criteria in section 72A for specified period or indefinitely**
+
+| **Stock or species** | **Relevant enactment** |
+| --- | --- |
+|  | *Fisheries (Commercial Fishing) Regulations 2001* |
+| Paua (*Haliotis iris* (ordinary paua)) | [Regulation 32](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77067) |
+| Paua (*Haliotis australis* (yellow foot paua)) | [Regulation 32](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77067) |
+| Dredge oysters (*Tiostrea chilensis*) | [Regulation 32](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77067) |
+| Scallops (*Pecten novaezelandiae*) | [Regulation 32](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77067) |
+| Female spiny rock lobster (*Jasus edwardsii*) | [Regulation 37](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) |
+| Male spiny rock lobster (*Jasus edwardsii*) | [Regulation 37](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) |
+| Packhorse rock lobster (*Jasus verreauxi*) | [Regulation 37](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) |
+| Rock lobster (any species of rock lobster) | [Regulation 41](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77080) |
+| Eel (short-finned eel (*Anguilla australis*) and long-finned eel (*Anguilla dieffenbachii*)) | [Regulation 50](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77093) |
+| Eel (short-finned eel (*Anguilla australis*) and long-finned eel (*Anguilla dieffenbachii*)) | [Regulation 51](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77096) |
+|  | *Fisheries Act 1996, Schedule 6* |
+| Rock lobster (*Jasus verreauxi*, *Jasus edwardsii*) in all New Zealand fisheries waters |  |
+| Prawn killer (*Ibacus alticrenatus*) in all New Zealand fisheries waters |  |
+| Paddle crab (*Ovalipes catharus*) in all New Zealand fisheries waters |  |
+| Deepwater crab (*Chaceon bicolor*, *Lithodes murrayi*, *Neolithodes brodiei*, and *Jacquinotia edwardsii*) in all New Zealand fisheries waters |  |
+| Cockle (*Austrovenus stutchburyi*) in all New Zealand fisheries waters except fishery management area 10 |  |
+| Green-lipped mussel (*Perna canaliculus*) in quota management areas GLM1, GLM2, GLM3, GLM7A, GLM7B, GLM8, and GLM10 |  |
+| Green-lipped mussel (*Perna canaliculus*) in quota management area GLM9 |  |
+| Pipi (*Paphies australis*) in all New Zealand fisheries waters except fishery management area 10 |  |
+| Surf clams (*Bassina yatei*, *Dosinia anus*, *Dosinia subrosea*, *Mactra discors*, *Mactra murchisoni*, *Paphies donacina*, *Spisula aequilatera*) in all New Zealand fisheries waters except fishery management areas 6 and 10 |  |
+| Dredge oyster (*Ostrea chilensis*) in all New Zealand fisheries waters except quota management area OYU5 and fishery management area 10 |  |
+| Knobbed whelk (*Austrofusus glans*) in quota management areas KWH1, KWH2, KWH3, KWH4, KWH5, KWH6, KWH7A, KWH7B, KWH8, and KWH9 |  |
+| Freshwater eel (*Anguilla australis*, *Anguilla dieffenbachii*, and *Anguilla reinhardtii*) in all New Zealand fisheries waters |  |
+| Bladder kelp (*Macrocystis pyrifera*) in all New Zealand fisheries waters |  |
+| Kina (*Evechinus chloroticus*) in all New Zealand fisheries waters |  |
+
+(2) The Minister may make an instrument under [section 72A](#LMS777158) that has effect until a date no later than 30 September 2026 for any stock or species listed in table 2 without further authority than this subclause and as if the statutory prerequisites for making the instrument had been complied with:
+
+**Table 2 Stocks or species deemed to meet criteria in section 72A until a date no later than 30 September 2026**
+
+| **Stock or species** | **Requirements** |
+| --- | --- |
+| Blue shark (*Prionace glauca*) in all New Zealand fisheries waters | A commercial fisher may return any blue shark to the waters from which it was taken—<br>- (a) live, if the blue shark is likely to survive on return and the return takes place as soon as practicable after the blue shark was taken; or<br>- (b) dead or near-dead, if paragraph (a) does not apply.<br>For the purposes of paragraph (b) of this requirement, **near-dead** means unlikely to survive on return. |
+| Chatham Islands scallops (*Pecten novaezelandiae*) in the Chatham Islands scallop fishery | A commercial fisher must immediately return a Chatham Islands scallop to the waters from which it was taken if the scallop is taken—<br>- (a) during any closed season in the Chatham Islands scallop fishery; or<br>- (b) in any area in which the taking of Chatham Islands scallops is, at that time, prohibited. |
+| Coromandel scallops (*Pecten novaezelandiae*) in the Coromandel scallop fishery | A commercial fisher must immediately return a Coromandel scallop to the waters from which it was taken if the scallop is taken—<br>- (a) during any closed season in the Coromandel scallop fishery; or<br>- (b) in any area in which the taking of Coromandel scallops is, at that time, prohibited. |
+| Kingfish (*Seriola lalandi*) in all New Zealand fisheries waters | A commercial fisher may return a kingfish of legal size to the waters from which it was taken if that fish—<br>- (a) is not taken by the method of set netting; and<br>- (b) is likely to survive; and<br>- (c) is returned to the same waters from which it was taken; and<br>- (d) is returned as soon as practicable; and<br>- (e) is recorded and reported on catch effort landing returns using an appropriate code. |
+| Mako shark (*Isurus oxyrinchus*) in all New Zealand fisheries waters | A commercial fisher may return any mako shark to the waters from which it was taken—<br>- (a) live, if the mako shark is likely to survive on return and the return takes place as soon as practicable after the mako shark was taken; or<br>- (b) dead or near-dead, if paragraph (a) does not apply.<br>For the purposes of paragraph (b) of this requirement, **near-dead** means unlikely to survive on return. |
+| Northern scallops (*Pecten novaezelandiae*) in the Northland scallop fishery | A commercial fisher must immediately return any Northland scallop to the waters from which it was taken if the scallop is taken—<br>- (a) during any closed season in the Northland scallop fishery; or<br>- (b) in any area in which the taking of northern scallops is, at the time, prohibited. |
+| Patagonian toothfish (*Dissostichus eleginoides*) in all New Zealand fisheries waters | A commercial fisher may return any Patagonian toothfish to the waters from which it was taken if—<br>- (a) the Patagonian toothfish is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the Patagonian toothfish is taken; and<br>- (c) in the case of a trawl-caught Patagonian toothfish, it is released only in the presence of an observer. |
+| Porbeagle shark (*Lamna nasus*) in all New Zealand fisheries waters | A commercial fisher may return any porbeagle shark to the waters from which it was taken—<br>- (a) live, if the porbeagle shark is likely to survive on return and the return takes place as soon as practicable after the porbeagle shark was taken; or<br>- (b) dead or near-dead, if paragraph (a) does not apply.<br>For the purposes of paragraph (b) of this requirement, **near-dead** means unlikely to survive on return. |
+| Queen scallop (*Zygochlamys delicatula*) in all New Zealand fisheries waters | A commercial fisher may return any queen scallop to the waters from which it is taken if—<br>- (a) the queen scallop is likely to survive the return; and<br>- (b) the return takes place as soon as practicable after the queen scallop is taken. |
+| Rig (*Mustelus lenticulatus*) in all New Zealand fisheries waters | A commercial fisher may return any rig to the waters from which it was taken if—<br>- (a) the rig is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the rig is taken. |
+| Rough skate (*Dipturus nasutus*) in all New Zealand fisheries waters | A commercial fisher may return any rough skate to the waters from which it was taken if—<br>- (a) that rough skate is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the rough skate is taken. |
+| Scallop (*Pecten novaezelandiae*) in quota management areas SCA1A, SCA2A, SCA3, SCA5, SCA7A, SCA7B, SCA7C, SCA8A, SCA9A | A commercial fisher may return a scallop of legal size to the waters from which it was taken if the scallop is likely to survive on return. |
+| School shark (*Galeorhinus galeus*) in all New Zealand fisheries waters | A commercial fisher may return any school shark to the waters from which it was taken if—<br>- (a) the school shark is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the school shark is taken. |
+| Sea cucumber (*Stichopus mollis*) in all New Zealand fisheries waters | A commercial fisher may return any sea cucumber to the waters from which it was taken if—<br>- (a) that sea cucumber is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the sea cucumber is taken. |
+| Smooth skate (*Dipturus innominatus*) in all New Zealand fisheries waters | A commercial fisher may return any smooth skate to the waters from which it was taken if—<br>- (a) that smooth skate is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the smooth skate is taken. |
+| Southern bluefin tuna (*Thunnus maccoyii*) in all New Zealand fisheries waters and all waters outside the outer boundary of the exclusive economic zone | A person who is a New Zealand national fishing against New Zealand's national allocation of southern bluefin tuna may return any southern bluefin tuna to the waters from which it was taken if—<br>- (a) that southern bluefin tuna is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the southern bluefin tuna is taken. |
+| Southern scallops (*Pecten novaezelandiae*) in the southern scallop fishery | A commercial fisher may return a southern scallop of legal size to the waters from which it was taken if the scallop is likely to survive on return. |
+| Spiny dogfish (*Squalus acanthias*) in all New Zealand fisheries waters | A commercial fisher may return any spiny dogfish (whether live or dead) to the waters from which it was taken. |
+| Swordfish (*Xiphias gladius*) in all New Zealand fisheries waters | A commercial fisher may return any swordfish to the waters from which it was taken if—<br>- (a) that swordfish is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the swordfish is taken; and<br>- (c) that swordfish has a lower jaw to fork length of less than 1.25 m.<br>For the purposes of this requirement, **lower jaw to fork length** means the projected straight line distance from the foremost point of the lower jaw to the rear centre edge of the tail (caudal fin). |
+
+(3) The Minister may make an instrument for any stock or species listed in table 1 that includes the same or similar requirements, conditions, or size limits found in the corresponding enactment immediately before commencement.
+
+(4) The Minister may make an instrument for any stock or species listed in table 2 that includes the same or similar requirements, conditions, or size limits specified in that table.
+
+(5) On the commencement of an instrument that applies to any of those stocks or species, subclause (1) or (2), as the case may be, ceases to apply to those stocks or species.
+
+(6) If any of those stocks or species ceases to be subject to an instrument made under [section 72A](#LMS777158), the authority conferred by subclause (1) or (2) is not revived and the Minister must comply with the statutory prerequisites before including the stock or species in a subsequent instrument under that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS781288"></a>
+
+#### Subpart 5 References in this Act to Fisheries Act 1983
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3 subpart 5: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS781354"></a>
+
+#### 8 References to Fisheries Act 1983
+
+The repeal of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) does not affect the operation of provisions in this Act that refer to any provision of the Fisheries Act 1983.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -17565,72 +17981,9 @@ SFE17
 
 [s 72](#DLM396514)
 
-| **Stock** | **Area** | **Requirements** |
-| --- | --- | --- |
-| Bladder kelp (*Macrocystis pyrifera*) | All New Zealand fisheries waters | A commercial fisher may return bladder kelp to the waters from which it was taken if it was taken as the inevitable consequence of the taking of other fish, aquatic life, or seaweed in accordance with a current fishing permit. |
-| Blue shark (*Prionace glauca*) | All New Zealand fisheries waters | A commercial fisher may return any blue shark to the waters from which it was taken—<br>- (a) live, if the blue shark is likely to survive on return and the return takes place as soon as practicable after the blue shark was taken; or<br>- (b) dead or near-dead, if paragraph (a) does not apply.<br>For the purposes of paragraph (b) of this requirement, **near-dead** means unlikely to survive on return. |
-| Chatham Islands scallops (*Pecten novaezelandiae*) | Chatham Islands scallop fishery | A commercial fisher must immediately return a Chatham Islands scallop to the waters from which it was taken if the scallop is taken—<br>- (a) during any closed season in the Chatham Islands scallop fishery; or<br>- (b) in any area in which the taking of Chatham Islands scallops is, at that time, prohibited. |
-| Cockle (*Austrovenus stutchburyi*) | All New Zealand fisheries waters except fisheries management area 10 | A commercial fisher may return any cockle to the waters from which it is taken if—<br>- (a) the cockle is likely to survive the return; and<br>- (b) the return takes place as soon as practicable after the cockle is taken. |
-| Coromandel scallops (*Pecten novaezelandiae*) | Coromandel scallop fishery | A commercial fisher must immediately return a Coromandel scallop to the waters from which it was taken if the scallop is taken—<br>- (a) during any closed season in the Coromandel scallop fishery; or<br>- (b) in any area in which the taking of Coromandel scallops is, at that time, prohibited. |
-| Deepwater crab (*Chaceon bicolor*, *Lithodes murrayi*, *Neolithodes brodiei*, and *Jacquinotia edwardsii*) | All New Zealand fisheries waters | A commercial fisher may return any deepwater crab to the waters from which it was taken if that deepwater crab—<br>- (a) is taken using potting gear; and<br>- (b) is likely to survive; and<br>- (c) the return takes place as soon as practicable after the deepwater crab is taken. |
-| Dredge oyster (*Ostrea chilensis*) | All New Zealand fisheries waters except quota management area OYU5 and fisheries management area 10 | A commercial fisher may return a dredge oyster of legal size to the waters from which it was taken if the oyster is likely to survive on return. |
-| Freshwater eel (*Anguilla australis*, *Anguilla dieffenbachii*, and *Anguilla reinhardtii)* | All New Zealand fisheries waters | A commercial fisher may return any freshwater eel of legal size to the waters from which it is taken if—<br>- (a) that eel is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the eel is taken. |
-| Green-lipped mussel (*Perna canaliculus*) | Quota management areas GLM1, GLM2, GLM3, GLM7A, GLM7B, GLM8, and GLM10 | A commercial fisher may return any green-lipped mussel to the sea if that green-lipped mussel is likely to survive on return. |
-| Green-lipped mussel (*Perna canaliculus*) | Quota management area GLM9 | A commercial fisher may return any green-lipped mussel to the sea. |
-| Kina (*Evechinus chloroticus*) | All New Zealand fisheries waters | A commercial fisher may return kina to the waters from which it was taken if the kina—<br>- (a) is taken by hand-gathering; and<br>- (b) is likely to survive on return. |
-| Kingfish (*Seriola lalandi*) | All New Zealand fisheries waters | A commercial fisher may return a kingfish of legal size to the waters from which it was taken if that fish—<br>- (a) is not taken by the method of set netting; and<br>- (b) is likely to survive; and<br>- (c) is returned to the same waters from which it was taken; and<br>- (d) is returned as soon as practicable; and<br>- (e) is recorded and reported on catch effort landing returns using an appropriate code. |
-| Knobbed whelk (*Austrofusus glans*) | Quota management areas KWH1, KWH2, KWH3, KWH4, KWH5, KWH6, KWH7A, KWH7B, KWH8, and KWH9 | A commercial fisher may return any knobbed whelk to the waters from which it was taken if—<br>- (a) the knobbed whelk is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the knobbed whelk is taken. |
-| Mako shark (*Isurus oxyrinchus*) | All New Zealand fisheries waters | A commercial fisher may return any mako shark to the waters from which it was taken—<br>- (a) live, if the mako shark is likely to survive on return and the return takes place as soon as practicable after the mako shark was taken; or<br>- (b) dead or near-dead, if paragraph (a) does not apply.<br>For the purposes of paragraph (b) of this requirement, **near-dead** means unlikely to survive on return. |
-| Northern scallops (*Pecten novaezelandiae*) | Northland scallop fishery | A commercial fisher shall immediately return any Northland scallop to the waters from which it was taken if the scallop is taken—<br>- (a) during any closed season in the Northland scallop fishery; or<br>- (b) in any area in which the taking of northern scallops is, at the time, prohibited. |
-| Paddle crab (*Ovalipes catharus*) | All New Zealand fisheries waters | A commercial fisher may return any paddle crab to the waters from which it was taken if that paddle crab—<br>- (a) is taken using potting gear; and<br>- (b) is likely to survive; and<br>- (c) the return takes place as soon as practicable after the paddle crab is taken. |
-| Patagonian toothfish (*Dissostichus eleginoides*) | All New Zealand fisheries waters | A commercial fisher may return any Patagonian toothfish to the waters from which it was taken if—<br>- (a) the Patagonian toothfish is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the Patagonian toothfish is taken; and<br>- (c) in the case of a trawl-caught Patagonian toothfish, it is released only in the presence of an observer. |
-| Pipi (*Paphies australis*) | All New Zealand fisheries waters except fisheries management area 10 | A commercial fisher may return any pipi to the seabed from which it was taken if—<br>- (a) that pipi is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the pipi is taken. |
-| Porbeagle shark (*Lamna nasus*) | All New Zealand fisheries waters | A commercial fisher may return any porbeagle shark to the waters from which it was taken—<br>- (a) live, if the porbeagle shark is likely to survive on return and the return takes place as soon as practicable after the porbeagle shark was taken; or<br>- (b) dead or near-dead, if paragraph (a) does not apply.<br>For the purposes of paragraph (b) of this requirement, **near-dead** means unlikely to survive on return. |
-| Prawn killer (*Ibacus alticrenatus*) | All New Zealand fisheries waters | A commercial fisher may return any prawn killer to the waters from which it was taken if—<br>- (a) that prawn killer is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the prawn killer is taken. |
-| Queen scallop (*Zygochlamys delicatula*) | All New Zealand fisheries waters | A commercial fisher may return any queen scallop to the waters from which it is taken if—<br>- (a) the queen scallop is likely to survive the return; and<br>- (b) the return takes place as soon as practicable after the queen scallop is taken. |
-| Rig (*Mustelus lenticulatus*) | All New Zealand fisheries waters | A commercial fisher may return any rig to the waters from which it was taken if—<br>- (a) the rig is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the rig is taken. |
-| Rock lobster (*Jasus verreauxi*, *Jasus edwardsii*) | All New Zealand fisheries waters | - (1) A commercial fisher may return any rock lobster of legal size to the waters from which it is taken if—<br>- (a) that rock lobster is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the rock lobster is taken. |
-|  |  | - (2) *\[Repealed\]* |
-|  |  | - (3) A commercial fisher shall immediately return any rock lobster to the waters from which it was taken if—<br>- (a) the lobster is carrying external eggs; or<br>- (b) the lobster is in the soft-shell stage, being the stage following moulting when the exoskeleton of the lobster has not reached full hardness; or<br>- (c) the calcified bar or any part of the exoskeleton (the outer shell of the tail) of the first abdominal segment of the tail is in such a state that its tail cannot properly be measured in the manner required under regulations made under [section 297](#DLM399599); or<br>- (d) in the case of spiny rock lobster, the calcified bar or any part of the exoskeleton (the outer shell of the tail) of the second abdominal segment of the tail is fractured; or any part of any pleural spine of the second abdominal segment is broken. |
-| Rough skate (*Dipturus nasutus*) | All New Zealand fisheries waters | A commercial fisher may return any rough skate to the waters from which it was taken if—<br>- (a) that rough skate is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the rough skate is taken. |
-| Scallop (*Pecten novaezelandiae*) | SCA1A, SCA2A, SCA3, SCA5, SCA7A, SCA7B, SCA7C, SCA8A, SCA9A | A commercial fisher may return a scallop of legal size to the waters from which it was taken if the scallop is likely to survive on return. |
-| School shark (*Galeorhinus galeus*) | All New Zealand fisheries waters | A commercial fisher may return any school shark to the waters from which it was taken if—<br>- (a) the school shark is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the school shark is taken. |
-| Sea cucumber (*Stichopus mollis*) | All New Zealand fisheries waters | A commercial fisher may return any sea cucumber to the waters from which it was taken if—<br>- (a) that sea cucumber is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the sea cucumber is taken. |
-| Smooth skate (*Dipturus innominatus*) | All New Zealand fisheries waters | A commercial fisher may return any smooth skate to the waters from which it was taken if—<br>- (a) that smooth skate is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the smooth skate is taken. |
-| Southern bluefin tuna (*Thunnus maccoyii*) | All New Zealand fisheries waters and all waters outside the outer boundary of the exclusive economic zone | A person who is a New Zealand national fishing against New Zealand's national allocation of southern bluefin tuna may return any southern bluefin tuna to the waters from which it was taken if—<br>- (a) that southern bluefin tuna is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the southern bluefin tuna is taken. |
-| Southern scallops (*Pecten novaezelandiae*) | Southern scallop fishery | A commercial fisher may return a southern scallop of legal size to the waters from which it was taken if the scallop is likely to survive on return. |
-| Spiny dogfish (*Squalus acanthias*) | All New Zealand fisheries waters | A commercial fisher may return any spiny dogfish (whether live or dead) to the waters from which it was taken. |
-| Surf clams (*Bassina yatei*, *Dosinia anus*, *Dosinia subrosea*, *Mactra discors*, *Mactra murchisoni*, *Paphies donacina*, *Spisula aequilatera*) | All New Zealand fisheries waters except fisheries management areas 6 and 10 | A commercial fisher may return any surf clam to the waters from which it was taken if—<br>- (a) the surf clam is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the surf clam is taken. |
-| Swordfish (*Xiphias gladius*) | All New Zealand fisheries waters | A commercial fisher may return any swordfish to the waters from which it was taken if—<br>- (a) that swordfish is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the swordfish is taken; and<br>- (c) that swordfish has a lower jaw to fork length of less than 1.25 m.<br>For the purposes of this requirement, **lower jaw to fork length** means the projected straight line distance from the foremost point of the lower jaw to the rear centre edge of the tail (caudal fin). |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6: amended, on 1 October 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/281-fisheries-schedule-6-order-2014.md#DLM6240906) of the Fisheries (Schedule 6) Order 2014 (LI 2014/281).
-- Schedule 6: amended, on 3 January 2013, by [regulation 4](../../../secondary-legislation/pco-drafted/2012/353-fisheries-schedules-5a-and-6-order-2012.md#DLM4896346) of the Fisheries (Schedules 5A and 6) Order 2012 (SR 2012/353).
-- Schedule 6: amended, on 1 May 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/53-fisheries-schedule-6-order-2012.md#DLM4362137) of the Fisheries (Schedule 6) Order 2012 (SR 2012/53).
-- Schedule 6: amended, on 16 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/408-fisheries-schedule-6-order-2010.md#DLM3346806) of the Fisheries (Schedule 6) Order 2010 (SR 2010/408).
-- Schedule 6: amended, on 1 October 2010, by [clause 5](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md#DLM3188906) of the Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297).
-- Schedule 6: amended, on 1 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/275-fisheries-schedule-6-order-no-2-2008.md#DLM1503403) of the Fisheries (Schedule 6) Order (No 2) 2008 (SR 2008/275).
-- Schedule 6: amended, on 1 April 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/33-fisheries-schedule-6-order-2008.md#DLM1151306) of the Fisheries (Schedule 6) Order 2008 (SR 2008/33).
-- Schedule 6: amended, on 1 April 2007, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426777) of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
-- Schedule 6: amended, on 1 April 2007, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426777) of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
-- Schedule 6: amended, on 1 October 2006, by [clause 3](../../../secondary-legislation/pco-drafted/2006/242-fisheries-schedule-6-order-2006.md#DLM404966) of the Fisheries (Schedule 6) Order 2006 (SR 2006/242).
-- Schedule 6: amended, on 5 January 2006, by [clause 4(1)(a)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
-- Schedule 6: amended, on 5 January 2006, by [clause 4(1)(b)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
-- Schedule 6: amended, on 5 January 2006, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
-- Schedule 6: amended, on 5 January 2006, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
-- Schedule 6: amended, on 5 January 2006, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
-- Schedule 6: amended, on 5 January 2006, by [clause 4(5)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
-- Schedule 6: amended, on 5 January 2006, by [clause 4(6)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360075) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
-- Schedule 6: amended, on 1 October 2004, by [clause 4](../../../secondary-legislation/pco-drafted/2004/337-fisheries-schedules-3-and-6-order-2004.md#DLM290894) of the Fisheries (Schedules 3 and 6) Order 2004 (SR 2004/337).
-- Schedule 6: amended, on 1 October 2004, by [clause 5](../../../secondary-legislation/pco-drafted/2004/278-fisheries-schedules-3-5a-and-6-order-2004.md#DLM284603) of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-- Schedule 6: amended, on 1 April 2004, by [clause 3](../../../secondary-legislation/pco-drafted/2004/67-fisheries-schedule-6-order-2004.md#DLM249185) of the Fisheries (Sixth Schedule) Order 2004 (SR 2004/67).
-- Schedule 6: amended, on 1 October 2003, by [clause 4](../../../secondary-legislation/pco-drafted/2003/231-fisheries-schedules-5a-and-6-order-2003.md#DLM210138) of the Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231).
-- Schedule 6: amended, on 1 April 2003, by [clause 5](../../../secondary-legislation/pco-drafted/2003/48-fisheries-schedules-2-5a-and-6-order-2003.md#DLM186338) of the Fisheries (Schedules 2, 5A, and 6) Order 2003 (SR 2003/48).
-- Schedule 6: amended, on 1 October 2002, by [clause 4](../../../secondary-legislation/pco-drafted/2002/279-fisheries-schedules-5a-and-6-order-2002.md#DLM157520) of the Fisheries (Schedules 5A and 6) Order 2002 (SR 2002/279).
-- Schedule 6: amended, on 11 July 2002, by [clause 5(a)](../../../secondary-legislation/pco-drafted/2002/154-fisheries-schedules-2-5a-and-6-order-2002.md#DLM129942) of the Fisheries (Schedules 2, 5A, and 6) Order 2002 (SR 2002/154).
-- Schedule 6: amended, on 9 September 1999, by [section 35](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41981) of the Fisheries Act 1996 Amendment Act (No 2) Act 1999 (1999 No 103).
-- Schedule 6: amended, on 9 September 1999, by [section 88(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41013) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Schedule 6: repealed, on 1 November 2022, by [section 21](../2022/56-fisheries-amendment-act-2022.md#LMS675093) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -19897,6 +20250,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Fisheries Amendment Act 2022](../2022/56-fisheries-amendment-act-2022.md#LMS675022) (2022 No 56)
+
 Maritime Powers Act 2022 (2022 No 23): [section 54](../2022/23-maritime-powers-act-2022.md#LMS424642)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
@@ -20009,7 +20364,7 @@ Summary Proceedings Amendment Act 2006 (2006 No 13): [section 33](../2006/13-sum
 
 Fisheries (Stocks Determined Not to be Subject to Quota Management System) Notice 2005 (SR 2005/349): [clause 5](../../../secondary-legislation/pco-drafted/2005/349-fisheries-stocks-determined-not-to-be-subject-to-quota-management-system-notice.md#DLM365637)
 
-Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2005 (SR 2005/347): clause 7(1)
+Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2005 (SR 2005/347): [clause 7(1)](../../../secondary-legislation/pco-drafted/2005/347-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM365608)
 
 [Fisheries (Schedules 2 and 6) Order 2005](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360067) (SR 2005/317)
 
@@ -20022,8 +20377,6 @@ Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 
 Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278)
 
 [Fisheries (Schedule 9A) Order 2004](../../../secondary-legislation/pco-drafted/2004/171-fisheries-schedule-9a-order-2004.md#DLM264792) (SR 2004/171)
-
-Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109): [section 19(2)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771)
 
 [Fisheries Amendment Act (No 3) 2004](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324118) (2004 No 104)
 
@@ -20090,8 +20443,6 @@ Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmca
 Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): [sections 310](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430225), [311](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430226)
 
 [Fisheries Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/251-fisheries-act-commencement-order-1998.md#DLM258036) (SR 1998/251)
-
-District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
 
 [Fisheries (Remedial Issues) Amendment Act 1998](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427229) (1998 No 67)
 
