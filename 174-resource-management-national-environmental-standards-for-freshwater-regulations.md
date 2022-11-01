@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2022-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2022
+**Version as at:** 1 November 2022
 
 Patsy Reddy, Governor-General
 
@@ -792,30 +792,21 @@ Regulation 26(7) heading and 26(7) and (8) are revoked on 1 May 2024.
 
 (5) A person undertaking a permitted activity under [regulation 26](#LMS376711) must provide any information reasonably required by a regional council enforcement officer for the purpose of monitoring compliance with the conditions in subclause (3) of this regulation.
 
-**How this regulation applies until regulations 26 and 27 come into force**
+(6) *\[Revoked\]*
 
-(6) Until [regulations 26](#LMS376711) and [27](#LMS376712) come into force, this regulation applies as follows:
-
-- (a) despite subclause (1) of this regulation, an activity described in [regulation 26(1) or (2)](#LMS376711)—
-  - (i) must comply with the conditions in subclause (3) of this regulation to be a permitted activity; but
-  - (ii) does not need to comply with the applicable condition, or applicable conditions, in [regulation 26(3) or (4)](#LMS376711) to be a permitted activity; and
-- (b) subclauses (2) and (4) of this regulation have no effect; and
-- (c) subclause (5) of this regulation applies as if it referred to a person undertaking a permitted activity under this regulation (rather than under [regulation 26](#LMS376711)).
-
-(7) This subclause, subclause (6), and the heading above subclause (6) are revoked on 1 November 2022.
+(7) *\[Revoked\]*
 
 2022-11-01
 
 [Resource Management (National Environmental Standards for Freshwater) Regulations 2020](#LMS364098)
 
-r 29(6) & (7) (and heading above r 26(6)) revoked on 1 May 2022 (see r 29(7))
+r 29(6) & (7) (and heading above r 29(6)) revoked on 1 May 2022 (see r 29(7)), amended to be revoked on 1 November 2022.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 29(6) heading: inserted, on 30 April 2021, by [regulation 5](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478217) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
-- Regulation 29(6): inserted, on 30 April 2021, by [regulation 5](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478217) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
-- Regulation 29(7): inserted, on 30 April 2021, by [regulation 5](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478217) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
-- Regulation 29(7): amended, on 1 May 2022, by [regulation 8](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674181) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 29(6) heading: revoked, on 1 November 2022, by [regulation 29(7)](#LMS378623).
+- Regulation 29(6): revoked, on 1 November 2022, by [regulation 29(7)](#LMS378623).
+- Regulation 29(7): revoked, on 1 November 2022, by [regulation 29(7)](#LMS378623).
 
 </details>
 
@@ -2231,3 +2222,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478210) (LI 2021/77)
 
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395954) (LI 2020/228)
+
+Resource Management (National Environmental Standards for Freshwater) Regulations 2020 (LI 2022/174): [regulation 29(7)](#LMS378623)
