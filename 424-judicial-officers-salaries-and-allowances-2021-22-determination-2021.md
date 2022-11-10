@@ -10,9 +10,9 @@ gazetted: "2021-12-16"
 
 # Judicial Officers Salaries and Allowances (2021/22) Determination 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/424-judicial-officers-salaries-and-allowances-2021-22-determination-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/424-judicial-officers-salaries-and-allowances-2021-22-determination-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/424-judicial-officers-salaries-and-allowances-2021-22-determination-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/424/en/2022-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/424-judicial-officers-salaries-and-allowances-2021-22-determination-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/424-judicial-officers-salaries-and-allowances-2021-22-determination-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/424-judicial-officers-salaries-and-allowances-2021-22-determination-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/424/en/2022-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2022
+**Version as at:** 10 November 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 <details><summary>Amendment history</summary>
 
-- Judicial Officers Salaries and Allowances (2021/22) Determination 2021: expired, on 30 September 2022, by [clause 3](#LMS611184).
+- Judicial Officers Salaries and Allowances (2021/22) Determination 2021: revoked (with effect on 1 October 2022, after expiring on 30 September 2022), on 10 November 2022, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/288-judicial-officers-salaries-and-allowances-2022-23-determination-2022.md) of the Judicial Officers Salaries and Allowances (2022/23) Determination 2022 (SL 2022/288).
 
 </details>
 
@@ -305,5 +305,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Judicial Officers Salaries and Allowances (2022/23) Determination 2022 (SL 2022/288): [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/288-judicial-officers-salaries-and-allowances-2022-23-determination-2022.md)
 
 Judicial Officers Salaries and Allowances (2021/22) Determination 2021 (SL 2021/424): [clause 3](#LMS611184)
