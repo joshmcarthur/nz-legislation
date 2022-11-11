@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2022-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2022-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2022
+**Version as at:** 11 November 2022
 
 Patsy Reddy, Governor-General
 
@@ -8413,6 +8413,20 @@ An expert consenting panel must invite comments on any consent application relat
 
 </details>
 
+<a id="LMS782015"></a>
+
+#### 7A Time frame for processing application
+
+(1) The panel must issue its final decision on any consent application relating to the project no later than 90 working days after the date specified for receiving comments under [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act.
+
+(2) This clause applies instead of [clause 37(2)(b)(i) and (3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 45 clause 7A: inserted, on 11 November 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/287-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2022 (SL 2022/287).
+
+</details>
+
 <a id="LMS678236"></a>
 
 #### 8 No further provision required
@@ -8432,6 +8446,7 @@ No further provision is necessary to give effect to decisions made by the Minist
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 8 April 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/95-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 4) 2022 (SL 2022/95).
+- Statement of reasons: amended, on 11 November 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/287-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2022 (SL 2022/287).
 
 </details>
 
@@ -8448,6 +8463,8 @@ The Minister for the Environment and the Minister of Conservation have accepted 
 - the project will provide opportunities to build an economic base and provide for food security, economic development, and employment for local Māori people:
 - the project is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+The Ministers have decided that, due to the project’s scale and complexity, a longer time frame is required for an expert consenting panel to process a resource consent application relating to the project than the time frame that would otherwise apply under [clause 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act.
 
 <a id="LMS671737"></a>
 
@@ -10947,6 +10964,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 12) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/287-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-12.md) (SL 2022/287)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 11) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/276-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-11.md) (SL 2022/276)
 
