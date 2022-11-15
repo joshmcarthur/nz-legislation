@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2022-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2022
+**Version as at:** 15 November 2022
 
 **Assent:** 4 December 2006
 
@@ -2582,6 +2582,7 @@ If an application for directions is made under [section 103](#DLM393936), before
 - (a) for any offence that is punishable by imprisonment for life or for a term of at least 7 years; or
 - (b) for any other offence against any provisions of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) punishable by imprisonment for life or for a term of at least 5 years; or
 - (c) for an offence against [section 98A](../1961/43-crimes-act-1961.md#DLM328596) of the Crimes Act 1961; or
+- (ca) for an offence against section 42A or 42B of the Arms Act 1983; or
 - (d) for conspiracy to commit, or for attempting to commit, an offence described in paragraph (a) or (b).
 
 (2) If, in any proceeding to which this section applies, it is intended to call an undercover Police officer as a witness for the prosecution, the Commissioner of Police may, as soon as is reasonably practicable after a defendant has pleaded not guilty, file in the court in which the proceedings are to be held a certificate signed by the Commissioner stating, in respect of that witness, the following particulars:
@@ -2607,6 +2608,7 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 - Section 108(1): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 108(1)(b): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 108(1)(ca): inserted, on 15 November 2022, by [section 14](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618388) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Section 108(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 108(2)(c): substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 108(6): added, on 1 December 2009, by [section 184](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451423) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
@@ -4602,7 +4604,7 @@ Every witness required to attend for examination by an order made under [section
 
 #### 199 Rules
 
-(1) In the case of the High Court and the Court of Appeal, rules may be made for the purposes of [subpart 1](#DLM394209) of this Part under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504)of the Senior Courts Act 2016 that make provision for or relate to—
+(1) In the case of the High Court and the Court of Appeal, rules may be made for the purposes of [subpart 1](#DLM394209) of this Part under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016 that make provision for or relate to—
 
 - (a) the issuing of New Zealand subpoenas and the service of those subpoenas:
 - (b) the hearing or disposal of applications for orders under any specified provisions in this Part:
@@ -5290,6 +5292,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): [section 14](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618388)
 
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): [section 16](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560013)
 
