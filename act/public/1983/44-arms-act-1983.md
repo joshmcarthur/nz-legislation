@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2022-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2022
+**Version as at:** 15 November 2022
 
 **Assent:** 29 November 1983
 
@@ -150,6 +150,8 @@ Title
   - (iv) any specially dangerous airgun
 
 **firearms licence** means a firearms licence issued under [section 24](#DLM72923)
+
+**firearms prohibition order** or **FPO** means an order made against a person by a court under [section 39A](#LMS784850)
 
 **health practitioner** means a health practitioner registered with the Medical Council of New Zealand, a nurse practitioner registered with the Nursing Council of New Zealand, a psychologist registered with the New Zealand Psychologists Board, or a duly authorised officer under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
 
@@ -290,6 +292,7 @@ Title
 - Section 2(1) **exempt person**: inserted, on 12 April 2019, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) **exempt person**: amended, on 25 June 2020, by [section 6(4)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **explosive** paragraph (d): substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 2(1) **firearms prohibition order** or **FPO**: inserted, on 15 November 2022, by [section 4](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618357) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Section 2(1) **health practitioner**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **improvement notice**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **manufacture**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
@@ -451,11 +454,15 @@ In this Act, **prohibited ammunition** means any ammunition declared by the Gove
 - (c) any requirement to provide any particulars to the Police for inclusion in the registry:
 - (d) any requirement to record any particulars, whether in the registry or elsewhere.
 
-(6) No prosecution for an offence against any of [sections 55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), and [55G](#LMS368842) may be commenced or continued against any constable in respect of any act committed by them at a time or during a period when they were acting as an undercover officer, except with the leave of the Attorney-General.
+(6) Except with the leave of the Attorney-General, no prosecution for any of the following offences may be commenced or continued against any constable in respect of any act they commit at a time or during a period when they are acting as an undercover officer:
+
+- (a) an offence against [section 42A](#LMS784976), [42B](#LMS785043), [55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), or [55G](#LMS368842); or
+- (b) an offence of conspiring to commit an offence against [section 42A](#LMS784976), [42B](#LMS785043), [55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), or [55G](#LMS368842); or
+- (c) an offence of attempting to commit an offence against [section 42A](#LMS784976), [42B](#LMS785043), [55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), or [55G](#LMS368842).
 
 (7) In subsection (6), **undercover officer**—
 
-- (a) means a constable whose identity is for the time being concealed for the purpose of a particular investigation of any suspected offence against any of [sections 55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), and [55G](#LMS368842); and
+- (a) means a constable whose identity is for the time being concealed for the purpose of a particular investigation of any suspected offence against any of [sections 42A](#LMS784976), [42B](#LMS785043), [55D](#LMS368839), [55E](#LMS368840), [55F](#LMS368841), and [55G](#LMS368842); and
 - (b) includes any other constable who is for the time being directing or assisting that constable in the course of that investigation.
 
 (8) A certificate signed by the Commissioner to the effect that, at any specified time or during any specified period, the constable named in the certificate was acting as an undercover officer is, for the purposes of subsection (6), conclusive evidence of that fact.
@@ -481,8 +488,9 @@ In this Act, **prohibited ammunition** means any ammunition declared by the Gove
 - Section 3(3)(b): amended, on 25 June 2020, by [section 9(5)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(4): inserted, on 25 June 2020, by [section 9(7)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(5): inserted, on 25 June 2020, by [section 9(7)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
-- Section 3(6): inserted, on 25 June 2020, by [section 9(7)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(6): replaced, on 15 November 2022, by [section 5(1)](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618358) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Section 3(7): inserted, on 25 June 2020, by [section 9(7)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(7)(a): amended, on 15 November 2022, by [section 5(2)](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618358) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Section 3(8): inserted, on 25 June 2020, by [section 9(7)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
@@ -1816,12 +1824,14 @@ A person is disqualified from holding a firearms licence if—
   - (iv) an offence under [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222), [9](../1975/116-misuse-of-drugs-act-1975.md#DLM436264), [10](../1975/116-misuse-of-drugs-act-1975.md#DLM436266), [11](../1975/116-misuse-of-drugs-act-1975.md#DLM436271), [12](../1975/116-misuse-of-drugs-act-1975.md#DLM436276), [12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279), [12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281), or [12F](../1975/116-misuse-of-drugs-act-1975.md#LMS102532) of the Misuse of Drugs Act 1975; or
 - (b) the person has, or has had within the previous 10 years, a protection order, other than a temporary order, made against them under—
   - (i) [section 79](../2018/46-family-violence-act-2018.md#LMS113135) of the Family Violence Act 2018; or
-  - (ii) [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+  - (ii) [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995; or
+- (c) the person is subject to a firearms prohibition order.
 
 <details><summary>Amendment history</summary>
 
 - Section 22H: inserted, on 24 December 2020, by [section 39](../2020/23-arms-legislation-act-2020.md#LMS256674) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 22H(a)(ii): replaced, on 16 August 2022, by [section 12](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560007) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 22H(c): inserted, on 15 November 2022, by [section 6](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618359) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 
 </details>
 
@@ -1912,6 +1922,7 @@ A person is disqualified from holding a firearms licence if—
   - (ii) the [Game Animal Council Act 2013](../2013/98-game-animal-council-act-2013.md#DLM4105012); or
   - (iii) the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813); or
   - (iv) the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622):
+- (ca) the person has, or has had at any time, a firearms prohibition order made against them:
 - (d) the person has, or has had at any time, a temporary protection order made against them under—
   - (i) [section 79](../2018/46-family-violence-act-2018.md#LMS113135) of the Family Violence Act 2018; or
   - (ii) [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
@@ -1963,6 +1974,7 @@ A person is disqualified from holding a firearms licence if—
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 24 December 2020, by [section 42](../2020/23-arms-legislation-act-2020.md#LMS256684) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 24A(1)(ca): inserted, on 15 November 2022, by [section 7](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618360) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 
 </details>
 
@@ -3177,7 +3189,7 @@ The Commissioner may cancel certification in respect of a shooting range if the 
 
 </details>
 
-<a id="DLM72970"></a>
+<a id="LMS785231"></a>
 
 #### 39 Loss, theft, or destruction
 
@@ -3189,7 +3201,7 @@ The Commissioner may cancel certification in respect of a shooting range if the 
 
 *\[Repealed\]*
 
-<a id="DLM72971"></a>
+<a id="LMS785233"></a>
 
 #### 40 Person in possession of firearm, etc, must give identifying information to Police
 
@@ -3201,7 +3213,7 @@ The Commissioner may cancel certification in respect of a shooting range if the 
 
 *\[Repealed\]*
 
-<a id="DLM72972"></a>
+<a id="LMS785235"></a>
 
 #### 41 Powers of Police to require surrender of airguns or antique firearms
 
@@ -3213,22 +3225,165 @@ The Commissioner may cancel certification in respect of a shooting range if the 
 
 *\[Repealed\]*
 
-<a id="LMS368160"></a>
+<a id="LMS784687"></a>
 
-#### 41A Marking of firearms
-
-(1) This section applies to all firearms, parts, pistol carbine conversion kits, and magazines possessed by firearms licence holders, including those manufactured in or imported into New Zealand, but does not apply to antique firearms.
-
-(2) Firearms, parts, pistol carbine conversion kits, and magazines to which this section applies must be marked to the extent provided in, and in accordance with, requirements set out in regulations made under [section 74](#DLM73366).
-
-(3) The Crown is not liable to pay compensation in respect of—
-
-- (a) the loss of value in the case of any firearm, part, pistol carbine conversion kit, or magazine that results from it being marked in accordance with the regulations; or
-- (b) the cost of marking the firearm, part, pistol carbine conversion kit, or magazine.
+## Part 7A Firearms prohibition orders
 
 <details><summary>Amendment history</summary>
 
-- Section 41A: inserted, on 25 June 2020, by [section 65](../2020/23-arms-legislation-act-2020.md#LMS256771) of the Arms Legislation Act 2020 (2020 No 23).
+- Part 7A: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS784848"></a>
+
+#### 39 Interpretation
+
+For the purposes of this Part, **firearm or related item** means any firearm, pistol, pistol carbine conversion kit, restricted weapon, airgun, imitation firearm, magazine, part of a firearm or restricted weapon, prohibited item, or ammunition.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS784850"></a>
+
+#### 39A When FPO may be made
+
+(1) This section applies when a court is sentencing an offender who—
+
+- (a) has been convicted of—
+  - (i) an offence under [section 16(4)](#DLM72903), [16A](#LMS187154), [44A](#LMS187311), [50A](#LMS187383), [50D](#LMS187499), [51A](#LMS187389), [53A](#LMS187440), [54](#DLM73303), [54A](#LMS187445), [55](#DLM73305), [55A](#LMS187449), [55D](#LMS368839), [55E](#LMS368840), or [55F](#LMS368841); or
+  - (ii) a specified violent offence as defined in [section 4](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228058) of the Victims’ Orders Against Violent Offenders Act 2014; or
+  - (iii) an offence under [section 98A](../1961/43-crimes-act-1961.md#DLM328596) or [189A](../1961/43-crimes-act-1961.md#LMS138999) of the Crimes Act 1961; or
+  - (iv) an offence under any of [sections 6A to 10](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) or [sections 12 to 13E](../2002/34-terrorism-suppression-act-2002.md#DLM152721) of the Terrorism Suppression Act 2002; and
+- (b) committed the offence—
+  - (i) when aged 18 years or over; and
+  - (ii) after the commencement of this section.
+
+(2) The court may make an FPO against the offender if the court is satisfied, on the balance of probabilities, that the imposition of an FPO is necessary, reasonable, and appropriate to assist in managing the risk that the offender poses to public safety.
+
+<details><summary>Amendment history</summary>
+
+- Section 39A: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS784852"></a>
+
+#### 39B Effect of FPO
+
+(1) An FPO made against an offender prohibits the offender from accessing, possessing, or using any firearm or related item.
+
+(2) An FPO is subject to—
+
+- (a) the standard conditions set out in [section 39C](#LMS784854), as may be varied or modified under [section 39D](#LMS784963) by the court making the FPO; and
+- (b) any special conditions imposed under [section 39E](#LMS784965) by the court making the FPO.
+
+<details><summary>Amendment history</summary>
+
+- Section 39B: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS784854"></a>
+
+#### 39C Standard conditions of FPO
+
+(1) The standard conditions of an FPO are that the offender against whom the order is made must not—
+
+- (a) associate with or, in any place (including a vehicle), otherwise be in the presence of a person who has with them any firearms or related items that are not in secure storage:
+- (b) reside at any premises in which any firearms or related items are stored:
+- (c) join, or remain a member of, any shooting club (including an airsoft shooting club) or firearms club of any kind, visit the premises of such clubs, or attend the events of such clubs:
+- (d) attend any shooting range or shooting gallery:
+- (e) attend an activity of any kind that involves the use of any firearms or related items:
+- (f) visit any premises or place at which firearms or related items are manufactured, sold, repaired, hired, lent, or otherwise supplied.
+
+(2) For the purposes of subsection (1)(b), a person **resides** at any particular premises if they reside at the premises for at least 2 days (whether consecutive or not) in any period of 12 months.
+
+<details><summary>Amendment history</summary>
+
+- Section 39C: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS784963"></a>
+
+#### 39D Varying or modifying standard conditions of FPO
+
+(1) When making an FPO against an offender, the court may vary or modify the standard conditions of the FPO set out in [section 39C](#LMS784854) having regard to—
+
+- (a) the nature and seriousness of the offence in respect of which the offender has been convicted; and
+- (b) the circumstances of the offending; and
+- (c) the offender’s personal circumstances (for example, the effect the standard conditions would have on the offender’s employment opportunities); and
+- (d) any other matters that the court considers relevant.
+
+(2) The court may not vary or modify the standard condition in [section 39C(1)(b)](#LMS784854) unless it is satisfied that there are sufficient safeguards in place to ensure that the offender is not reasonably likely to obtain access to the firearms or related items stored on the premises.
+
+(3) For the purposes of subsection (2), the court may take into account any proposal agreed between the responsible person and a member of the Police for the Commissioner to prescribe conditions on the responsible person’s firearms licence.
+
+(4) In subsection (3), **responsible person** means the firearms licence holder responsible for the secure storage of the firearms and related items in the premises referred to in [section 39C(1)(b)](#LMS784854).
+
+<details><summary>Amendment history</summary>
+
+- Section 39D: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS784965"></a>
+
+#### 39E Special conditions of FPO
+
+When making an FPO against an offender, the court may impose any 1 or more conditions, additional to the standard conditions, that the court considers are reasonably necessary to prevent the offender from accessing, possessing, or using any firearms or related items.
+
+<details><summary>Amendment history</summary>
+
+- Section 39E: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS784967"></a>
+
+#### 39F Commencement and duration of FPO
+
+(1) If a court makes an FPO when imposing a non-custodial sentence on the offender, the FPO commences when it is made.
+
+(2) If a court makes an FPO when imposing a custodial sentence on the offender, the FPO commences when the offender is released from custody (not being a temporary release under [section 62](../2004/50-corrections-act-2004.md#DLM295478) of the Corrections Act 2004).
+
+(3) An FPO continues in force for a period of 10 years unless sooner revoked by a court.
+
+<details><summary>Amendment history</summary>
+
+- Section 39F: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS784969"></a>
+
+#### 39G Modifying or replacing FPO on subsequent conviction
+
+If a person who is subject to an FPO is subsequently convicted of an offence of the kind specified in [section 39A(1)(a)](#LMS784850), the court may, when sentencing the person in respect of that offence,—
+
+- (a) vary or modify any of the existing conditions of the FPO; or
+- (b) impose any special conditions, or additional special conditions; or
+- (c) revoke the FPO and make a new FPO.
+
+<details><summary>Amendment history</summary>
+
+- Section 39G: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS784971"></a>
+
+#### 39H Appeal against decision to make or not make FPO is appeal against sentence
+
+An FPO is a sentence, and [subpart 4](../2011/81-criminal-procedure-act-2011.md#DLM3360417) of Part 6 of the Criminal Procedure Act 2011 (appeals against sentence) applies to any decision to make or not make an FPO.
+
+<details><summary>Amendment history</summary>
+
+- Section 39H: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 
 </details>
 
@@ -3270,6 +3425,45 @@ A person commits an offence and is liable on conviction to imprisonment for a te
 <details><summary>Amendment history</summary>
 
 - Section 42: replaced, on 25 June 2020, by [section 67](../2020/23-arms-legislation-act-2020.md#LMS256775) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS784976"></a>
+
+#### 42A Offence to breach firearms prohibition order
+
+(1) A person commits an offence if the person breaches a firearms prohibition order by—
+
+- (a) accessing, possessing, or using any firearm, pistol, pistol carbine conversion kit, restricted weapon, airgun, imitation firearm, magazine, part of a firearm or restricted weapon, prohibited item, or ammunition; or
+- (b) failing, without reasonable excuse, to comply with any condition of the order.
+
+(2) A person who is convicted of an offence under subsection (1)(a) is liable,—
+
+- (a) if the person accesses, possesses, or uses a prohibited firearm, to a term of imprisonment not exceeding 7 years:
+- (b) in any other case, to a term of imprisonment not exceeding 5 years.
+
+(3) A person who is convicted of an offence under subsection (1)(b) is liable to a term of imprisonment not exceeding 2 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 15 November 2022, by [section 10](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618378) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS785043"></a>
+
+#### 42B Offence to supply firearms, etc, to person subject to firearms prohibition order
+
+(1) A person must not supply, or give possession of, any firearm, pistol, pistol carbine conversion kit, restricted weapon, airgun, imitation firearm, magazine, part of a firearm or restricted weapon, prohibited item, or ammunition to another person knowing that the other person is subject to a firearms prohibition order.
+
+(2) A person who contravenes subsection (1) commits an offence and is liable on conviction,—
+
+- (a) if the person supplies or gives possession of a prohibited firearm, to a term of imprisonment not exceeding 7 years:
+- (b) in any other case, to a term of imprisonment not exceeding 5 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 42B: inserted, on 15 November 2022, by [section 10](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618378) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 
 </details>
 
@@ -4115,6 +4309,33 @@ may appeal under [section 62](#DLM73319) against the requirement, and that secti
 
 </details>
 
+### Marking of firearms
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 November 2022, by [section 11](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618380) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS784974"></a>
+
+#### 59AAA Marking of firearms
+
+(1) This section applies to all firearms, parts, pistol carbine conversion kits, and magazines possessed by firearms licence holders, including those manufactured in or imported into New Zealand, but does not apply to antique firearms.
+
+(2) Firearms, parts, pistol carbine conversion kits, and magazines to which this section applies must be marked to the extent provided in, and in accordance with, requirements set out in regulations made under [section 74](#DLM73366).
+
+(3) The Crown is not liable to pay compensation in respect of—
+
+- (a) the loss of value in the case of any firearm, part, pistol carbine conversion kit, or magazine that results from it being marked in accordance with the regulations; or
+- (b) the cost of marking the firearm, part, pistol carbine conversion kit, or magazine.
+
+<details><summary>Amendment history</summary>
+
+- Section 59AAA (former section 41A): renumbered, on 15 November 2022, by [section 9](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618375) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
 ### Surrender or delivery of firearms, etc
 
 <details><summary>Amendment history</summary>
@@ -4763,18 +4984,28 @@ Where an offence is committed against this Act or against any regulation made un
 
 (1) If a person is convicted of an offence of using, carrying, or being in possession of any specified item, the convicting court must, as part of the sentencing, order that the specified item be forfeited to the Crown.
 
-(2) However, subsection (1) does not apply and the convicting court need not make an order under that provision if the court considers that, given the circumstances of the offending, it would be unjust to make that order.
+(1A) If a person is convicted of an offence under [section 42A](#LMS784976) for breaching a firearms prohibition order and is in possession of any firearms or related items, the convicting court must, as part of the sentencing, order that the firearms or related items be forfeited to the Crown.
 
-(3) Any specified item ordered under subsection (1) to be forfeited to the Crown—
+(2) However, subsection (1) or (1A) does not apply and the convicting court need not make an order under that provision if the court considers that, given the circumstances of the offending, it would be unjust to make that order.
+
+(3) Anything ordered under subsection (1) or (1A) to be forfeited to the Crown—
 
 - (a) is forfeited to the Crown accordingly; and
 - (b) may be disposed of in any manner that the Commissioner directs.
 
-(4) In this section, **specified item** means any firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited item, pistol carbine conversion kit, ammunition, or explosive.
+(4) In this section,—
+
+**firearm or related item** has the meaning given in [section 39](#LMS784848)
+
+**specified item** means any firearm, airgun, pistol, restricted weapon, imitation firearm, prohibited item, pistol carbine conversion kit, ammunition, or explosive.
 
 <details><summary>Amendment history</summary>
 
 - Section 69: replaced, on 25 June 2020, by [section 96](../2020/23-arms-legislation-act-2020.md#LMS256834) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 69(1A): inserted, on 15 November 2022, by [section 12(1)](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618385) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 69(2): amended, on 15 November 2022, by [section 12(2)](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618385) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 69(3): amended, on 15 November 2022, by [section 12(3)](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618385) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 69(4): replaced, on 15 November 2022, by [section 12(4)](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618385) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 
 </details>
 
@@ -6267,6 +6498,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): [Part 1](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618386)
 
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): [section 12](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560007)
 
