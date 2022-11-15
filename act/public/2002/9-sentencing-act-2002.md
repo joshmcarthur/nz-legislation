@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2022-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2022
+**Version as at:** 15 November 2022
 
 **Assent:** 5 May 2002
 
@@ -5788,6 +5788,33 @@ The court must not convict and discharge an offender unless it is satisfied that
 
 </details>
 
+### Firearms prohibition orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 November 2022, by [section 21](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618404) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
+<a id="LMS784659"></a>
+
+#### 111A Firearms prohibition order
+
+(1) If an offender is convicted of a specified offence committed by the offender when aged 18 years or older, the court may make a firearms prohibition order against the offender under Part 7A of the Arms Act 1983.
+
+(2) In this section, specified offence means any of the following offences committed after the commencement of Part 7A of the Arms Act 1983:
+
+- (a) a specified violent offence as defined in [section 4](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228058) of the Victims’ Orders Against Violent Offenders Act 2014:
+- (b) an offence under [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [53A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983:
+- (c) an offence under [section 98A](../1961/43-crimes-act-1961.md#DLM328596) or [189A](../1961/43-crimes-act-1961.md#LMS138999) of the Crimes Act 1961:
+- (d) an offence under any of [sections 6A to 10](34-terrorism-suppression-act-2002.md#DLM1106564) or [sections 12 to 13E](34-terrorism-suppression-act-2002.md#DLM152721) of the Terrorism Suppression Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 111A: inserted, on 15 November 2022, by [section 21](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618404) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+
+</details>
+
 ### Non-association orders
 
 <a id="DLM136818"></a>
@@ -9026,6 +9053,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): [section 21](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618404)
 
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): [Part 1](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560004)
 
