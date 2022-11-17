@@ -9,9 +9,9 @@ assent: "1948-12-01"
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2022-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 17 November 2022
 
 **Assent:** 2 December 1948
 
@@ -380,11 +380,14 @@ provided that the Board shall not grant a rehearing where the decision or determ
 
 (2) Every application for a rehearing under this section shall be lodged with the Commissioner at the principal land office of the district in which the land concerned is situated.
 
+(3) This section applies with the necessary modifications if a person is aggrieved by any decision of the Commissioner under the [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893).
+
 1924 No 31 s 58
 
 <details><summary>Amendment history</summary>
 
 - Section 17(1): replaced, on 19 October 1965, by [section 4](../1965/48-land-amendment-act-1965.md#DLM373730) of the Land Amendment Act 1965 (1965 No 48).
+- Section 17(3): inserted, on 17 November 2022, by [section 20](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371592) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
 
@@ -601,20 +604,28 @@ The Commissioner may, under [clauses 2](../2020/40-public-service-act-2020.md#LM
 - (g) to determine any determinable contracts respecting Crown land:
 - (h) to resume possession of Crown land on non-performance of contracts:
 - (i) to recover rents, purchase moneys, and other moneys due to the Crown in respect of any sales, leases, licences, or other disposition of Crown land:
+- (ia) to support the New Zealand Walking Access Commission as far as practicable in meeting its public access objective where that relates to pastoral land:
 - (j) such other duties as may from time to time be assigned to him by the Board.
 
 (2) Subject to any general or special directions given by the Board, the Commissioner may delegate to any officer of the department any of the powers set out in the last preceding subsection. The provisions of subsections (3), (4), (5), and (6) of [section 15](#DLM251161) shall apply, with the necessary modifications, to any delegation by the Commissioner under this subsection.
 
+(2A) The Commissioner may comment on, or provide input for, processes and decisions that may affect the Crown’s interest as landowner of Crown land (for example, district plan changes).
+
 (3) All actions and proceedings by or on behalf of Her Majesty respecting Crown land within any district or respecting any contract relating thereto, or any breach of any such contract, or any trespass thereon, or any damages accruing by reason of trespass thereon, or for the recovery of any rents, purchase moneys, or other moneys in respect of Crown land, or in respect of any damages or wrongs whatsoever in any way suffered by the Crown in respect of Crown land, and any proceedings for the breach of any provision of this Act, may be commenced, prosecuted, and carried on by and in the name of the Commissioner on behalf of Her Majesty, and the Commissioner may be plaintiff, or defendant, or prosecutor, as the case may require, in any such action or proceeding.
 
 (4) All documents which require to be executed for the purposes of this Act by or on behalf of Her Majesty, or by or on behalf of the Board, may, unless otherwise provided by this Act, be executed by the Commissioner and, if so executed, shall be as valid and effectual as if executed by or on behalf of Her Majesty, or by or on behalf of the Board, as the case may be.
+
+(5) *See* [section 4](../1998/65-crown-pastoral-land-act-1998.md#DLM426989) of the Crown Pastoral Land Act 1998 for outcomes that persons performing or exercising functions, duties, or powers in relation to pastoral land must seek to achieve.
 
 1924 No 31 ss 34, 35
 
 <details><summary>Amendment history</summary>
 
 - Section 24(1)(e): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 24(1)(ia): inserted, on 17 November 2022, by [section 21(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371593) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 24(2A): inserted, on 17 November 2022, by [section 21(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371593) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 24(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24(5): inserted, on 17 November 2022, by [section 21(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371593) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
 
@@ -1481,30 +1492,42 @@ provided that the Board may, without notice, vary such terms from time to time b
 
 #### 60 Creation of easements
 
-(1) The Board may from time to time grant or reserve any right of way, or other easements over or under any Crown land:
+(1) The Commissioner may from time to time grant or reserve any right of way, or other easements over or under any Crown land:
 
 provided that where that Crown land is held under lease or licence the lessee or licensee shall be entitled to compensation for any reduction in the value of his lease or licence by reason of the grant of any such easement.
 
 (2) *\[Repealed\]*
 
-(3) Any grant or reservation of a right of way, or other easement under this section may be subject to such conditions, restrictions, and covenants as the Board determines.
+(3) Any grant or reservation of a right of way, or other easement under this section may be subject to such conditions, restrictions, and covenants as the Commissioner determines.
 
 (4) Every instrument granting, pursuant to this section, an easement over any Crown land not held under lease or licence may be registered with the Registrar-General of Land in the same manner, with the necessary modifications, as any lease or licence of Crown land under this Act. Any such instrument granting an easement over Crown land held on lease or licence may be registered with the Registrar-General of Land in the same way as any dealing with that lease or licence.
 
+(5) When determining whether to grant an easement over or under pastoral land, the Commissioner may consider—
+
+- (a) whether the easement is reasonably necessary for achieving the objectives of the applicant; and
+- (b) if the application satisfies paragraph (a), the extent to which the application achieves the outcomes stated in [section 4](../1998/65-crown-pastoral-land-act-1998.md#DLM426989) of the Crown Pastoral Land Act 1998; and
+- (c) any other matters the Commissioner considers relevant.
+
 (5) *\[Repealed\]*
+
+(6) Before granting an easement over or under pastoral land, the Commissioner must consult the Director-General of Conservation.
 
 1924 No 31 s 157
 
 <details><summary>Amendment history</summary>
 
 - Section 60(1): replaced, on 25 October 1956, by section 4(1) of the Land Amendment Act 1956 (1956 No 42).
+- Section 60(1): amended, on 17 November 2022, by [section 22(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371594) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 60(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 60(2): repealed, on 25 October 1956, by section 4(1) of the Land Amendment Act 1956 (1956 No 42).
+- Section 60(3): amended, on 17 November 2022, by [section 22(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371594) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 60(3): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 60(3): amended, on 25 October 1956, by section 4(2)(a) of the Land Amendment Act 1956 (1956 No 42).
 - Section 60(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 60(4): amended, on 25 October 1956, by section 4(2)(b) of the Land Amendment Act 1956 (1956 No 42).
+- Section 60(5): inserted, on 17 November 2022, by [section 22(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371594) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 60(5): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 60(6): inserted, on 17 November 2022, by [section 22(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371594) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
 
@@ -1699,36 +1722,70 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 
 <a id="DLM251772"></a>
 
-#### 66A Recreation permit
+#### 66A Commercial recreation permit
 
-(1) Subject to the provisions of this section, the Board may from time to time, either after calling public applications or without competition, grant to any person a recreation permit authorising the use, or occupation and use, of any land comprised in a pastoral lease or pastoral occupation licence or Crown land that is not subject to any lease or licence, for any commercial undertaking involving the use of the land for any recreational, tourist, accommodation, safari, or other purpose that, in the opinion of the Board, may be properly undertaken on that land.
+(1) Subject to the provisions of this section, the Commissioner may from time to time, either after calling public applications or without competition, grant to any person a commercial recreation permit authorising the use, or occupation and use, of any land comprised in a pastoral lease or pastoral occupation licence or Crown land that is not subject to any lease or licence, for any commercial undertaking involving the use of the land for any recreational, tourist, accommodation, safari, or other purpose that, in the opinion of the Commissioner, may be properly undertaken on that land.
 
-(2) The Board shall not issue a recreation permit in respect of any land comprised in a pastoral lease or pastoral occupation licence to any person other than the holder of that lease or licence without the holder's consent.
+(2) The Commissioner shall not issue a commercial recreation permit in respect of any land comprised in a pastoral lease or pastoral occupation licence to any person other than the holder of that lease or licence without the holder's consent.
 
-(2A) Before approving the issue of a recreation permit under this section over Crown land that is not subject to any lease or licence, the Board may require the applicant to advertise his application in some newspaper or newspapers circulating in the locality; and the Board may, in its absolute discretion, do any of the following things:
+(2A) Before approving the issue of a commercial recreation permit under this section over Crown land that is not subject to any lease or licence, the Commissioner may require the applicant to advertise his application in some newspaper or newspapers circulating in the locality; and the Commissioner may, in its absolute discretion, do any of the following things:
 
-- (a) grant a recreation permit in respect of the land concerned to that applicant:
+- (a) grant a commercial recreation permit in respect of the land concerned to that applicant:
 - (b) grant such a permit to some subsequent applicant:
 - (c) refuse to grant such a permit to any applicant.
 
-(3) The Board shall not grant a recreation permit in respect of any land for any purpose that, in the opinion of the Board, is incompatible with any water or soil conservation objectives relating to the land.
+(3) The Commissioner shall not grant a commercial recreation permit in respect of any land for any purpose that, in the opinion of the Commissioner, is incompatible with any water or soil conservation objectives relating to the land.
 
-(4) As a condition of granting a recreation permit to the holder of any pastoral lease or pastoral occupation licence, the Board may require the holder to surrender to the Board any part of the land comprised in the lease or licence in order to facilitate erosion prevention measures.
+(4) As a condition of granting a commercial recreation permit to the holder of any pastoral lease or pastoral occupation licence, the Commissioner may require the holder to surrender to the Commissioner any part of the land comprised in the lease or licence in order to facilitate erosion prevention measures.
 
-(5) Every recreation permit shall be deemed to be issued subject to the condition that the holder will comply with all local authority bylaws, rules, regulations, and requisitions, and with the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(5) Every commercial recreation permit shall be deemed to be issued subject to the condition that the holder will comply with all local authority bylaws, rules, regulations, and requisitions, and with the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(6) Every recreation permit shall be issued on such other terms and subject to such other conditions (whether as to the payment of fees or otherwise) as the Board may determine, whether generally or in a particular case.
+(6) Every commercial recreation permit shall be issued on such other terms and subject to such other conditions (whether as to the payment of fees or otherwise) as the Commissioner may determine, whether generally or in a particular case.
 
-(7) Every holder of a pastoral lease or a pastoral occupation licence who uses or permits to be used any part of the land comprised in the lease or licence for any purpose for which a recreation permit may be issued under this section commits a breach of the lease or licence, rendering the lease or licence liable to forfeiture in accordance with the provisions of this Act, unless he is the holder of a recreation permit authorising the use of the land for that purpose.
+(7) Every holder of a pastoral lease or a pastoral occupation licence who uses or permits to be used any part of the land comprised in the lease or licence for any purpose for which a commercial recreation permit may be issued under this section commits a breach of the lease or licence, rendering the lease or licence liable to forfeiture in accordance with the provisions of this Act, unless he is the holder of a commercial recreation permit authorising the use of the land for that purpose.
+
+(8) If another enactment provides that a person must obtain permission under that enactment before undertaking an activity that is contrary to that enactment,—
+
+- (a) the grant of a commercial recreation permit does not in itself allow the proposed activity to be carried out without the required permission under the other enactment; but
+- (b) nothing in this subsection prevents the granting of a commercial recreation permit before permission under the other enactment has been obtained.
+
+(9) Without limiting subsection (6), a commercial recreation permit may be granted wholly or in part, with or without any conditions, limitations, directions, or restrictions that the Commissioner thinks necessary, including for the purpose of reducing the adverse effects on inherent values.
+
+(10) The granting of a commercial recreation permit in respect of pastoral land is subject to [sections 9](../1998/65-crown-pastoral-land-act-1998.md#DLM426994), [10](../1998/65-crown-pastoral-land-act-1998.md#DLM426995), and [12](../1998/65-crown-pastoral-land-act-1998.md#DLM426998) of the Crown Pastoral Land Act 1998.
+
+(11) Before granting a commercial recreation permit in respect of pastoral land, the Commissioner must consult the Director-General of Conservation.
+
+(12) Nothing in this section requires the Commissioner to grant a proposed commercial recreation permit in any case.
 
 <details><summary>Amendment history</summary>
 
 - Section 66A: inserted, on 9 October 1975, by section 2 of the Land Amendment Act 1975 (1975 No 82).
+- Section 66A heading: amended, on 17 November 2022, by [section 23(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(1): amended, on 17 November 2022, by [section 23(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(1): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(1): amended, on 17 December 1982, by section 2(1)(a) of the Land Amendment Act 1982 (1982 No 183).
 - Section 66A(1): amended, on 17 December 1982, by section 2(1)(b) of the Land Amendment Act 1982 (1982 No 183).
+- Section 66A(2): amended, on 17 November 2022, by [section 23(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(2): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(2): amended, on 17 December 1982, by section 2(1)(c) of the Land Amendment Act 1982 (1982 No 183).
 - Section 66A(2A): inserted, on 17 December 1982, by section 2(2) of the Land Amendment Act 1982 (1982 No 183).
+- Section 66A(2A): amended, on 17 November 2022, by [section 23(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(2A): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(2A)(a): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(3): amended, on 17 November 2022, by [section 23(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(3): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(4): amended, on 17 November 2022, by [section 23(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(4): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(5): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 66A(5): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(6): amended, on 17 November 2022, by [section 23(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(6): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(7): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(8): inserted, on 17 November 2022, by [section 23(4)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(9): inserted, on 17 November 2022, by [section 23(4)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(10): inserted, on 17 November 2022, by [section 23(4)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(11): inserted, on 17 November 2022, by [section 23(4)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 66A(12): inserted, on 17 November 2022, by [section 23(4)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
 
@@ -2246,24 +2303,30 @@ provided that where, on a revaluation under [section 139](#DLM252709) or the cor
 
 <a id="DLM252142"></a>
 
-#### 89 Board to consent to dealings with leases or licences
+#### 89 Commissioner to consent to dealings with leases or licences
 
-(1) A lessee or licensee, or the sub-lessee of any lease or licence, shall not transfer, sublease, or otherwise dispose of his interest, or any part thereof, in the land subject to the lease or licence without the consent of the Board. Notwithstanding the provisions of any lease or licence, the consent of the Board shall not be required to a mortgage of any interest therein.
+(1) A lessee or licensee, or the sub-lessee of any lease or licence, shall not transfer, sublease, or otherwise dispose of his interest, or any part thereof, in the land subject to the lease or licence without the consent of the Commissioner. Notwithstanding the provisions of any lease or licence, the consent of the Commissioner shall not be required to a mortgage of any interest therein.
 
-(2) The Board shall at all times have power, in the public interest and in its discretion, to refuse any application for consent whatsoever, or to grant its consent subject to such conditions as it thinks fit.
+(2) The Commissioner shall at all times have power, in the public interest and in its discretion, to refuse any application for consent whatsoever, or to grant its consent subject to such conditions as it thinks fit.
+
+(2A) Without limiting anything in subsection (2), when the Commissioner is considering whether to consent to the transfer or sublease of pastoral land, the Commissioner must consider whether requests for public access over the land have been unreasonably refused by the lessee or licensee in the past.
+
+(2B) If the Commissioner considers that access has been unreasonably refused, they may make their consent to the transfer or sublease subject to the condition that the lessee or licensee, and the potential transferee or sublessee, must enter into a negotiation process with the Commissioner with the intention that access requests will not be unreasonably refused after the transfer or subleasing.
+
+(2C) Any matters necessary to give full effect to the steps set out in subsections (2A) and (2B) may be prescribed in a standard or directive set or issued by the Commissioner under [section 100S(1)](../1998/65-crown-pastoral-land-act-1998.md#LMS786791) of the Crown Pastoral Land Act 1998.
 
 (3) No transfer, sublease, or other disposition of any lease or licence shall be valid unless all the conditions, whether expressed or implied, on which the lease or licence was granted (including the condition for the payment of rent) shall have been complied with up to the date of transfer, sublease, or other disposition.
 
 (3A) Subject to [sections 71](#DLM251795), [90](#DLM252147), [91A](#DLM252149), and [97](#DLM252159) and to subsection (3B), no person shall be entitled to acquire, obtain, or hold, by transfer, sublease, or otherwise in any manner, any interest, or any part thereof, in any land that is subject to a lease or licence, unless it is exclusively for his own use or benefit.
 
-(3B) Subject to subsection (2), the Board may consent to the transfer, sublease, or other disposal, to trustees of any interest, or any part thereof, in any land subject to a lease or licence if the beneficiaries are children or grandchildren of the transferor, sub-lessor, or disposer, and the Board is satisfied that—
+(3B) Subject to subsection (2), the Commissioner may consent to the transfer, sublease, or other disposal, to trustees of any interest, or any part thereof, in any land subject to a lease or licence if the beneficiaries are children or grandchildren of the transferor, sub-lessor, or disposer, and the Commissioner is satisfied that—
 
 - (a) there is to be no change in the occupation and management of the land concerned; or
 - (b) the beneficiaries of the trust concerned, or some of them, are not of full age, and it is probable that they will farm the land concerned on reaching full age.
 
-(4) Where any lessee or licensee has transferred all his interest in his lease or licence by a legal transfer with the consent of the Board, the person to whom the lease or licence has been so transferred shall have all the rights and privileges of and be subject to the same obligations as the original lessee or licensee, and the former lessee or licensee shall thereupon cease to be liable for any subsequent breach of any covenant, condition, or obligation (expressed or implied) in the lease or licence.
+(4) Where any lessee or licensee has transferred all his interest in his lease or licence by a legal transfer with the consent of the Commissioner, the person to whom the lease or licence has been so transferred shall have all the rights and privileges of and be subject to the same obligations as the original lessee or licensee, and the former lessee or licensee shall thereupon cease to be liable for any subsequent breach of any covenant, condition, or obligation (expressed or implied) in the lease or licence.
 
-(4A) Where any lessee or licensee has agreed by an agreement for sale and purchase consented to by the Board to transfer at a future date his interest in his lease or licence, then, so long as the agreement for sale and purchase continues in force, both the lessee or licensee and the person to whom he has agreed to transfer his interest shall jointly have all the rights and privileges of the lessee or licensee under the lease or licence, and shall be jointly and severally liable to the Crown for the observance and performance of all the covenants, conditions, and obligations in the lease or licence:
+(4A) Where any lessee or licensee has agreed by an agreement for sale and purchase consented to by the Commissioner to transfer at a future date his interest in his lease or licence, then, so long as the agreement for sale and purchase continues in force, both the lessee or licensee and the person to whom he has agreed to transfer his interest shall jointly have all the rights and privileges of the lessee or licensee under the lease or licence, and shall be jointly and severally liable to the Crown for the observance and performance of all the covenants, conditions, and obligations in the lease or licence:
 
 provided that so long as the agreement continues in force the condition as to residence (expressed or implied) in the lease or licence shall be deemed to be complied with if performed by the purchaser under the agreement for sale and purchase.
 
@@ -2273,12 +2336,21 @@ provided that so long as the agreement continues in force the condition as to re
 
 <details><summary>Amendment history</summary>
 
+- Section 89 heading: amended, on 17 November 2022, by [section 24(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS490375) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 89(1): replaced, on 1 December 1961, by section 3(1) of the Land Amendment Act 1961 (1961 No 86).
+- Section 89(1): amended, on 17 November 2022, by [section 24(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS490375) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 89(2): amended, on 17 November 2022, by [section 24(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS490375) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 89(2A): inserted, on 17 November 2022, by [section 24(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS490375) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 89(2B): inserted, on 17 November 2022, by [section 24(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS490375) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 89(2C): inserted, on 17 November 2022, by [section 24(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS490375) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 89(3): amended, on 1 December 1961, by section 3(2)(d) of the Land Amendment Act 1961 (1961 No 86).
 - Section 89(3A): inserted, on 14 October 1981, by [section 3(1)](../1981/44-land-amendment-act-1981.md#DLM48683) of the Land Amendment Act 1981 (1981 No 44).
 - Section 89(3B): inserted, on 14 October 1981, by [section 3(1)](../1981/44-land-amendment-act-1981.md#DLM48683) of the Land Amendment Act 1981 (1981 No 44).
+- Section 89(3B): amended, on 17 November 2022, by [section 24(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS490375) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 89(4): replaced, on 2 October 1958, by section 2 of the Land Amendment Act 1958 (1958 No 72).
+- Section 89(4): amended, on 17 November 2022, by [section 24(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS490375) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 89(4A): inserted, on 2 October 1958, by section 2 of the Land Amendment Act 1958 (1958 No 72).
+- Section 89(4A): amended, on 17 November 2022, by [section 24(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS490375) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 89(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 89(5): amended, on 1 December 1961, by section 3(2)(d) of the Land Amendment Act 1961 (1961 No 86).
 
@@ -2455,15 +2527,18 @@ In every lease or licence under this Act or any former Land Act of farm land or 
 
 #### 100 Preservation of timber
 
-In every lease or licence under this Act or any former Land Act of farm land or pastoral land there shall be implied on the part of the lessee or licensee a covenant that he will not throughout the term of the lease or licence, without the prior consent of the Commissioner, given on such terms and conditions (including the payment of royalty) as he thinks fit, fell, sell, or remove any timber, tree, or bush growing, standing, or lying on the land comprised in the lease or licence, and that he will throughout the term of the lease or licence prevent the destruction or burning of any such timber, tree, or bush, unless the Commissioner otherwise approves:
+(1) In every lease or licence under this Act or any former Land Act of farm land or pastoral land there shall be implied on the part of the lessee or licensee a covenant that he will not throughout the term of the lease or licence, without the prior consent of the Commissioner, given on such terms and conditions (including the payment of royalty) as he thinks fit, fell, sell, or remove any timber, tree, or bush growing, standing, or lying on the land comprised in the lease or licence, and that he will throughout the term of the lease or licence prevent the destruction or burning of any such timber, tree, or bush, unless the Commissioner otherwise approves:
 
 provided that the consent of the Commissioner shall not be necessary where any timber or tree is required for any agricultural, pastoral, household, roadmaking, or building purpose on the land comprised in the lease or licence, or has been planted or purchased by the lessee or licensee.
+
+(2) [Sections 9 to 11](../1998/65-crown-pastoral-land-act-1998.md#DLM426994) of the Crown Pastoral Land Act 1998 apply to a decision by the Commissioner to consent to any activity under this section that is for the time being classified as a discretionary pastoral activity under that Act.
 
 1924 No 31 s 258(1)(c)
 
 <details><summary>Amendment history</summary>
 
-- Section 100 proviso: amended, on 25 October 1956, by section 8 of the Land Amendment Act 1956 (1956 No 42).
+- Section 100(1) proviso: amended, on 25 October 1956, by section 8 of the Land Amendment Act 1956 (1956 No 42).
+- Section 100(2): inserted, on 17 November 2022, by [section 25](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371596) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
 
@@ -4868,6 +4943,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crown Pastoral Land Reform Act 2022 (2022 No 22): [Part 2](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371597)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
