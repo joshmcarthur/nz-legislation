@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2022-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 20 November 2022
 
 **Assent:** 29 August 2006
 
@@ -675,15 +675,6 @@ A coroner is not required to view any body.
 
 #### 21B Preliminary inspection must include taking of swabs in certain circumstances relating to COVID-19
 
-(1) This section—
-
-- (a) applies on and from the day on which this section comes into force; and
-- (b) ceases to apply immediately after the expiry of the 30-day period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
-(2) If this section applies, a preliminary inspection of a body performed under [section 21A](#DLM6907518) must also include the taking and testing of nasopharyngeal and oropharyngeal swabs in any case where the deceased is suspected to have had COVID-19 at the time of death.
-
-(3) This section is repealed immediately after the expiry of the 30-day period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
-
 2022-11-20
 
 [Coroners Act 2006](#DLM377056)
@@ -692,9 +683,11 @@ Section 21B is repealed by subsection (3) 30 days after notice expires or is rev
 
 <details><summary>Amendment history</summary>
 
-- Section 21B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 21B: repealed, on 20 November 2022, by section 21B(3).
 
 </details>
+
+*\[Repealed\]*
 
 ### Interests of families and other relevant people or organisations
 
@@ -3887,8 +3880,6 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 End of Life Choice Act 2019 (2019 No 67): [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876)
 
 Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
@@ -3930,3 +3921,5 @@ Human Tissue Act 2008 (2008 No 28): [section 92](../2008/28-human-tissue-act-200
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
 
 [Coroners Act 2006 Amendment Act 2007](../2007/6-coroners-act-2006-amendment-act-2007.md#DLM405122) (2007 No 6)
+
+Coroners Act 2006 (2006 No 38): [section 21B(3)](#LMS350130)
