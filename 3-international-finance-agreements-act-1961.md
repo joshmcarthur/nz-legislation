@@ -9,9 +9,9 @@ assent: "1961-08-16"
 
 # International Finance Agreements Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/2022-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 24 November 2022
 
 **Assent:** 16 August 1961
 
@@ -2502,7 +2502,7 @@ The Corporation shall be guided in all its decisions by the provisions of this a
 - (b) The authorised capital stock shall be divided into 100,000 shares having a par value of $(U.S.)1,000 each. Any such shares not initially subscribed by original members shall be available for subsequent subscription in accordance with section 3(d) of this article.
 - (c) The amount of capital stock at any time authorised may be increased by the Board of Governors as follows:
   - (i) By a majority of the votes cast, in case such increase is necessary for the purpose of issuing shares of capital stock on initial subscription by members other than original members, provided that the aggregate of any increases authorised pursuant to this subparagraph shall not exceed 10,000 shares:
-  - (ii) In any other case, by a four-fifths majority of the total voting power.
+  - (ii) In any other case, by an eighty-five percent majority of the total voting power.
 - (d) In case of an increase authorised pursuant to paragraph (c)(ii) above, each member shall have a reasonable opportunity to subscribe, under such conditions as the Corporation shall decide, to a proportion of the increase of stock equivalent to the proportion which its stock theretofore subscribed bears to the total capital stock of the Corporation, but no member shall be obligated to subscribe to any part of the increased capital.
 - (e) Issuance of shares of stock, other than those subscribed either on initial subscription or pursuant to paragraph (d) above, shall require a three-fourths majority of the total voting power.
 - (f) Shares of stock of the Corporation shall be available for subscription only by, and shall be issued only to, members.
@@ -2891,7 +2891,7 @@ International Bank for Reconstruction and Development:<br>Eugene R. Black<br>Pre
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Article II section 2(c)(ii): amended, on 1 June 1993, by section 3(1) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
+- Schedule 3 Article II section 2(c)(ii): replaced, on 24 November 2022, by [section 4](../../../secondary-legislation/pco-drafted/2022/280-international-finance-agreements-order-2022.md#LMS732876) of the International Finance Agreements Order 2022 (SL 2022/280).
 - Schedule 3 Article VII(a): amended, on 1 June 1993, by section 3(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
 
 </details>
@@ -4755,6 +4755,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[International Finance Agreements Order 2022](../../../secondary-legislation/pco-drafted/2022/280-international-finance-agreements-order-2022.md#LMS732870) (SL 2022/280)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
