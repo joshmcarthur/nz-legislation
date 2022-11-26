@@ -10,9 +10,9 @@ gazetted: "2016-06-09"
 
 # Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/128/en/2019-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/128/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 October 2019
+**Version as at:** 26 November 2022
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 7th day of June 2016
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Housing and Urban Development.
 
@@ -300,30 +300,37 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 
 | **Type of tenancy** |  |  | **Disapplication day\*** |
 | --- | --- | --- | --- |
-| Boarding house tenancy (but not HNZ housing tenancy or community housing tenancy) |  |  | 1 July 2021 |
-| HNZ housing tenancy |  |  | 1 July 2023 |
-| Community housing tenancy |  |  | 1 July 2023 |
+| Boarding house tenancy (but not Kāinga Ora housing tenancy or community housing tenancy) |  |  | 1 July 2021 |
+| Kāinga Ora housing tenancy |  |  | 1 July 2024 |
+| Community housing tenancy |  |  | 1 July 2024 |
 | General tenancy |  |  |  |
 | (a) | if DCT before 1 July 2021 |  |  |
-|  | (i) | if renewed on or after 1 July 2021 but before 2 April 2024 | 90th day after first renewal date after 1 July 2021 |
-|  | (ii) | otherwise | 1 July 2024 |
-| (b) | if DCT on or after 1 July 2021 but before 2 April 2024 |  | 90th day after DCT |
-| (c) | if DCT on or after 2 April 2024 |  | 1 July 2024 |
+|  | (i) | if renewed on or after 1 July 2021 but before 28 August 2022 | 90th day after first renewal date after 1 July 2021 |
+|  | (ii) | if renewed on or after 28 August 2022 but before 3 March 2025 | 120th day after first renewal date on or after 28 August 2022 |
+|  | (iii) | otherwise | 1 July 2025 |
+| (b) | if DCT on or after 1 July 2021 but before 28 August 2022 |  | 90th day after DCT |
+| (c) | if DCT on or after 28 August 2022 but before 3 March 2025 |  | 120th day after DCT |
+| (d) | if DCT on or after 3 March 2025 |  | 1 July 2025 |
 | \*The disapplication day for each type of tenancy is the same as the HH start day for that type of tenancy under [clause 2](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS147100) of Schedule 1 of the Residential Tenancies (Healthy Homes Standards) Regulations 2019. |  |  |  |
 
 (2) In this regulation,—
 
-**community housing tenancy** means a residential tenancy of premises that are community housing as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992
+**community housing tenancy** means a residential tenancy of premises that are community housing as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
 
 **DCT** means the date of commencement of the tenancy
 
-**general tenancy** means a residential tenancy that is not a boarding house tenancy, HNZ housing tenancy, or community housing tenancy
+**general tenancy** means a residential tenancy that is not a boarding house tenancy, Kāinga Ora housing tenancy, or community housing tenancy
 
-**HNZ housing tenancy** means a residential tenancy of premises that are HNZ housing as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992.
+**Kāinga Ora housing tenancy** means a residential tenancy of premises that are Kāinga Ora housing as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10A: inserted, on 1 July 2019, by [regulation 42](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168843) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+- Regulation 10A(1) table: replaced, on 26 November 2022, by [section 9(1)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788175) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+- Regulation 10A(2) **community housing tenancy**: amended, on 26 November 2022, by [section 9(2)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788175) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+- Regulation 10A(2) **general tenancy**: amended, on 26 November 2022, by [section 9(3)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788175) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+- Regulation 10A(2) **HNZ housing tenancy**: revoked, on 26 November 2022, by [section 9(4)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788175) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+- Regulation 10A(2) **Kāinga Ora housing tenancy**: inserted, on 26 November 2022, by [section 9(4)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788175) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
 
 </details>
 
@@ -769,17 +776,18 @@ See r 2(4)
 
 #### 30 Effective date
 
-(1) [Regulations 31](#LMS220746), [32](#LMS220754), and [34](#LMS220758) take effect on 2 July 2024.
+(1) [Regulations 31](#LMS220746), [32](#LMS220754), and [34](#LMS220758) take effect on 2 July 2025.
 
 (2) [Regulation 33](#LMS220755) takes effect immediately after [regulation 32](#LMS220754).
 
-2024-07-02
+2025-07-02
 
 [Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016](#DLM6856200)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 30: inserted, on 1 July 2019, by [regulation 44](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168986) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+- Regulation 30(1): amended, on 26 November 2022, by [section 10](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788176) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
 
 </details>
 
@@ -833,11 +841,12 @@ In Schedule 1, after [clause 10](#DLM6976916), insert:
 >
 > #### 11 References to previous Title
 >
-> On and after 2 July 2024, every reference in any enactment and in any other document to the Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016 must, unless the context otherwise provides, be read as a reference to the Residential Tenancies (Smoke Alarms) Regulations 2016.
+> On and after 2 July 2025, every reference in any enactment and in any other document to the Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016 must, unless the context otherwise provides, be read as a reference to the Residential Tenancies (Smoke Alarms) Regulations 2016.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 34: inserted, on 1 July 2019, by [regulation 44](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168986) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+- Regulation 34: amended, on 26 November 2022, by [section 11](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788177) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
 
 </details>
 
@@ -952,25 +961,29 @@ In relation to a tenancy that commences before 1 July 2016, in [regulation 24(4)
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 9 June 2016.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63): Part 2 [subpart 2](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788178)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
