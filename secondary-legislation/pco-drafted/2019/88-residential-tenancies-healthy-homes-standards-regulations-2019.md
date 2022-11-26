@@ -10,9 +10,9 @@ gazetted: "2019-05-14"
 
 # Residential Tenancies (Healthy Homes Standards) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2022-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2022
+**Version as at:** 26 November 2022
 
 Patsy Reddy, Governor-General
 
@@ -234,8 +234,14 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS14
 
 (2) If an exemption that applies at the commencement of a tenancy ceases to apply during the term of the tenancy, the landlord must comply with the relevant healthy homes standard,—
 
-- (a) in the case of the exemption under [regulation 31](#LMS148303), if it ceases to apply under regulation 31(2)(c), within 90 days after the exemption ceases to apply (but subject to regulation 31(3)); or
+- (a) in the case of the exemption under [regulation 31](#LMS148303), if it ceases to apply under regulation 31(2)(c), within 120 days after the exemption ceases to apply (but subject to regulation 31(3)); or
 - (b) in any other case, as soon as is reasonably practicable after the exemption ceases to apply.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2)(a): amended, on 26 November 2022, by [section 6](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788159) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+
+</details>
 
 <a id="LMS147223"></a>
 
@@ -1143,15 +1149,24 @@ After [regulation 29](../2016/128-residential-tenancies-smoke-alarms-and-insulat
 
 In this Part,—
 
-**community housing tenancy** means a residential tenancy of premises that are community housing as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992
+**community housing tenancy** means a residential tenancy of premises that are community housing as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
 
-**general tenancy** means a residential tenancy that is not a boarding house tenancy, HNZ housing tenancy, or community housing tenancy
+**general tenancy** means a residential tenancy that is not a boarding house tenancy, Kāinga Ora housing tenancy, or community housing tenancy
 
 **HH start day**, in relation to a tenancy, means the day specified in the table in [clause 2](#LMS147100) as the HH start day for a tenancy of that type (being the day on and after which the healthy homes standards must be complied with)
 
-**HNZ housing tenancy** means a residential tenancy of premises that are HNZ housing as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992
+**Kāinga Ora housing tenancy** means a residential tenancy of premises that are Kāinga Ora housing as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
 
 **transitional insulation standard** means the 2016 insulation regulations as continued by [clause 3(1)](#LMS168711) (and therefore included in the healthy homes standards by operation of [clause 13](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM7510405) of Schedule 1AA of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1 **community housing tenancy**: amended, on 26 November 2022, by [section 7(1)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788166) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+- Schedule 1 clause 1 **general tenancy**: amended, on 26 November 2022, by [section 7(2)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788166) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+- Schedule 1 clause 1 **HNZ housing tenancy**: revoked, on 26 November 2022, by [section 7(3)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788166) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+- Schedule 1 clause 1 **Kāinga Ora housing tenancy**: inserted, on 26 November 2022, by [section 7(3)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788166) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+
+</details>
 
 <a id="LMS147100"></a>
 
@@ -1163,15 +1178,17 @@ In this Part,—
 
 | **Type of tenancy** |  |  | **HH start day** |
 | --- | --- | --- | --- |
-| Boarding house tenancy (but not HNZ housing tenancy or community housing tenancy) |  |  | 1 July 2021 |
-| HNZ housing tenancy |  |  | 1 July 2023 |
-| Community housing tenancy |  |  | 1 July 2023 |
+| Boarding house tenancy (but not Kāinga Ora housing tenancy or community housing tenancy) |  |  | 1 July 2021 |
+| Kāinga Ora housing tenancy |  |  | 1 July 2024 |
+| Community housing tenancy |  |  | 1 July 2024 |
 | General tenancy |  |  |  |
 | (a) | if DCT before 1 July 2021 |  |  |
-|  | (i) | if renewed on or after 1 July 2021 but before 2 April 2024 | 90th day after first renewal date after 1 July 2021 |
-|  | (ii) | otherwise | 1 July 2024 |
-| (b) | if DCT on or after 1 July 2021 but before 2 April 2024 |  | 90th day after DCT |
-| (c) | if DCT on or after 2 April 2024 |  | 1 July 2024 |
+|  | (i) | if renewed on or after 1 July 2021 but before 28 August 2022 | 90th day after first renewal date after 1 July 2021 |
+|  | (ii) | if renewed on or after 28 August 2022 but before 3 March 2025 | 120th day after first renewal date on or after 28 August 2022 |
+|  | (iii) | otherwise | 1 July 2025 |
+| (b) | if DCT on or after 1 July 2021 but before 28 August 2022 |  | 90th day after DCT |
+| (c) | if DCT on or after 28 August 2022 but before 3 March 2025 |  | 120th day after DCT |
+| (d) | if DCT on or after 3 March 2025 |  | 1 July 2025 |
 
 (3) The prescribed time for a tenancy, as determined under subclause (2), applies in relation to all the healthy homes standards except—
 
@@ -1185,6 +1202,7 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 2(2): amended, on 12 May 2022, by [regulation 18(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669840) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Schedule 1 clause 2(2) table: replaced, on 26 November 2022, by [section 7(4)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788166) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
 - Schedule 1 clause 2(3): replaced, on 12 May 2022, by [regulation 18(2)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669840) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
 - Schedule 1 clause 2(3A): inserted, on 12 May 2022, by [regulation 18(2)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669840) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
 
@@ -1369,6 +1387,42 @@ In this Part,—
 (2) However, it only applies in relation to compliance with healthy homes standards that apply, or will apply, during the tenancy.
 
 (3) For a tenancy that commenced before 1 July 2019, [regulation 40(2)(a)](#LMS147180) applies as if “the commencement of the tenancy or” were replaced by “1 July 2019 or subsequently”.
+
+<a id="LMS789796"></a>
+
+## Part 2 Provisions relating to Residential Tenancies (Healthy Homes Standards) Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 26 November 2022, by [section 7(5)(a)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788166) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+
+</details>
+
+<a id="LMS789794"></a>
+
+#### 14 Application of regulation 7 (Exemptions)
+
+[Regulation 7(2)(a)](#LMS173420) applies to an exemption if the exemption ceases to apply under [regulation 31(2)(c)](#LMS148303) on or after 28 August 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 26 November 2022, by [section 7(5)(a)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788166) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+
+</details>
+
+<a id="LMS789795"></a>
+
+#### 15 Section 13A statement—modification of HH start day
+
+(1) An HH start day included in a section 13A statement in compliance with [clause 12(2)](#LMS182983) must be read as the HH start day specified in [clause 2](#LMS147100).
+
+(2) This clause applies only to a section 13A statement that was made before the commencement of the [Residential Tenancies (Healthy Homes Standards) Amendment Act 2022](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788145).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 26 November 2022, by [section 7(5)(a)](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788166) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+
+</details>
 
 <a id="LMS160629"></a>
 
@@ -1657,6 +1711,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63): Part 2 [subpart 1](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788167)
 
 [Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669790) (SL 2022/109)
 
