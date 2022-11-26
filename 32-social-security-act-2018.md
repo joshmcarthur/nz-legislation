@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 26 November 2022
 
 **Assent:** 28 September 2018
 
@@ -432,6 +432,26 @@ This Part—
 (3) Subsection (1) is subject to the provisions of this Act that provide for the reduction, suspension, or cancellation of assistance in certain circumstances.
 
 1964 No 136 [ss 20G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [39B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [40I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61CB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61EC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61G(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61GA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [88M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [169](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<a id="LMS789869"></a>
+
+#### 17A Guide to specified abatement exemptions
+
+(1) In this section, the **specified abatement exemptions** means—
+
+- (a) [section 17(3)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114223) of the New Zealand Superannuation and Retirement Income Act 2001; and
+- (b) [section 173(3)](../2014/56-veterans-support-act-2014.md#DLM5538033) of the Veterans’ Support Act 2014.
+
+(2) The specified abatement exemptions ensure that a benefit (for example, an accommodation supplement) payable to a community spouse or partner (**CSP**) is not subject to abatement in respect of any income of the CSP that has been included in a means assessment—
+
+- (a) of the CSP’s spouse or partner; and
+- (b) under the [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 26 November 2022, by [section 4](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787963) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
 
 <a id="DLM6783142"></a>
 
@@ -1333,7 +1353,9 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 - (d) P has a psychiatric, intellectual, physical, or sensory disability, and—
   - (i) P’s accommodation costs are wholly or partly funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
   - (ii) P’s care (other than care in P’s own home) is funded wholly or partly under that Act; or
-- (e) P is receiving New Zealand superannuation or a veteran’s pension and the total income of P and P’s spouse or partner (if any) is more than the applicable amount specified in Part 2 of [Schedule 5](#DLM6784890).
+- (e) P is receiving New Zealand superannuation or a veteran’s pension and—
+  - (i) if P is not a community spouse or partner (as defined in Schedule 2), the total income of P and P’s spouse or partner (if any) is more than the applicable amount specified in [Part 2](#DLM6784893) of Schedule 5; or
+  - (ii) if P is a community spouse or partner (as so defined), the total income of P alone (disregarding any income of P’s spouse or partner who is receiving long-term residential care in a hospital or rest home) is more than the applicable amount specified in [Part 2](#DLM6784893) of Schedule 5.
 
 1964 No 136 [s 61EA(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -1341,6 +1363,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
 - Section 67(b)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 67(d)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 67(e): replaced, on 26 November 2022, by [section 5](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787964) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
 </details>
 
@@ -1376,7 +1399,14 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 - (b) reduce the rate of any accommodation supplement already granted; or
 - (c) cancel any accommodation supplement already granted.
 
-(2) For the purposes of this section and the assets requirement in regulations made under [section 423](#DLM6783993) (*see* [section 65(1)(b)](#DLM6783242)), the assets of A include the assets of A’s spouse or partner, if any, except in the circumstances specified in [section 67(c)](#DLM6783256).
+(2) For the purposes of this section and the assets requirement in regulations made under [section 423](#DLM6783993) (*see* [section 65(1)(b)](#DLM6783242)), the assets of A include the assets of A’s spouse or partner, if any.
+
+(2A) Subsection (2) applies, without limitation, even if—
+
+- (a) A is a community spouse or partner (as defined in [Schedule 2](#DLM6784375)); and
+- (b) A’s spouse or partner is receiving long-term residential care in a hospital or rest home.
+
+(2B) However, subsection (2) does not limit [section 67(c)](#DLM6783256), under which a person (**P**, who may, or may not, be A’s spouse or partner) is ineligible for an accommodation supplement if P is a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of the Residential Care and Disability Support Services Act 2018.
 
 (3) For the period of 12 months after A or A’s spouse or partner receives a specified lump sum payment, subsection (1) does not apply to that specified lump sum payment.
 
@@ -1388,6 +1418,14 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 - (b) a lump sum payment of an independence allowance under Part 4 of Schedule 1 of the Accident Insurance Act 1998.
 
 1964 No 136 [s 61EC(4), (4A), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 69(2): replaced, on 26 November 2022, by [section 6](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787966) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Section 69(2A): inserted, on 26 November 2022, by [section 6](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787966) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Section 69(2B): inserted, on 26 November 2022, by [section 6](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787966) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
 
 <a id="LMS4449"></a>
 
@@ -9049,15 +9087,11 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 1964 No 136 [s 61H(1), (1A), (2), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Schedule 32, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-2023-07-01
+2024-07-01
 
-[Social Security (Rates of Benefits and Allowances) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md)
+[Social Security (Rates of Benefits and Allowances) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md)
 
-This order is deemed revoked on the close of 30 June 2023 unless confirmed prior to that date.
-
-2023-07-01
-
-[Social Security (Rates of Benefits and Allowances) Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/67-social-security-rates-of-benefits-and-allowances-order-no-2-2022.md)
+This order must be confirmed by an Act of Parliament before the close of 30 June 2024. If it is not confirmed, it will be revoked on the close of that date.
 
 **Example**
 
@@ -10629,6 +10663,53 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS789929"></a>
+
+## Part 8 Provisions relating to Social Security (Accommodation Supplement) Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 8: inserted, on 26 November 2022, by [section 7(a)](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787967) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
+
+<a id="LMS789927"></a>
+
+#### 93 Definitions for this Part
+
+In this Part,—
+
+**amendments** means the amendments made—
+
+- (a) to this Act; and
+- (b) by [Part 1](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787978) of the Amendment Act
+
+**Amendment Act** means the [Social Security (Accommodation Supplement) Amendment Act 2022](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787943)
+
+**commencement** means the commencement of the Amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 93: inserted, on 26 November 2022, by [section 7(a)](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787967) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
+
+<a id="LMS789928"></a>
+
+#### 94 Amendments apply only to specified existing or new recipients or applicants
+
+The amendments apply, after the commencement, only to—
+
+- (a) a person who, immediately before the commencement, was entitled to receive, had applied for, and was receiving an accommodation supplement:
+- (b) an applicant for an accommodation supplement whose application was made, but was not withdrawn or determined, before the commencement:
+- (c) an applicant for an accommodation supplement whose application is made after the commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 94: inserted, on 26 November 2022, by [section 7(a)](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787967) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -10791,6 +10872,17 @@ In this Act, unless the context otherwise requires,—
 - (c) is defined in [section 90(2)](#DLM6783287) for the purposes of [subpart 15](#DLM6783286) of Part 2 (funeral grants)
 
 **child with a serious disability** is defined in [section 79](#DLM6783270) for the purposes of [subpart 13](#DLM6783266) of Part 2
+
+**community spouse or partner**,—
+
+- (a) in [section 17A](#LMS789869) (which is a guide to specified abatement exemptions), means—
+  - (i) for the purposes of [section 17(3)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114223) of the New Zealand Superannuation and Retirement Income Act 2001, a person to whom section 17 of that Act applies; and
+  - (ii) for the purposes of [section 173(3)](../2014/56-veterans-support-act-2014.md#DLM5538033) of the Veterans’ Support Act 2014, a person to whom section 173 of that Act applies; and
+- (b) in [sections 67(e)](#DLM6783256) and [69(2A) and (2B)](#DLM6783260), item 6A of [Part 7](#DLM6784877) of Schedule 4, and item 9A of [Part 2](#DLM6784893) of Schedule 5 (which are provisions about eligibility for, and the rate of, an accommodation supplement), means a person—
+  - (i) who is not receiving long-term residential care in a hospital or rest home; and
+  - (ii) whose spouse or partner—
+    - (A) is receiving long-term residential care in a hospital or rest home; and
+    - (B) is, or is not, a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of the Residential Care and Disability Support Services Act 2018
 
 **compensation or damages** is defined in [section 197(5)](#DLM6783518) for the purposes of section 197
 
@@ -11330,6 +11422,8 @@ In this Act, unless the context otherwise requires,—
 
 **source deduction payment** is defined in [section 349](#DLM6783836) for the purposes of [sections 349 to 352](#DLM6783836)
 
+**specified abatement exemptions** is defined in [section 17A](#LMS789869) for the purposes of that section (which is a guide to specified abatement exemptions)
+
 **specified beneficiary** is defined in [section 169](#DLM6783446) for the purposes of sections [164 to 167](#DLM6783433), [268](#DLM6783696), and [344(3)(a)](#DLM6783831)
 
 **specified benefit**—
@@ -11509,6 +11603,7 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 <details><summary>Amendment history</summary>
 
 - Schedule 2 **average ordinary time weekly earnings**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **community spouse or partner**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Schedule 2 **COVID-19 income relief payment**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **COVID-19 Income Relief Payment Programme**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **debtor’s payer** paragraph (c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -11535,6 +11630,7 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **principal temporary caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **residential care services** paragraph (g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 2 **specified abatement exemptions**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Schedule 2 **specified benefit** paragraph (aa): inserted, on 9 November 2020, by [section 42(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242839) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 2 **standard tax**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -12345,6 +12441,7 @@ The estimated income for the period for which the calculation under [clause 12(1
 | 4 | To a person who has 1 or more dependent children and who is in a relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $305 a week, if the applicant resides in Area 1:<br>- (b) $220 a week, if the applicant resides in Area 2:<br>- (c) $160 a week, if the applicant resides in Area 3:<br>- (d) $120 a week, if the applicant resides in Area 4 |
 | 5 | To a person who has no dependent children and who is in a relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $235 a week, if the applicant resides in Area 1:<br>- (b) $155 a week, if the applicant resides in Area 2:<br>- (c) $105 a week, if the applicant resides in Area 3:<br>- (d) $80 a week, if the applicant resides in Area 4 |
 | 6 | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $165 a week, if the applicant resides in Area 1:<br>- (b) $105 a week, if the applicant resides in Area 2:<br>- (c) $80 a week, if the applicant resides in Area 3:<br>- (d) $70 a week, if the applicant resides in Area 4 |
+| 6A | The rate of accommodation supplement payable to a community spouse or partner (as defined in Schedule 2) is the rate in items 1 to 6 that would apply to them if they were single (and their other circumstances were unchanged). |  |
 | 7 | In this Part, **dependent child** (as defined in Schedule 2) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |
 | 8 | For the purposes of [subpart 10](#DLM6783241) of Part 2 and of this Part of this schedule,— |  |
 |  | **Area 1** means the following parts of New Zealand (as on 26 June 2017 defined by the Government Statistician): |  |
@@ -12517,6 +12614,12 @@ The estimated income for the period for which the calculation under [clause 12(1
 |  | Winton urban area |  |
 |  | **Area 4** means any part of New Zealand not included in Area 1, Area 2, or Area 3. |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 7 clause 6A: inserted, on 26 November 2022, by [section 9](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787974) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
+
 <a id="LMS4728"></a>
 
 ## Part 8 Winter energy payment
@@ -12650,6 +12753,7 @@ The estimated income for the period for which the calculation under [clause 12(1
 | 7 | For a person who is in a relationship with or without dependent children | $909.81 |
 | 8 | For a sole parent with 1 dependent child | $760.08 |
 | 9 | For any other sole parent | $800.78 |
+| 9A | For the purposes only of [section 67(e)](#DLM6783256), the income limit for a community spouse or partner (as defined in [Schedule 2](#DLM6784375)) is the income limit in item 5, 6, 8, or 9 that would apply to them if they were single (and their other circumstances were unchanged). |  |
 
 <details><summary>Amendment history</summary>
 
@@ -12658,6 +12762,7 @@ The estimated income for the period for which the calculation under [clause 12(1
 - Schedule 5 Part 2 clause 7: amended, on 1 April 2022, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 - Schedule 5 Part 2 clause 8: amended, on 1 April 2022, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 - Schedule 5 Part 2 clause 9: amended, on 1 April 2022, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
+- Schedule 5 Part 2 clause 9A: inserted, on 26 November 2022, by [section 10](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787976) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
 </details>
 
@@ -16123,6 +16228,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65): [Part 1](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787978)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
