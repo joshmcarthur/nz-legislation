@@ -10,7 +10,9 @@ gazetted: "2022-11-01"
 
 # Land Transport (Clean Vehicle Standard) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2022-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2022
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 31st day of October 2022
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Transport.
 
 These regulations are made under [section 167C](../../../act/public/1998/110-land-transport-act-1998.md#LMS649475) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) on the advice and with the consent of the Executive Council.
 
@@ -393,6 +401,26 @@ If the calculation results in a negative number, there are no carbon dioxide cre
 
 (4) If an account holder elects not to make credits in their account available for offsetting against charges, the account holder will be liable for the full extent of the charges.
 
+(5) Subclause (6) applies if a category 2 light vehicle importer imports vehicles in the period starting on 1 January 2023 and ending on 31 May 2023 (the **period**).
+
+(6) Before any transfer of credits in respect of vehicles imported in the period is effected under [section 184](../../../act/public/1998/110-land-transport-act-1998.md#LMS649435) of the Act and [regulation 17](#LMS773928), the account holder must make the credits available for offsetting, and the Director may offset the credits against any charges payable by the importer in respect of other vehicles imported in the period.
+
+(7) Subclauses (5) and (6) and this subclause are revoked on 30 June 2023.
+
+2023-06-30
+
+[Land Transport (Clean Vehicle Standard) Regulations 2022](#LMS773852)
+
+see 14(7) revoke 14(5),(6) and (7)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(5): inserted, on 26 November 2022, by [section 10](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788080) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+- Regulation 14(6): inserted, on 26 November 2022, by [section 10](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788080) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+- Regulation 14(7): inserted, on 26 November 2022, by [section 10](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788080) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+
+</details>
+
 <a id="LMS773925"></a>
 
 #### 15 When charges are payable
@@ -680,6 +708,26 @@ An approval as a category 1 light vehicle importer is granted subject to—
 - (c) any compliance plan provided by an account holder:
 - (d) any information the disclosure of which would be inconsistent with any of the privacy principles set out in [section 22](../../../act/public/2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
+(3) Subclause (1) does not apply before 1 June 2023.
+
+(4) Before the information described in subclause (1) is made publicly available, any person who wishes to receive that information must apply to the Director via the Agency’s Internet site in accordance with [regulation 29](#LMS773955).
+
+(5) Subclauses (3) and (4) and this subclause are revoked on 30 June 2023.
+
+2023-06-30
+
+[Land Transport (Clean Vehicle Standard) Regulations 2022](#LMS773852)
+
+see r 28(5) revokes 28(3), (4) and (5)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(3): inserted, on 26 November 2022, by [section 11](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788081) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+- Regulation 28(4): inserted, on 26 November 2022, by [section 11](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788081) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+- Regulation 28(5): inserted, on 26 November 2022, by [section 11](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788081) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+
+</details>
+
 <a id="LMS773955"></a>
 
 #### 29 Person may apply for information not publicly available in record of carbon dioxide account
@@ -713,13 +761,19 @@ An approval as a category 1 light vehicle importer is granted subject to—
 
 #### 31 Recovery of unpaid charges
 
-The Director may recover any unpaid charges under [section 177](../../../act/public/1998/110-land-transport-act-1998.md#LMS649424) of the Act as a debt due to the Crown.
+The Director may recover any unpaid charges under [section 177](../../../act/public/1998/110-land-transport-act-1998.md#LMS649424) or [182](../../../act/public/1998/110-land-transport-act-1998.md#LMS649433) of the Act as a debt due to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31: amended, on 26 November 2022, by [section 12](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788082) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+
+</details>
 
 <a id="LMS773962"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
 
-r 6
+[r 6](#LMS773903)
 
 <a id="LMS773961"></a>
 
@@ -729,39 +783,26 @@ There are no transitional, savings, or related provisions in these regulations a
 
 Rachel Hayward,<br>Acting Clerk of the Executive Council.
 
-<a id="LMS773966"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 November 2022, relate to the following matters necessary for implementation of the clean vehicle standard (the **standard**) under [Part 13](../../../act/public/1998/110-land-transport-act-1998.md#LMS649463) of the Land Transport Act 1998:
-
-- vehicles that are excluded from the standard for the purposes of [Part 13](../../../act/public/1998/110-land-transport-act-1998.md#LMS649463):
-- how the carbon dioxide emissions of imported vehicles must be determined:
-- formulas to be used by light vehicle importers for the purposes of determining and complying with their obligations under the standard:
-- procedures for opening and closing a carbon dioxide account with the New Zealand Land Transport Agency (the **Agency**), including the information to be provided:
-- powers for the Director of Land Transport (the **Director**) to require further information to be provided, and to verify information provided, by vehicle importers applying for or closing carbon dioxide accounts, applying for approval as a category 1 light vehicle importer, or applying to defer or transfer carbon dioxide credits in their carbon dioxide account to another light vehicle importer:
-- the information that must be contained in a carbon dioxide account and the manner in which accounts are to be operated:
-- the time within which category 1 light vehicle importers are required to pay charges if the carbon dioxide emissions of the fleet of vehicles they import in an obligation year exceed their fleet target calculated in accordance with the prescribed formula (in the case of a category 1 light vehicle importer) and a requirement for immediate payment of charges by a category 2 light vehicle importer if the carbon dioxide emissions of a vehicle they import exceeds the individual target calculated for that vehicle in accordance with the prescribed formula:
-- the procedure to be followed and requirements to be met by carbon dioxide account holders when transferring carbon dioxide credits between accounts:
-- the procedure to be followed and the requirements to be met by category 1 light vehicle importers wishing to defer their obligation to meet the relevant fleet target for an obligation year and, in the case of the Director approving a deferral, how charges payable by the vehicle importer are to be calculated:
-- the procedure that an importer must follow to be approved as a category 1 light vehicle importer, the criteria that the importer must meet for the Director to grant approval, the information the Director may take into account in making a decision on an application, and the conditions on which every approval is granted:
-- the grounds on which the Director may revoke an account holder’s approval as a category 1 light vehicle importer and the process for revocation:
-- the Director’s obligation, in establishing and maintaining the record of carbon dioxide accounts, to make certain information publicly available and how a person who wishes to obtain information from the record may do so by applying to the Director via the Agency’s Internet site:
-- the Director’s power to recover unpaid charges as a debt to the Crown.
-
-**Regulatory impact statement**
-
-The Ministry of Transport produced a regulatory impact statement on 15 May 2020 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.transport.govt.nz//assets/Uploads/Clean-Car-Standard-Regulatory-Impact-Statement.pdf
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 November 2022.
 
-These regulations are administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport (Clean Vehicle Standard) Regulations 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64): [Part 2](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788083)
