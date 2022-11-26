@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2022-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 October 2022
+**Version as at:** 26 November 2022
 
 Patsy Reddy, Governor-General
 
@@ -366,9 +366,30 @@ SR 2012/207 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) a single person who has a dependent child or children:
 - (b) $8,100, in any other case.
 
-(2) This regulation is subject to [section 69(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783260) of the Act (under which, for the purposes of the assets requirement in this regulation and of section 69 of the Act, the assets of an applicant for an accommodation supplement (**A**) include the assets of A’s spouse or partner (if any), except in the circumstances specified in [section 67(c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783256) of the Act).
+(2) This regulation is subject to [section 69(2), (2A), and (2B)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783260) of the Act.
+
+(3) Under [section 69(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783260) of the Act, for the purposes of the assets requirement in this regulation and of section 69 of the Act, the assets of an applicant for an accommodation supplement (**A**) include the assets of A’s spouse or partner (if any).
+
+(4) Under [section 69(2A)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783260) of the Act, section 69(2) of the Act applies, without limitation, even if—
+
+- (a) A is a community spouse or partner (as defined in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act); and
+- (b) A’s spouse or partner is receiving long-term residential care in a hospital or rest home.
+
+(5) Under [section 69(2B)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783260) of the Act, section 69(2) of the Act does not limit [section 67(c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783256) of the Act, under which a person (**P**, who may, or may not, be A’s spouse or partner) is ineligible for an accommodation supplement if P is a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of the Residential Care and Disability Support Services Act 2018.
+
+(6) Subclauses (3) to (5) are by way of explanation only. They do not affect the provisions specified in them.
 
 1964 No 136 [s 61EC(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): replaced, on 26 November 2022, by [section 13](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787982) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Regulation 15(3): inserted, on 26 November 2022, by [section 13](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787982) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Regulation 15(4): inserted, on 26 November 2022, by [section 13](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787982) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Regulation 15(5): inserted, on 26 November 2022, by [section 13](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787982) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Regulation 15(6): inserted, on 26 November 2022, by [section 13](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787982) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
 
 <a id="LMS96257"></a>
 
@@ -405,11 +426,12 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 
 **Beneficiaries who are in relationship**
 
-- (d) for a beneficiary who is in a relationship and is not a beneficiary to whom paragraph (e) applies,—
+- (d) for a beneficiary who is in a relationship and is not a beneficiary to whom paragraph (e) or (ea) applies,—
   - (i) the maximum weekly rate of a benefit that the beneficiary is entitled to receive, before any abatement or deduction; plus
   - (ii) if the beneficiary has 1 or more dependent children, the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 years (if any) under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; plus
   - (iii) the maximum weekly rate of a benefit paid in respect of the beneficiary’s spouse or partner:
 - (e) for a beneficiary who is in a relationship and whose spouse or partner is not entitled to an accommodation supplement under [section 230](../../../act/public/2018/32-social-security-act-2018.md#DLM6783611) of the Act, the rate specified in paragraph (d) as if a rate of a benefit were paid in respect of that spouse or partner:
+- (ea) for a beneficiary who is a community spouse or partner (as defined in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act), the base rate that would apply to them under paragraph (a), (b), or (c) if they were single (and their other circumstances were unchanged):
 
 **Non-beneficiaries who are single**
 
@@ -420,12 +442,22 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 
 **Non-beneficiaries who are in relationship**
 
-- (h) for a non-beneficiary who is in a relationship,—
+- (h) for a non-beneficiary who is in a relationship and is not a non-beneficiary to whom paragraph (i) applies,—
   - (i) the appropriate maximum weekly rate of jobseeker support; plus
   - (ii) if the beneficiary has 1 or more dependent children, the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 years under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; plus
-  - (iii) the maximum weekly rate of jobseeker support that would have been payable in respect of the beneficiary’s spouse or partner.
+  - (iii) the maximum weekly rate of jobseeker support that would have been payable in respect of the beneficiary’s spouse or partner:
+- (i) for a non-beneficiary who is a community spouse or partner (as defined in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act), the base rate that would apply to them under paragraph (f) or (g) if they were single (and their other circumstances were unchanged).
 
 1964 No 136 [s 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definitions of beneficiary and non-beneficiary, [Schedule 18, Part 1, cl 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of base rate, cl 4A
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2)(d): amended, on 26 November 2022, by [section 14(1)](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787983) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Regulation 17(2)(ea): inserted, on 26 November 2022, by [section 14(2)](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787983) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Regulation 17(2)(h): amended, on 26 November 2022, by [section 14(3)](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787983) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Regulation 17(2)(i): inserted, on 26 November 2022, by [section 14(4)](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787983) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
 
 <a id="LMS96265"></a>
 
@@ -436,7 +468,14 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 - (a) under [subpart 10 of Part 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6783241) and [Part 7 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784877) of the Act and these regulations; and
 - (b) for a non-beneficiary (as defined in [regulation 17](#LMS96264)).
 
-(2) That amount must be reduced by 25 cents for every $1 of the combined weekly income of the applicant and any spouse or partner of the applicant in excess of the income level specified in subclause (3).
+(2) That amount must be reduced by 25 cents for every $1 of the relevant weekly income (*see* subclause (2A)) in excess of the income level specified in subclause (3).
+
+(2A) The **relevant weekly income** mentioned in subclause (2) is,—
+
+- (a) if the applicant is not a community spouse or partner (as defined in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act), the combined weekly income of—
+  - (i) the applicant; and
+  - (ii) any spouse or partner of the applicant; and
+- (b) if the applicant is a community spouse or partner (as so defined), the weekly income of the applicant alone (disregarding any income of the applicant’s spouse or partner who is receiving long-term residential care in a hospital or rest home).
 
 (3) The income level mentioned in subclause (2) is the amount of income that would prevent payment of jobseeker support,—
 
@@ -445,6 +484,13 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 - (c) for any other applicant, at the appropriate maximum rate in [Part 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Act.
 
 1964 No 136 [s 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definitions of beneficiary and non-beneficiary, [Schedule 18, Part 1, cl 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(2): replaced, on 26 November 2022, by [section 15](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787985) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Regulation 18(2A): inserted, on 26 November 2022, by [section 15](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787985) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
 
 <a id="LMS96266"></a>
 
@@ -6718,6 +6764,53 @@ The amendments to [subpart 10](#LMS96442) of Part 2 that are made by the [Social
 
 </details>
 
+<a id="LMS790049"></a>
+
+## Part 8 Provisions relating to Social Security (Accommodation Supplement) Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 8: inserted, on 26 November 2022, by [section 16(a)](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787986) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
+
+<a id="LMS790047"></a>
+
+#### 13 Definitions for this Part
+
+In this Part,—
+
+**amendments** means the amendments made—
+
+- (a) to these regulations; and
+- (b) by [Part 2](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787987) of the Amendment Act
+
+**Amendment Act** means the [Social Security (Accommodation Supplement) Amendment Act 2022](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787943)
+
+**commencement** means the commencement of the Amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 26 November 2022, by [section 16(a)](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787986) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
+
+<a id="LMS790048"></a>
+
+#### 14 Amendments apply only to specified existing or new recipients or applicants
+
+The amendments apply, after the commencement, only to—
+
+- (a) a person who, immediately before the commencement, was entitled to receive, had applied for, and was receiving an accommodation supplement:
+- (b) an applicant for an accommodation supplement whose application was made, but was not withdrawn or determined, before the commencement:
+- (c) an applicant for an accommodation supplement whose application is made after the commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 26 November 2022, by [section 16(a)](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787986) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -6909,7 +7002,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 19 | Refund of a debt repayment to which [clause 52](#LMS193130) applies | Not cash assets of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 20 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 21 | A lump sum residential care subsidy refund to which [clause 56](#LMS505895) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 22 | A cost of living payment to which [clause 58](#LMS96394) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 22 | A cost of living payment to which [clause 58](#LMS732267) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -6958,10 +7051,10 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 17 | Direct disability support payments to which [clause 41](#LMS97165) applies | Not cash assets of A (*see* [clause 40](#LMS97164)) |  |
 | 18 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 19 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not cash assets for the person to whom the payment was made |  |
-| 20 | Refund of a debt repayment to which [clause 52](#LMS96336) applies | Not cash assets of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
+| 20 | Refund of a debt repayment to which [clause 52](#LMS193130) applies | Not cash assets of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 21 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 22 | A lump sum residential care subsidy refund to which [clause 56](#LMS505895) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 23 | A cost of living payment to which [clause 58](#LMS96394) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 23 | A cost of living payment to which [clause 58](#LMS732267) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -8137,6 +8230,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65): [Part 2](../../../act/public/2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787987)
 
 [Social Security Amendment Regulations (No 2) 2022](../2022/251-social-security-amendment-regulations-no-2-2022.md#LMS741987) (SL 2022/251)
 
