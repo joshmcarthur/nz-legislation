@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 26 November 2022
 
 **Assent:** 7 August 2014
 
@@ -3414,6 +3414,11 @@ A veteran’s pension commences on the later of—
 
 (3) Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse or partner under the [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
 
+(4) In subsection (3), any **benefit**,—
+
+- (a) has, under [section 158(2)(b)](#DLM5537989) of this Act, the meaning given to it in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); and so
+- (b) includes, for example, an accommodation supplement (as is explained in the guide in [section 17A](../2018/32-social-security-act-2018.md#LMS789869) of that Act).
+
 1954 No 54 [s 74BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
 
 <details><summary>Amendment history</summary>
@@ -3422,6 +3427,7 @@ A veteran’s pension commences on the later of—
 - Section 173(1)(a): amended, on 1 October 2020, by [section 29(2)](../2020/54-veterans-support-amendment-act-2020.md#LMS324756) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 173(1)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 173(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 173(4): inserted, on 26 November 2022, by [section 11](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787977) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
 </details>
 
@@ -8004,6 +8010,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65): [section 11](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787977)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
