@@ -10,9 +10,9 @@ gazetted: "2021-12-02"
 
 # COVID-19 Public Health Response (Infringement Offences) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/393/en/2021-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/393/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2021
+**Version as at:** 26 November 2022
 
 Cindy Kiro, Governor-General
 
@@ -89,73 +89,78 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 <a id="LMS600714"></a>
 
-#### 6 Infringement offences for breach of COVID-19 order or section 32Q rule
+#### 6 Infringement offences for breach of COVID-19 order
 
-(1) This regulation applies if a COVID-19 order or a rule made under [section 32Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act assigns a classification set out in [regulation 5(1)](#LMS600713) for an infringement offence.
+(1) This regulation applies if a COVID-19 order assigns a classification set out in [regulation 5(1)](#LMS600713) for an infringement offence.
 
 (2) The penalties for the assigned class of offence are set out in [regulation 5(2) and (3)](#LMS600713) for that class of offence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6 heading: amended, on 26 November 2022, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Regulation 6(1): amended, on 26 November 2022, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+
+</details>
 
 <a id="LMS624795"></a>
 
 #### 6A Infringement offences against section 17B of Act
 
-(1) An infringement offence against [section 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (duty of a PCBU to keep and update records about the vaccination status of affected workers who carry out specified work) is a low risk offence.
-
-(2) The penalties for the offence are set out in [regulation 5(2) and (3)](#LMS600713) for that class of offence.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6A: inserted, on 21 December 2021, by [regulation 4](425-covid-19-public-health-response-infringement-offences-amendment-regulations-2021.md#LMS620022) of the COVID-19 Public Health Response (Infringement Offences) Amendment Regulations 2021 (SL 2021/425).
+- Regulation 6A: revoked, on 26 November 2022, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS624803"></a>
 
 #### 6B Infringement offences against section 17C of Act
 
-(1) An infringement offence against [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (duty of a PCBU not to allow an affected worker to carry out specified work unless satisfied they are vaccinated, exempt, or authorised, and to notify affected workers about vaccination requirements and not prevent them from being vaccinated during their normal working hours) is a high risk offence.
-
-(2) The penalties for the offence are set out in [regulation 5(2) and (3)](#LMS600713) for that class of offence.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6B: inserted, on 21 December 2021, by [regulation 4](425-covid-19-public-health-response-infringement-offences-amendment-regulations-2021.md#LMS620022) of the COVID-19 Public Health Response (Infringement Offences) Amendment Regulations 2021 (SL 2021/425).
+- Regulation 6B: revoked, on 26 November 2022, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS624804"></a>
 
 #### 6C Infringement offences against section 17D(1) of Act
 
-(1) An infringement offence against [section 17D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (duty of an affected worker not to carry out specified work unless vaccinated, exempt, or authorised) is a high risk offence.
-
-(2) The penalties for the offence are set out in [regulation 5(2) and (3)](#LMS600713) for that class of offence.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6C: inserted, on 21 December 2021, by [regulation 4](425-covid-19-public-health-response-infringement-offences-amendment-regulations-2021.md#LMS620022) of the COVID-19 Public Health Response (Infringement Offences) Amendment Regulations 2021 (SL 2021/425).
+- Regulation 6C: revoked, on 26 November 2022, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS600715"></a>
 
 #### 7 Infringement offences against section 32P of Act
 
-(1) An infringement offence against [section 32P(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (requirement that a person remain in their room in the MIQF or other place of isolation or quarantine) is a high risk offence.
+<details><summary>Amendment history</summary>
 
-(2) An infringement offence against [section 32P(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (requirement that a person allowed to leave their room in the MIQF or other place of isolation or quarantine comply with the chief executive’s directions and conditions) is a high risk offence.
+- Regulation 7: revoked, on 26 November 2022, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 
-(3) The penalties for the offences are as set out for individuals in [regulation 5(2) and (3)](#LMS600713) for that class of offence.
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS600716"></a>
 
 #### 8 Infringement offences against section 32T of Act
 
-(1) An infringement offence against [section 32T(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (requirement to provide contact information) is a low risk offence.
+<details><summary>Amendment history</summary>
 
-(2) An infringement offence against [section 32T(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (requirement to update contact details that change) is a low risk offence.
+- Regulation 8: revoked, on 26 November 2022, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 
-(3) The penalties for the offences are as set out for individuals in [regulation 5(2) and (3)](#LMS600713) for that class of offence.
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS600719"></a>
 
@@ -193,4 +198,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[COVID-19 Public Health Response (Infringement Offences) Amendment Regulations 2021](425-covid-19-public-health-response-infringement-offences-amendment-regulations-2021.md#LMS620013) (SL 2021/425)
+COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66): [sections 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md)-[37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md)
