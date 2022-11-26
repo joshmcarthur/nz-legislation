@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2022
+**Version as at:** 26 November 2022
 
 **Assent:** 8 December 1998
 
@@ -11156,8 +11156,8 @@ These regulations must be confirmed by an Act before the close of 30 June 2023, 
 - (k) requiring vehicle importers to include, among the vehicles they import in any given year, a minimum proportion of vehicles with zero carbon dioxide emissions:
 - (l) prescribing procedures and requirements for the purposes of banking and transferring carbon dioxide credits:
 - (m) prescribing procedures and requirements for deferring an obligation to meet carbon dioxide emissions targets:
-- (n) providing for the refund or waiver, or enabling the refund or waiver, of charges imposed under [section 177](#LMS649424):
-- (o) providing for unpaid charges under [section 177](#LMS649424) to be recoverable as a debt due to the Crown:
+- (n) providing for the refund or waiver, or enabling the refund or waiver, of charges imposed under [section 177](#LMS649424) or [182](#LMS649433):
+- (o) providing for unpaid charges under [section 177](#LMS649424) or [182](#LMS649433) to be recoverable as a debt due to the Crown:
 - (p) prescribing information to be contained in carbon dioxide accounts:
 - (q) prescribing the manner in which carbon dioxide accounts must be operated:
 - (r) prescribing, for the purposes of [section 186](#LMS649438), requirements in respect of the allocation of account numbers for carbon dioxide accounts:
@@ -11201,6 +11201,8 @@ These regulations must be confirmed by an Act before the close of 30 June 2023, 
 <details><summary>Amendment history</summary>
 
 - Section 167C: inserted, on 23 February 2022, by [section 8](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536289) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 167C(1)(n): amended, on 26 November 2022, by [section 4(1)](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788072) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+- Section 167C(1)(o): amended, on 26 November 2022, by [section 4(2)](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788072) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
 
 </details>
 
@@ -12021,13 +12023,14 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 
 #### 185 Vehicle importers must hold carbon dioxide accounts
 
-(1) Every vehicle importer who imports a light vehicle on or after 1 December 2022 must hold a carbon dioxide account with the Director.
+(1) Every vehicle importer who imports a Type A or Type B vehicle on or after 1 December 2022 must hold a carbon dioxide account with the Director.
 
 (2) The account must contain the information and be operated in the manner prescribed by the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 185: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 185(1): amended, on 26 November 2022, by [section 5](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788073) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
 
 </details>
 
@@ -12047,7 +12050,7 @@ The Director must, in accordance with the regulations, allocate a unique account
 
 #### 187 Carbon dioxide account information required for vehicle importation
 
-On and after 1 December 2022, no light vehicle may be certified for entry under this Act, unless—
+On and after 1 December 2022, no Type A or Type B vehicle may be certified for entry under this Act, unless—
 
 - (a) the carbon dioxide account number of the vehicle importer has been provided to the Director; and
 - (b) the carbon dioxide emissions of the vehicle have been recorded in the vehicle importer’s carbon dioxide account.
@@ -12055,6 +12058,7 @@ On and after 1 December 2022, no light vehicle may be certified for entry under 
 <details><summary>Amendment history</summary>
 
 - Section 187: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 187: amended, on 26 November 2022, by [section 6](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788074) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
 
 </details>
 
@@ -12090,7 +12094,7 @@ On and after 1 December 2022, no light vehicle may be certified for entry under 
 
 #### 189 Opening carbon dioxide accounts
 
-(1) Any person who intends to import a light vehicle into New Zealand may apply to the Director to open a carbon dioxide account by submitting an application in the manner prescribed by the regulations, accompanied by the prescribed fee (if any).
+(1) Any person who intends to import a Type A or Type B vehicle into New Zealand may apply to the Director to open a carbon dioxide account by submitting an application in the manner prescribed by the regulations, accompanied by the prescribed fee (if any).
 
 (2) The Director must open a carbon dioxide account on receipt of an application under subsection (1) if the Director is satisfied that—
 
@@ -12101,6 +12105,7 @@ On and after 1 December 2022, no light vehicle may be certified for entry under 
 <details><summary>Amendment history</summary>
 
 - Section 189: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 189(1): amended, on 26 November 2022, by [section 7](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788075) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
 
 </details>
 
@@ -15732,6 +15737,44 @@ In this Part, **amendment Act** means the [Land Transport (Clean Vehicles) Amend
 
 </details>
 
+<a id="LMS789838"></a>
+
+## Part 5 Provisions relating to Land Transport (Clean Vehicles) Amendment Act (No 2) 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 26 November 2022, by [section 8](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788076) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+
+</details>
+
+<a id="LMS789843"></a>
+
+#### 22 Transitional provision applying to vehicles imported before 1 June 2023 by category 2 light vehicle importers
+
+(1) This clause applies if the carbon dioxide emissions of a vehicle that is imported in the period starting on 1 January 2023 and ending on 31 May 2023 by a category 2 light vehicle importer exceed the importer’s target that applies in respect of that vehicle.
+
+(2) For the purpose of paying any charge under [section 182](#LMS649433), the vehicle is deemed to be imported on 1 June 2023.
+
+(3) To avoid doubt, subclause (2) only affects the date on which a charge is payable, and does not affect any other obligations under this Act, including the information to be recorded in the vehicle importer’s carbon dioxide account.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 22: inserted, on 26 November 2022, by [section 8](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788076) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+
+</details>
+
+<a id="LMS789844"></a>
+
+#### 23 Deferred date for transfer of credits under section 184
+
+Despite [sections 180(1) and (2)](#LMS649430) and [184(1) and (2)](#LMS649435), a light vehicle importer may not transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of another light vehicle importer before 1 June 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 23: inserted, on 26 November 2022, by [section 8](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788076) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+
+</details>
+
 <a id="DLM435679"></a>
 
 ## Schedule 1 Provisions concerning Land Transport Safety Authority of New Zealand
@@ -16121,7 +16164,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Land Transport Act 1998 (1998 No 110): [sections 139(13)](#DLM435155), [210(7)](#DLM435644)
+Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64): [Part 1](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788077)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
@@ -16262,3 +16305,5 @@ New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)]
 [Land Transport (Commencement of Provisions) Order 1999](../../../secondary-legislation/pco-drafted/1999/96-land-transport-commencement-of-provisions-order-1999.md#DLM279584) (SR 1999/96)
 
 [Land Transport (Commencement of Repeals) Order 1999](../../../secondary-legislation/pco-drafted/1999/28-land-transport-commencement-of-repeals-order-1999.md#DLM275440) (SR 1999/28)
+
+Land Transport Act 1998 (1998 No 110): [sections 139(13)](#DLM435155), [210(7)](#DLM435644)
