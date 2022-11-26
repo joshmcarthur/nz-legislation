@@ -10,7 +10,9 @@ gazetted: "2022-02-16"
 
 # COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/17-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/17-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/17-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/17/en/2022-02-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/17-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/17-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/17-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/17/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2022
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,18 @@ Cindy Kiro, Governor-General
 At Wellington this 14th day of February 2022
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2022: revoked, on 26 November 2022, pursuant to [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+
+</details>
 
 These regulations are made under [section 33A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)—
 
@@ -174,4 +188,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 16 February 2022.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66): [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md)
