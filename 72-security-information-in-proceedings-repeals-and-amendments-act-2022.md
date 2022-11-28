@@ -9,7 +9,7 @@ assent: "2022-11-28"
 
 # Security Information in Proceedings (Repeals and Amendments) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/72/en/2022-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/72/en/2022-11-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 28 November 2022
 
@@ -618,7 +618,7 @@ After [section 2](../1992/92-passports-act-1992.md#DLM277439), insert:
 >   - (i) the information is information of a kind specified in subsection (2); and
 >   - (ii) disclosure of the information would be disclosure of a kind specified in subsection (3).
 >
-> (2) Information falls within subsection (1)(b)(i) if it—
+> (2) Information falls within subsection (1)(c)(i) if it—
 >
 > - (a) might lead to the identification of, or provide details of,—
 >   - (i) the source of the information; or
@@ -627,7 +627,7 @@ After [section 2](../1992/92-passports-act-1992.md#DLM277439), insert:
 > - (b) is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in relation to any of the functions of the specified agency; or
 > - (c) has been provided to the specified agency by the Government of another country or by an agency of such a Government or by an international organisation, and is information that cannot be disclosed by the specified agency because the Government, agency, or organisation that provided the information will not consent to the disclosure.
 >
-> (3) Disclosure of information falls within subsection (1)(b)(ii) if the disclosure would be likely—
+> (3) Disclosure of information falls within subsection (1)(c)(ii) if the disclosure would be likely—
 >
 > - (a) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 > - (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the Government of another country or by an agency of such a Government or by an international organisation; or
