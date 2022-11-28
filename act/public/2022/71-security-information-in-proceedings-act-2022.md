@@ -9,7 +9,7 @@ assent: "2022-11-28"
 
 # Security Information in Proceedings Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/71/en/2022-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/71/en/2022-11-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 28 November 2022
 
@@ -675,7 +675,7 @@ The Crown may make an SI application in the course of a substantive proceeding t
 - (a) the Crown has submitted—
   - (i) the relevant CSI certification under [section 40](#LMS508102) in respect of the information; or
   - (ii) an NSI certificate issued under [section 41](#LMS460394) in respect of the information; or
-  - (iii) both the certification referred to in paragraph (a) and the certificate referred to in paragraph (b); or
+  - (iii) both the certification referred to in subparagraph (i) and the certificate referred to in subparagraph (ii); or
 - (b) the court, in any other case, is satisfied that the information to which the SI application relates is national security information.
 
 (3) If the Crown submits an NSI certificate, the only security information orders the court may make under subsection (2) are—
