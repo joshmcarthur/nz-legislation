@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2021-10-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 29 November 2022
 
 **Other title:** Maori Land Act 1993
 
@@ -31,14 +31,14 @@ An Act to reform the laws relating to Maori land in accordance with the principl
 
 ## Preamble
 
-Nā te mea i riro nā [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) i motuhake ai te noho a te iwi me te Karauna: ā, nā te mea e tika ana kia whakaūtia anō te wairua o te wā i riro atu ai te kāwanatanga kia riro mai ai te mau tonu o te rangatiratanga e takoto nei i roto i te Tiriti o Waitangi: ā, nā te mea e tika ana kia mārama ko te whenua he taonga tuku iho e tino whakaaro nuitia ana e te iwi Māori, ā, nā tērā he whakahau kia mau tonu taua whenua ki te iwi nōna, ki ō rātou whānau, hapū hoki, a, a ki te whakangungu i ngā wāhi tapu hei whakamāmā i te nohotanga, i te whakahaeretanga, i te whakamahitanga o taua whenua hei painga mō te hunga nōna, mō ō rātou whānau, hapū hoki: ā, nā te mea e tika ana kia tū tonu he Te Kooti, ā, kia whakatakototia he tikanga hei āwhina i te iwi Māori kia taea ai ēnei kaupapa te whakatinana.
+Nā te mea i riro nā [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) i motuhake ai te noho a te iwi me te Karauna: ā, nā te mea e tika ana kia whakaūtia anō te wairua o te wā i riro atu ai te kāwanatanga kia riro mai ai te mau tonu o te rangatiratanga e takoto nei i roto i te Tiriti o Waitangi: ā, nā te mea e tika ana kia mārama ko te whenua he taonga tuku iho e tino whakaaro nuitia ana e te iwi Māori, ā, nā tērā he whakahau kia mau tonu taua whenua ki te iwi nōna, ki ō rātou whānau, hapū hoki, a, a ki te whakangungu i ngā wāhi tapu hei whakamāmā i te nohotanga, i te whakahaeretanga, i te whakamahitanga o taua whenua hei painga mō te hunga nōna, mō ō rātou whānau, hapū hoki: ā, nā te mea e tika ana kia tū tonu he Kooti, ā, kia whakatakototia he tikanga hei āwhina i te iwi Māori kia taea ai ēnei kaupapa te whakatinana.
 
 Whereas the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) established the special relationship between the Maori people and the Crown: And whereas it is desirable that the spirit of the exchange of kawanatanga for the protection of rangatiratanga embodied in the Treaty of Waitangi be reaffirmed: And whereas it is desirable to recognise that land is a taonga tuku iho of special significance to Maori people and, for that reason, to promote the retention of that land in the hands of its owners, their whanau, and their hapu, and to protect wahi tapu: and to facilitate the occupation, development, and utilisation of that land for the benefit of its owners, their whanau, and their hapu: And whereas it is desirable to maintain a court and to establish mechanisms to assist the Maori people to achieve the implementation of these principles.
 
 <details><summary>Amendment history</summary>
 
+- Preamble: amended, on 29 November 2022, by [section 4](../2022/73-maori-purposes-act-2022.md#LMS585927) of the Māori Purposes Act 2022 (2022 No 73).
 - Preamble: amended, on 1 July 2002, by [section 3(1)(a)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143832) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Preamble: amended, on 1 July 2002, by [section 3(1)(b)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143832) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Preamble: amended, on 1 July 2002, by [section 3(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143832) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 
 </details>
@@ -113,6 +113,8 @@ In this Act, unless the context otherwise requires,—
 **applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **applicable financial reporting standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**audiovisual link** means facilities that enable both audio and visual communication
 
 **beneficial estate** or **beneficial interest** does not include an estate or interest vested in any person by way of trust, mortgage, or charge
 
@@ -225,6 +227,8 @@ In this Act, unless the context otherwise requires,—
 
 **roading powers**, in relation to a specified development project (or a road within one), has the same meaning as in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of the Urban Development Act 2020
 
+**Ruapuha Uekaha Hapū Trust** means the trust of that name constituted by the Maori Land Court on 2 October 1990 under section 438 of the Maori Affairs Act 1953 and continued under [section 354](#DLM293012) of this Act
+
 **specified development project** has the same meaning as in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of the Urban Development Act 2020
 
 **State Loan Department** means—
@@ -262,6 +266,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **alienation** paragraph (c)(iv): amended, on 11 April 2001, by [section 3(1)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89682) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 4 **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 **audiovisual link**: inserted, on 29 November 2022, by [section 5](../2022/73-maori-purposes-act-2022.md#LMS585932) of the Māori Purposes Act 2022 (2022 No 73).
 - Section 4 **Chief Surveyor**: repealed, on 6 February 2021, by [section 4(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155513) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 4 **Chief Justice**: inserted, on 1 March 2017, by [section 4](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944808) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -286,6 +291,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **order** paragraph (a)(iv): amended, on 1 January 2005, by [section 5(1)](../2004/108-te-ture-whenua-maori-amendment-act-no-3-2004.md#DLM324734) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
 - Section 4 **Registrar**: amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 **roading powers**: inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 4 **Ruapuha Uekaha Hapū Trust**: inserted, on 29 November 2022, by [section 5](../2022/73-maori-purposes-act-2022.md#LMS585932) of the Māori Purposes Act 2022 (2022 No 73).
 - Section 4 **specified development project**: inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 4 **specified not-for-profit entity**: repealed, on 12 May 2017, by [section 19(3)](../2017/18-maori-purposes-act-2017.md#DLM6982921) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 **State Loan Department** paragraph (a): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -3505,13 +3511,13 @@ If there are any relevant rules of court, a Judge or Registrar may exercise a po
 
 (1) Either 1 or 2 persons must be appointed as the mediator, each with the skills and experience to mediate the issues referred to them.
 
-(2) \[not in force\]
+(2) *\[not in force\]*
 
-(3) \[not in force\]
+(3) *\[not in force\]*
 
-(4) \[not in force\]
+(4) *\[not in force\]*
 
-(5) \[not in force\]
+(5) *\[not in force\]*
 
 <details><summary>Amendment history</summary>
 
@@ -5104,7 +5110,7 @@ No person has the capacity to alienate any interest in Maori freehold land other
 (5) The notice must specify a deadline for receiving tenders or expressions of interest that is—
 
 - (a) reasonable; and
-- (b) no less than 15 working days after the day on which the notice is first published.
+- (b) no less than 20 working days after the day on which the notice is first published.
 
 (6) For a sale,—
 
@@ -5120,6 +5126,7 @@ No person has the capacity to alienate any interest in Maori freehold land other
 - Section 147A(3): inserted, on 6 February 2021, by [section 41](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156452) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 147A(4): inserted, on 6 February 2021, by [section 41](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156452) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 147A(5): inserted, on 6 February 2021, by [section 41](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156452) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 147A(5)(b): amended, on 29 November 2022, by [section 6](../2022/73-maori-purposes-act-2022.md#LMS585933) of the Māori Purposes Act 2022 (2022 No 73).
 - Section 147A(6): inserted, on 6 February 2021, by [section 41](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156452) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 147A(7): inserted, on 6 February 2021, by [section 41](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156452) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
@@ -5788,13 +5795,27 @@ The assembled owners of any land may consider, and, where appropriate, pass reso
 
 #### 174 Notice of meetings
 
-(1) Every meeting to be called under [section 173](#DLM291595) shall be held at such time and place as the court appoints, and the court shall summon the owners to the meeting by notice given in the prescribed manner.
+(1) Every meeting called under [section 173](#DLM291595) must be held—
+
+- (a) at the time appointed by the court; and
+- (b) by 1 or both of the following means, as directed by the court:
+  - (i) at a place appointed by the court:
+  - (ii) using an audiovisual link with 1 or more of the persons permitted by regulations to attend.
+
+(1A) The court must summon the owners to the meeting by notice given in the prescribed manner.
 
 (2) Every notice summoning a meeting of the assembled owners shall have incorporated in, or attached to, it a statement of the terms of every proposed resolution that is to be submitted to the meeting.
 
 (3) No meeting duly summoned in the prescribed manner, and no resolution passed at any such meeting, shall be invalidated or otherwise affected merely because any owner has not in fact received notice of the holding of that meeting.
 
 1953 No 94 ss 307(7), (8), 308(1); 1974 No 73 s 35
+
+<details><summary>Amendment history</summary>
+
+- Section 174(1): replaced, on 29 November 2022, by [section 7](../2022/73-maori-purposes-act-2022.md#LMS585934) of the Māori Purposes Act 2022 (2022 No 73).
+- Section 174(1A): inserted, on 29 November 2022, by [section 7](../2022/73-maori-purposes-act-2022.md#LMS585934) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM291597"></a>
 
@@ -7114,9 +7135,12 @@ The court shall, in the trust order constituting any trust under this Part, make
 - (b) exercise its powers under [section 244](#DLM292141); or
 - (c) terminate the trust if the court is satisfied that there is a sufficient degree of support for termination among the beneficiaries.
 
+(4) Subsection (3)(c) does not apply in respect of the Ruapuha Uekaha Hapū Trust.
+
 <details><summary>Amendment history</summary>
 
 - Section 231: substituted, on 1 July 2002, by [section 34](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144314) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 231(4): inserted, on 29 November 2022, by [section 8](../2022/73-maori-purposes-act-2022.md#LMS585935) of the Māori Purposes Act 2022 (2022 No 73).
 
 </details>
 
@@ -7321,10 +7345,13 @@ by making an order vesting that land or that part of that interest in land in th
 - (a) the persons who were, at the creation of the trust and are at the date of the order, the beneficial owners of the land or the part of the land or the interest in the land; and
 - (b) any persons who, at the date of the order, are successors of any of the persons who were, at the creation of the trust, the beneficial owners of the land or the part of the land or the interest in the land.
 
+(3) This section does not apply in respect of the Ruapuha Uekaha Hapū Trust.
+
 <details><summary>Amendment history</summary>
 
 - Section 241(1): amended, on 1 July 1994, by [section 22](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332861) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
 - Section 241(1A): inserted, on 6 February 2021, by [section 53](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS202133) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 241(3): inserted, on 29 November 2022, by [section 9](../2022/73-maori-purposes-act-2022.md#LMS585936) of the Māori Purposes Act 2022 (2022 No 73).
 
 </details>
 
@@ -7428,13 +7455,13 @@ In this Part, unless the context otherwise requires,—
 
 **shareholder**, in relation to a Maori incorporation, means every person who is registered as the holder of any shares in the incorporation, whether as beneficial owner, trustee, administrator, or otherwise
 
-**special resolution**, in relation to a Maori incorporation, means a resolution that has been passed at a general meeting of shareholders of the Maori incorporation, being a general meeting of which not less than 15 working days’ notice, specifying the intention to propose the resolution as a special resolution, has been duly given.
+**special resolution**, in relation to a Maori incorporation, means a resolution that has been passed at a general meeting of shareholders of the Maori incorporation, being a general meeting of which not less than 20 working days’ notice, specifying the intention to propose the resolution as a special resolution, has been duly given.
 
 1967 No 124 s 25
 
 <details><summary>Amendment history</summary>
 
-- Section 246 **special resolution**: amended, on 6 February 2021, by [section 54](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315277) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 246 **special resolution**: amended, on 29 November 2022, by [section 10](../2022/73-maori-purposes-act-2022.md#LMS585938) of the Māori Purposes Act 2022 (2022 No 73).
 
 </details>
 
@@ -10175,6 +10202,14 @@ Every order made under Part 10 of the Maori Affairs Act 1953 and in force on the
 
 (2) On any such review the court may, by order, confirm the trust order without variation, or vary the terms of the order in such manner as it thinks fit, or make an order terminating the trust.
 
+(3) The power to terminate a trust under subsection (2) does not apply in respect of the Ruapuha Uekaha Hapū Trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 351(3): inserted, on 29 November 2022, by [section 11](../2022/73-maori-purposes-act-2022.md#LMS585939) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
+
 <a id="DLM293010"></a>
 
 #### 352 Representation of owners of Maori land
@@ -10416,6 +10451,56 @@ A Maori reservation that, at the start of the commencement date, is set apart un
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 5: inserted, on 6 February 2021, by [section 84](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154440) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS792679"></a>
+
+## Part 3 Provisions relating to Māori Purposes Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 29 November 2022, by [section 12(a)](../2022/73-maori-purposes-act-2022.md#LMS585940) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
+
+<a id="LMS792676"></a>
+
+#### 6 Meaning of commencement date
+
+In this Part, **commencement date** means the date on which this Part comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 29 November 2022, by [section 12(a)](../2022/73-maori-purposes-act-2022.md#LMS585940) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
+
+<a id="LMS792677"></a>
+
+#### 7 Deadline for receiving tenders for land subject to right of first refusal
+
+(1) This clause applies to a notice published under [section 147A(4)](#DLM291520) at any time before the commencement date.
+
+(2) [Section 147A(5)(b)](#DLM291520) applies to the notice as if it had not been amended by [section 6](../2022/73-maori-purposes-act-2022.md#LMS585933) of the Māori Purposes Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 29 November 2022, by [section 12(a)](../2022/73-maori-purposes-act-2022.md#LMS585940) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
+
+<a id="LMS792678"></a>
+
+#### 8 Notice of general meeting specifying intention to propose special resolution
+
+(1) This clause applies to a notice of a general meeting at which a special resolution is to be proposed that is given under the definition of special resolution in [section 246](#DLM292147) before the commencement date.
+
+(2) The definition of special resolution in [section 246](#DLM292147) applies to the notice as if it had not been amended by [section 10](../2022/73-maori-purposes-act-2022.md#LMS585938) of the Māori Purposes Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 29 November 2022, by [section 12(a)](../2022/73-maori-purposes-act-2022.md#LMS585940) of the Māori Purposes Act 2022 (2022 No 73).
 
 </details>
 
@@ -10844,6 +10929,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Māori Purposes Act 2022 (2022 No 73): [Part 1](../2022/73-maori-purposes-act-2022.md#LMS585942)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
