@@ -9,9 +9,9 @@ assent: "1962-12-13"
 
 # Maori Community Development Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/133-maori-welfare-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/133-maori-welfare-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/133-maori-welfare-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/133/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/133-maori-welfare-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/133-maori-welfare-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/133-maori-welfare-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/133/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 29 November 2022
 
 **Former title:** Maori Welfare Act 1962
 
@@ -548,7 +548,9 @@ With respect to all money received by a Maori Association, the following provisi
 - (c) the accounting records shall be kept in such manner as may be prescribed by regulations under this Act or, in the absence of any such regulations, as may be determined by the chief executive:
 - (d) within 5 months after the end of each financial year, every Maori Association must ensure that financial statements that comply with generally accepted accounting practice are completed in relation to the Maori Association and that financial year:
 - (e) every such financial statement must be audited by a qualified auditor appointed by the Maori Association concerned or by some other person approved in that behalf by the chief executive:
-- (f) the New Zealand Maori Council and each District Maori Council must submit a copy of its audited financial statements to the chief executive and each Maori Committee and Maori Executive Committee must submit a copy of its audited financial statements to the District Maori Council in whose district it operates.
+- (f) the New Zealand Maori Council must submit a copy of its audited financial statements to the chief executive:
+- (g) each District Maori Council must submit a copy of its audited financial statements to the New Zealand Maori Council:
+- (h) each Maori Committee and Maori Executive Committee must submit a copy of its audited financial statements to the District Maori Council in whose district it operates.
 
 (2) The auditor must, in carrying out an audit for the purposes of subsection (1)(e), comply with all applicable auditing and assurance standards.
 
@@ -574,13 +576,15 @@ With respect to all money received by a Maori Association, the following provisi
 - Section 28(1)(b): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 28(1)(c): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 28(1)(c): amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 128(1)(d): replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 128(1)(e): replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 128(1)(f): replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 128(2): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 128(3): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 128(4): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 128(5): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(1)(d): replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(1)(e): replaced, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(1)(f): replaced, on 29 November 2022, by [section 33](../2022/73-maori-purposes-act-2022.md#LMS585982) of the Māori Purposes Act 2022 (2022 No 73).
+- Section 28(1)(g): inserted, on 29 November 2022, by [section 33](../2022/73-maori-purposes-act-2022.md#LMS585982) of the Māori Purposes Act 2022 (2022 No 73).
+- Section 28(1)(h): inserted, on 29 November 2022, by [section 33](../2022/73-maori-purposes-act-2022.md#LMS585982) of the Māori Purposes Act 2022 (2022 No 73).
+- Section 28(2): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(3): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(4): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(5): inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
 
@@ -935,6 +939,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Māori Purposes Act 2022 (2022 No 73): [section 33](../2022/73-maori-purposes-act-2022.md#LMS585982)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
