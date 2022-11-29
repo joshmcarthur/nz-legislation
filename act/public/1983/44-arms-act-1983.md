@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2022-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2022
+**Version as at:** 29 November 2022
 
 **Assent:** 29 November 1983
 
@@ -874,11 +874,15 @@ A dealer who breaches a condition that their dealer’s licence is subject to un
 
 (4) If an application for renewal of a dealer’s licence has been made but not determined before the date on which the licence would otherwise expire, the licence continues in force until the application is determined.
 
-(5) The renewal of a licence takes effect from the date of expiry of the previous licence.
+(5) The renewal of a dealer’s licence takes effect from—
+
+- (a) the date on which the licence expires, if the renewal is issued before the licence expires; or
+- (b) the date on which the renewal is issued, if the renewal is issued after the licence expires.
 
 <details><summary>Amendment history</summary>
 
 - Section 8A: inserted, on 25 June 2020, by [section 17](../2020/23-arms-legislation-act-2020.md#LMS314418) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 8A(5): replaced, on 29 November 2022, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/69-arms-licence-holders-applications-for-new-licences-amendment-act-2022.md) of the Arms (Licence Holders' Applications for New Licences) Amendment Act 2022 (2022 No 69).
 
 </details>
 
@@ -2057,6 +2061,25 @@ A holder of a firearms licence who breaches a condition that their firearms lice
 - Section 25(2): added, on 15 November 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) of the Arms Amendment Act 2000 (2000 No 53).
 - Section 25(2): amended, on 25 June 2020, by [section 43(2)](../2020/23-arms-legislation-act-2020.md#LMS256685) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 25(3): added, on 15 November 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) of the Arms Amendment Act 2000 (2000 No 53).
+
+</details>
+
+<a id="LMS791302"></a>
+
+#### 25A Application for new firearms licence made by holder of current licence
+
+(1) The holder of a current firearms licence (**licence A**) may, before the expiry of licence A, apply for a new firearms licence.
+
+(2) If an application for a new firearms licence is made but not determined before the expiry of licence A, licence A continues in force, unless it is sooner surrendered or revoked, until the date on which the licence holder is notified of the determination of the application.
+
+(3) A new licence issued on an application made under this section takes effect from—
+
+- (a) the date on which licence A expires, if the new licence is issued before licence A expires; or
+- (b) the date on which the new licence is issued, if the new licence is issued after licence A expires.
+
+<details><summary>Amendment history</summary>
+
+- Section 25A: inserted, on 29 November 2022, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/69-arms-licence-holders-applications-for-new-licences-amendment-act-2022.md) of the Arms (Licence Holders' Applications for New Licences) Amendment Act 2022 (2022 No 69).
 
 </details>
 
@@ -4913,7 +4936,7 @@ For the purposes of this Act every person in occupation of any land or building 
 
 (2) If any person is served with a notice under subsection (1), that person must, on demand, deliver the airgun or antique firearm to a member of the Police, and [section 28(4) to (7)](#DLM72932) applies accordingly with all necessary modifications.
 
-(3) Any person required under this section to surrender an airgun or antique firearm may appeal under section 62B against the requirement, and that section applies accordingly with all necessary modifications.
+(3) Any person required under this section to surrender an airgun or antique firearm may appeal under [section 62B](#LMS440501) against the requirement, and that section applies accordingly with all necessary modifications.
 
 (4) A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, if the person, without reasonable excuse, fails to comply with a notice given to them under subsection (1).
 
@@ -5070,6 +5093,7 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
 - (a) delivered to that person; or
 - (b) left at that person's usual or last known place of abode or business or at an address specified by that person for the purpose of any application made under this Act; or
 - (c) posted in a letter addressed to that person by name at that person's last known place of abode or business or at an address specified by that person for the purpose of any application made under this Act; or
+- (ca) transmitted to an electronic address that the person has provided as an address for service; or
 - (d) made available to that person electronically through the registry, so long as an email is sent to an address supplied by the person to tell them that the notice or other document has been made available and the person has agreed to receive notices or documents in that way.
 
 (2) Without limiting the provisions of subsection (1), any notice or other document required or authorised by this Act to be served on or given to any person shall be deemed to have been duly served on or given to that person if it is given—
@@ -5094,6 +5118,7 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
 <details><summary>Amendment history</summary>
 
 - Section 72A: inserted, on 1 November 1992, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 72A(1)(ca): inserted, on 29 November 2022, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/69-arms-licence-holders-applications-for-new-licences-amendment-act-2022.md) of the Arms (Licence Holders' Applications for New Licences) Amendment Act 2022 (2022 No 69).
 - Section 72A(1)(d): inserted, on 25 June 2020, by [section 98](../2020/23-arms-legislation-act-2020.md#LMS256835) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 72A(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 72A(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -5849,7 +5874,7 @@ The Minister of Police may recommend that regulations be made under [section 86]
 
 (1) The Minister of Police must—
 
-- (a) review the operation of this Act when all of the provisions of the amendment Act, except sections 106 and 108, have been in force for 3 years; and
+- (a) review the operation of this Act when all of the provisions of the amendment Act, except [sections 106](../2020/23-arms-legislation-act-2020.md#LMS256869) and [108](../2020/23-arms-legislation-act-2020.md#LMS256875), have been in force for 3 years; and
 - (b) prepare a report on that review, including recommendations for amendments to this Act.
 
 (2) The review must include reviewing—
@@ -5858,7 +5883,7 @@ The Minister of Police may recommend that regulations be made under [section 86]
 - (b) all offences and penalties in this Act; and
 - (c) the impact of the amendment Act.
 
-(3) The review must be completed within 18 months after all of the provisions of the amendment Act, except sections 106 and 108, have been in force for 3 years.
+(3) The review must be completed within 18 months after all of the provisions of the amendment Act, except [sections 106](../2020/23-arms-legislation-act-2020.md#LMS256869) and [108](../2020/23-arms-legislation-act-2020.md#LMS256875), have been in force for 3 years.
 
 (4) The Minister must present the report to the House of Representatives as soon as practicable after it has been completed.
 
@@ -6386,6 +6411,63 @@ The Minister of Police may recommend that regulations be made under [section 86]
 
 </details>
 
+<a id="LMS791310"></a>
+
+## Part 3 Provisions relating to Arms (Licence Holders' Applications for New Licences) Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 29 November 2022, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/69-arms-licence-holders-applications-for-new-licences-amendment-act-2022.md) of the Arms (Licence Holders' Applications for New Licences) Amendment Act 2022 (2022 No 69).
+
+</details>
+
+<a id="LMS791308"></a>
+
+#### 20 Application made by firearms licence holder for new licence pending on commencement date
+
+(1) This clause applies in respect of an application for a new firearms licence that—
+
+- (a) was made before the commencement date by an applicant—
+  - (i) who at the time of making the application held—
+    - (A) a current firearms licence; or
+    - (B) a firearms licence treated as continuing in force under [regulation 28ZB(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) of the Arms Regulations 1992; and
+  - (ii) whose firearms licence was not revoked or surrendered before the commencement date; and
+- (b) was not determined before the commencement date.
+
+(2) [Section 25A(2) and (3)](#LMS791302) (as inserted by the Amendment Act) applies in respect of the application and it does not matter if the firearms licence held by the applicant at the time of making the application expired before the commencement date or expires after the commencement date.
+
+(3) In this clause,—
+
+**Amendment Act** means the [Arms (Licence Holders' Applications for New Licences) Amendment Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/69-arms-licence-holders-applications-for-new-licences-amendment-act-2022.md)
+
+**commencement date** means the date on which the Amendment Act commences.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20: inserted, on 29 November 2022, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/69-arms-licence-holders-applications-for-new-licences-amendment-act-2022.md) of the Arms (Licence Holders' Applications for New Licences) Amendment Act 2022 (2022 No 69).
+
+</details>
+
+<a id="LMS791309"></a>
+
+#### 21 Endorsements to continue in force
+
+(1) This clause applies if—
+
+- (a) an endorsement was made under [section 30](#DLM72938) or [30B](#DLM72942) on a firearms licence and that endorsement has not been surrendered or revoked; and
+- (b) the firearms licence is treated as continuing in force under [clause 20](#LMS791308).
+
+(2) If this clause applies,—
+
+- (a) the endorsement continues in force, subject to [section 33C](#LMS367004); and
+- (b) any conditions on the endorsement continue in force while the endorsement remains in force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 21: inserted, on 29 November 2022, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/69-arms-licence-holders-applications-for-new-licences-amendment-act-2022.md) of the Arms (Licence Holders' Applications for New Licences) Amendment Act 2022 (2022 No 69).
+
+</details>
+
 **Arms Amendment Act 1992**
 
 1992-10-27
@@ -6498,6 +6580,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Arms (Licence Holders' Applications for New Licences) Amendment Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/69-arms-licence-holders-applications-for-new-licences-amendment-act-2022.md) (2022 No 69)
 
 Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): [Part 1](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618386)
 
