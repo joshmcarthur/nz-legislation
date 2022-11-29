@@ -10,9 +10,9 @@ gazetted: "1995-04-20"
 
 # Maori Assembled Owners Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/83/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/83/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 February 2021
+**Version as at:** 29 November 2022
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 18th day of April 1995
 
 Present:<br>The Hon John Luxton presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by Te Puni Kōkiri.
 
@@ -58,6 +58,8 @@ Pursuant to [section 179](../../../act/public/1993/4-te-ture-whenua-maori-act-19
 
 **person under disability** has the meaning given to that term by [section 210](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291870) of the Act
 
+**present** includes attending a meeting by audiovisual link
+
 **recording officer** means the Registrar of the court for the district in which the land to be dealt with by the meeting of the assembled owners is situated; and includes a Deputy Registrar or any other officer of the court appointed as recording officer for the meeting of assembled owners by the Registrar
 
 **trustee**, in relation to any interests in Maori land or General land owned by Maori, includes—
@@ -67,13 +69,15 @@ Pursuant to [section 179](../../../act/public/1993/4-te-ture-whenua-maori-act-19
 
 (2) In determining for the purposes of these regulations the term of any lease, the term or terms for which the proposed lessee would be entitled to a renewal of the lease shall be deemed to be part of the original term of the lease.
 
-(3) Terms and expressions used in these regulations shall, unless the context otherwise requires, have the meanings assigned to them by [sections 3](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289895) and [4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of the Act.
+(3) *\[Revoked\]*
 
 1953 No 94 s 310; SR 1957/31 r 2
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **owners**: amended, on 6 February 2021, by [section 99](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313336) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Regulation 2(1) **present**: inserted, on 29 November 2022, by [section 13](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585941) of the Māori Purposes Act 2022 (2022 No 73).
+- Regulation 2(3): revoked, on 29 November 2022, by [section 13](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585941) of the Māori Purposes Act 2022 (2022 No 73).
 
 </details>
 
@@ -94,9 +98,18 @@ Pursuant to [section 179](../../../act/public/1993/4-te-ture-whenua-maori-act-19
 
 (2) The Registrar shall record on the file the names and addresses of all persons to whom notices are sent under this regulation.
 
-(3) The Registrar, at the cost of the applicant, or the applicant at his or her own cost, may give public notice of the meeting in a newspaper circulating in a district in which a number of the owners reside.
+(3) The Registrar, at the cost of the applicant, or the applicant at their own cost, may give public notice of the meeting by 1 or both of the following methods:
+
+- (a) in a newspaper circulating in a district in which a number of the owners reside:
+- (b) on an Internet site.
 
 SR 1957/31 r 3
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(3): replaced, on 29 November 2022, by [section 13](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585941) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM200152"></a>
 
@@ -132,7 +145,15 @@ Where applicable, persons of the preferred classes of alienees who have, in acco
 All notices and other documents required by [regulation 3](#DLM200148) or [regulation 4](#DLM200152) to be given to any person by the Registrar shall—
 
 - (a) be delivered to that person personally; or
-- (b) be sent by post addressed to that person at that person's usual or last known residence or place of business in New Zealand.
+- (b) be sent—
+  - (i) by post addressed to that person at that person’s usual or last known residence or place of business in New Zealand; or
+  - (ii) to an electronic address of the person in any case where the person does not have a known place of residence or business in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(b): replaced, on 29 November 2022, by [section 13](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585941) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 ### Voting
 
@@ -753,7 +774,7 @@ The purpose of the meeting will be to consider the proposed resolution(s) and th
 
 ###### Right of first refusal
 
-In accordance with [section 147(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291513) of Te Ture Whenua Maori Act 1993 and rule 117(4) of the Maori Land Court Rules 1994 the following person(s) has (*or* have) filed notice of intention to appear at the meeting and make an offer in respect of the land proposed to be alienated.
+In accordance with [section 147(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291513) of Te Ture Whenua Maori Act 1993 and [rule 117(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) of the Maori Land Court Rules 1994 the following person(s) has (*or* have) filed notice of intention to appear at the meeting and make an offer in respect of the land proposed to be alienated.
 
 Name:
 
@@ -779,7 +800,7 @@ Registrar:
 
 - The persons entitled to vote on any matter at any meeting of assembled owners are:
   - (a) the owners (as defined in [regulation 2(1)](#DLM200130) of the Maori Assembled Owners Regulations 1995):
-  - (b) a trustee of an owner who is a person under disability, or a whanau trust, putea trust, or kai tiaki trust established under Part 12 of Te Ture Whenua Act 1993:
+  - (b) a trustee of an owner who is a person under disability, or a whanau trust, putea trust, or kai tiaki trust established under [Part 12](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291869) of Te Ture Whenua Maori Act 1993:
   - (c) any duly appointed attorney of an owner or trustee:
   - (d) any person appointed proxy for an owner or trustee or for a duly appointed attorney of an owner or trustee.
 
@@ -988,7 +1009,7 @@ In the Maori Land Court of New Zealand,
 
 \[*name of district*\] District
 
-In the matter of \[*insert description of block of land*\] and of a meeting of assembled owners held under Part 9 of Te Ture Whenua Maori Act 1993, at \[*place*\] on \[*date*\]
+In the matter of \[*insert description of block of land*\] and of a meeting of assembled owners held under [Part 9](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291587) of Te Ture Whenua Maori Act 1993, at \[*place*\] on \[*date*\]
 
 **It is hereby certified** that the resolutions set out below are correct transcriptions of resolutions passed at the above-mentioned meeting of the assembled owners of the above-mentioned block of land.
 
@@ -1084,7 +1105,7 @@ In the Maori Land Court of New Zealand,
 
 \[*name of district*\] District
 
-In the matter of \[*insert description of block of land*\] and of a meeting of assembled owners held under Part 9 of Te Ture Whenua Maori Act 1993, at \[*place*\] on \[*date*\]
+In the matter of \[*insert description of block of land*\] and of a meeting of assembled owners held under [Part 9](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291587) of Te Ture Whenua Maori Act 1993, at \[*place*\] on \[*date*\]
 
 I, \[*name*\], the recording officer at the above-mentioned meeting of assembled owners, do hereby report to the court as follows:
 
@@ -1122,24 +1143,28 @@ Recording officer:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 April 1995.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Maori Assembled Owners Regulations 1995 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Maori Assembled Owners Regulations 1995 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Māori Purposes Act 2022 (2022 No 73): [section 13](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585941)
 
 Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [sections 99–101](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313336)
