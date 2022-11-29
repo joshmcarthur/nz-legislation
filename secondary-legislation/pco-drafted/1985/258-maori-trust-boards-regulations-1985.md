@@ -10,9 +10,9 @@ gazetted: "1985-10-03"
 
 # Maori Trust Boards Regulations 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2022-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2022
+**Version as at:** 29 November 2022
 
 David Beattie, Governor-General
 
@@ -220,7 +220,9 @@ The public notice required by [section 46](../../../act/public/1955/37-maori-tru
 
 #### 8 Copy of roll to be sent to Returning Officer
 
-(1) The secretary of each board shall, not later than 3 clear days before the last day fixed under [section 52](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289701) of the Act for the receipt of ballot papers by the Returning Officer in any case where an election is required under [section 48](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289594) of the Act, forward to the Returning Officer the document or the various documents constituting the roll of the board's beneficiaries, showing clearly, in any case where a parliamentary roll of electors is used, the manner in which the board's beneficiaries are identified on that roll.
+(1) If an election is required under [section 48](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289594) of the Act, the secretary of each board must forward the roll of the board’s beneficiaries to the Returning Officer no later than 3 days before the last day fixed for the receipt of ballot papers and electronic votes under [section 52](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289701) of the Act.
+
+(1A) The roll must show clearly, in any case where a parliamentary roll of electors is used, the manner in which the board’s beneficiaries are identified on that roll.
 
 (2) At the same time, the secretary of the board shall also forward to the Returning Officer—
 
@@ -233,21 +235,94 @@ The public notice required by [section 46](../../../act/public/1955/37-maori-tru
 
 (4) If there are specific sections or divisions of the beneficiaries, those in each section or division shall be given a consecutive number preceded by the section or division number and a hyphen.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): replaced, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+- Regulation 8(1A): inserted, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
+
+<a id="LMS792531"></a>
+
+#### 8A Regulations 12 and 13 apply to postal ballot
+
+[Regulations 12](#DLM103072) and [13](#DLM103073) apply, if an election is required by [section 48](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289594) of the Act and—
+
+- (a) the election is held by postal ballot only, to that election; or
+- (b) the election is held by postal ballot and electronic voting, in respect of the postal ballot component of the election.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
+
+<a id="LMS792867"></a>
+
+#### 8B Elections by electronic vote
+
+(1) The following conditions apply to the use of electronic votes in an election under [section 48](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289594) of the Act:
+
+- (a) the system for casting votes electronically must meet the conditions set out in subclause (2); and
+- (b) the Returning Officer must take reasonable steps to ensure that no more than 1 vote is counted for each beneficiary who casts a vote electronically.
+
+(2) A system for casting votes electronically must meet the following conditions:
+
+- (a) it must accurately count the votes that are cast using the system; and
+- (b) it must include reasonable measures for verifying the identity of each person who casts their vote using the system; and
+- (c) it must retain the information entered into, or generated by, the system for the purpose of the election for at least 3 months after the declaration of the result of the election; and
+- (d) if it retains that information in electronic form, it must retain the information in a way that—
+  - (i) is secure, to prevent loss and unauthorised access; and
+  - (ii) provides a reliable means for assuring that the integrity of the information is retained; and
+  - (iii) is readily accessible so as to be usable for subsequent reference.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8B: inserted, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
+
 <a id="DLM103069"></a>
 
 #### 9 Ballot papers
 
-(1) Where there are no specific sections or divisions of beneficiaries, the ballot papers shall be in the form set out in [Schedule 7](#DLM103315).
+(1) The ballot papers must contain the following:
 
-(2) Where there are specific sections or divisions of beneficiaries, the ballot papers shall be in the form set out in [Schedule 8](#DLM103318), and the ballot papers for each division shall be printed on different coloured paper.
+- (a) the name of the board:
+- (b) the names of the persons that have been nominated—
+  - (i) for membership of the board; and
+  - (ii) if there are specific sections or divisions of beneficiaries, to represent the specified section or division on the board:
+- (c) instructions on how to vote for the preferred candidates by 1 or both of the following methods:
+  - (i) postal ballot:
+  - (ii) electronic vote:
+- (d) the date by which the ballot paper or electronic vote must reach the Returning Officer:
+- (e) for a postal ballot, instructions for the return of the ballot paper to the Returning Officer, including a postal address.
+
+(2) *\[Revoked\]*
 
 (3) The ballot paper issued to each beneficiary shall have entered on it the beneficiary's roll number and shall be posted to the beneficiary, together with a business reply envelope addressed to the Returning Officer and having on its outside on the left-hand top corner the beneficiary's roll number.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): replaced, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+- Regulation 9(2): revoked, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
+
 <a id="DLM103070"></a>
 
-#### 10 Voter to make declaration
+#### 10 Voter to inform Returning Officer of place of residence and age
 
-Every beneficiary who casts a vote shall at the same time sign a declaration in the form set out in [Schedule 9](#DLM103321).
+A beneficiary who casts a vote must inform the Returning Officer in writing of—
+
+- (a) their usual place of residence; and
+- (b) their age.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: replaced, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM103071"></a>
 
@@ -261,33 +336,64 @@ Every beneficiary who casts a vote shall at the same time sign a declaration in 
 
 #### 12 Custody of returned ballot papers
 
-All envelopes containing ballot papers received by the Returning Officer up to the closing date of the poll shall be placed and kept by the Returning Officer in a locked ballot box until the counting of the votes.
+All ballot papers received by the Returning Officer by the end of the closing date of the poll must be kept—
+
+- (a) by the Returning Officer until the counting of the votes; and
+- (b) in a secure manner, to prevent loss or unauthorised access.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: replaced, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM103073"></a>
 
-#### 13 Checking and marking roll
+#### 13 Checking the roll
 
-(1) Before any envelope containing a ballot paper is opened, the Returning Officer shall rule with a ballot pencil a line through the entry on the roll corresponding with the number on the envelope.
+(1) Before a ballot paper is counted, the Returning Officer must mark the entry on the roll corresponding with the number on the ballot paper.
 
-(2) If, on any such check, it appears that a beneficiary may have voted more than once, the envelopes containing the apparent plural votes shall be put aside for investigation after the other votes have been counted.
+(2) If, on any such check, it appears that a beneficiary may have voted more than once, the ballot papers containing the apparent plural votes must be put aside for investigation after the other votes have been counted.
 
-(3) When the checking has been completed, the marked roll shall be signed by the Returning Officer and the checking officer, and by any scrutineers present, and then placed in an envelope which shall be sealed.
+(3) When the checking has been completed, the marked roll must be signed by the Returning Officer and the checking officer, and by any scrutineers present.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: replaced, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM103074"></a>
 
 #### 14 Counting of votes
 
-(1) After the roll has been placed in an envelope and the envelope sealed, the envelopes containing the ballot papers shall be opened in the presence of any scrutineers who have been appointed and are present, and of a checking officer appointed by the Returning Officer.
+(1) After the roll has been signed, the ballot papers and all electronic votes received under a system complying with [regulation 8B](#LMS792867) must be counted in the presence of—
 
-(2) The checking officer shall be either a Justice of the Peace or some other person approved for the purpose by the Secretary for Maori Affairs.
+- (a) any scrutineers who have been appointed and are present; and
+- (b) a checking officer appointed by the Returning Officer.
 
-(3) The result of the voting shall, after the votes have been counted, be recorded in triplicate in the form set out in [Schedule 10](#DLM103324).
+(2) The checking officer shall be either a Justice of the Peace or some other person approved for the purpose by the chief executive of the Ministry of Māori Development—Te Puni Kōkiri.
 
-(4) Two copies of the results statement duly signed shall be forwarded to the secretary of the board, who shall thereupon transmit 1 copy to the Secretary for Maori Affairs.
+(3) The result of the voting shall, after the votes have been counted, be recorded in the form set out in [Schedule 10](#DLM103324).
 
-(5) If any envelopes containing apparent plural votes are insufficient in number to affect the new membership of the board or of any specific section or division, as the case may require, the result of the election may be declared without first checking the validity of the disputed votes; but, if the result could be affected, the result shall not be declared until the disputed votes have been either allowed or disallowed after investigation by the Returning Officer.
+(4) Two copies of the results statement duly signed shall be forwarded to the secretary of the board, who shall thereupon transmit 1 copy to the chief executive of the Ministry of Māori Development—Te Puni Kōkiri.
+
+(5) If there are apparent plural votes, the following provisions apply:
+
+- (a) if the number of plural votes could not affect the result of the election, the result may be declared without first checking the validity of the disputed votes:
+- (b) if the number of plural votes could affect the result of the election, the result must not be declared until the disputed votes have been either allowed or disallowed after investigation by the Returning Officer.
 
 (6) In any case where 2 or more persons receive an equal number of votes and 1 or more (but not all) of them would have received sufficient votes to be elected had 1 or more of the persons receiving the same number of votes received 1 vote less, the Returning Officer shall exercise a casting vote to determine which 1 or more of the persons in question shall be deemed to have been elected.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): replaced, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+- Regulation 14(2): amended, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+- Regulation 14(3): amended, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+- Regulation 14(4): amended, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+- Regulation 14(5): replaced, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM103075"></a>
 
@@ -462,21 +568,11 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 
 [r 5(3)](#DLM103031)
 
-###### Aupouri Maori Trust Board
+<details><summary>Amendment history</summary>
 
-**To** the secretary, Aupouri Maori Trust Board, \[*address*\]
+- Schedule 3: revoked, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
 
-I, \[*full name of applicant, full address of applicant*\], being a member of the Aupouri Tribe for the time being residing outside the 3 areas known as the Te Kao Maori Committee area, the Te Hapua Maori Committee area, and the Ngataki area, hereby apply to have my name enrolled in the \[*insert Te Kao or Te Hapua or Ngataki, as the case may be*\] division on the following ground:
-
-- (a) that I was born at \[*place of birth*\], being within the area covered by that division.
-
-**or**
-
-- (b) that I claim to be properly affiliated to the area covered by that division in the following way: \[*give details of the basis of the claim*\].
-
-Dated: \[*place, date*\]
-
-Signature of applicant:
+</details>
 
 <a id="DLM103305"></a>
 
@@ -499,13 +595,13 @@ Pursuant to [section 46](../../../act/public/1955/37-maori-trust-boards-act-1955
 
 The board also calls upon such of its beneficiaries as have not already enrolled, being persons who have attained the age of 18 years, to apply to have their names, occupations, and addresses \*(and also the section or division of the beneficiaries to which they are entitled to belong) included in the board's roll of beneficiaries. Any enrolled beneficiary who has changed his or her occupation or address since he or she enrolled is also requested to give the board notice thereof.
 
-The last day for receiving nominations and applications for enrolment is on \[*date*\], being 3 months before the present members cease to hold office. All nominations and applications for enrolment should be addressed to the secretary of the board whose postal address is \[*address*\].
+The last day for receiving nominations and applications for enrolment is on \[*date*\], being 3 months before the present members cease to hold office. All nominations and applications for enrolment should be addressed to the secretary of the board whose postal or electronic address is \[*address*\].
 
-Printed nomination forms can be obtained from the board's secretary. The forms must be signed by at least 5 beneficiaries who are entitled to vote in respect of the election of that candidate, and be accepted by the candidate, and all signatures witnessed by 1 or more other adult persons.
+Nomination forms can be obtained from the board's secretary. The forms must be signed by at least 5 beneficiaries who are entitled to vote in respect of the election of that candidate, and be accepted by the candidate, and all signatures witnessed by 1 or more other adult persons.
 
 A candidate may at any time withdraw his or her nomination by notice to the board. \*(If the same candidate is nominated for more than 1 section or division of the board, the candidate shall give notice to the secretary of the board electing which division or section he or she will stand for and shall withdraw his or her nomination in respect of the other or others.)
 
-An election will be held by postal ballot if the number of valid nominations received by closing date for \*(any section or division of) the board exceeds the number of persons required to be elected.
+An election will be held by postal ballot or electronic voting if the number of valid nominations received by closing date for \*(any section or division of) the board exceeds the number of persons required to be elected.
 
 Dated: \[*place, date*\]
 
@@ -517,6 +613,7 @@ Secretary of the board:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
 - Schedule 4: amended, on 23 May 2008, by [section 7](../../../act/public/2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297516) of the Maori Trust Boards Amendment Act 2008 (2008 No 33).
 
 </details>
@@ -635,29 +732,11 @@ Witness:
 
 [r 9(1)](#DLM103069)
 
-###### The \[*name*\] Maori Trust Board
+<details><summary>Amendment history</summary>
 
-###### Election of candidates for membership of the board
+- Schedule 7: revoked, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
 
-The following persons have been nominated for membership of the board:
-
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-Only \[*number*\] members are required. Electors desiring to record their votes must cross out the names(s) of the candidate(s) for whom they do **not** wish to vote, leaving only the name(s) of the candidate(s) for whom they wish to vote. Any vote for more than the number of members required will be disallowed.
-
-This paper must be completed and forwarded with the attached declaration to the Returning Officer whose name and address is as follows: \[*name and address of Returning Officer*\] and must reach the Returning Officer not later than \[*date*\].
-
-The enclosed envelope should be used for returning your voting paper and declaration. No postage stamp need be affixed to it.
+</details>
 
 <a id="DLM103318"></a>
 
@@ -665,29 +744,11 @@ The enclosed envelope should be used for returning your voting paper and declara
 
 [r 9(2)](#DLM103069)
 
-###### The \[*name*\] Maori Trust Board
+<details><summary>Amendment history</summary>
 
-###### Election of candidates for membership of the board
+- Schedule 8: revoked, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
 
-The following persons have been nominated to represent the section or division of the board's beneficiaries:
-
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-Only \[*number*\] members are/is required. Electors desiring to record their votes must cross out the name(s) of the candidate(s) for whom they do **not** wish to vote, leaving only the name(s) of the candidate(s) for whom they wish to vote. Any vote for more than the number of members required will be disallowed.
-
-This paper must be completed and forwarded with the attached declaration to the Returning Officer whose name and address is as follows: \[*name and address of Returning Officer*\] and must reach the Returning Officer not later than \[*date*\].
-
-The enclosed envelope should be used for returning your voting paper and declaration. No postage stamp need be affixed to it.
+</details>
 
 <a id="DLM103321"></a>
 
@@ -695,13 +756,11 @@ The enclosed envelope should be used for returning your voting paper and declara
 
 [r 10](#DLM103070)
 
-My full name as shown in the roll of the names of the adult beneficiaries of the \[*name*\] Maori Trust Board is: \[*full name*\]
+<details><summary>Amendment history</summary>
 
-My usual place of residence is: \[*address*\]
+- Schedule 9: revoked, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
 
-My age is: \[*years, months*\]
-
-Signature of voter:
+</details>
 
 <a id="DLM103324"></a>
 
@@ -715,17 +774,17 @@ Signature of voter:
 
 *\*Section or division of beneficiaries*
 
-Number of ballot papers printed:
-
 Number of ballot papers issued:
 
 Number of ballot papers not issued:
 
 Number of ballot papers returned:
 
+Number of electronic votes returned:
+
 Number of returned ballot papers set aside as invalid or informal:
 
-Number of valid returned ballot papers:
+Number of valid returned ballot papers and electronic votes:
 
 Number of vacancies required to the filled:
 
@@ -748,6 +807,12 @@ Scrutineers (if any):
 |  |
 | --- |
 | \*Delete if there are no sections or divisions of the beneficiaries. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10: amended, on 29 November 2022, by [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM103327"></a>
 
@@ -806,6 +871,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Māori Purposes Act 2022 (2022 No 73): [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979)
 
 Maniapoto Claims Settlement Act 2022 (2022 No 50): [section 235](../../../act/public/2022/50-maniapoto-claims-settlement-act-2022.md#LMS437188)
 
