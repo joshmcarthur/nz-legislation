@@ -9,9 +9,9 @@ assent: "1955-10-19"
 
 # Maori Trust Boards Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 29 November 2022
 
 **Assent:** 20 October 1955
 
@@ -55,11 +55,13 @@ An Act to make better provision for the administration of certain Maori Trust Bo
 
 **committee** means a committee appointed by a Board under [section 20](#DLM289504)
 
+**electronic voting system** means an electronic voting system provided for by regulations made under this Act
+
 **Maori** means a person belonging to the aboriginal race of New Zealand; and includes any descendant of a Maori
 
 **Maori Trust Board** or **Board** means any Maori Trust Board referred to in [Part 1](#DLM289332); and includes any body that is declared by any enactment to be a Maori Trust Board within the meaning of this Act
 
-**Minister** means the Minister of Maori Affairs.
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act.
 
 (2) *\[Repealed\]*
 
@@ -68,6 +70,8 @@ An Act to make better provision for the administration of certain Maori Trust Bo
 - Section 2(1) **accounting period**: inserted, on 16 September 2011, by [section 4(1)](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009707) of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
 - Section 2(1) **adult beneficiary**: inserted, on 23 May 2008, by [section 4(1)](../2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297507) of the Maori Trust Boards Amendment Act 2008 (2008 No 33).
 - Section 2(1) **balance date**: inserted, on 16 September 2011, by [section 4(1)](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009707) of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
+- Section 2(1) **electronic voting system**: inserted, on 29 November 2022, by [section 22(1)](../2022/73-maori-purposes-act-2022.md#LMS585965) of the Māori Purposes Act 2022 (2022 No 73).
+- Section 2(1) **Minister**: replaced, on 29 November 2022, by [section 22(2)](../2022/73-maori-purposes-act-2022.md#LMS585965) of the Māori Purposes Act 2022 (2022 No 73).
 - Section 2(2): repealed, on 16 September 2011, by [section 4(2)](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009707) of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
 
 </details>
@@ -200,14 +204,13 @@ An Act to make better provision for the administration of certain Maori Trust Bo
 
 (1) The body corporate constituted as a Board of Management under [section 49](../1931/32-native-purposes-act-1931.md#DLM210606) of the Maori Purposes Act 1931 under the name of the Taranaki Maori Trust Board shall continue to exist under that name and shall be a Maori Trust Board.
 
-(2) There shall, without further appropriation than this section, be paid out of public money to the Board on 1 April in each year, the sum of $15,000.
+(2) *\[Repealed\]*
 
 (3) The beneficiaries of the Board are hereby declared to be members of the Atiawa, Ngati Tama, Ngati Mutunga, Ngati Maru, Ngati Ruanui, Ngaruahine, Taranaki, and Ngarauru tribes, and their descendants.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(2): amended (with effect on 1 July 1989), on 26 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
-- Section 9(2): amended (with effect on 1 April 1977), on 21 December 1977, by [section 8(1)(c)](../1977/103-maori-purposes-act-1977.md#DLM9059) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 9(2): repealed, on 29 November 2022, by [section 23](../2022/73-maori-purposes-act-2022.md#LMS585966) of the Māori Purposes Act 2022 (2022 No 73).
 
 </details>
 
@@ -336,7 +339,9 @@ Each Board shall be a body corporate with perpetual succession and a common seal
 
 #### 16 Extraordinary vacancies
 
-(1) Any member of a Board may at any time be removed from office by the Governor-General for inefficiency, inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General, or if the member is convicted of an offence punishable by imprisonment, or may at any time resign his office by writing addressed to the Minister.
+(1) Any member of a Board may at any time be removed from office by the Governor-General for inefficiency, inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General, or if the member is convicted of an offence punishable by imprisonment, or may at any time resign his office by writing addressed to the Board.
+
+(1A) If a Board receives the resignation in writing of a member, it must notify the Minister as soon as practicable after receipt of the resignation.
 
 (2) If any member dies, or resigns, or is removed from office, his office shall become vacant, and the vacancy shall be deemed to be an extraordinary vacancy.
 
@@ -348,7 +353,9 @@ provided that any member appointed under this subsection shall not be elected in
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1): amended, on 29 November 2022, by [section 24(1)](../2022/73-maori-purposes-act-2022.md#LMS585967) of the Māori Purposes Act 2022 (2022 No 73).
 - Section 16(1): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 16(1A): inserted, on 29 November 2022, by [section 24(2)](../2022/73-maori-purposes-act-2022.md#LMS585967) of the Māori Purposes Act 2022 (2022 No 73).
 
 </details>
 
@@ -991,11 +998,18 @@ Nothing in the Maori Affairs Act 1953 shall prevent the alienation, assignment, 
 
 <a id="DLM289574"></a>
 
-#### 41 Fees and travelling allowances
+#### 41 Remuneration of members
 
-(1) Each Maori Trust Board is hereby declared to be a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+A Board may pay to its members remuneration for services provided as a member by way of—
 
-(2) Each Board may pay to its members remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) and the provisions of that Act shall apply accordingly.
+- (a) fees, salary, or allowances; and
+- (b) travelling allowances or expenses.
+
+<details><summary>Amendment history</summary>
+
+- Section 41: replaced, on 29 November 2022, by [section 25](../2022/73-maori-purposes-act-2022.md#LMS585969) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM289575"></a>
 
@@ -1137,41 +1151,75 @@ the chief executive shall forthwith report the matter to the Minister.
 
 </details>
 
-### Election by postal ballot
+### Election by postal ballot or electronic voting
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 29 November 2022, by [section 26](../2022/73-maori-purposes-act-2022.md#LMS585970) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM289599"></a>
 
-#### 50 Elections to be by postal ballot unless regulations provide otherwise
+#### 50 Elections to be by postal ballot or electronic vote unless regulations provide otherwise
 
-Subject to the provisions of this section, the provisions of [sections 51](#DLM289700), [52](#DLM289701), and [53](#DLM289702) shall apply in respect of the election of candidates for election to membership of each Board:
+The election of candidates to membership of a Board must be by 1 or both of the following, as required by the Board, unless regulations made under this Act provide otherwise:
 
-provided that where regulations under this Act provide for the election to membership of any Board otherwise than by postal ballot, the provisions of the said sections shall not apply to any election to membership of that Board.
+- (a) postal ballot:
+- (b) electronic vote.
+
+<details><summary>Amendment history</summary>
+
+- Section 50: replaced, on 29 November 2022, by [section 27](../2022/73-maori-purposes-act-2022.md#LMS585972) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM289700"></a>
 
-#### 51 Ballot papers to be sent out
+#### 51 Ballot papers and electronic voting to be made available
 
-Where by [section 48](#DLM289594) an election is required, the Secretary of the Board concerned, shall, not later than 1 month after the latest date fixed by [section 47](#DLM289592) for the lodging of nominations, post to each beneficiary shown on the roll of beneficiaries as entitled to vote at the election a printed ballot paper setting out the full names of each candidate for election, the method of marking the ballot paper to indicate the beneficiary's preference, the address to which the ballot paper is to be returned, and the latest time for its return.
+If an election is required by [section 48](#DLM289594), the Secretary of the applicable Board must, not later than 1 month after the latest date fixed by [section 47](#DLM289592) for the lodging of nominations,—
+
+- (a) send a ballot paper to each beneficiary entitled to vote at the election, which sets out—
+  - (i) the full names of each candidate for election; and
+  - (ii) the method of marking the ballot paper to indicate the beneficiary’s preference; and
+  - (iii) the postal or electronic address to which the ballot paper is to be returned; and
+  - (iv) the latest time for its return; and
+- (b) for an election using electronic voting, make the electronic voting system available to each beneficiary entitled to vote at the election.
+
+<details><summary>Amendment history</summary>
+
+- Section 51: replaced, on 29 November 2022, by [section 28](../2022/73-maori-purposes-act-2022.md#LMS585974) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM289701"></a>
 
 #### 52 Returning Officer
 
-Ballot papers shall, not later than 1 month before the date on which the term of office of the members for the time being in office expires, be posted to or lodged with the Returning Officer appointed for the purpose of the election by the Minister. The person appointed as Returning Officer may be the Secretary of the Board or an officer of the public service.
+(1) The Minister may appoint any person, including the Secretary of the Board or an officer of the public service, as the Returning Officer for an election.
+
+(2) A beneficiary who casts a vote must send the ballot paper or electronic vote to the Returning Officer not later than 1 month before the date of expiry of the term of office of the members in office.
 
 <details><summary>Amendment history</summary>
 
-- Section 52: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 52: replaced, on 29 November 2022, by [section 29](../2022/73-maori-purposes-act-2022.md#LMS585976) of the Māori Purposes Act 2022 (2022 No 73).
 
 </details>
 
 <a id="DLM289702"></a>
 
-#### 53 Results of ballots
+#### 53 Results of voting
 
-(1) The Returning Officer shall, after the expiration of the time fixed for the return of marked ballot papers, count the votes validly cast for each candidate and communicate the results to the Secretary of the Board.
+(1) After the time fixed for the return of ballot papers and electronic votes has expired, the Returning Officer must count the votes validly cast for each candidate and communicate the results to the Secretary of the Board.
 
-(2) Each candidate may, by writing under his hand, appoint 1 scrutineer to be present at the counting of the votes.
+(2) Each candidate may appoint 1 scrutineer to be present at the counting of the votes.
+
+<details><summary>Amendment history</summary>
+
+- Section 53: replaced, on 29 November 2022, by [section 30](../2022/73-maori-purposes-act-2022.md#LMS585978) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM289703"></a>
 
@@ -1531,6 +1579,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Māori Purposes Act 2022 (2022 No 73): [sections 22–30](../2022/73-maori-purposes-act-2022.md#LMS585965)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
@@ -1582,8 +1632,6 @@ Rural Banking and Finance Corporation Amendment Act 1982 (1982 No 28): section 3
 Maori Purposes Act 1981 (1981 No 112): [section 7](../1981/112-maori-purposes-act-1981.md#DLM53342)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
-
-Maori Purposes Act 1977 (1977 No 103): [section 8](../1977/103-maori-purposes-act-1977.md#DLM9059)
 
 Maori Purposes Act (No 2) 1973 (1973 No 106): [section 21(b)](../1973/106-maori-purposes-act-no-2-1973.md#DLM411125)
 
