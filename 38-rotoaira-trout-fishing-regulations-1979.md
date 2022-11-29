@@ -10,9 +10,9 @@ gazetted: "1979-03-07"
 
 # Rotoaira Trout Fishing Regulations 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/38/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 29 November 2022
 
 Keith Holyoake, Governor-General
 
@@ -53,7 +53,8 @@ Pursuant to [Part 1](../../../act/public/1959/90-maori-purposes-act-1959.md#DLM3
 - (a) the Poutu inflow, being the water between Lake Rotoaira and the Poutu Dam; and
 - (b) the waters forming part of the Wairehu Canal for a distance of approximately 685 metres from Lake Rotoaira to the first hurdle; and
 - (c) the waters between Lake Rotoaira and the Tokaanu intake tunnel; and
-- (d) the waters that from time to time cover lands adjoining Lake Rotoaira resulting from any rise in the level of the lake
+- (d) the waters that from time to time cover lands adjoining Lake Rotoaira resulting from any rise in the level of the lake; and
+- (e) those portions of the natural tributaries of Lake Rotoaira situated within the area bounded by longitude 175°42.000′E, State Highway 46, and State Highway 47
 
 **canning**, in relation to trout, includes the preservation of trout in sealed cans or jars; and **can** has a corresponding meaning
 
@@ -79,7 +80,12 @@ Pursuant to [Part 1](../../../act/public/1959/90-maori-purposes-act-1959.md#DLM3
 
 **the Rotoaira Trust** means the trust created by the Maori Land Court on 6 December 1956 in respect of Lake Rotoaira
 
-**stipendiary ranger** means an employee of the Ministry of Agriculture and Fisheries or Department of Internal Affairs who holds a warrant of appointment as an officer under section 79 of the Fisheries Act 1908 or as a ranger under the [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md#DLM276813)
+**stipendiary ranger** means a person who—
+
+- (a) holds a warrant of appointment as an officer under [section 198](../../../act/public/1996/88-fisheries-act-1996.md#DLM398603) of the Fisheries Act 1996 or as a ranger under the [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md#DLM276813), or is a warranted officer under the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609); and
+- (b) is an employee of the department responsible for the administration of the applicable Act
+
+**Taupo District** means the district described in the [Taupo District Order 1983](../1983/287-taupo-district-order-1983.md#DLM94184)
 
 **the Trustees** means the Trustees of Lake Rotoaira appointed by the Maori Land Court on 6 December 1956, pursuant to section 438 of the Maori Affairs Act 1953; and includes their successors; and also includes the committee of management of any body corporate incorporated under Part 22 of that Act to which the powers and duties of the Trustees may at any time be assigned
 
@@ -88,6 +94,14 @@ Pursuant to [Part 1](../../../act/public/1959/90-maori-purposes-act-1959.md#DLM3
 (2) For the purposes of these regulations, a person who is fishing shall be deemed to be fishing both at the place where he is fishing and also at any place reached by his line or lure.
 
 (3) For the purposes of these regulations, any fish in the possession of any person in the near vicinity of the Lake shall be deemed to have been taken from the Lake unless the contrary is proved.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(1) **adjoining waters forming part of the lake** paragraph (e): inserted, on 29 November 2022, by [section 20](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585957) of the Māori Purposes Act 2022 (2022 No 73).
+- Regulation 2(1) **stipendiary ranger**: replaced, on 29 November 2022, by [section 20](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585957) of the Māori Purposes Act 2022 (2022 No 73).
+- Regulation 2(1) **Taupo District**: inserted, on 29 November 2022, by [section 20](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585957) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM65460"></a>
 
@@ -118,9 +132,19 @@ The following persons shall be permit officers for the purposes of these regulat
 
 #### 6 Applications for entry permit
 
-(1) Applications for entry permits shall be made personally or in writing to a permit officer, and shall state the period for which the permit is desired and shall be accompanied by the amount of the fee payable for the permit for the period for which the permit is desired.
+An applicant for an entry permit must—
 
-(2) Where entry is required for the purposes of fishing, there shall be produced together with the application the current trout-fishing licence issued to the person by whom or on whose behalf application for the entry permit is made.
+- (a) apply to a permit officer in person or in writing; and
+- (b) state the period for which the permit is required; and
+- (c) state if entry is required for the purpose of fishing; and
+- (d) if entry is required for the purpose of fishing for trout, produce to the permit officer a current trout-fishing licence issued to the applicant in respect of the Taupo District under regulations made under any Act; and
+- (e) pay the permit officer the fee payable for the period for which the permit is required.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: replaced, on 29 November 2022, by [section 20](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585957) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM65465"></a>
 
@@ -225,11 +249,22 @@ If any person to whom an entry permit has been issued under these regulations pr
 
 <a id="DLM65478"></a>
 
-#### 19 Anglers to give name and address, and produce permit, etc
+#### 19 Anglers to give name and address, and produce permit
 
-(1) Every person fishing for trout or in possession of fishing gear in or in the near vicinity of the Lake shall, on demand of any Trustee, warden, stipendiary ranger, or constable, or of any person producing a current entry permit, give his true name and place of residence, and, on the like demand, produce and show to any such Trustee, warden, stipendiary ranger, constable, or person his entry permit and trout-fishing licence, and the contents of his creel or bag and any lure or bait in his possession.
+(1) Every person fishing, or in possession of a rod or gear suitable for fishing, in or in the near vicinity of the Lake must, on demand of any Trustee, warden, stipendiary ranger, or constable, or of any person producing a current entry permit,—
 
-(2) The holder of a current entry permit when fishing for trout in the Lake or in possession in or in the near vicinity of any such place of an assembled fishing rod or gear suitable for fishing for trout shall, on demand of any Trustee, warden, stipendiary ranger, or constable, make or give legibly and clearly a specimen signature for comparison with the signature of the holder on the entry permit required under [regulation 9(4)](#DLM65467).
+- (a) give their true name and place of residence; and
+- (b) produce their entry permit; and
+- (c) if fishing for trout or in possession of a rod or gear suitable for fishing for trout, produce their trout-fishing licence; and
+- (d) produce and show the contents of their creel or container and any lure or bait in their possession.
+
+(2) The holder of a current entry permit when fishing in the Lake or in possession in or in the near vicinity of the Lake of a rod or gear suitable for fishing must, on demand of any Trustee, warden, stipendiary ranger, or constable, make or give, legibly and clearly, a specimen signature for comparison with the signature of the holder on the entry permit required under [regulation 9(4)](#DLM65467).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: replaced, on 29 November 2022, by [section 20](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585957) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM65479"></a>
 
@@ -309,7 +344,7 @@ No person shall fish for trout by the method of trolling in any part of the Lake
 
 (1) No person shall on any one day take more than 10 trout, exclusive of trout dealt with pursuant to [regulation 27(2)](#DLM65491), and no person shall continue to fish for trout on any day on which he has already taken 10 trout, exclusive of trout dealt with under regulation 27(2), whether such trout are killed or not:
 
-provided that the Trustees may from time to time, by notice, alter the daily limits prescribed by this regulation. No such alteration may fix a daily limit in excess of the limit for the time being fixed in respect of the Taupo Trout Fishing District by the Taupo Trout Fishing Regulations 1971 (SR 1971/66).
+provided that the Trustees may from time to time, by notice, alter the daily limits prescribed by this regulation.
 
 (2) A notice made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -327,6 +362,7 @@ provided that the Trustees may from time to time, by notice, alter the daily lim
 
 <details><summary>Amendment history</summary>
 
+- Regulation 26(1): amended, on 29 November 2022, by [section 20](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585957) of the Māori Purposes Act 2022 (2022 No 73).
 - Regulation 26(1): amended, on 28 October 2021, by [regulation 141(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509181) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 26(1): amended, on 28 October 2021, by [regulation 141(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509181) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 26(2): inserted, on 28 October 2021, by [regulation 141(3)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509181) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
@@ -340,7 +376,7 @@ provided that the Trustees may from time to time, by notice, alter the daily lim
 
 (1) No person shall take or kill in any manner whatever any trout that does not exceed 35 cm in length from nose to tip of tail, or be in possession of any trout that does not exceed that length:
 
-provided that the Trustees may from time to time by notice fix a size limit that differs from that fixed by this subclause, but the limit so fixed shall be the same as that for the time being fixed in respect of the Taupo Trout Fishing District by the Taupo Trout Fishing Regulations 1971 (SR 1971/66).
+provided that the Trustees may from time to time by notice fix a size limit that differs from that fixed by this subclause.
 
 (1A) A notice made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -360,6 +396,7 @@ provided that the Trustees may from time to time by notice fix a size limit that
 
 <details><summary>Amendment history</summary>
 
+- Regulation 27(1): amended, on 29 November 2022, by [section 20](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585957) of the Māori Purposes Act 2022 (2022 No 73).
 - Regulation 27(1): amended, on 28 October 2021, by [regulation 142(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473462) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 27(1): amended, on 28 October 2021, by [regulation 142(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473462) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 27(1A): inserted, on 28 October 2021, by [regulation 142(3)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473462) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
@@ -458,7 +495,13 @@ No person shall—
 
 #### 34 Keeping live trout in captivity
 
-No person shall obtain or shall keep in captivity any live trout for purposes of public exhibition, except with the prior consent in writing of the Secretary for Internal Affairs, and except in compliance with such conditions as the Secretary may lay down as to rights of inspection of the fish by wardens or stipendiary rangers and as to the welfare of the fish.
+No person shall obtain or shall keep in captivity any live trout for purposes of public exhibition, except with the prior consent in writing of the Director-General of Conservation, and except in compliance with such conditions as the Director-General may lay down as to rights of inspection of the fish by wardens or stipendiary rangers and as to the welfare of the fish.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34: amended, on 29 November 2022, by [section 20](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585957) of the Māori Purposes Act 2022 (2022 No 73).
+
+</details>
 
 <a id="DLM65703"></a>
 
@@ -613,10 +656,11 @@ Every person commits an offence who does any act in contravention of or fails to
 
 #### 53 Penalty for offences
 
-Every person who commits an offence against these regulations is liable on conviction to a fine not exceeding $100.
+Every person who commits an offence against these regulations is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 53: amended, on 29 November 2022, by [section 20](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585957) of the Māori Purposes Act 2022 (2022 No 73).
 - Regulation 53: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -744,6 +788,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Māori Purposes Act 2022 (2022 No 73): [section 20](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585957)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [Part 11](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473465)
 
