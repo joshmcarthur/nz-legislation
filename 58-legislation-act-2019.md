@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 29 November 2022
 
 **Assent:** 28 October 2019
 
@@ -3685,6 +3685,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Climate Change Response Act 2002 | [162(1)](../2002/40-climate-change-response-act-2002.md#DLM1662739) |  |
 | Climate Change Response Act 2002 | [202(1)](../2002/40-climate-change-response-act-2002.md#DLM1662808) |  |
 | Commodity Levies Act 1990 | [4](../1990/127-commodity-levies-act-1990.md#DLM227326) (apart from, or with, [section 305](../1996/88-fisheries-act-1996.md#DLM399938) of the Fisheries Act 1996, or [section 111](../2003/114-wine-act-2003.md#DLM223266) of the Wine Act 2003) |  |
+| Companies Act 1993 | [405](../1993/105-companies-act-1993.md#LMS791483) |  |
 | Contract and Commercial Law Act 2017 | [239(2)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844491) | Only if the order makes an addition to [Schedule 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844926) |
 | Criminal Procedure Act 2011 | [387(1)(i)](../2011/81-criminal-procedure-act-2011.md#DLM3360606) |  |
 | Criminal Procedure Act 2011 | [387(1)(j)](../2011/81-criminal-procedure-act-2011.md#DLM3360606) |  |
@@ -3729,6 +3730,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 <details><summary>Amendment history</summary>
 
 - Schedule 4 Part 1 Banking (Prudential Supervision) Act 1989: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 4 Part 1 Companies Act 1993: inserted, on 29 November 2022, by [section 405(7)](../1993/105-companies-act-1993.md#LMS791483) of the Companies Act 1993 (1993 No 105).
 - Schedule 4 Part 1 Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 4 Part 1 Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 4 Part 1 Forests Act 1949: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -3786,3 +3788,5 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
+
+Companies Act 1993 (1993 No 105): [section 405(7)](../1993/105-companies-act-1993.md#LMS791483)
