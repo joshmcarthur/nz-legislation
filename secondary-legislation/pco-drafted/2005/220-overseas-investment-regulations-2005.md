@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2021
+**Version as at:** 29 November 2022
 
 Silvia Cartwright, Governor-General
 
@@ -3482,6 +3482,7 @@ In this subpart, **Singaporean investor**—
   - (i) Australia:
   - (ii) Canada:
   - (iii) Japan:
+  - (iiia) Malaysia:
   - (iv) Mexico:
   - (iva) Peru:
   - (v) Singapore:
@@ -3495,6 +3496,7 @@ In this subpart, **Singaporean investor**—
   - (i) Australia:
   - (ii) Canada:
   - (iii) Japan:
+  - (iiia) Malaysia:
   - (iv) Mexico:
   - (iva) Peru:
   - (v) Singapore:
@@ -3509,6 +3511,7 @@ In this subpart, **Singaporean investor**—
   - (i) Australia:
   - (ii) Canada:
   - (iii) Japan:
+  - (iiia) Malaysia:
   - (iv) Mexico:
   - (iva) Peru:
   - (v) Singapore:
@@ -3523,10 +3526,13 @@ In this subpart, **Singaporean investor**—
 - Regulation 85: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 - Regulation 85(1) **non-NZ government investor**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
 - Regulation 85(1) **relevant government enterprise**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 85(1) **type A enterprise** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(1)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
 - Regulation 85(1) **type A enterprise** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(1)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A enterprise** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(1)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
+- Regulation 85(1) **type A individual** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(2)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
 - Regulation 85(1) **type A individual** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(2)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A individual** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(2)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
+- Regulation 85(1) **type A territory** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(3)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
 - Regulation 85(1) **type A territory** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(3)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A territory** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(3)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
 
@@ -5447,6 +5453,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772167) (SL 2022/284)
 
 [Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572162) (LI 2021/330)
 
