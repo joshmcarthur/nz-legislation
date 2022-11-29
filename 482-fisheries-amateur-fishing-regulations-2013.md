@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2022-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2022
+**Version as at:** 29 November 2022
 
 Jerry Mateparae, Governor-General
 
@@ -75,11 +75,14 @@ SR 1986/221 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) If there is a conflict between the general provisions in [Part 2](#DLM3630127) and any other provisions of these regulations that apply or relate to a specific area (**specific provisions**), the specific provisions prevail.
 
+(1A) If there is a conflict between the provisions in an instrument made by the Minister that apply generally and in an instrument made by the Minister that apply or relate to a specific area (**specific provisions**), the specific provisions prevail.
+
 (2) This regulation is subject to [regulation 17A](#LMS372631).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4(1): amended, on 1 July 2020, by [regulation 4(1)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311472) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 4(1A): inserted, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 4(2): inserted, on 1 July 2020, by [regulation 4(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311472) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
 </details>
@@ -91,6 +94,44 @@ SR 1986/221 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 If there is a conflict between the provisions of these regulations and any other regulations made under the Act (**other regulations**) that apply or relate to amateur fishing in a specified area of New Zealand fisheries waters, the other regulations prevail.
 
 SR 1986/221 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+<a id="LMS790995"></a>
+
+#### 5A Minister may set or vary recreational fishing management controls
+
+(1) The Minister may make instruments that set or vary any daily limits, accumulation limits, minimum or maximum legal sizes, or other recreational fishing management controls for any fish, aquatic life, or seaweed.
+
+(2) References in these regulations to any recreational fishing management controls specified by an instrument made by the Minister must be treated as references to instruments made under this regulation.
+
+(3) An instrument made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in [regulation 5A](#LMS790995)** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../../../act/public/2019/58-legislation-act-2019.md#DLM7298353), [73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the regulations* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS790997"></a>
+
+#### 5B Application of recreational fishing management controls set or varied by Minister
+
+An instrument made by the Minister under [regulation 5A](#LMS790995) applies to the type of fish, aquatic life, or seaweed specified in the instrument (whether by reference to a name specified in regulation 8 or to some other name or description specified by the Minister).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5B: inserted, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 <a id="DLM5789902"></a>
 
@@ -609,7 +650,7 @@ SR 1986/221 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 11 Daily limit for eels
 
-(1) A person must not, on any day, take or possess more than 6 eels (the **daily limit for eels**).
+(1) A person must not, on any day, take or possess more than the daily limit for eels specified in an instrument made by the Minister (the **daily limit for eels**).
 
 (2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for eels, but not more than 3 times that daily limit.
 
@@ -622,11 +663,17 @@ SR 1986/221 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 1986/221 [r 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="LMS691342"></a>
 
 #### 11A Daily limit for baitfish
 
-(1) A person must not, on any day, take or possess more than 50 baitfish (the **daily limit for baitfish**).
+(1) A person must not, on any day, take or possess more than the total quantity of baitfish specified in an instrument made by the Minister (the **daily limit for baitfish**).
 
 (2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for baitfish, but not more than 3 times that daily limit.
 
@@ -640,6 +687,7 @@ SR 1986/221 [r 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 11A: inserted, on 5 May 2022, by [regulation 5](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666355) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 11A(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -647,7 +695,7 @@ SR 1986/221 [r 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 11B Daily limit for southern bluefin tuna
 
-(1) A person must not, on any day, take or possess more than 1 southern bluefin tuna (the **daily limit for southern bluefin tuna**).
+(1) A person must not, on any day, take or possess more than the daily limit for southern bluefin tuna specified in an instrument made by the Minister (the **daily limit for southern bluefin tuna**).
 
 (2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for southern bluefin tuna, but not more than 3 times that daily limit.
 
@@ -661,6 +709,7 @@ SR 1986/221 [r 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 11B: inserted, on 5 May 2022, by [regulation 5](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666355) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 11B(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -668,7 +717,7 @@ SR 1986/221 [r 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 12 Daily limits for shellfish
 
-(1) A person must not, on any day, take or possess more than the limit for a species of shellfish specified in the table in [Schedule 1](#DLM5790113) (the **daily limit for a species of shellfish**).
+(1) A person must not, on any day, take or possess more than the daily limit for a species of shellfish specified in an instrument made by the Minister (the **daily limit for a species of shellfish**).
 
 (2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of shellfish, but not more than 3 times that daily limit.
 
@@ -683,11 +732,17 @@ SR 1986/221 [r 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1986/221 [r 19(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM3630149"></a>
 
 #### 13 Daily limit for rock lobsters
 
-(1) A person must not, on any day, take or possess more than 6 rock lobsters (the **daily limit for rock lobsters**).
+(1) A person must not, on any day, take or possess more than the daily limit for rock lobsters specified in an instrument made by the Minister (the **daily limit for rock lobsters**).
 
 (2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for rock lobsters, but not more than 3 times that daily limit.
 
@@ -700,11 +755,17 @@ SR 1986/221 [r 19(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 SR 1986/221 [r 25(1A)–(1C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM3630143"></a>
 
 #### 14 Daily limit for dredge oysters or scallops if safety person on board vessel
 
-(1) If the circumstances in subclause (2) are met, a person may, on any day, take an additional number of dredge oysters or scallops up to the limit specified for those species in the table in [Schedule 1](#DLM5790113).
+(1) If the circumstances in subclause (2) are met, a person may, on any day, take an additional number of dredge oysters or scallops up to the limit specified for those species in an instrument made by the Minister under [regulation 12](#DLM3630142).
 
 (2) The circumstances are that—
 
@@ -717,11 +778,17 @@ SR 1986/221 [r 25(1A)–(1C)](https://github.com/joshmcarthur/nz-legislation/blo
 
 SR 1986/221 [r 19A(1)–(2A), (3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM5789948"></a>
 
 #### 15 Daily limit for dredge oysters or scallops if 2 or more safety persons on board vessel
 
-(1) If the circumstances in subclause (2) are met, a person may, on any day, take an additional number of dredge oysters or scallops that is up to 2 times the daily limit specified for those species in the table in [Schedule 1](#DLM5790113).
+(1) If the circumstances in subclause (2) are met, a person may, on any day, take an additional number of dredge oysters or scallops that is up to 2 times the daily limit specified in an instrument made by the Minister under [regulation 12](#DLM3630142).
 
 (2) The circumstances are that—
 
@@ -734,6 +801,12 @@ SR 1986/221 [r 19A(1)–(2A), (3B)](https://github.com/joshmcarthur/nz-legislati
 
 SR 1986/221 [r 19A(3)–(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM3630146"></a>
 
 #### 16 Accumulation limit for paua
@@ -741,16 +814,10 @@ SR 1986/221 [r 19A(3)–(3B)](https://github.com/joshmcarthur/nz-legislation/blo
 (1) This regulation applies to a person if the person has—
 
 - (a) accumulated paua over a period of more than 1 day; and
-- (b) exceeded the daily limit specified for a species of paua in the table in [Schedule 1](#DLM5790113); and
+- (b) exceeded the daily limit specified for a species of paua in an instrument made by the Minister under [regulation 12](#DLM3630142); and
 - (c) established the defence set out in [regulation 157(1)](#DLM5790107).
 
-(2) The person may, on any day, possess the following daily limit or daily amount of paua (the **accumulation limit for paua**):
-
-- (a) 20 paua; or
-- (b) if the number of paua cannot be determined, the amount of paua that comprises a shucked weight of 2.5 kg; or
-- (c) if any of the paua is taken from quota management area PAU3A, PAU3B, or PAU7,—
-  - (i) 10 paua; or
-  - (ii) if the number of paua cannot be determined, the amount of paua that comprises a shucked weight of 1.25 kg.
+(2) The person may, on any day, possess the daily accumulation limit or amount for paua specified in an instrument made by the Minister (the **accumulation limit for paua**).
 
 (3) A person contravenes this subclause if the person, on any day, possesses more than the accumulation limit for paua, but not more than 3 times that daily limit.
 
@@ -765,8 +832,8 @@ SR 1986/221 [r 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16(2)(c): inserted, on 12 December 2019, by [regulation 4](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276725) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
-- Regulation 16(2)(c): amended, on 1 October 2021, by [clause 11](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503561) (and see [clause 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
+- Regulation 16(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 16(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -777,10 +844,10 @@ SR 1986/221 [r 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (1) This regulation applies to a person if the person has, in the Auckland (East) FMA and Auckland (West) FMA, the Central FMA, or the Challenger FMA,—
 
 - (a) accumulated hapuku/bass over a period of more than 1 day; and
-- (b) exceeded the daily limit specified for hapuku/bass in [regulation 59A](#LMS790317), [Part 3](#LMS691726) of Schedule 7, or [Part 3](#LMS691732) of Schedule 8 (as applicable); and
+- (b) exceeded the daily limit specified for hapuku/bass in an instrument made by the Minister; and
 - (c) established the defence set out in [regulation 157(1)](#DLM5790107).
 
-(2) The person may, on any day, possess 3 hapuku/bass (the **accumulation limit for hapuku/bass**).
+(2) The person may, on any day, possess the accumulation limit for hapuku/bass specified in an instrument made by the Minister for the Auckland (East) FMA and Auckland (West) FMA, the Central FMA, and the Challenger FMA (the **accumulation limit for hapuku/bass**).
 
 (3) A person contravenes this subclause if the person, on any day, possesses more than the accumulation limit for hapuku/bass, but not more than 3 times the accumulation limit.
 
@@ -794,6 +861,8 @@ SR 1986/221 [r 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Regulation 16A: inserted, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 16A(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 16A(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -803,7 +872,7 @@ SR 1986/221 [r 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) This regulation applies only to the taking of quinnat salmon, and possession of quinnat salmon taken, from an area that is not within an area of jurisdiction of the Fish and Game Council for that area.
 
-(2) A person must not, on any day, take or possess more than 4 quinnat salmon (the **daily limit for quinnat salmon)**.
+(2) A person must not, on any day, take or possess more than the daily limit for quinnat salmon specified in an instrument made by the Minister (the **daily limit for quinnat salmon**).
 
 (3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit of quinnat salmon, but not more than 3 times that daily limit.
 
@@ -816,15 +885,24 @@ SR 1986/221 [r 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1986/221 [r 17(5)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="LMS372631"></a>
 
 #### 17A Lowest daily limit for blue cod applies in event of conflict
 
-If there is a conflict between 2 or more provisions in these regulations that set a daily limit for blue cod in respect of the same area, the provision setting the lowest daily limit applies to the area.
+(1) If there is a conflict between 2 or more provisions in these regulations that set a daily limit for blue cod in respect of the same area, the provision setting the lowest daily limit applies to the area.
+
+(2) If provisions in an instrument made by the Minister that apply generally and in an instrument made by the Minister that apply or relate to a specific area (**specific provisions**) set different daily limits for blue cod in respect of the same area, the provision setting the lowest daily limit applies to the area.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 17A: inserted, on 1 July 2020, by [regulation 6](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311484) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 17A(2): inserted, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -840,6 +918,54 @@ The combined daily limits for finfish that are set by these regulations do not a
 
 </details>
 
+<a id="LMS791133"></a>
+
+#### 17C General daily limits for fish, aquatic life, or seaweed
+
+(1) A person must not, on any day, take or possess more than the limit for a species of fish, aquatic life, or seaweed specified in an instrument made by the Minister (the **general daily limit for a species of fish, aquatic life, or seaweed**).
+
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the general daily limit for a species of fish, aquatic life, or seaweed, but not more than 3 times that daily limit.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the general daily limit for a species of fish, aquatic life, or seaweed.
+
+(4) A person who contravenes—
+
+- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17C: inserted, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS791135"></a>
+
+#### 17D General accumulation limits for fish, aquatic life, or seaweed
+
+(1) This regulation applies to a person if the person has—
+
+- (a) accumulated a species of fish, aquatic life, or seaweed over a period of more than 1 day; and
+- (b) exceeded the daily limit specified for that species of fish, aquatic life, or seaweed in an instrument made by the Minister; and
+- (c) established the defence set out in [regulation 157(1)](#DLM5790107).
+
+(2) The person may, on any day, possess the daily accumulation limit or amount for a species of fish, aquatic life, or seaweed specified in an instrument made by the Minister (the **general accumulation limit for a species of fish, aquatic life, or seaweed**).
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than the general accumulation limit for a species of fish, aquatic life, or seaweed, but not more than 3 times that limit.
+
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the general accumulation limit for a species of fish, aquatic life, or seaweed.
+
+(5) A person who contravenes—
+
+- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17D: inserted, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM3630138"></a>
 
 ### Subpart 2 Minimum species length and net mesh size
@@ -848,25 +974,38 @@ The combined daily limits for finfish that are set by these regulations do not a
 
 <a id="DLM3630130"></a>
 
-#### 18 Minimum length for fish
+#### 18 Minimum or maximum length for fish
 
-(1) A person must not take or possess a species of fish specified in the first column of the table in [Part 1](#DLM5790115) of Schedule 2 that is less than the minimum length for that species specified in the second column of that table.
+(1) A person must not take or possess a species of fish that is less than the minimum length or exceeds the maximum length for that species specified in an instrument made by the Minister.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/221 [r 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18 heading: amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 18(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM3630131"></a>
 
 #### 19 Minimum length for shellfish
 
-(1) A person must not take or possess a species of shellfish (whether entire, chipped, or broken) specified in the first column of the table in [Part 2](#DLM5790116) of Schedule 2 that is less than the minimum length for that species specified in the second column of that table.
+(1) A person must not take or possess a species of shellfish (whether entire, chipped, or broken) that is less than the minimum length or exceeds the maximum length for that species specified in an instrument made by the Minister.
 
 (2) A person must not take or possess any dredge oyster that can be passed through a rigid circular metal ring having a clear inside diameter of 58 mm.
 
 (3) A person who contravenes subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/221 [r 19(4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 <a id="DLM3630132"></a>
 
@@ -1049,13 +1188,21 @@ SR 1986/221 [r 25(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-(3) For the purposes of subclause (1), a rock lobster, whether alive or dead (and, if dead, whether cooked, frozen, or chilled) is undersize if the tail is—
+(3) For the purposes of subclause (1), a rock lobster of a particular species, whether alive or dead (and, if dead, whether cooked, frozen, or chilled) is undersize if the tail is less than the minimum length or width for that species specified in an instrument made by the Minister.
 
-- (a) less than 60 mm wide, in the case of a female spiny rock lobster, when measured in accordance with [clauses 2](#DLM5790127) and [3](#DLM5790128) of Schedule 4:
-- (b) less than 54 mm wide, in the case of a male spiny rock lobster, when measured in accordance with [clauses 2](#DLM5790127) and [3](#DLM5790128) of Schedule 4:
-- (c) less than 216 mm long, in the case of a packhorse rock lobster of either sex, when measured in accordance with [clauses 4](#DLM5790132) and [5](#DLM5790133) of Schedule 4.
+(4) For the purposes of subclause (1), the Minister’s instrument may specify—
 
-SR 1986/221 rr 25(1)(b), 25A
+- (a) different minimum lengths or widths for rock lobsters of each sex or different kinds of rock lobster, or both:
+- (b) how to measure the length or width under [Schedule 4](#DLM5790124).
+
+SR 1986/221 [rr 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), [25A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(3): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 30(4): inserted, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 <a id="DLM3630187"></a>
 
@@ -1597,19 +1744,19 @@ SR 1986/221 [r 26B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A person must not, on any day,—
 
-- (a) take more than the total quantity of finfish specified in [Part 1](#LMS691557) of Schedule 6 (the **combined daily limit for finfish**) from the Auckland and Kermadec FMA; or
+- (a) take from the Auckland and Kermadec FMA more than the total quantity of finfish specified in an instrument made by the Minister (the **combined daily limit for finfish**); or
 - (b) possess more than the combined daily limit for finfish in the Auckland and Kermadec FMA; or
 - (c) possess more than the combined daily limit for finfish taken from within the Auckland and Kermadec FMA.
 
 (2) A person must not, on any day,—
 
-- (a) take more than the total quantity of hapuku/bass and kingfish specified in [Part 2](#LMS691559) of Schedule 6 (the **combined daily limit for hapuku/bass and kingfish**) from the Auckland and Kermadec FMA; or
+- (a) take from the Auckland and Kermadec FMA more than the total quantity of hapuku/bass and kingfish specified in an instrument made by the Minister (the **combined daily limit for hapuku/bass and kingfish**); or
 - (b) possess more than the combined daily limit for hapuku/bass and kingfish in the Auckland and Kermadec FMA; or
 - (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the Auckland and Kermadec FMA.
 
 (3) A person must not, on any day,—
 
-- (a) take more than the individual limit for a species of finfish specified in [Part 3](#LMS691561) of Schedule 6 (the **daily limit for a species of finfish**) from the Auckland and Kermadec FMA; or
+- (a) take from the Auckland and Kermadec FMA more than the individual limit specified in an instrument made by the Minister for a species of finfish (the **daily limit for a species of finfish**); or
 - (b) possess more than the daily limit for a species of finfish in the Auckland and Kermadec FMA; or
 - (c) possess more than the daily limit for a species of finfish taken from within the Auckland and Kermadec FMA.
 
@@ -1631,6 +1778,9 @@ SR 1986/222 [r 3A(1), (2), (2A), (3)–(6), (8), (9)](https://github.com/joshmca
 <details><summary>Amendment history</summary>
 
 - Regulation 55: replaced, on 5 May 2022, by [regulation 7](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666363) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 55(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 55(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 55(3)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -1678,13 +1828,13 @@ SR 1986/222 [r 3A(1), (2), (2A), (3)–(6), (8), (9)](https://github.com/joshmca
 
 (2) A person must not, on any day,—
 
-- (a) take more than 10 snapper (the **daily limit for snapper for the Auckland (West) FMA**) from the Auckland (West) FMA; or
+- (a) take from the Auckland (West) FMA more than the daily limit for snapper specified in an instrument made by the Minister (the **daily limit for snapper for the Auckland (West) FMA**); or
 - (b) possess more than the daily limit for snapper for the Auckland (West) FMA in that area; or
 - (c) possess more than the daily limit for snapper for the Auckland (West) FMA taken from within that area.
 
 (3) A person must not, on any day,—
 
-- (a) take more than 7 snapper (the **daily limit for snapper for the Auckland (East) FMA**) from the Auckland (East) FMA; or
+- (a) take from the Auckland (East) FMA more than the daily limit for snapper specified in an instrument made by the Minister (the **daily limit for snapper for the Auckland (East) FMA**); or
 - (b) possess more than the daily limit for snapper for the Auckland (East) FMA in that area; or
 - (c) possess more than the daily limit for snapper for the Auckland (East) FMA taken from within that area.
 
@@ -1705,6 +1855,8 @@ SR 1986/222 [r 3A(6A)–(9)](https://github.com/joshmcarthur/nz-legislation/blob
 <details><summary>Amendment history</summary>
 
 - Regulation 59: replaced, on 5 May 2022, by [regulation 9](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666368) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 59(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 59(3)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -1716,13 +1868,13 @@ SR 1986/222 [r 3A(6A)–(9)](https://github.com/joshmcarthur/nz-legislation/blob
 
 (2) A person must not, on any day,—
 
-- (a) take more than 2 hapuku/bass (the **daily limit for hapuku/bass for the Auckland (East) FMA and the Auckland (West) FMA**) from the Auckland (West) FMA and the Auckland (East) FMA; or
+- (a) take from the Auckland (West) FMA and the Auckland (East) FMA more than the daily limit for hapuku/bass specified in an instrument made by the Minister (the **daily limit for hapuku/bass for the Auckland (East) FMA and the Auckland (West) FMA**); or
 - (b) possess more than the daily limit for hapuku/bass for the Auckland (East) FMA and the Auckland (West) FMA in those areas; or
 - (c) possess more than the daily limit for hapuku/bass for the Auckland (East) FMA and the Auckland (West) FMA taken from within those areas.
 
 (3) A person must not, on any day,—
 
-- (a) take more than the total quantity of kingfish specified in [Part 3](#LMS691561) of Schedule 6 (the **daily limit for kingfish for the Auckland (East) FMA and the Auckland (West) FMA**) from the Auckland (East) FMA and the Auckland (West) FMA; or
+- (a) take from the Auckland (East) FMA and the Auckland (West) FMA more than the daily limit for kingfish specified in an instrument made by the Minister (the **daily limit for kingfish for the Auckland (East) FMA and the Auckland (West) FMA**); or
 - (b) possess more than the daily limit for kingfish for the Auckland (East) FMA and the Auckland (West) FMA in those areas; or
 - (c) possess more than the daily limit for kingfish for the Auckland (East) FMA and the Auckland (West) FMA taken from within those areas.
 
@@ -1744,6 +1896,8 @@ SR 1986/222 [r 3A(6A)–(9)](https://github.com/joshmcarthur/nz-legislation/blob
 <details><summary>Amendment history</summary>
 
 - Regulation 59A: inserted, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 59A(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 59A(3)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -1753,17 +1907,11 @@ SR 1986/222 [r 3A(6A)–(9)](https://github.com/joshmcarthur/nz-legislation/blob
 
 (1) A person must not, on any day,—
 
-- (a) take more than the daily limit for a species of shellfish listed in subclause (2) (the **daily limit for a species of shellfish**) from the Auckland Coromandel area; or
+- (a) take from the Auckland Coromandel area more than the daily limit for a species of shellfish specified in an instrument made by the Minister (the **daily limit for a species of shellfish**); or
 - (b) possess more than the daily limit for a species of shellfish in the Auckland Coromandel area; or
 - (c) possess more than the daily limit for a species of shellfish taken from within the Auckland Coromandel area.
 
-(2) The daily limits and species are—
-
-- (a) 50 cockles:
-- (b) 25 green-lipped mussels:
-- (c) 100 oysters (Pacific oyster or rock oyster):
-- (d) 50 pipi:
-- (e) 50 tuatua.
+(2) *\[Revoked\]*
 
 (3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of shellfish from or in the Auckland Coromandel area, but not more than 3 times that daily limit.
 
@@ -1776,13 +1924,20 @@ SR 1986/222 [r 3A(6A)–(9)](https://github.com/joshmcarthur/nz-legislation/blob
 
 SR 1986/222 [r 3AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 60(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 60(2): revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM5789981"></a>
 
 #### 61 Daily limit for green-lipped mussels in Maketu taiapure
 
 (1) A person must not, on any day,—
 
-- (a) take more than 25 green-lipped mussels (the **daily limit for green-lipped mussels**) from the Maketu taiapure; or
+- (a) take from the Maketu taiapure more than the daily limit for green-lipped mussels specified in an instrument made by the Minister (the **daily limit for green-lipped mussels**); or
 - (b) possess more than the daily limit for green-lipped mussels in the Maketu taiapure; or
 - (c) possess more than the daily limit for green-lipped mussels taken from within the Maketu taiapure.
 
@@ -1797,6 +1952,12 @@ SR 1986/222 [r 3AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1986/222 [r 3AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 61(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM5789983"></a>
 
 ### Subpart 2 Minimum species length and net mesh size
@@ -1809,13 +1970,13 @@ SR 1986/222 [r 3AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A person must not—
 
-- (a) take any snapper that is less than 27 cm in length from the Auckland (West) FMA or the Kermadec FMA; or
-- (b) possess any snapper that is less than 27 cm in length taken from within the Auckland (West) FMA or the Kermadec FMA.
+- (a) take from the Auckland (West) FMA or the Kermadec FMA any snapper that is less than the minimum length or exceeds the maximum length specified in an instrument made by the Minister; or
+- (b) possess any snapper that is less than that minimum length or exceeds the maximum length and is taken from within the Auckland (West) FMA or the Kermadec FMA.
 
 (2) A person must not—
 
-- (a) take any snapper that is less than 30 cm in length from the Auckland (East) FMA; or
-- (b) possess any snapper that is less than 30 cm in length taken from within the Auckland (East) FMA.
+- (a) take from the Auckland (East) FMA any snapper that is less than the minimum length or exceeds the maximum length specified in an instrument made by the Minister; or
+- (b) possess any snapper that is less than that minimum length or exceeds the maximum length and is taken from within the Auckland (East) FMA.
 
 (3) A person who contravenes subclause (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -1824,6 +1985,8 @@ SR 1986/222 [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 62: replaced, on 1 April 2014, by [regulation 6](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907212) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Regulation 62(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 62(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -1833,12 +1996,18 @@ SR 1986/222 [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not—
 
-- (a) take any blue cod that is less than 30 cm in length from the Auckland FMA; or
-- (b) possess any blue cod that is less than 30 cm in length taken from within the Auckland FMA.
+- (a) take from the Auckland FMA any blue cod that is less than the minimum length or exceeds the maximum length specified in an instrument made by the Minister; or
+- (b) possess any blue cod that is less than that minimum length or exceeds the maximum length and is taken from within the Auckland FMA.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/222 [r 3D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 ### Net mesh size
 
@@ -2104,7 +2273,7 @@ SR 1986/222 [r 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not, on any day,—
 
-- (a) take more than the total quantity of finfish specified in [Part 1](#LMS691722) of Schedule 7 (the **combined daily limit for finfish**) from the Central FMA; or
+- (a) take from the Central FMA more than the total quantity of finfish specified in an instrument made by the Minister (the **combined daily limit for finfish**); or
 - (b) possess more than the combined daily limit for finfish in the Central FMA; or
 - (c) possess more than the combined daily limit for finfish taken from within the Central FMA.
 
@@ -2112,7 +2281,7 @@ SR 1986/222 [r 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) A person must not, on any day,—
 
-- (a) take more than the individual limit for a species of finfish specified in [Part 3](#LMS691726) of Schedule 7 (the **daily limit for a species of finfish**) from the Central FMA; or
+- (a) take from the Central FMA more than the individual limit specified in an instrument made by the Minister for a species of finfish (the **daily limit for a species of finfish**); or
 - (b) possess more than the daily limit for a species of finfish in the Central FMA; or
 - (c) possess more than the daily limit for a species of finfish taken from within the Central FMA.
 
@@ -2134,7 +2303,9 @@ SR 1986/223 [r 3A(1), (2), (2B)–(7)](https://github.com/joshmcarthur/nz-legisl
 <details><summary>Amendment history</summary>
 
 - Regulation 78: replaced, on 5 May 2022, by [regulation 10](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666374) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 78(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 78(2): revoked, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 78(3)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 78(4): amended, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 78(5)(b): revoked, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
 
@@ -2182,7 +2353,7 @@ SR 1986/223 [r 3A(1), (2), (2B)–(7)](https://github.com/joshmcarthur/nz-legisl
 
 (1) A person must not, on any day,—
 
-- (a) take more than 10 blue cod (the **daily limit for blue cod**) from fishery management area 8—Central (Egmont); or
+- (a) take from fishery management area 8—Central (Egmont) more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in that area; or
 - (c) possess more than the daily limit for blue cod taken from within that area.
 
@@ -2200,6 +2371,7 @@ SR 1986/223 [r 3A(2A), (6), (7)](https://github.com/joshmcarthur/nz-legislation/
 <details><summary>Amendment history</summary>
 
 - Regulation 81A: inserted, on 5 May 2022, by [regulation 12](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666378) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 81A(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -2215,26 +2387,40 @@ SR 1986/223 [r 3A(2A), (6), (7)](https://github.com/joshmcarthur/nz-legislation/
 
 (1) A person must not—
 
-- (a) take any snapper that is less than 27 cm in length from the Central FMA; or
-- (b) possess any snapper that is less than 27 cm in length taken from within the Central FMA.
+- (a) take from the Central FMA any snapper that is less than the minimum length or exceeds the maximum length specified in an instrument made by the Minister; or
+- (b) possess any snapper that is less than that minimum length or exceeds the maximum length taken from within the Central FMA.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/223 [r 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 82(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM3630282"></a>
 
 #### 83 Minimum length for ordinary paua in Amateur Taranaki Paua Fishery area
 
-(1) A person must not take ordinary paua that is less than 85 mm in length from the Amateur Taranaki Paua Fishery area.
+(1) A person must not take from the Amateur Taranaki Paua Fishery area any ordinary paua that is less than the minimum length or exceeds the maximum length specified in an instrument made by the Minister.
 
-(2) A person must not possess, inside the Amateur Taranaki Paua Fishery area, any ordinary paua that is less than 85 mm in length taken from that area.
+(2) A person must not possess, inside the Amateur Taranaki Paua Fishery area, any ordinary paua that is less than that minimum length or exceeds the maximum length and is taken from that area.
 
-(3) A person must not possess, outside the Amateur Taranaki Paua Fishery area, any ordinary paua that is less than 125 mm in length taken from that area.
+(3) A person must not possess, outside the Amateur Taranaki Paua Fishery area, any ordinary paua that is less than that minimum length or exceeds the maximum length and is taken from that area.
 
 (4) A person who contravenes subclause (1), (2), or (3) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/223 [r 4C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 83(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 83(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 83(3): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 ### Net mesh size
 
@@ -2359,7 +2545,7 @@ SR 1986/223 [r 5D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not, on any day,—
 
-- (a) take more than the total quantity of finfish specified in [Part 1](#LMS691728) of Schedule 8 (the **combined daily limit for finfish**) from the Challenger FMA; or
+- (a) take from the Challenger FMA more than the total quantity of finfish specified in an instrument made by the Minister (the **combined daily limit for finfish**); or
 - (b) possess more than the combined daily limit for finfish in the Challenger FMA; or
 - (c) possess more than the combined daily limit for finfish taken from within the Challenger FMA.
 
@@ -2367,7 +2553,7 @@ SR 1986/223 [r 5D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) A person must not, on any day,—
 
-- (a) take more than the individual limit for a species of finfish specified in [Part 3](#LMS691732) of Schedule 8 (the **daily limit for a species of finfish**) from the Challenger FMA; or
+- (a) take from the Challenger FMA more than the individual limit specified in an instrument made by the Minister for a species of finfish (the **daily limit for a species of finfish**); or
 - (b) possess more than the daily limit for a species of finfish in the Challenger FMA; or
 - (c) possess more than the daily limit for a species of finfish taken from within the Challenger FMA.
 
@@ -2389,7 +2575,9 @@ SR 1986/224[r 2B(1), (2), (3B), (4), (6)–(9)](https://github.com/joshmcarthur/
 <details><summary>Amendment history</summary>
 
 - Regulation 92: replaced, on 5 May 2022, by [regulation 13](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666384) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 92(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 92(2): revoked, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 92(3)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 92(4): amended, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 92(5)(b): revoked, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
 
@@ -2437,7 +2625,7 @@ SR 1986/224[r 2B(1), (2), (3B), (4), (6)–(9)](https://github.com/joshmcarthur/
 
 (1) A person must not, on any day,—
 
-- (a) take more than 2 blue cod (the **daily limit for blue cod**) from the Challenger (East) area; or
+- (a) take from the Challenger (East) area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in that area; or
 - (c) possess more than the daily limit for blue cod taken from within that area.
 
@@ -2452,7 +2640,7 @@ SR 1986/224[r 2B(1), (2), (3B), (4), (6)–(9)](https://github.com/joshmcarthur/
 
 (5) It is a defence to a charge of contravening subclause (2) or (3) by doing anything described in subclause (1)(b) or (c) if the defendant satisfies the court that—
 
-- (a) the defendant possessed no more than 4 blue cod; and
+- (a) the defendant possessed no more than the number of blue cod specified for this subclause in an instrument issued by the Minister; and
 - (b) the blue cod were not taken in breach of the regulations.
 
 SR 1986/224 [r 2B(3A), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
@@ -2460,6 +2648,8 @@ SR 1986/224 [r 2B(3A), (8), (9)](https://github.com/joshmcarthur/nz-legislation/
 <details><summary>Amendment history</summary>
 
 - Regulation 95A: inserted, on 5 May 2022, by [regulation 15](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666388) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 95A(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 95A(5)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -2469,7 +2659,7 @@ SR 1986/224 [r 2B(3A), (8), (9)](https://github.com/joshmcarthur/nz-legislation/
 
 (1) A person must not, on any day,—
 
-- (a) take more than 3 snapper (the **daily limit for snapper**) from the Marlborough Sounds area; or
+- (a) take from the Marlborough Sounds area more than the daily limit for snapper specified in an instrument made by the Minister (the **daily limit for snapper**); or
 - (b) possess more than the daily limit for snapper in the Marlborough Sounds area; or
 - (c) possess more than the daily limit for snapper taken from within the Marlborough Sounds area.
 
@@ -2484,13 +2674,19 @@ SR 1986/224 [r 2B(3A), (8), (9)](https://github.com/joshmcarthur/nz-legislation/
 
 SR 1986/224 [r 2B(5), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 96(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM3630322"></a>
 
 #### 97 Daily limit for scallops
 
 (1) A person must not, on any day,—
 
-- (a) take more than 50 scallops (the **daily limit for scallops**) from the Challenger FMA; or
+- (a) take from the Challenger FMA more than the daily limit for scallops specified in an instrument made by the Minister (the **daily limit for scallops**); or
 - (b) possess more than the daily limit for scallops in the Challenger FMA; or
 - (c) possess more than the daily limit for scallops taken from within the Challenger FMA.
 
@@ -2504,6 +2700,12 @@ SR 1986/224 [r 2B(5), (8), (9)](https://github.com/joshmcarthur/nz-legislation/b
 - (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 1986/224 [r 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 97(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 <a id="DLM5790031"></a>
 
@@ -2537,29 +2739,43 @@ SR 1986/224 [r 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM5790033"></a>
 
-#### 100 Minimum length for sand flounder
+#### 100 Minimum or maximum length for sand flounder
 
 (1) A person must not—
 
-- (a) take any sand flounder that is less than 25 cm in length from the Challenger FMA; or
-- (b) possess any sand flounder that is less than 25 cm in length in the Challenger FMA.
+- (a) take from the Challenger FMA any sand flounder that is less than the minimum length or exceeds the maximum length specified in an instrument made by the Minister; or
+- (b) possess any sand flounder that is less than that minimum length or exceeds the maximum length and is taken from within the Challenger FMA.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/224 [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 100 heading: amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 100(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM3630329"></a>
 
-#### 101 Minimum length for scallops
+#### 101 Minimum or maximum length for scallops
 
 (1) A person must not—
 
-- (a) take any scallop whose shell (whether entire, chipped, or broken) is less than 90 mm in length from the Challenger FMA; or
-- (b) possess any scallop whose shell (whether entire, chipped, or broken) is less than 90 mm in length that has been taken from within the Challenger FMA.
+- (a) take from the Challenger FMA any scallop whose shell (whether entire, chipped, or broken) is less than the minimum length or exceeds the maximum length specified in an instrument made by the Minister; or
+- (b) possess any scallop that is less than that minimum length or exceeds the maximum length and is taken from within the Challenger FMA.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/224 [r 3A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 101 heading: amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 101(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 ### Net mesh size
 
@@ -2795,19 +3011,19 @@ SR 1986/224 [r 4AAC](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) A person must not, on any day,—
 
-- (a) take more than the total quantity of finfish specified in [Part 1](#LMS691734) of Schedule 9 (the **combined daily limit for finfish**) from the South-East FMA; or
+- (a) take from the South-East FMA more than the total quantity of finfish specified in an instrument made by the Minister (the **combined daily limit for finfish**); or
 - (b) possess more than the combined daily limit for finfish in the South-East FMA; or
 - (c) possess more than the combined daily limit for finfish taken from within the South-East FMA.
 
 (2) A person must not, on any day,—
 
-- (a) take more than the total quantity of hapuku/bass and kingfish specified in [Part 2](#LMS691736) of Schedule 9 (the **combined daily limit for hapuku/bass and kingfish**) from the South-East FMA; or
+- (a) take from the South-East FMA more than the total quantity of hapuku/bass and kingfish specified in an instrument made by the Minister (the **combined daily limit for hapuku/bass and kingfish**); or
 - (b) possess more than the combined daily limit for hapuku/bass and kingfish in the South-East FMA; or
 - (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the South-East FMA.
 
 (3) A person must not, on any day,—
 
-- (a) take more than the individual limit for a species of finfish specified in [Part 3](#LMS691738) of Schedule 9 (the **daily limit for a species of finfish**) from the South-East FMA; or
+- (a) take from the South-East FMA more than the individual limit specified in an instrument made by the Minister for a species of finfish (the **daily limit for a species of finfish**); or
 - (b) possess more than the daily limit for a species of finfish in the South-East FMA; or
 - (c) possess more than the daily limit for a species of finfish taken from within the South-East FMA.
 
@@ -2829,6 +3045,9 @@ SR 1986/225 [r 3A(1)–(3), (4)–(7)](https://github.com/joshmcarthur/nz-legisl
 <details><summary>Amendment history</summary>
 
 - Regulation 117: replaced, on 5 May 2022, by [regulation 16](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666394) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 117(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 117(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 117(3)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -2870,7 +3089,7 @@ SR 1986/225 [r 3A(1)–(3), (4)–(7)](https://github.com/joshmcarthur/nz-legisl
 
 (1) A person must not, on any day,—
 
-- (a) take more than 10 blue cod (the **daily limit for blue cod**) from the Kaikoura–North Canterbury area; or
+- (a) take from the Kaikoura–North Canterbury area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in that area; or
 - (c) possess more than the daily limit for blue cod taken from within that area.
 
@@ -2888,6 +3107,7 @@ SR 1986/225 [r 3A(3A), (6), (7)](https://github.com/joshmcarthur/nz-legislation/
 <details><summary>Amendment history</summary>
 
 - Regulation 119A: inserted, on 5 May 2022, by [regulation 18](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666399) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 119A(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -2899,7 +3119,7 @@ SR 1986/225 [r 3A(3A), (6), (7)](https://github.com/joshmcarthur/nz-legislation/
 
 (1) A person must not, on any day,—
 
-- (a) take more than 50 shellfish (the **daily limit for shellfish**) from the East Otago taiapure; or
+- (a) take from the East Otago taiapure more than the daily limit for shellfish specified in an instrument made by the Minister (the **daily limit for shellfish**); or
 - (b) possess more than the daily limit for shellfish in the East Otago taiapure; or
 - (c) possess more than the daily limit for shellfish taken from within the East Otago taiapure.
 
@@ -2914,13 +3134,19 @@ SR 1986/225 [r 3A(3A), (6), (7)](https://github.com/joshmcarthur/nz-legislation/
 
 SR 1986/225 [r 6DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 120(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM5790062"></a>
 
 #### 121 Daily limit for kina in East Otago taiapure
 
 (1) A person must not, on any day,—
 
-- (a) take more than 10 kina (the **daily limit for kina**) from the East Otago taiapure; or
+- (a) take from the East Otago taiapure more than the daily limit for kina specified in an instrument made by the Minister (the **daily limit for kina**); or
 - (b) possess more than the daily limit for kina in the East Otago taiapure; or
 - (c) possess more than the daily limit for kina taken from within the East Otago taiapure.
 
@@ -2940,6 +3166,7 @@ SR 1986/225 [rr 6DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 <details><summary>Amendment history</summary>
 
 - Regulation 121 heading: amended, on 12 December 2019, by [regulation 5(1)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276726) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
+- Regulation 121(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 121(2): revoked, on 12 December 2019, by [regulation 5(2)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276726) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
 - Regulation 121(3): amended, on 12 December 2019, by [regulation 5(3)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276726) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
 - Regulation 121(4): replaced, on 12 December 2019, by [regulation 5(4)](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276726) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
@@ -2952,7 +3179,7 @@ SR 1986/225 [rr 6DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) A person must not, on any day,—
 
-- (a) take more than 10 finfish (the **daily limit for finfish**) from the southern part of the East Otago taiapure; or
+- (a) take from the southern part of the East Otago taiapure more than the daily limit for finfish specified in an instrument made by the Minister (the **daily limit for finfish**); or
 - (b) possess more than the daily limit for finfish in the southern part of the East Otago taiapure; or
 - (c) possess more than the daily limit for finfish taken from within the southern part of the East Otago taiapure.
 
@@ -2967,13 +3194,19 @@ SR 1986/225 [rr 6DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 SR 1986/225 [r 3AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 122(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="LMS372645"></a>
 
 #### 122A Daily limit for blue cod in East Otago taiapure
 
 (1) A person must not, on any day,—
 
-- (a) take more than 2 blue cod (the **daily limit for blue cod**) from the East Otago taiapure; or
+- (a) take from the East Otago taiapure more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in the East Otago taiapure; or
 - (c) possess more than the daily limit for blue cod taken from within the East Otago taiapure.
 
@@ -2989,6 +3222,7 @@ SR 1986/225 [r 3AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Regulation 122A: inserted, on 1 July 2020, by [regulation 11](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311494) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 122A(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -3000,13 +3234,13 @@ SR 1986/225 [r 3AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A person must not, on any day,—
 
-- (a) take more than the daily limit for a species of fish or shellfish specified in the table in [Schedule 10](#DLM5790147) (the **daily limit for a species of fish or shellfish**) from the Akaroa Harbour taiapure; or
+- (a) take from the Akaroa Harbour taiapure more than the daily limit for a species of fish or shellfish specified in an instrument made by the Minister (the **daily limit for a species of fish or shellfish**); or
 - (b) possess more than the daily limit for a species of fish or shellfish in the Akaroa Harbour taiapure; or
 - (c) possess more than the daily limit for a species of fish or shellfish taken from within the Akaroa Harbour taiapure.
 
 (2) A person must not, on any day,—
 
-- (a) take more than 10 finfish (the **daily limit for finfish**) from the Akaroa Harbour taiapure; or
+- (a) take from the Akaroa Harbour taiapure more than the daily limit for finfish specified in an instrument made by the Minister (the **daily limit for finfish**); or
 - (b) possess more than the daily limit for finfish in the Akaroa Harbour taiapure; or
 - (c) possess more than the daily limit for finfish taken from within the Akaroa Harbour taiapure.
 
@@ -3026,6 +3260,13 @@ SR 1986/225 [r 3AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 123(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 123(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 ### Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
 
 <details><summary>Amendment history</summary>
@@ -3040,19 +3281,19 @@ SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (1) A person must not, on any day,—
 
-- (a) take more than the daily limit for a species of fish or shellfish specified in the table in [Schedule 10A](#DLM6241564) (the **daily limit for a species of fish or shellfish**) from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (a) take from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area more than the daily limit for a species of fish or shellfish specified in an instrument made by the Minister (the **daily limit for a species of fish or shellfish**); or
 - (b) possess more than the daily limit for a species of fish or shellfish in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
 - (c) possess more than the daily limit for a species of fish or shellfish taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area).
 
 (2) A person must not, on any day,—
 
-- (a) take more than a total quantity of 5 albacore, bluenose, hapuku/bass, kingfish, and ling (the **combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling**) from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (a) take from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area more than the total quantity of albacore, bluenose, hapuku/bass, kingfish, and ling specified in an instrument made by the Minister (the **combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling**); or
 - (b) possess more than the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
 - (c) possess more than the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
 
 (3) A person must not, on any day,—
 
-- (a) take more than a total quantity of 1 blue shark, hammerhead shark, mako shark, porbeagle shark, seven gill shark, and thresher shark (the **combined daily limit for game sharks**) from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (a) take from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area more than the total quantity of blue shark, hammerhead shark, mako shark, porbeagle shark, seven gill shark, and thresher shark specified in an instrument made by the Minister (the **combined daily limit for game sharks**); or
 - (b) possess more than the combined daily limit for game sharks in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
 - (c) possess more than the combined daily limit for game sharks taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
 
@@ -3072,6 +3313,9 @@ SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 <details><summary>Amendment history</summary>
 
 - Regulation 123A: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+- Regulation 123A(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 123A(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 123A(3)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -3081,13 +3325,13 @@ SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (1) A person must not, on any day,—
 
-- (a) take more than 5 litres of wet volume of bladder kelp (the **daily limit for bladder kelp**) from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (a) take from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area more than the daily limit for bladder kelp specified in an instrument made by the Minister (the **daily limit for bladder kelp**); or
 - (b) possess more than the daily limit for bladder kelp in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
 - (c) possess more than the daily limit for bladder kelp taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
 
 (2) A person must not, on any day,—
 
-- (a) take more than 5 litres of wet volume of karengo (the **daily limit for karengo**) from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (a) take from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area more than the combined daily limit for karengo specified in an instrument made by the Minister (the **daily limit for karengo**); or
 - (b) possess more than the daily limit for karengo in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
 - (c) possess more than the daily limit for karengo taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
 
@@ -3118,6 +3362,8 @@ SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 <details><summary>Amendment history</summary>
 
 - Regulation 123B: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+- Regulation 123B(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 123B(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -3143,14 +3389,20 @@ SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 125 Minimum length for quinnat salmon taken from Otago Harbour
 
-(1) A person must not—
+(1) A person must not, on any day,—
 
-- (a) take any quinnat salmon that is less than 45 cm in length from Otago Harbour; or
-- (b) possess any quinnat salmon that is less than 45 cm in length taken from within Otago Harbour.
+- (a) take from Otago Harbour any quinnat salmon that is less than the minimum length or exceeds the maximum length specified in an instrument made by the Minister; or
+- (b) possess any quinnat salmon that is less than that minimum length or exceeds the maximum length and is taken from within Otago Harbour.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/225 [r 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 125(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 <a id="DLM6241530"></a>
 
@@ -3158,10 +3410,10 @@ SR 1986/225 [r 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) *\[Revoked\]*
 
-(2) A person must not—
+(2) A person must not, on any day,—
 
-- (a) take any sea perch that is less than 26 cm in length from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
-- (b) possess any sea perch that is less than 26 cm in length taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
+- (a) take from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area any sea perch that is less than the minimum length or exceeds the maximum length specified in an instrument made by the Minister; or
+- (b) possess any sea perch that is less than that minimum length or exceeds the maximum length and is taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
 
 (3) A person who contravenes subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -3169,6 +3421,7 @@ SR 1986/225 [r 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - Regulation 125A: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
 - Regulation 125A(1): revoked, on 1 July 2020, by [regulation 13(1)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311496) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 125A(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 125A(3): amended, on 1 July 2020, by [regulation 13(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311496) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
 </details>
@@ -3513,19 +3766,19 @@ SR 1986/225 [r 6G](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not, on any day,—
 
-- (a) take more than the total quantity of finfish specified in [Part 1](#LMS691740) of Schedule 11 (the **combined daily limit for finfish**) from the Southland and Sub-Antarctic FMA; or
+- (a) take from the Southland and Sub-Antarctic FMA more than the total quantity of finfish specified in an instrument made by the Minister (the **combined daily limit for finfish**); or
 - (b) possess more than the combined daily limit for finfish in the Southland and Sub-Antarctic FMA; or
 - (c) possess more than the combined daily limit for finfish taken from within the Southland and Sub-Antarctic FMA.
 
 (2) A person must not, on any day,—
 
-- (a) take more than the total quantity of hapuku/bass and kingfish specified in [Part 2](#LMS691742) of Schedule 11 (the **combined daily limit for hapuku/bass and kingfish**) from the Southland and Sub-Antarctic FMA; or
+- (a) take from the Southland and Sub-Antarctic FMA more than the total quantity of hapuku/bass and kingfish specified in an instrument made by the Minister (the **combined daily limit for hapuku/bass and kingfish**); or
 - (b) possess more than the combined daily limit for hapuku/bass and kingfish in the Southland and Sub-Antarctic FMA; or
 - (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the Southland and Sub-Antarctic FMA.
 
 (3) A person must not, on any day,—
 
-- (a) take more than the individual limit for a species of finfish specified in [Part 3](#LMS691744) of Schedule 11 (the **daily limit for a species of finfish**) from the Southland and Sub-Antarctic FMA; or
+- (a) take from the Southland and Sub-Antarctic FMA more than the individual limit specified in an instrument made by the Minister for a species of finfish (the **daily limit for a species of finfish**); or
 - (b) possess more than the daily limit for a species of finfish in the Southland and Sub-Antarctic FMA; or
 - (c) possess more than the daily limit for a species of finfish taken from within the Southland and Sub-Antarctic FMA.
 
@@ -3547,6 +3800,9 @@ SR 1991/57 [r 4(1)–(5), (7), (8)](https://github.com/joshmcarthur/nz-legislati
 <details><summary>Amendment history</summary>
 
 - Regulation 141: replaced, on 5 May 2022, by [regulation 19](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666405) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 141(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 141(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 141(3)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -3580,7 +3836,7 @@ SR 1991/57 [r 4(1)–(5), (7), (8)](https://github.com/joshmcarthur/nz-legislati
 
 (1) Despite [regulation 12](#DLM3630142), a person must not, on any day,—
 
-- (a) take more than 25 mussels (the **daily limit for mussels**) from the Southland FMA; or
+- (a) take from the Southland FMA more than the daily limit for mussels specified in an instrument made by the Minister (the **daily limit for mussels**); or
 - (b) possess more than the daily limit for mussels taken from within the Southland FMA.
 
 (2) Subclause (1) does not apply to the waters of Southland FMA south of the latitude 46°41.00′S.
@@ -3596,6 +3852,12 @@ SR 1991/57 [r 4(1)–(5), (7), (8)](https://github.com/joshmcarthur/nz-legislati
 
 SR 1991/57 [r 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 144(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM3630412"></a>
 
 #### 145 Daily limit for scallops
@@ -3605,13 +3867,13 @@ SR 1991/57 [r 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) take scallops from the Southland FMA; or
 - (b) possess scallops taken from the Southland FMA.
 
-(2) A person contravenes this subclause if the person, in taking or being in possession of scallops in breach of subclause (1), takes or is in possession of not more than 10 scallops.
+(2) A person contravenes this subclause if the person, in taking or being in possession of scallops in breach of subclause (1), takes or is in possession of not more than the daily limit for scallops.
 
-(3) A person contravenes this subclause if the person, in taking or being in possession of scallops in breach of subclause (1), takes or is in possession of more than 10 scallops.
+(3) A person contravenes this subclause if the person, in taking or being in possession of scallops in breach of subclause (1), takes or is in possession of more than the daily limit for scallops.
 
 (4) A person must not, on any day,—
 
-- (a) take more than 10 scallops from the Southland and Sub-Antarctic FMA (the **daily limit for scallops**); or
+- (a) take from the Southland and Sub-Antarctic FMA more than the daily limit for scallops specified in an instrument made by the Minister (the **daily limit for scallops**); or
 - (b) possess more than the daily limit for scallops taken from within the Southland and Sub-Antarctic FMA.
 
 (5) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for scallops from or in the Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit.
@@ -3624,6 +3886,14 @@ SR 1991/57 [r 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) subclause (3) or (6) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 1991/57 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 145(2): amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 145(3): amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 145(4)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 ### Paterson Inlet (Whaka a Te Wera)
 
@@ -3639,7 +3909,7 @@ SR 1991/57 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (1) A person must not, on any day,—
 
-- (a) take more than 15 blue cod (the **daily limit for blue cod**) from Paterson Inlet (Whaka a Te Wera); or
+- (a) take from Paterson Inlet (Whaka a Te Wera) more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in that area; or
 - (c) possess more than the daily limit for blue cod taken from within that area.
 
@@ -3657,6 +3927,7 @@ SR 1991/57 [r 4(6)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 <details><summary>Amendment history</summary>
 
 - Regulation 145A: inserted, on 5 May 2022, by [regulation 21](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666410) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 145A(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -3668,13 +3939,13 @@ SR 1991/57 [r 4(6)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (1) A person must not, on any day,—
 
-- (a) take more than the limit for a species of fish or shellfish specified in the table in [Schedule 12](#DLM5790150) (the **daily limit for a species of fish or shellfish**) from the Fiordland (Te Moana o Atawhenua) marine area; or
+- (a) take from the Fiordland (Te Moana o Atawhenua) marine area more than the daily limit for a species of fish or shellfish specified in an instrument made by the Minister (the **daily limit for a species of fish or shellfish**); or
 - (b) possess more than the daily limit for a species of fish or shellfish taken from within the Fiordland (Te Moana o Atawhenua) marine area.
 
-(2) The maximum daily limits specified in the table set out in [Schedule 12](#DLM5790150) are subject to the following conditions:
+(2) The daily limits for a species of fish or shellfish are subject to the following conditions:
 
-- (a) the maximum daily limits specified in the second column of the table include any fish taken from the internal waters of Fiordland in accordance with [regulations 147](#DLM5790096) and [147A](#DLM6702322):
-- (b) the maximum daily limit specified in the second column of the table in respect of blue cod is subject to the prohibition set out in [regulation 149](#DLM3630416).
+- (a) if applicable, a daily limit includes any fish taken from the internal waters of Fiordland in accordance with [regulations 147](#DLM5790096) and [147A](#DLM6702322):
+- (b) a daily limit for blue cod is subject to the prohibition set out in [regulation 149](#DLM3630416).
 
 (3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or shellfish, but not more than 3 times that daily limit.
 
@@ -3689,7 +3960,8 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Regulation 146(2)(a): amended, on 20 December 2015, by [regulation 10](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645854) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 146(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 146(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -3699,12 +3971,12 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not, on any day,—
 
-- (a) take more than the limit for a species of fish or shellfish specified in the table in [Schedule 13](#DLM5790151) (the **daily limit for a species of fish or shellfish**) from the internal waters of Fiordland; or
+- (a) take from the internal waters of Fiordland, or the waters of Milford Sound (as described in the definition of the internal waters of Fiordland in [Schedule 18](#DLM5790250)), more than the daily limit for a species of fish or shellfish specified in an instrument made by the Minister (the **daily limit for a species of fish or shellfish**); or
 - (b) possess more than the daily limit for a species of fish or shellfish taken from within the internal waters of Fiordland.
 
-(1A) The maximum daily limit for rock lobster specified in the second column of [Schedule 13](#DLM5790151) does not apply within the waters of Milford Sound (as described in the definition of the internal waters of Fiordland in [Schedule 18](#DLM5790250)), where the maximum daily limit of rock lobsters that may be taken or possessed is 3.
+(1A) *\[Revoked\]*
 
-(2) The maximum daily limit for blue cod specified in the second column of the table in [Schedule 13](#DLM5790151) is subject to the limit specified in [regulation 147A](#DLM6702322) and the prohibition specified in [regulation 149](#DLM3630416).
+(2) The maximum daily limit for blue cod specified under subclause (1) is subject to the daily limit for blue cod specified under [regulation 147A](#DLM6702322) and the prohibition specified in [regulation 149](#DLM3630416).
 
 (3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or shellfish, but not more than 3 times that daily limit.
 
@@ -3719,8 +3991,9 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Regulation 147(1A): inserted, on 21 February 2014, by [regulation 9(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907217) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
-- Regulation 147(2): amended, on 20 December 2015, by [regulation 11](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645855) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 147(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 147(1A): revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 147(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 147(5)(a): amended, on 21 February 2014, by [regulation 9(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907217) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 - Regulation 147(5)(b): amended, on 21 February 2014, by [regulation 9(3)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907217) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 
@@ -3732,7 +4005,7 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not, on any day,—
 
-- (a) take more than 1 blue cod (the **daily limit for blue cod**) from the internal waters of the Doubtful (Patea), Thompson, and Bradshaw Sounds (the **Sounds**); or
+- (a) take from the internal waters of the Doubtful (Patea), Thompson, and Bradshaw Sounds (the **Sounds**) more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod taken from the internal waters of the Sounds.
 
 (2) A person who contravenes subclause (1) by taking or possessing, on any day, more than the daily limit for blue cod, but not more than 3 times that daily limit, from the internal waters of the Sounds commits an offence and is liable on conviction to a fine not exceeding $10,000.
@@ -3745,6 +4018,7 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - Regulation 147A: inserted, on 20 December 2015, by [regulation 12](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645856) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 - Regulation 147A(1): replaced, on 1 July 2020, by [regulation 15](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311500) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 147A(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 147A(2): replaced, on 1 July 2020, by [regulation 15](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311500) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Regulation 147A(3): replaced, on 1 July 2020, by [regulation 15](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311500) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
@@ -3927,9 +4201,9 @@ SR 1991/57 [r 5AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not, on any day,—
 
-- (a) take more than 6 rock lobsters from CRA2 (the **daily limit for rock lobsters**); or
+- (a) take from CRA2 more than the daily limit for rock lobsters specified in an instrument made by the Minister (the **daily limit for rock lobsters**); or
 - (b) possess more than the daily limit for rock lobsters in CRA2; or
-- (c) take more than 3 spiny rock lobsters from CRA2 (the **daily limit for spiny rock lobsters**); or
+- (c) take from CRA2 more than the daily limit for spiny rock lobsters specified in an instrument made by the Minister (the **daily limit for spiny rock lobsters**); or
 - (d) possess more than the daily limit for spiny rock lobsters in CRA2.
 
 (2) A person contravenes this subclause if the person, on any day, takes or possesses more than, but not more than 3 times,—
@@ -3950,6 +4224,7 @@ SR 1991/57 [r 5AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 155A: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 155A(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4033,7 +4308,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 (1) A person must not, on any day,—
 
-- (a) take more than 2 blue cod (the **daily limit for blue cod**) from the Canterbury blue cod management area; or
+- (a) take from the Canterbury blue cod management area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in the Canterbury blue cod management area; or
 - (c) possess more than the daily limit for blue cod taken from within the Canterbury blue cod management area.
 
@@ -4042,6 +4317,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 <details><summary>Amendment history</summary>
 
 - Regulation 155E: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 155E(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4051,17 +4327,19 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 (1) A person must not, on any day,—
 
-- (a) take more than 15 blue cod (the **daily limit for blue cod**) from the Chatham Islands blue cod management area; or
+- (a) take from the Chatham Islands blue cod management area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in the Chatham Islands blue cod management area; or
 - (c) possess more than the daily limit for blue cod taken from within the Chatham Islands blue cod management area.
 
-(2) Despite [regulation 20A](#LMS372634), a person may possess blue cod that is without a head in the Chatham Islands blue cod management area, provided the blue cod is of the minimum length set out in [Schedule 2](#DLM5790114).
+(2) Despite [regulation 20A](#LMS372634), a person may possess blue cod that is without a head in the Chatham Islands blue cod management area, provided the blue cod is not less than the minimum length and does not exceed the maximum length specified in an instrument made by the Minister.
 
 (3) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 155F: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 155F(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 155F(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4071,7 +4349,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 (1) A person must not, on any day,—
 
-- (a) take more than 10 blue cod (the **daily limit for blue cod**) from the Kahurangi blue cod management area; or
+- (a) take from the Kahurangi blue cod management area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in the Kahurangi blue cod management area; or
 - (c) possess more than the daily limit for blue cod taken from within the Kahurangi blue cod management area.
 
@@ -4080,6 +4358,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 <details><summary>Amendment history</summary>
 
 - Regulation 155G: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 155G(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4089,7 +4368,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 (1) A person must not, on any day,—
 
-- (a) take more than 10 blue cod (the **daily limit for blue cod**) from the Kaikōura blue cod management area; or
+- (a) take from the Kaikōura blue cod management area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in the Kaikōura blue cod management area; or
 - (c) possess more than the daily limit for blue cod taken from within the Kaikōura blue cod management area.
 
@@ -4103,6 +4382,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 <details><summary>Amendment history</summary>
 
 - Regulation 155H: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 155H(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4112,7 +4392,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 (1) A person must not, on any day,—
 
-- (a) take more than 10 blue cod (the **daily limit for blue cod**) from the North Otago blue cod management area; or
+- (a) take from the North Otago blue cod management area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in the North Otago blue cod management area; or
 - (c) possess more than the daily limit for blue cod taken from within the North Otago blue cod management area.
 
@@ -4123,6 +4403,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 <details><summary>Amendment history</summary>
 
 - Regulation 155I: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 155I(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4132,7 +4413,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 (1) A person must not, on any day,—
 
-- (a) take more than 10 blue cod (the **daily limit for blue cod**) from the South West blue cod management area; or
+- (a) take from the South West blue cod management area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in the South West blue cod management area; or
 - (c) possess more than the daily limit for blue cod taken from within the South West blue cod management area.
 
@@ -4143,6 +4424,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 <details><summary>Amendment history</summary>
 
 - Regulation 155J: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 155J(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4152,17 +4434,19 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 (1) A person must not, on any day,—
 
-- (a) take more than 15 blue cod (the **daily limit for blue cod**) from the Southern blue cod management area; or
+- (a) take from the Southern blue cod management area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in the Southern blue cod management area; or
 - (c) possess more than the daily limit for blue cod taken from within the Southern blue cod management area.
 
-(2) Despite [regulation 20A](#LMS372634), a person may possess blue cod that is without a head in the Southern blue cod management area, provided the blue cod is of the minimum length set out in [Schedule 2](#DLM5790114).
+(2) Despite [regulation 20A](#LMS372634), a person may possess blue cod that is without a head in the Southern blue cod management area, provided the blue cod is not less than the minimum length and does not exceed the maximum length specified in an instrument made by the Minister.
 
 (3) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 155K: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 155K(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 155K(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4172,7 +4456,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 (1) A person must not, on any day,—
 
-- (a) take more than 2 blue cod (the **daily limit for blue cod**) from the Tasman blue cod management area; or
+- (a) take from the Tasman blue cod management area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in the Tasman blue cod management area; or
 - (c) possess more than the daily limit for blue cod taken from the Tasman blue cod management area.
 
@@ -4181,6 +4465,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 <details><summary>Amendment history</summary>
 
 - Regulation 155L: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 155L(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4190,17 +4475,19 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 (1) A person must not, on any day,—
 
-- (a) take more than 15 blue cod (the **daily limit for blue cod**) from the Westland blue cod management area; or
+- (a) take from the Westland blue cod management area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
 - (b) possess more than the daily limit for blue cod in the Westland blue cod management area; or
 - (c) possess more than the daily limit for blue cod taken from within the Westland blue cod management area.
 
-(2) Despite [regulation 20A](#LMS372634), a person may possess blue cod that is without a head in the Westland blue cod management area, provided the blue cod is of the minimum length set out in [Schedule 2](#DLM5790114).
+(2) Despite [regulation 20A](#LMS372634), a person may possess blue cod that is without a head in the Westland blue cod management area, provided the blue cod is not less than the minimum length and does not exceed the maximum length specified in an instrument made by the Minister.
 
 (3) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 155M: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 155M(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 155M(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4308,9 +4595,15 @@ SR 1986/221 [r 29(3)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM5790109"></a>
 
-#### 158 Limitation on defence in relation to accumulation limit for paua
+#### 158 Limitation on defence in relation to accumulation limits
 
-The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of contravening the accumulation limit for paua specified in [regulation 16](#DLM3630146).
+The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of contravening the accumulation limit for any fish, aquatic life, or seaweed specified in an instrument made by the Minister under these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 158: replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 <a id="LMS372786"></a>
 
@@ -4355,8 +4648,8 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a char
 
 (2) Despite subclause (1), it is a defence to a charge of possessing more than the daily limit for spiny rock lobsters taken from within CRA5 if the defendant satisfies the court that—
 
-- (a) the defendant possessed no more than 18 spiny rock lobsters; and
-- (b) the daily limit for spiny rock lobsters specified in [regulation 13(1)](#DLM3630149) was not exceeded; and
+- (a) the defendant possessed no more than the number of spiny rock lobsters specified for this subclause in an instrument made by the Minister; and
+- (b) the daily limit for spiny rock lobsters specified under [regulation 13(1)](#DLM3630149) was not exceeded; and
 - (c) in the case of spiny rock lobsters held on board or landed from a vessel, the spiny rock lobsters were held in containers or bags that comply with subclause (3).
 
 (3) For the purposes of subclause (2)(c), the containers or bags must—
@@ -4372,7 +4665,7 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a char
 - Regulation 159A: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
 - Regulation 159A heading: amended, on 1 July 2020, by [regulation 19(1)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311535) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Regulation 159A(1): amended, on 1 July 2020, by [regulation 19(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311535) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
-- Regulation 159A(2): amended, on 1 July 2020, by [regulation 19(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311535) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 159A(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4380,12 +4673,12 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a char
 
 #### 160 Limitation on defence in Fiordland (Te Moana o Atawhenua) marine area or internal waters of Fiordland
 
-(1) The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of possessing more than the daily limit for a species of fish or shellfish specified in [Schedule 11](#DLM5790149), [12](#DLM5790150), or [13](#DLM5790151) if those fish or shellfish were taken in the Fiordland (Te Moana o Atawhenua) marine area or the internal waters of Fiordland.
+(1) The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of possessing more than the daily limit for a species of fish or shellfish specified in an instrument made by the Minister if those fish or shellfish were taken in the Fiordland (Te Moana o Atawhenua) marine area or the internal waters of Fiordland.
 
 (2) Despite subclause (1), it is a defence to a charge of possessing more than the daily limit for rock lobster in the Fiordland (Te Moana o Atawhenua) marine area if the defendant satisfies the court that—
 
-- (a) the defendant possessed no more than 15 rock lobsters; and
-- (b) the daily limit for rock lobster specified in [Schedule 12](#DLM5790150) was not exceeded; and
+- (a) the defendant possessed no more than the number of rock lobsters specified for this subclause in an instrument made by the Minister; and
+- (b) the daily limit for rock lobster specified under [regulation 146](#DLM3630410) was not exceeded; and
 - (c) not more than 3 of the rock lobsters possessed were taken from within the waters of Milford Sound (as described in the definition of the internal waters of Fiordland in [Schedule 18](#DLM5790250)); and
 - (d) in the case of rock lobsters held on board or landed from a vessel (including rock lobsters removed from any holding pot) the rock lobsters were held in containers or bags that comply with subclause (3); and
 - (e) in the case of rock lobsters held temporarily in a holding pot at sea, the fisher maintains, and is able to immediately produce upon the request of a fishery officer, a legible written record containing the following information:
@@ -4413,6 +4706,9 @@ SR 1991/57 [r 7(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <details><summary>Amendment history</summary>
 
+- Regulation 160(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 160(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 160(2)(b): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 160(2)(c): amended, on 21 February 2014, by [regulation 10](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907218) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 - Regulation 160(2)(e)(iii): amended, on 21 February 2014, by [regulation 10](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907218) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 - Regulation 160(3)(b)(iv): amended, on 21 February 2014, by [regulation 10](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907218) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
@@ -4459,27 +4755,9 @@ SR 1991/57 [r 7(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 [rr 12](#DLM3630142), [14–16](#DLM3630143)
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Cockle | 150 |
-| Kina | 50 |
-| Mussel | 50 |
-| Dredge oyster | 50 |
-| Pacific oyster or rock oyster | 250 |
-| Ordinary paua (except ordinary paua taken from PAU3A, PAU3B, or PAU7) | 10 |
-| Ordinary paua taken from PAU3A, PAU3B, or PAU7 | 5 |
-| Yellowfoot paua (except yellowfoot paua taken from PAU3A, PAU3B, or PAU7) | 10 |
-| Yellowfoot paua taken from PAU3A, PAU3B, or PAU7 | 5 |
-| Pipi | 150 |
-| Scallop | 20 |
-| Tuatua | 150 |
-| Any other shellfish (whether of the same or different species) | 50 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1: replaced, on 12 December 2019, by [regulation 9](../2019/265-fisheries-amateur-fishing-amendment-regulations-2019.md#LMS276733) of the Fisheries (Amateur Fishing) Amendment Regulations 2019 (LI 2019/265).
-- Schedule 1: amended, on 1 October 2021, by [clause 12(1)](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503562) (and see [clause 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
-- Schedule 1: amended, on 1 October 2021, by [clause 12(2)](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503562) (and see [clause 3](../2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503542) for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
+- Schedule 1: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4489,30 +4767,19 @@ SR 1991/57 [r 7(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 [rr 18](#DLM3630130), [19](#DLM3630131)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
 <a id="DLM5790115"></a>
 
 ### Part 1 Minimum species length: fish
 
-| **Species** | Minimum species length<br>**(cm)** |
-| --- | --- |
-| Blue cod (except blue cod without a head) as measured from the tip of the nose to the posterior end of the middle ray of the tail fin | 33 |
-| Blue cod (without a head) as measured from the rear of the base of the pectoral fin to the posterior end of the middle ray of the tail fin | 24 |
-| Blue moki | 40 |
-| Butterfish | 35 |
-| Flatfish (except sand flounder) | 25 |
-| Kingfish | 75 |
-| Red cod | 25 |
-| Red gurnard | 25 |
-| Red moki | 40 |
-| Sand flounder | 23 |
-| Snapper | 25 |
-| Tarakihi | 25 |
-| Trevally | 25 |
-| Trumpeter | 35 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 1: amended, on 1 July 2020, by [regulation 20](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311537) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Schedule 2 Part 1: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4520,14 +4787,11 @@ SR 1991/57 [r 7(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 ### Part 2 Minimum species length: shellfish
 
-| **Species** | Minimum length<br>**(mm)** |
-| --- | --- |
-| Dredge oyster | 58 |
-| Ordinary paua | 125 |
-| Scallop | 100 |
-| Yellowfoot paua | 80 |
+<details><summary>Amendment history</summary>
 
-SR 1986/221 [rr 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), [19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+- Schedule 2 Part 2: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
 
 <a id="DLM5790117"></a>
 
@@ -4852,7 +5116,7 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6: replaced, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 6: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4862,13 +5126,11 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 Part 1: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 6 Part 1: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Finfish | 20 |
+*\[Revoked\]*
 
 <a id="LMS691559"></a>
 
@@ -4876,13 +5138,11 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 Part 2: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 6 Part 2: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Hapuku/bass and kingfish | 5 |
+*\[Revoked\]*
 
 <a id="LMS691561"></a>
 
@@ -4890,16 +5150,11 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 Part 3: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 6 Part 3: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Bluenose | 5 |
-| Grey mullet | 20 |
-| Kingfish | 3 |
-| Snapper | 15 |
+*\[Revoked\]*
 
 <a id="DLM5790144"></a>
 
@@ -4909,7 +5164,7 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7: replaced, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 7: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4919,13 +5174,11 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 7 Part 1: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Finfish | 20 |
+*\[Revoked\]*
 
 <a id="LMS691724"></a>
 
@@ -4945,22 +5198,11 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 3: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 7 Part 3: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Bluenose | 5 |
-| Hapuku/bass | 2 |
-| Kingfish | 3 |
-| Snapper | 10 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 7 Part 3: amended, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
-
-</details>
+*\[Revoked\]*
 
 <a id="DLM5790145"></a>
 
@@ -4970,7 +5212,7 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8: replaced, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 8: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -4980,13 +5222,11 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 Part 1: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 8 Part 1: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Finfish | 20 |
+*\[Revoked\]*
 
 <a id="LMS691730"></a>
 
@@ -5006,22 +5246,11 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 Part 3: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 8 Part 3: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Bluenose | 5 |
-| Hapuku/bass | 2 |
-| Kingfish | 3 |
-| Snapper | 10 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 8 Part 3: amended, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
-
-</details>
+*\[Revoked\]*
 
 <a id="DLM5790146"></a>
 
@@ -5031,7 +5260,7 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9: replaced, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 9: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -5041,13 +5270,11 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 Part 1: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 9 Part 1: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Finfish | 30 |
+*\[Revoked\]*
 
 <a id="LMS691736"></a>
 
@@ -5055,13 +5282,11 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 Part 2: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 9 Part 2: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Hapuku/bass and kingfish | 5 |
+*\[Revoked\]*
 
 <a id="LMS691738"></a>
 
@@ -5069,37 +5294,11 @@ SR 1986/221 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 Part 3: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 9 Part 3: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Blue moki | 15 |
-| Blue shark | 1 |
-| Bluenose | 5 |
-| Bronze shark | 1 |
-| Butterfish | 15 |
-| Elephant fish | 5 |
-| Hammerhead shark | 1 |
-| Kahawai | 15 |
-| Kingfish | 3 |
-| Mako shark | 1 |
-| Marlin | 1 |
-| Porbeagle shark | 1 |
-| Quinnat salmon | 2 |
-| Red cod | 10 |
-| Red moki | 15 |
-| Rig | 5 |
-| School shark | 5 |
-| Seven gill shark | 1 |
-| Skate | 5 |
-| Snapper | 10 |
-| Spiny dogfish | 15 |
-| Tarakihi | 15 |
-| Thresher shark | 1 |
-| Trumpeter | 15 |
-| Warehou | 15 |
+*\[Revoked\]*
 
 <a id="DLM5790147"></a>
 
@@ -5107,24 +5306,11 @@ SR 1986/221 Schedule
 
 [r 123(1)](#DLM5790068)
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Blue moki | 3 |
-| Butterfish | 3 |
-| Cat's eye | 20 |
-| Cockle | 20 |
-| Red cod | 3 |
-| Rock lobster | 3 |
-| Sea perch | 3 |
-| Trumpeter | 3 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 10: amended, on 1 July 2020, by [regulation 21](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311538) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Schedule 10: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
-
-SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
 
 <a id="DLM6241564"></a>
 
@@ -5134,37 +5320,7 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10A: inserted, on 8 August 2014, by [section 29(3)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
-
-</details>
-
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Cat's eye | 20 |
-| Cockle (whether of the species *Chione (Austrovenus) stutchburyi* or of the species *Protothaca crassicosta*) | 50 |
-| Kina | 20 |
-| Ordinary paua | 5 |
-| Yellowfoot paua | 5 |
-| Any other shellfish (whether of the same or different species) for which a specific limit is not specified in this schedule or in [Schedule 1](#DLM5790113) | 30 |
-| Albacore | 3 |
-| Blue cod (except blue cod taken from Te Taumanu o Te Waka a Māui taiapure or Oaro-Haumuri taiapure) | 6 |
-| Blue cod taken from Te Taumanu o Te Waka a Māui taiapure or Oaro-Haumuri taiapure | 2 |
-| Blue moki | 10 |
-| Bluenose | 3 |
-| Butterfish | 10 |
-| Hapuku/bass | 3 |
-| Kahawai | 10 |
-| Kingfish | 3 |
-| Ling | 3 |
-| Rig | 3 |
-| School shark | 3 |
-| Sea perch | 20 |
-| Tarakihi | 10 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 10A: amended, on 1 December 2021, by [regulation 4](../2021/353-fisheries-amateur-fishing-amendment-regulations-2021.md#LMS576129) of the Fisheries (Amateur Fishing) Amendment Regulations 2021 (LI 2021/353).
-- Schedule 10A: amended, on 1 July 2020, by [regulation 22](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311540) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Schedule 10A: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -5176,7 +5332,7 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11: replaced, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 11: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -5186,13 +5342,11 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11 Part 1: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 11 Part 1: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Finfish | 30 |
+*\[Revoked\]*
 
 <a id="LMS691742"></a>
 
@@ -5200,13 +5354,11 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11 Part 2: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 11 Part 2: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Hapuku/bass and kingfish | 5 |
+*\[Revoked\]*
 
 <a id="LMS691744"></a>
 
@@ -5214,37 +5366,11 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11 Part 3: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Schedule 11 Part 3: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
-| **Species** | **Daily limit (per person)** |
-| --- | --- |
-| Blue cod | 20 |
-| Blue moki | 15 |
-| Blue shark | 1 |
-| Bluenose | 5 |
-| Bronze shark | 1 |
-| Butterfish | 15 |
-| Elephant fish | 5 |
-| Hammerhead shark | 1 |
-| Kahawai | 15 |
-| Kingfish | 3 |
-| Mako shark | 1 |
-| Marlin | 1 |
-| Porbeagle shark | 1 |
-| Quinnat salmon | 2 |
-| Red cod | 10 |
-| Red moki | 15 |
-| Rig | 5 |
-| School shark | 5 |
-| Seven gill shark | 1 |
-| Skate | 5 |
-| Spiny dogfish | 15 |
-| Tarakihi | 15 |
-| Thresher shark | 1 |
-| Trumpeter | 15 |
-| Warehou | 15 |
+*\[Revoked\]*
 
 <a id="DLM5790150"></a>
 
@@ -5252,21 +5378,11 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 [r 146](#DLM3630410)
 
-| **Species** | **Daily limit in Fiordland (Te Moana o Atawhenua) marine area (per person)** |
-| --- | --- |
-| Hapuku/bass | 5 |
-| Paua | 10 |
-| Rock lobster | 6 |
-| Scallop | 10 |
-| Sea perch | 10 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 12: amended, on 1 July 2020, by [regulation 23](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311541) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Schedule 12: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
-
-SR 1991/57 [r 4AA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
 
 <a id="DLM5790151"></a>
 
@@ -5274,22 +5390,9 @@ SR 1991/57 [r 4AA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 [r 147](#DLM5790096)
 
-| **Species** | **Daily limit in internal waters of Fiordland (per person)** |
-| --- | --- |
-| Blue cod | 3 |
-| Hapuku/bass | 3 |
-| Paua | 10 |
-| Rock lobster | 6 |
-| Scallop | 10 |
-| Sea perch | 10 |
-
-|  |
-| --- |
-| Compare: SR 1991/57 [r 4AA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 13: amended, on 21 February 2014, by [regulation 11](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907219) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Schedule 13: revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -6466,7 +6569,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | [r 16(3)](#DLM3630146) | Possessing more than the accumulation limit for paua, but not more than 2 times that accumulation limit | 250 |
 | [r 16(3)](#DLM3630146) | Possessing more than 2 times the accumulation limit for paua, but not more than 3 times that accumulation limit | 500 |
 | [r 16A(3)](#LMS790312) | Possessing more than the accumulation limit for hapuku/bass, but not more than 2 times that accumulation limit | 250 |
-| r 16A(3) | Possessing more than 2 times the accumulation limit for hapuku/bass, but not more than 3 times that accumulation limit | 500 |
+| [r 16A(3)](#LMS790312) | Possessing more than 2 times the accumulation limit for hapuku/bass, but not more than 3 times that accumulation limit | 500 |
 | [r 17(3)](#DLM5789950) | Taking or possessing more than the daily limit for quinnat salmon, but not more than 2 times that daily limit | 250 |
 | [r 17(3)](#DLM5789950) | Taking or possessing more than 2 times the daily limit for quinnat salmon, but not more than 3 times that daily limit | 500 |
 | [r 18(1)](#DLM3630130) | Taking or possessing undersize fish | 250 |
@@ -6574,8 +6677,8 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | --- | --- | --- |
 | [r 78(4)](#DLM5789997) | Taking or possessing more than the combined daily limit for finfish from or in Central FMA, but not more than 2 times that daily limit | 250 |
 | [r 78(4)](#DLM5789997) | Taking or possessing more than 2 times the combined daily limit for finfish from or in Central FMA, but not more than 3 times that daily limit | 500 |
-| [r 78(4)](#DLM5789997) | Taking or possessing more than the daily limit for a species of finfish specified in [Part 3](#LMS691726) of Schedule 7 from or in Central FMA, but not more than 2 times that daily limit | 250 |
-| [r 78(4)](#DLM5789997) | Taking or possessing more than 2 times the daily limit for a species of finfish specified in [Part 3](#LMS691726) of Schedule 7 from or in Central FMA, but not more than 3 times that daily limit | 500 |
+| [r 78(4)](#DLM5789997) | Taking or possessing more than the daily limit for a species of finfish from or in Central FMA, but not more than 2 times that daily limit | 250 |
+| [r 78(4)](#DLM5789997) | Taking or possessing more than 2 times the daily limit for a species of finfish from or in Central FMA, but not more than 3 times that daily limit | 500 |
 | [r 81A(2)](#LMS691402) | Taking or possessing more than the daily limit for blue cod from or in fishery management area 8—Central (Egmont), but not more than 2 times that daily limit | 250 |
 | [r 81A(2)](#LMS691402) | Taking or possessing more than 2 times the daily limit for blue cod from or in fishery management area 8—Central (Egmont), but not more than 3 times that daily limit | 500 |
 | [r 82(1)](#DLM5790009) | Taking or possessing undersize snapper | 250 |
@@ -6589,6 +6692,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 3: amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Schedule 19 Part 3: amended, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Schedule 19 Part 3: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 3: amended, on 21 February 2014, by [regulation 15(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907232) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
@@ -6603,8 +6707,8 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | --- | --- | --- |
 | [r 92(4)](#DLM5790017) | Taking or possessing more than the combined daily limit for finfish from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
 | [r 92(4)](#DLM5790017) | Taking or possessing more than 2 times the combined daily limit for finfish from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
-| [r 92(4)](#DLM5790017) | Taking or possessing more than the daily limit for a species of finfish specified in [Part 3](#LMS691732) of Schedule 8 from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
-| [r 92(4)](#DLM5790017) | Taking or possessing more than 2 times the daily limit for a species of finfish specified in [Part 3](#LMS691732) of Schedule 8 from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
+| [r 92(4)](#DLM5790017) | Taking or possessing more than the daily limit for a species of finfish from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
+| [r 92(4)](#DLM5790017) | Taking or possessing more than 2 times the daily limit for a species of finfish from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
 | [r 95A(2)](#LMS691417) | Taking or possessing more than the daily limit for blue cod from or in Challenger (East) area, but not more than 2 times that daily limit | 250 |
 | [r 95A(2)](#LMS691417) | Taking or possessing more than 2 times the daily limit for blue cod from or in the Challenger (East) area, but not more than 3 times that daily limit | 500 |
 | [r 96(2)](#DLM5790028) | Taking or possessing more than the daily limit for snapper in Marlborough Sounds area, but not more than 2 times that daily limit | 250 |
@@ -6626,6 +6730,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 4: amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Schedule 19 Part 4: amended, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Schedule 19 Part 4: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 4: amended, on 1 July 2020, by [regulation 25(3)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
@@ -6644,8 +6749,8 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | [r 117(4)](#DLM5790052) | Taking or possessing more than 2 times the combined daily limit for finfish from or in South-East FMA, but not more than 3 times that daily limit | 500 |
 | [r 117(4)](#DLM5790052) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in South-East FMA, but not more than 2 times that daily limit | 250 |
 | [r 117(4)](#DLM5790052) | Taking or possessing more than 2 times the daily limit for hapuku/bass and kingfish from or in South-East FMA, but not more than 3 times that daily limit | 500 |
-| [r 117(4)](#DLM5790052) | Taking or possessing more than the daily limit for a species of finfish specified in [Part 3](#LMS691738) of Schedule 9 from or in South-East FMA, but not more than 2 times that daily limit | 250 |
-| [r 117(4)](#DLM5790052) | Taking or possessing more than 2 times the daily limit for a species of finfish specified in [Part 3](#LMS691732) of Schedule 9 from or in South-East FMA, but not more than 3 times that daily limit | 500 |
+| [r 117(4)](#DLM5790052) | Taking or possessing more than the daily limit for a species of finfish from or in South-East FMA, but not more than 2 times that daily limit | 250 |
+| [r 117(4)](#DLM5790052) | Taking or possessing more than 2 times the daily limit for a species of finfish from or in South-East FMA, but not more than 3 times that daily limit | 500 |
 | [r 119A(2)](#LMS691550) | Taking or possessing more than the daily limit for blue cod from or in the Kaikoura–North Canterbury area, but not more than 2 times that daily limit | 250 |
 | [r 119A(2)](#LMS691550) | Taking or possessing more than 2 times the daily limit for blue cod from or in the Kaikoura–North Canterbury area, but not more than 3 times that daily limit | 500 |
 | [r 120(2)](#DLM5790060) | Taking or possessing more than the daily limit for shellfish in East Otago taiapure, but not more than 2 times that daily limit | 250 |
@@ -6690,6 +6795,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 5: amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Schedule 19 Part 5: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 5: amended, on 1 July 2020, by [regulation 25(4)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Schedule 19 Part 5: amended, on 1 July 2020, by [regulation 25(5)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
@@ -6711,8 +6817,8 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | [r 141(4)](#DLM5790084) | Taking or possessing more than 2 times the combined daily limit for finfish from or in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
 | [r 141(4)](#DLM5790084) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in Southland and Sub-Antarctic FMA, but not more than 2 times that daily limit | 250 |
 | [r 141(4)](#DLM5790084) | Taking or possessing more than 2 times the daily limit for hapuku/bass and kingfish from or in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
-| [r 141(4)](#DLM5790084) | Taking or possessing more than the daily limit for a species of finfish specified in [Part 3](#LMS691744) of Schedule 11 from or in Southland and Sub-Antarctic FMA, but not more than 2 times that daily limit | 250 |
-| [r 141(4)](#DLM5790084) | Taking or possessing more than 2 times the daily limit for a species of finfish specified in [Part 3](#LMS691744) of Schedule 11 from or in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
+| [r 141(4)](#DLM5790084) | Taking or possessing more than the daily limit for a species of finfish from or in Southland and Sub-Antarctic FMA, but not more than 2 times that daily limit | 250 |
+| [r 141(4)](#DLM5790084) | Taking or possessing more than 2 times the daily limit for a species of finfish from or in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
 | [r 144(3)](#DLM3630411) | Taking or possessing more than the daily limit for mussels in Southland FMA, but not more than 2 times that daily limit | 250 |
 | [r 144(3)](#DLM3630411) | Taking or possessing more than 2 times the daily limit for mussels in Southland FMA, but not more than 3 times that daily limit | 500 |
 | [r 145(2)](#DLM3630412) | Taking or possessing not more than 10 scallops from or in Southland FMA during closed season | 250 |
@@ -6720,10 +6826,10 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | [r 145(5)](#DLM3630412) | Taking or possessing more than 2 times the daily limit for scallops in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
 | [r 145A(2)](#LMS691555) | Taking or possessing more than the daily limit for blue cod from or in Paterson Inlet (Whaka a Te Wera), but not more than 2 times that daily limit | 250 |
 | [r 145A(2)](#LMS691555) | Taking or possessing more than 2 times the daily limit for blue cod from or in Paterson Inlet (Whaka a Te Wera), but not more than 3 times that daily limit | 500 |
-| [r 146(3)](#DLM3630410) | Taking or possessing more than daily limit for species of fish or shellfish specified in [Schedule 12](#DLM5790150) from Fiordland (Te Moana o Atawhenua) marine area, but not more than 2 times that daily limit | 250 |
-| [r 146(3)](#DLM3630410) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish specified in [Schedule 12](#DLM5790150) from Fiordland (Te Moana o Atawhenua) marine area, but not more than 3 times that daily limit | 500 |
-| [r 147(3)](#DLM5790096) | Taking or possessing more than the daily limit for species of fish or shellfish specified in [Schedule 13](#DLM5790151) from internal waters of Fiordland, but not more than 2 times that daily limit | 250 |
-| [r 147(3)](#DLM5790096) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish specified in [Schedule 13](#DLM5790151) from internal waters of Fiordland, but not more than 3 times that daily limit | 500 |
+| [r 146(3)](#DLM3630410) | Taking or possessing more than daily limit for species of fish or shellfish from Fiordland (Te Moana o Atawhenua) marine area, but not more than 2 times that daily limit | 250 |
+| [r 146(3)](#DLM3630410) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish from Fiordland (Te Moana o Atawhenua) marine area, but not more than 3 times that daily limit | 500 |
+| [r 147(3)](#DLM5790096) | Taking or possessing more than the daily limit for species of fish or shellfish from internal waters of Fiordland, but not more than 2 times that daily limit | 250 |
+| [r 147(3)](#DLM5790096) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish from internal waters of Fiordland, but not more than 3 times that daily limit | 500 |
 | [r 147A(2)](#DLM6702322) | Taking or possessing more than 1 but not more than 2 blue cod from the internal waters of Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound | 250 |
 | [r 147A(2)](#DLM6702322) | Taking or possessing more than 2 but not more than 3 blue cod from the internal waters of Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound | 500 |
 | [r 148(1)](#DLM5790099) | Using or possessing a set net with undersized net mesh | 250 |
@@ -6743,6 +6849,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 6: amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Schedule 19 Part 6: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 6: amended, on 20 December 2015, by [regulation 18(5)-(7)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645873) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 
@@ -7079,13 +7186,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Fisheries Amendment Act 2022 (2022 No 56): [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993)
+Fisheries Amendment Act 2022 (2022 No 56): [sections 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993), [25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096)
 
 [Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666338) (SL 2022/96)
 
 [Fisheries (Amateur Fishing) Amendment Regulations 2022](../2022/42-fisheries-amateur-fishing-amendment-regulations-2022.md#LMS643069) (SL 2022/42)
-
-[Fisheries (Amateur Fishing) Amendment Regulations 2021](../2021/353-fisheries-amateur-fishing-amendment-regulations-2021.md#LMS576122) (SL 2021/353)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 23](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509158), [24](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473706)
 
