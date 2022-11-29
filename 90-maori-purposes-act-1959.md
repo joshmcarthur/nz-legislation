@@ -9,9 +9,9 @@ assent: "1959-10-21"
 
 # Maori Purposes Act 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/90-maori-purposes-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/90-maori-purposes-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/90-maori-purposes-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/90/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/90-maori-purposes-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/90-maori-purposes-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/90-maori-purposes-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/90/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 29 November 2022
 
 **Assent:** 22 October 1959
 
@@ -50,9 +50,10 @@ In this Part, unless the context otherwise requires,—
 **adjoining waters forming part of the Lake** means—
 
 - (a) the Poutu inflow, being the water between Lake Rotoaira and the Poutu Dam; and
-- (b) the waters forming part of the Wairehau Canal for a distance of approximately 685 metres from Lake Rotoaira to the first hurdle; and
+- (b) the waters forming part of the Wairehu Canal for a distance of approximately 685 metres from Lake Rotoaira to the first hurdle; and
 - (c) the waters between Lake Rotoaira and the Tokaanu intake tunnel; and
-- (d) the waters that from time to time cover lands adjoining Lake Rotoaira resulting from any rise in the level of the Lake
+- (d) the waters that from time to time cover lands adjoining Lake Rotoaira resulting from any rise in the level of the Lake; and
+- (e) those portions of the natural tributaries of Lake Rotoaira situated within the area bounded by longitude 175°42.000′E, State Highway 46, and State Highway 47
 
 **entry permit** means an entry permit issued by or on behalf of the Trustees under [section 4](#DLM323854)
 
@@ -60,76 +61,87 @@ In this Part, unless the context otherwise requires,—
 
 **the Rotoaira Trust** means the trust created by the Maori Land Court on 6 December 1956 in respect of Lake Rotoaira
 
-**stipendiary ranger**  means an employee of the Department of Internal Affairs or of the responsible Ministry who holds a warrant of appointment as an officer under [section 198](../1996/88-fisheries-act-1996.md#DLM398603) of the Fisheries Act 1996 or as a ranger under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
+**stipendiary ranger** means a person who—
 
-**the Trustees**  means the Trustees of Lake Rotoaira appointed by the Maori Land Court on 6 December 1956 pursuant to section 438 of the Maori Affairs Act 1953; and includes their successors; and also includes the committee of management of any body corporate incorporated under [Part 13](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292146) of Te Ture Whenua Maori Act 1993 to which the powers and duties of the Trustees may at any time be assigned
+- (a) holds a warrant of appointment as an officer under [section 198](../1996/88-fisheries-act-1996.md#DLM398603) of the Fisheries Act 1996 or as a ranger under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), or is a warranted officer under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); and
+- (b) is an employee of the department responsible for the administration of the applicable Act
+
+**Taupo District** means the district described in the [Taupo District Order 1983](../../../secondary-legislation/pco-drafted/1983/287-taupo-district-order-1983.md#DLM94184)
+
+**the Trustees** means the Trustees of Lake Rotoaira appointed by the Maori Land Court on 6 December 1956 pursuant to section 438 of the Maori Affairs Act 1953; and includes their successors; and also includes the committee of management of any body corporate incorporated under [Part 13](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292146) of Te Ture Whenua Maori Act 1993 to which the powers and duties of the Trustees may at any time be assigned
 
 **warden** means a warden appointed by the Trustees under [section 7](#DLM323867).
 
 <details><summary>Amendment history</summary>
 
 - Section 3 **adjoining waters forming part of the Lake**: inserted, on 21 December 1977, by [section 9(1)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 3 **adjoining waters forming part of the Lake** paragraph (b): amended, on 29 November 2022, by [section 15(1)](../2022/73-maori-purposes-act-2022.md#LMS585951) of the Māori Purposes Act 2022 (2022 No 73).
+- Section 3 **adjoining waters forming part of the Lake** paragraph (e): inserted, on 29 November 2022, by [section 15(2)](../2022/73-maori-purposes-act-2022.md#LMS585951) of the Māori Purposes Act 2022 (2022 No 73).
 - Section 3 **the Lake**: substituted, on 21 December 1977, by [section 9(2)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 3 **the said stream**: repealed, on 21 December 1977, by [section 9(3)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 3 **stipendiary ranger**: amended, on 1 October 2001, pursuant to [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
-- Section 3 **stipendiary ranger**: amended, on 1 July 1995, pursuant to [section 6(1)(b)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 3 **stipendiary ranger**: replaced, on 29 November 2022, by [section 15(3)](../2022/73-maori-purposes-act-2022.md#LMS585951) of the Māori Purposes Act 2022 (2022 No 73).
+- Section 3 **Taupo District**: inserted, on 29 November 2022, by [section 15(4)](../2022/73-maori-purposes-act-2022.md#LMS585951) of the Māori Purposes Act 2022 (2022 No 73).
 - Section 3 **the Trustees**: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 
 </details>
 
 <a id="DLM323854"></a>
 
-#### 4 Permit required to enter on lake or fish in lake or stream
+#### 4 Permit required to enter Lake or fish in Lake
 
-(1) Except as provided in subsection (7), no person shall enter or remain in or upon any part of the Lake, unless he is the holder of an entry permit for the time being in force.
+(1) Except as provided in subsection (9), a person must not enter or remain in or on any part of the Lake, unless the person holds a current entry permit.
 
-(2) No person shall fish for or take trout or other fish of any kind in or from the Lake, unless he is the holder of an entry permit for the time being in force authorising him to enter on the Lake for the purpose of fishing and also a trout-fishing licence for the time being in force issued in respect of the Taupo Trout Fishing District pursuant to regulations made under any Act:
+(2) A person must not fish or take fish from the Lake unless the person holds—
 
-provided that the foregoing provisions of this subsection, in their application to persons who are beneficial owners under the Trust or who have beneficial interests in land bounded by the Lake or in the bed of the Lake, shall be read subject to the provisions of any regulations made pursuant to paragraph (d) of subsection (2) of [section 15](#DLM323875).
+- (a) a current entry permit that authorises fishing; and
+- (b) if the person fishes for or takes trout from the Lake, a current trout-fishing licence issued in respect of the Taupo District under regulations made under any Act.
 
-(3) The Trustees or their agents may from time to time issue entry permits authorising the holders to enter in and upon the Lake.
+(3) The application of subsection (2) to persons who are beneficial owners under the Rotoaira Trust or who have beneficial interests in land bounded by the Lake or in the bed of the Lake is subject to any regulations made under [section 15(2)(d)](#DLM323875).
 
-(4) The Trustees may from time to time prescribe the conditions under which any person or persons shall be permitted to enter in and upon the Lake and the purposes for which that entry may be made. No person to whom an entry permit is issued shall enter or remain in or upon the Lake in breach of those conditions or for any purposes other than those for which the permit was issued.
+(4) The Trustees or their agents may issue entry permits authorising the holders to enter in and on the Lake.
 
-(5) The Trustees, in their discretion, may—
+(5) The Trustees may state—
 
-- (a) decide the number of entry permits that may from time to time be issued:
+- (a) the conditions under which a person is permitted to enter in or on the Lake; and
+- (b) the purposes for which they may enter.
+
+(6) The holder of an entry permit must not enter or remain in or on the Lake—
+
+- (a) in breach of those conditions; or
+- (b) for any purpose other than a purpose for which the permit was issued.
+
+(7) The Trustees, in their discretion, may—
+
+- (a) decide the number of entry permits that may be issued:
 - (b) refuse to issue an entry permit to any person:
-- (c) revoke the entry permit of any person who commits a breach of any condition on which the permit was issued or enters or remains in or upon the Lake for any purpose other than a purpose for which the permit was issued.
+- (c) revoke the entry permit of any person who—
+  - (i) breaches any condition on which the permit was issued; or
+  - (ii) enters or remains in or on the Lake for any purpose other than a purpose for which the permit was issued.
 
-(6) Every person whose entry permit is revoked shall, on demand, surrender it to the Trustees or their agent or to any warden.
+(8) If an entry permit is revoked, the holder must, on demand, surrender it to the Trustees or their agent or to any warden.
 
-(7) The following persons may enter in and upon the Lake without being the holder of an entry permit, namely:
+(9) The following persons may enter in and on the Lake without holding an entry permit:
 
-- (a) any Trustee:
-- (b) any warden:
-- (c) any other person in the bona fide employment of the Trustees:
-- (d) any constable:
-- (e) any stipendiary ranger:
-- (f) any beneficial owner under the Rotoaira Trust authorised so to enter by written authority of the Trustees or their agent:
-- (g) *\[Repealed\]*
-- (h) any person authorised to enter on land by [sections 110](../1981/35-public-works-act-1981.md#DLM46996) and [111](../1981/35-public-works-act-1981.md#DLM46998) of the Public Works Act 1981 or by [section 53](../2002/12-cadastral-survey-act-2002.md#DLM142605) of the Cadastral Survey Act 2002, which authorise the entry on land for purposes of survey:
-- (i) any person engaged, either directly or indirectly, in the planning, preparation, construction, maintenance, or operation of any public work within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), or in carrying out any investigation for the purposes of any proposed such work:
-- (j) any officer of Te Puni Kōkiri entering in the course of his duties as such:
-- (k) any Judge of the Maori Land Court entering in the exercise of his office as such:
-- (l) any officer, employee, or agent of a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986 that is a generator of electricity or of a mixed ownership model company (within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989) that is a generator of electricity.
+- (a) a Trustee:
+- (b) a warden:
+- (c) another person in the bona fide employment of the Trustees:
+- (d) a constable:
+- (e) a stipendiary ranger:
+- (f) a beneficial owner under the Rotoaira Trust authorised to enter by written authority of the Trustees or their agent:
+- (g) a trustee of Motuopuhi Māori Reservation and their invitees (but entry to the waters described in paragraph (b), (c), or (e) of the definition of adjoining waters forming part of the Lake is not permitted without holding an entry permit):
+- (h) a person authorised to enter on land by [section 110](../1981/35-public-works-act-1981.md#DLM46996) or [111](../1981/35-public-works-act-1981.md#DLM46998) of the Public Works Act 1981 or by [section 53](../2002/12-cadastral-survey-act-2002.md#DLM142605) of the Cadastral Survey Act 2002, which authorise the entry on land for purposes of survey:
+- (i) a person engaged, either directly or indirectly, in the planning, preparation, construction, maintenance, or operation of any public work within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), or in carrying out any investigation for the purposes of any proposed such work:
+- (j) an officer of Te Puni Kōkiri entering in the course of their duties:
+- (k) a Judge of the Maori Land Court entering to perform the functions of their office:
+- (l) an officer, employee, or agent of—
+  - (i) a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986 that is a generator of electricity; or
+  - (ii) a mixed ownership model company within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989 that is a generator of electricity.
+
+(10) To avoid doubt, a right of entry under subsection (9) does not authorise fishing or the taking of fish.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1): amended, on 21 December 1977, by [section 9(4)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 4(2): amended, on 21 December 1977, by [section 9(4)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 4(2) proviso: amended, on 21 December 1977, by [section 9(4)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 4(3): amended, on 21 December 1977, pursuant to [section 9(4)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 4(4): amended, on 21 December 1977, by [section 9(4)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 4(5)(c): amended, on 21 December 1977, by [section 9(4)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 4(7): amended, on 21 December 1977, by [section 9(4)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 4(7)(g): repealed, on 28 October 1965, by [section 11](../1965/121-maori-purposes-act-1965.md#DLM374008) of the Maori Purposes Act 1965 (1965 No 121).
-- Section 4(7)(h): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
-- Section 4(7)(h): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
-- Section 4(7)(i): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
-- Section 4(7)(j): amended, on 1 January 1992, pursuant to [section 9(3)(a)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 4(7)(l): substituted, on 14 May 1999, by [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of the Electricity Industry Reform Act 1998 (1998 No 88).
-- Section 4(7)(l): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 4: replaced, on 29 November 2022, by [section 16](../2022/73-maori-purposes-act-2022.md#LMS585953) of the Māori Purposes Act 2022 (2022 No 73).
 
 </details>
 
@@ -233,10 +245,11 @@ Every person commits an offence against this Part who does any act in contravent
 
 #### 11 Penalty for offences
 
-Every person who commits an offence against this Part is liable on conviction to a fine not exceeding $100.
+Every person who commits an offence against this Part is liable on conviction to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 11: amended, on 29 November 2022, by [section 17](../2022/73-maori-purposes-act-2022.md#LMS585954) of the Māori Purposes Act 2022 (2022 No 73).
 - Section 11: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -266,11 +279,12 @@ From any fines recovered in proceedings for offences against this Part there sha
 The operation of the Conservation Act 1987, in its application to the Lake, is hereby modified as follows:
 
 - (a) [section 26ZO](../1987/65-conservation-act-1987.md#DLM106019) of that Act shall not apply:
-- (b) [section 26R(4)(b)](../1987/65-conservation-act-1987.md#DLM105734) of that Act shall apply as if the Trustees were a Fish and Game Council established under that Act, and the words “the area” in that provision were the words “the Lake”.
+- (b) [section 26R(4)](../1987/65-conservation-act-1987.md#DLM105734) of that Act shall apply as if the Trustees were a Fish and Game Council established under that Act, and the words “the area” in that provision were the words “the Lake”.
 
 <details><summary>Amendment history</summary>
 
 - Section 14: substituted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 14(b): amended, on 29 November 2022, by [section 18](../2022/73-maori-purposes-act-2022.md#LMS585955) of the Māori Purposes Act 2022 (2022 No 73).
 
 </details>
 
@@ -286,15 +300,12 @@ The operation of the Conservation Act 1987, in its application to the Lake, is h
 - (b) prescribing the form of entry permits:
 - (c) prescribing the manner in which the conditions of entry permits may be altered by the Trustees:
 - (d) prescribing the extent to which beneficial owners under the Trust and persons having a beneficial interest in any land bordering on the Lake or in the bed of the Lake may fish in and upon the Lake:
-- (e) empowering the Trustees from time to time to fix the daily limits of numbers and types of fish to be taken in the Lake, and to specify the size, type, and numbers of fish that may be taken during any given period:
-
-  provided that the Trustees shall not be entitled, pursuant to any such regulations, to fix a limit of numbers and types of fish that may be taken on any day or during any period in excess of the limit in that behalf for the time being fixed in respect of the Taupo Trout Fishing District by regulations made under any Act:
-
-  provided also that the Trustees shall not be entitled, pursuant to any such regulations, to fix a size limit of fish that may be taken which differs from the limit in that behalf for the time being fixed in respect of the Taupo Trout Fishing District by regulations made under any Act:
-
+- (e) empowering the Trustees to—
+  - (i) fix the daily limits of numbers and types of fish that may be taken in the Lake; and
+  - (ii) specify the size, type, and numbers of fish that may be taken during any given period:
 - (f) prescribing the powers of wardens and stipendiary rangers:
 - (g) prescribing the manner in which the Trustees shall give public notice of the number of entry permits that may from time to time be issued, the fees payable for entry permits, the conditions on which entry permits are issued and any alterations in those conditions, and such other matters as are specified in the regulations:
-- (h) prescribing fines not exceeding $100 for offences against the regulations.
+- (h) prescribing fines not exceeding $5,000 for offences against the regulations.
 
 (3) No regulations made under this section shall be deemed to be invalid solely on the ground that they delegate to the Trustees any powers, including the power from time to time to impose or vary limits as to the size, species, and number of the fish that may be taken from the Lake during any prescribed period, or any other matters affecting the management and control of the Lake.
 
@@ -329,7 +340,8 @@ The operation of the Conservation Act 1987, in its application to the Lake, is h
 
 - Section 15(2)(a): amended, on 21 December 1977, by [section 9(4)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 15(2)(d): substituted, on 21 December 1977, by [section 9(4)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 15(2)(e): amended, on 21 December 1977, by [section 9(4)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 15(2)(e): replaced, on 29 November 2022, by [section 19(1)](../2022/73-maori-purposes-act-2022.md#LMS585956) of the Māori Purposes Act 2022 (2022 No 73).
+- Section 15(2)(h): amended, on 29 November 2022, by [section 19(2)](../2022/73-maori-purposes-act-2022.md#LMS585956) of the Māori Purposes Act 2022 (2022 No 73).
 - Section 15(3): amended, on 21 December 1977, by [section 9(4)](../1977/103-maori-purposes-act-1977.md#DLM9061) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 15(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 15(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -590,37 +602,23 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
+Māori Purposes Act 2022 (2022 No 73): [Part 2](../2022/73-maori-purposes-act-2022.md#LMS585958)
 
-Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Cadastral Survey Act 2002 (2002 No 12): [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638)
-
-Electricity Industry Reform Act 1998 (1998 No 88): [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
-
-Fisheries Act 1996 (1996 No 88): [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971)
-
-Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): [section 6(1)(b)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838)
-
 Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
-
-Ministry of Maori Development Act 1991 (1991 No 145): [section 9(3)(a)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786)
 
 Conservation Law Reform Act 1990 (1990 No 31): section 37
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
-
-Public Works Act 1981 (1981 No 35): [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604)
 
 Maori Purposes Act 1978 (1978 No 70): [section 2(2)(a)](../1978/70-maori-purposes-act-1978.md#DLM24074)
 
 Maori Purposes Act 1977 (1977 No 103): [sections 9](../1977/103-maori-purposes-act-1977.md#DLM9061), [10](../1977/103-maori-purposes-act-1977.md#DLM9066)
 
 Maori Affairs Amendment Act 1967 (1967 No 124): sections 73(2)(d), 141(2)(b)
-
-Maori Purposes Act 1965 (1965 No 121): [section 11](../1965/121-maori-purposes-act-1965.md#DLM374008)
 
 Maori Purposes Act 1963 (1963 No 123): [section 7(3)](../1963/123-maori-purposes-act-1963.md#DLM349937)
 
