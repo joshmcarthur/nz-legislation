@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Courts Security Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2022-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 14 October 1999
 
@@ -900,12 +900,13 @@ A court security officer may not exercise any of the powers or duties in [sectio
 - (a) a court security officer who is exercising any of the powers or duties in [sections 12 to 23](#DLM43421) or [26](#DLM43437) or [28](#DLM43440); or
 - (b) a person who is helping a court security officer to exercise any such power or duty.
 
-(2) A person who commits an offence against this section is liable on conviction by a court presided over by a District Court Judge or 2 or more justices to a fine not exceeding $300 or to imprisonment for a term not exceeding 3 months.
+(2) A person who commits an offence against this section is liable on conviction to a fine not exceeding $300 or to imprisonment for a term not exceeding 3 months.
 
 1957 No 87 [s 192(9)](../1957/87-summary-proceedings-act-1957.md#DLM313771)
 
 <details><summary>Amendment history</summary>
 
+- Section 30(2): amended, on 30 November 2022, by [section 22](../2022/75-statutes-amendment-act-2022.md#LMS600072) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 30(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1047,11 +1048,11 @@ Every Police officer has and may exercise all or any of the powers and duties gi
 
 2014 No 71 [s 4](../2014/71-passports-amendment-act-2014.md#DLM6316025)
 
-2023-01-01
+2024-11-26
 
 [Courts Security Act 1999](#DLM43063)
 
-Section 37 and Schedule to be repealed; see s 37(6)
+Section 37 and Schedule to be repealed; see s 37(6). note: Section 3 of COVID-19 Public Health Response Act 2020 was replaced by section 4 of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022. The repeal date of the COVID-19 Public Health Response Act 2020 is now close of date that is 2 years after Royal assent of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 was assented, which was 25 November 2022 (Doreen 8/12/22)
 
 <details><summary>Amendment history</summary>
 
@@ -1257,6 +1258,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 8](../2022/75-statutes-amendment-act-2022.md#LMS600073)
 
 COVID-19 Response (Courts Safety) Legislation Bill (2022 No 16): [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839)
 
