@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Infrastructure Funding and Financing Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 6 August 2020
 
@@ -45,12 +45,25 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Purpose
 
-The purpose of this Act is to provide a funding and financing model for the provision of infrastructure for housing and urban development, that—
+(1) The purpose of this Act is to provide a funding and financing model for the provision of infrastructure for urban development, that—
 
 - (a) supports the functioning of urban land markets; and
 - (b) reduces the impact of local authority financing and funding constraints; and
 - (c) supports community needs; and
 - (d) appropriately allocates the costs of infrastructure.
+
+(2) In this section, **urban development** includes—
+
+- (a) development of housing, including public housing and community housing, affordable housing, homes for first-home buyers, and market housing:
+- (b) development and renewal of urban environments, whether or not this includes housing development:
+- (c) development of related commercial, industrial, community, or other amenities, infrastructure, facilities, services, or works.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1): amended, on 30 November 2022, by [section 62(1)](../2022/75-statutes-amendment-act-2022.md#LMS600150) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 3(2): inserted, on 30 November 2022, by [section 62(2)](../2022/75-statutes-amendment-act-2022.md#LMS600150) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS235099"></a>
 
@@ -3143,6 +3156,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 20](../2022/75-statutes-amendment-act-2022.md#LMS600151)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
