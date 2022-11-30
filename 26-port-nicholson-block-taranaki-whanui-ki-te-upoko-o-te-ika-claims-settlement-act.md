@@ -9,9 +9,9 @@ assent: "2009-08-04"
 
 # Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/26/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/26/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 4 August 2009
 
@@ -181,7 +181,7 @@ In this Act, unless the context requires another meaning,—
   - (i) the schedules of and any attachments to the deed; and
   - (ii) any amendments to the deed or its schedules and attachments
 
-**deferred selection property** means a property described in subpart H of Part 4 of the provisions schedule of the deed of settlement
+**deferred selection property** means a property described in subpart H or subpart I of Part 4 of the provisions schedule of the deed of settlement
 
 **Director-General** means the Director-General of Conservation
 
@@ -301,6 +301,7 @@ In this Act, unless the context requires another meaning,—
 
 - Section 7 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 7 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 7 **deferred selection property**: amended, on 30 November 2022, by [section 90](../2022/75-statutes-amendment-act-2022.md#LMS600207) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 7 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 7 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
@@ -2344,6 +2345,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 29](../2022/75-statutes-amendment-act-2022.md#LMS600208)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
