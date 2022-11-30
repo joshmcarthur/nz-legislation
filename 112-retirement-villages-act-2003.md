@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 30 October 2003
 
@@ -712,9 +712,9 @@ that relates to a retirement village that is not registered under this Act.
 
 <a id="DLM220867"></a>
 
-#### 30 Information to be provided
+#### 30 Operator must ensure information is provided
 
-(1) Before any occupation right agreement can be entered into, the intending resident must receive—
+(1) Before any occupation right agreement can be entered into, the operator must ensure that the intending resident has received—
 
 - (a) a disclosure statement that complies with [Schedule 2](#DLM221407); and
 - (b) the residents' code of rights; and
@@ -725,6 +725,13 @@ that relates to a retirement village that is not registered under this Act.
 
 - (a) it is for the operator to prove that the intending resident received the information or advice; but
 - (b) a written acknowledgement by the intending resident that he or she has received the information is, in the absence of evidence to the contrary, sufficient proof that the resident has received the information or advice.
+
+<details><summary>Amendment history</summary>
+
+- Section 30 heading: replaced, on 30 November 2022, by [section 112(1)](../2022/75-statutes-amendment-act-2022.md#LMS600236) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 30(1): amended, on 30 November 2022, by [section 112(2)](../2022/75-statutes-amendment-act-2022.md#LMS600236) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM220868"></a>
 
@@ -3178,6 +3185,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 36](../2022/75-statutes-amendment-act-2022.md#LMS600237)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
