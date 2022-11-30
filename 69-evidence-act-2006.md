@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2022-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 4 December 2006
 
@@ -4719,29 +4719,23 @@ Every witness required to attend for examination by an order made under [section
 
 ### Periodic review of operation of Act
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 November 2022, by [section 38](../2022/75-statutes-amendment-act-2022.md#LMS600096) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
 <a id="DLM394534"></a>
 
 #### 202 Periodic review of operation of Act
 
-(1) The Minister must, as soon as practicable after 1 December 2011 or any later date set by the Minister by notice in the *Gazette*, and on at least 1 occasion during each 5-year period after that date, refer to the Law Commission for consideration the following matters:
-
-- (a) the operation of the provisions of this Act since the date of the commencement of this section or the last consideration of those provisions by the Law Commission, as the case requires:
-- (b) whether those provisions should be retained or repealed:
-- (c) if they should be retained, whether any amendments to this Act are necessary or desirable.
-
-(2) The Law Commission must report on those matters to the Minister within 2 years of the date on which the reference occurs.
-
-(3) The Minister—
-
-- (a) may not set a date later than 1 December 2011 for the commencement of the initial periodic review of this Act under subsection (1) unless the Minister is satisfied that, because of the limited number of cases concerning the provisions of this Act decided by the senior courts of New Zealand or for any other reason, it is appropriate to defer the date of the initial periodic review; and
-- (b) must not set a date later than 1 December 2014 under subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 202(2): amended, on 8 January 2017, by [section 37](../2016/44-evidence-amendment-act-2016.md#DLM6922300) of the Evidence Amendment Act 2016 (2016 No 44).
-- Section 202(3)(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 202: repealed, on 30 November 2022, by [section 38](../2022/75-statutes-amendment-act-2022.md#LMS600096) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
+
+*\[Repealed\]*
 
 ### Transitional provisions
 
@@ -5292,6 +5286,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 15](../2022/75-statutes-amendment-act-2022.md#LMS600097)
 
 Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): [section 14](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618388)
 
