@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 8 December 1998
 
@@ -1612,7 +1612,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - (n) prohibiting or restricting, subject to the erection of the prescribed signs, the parking of heavy motor vehicles, or any specified class or description of heavy motor vehicle, on any specified road during specified hours or for a period that exceeds a specified period:
 - (o) prescribing the use of parking places and transport stations, which includes (but is not limited to)—
   - (i) specifying the vehicles or classes of vehicle that may be entitled to use any parking place or transport station:
-  - (ii) reserving any specified parking place or transport station for use, either generally or at specified times, only by members of the judiciary, medical practitioners, members of the diplomatic corps or consular corps, or disabled persons as defined in [section 2](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436795) of the Disabled Persons Community Welfare Act 1975:
+  - (ii) reserving any specified parking place or transport station for use, either generally or at specified times, only by members of the judiciary, health practitioners, members of the diplomatic corps or consular corps, or disabled persons as defined in [section 2](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436795) of the Disabled Persons Community Welfare Act 1975:
   - (iii) if in the relevant road controlling authority's opinion it would be reasonable to reserve parking places or transport stations for use by persons who reside in the vicinity,—
     - (A) reserving specified parking places or transport stations for those persons to use, either generally or at specified times; and
     - (B) setting the fees that those persons must pay to the relevant road controlling authority, whether annual or otherwise, for the use of those parking places or transport stations (provided that the fees do not exceed the reasonable cost to the relevant road controlling authority of the service involved in granting a permit to park in any parking place or transport station, collecting fees, or otherwise in relation to the reserving of any parking place or transport station):
@@ -1727,6 +1727,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - Section 22AB(1)(m): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(n): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(o): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)(o)(ii): amended, on 30 November 2022, by [section 64](../2022/75-statutes-amendment-act-2022.md#LMS600153) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 22AB(1)(p) heading: added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(p): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(q): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -5017,8 +5018,8 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
@@ -5373,11 +5374,11 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 (2) *\[Repealed\]*
 
-(3) In the case of a blood specimen taken under [section 72](#DLM434833), an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post by registered post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure.
+(3) In the case of a blood specimen taken under [section 72](#DLM434833), an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure.
 
 (4) In the case of a blood specimen taken under [section 73](#DLM434836), the health practitioner or medical officer by whom the specimen was taken must,—
 
-- (a) within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure; and
+- (a) within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure; and
 - (b) if, at the time the blood specimen is taken, there is more than 1 approved laboratory, give the Commissioner a written notification—
   - (i) identifying the approved laboratory to whom the blood specimen was (or is being) delivered or posted; and
   - (ii) naming the person from whom the blood specimen was taken.
@@ -5387,7 +5388,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - (a) the person (or the person's solicitor or counsel) may apply to the Commissioner in accordance with subsection (7); and
 - (b) if the application complies with subsection (7),—
   - (i) the Commissioner, or a person authorised for the purpose by the Commissioner, must forward a copy of the application to the approved laboratory to whom the blood specimen taken from the person was delivered or posted under subsection (3) or subsection (4); and
-  - (ii) that laboratory must send by registered post, personal delivery, or delivery by courier the blood specimen, held for the purpose, to the private analyst specified in the application.
+  - (ii) that laboratory must send by post, personal delivery, or delivery by courier the blood specimen, held for the purpose, to the private analyst specified in the application.
 
 (6) If an application under subsection (5) does not comply with subsection (7), the Commissioner or authorised person may refuse to forward a copy of the application to the approved laboratory.
 
@@ -5409,14 +5410,17 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 - Section 74(1): substituted, on 5 November 2011, by [section 35(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(2): repealed, on 5 November 2011, by [section 35(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(3): amended, on 30 November 2022, by [section 65(1)](../2022/75-statutes-amendment-act-2022.md#LMS600154) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 74(3): amended, on 5 November 2011, by [section 35(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4): amended, on 7 November 2018, by [section 13](../2016/77-land-transport-amendment-act-2016.md#DLM6984125) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 74(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 74(4)(a): amended, on 30 November 2022, by [section 65(2)](../2022/75-statutes-amendment-act-2022.md#LMS600154) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 74(4)(a): amended, on 5 November 2011, by [section 35(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4)(b): amended, on 5 November 2011, by [section 35(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4)(b)(i): substituted, on 5 November 2011, by [section 35(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(5)(b)(i): amended, on 5 November 2011, by [section 35(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(5)(b)(ii): substituted, on 5 November 2011, by [section 35(7)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(5)(b)(ii): amended, on 30 November 2022, by [section 65(3)](../2022/75-statutes-amendment-act-2022.md#LMS600154) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 74(6): amended, on 5 November 2011, by [section 35(8)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(7)(a)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 74(7)(a)(iia): inserted, on 1 December 2014, by [section 12](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735721) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
@@ -5459,16 +5463,16 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 (4) This section also applies to a certificate purporting to be signed by a health practitioner or medical officer and certifying—
 
 - (a) all the matters referred to in paragraphs (a) to (d) of subsection (2); and
-- (b) that the practitioner or medical officer sent or caused to be sent by registered post, personal delivery, or delivery by courier, on a specified date, the specimen to a specified approved laboratory in accordance with [section 74](#DLM434841); and
+- (b) that the practitioner or medical officer sent or caused to be sent by post, personal delivery, or delivery by courier, on a specified date, the specimen to a specified approved laboratory in accordance with [section 74](#DLM434841); and
 - (c) that, if at the time the blood specimen was taken more than 1 approved laboratory exists, the practitioner or medical officer has notified the Commissioner in writing of the approved laboratory to which the specimen was delivered or posted.
 
 (5) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that—
 
-- (a) a blood specimen in a sealed container was, on a specified date, delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) for analysis, and was delivered by registered post or personal delivery or delivery by courier; and
+- (a) a blood specimen in a sealed container was, on a specified date, delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) for analysis, and was delivered by post or personal delivery or delivery by courier; and
 - (b) on analysis of the blood specimen by an analyst specified in the certificate, the presence or a specified proportion of alcohol or of a drug, or both (as the case may be), was found in the specimen; and
 - (c) no such deterioration or congealing was found as would prevent a proper analysis.
 
-(6) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under [section 74](#DLM434841), a blood specimen was posted to a specified private analyst by registered post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
+(6) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under [section 74](#DLM434841), a blood specimen was posted to a specified private analyst by post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
 
 (7) For the purposes of this section, it is not necessary for the person making a certificate to specify his or her entitlement to give the certificate if the certificate indicates that the person belongs to the general category of persons who may make such a certificate.
 
@@ -5487,11 +5491,14 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - Section 75(3)(c): amended, on 7 November 2018, by [section 14(2)(b)](../2016/77-land-transport-amendment-act-2016.md#DLM6984126) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(4): amended, on 7 November 2018, by [section 14(3)](../2016/77-land-transport-amendment-act-2016.md#DLM6984126) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(4)(b): amended, on 30 November 2022, by [section 66(1)](../2022/75-statutes-amendment-act-2022.md#LMS600155) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 75(4)(b): amended, on 5 November 2011, by [section 36(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(4)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(4)(c): substituted, on 5 November 2011, by [section 36(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 75(5)(a): amended, on 30 November 2022, by [section 66(2)](../2022/75-statutes-amendment-act-2022.md#LMS600155) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 75(5)(a): amended, on 5 November 2011, by [section 36(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(5)(b): amended, on 1 November 2009, by [section 19](../2009/17-land-transport-amendment-act-2009.md#DLM2014942) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 75(6): amended, on 30 November 2022, by [section 66(3)](../2022/75-statutes-amendment-act-2022.md#LMS600155) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 75(6): amended, on 5 November 2011, by [section 36(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -11023,12 +11030,6 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 1962 No 135 [ss 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [199](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); 1993 No 88 s 33
 
-2023-07-01
-
-[Land Transport (Clean Vehicle Discount Scheme Charges) Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md)
-
-These regulations must be confirmed by an Act before the close of 30 June 2023, otherwise they will be revoked on the close of that date.
-
 **Example**
 
 |  |  |  |
@@ -11319,12 +11320,6 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 <a id="LMS375184"></a>
 
 #### 168AAB Certain orders are confirmable instruments
-
-2023-01-01
-
-[Land Transport (Railway Track User Charges) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/278-land-transport-railway-track-user-charges-regulations-2021.md#LMS518937)
-
-This is a confirmable instrument and will be revoked at the close of 31 December 2022 unless earlier confirmed by an Act of Parliament. Subpart 1A of Part 3 of the Legislation Act 2012 (which covers confirmable instruments and when they are revoked if not confirmed) continues to apply under clause 34 of Schedule 1 of the Legislation Act 2019, therefore I have not closed off this amends note (SHR/20211105)
 
 <details><summary>Amendment history</summary>
 
@@ -16163,6 +16158,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 21](../2022/75-statutes-amendment-act-2022.md#LMS600156)
 
 Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64): [Part 1](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788077)
 
