@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 11 May 2017
 
@@ -681,17 +681,23 @@ FENZ must prepare and issue a fire plan for each local area, including policies 
 
 <a id="DLM7072940"></a>
 
-#### 23 Authorised person for purposes of this Act and regulations under this Act
+#### 23 Authorised person or class of persons for purposes of this Act and regulations under this Act
 
-(1) The board may, by written notice to any person, authorise that person to perform or exercise a function, duty, or power under this Act and regulations made under this Act.
+(1) The board may, by written notice, authorise a person or class of persons to perform or exercise a function, duty, or power under this Act and regulations made under this Act.
 
-(2) The board may only authorise a person who the board is satisfied is suitably qualified or trained to perform or exercise the function, duty, or power.
+(2) The board may only authorise a person or class of persons if it is satisfied that the person or class of persons is suitably qualified or trained to perform or exercise the function, duty, or power.
 
 (3) Any authorisation made by the board is subject to any conditions or limitations specified in the notice.
 
 (4) However, the performance or exercise of a function, duty, or power by an authorised person is not invalid merely because it does not comply with the conditions specified in the notice.
 
-(5) The board may revoke an authorisation at any time by written notice to the authorised person.
+(5) The board may revoke an authorisation at any time by written notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 23: replaced, on 30 November 2022, by [section 44](../2022/75-statutes-amendment-act-2022.md#LMS600105) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 ### Delegations by board
 
@@ -743,10 +749,7 @@ FENZ must prepare and issue a fire plan for each local area, including policies 
 
 (1) The board may make appointments to roles, ranks, or positions in FENZ.
 
-(2) An appointee must be—
-
-- (a) an employee of FENZ; or
-- (b) a FENZ volunteer.
+(2) Appointees must be FENZ personnel.
 
 (3) An appointment in any role, rank, or position in FENZ may be held separately or in conjunction with any other role, rank, or position in FENZ.
 
@@ -756,6 +759,12 @@ FENZ must prepare and issue a fire plan for each local area, including policies 
 - (b) a FENZ volunteer.
 
 1975 No 42 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(2): replaced, on 30 November 2022, by [section 45](../2022/75-statutes-amendment-act-2022.md#LMS600106) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM6712739"></a>
 
@@ -1017,7 +1026,7 @@ The authorised person who is in charge of personnel responding to an emergency m
 
 - (a) enter any land, building, or structure:
 - (b) break into any building or structure that may be on fire or otherwise endangered or that is near the emergency:
-- (c) take or send any equipment or machine required to be used into, through, or upon any land, building, or structure:
+- (c) take or send any equipment or machine required to be used into, through, upon, or over any land, building, or structure:
 - (d) remove from any land, building, or structure that is on fire or otherwise endangered, or that is near the emergency, any flammable, combustible, explosive, or dangerous material found in the building or structure:
 - (e) cause any building or structure that is on fire or otherwise endangered, or that is adjacent to or in the vicinity of any building or structure that is on fire or otherwise endangered, to be pulled down or shored up (either in whole or in part):
 - (f) cause any building or structure to be pulled down or shored up (either in whole or in part) at the time of the emergency or within a reasonable time afterwards.
@@ -1032,6 +1041,12 @@ The authorised person who is in charge of personnel responding to an emergency m
 - (b) includes any personal equipment or clothing provided by FENZ.
 
 1975 No 42 [s 28(4)(b)–(e), (l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 42(2)(c): amended, on 30 November 2022, by [section 46](../2022/75-statutes-amendment-act-2022.md#LMS600107) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM6819461"></a>
 
@@ -1522,12 +1537,18 @@ FENZ and the owner or occupier of any industrial premises protected or proposed 
 
 If any industry brigade operates either on the premises for the protection of which it is maintained or outside those premises under an agreement,—
 
-- (a) the principal officer of the industry brigade may perform all the functions and duties and exercise all the powers of the person for the time being in charge of personnel under [sections 41 to 45](#DLM6819459) if—
-  - (i) no such person is present at the emergency; or
+- (a) the principal officer of the industry brigade may perform all the functions and duties and exercise all the powers of an authorised person under [sections 38 to 45](#DLM6819455) if—
+  - (i) no authorised person is present at the emergency; or
   - (ii) the principal officer is in charge in accordance with an agreement under [section 70](#DLM6888254); and
 - (b) [sections 160 to 162](#DLM6678692) apply with all necessary modifications.
 
 1975 No 42 [s 36(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 71(a): replaced, on 30 November 2022, by [section 47](../2022/75-statutes-amendment-act-2022.md#LMS600108) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM6678640"></a>
 
@@ -1596,17 +1617,18 @@ FENZ may check, and require checks to be made as to, the adequacy of firefightin
 
 #### 75 Relevant building defined for purposes of sections 76 to 79
 
-(1) In [sections 76 to 79](#DLM6678644), **relevant building** means a building or part of a building used for 1 or more of the following purposes:
+(1) In [sections 76 to 79](#DLM6678644), **relevant building** means—
 
-- (a) the gathering together, for any purpose, of 100 or more persons:
-- (b) providing employment facilities for 10 or more persons:
-- (c) providing accommodation for 6 or more persons (other than in 3 or fewer household units):
-- (d) a place where hazardous substances are present in quantities exceeding the prescribed minimum amounts, whatever the purpose for which the building is used:
-- (e) providing an early childhood education and care centre (other than in a household unit):
-- (f) providing nursing, medical, or geriatric care (other than in a household unit):
-- (g) providing specialised care for persons with disabilities (other than in a household unit):
-- (h) providing accommodation for persons under lawful detention (not being persons serving a sentence of home detention or community detention, or serving a sentence of imprisonment on home detention, or on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002):
-- (i) any other prescribed purpose.
+- (a) a building or part of a building used for 1 or more of the following purposes:
+  - (i) the gathering together, for any purpose, of 100 or more persons:
+  - (ii) providing employment facilities for 10 or more persons:
+  - (iii) providing accommodation for 6 or more persons (other than in 3 or fewer household units):
+  - (iv) providing an early childhood education and care centre (other than in a household unit):
+  - (v) providing nursing, medical, or geriatric care (other than in a household unit):
+  - (vi) providing specialised care for persons with disabilities (other than in a household unit):
+  - (vii) providing accommodation for persons under lawful detention (not being persons serving a sentence of home detention or community detention, or serving a sentence of imprisonment on home detention, or on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002):
+  - (viii) any other prescribed purpose; or
+- (b) a building or part of a building (other than a household unit) where hazardous substances are present in quantities exceeding the prescribed minimum amounts, whatever the purpose for which the building is used.
 
 (2) However, in [sections 76 to 79](#DLM6678644), **relevant building** does not include premises of a mission (as defined in [section 2(1)](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM388001) of the Diplomatic Privileges and Immunities Act 1968).
 
@@ -1616,6 +1638,7 @@ FENZ may check, and require checks to be made as to, the adequacy of firefightin
 
 <details><summary>Amendment history</summary>
 
+- Section 75(1): replaced, on 30 November 2022, by [section 48](../2022/75-statutes-amendment-act-2022.md#LMS600110) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 75(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -1630,7 +1653,7 @@ FENZ may check, and require checks to be made as to, the adequacy of firefightin
 
 (3) However, the owner of a relevant building is not required to provide or maintain an evacuation scheme for the building if—
 
-- (a) the building is used for a purpose specified in [section 75(1)(b) or (c)](#DLM6678641); and
+- (a) the building is used only for either or both of the purposes specified in [section 75(1)(a)(ii) and (iii)](#DLM6678641); and
 - (b) the building has an automatic sprinkler system; and
 - (c) the owner of the relevant building notifies FENZ, in writing and in the prescribed form (if any), that the building does not require an evacuation scheme.
 
@@ -1646,6 +1669,12 @@ FENZ may check, and require checks to be made as to, the adequacy of firefightin
 **evacuation scheme** means an evacuation scheme that complies with regulations made under [section 192(1)(b)](#DLM6888456).
 
 1975 No 42 [ss 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), [21E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 76(3)(a): replaced, on 30 November 2022, by [section 49](../2022/75-statutes-amendment-act-2022.md#LMS600111) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM6678651"></a>
 
@@ -3016,11 +3045,17 @@ FENZ and the New Zealand Defence Force must take reasonable steps to enter into 
 (1) The Chief of Defence Force has, in relation to any defence area, all the functions, duties, and powers of—
 
 - (a) the board; and
-- (b) an authorised person under [sections 41 to 45](#DLM6819459).
+- (b) an authorised person under [sections 38 to 45](#DLM6819455).
 
 (2) Subsection (1) is subject to any agreement between the Chief of Defence Force and FENZ.
 
 1975 No 42 [s 36A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 149(1)(b): amended, on 30 November 2022, by [section 50](../2022/75-statutes-amendment-act-2022.md#LMS600112) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM6819453"></a>
 
@@ -3028,9 +3063,15 @@ FENZ and the New Zealand Defence Force must take reasonable steps to enter into 
 
 (1) Every agreement entered into between the Chief of Defence Force and FENZ under [section 148](#DLM6819482) must provide for the command of a defence fire brigade and any other FENZ personnel when they are operating together, whether in a defence area or otherwise.
 
-(2) If the Chief of Defence Force has been vested with a command in accordance with subsection (1) or a defence fire brigade is operating on its own outside a defence area, the Chief of Defence Force may perform all the functions and duties and exercise all the powers of the person in charge of personnel under [sections 41 to 45](#DLM6819459).
+(2) If the Chief of Defence Force has been vested with a command in accordance with subsection (1) or a defence fire brigade is operating on its own outside a defence area, the Chief of Defence Force may perform all the functions and duties and exercise all the powers of the person in charge of personnel under [sections 38 to 45](#DLM6819455).
 
 1975 No 42 [s 36A(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 150(2): amended, on 30 November 2022, by [section 51](../2022/75-statutes-amendment-act-2022.md#LMS600113) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 ### Provision relating to Ministry of Education
 
@@ -5495,6 +5536,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [sections 44–51](../2022/75-statutes-amendment-act-2022.md#LMS600105)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
