@@ -10,9 +10,9 @@ gazetted: "2018-05-31"
 
 # Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2021-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2021
+**Version as at:** 30 November 2022
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 28th day of May 2018
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Department of Internal Affairs.
 
@@ -413,7 +413,13 @@ If FENZ requires the variation of an approved evacuation scheme under [section 7
 
 #### 23 Minimum amounts of hazardous substances
 
-The quantities of hazardous substances specified in [Schedule 3](#LMS46433) are the minimum amounts for the purposes of [section 75(1)(d)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678641) of the Act.
+The quantities of hazardous substances specified in [Schedule 3](#LMS46433) are the minimum amounts for the purposes of [section 75(1)(b)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678641) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23: amended, on 30 November 2022, by [section 53](../../../act/public/2022/75-statutes-amendment-act-2022.md#LMS600116) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS46405"></a>
 
@@ -726,7 +732,7 @@ Subclauses (4) to (8) are revoked 6 months after the expiry or revocation of the
 - (e) the occupancy of the building is changed to the extent that the building’s means of escape from fire are materially affected:
 - (f) there are changes to the place or places of safety specified in the evacuation scheme:
 - (g) there is a change of purpose or activities within the building:
-- (h) the building is no longer required to have an evacuation scheme (for example, the building is demolished or is no longer used for a purpose described in [section 75(1)(a) to (i)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678641) of the Act).
+- (h) the building is no longer required to have an evacuation scheme (for example, the building is demolished or is no longer used in a manner described in [section 75(1)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678641) of the Act).
 
 (2) A notice under subclause (1) must be in writing and be given—
 
@@ -745,6 +751,12 @@ Subclauses (4) to (8) are revoked 6 months after the expiry or revocation of the
 - (a) must be in writing; and
 - (b) must be given before the absence described in subclause (3)(a) or (b)(i) occurs; and
 - (c) must nominate an alternative contact person for the building during the absence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(1)(h): amended, on 30 November 2022, by [section 54](../../../act/public/2022/75-statutes-amendment-act-2022.md#LMS600117) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 ### Revocation
 
@@ -819,9 +831,15 @@ The buildings in respect of which [Part 1](#LMS46426) applies are as follows:
 
 <a id="LMS46433"></a>
 
-## Schedule 3 Minimum amounts of hazardous substances for purposes of section 75(1)(d) of Act
+## Schedule 3 Minimum amounts of hazardous substances for purposes of section 75(1)(b) of Act
 
 [r 23](#LMS46404)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 heading: amended, on 30 November 2022, by [section 55](../../../act/public/2022/75-statutes-amendment-act-2022.md#LMS600118) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS46430"></a>
 
@@ -886,7 +904,7 @@ An application for approval of an evacuation scheme must contain the following i
 - (a) the name and street address of the building:
 - (b) the record of title reference and legal description of the land on which the building is located:
 - (c) whether the application is for a new or existing building:
-- (d) which of the purposes in [section 75(1)(a) to (i)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678641) of the Act the building is used for:
+- (d) the manner in which the building is used according to the options set out in [section 75(1)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678641) of the Act:
 - (e) the name and contact details of the owner of the building:
 - (f) the name and contact details of the contact person for the building:
 - (g) the use or uses of the building:
@@ -902,27 +920,37 @@ An application for approval of an evacuation scheme must contain the following i
 - (q) details of the matters provided in the evacuation scheme to comply with the requirements of [regulations 25 to 28](#LMS46407):
 - (r) a copy of the proposed evacuation scheme.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 paragraph (d): replaced, on 30 November 2022, by [section 56](../../../act/public/2022/75-statutes-amendment-act-2022.md#LMS600119) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 31 May 2018.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [sections 53–56](../../../act/public/2022/75-statutes-amendment-act-2022.md#LMS600116)
 
 [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2021](../2021/156-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS503757) (LI 2021/156)
 
