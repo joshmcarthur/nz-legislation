@@ -9,9 +9,9 @@ assent: "1988-04-29"
 
 # Port Companies Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 November 2022
 
 **Assent:** 29 April 1988
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to promote and improve efficiency, economy, and performance in the management and operation of the commercial aspects of ports and, to this end,—
 
@@ -470,7 +470,7 @@ Despite [sections 207P to 207V](../1993/105-companies-act-1993.md#DLM6041591) of
 
 #### 20 Application of Act to related and associated companies
 
-(1) Subject to subsection (2), [sections 4](#DLM132137) (except subsections (1), (3), (6), and (7)), [5](#DLM132141), [6](#DLM132142), [7](#DLM132145), [15](#DLM132161), and [18](#DLM132164) shall apply to every company that is—
+(1) Subject to subsection (2), [sections 4](#DLM132137), [5](#DLM132141), [6](#DLM132142), [7](#DLM132145), [15](#DLM132161), and [18](#DLM132164) shall apply to every company that is—
 
 - (a) a related company (as defined in [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993) to a port company; or
 - (b) a company that consists substantially of the same shareholders as the port company, or is under the control of the same persons—
@@ -484,6 +484,7 @@ as if that company were a port company within the meaning of this Act.
 <details><summary>Amendment history</summary>
 
 - Section 20: substituted, on 31 August 1990, by section 8 of the Port Companies Amendment Act 1990 (1990 No 120).
+- Section 20(1): amended, on 30 November 2022, by [section 88](../2022/75-statutes-amendment-act-2022.md#LMS600203) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 20(1)(a): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
@@ -1105,6 +1106,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 28](../2022/75-statutes-amendment-act-2022.md#LMS600204)
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 58](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290403)
 
