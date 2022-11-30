@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 November 2022
 
 **Assent:** 2 May 1996
 
@@ -993,7 +993,7 @@ Every classification as a probationary owner and every disqualification under th
 
 (4) Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $3,000.
 
-(5) Subsection (1) does not apply in respect of—
+(5) Subsections (1) and (2)(b) do not apply in respect of—
 
 - (a) any dog—
   - (i) performing the same function as a disability assist dog (if the dog has been certified as being trained to perform that function by a recognised organisation in the country where the person who the dog assists usually resides); and
@@ -1015,6 +1015,7 @@ Every classification as a probationary owner and every disqualification under th
 
 - Section 30A: inserted, on 1 December 2003, by [section 17](../2003/119-dog-control-amendment-act-2003.md#DLM229356) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 30A(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 30A(5): amended, on 30 November 2022, by [section 32](../2022/75-statutes-amendment-act-2022.md#LMS600089) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 30A(5)(a): substituted, on 28 June 2006, by section 11 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
@@ -3297,6 +3298,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 13](../2022/75-statutes-amendment-act-2022.md#LMS600090)
 
 [Dog Control (Schedule 5—K9 Search Medical Detection) Order 2021](../../../secondary-legislation/pco-drafted/2021/140-dog-control-schedule-5k9-search-medical-detection-order-2021.md#LMS499049) (LI 2021/140)
 
