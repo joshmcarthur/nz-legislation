@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 17 October 2016
 
@@ -411,7 +411,8 @@ The High Court may award damages in addition to or in substitution for an injunc
 - (f) regulations relating to liquidations made under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (g) [sections 118](../1999/126-personal-property-securities-act-1999.md#DLM47113), [128](../1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../1999/126-personal-property-securities-act-1999.md#DLM47197), [170](../1999/126-personal-property-securities-act-1999.md#DLM47603), [179](../1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../1999/126-personal-property-securities-act-1999.md#DLM47633) of the Personal Property Securities Act 1999:
 - (h) the Model Law on Cross-Border Insolvency as set out in [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Insolvency (Cross-border) Act 2006:
-- (i) [subpart 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) of Part 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of the Contempt of Court Act 2019.
+- (i) [subpart 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) of Part 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of the Contempt of Court Act 2019:
+- (j) [section 89](../2008/1-limited-partnerships-act-2008.md#DLM1139253) of the Limited Partnerships Act 2008.
 
 (3) An Associate Judge may adjourn a proceeding even though the Associate Judge does not have jurisdiction in relation to the proceeding.
 
@@ -425,6 +426,7 @@ The High Court may award damages in addition to or in substitution for an injunc
 
 - Section 20(1)(e): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 20(2)(i): inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 20(2)(j): inserted, on 30 November 2022, by [section 120](../2022/75-statutes-amendment-act-2022.md#LMS600253) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
 
@@ -771,6 +773,38 @@ A witness is not required to attend the hearing of a civil proceeding in the Hig
 - (b) strike out a notice, statement, or other document filed, or a step taken, in the proceeding by the person to be examined.
 
 1908 No 89 [s 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<a id="LMS793629"></a>
+
+#### 44A Execution of instruments by order of High Court
+
+(1) This section applies if a person fails to comply, before a date specified by the court or, if no date is specified, within a reasonable time, with a judgment or order of the High Court directing the person to—
+
+- (a) execute a conveyance, contract, or other document; or
+- (b) endorse a negotiable instrument.
+
+(2) The High Court may, on application and on the terms it thinks just, make an order directing another person, who it nominates for the purpose, to—
+
+- (a) execute the conveyance, contract, or other document; or
+- (b) endorse the negotiable instrument.
+
+(3) The nominee must execute the conveyance, contract, or other document, or endorse the negotiable instrument, before the date specified by the court, or, if no date is specified, within a reasonable time.
+
+(4) A conveyance, contract, document, or instrument executed or endorsed by the nominee operates and is effective as if the person referred to in subsection (1) had made the execution or endorsement.
+
+(5) The exercise of the High Court’s power in subsection (2) does not—
+
+- (a) affect a proceeding already commenced in a court; or
+- (b) invalidate anything that was previously lawful; or
+- (c) validate anything previously declared invalid in any proceeding.
+
+1910 No 27 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1910/27-judicature-amendment-act-1910.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 44A: inserted, on 30 November 2022, by [section 121](../2022/75-statutes-amendment-act-2022.md#LMS600255) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM6942007"></a>
 
@@ -1888,9 +1922,11 @@ When a person who is a Judge of the High Court is appointed a Judge of the Court
 
 (2) A person is eligible for appointment under subsection (1) if the person—
 
-- (a) is eligible under [section 94](#DLM5759439) to be appointed an Associate Judge and is under the age of 75 years; or
-- (b) is a District Court Judge; or
-- (c) has retired or resigned from office as a District Court Judge.
+- (a) is a District Court Judge; or
+- (b) is under the age of 75 years and has retired or resigned from office as—
+  - (i) an Associate Judge; or
+  - (ii) a District Court Judge.
+- (c) *\[Repealed\]*
 
 (3) An appointment under subsection (1) may be made because of the illness or absence of any Associate Judge, or for any other temporary purpose.
 
@@ -1902,6 +1938,14 @@ When a person who is a Judge of the High Court is appointed a Judge of the Court
 - (b) act in 1 or more specified places.
 
 1908 No 89 [s 26H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 114(2)(a): replaced, on 30 November 2022, by [section 122](../2022/75-statutes-amendment-act-2022.md#LMS600256) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 114(2)(b): replaced, on 30 November 2022, by [section 122](../2022/75-statutes-amendment-act-2022.md#LMS600256) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 114(2)(c): repealed, on 30 November 2022, by [section 122](../2022/75-statutes-amendment-act-2022.md#LMS600256) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM5759462"></a>
 
@@ -2252,11 +2296,18 @@ An acting Judge or acting Associate Judge, while acting as a member of a court t
 
 #### 138 Superannuation of acting Judges
 
-(1) A superannuation subsidy must not be paid to a person who is appointed as an acting Judge or acting Associate Judge under [section 111](#DLM5759458), [112](#DLM5759459), [113(2)(a)](#DLM5759460), or [114(2)(c)](#DLM5759461) (which relate to retired Judges and Judges who have resigned from office).
+(1) A superannuation subsidy must not be paid to a person who is appointed as an acting Judge or acting Associate Judge under [section 111](#DLM5759458), [112](#DLM5759459), [113(2)(a)](#DLM5759460), or [114(2)(b)](#DLM5759461) (which relate to retired Judges and Judges who have resigned from office).
 
-(2) A person who is appointed as an acting Judge or acting Associate Judge under [section 110](#DLM5759457), [113(2)(b)](#DLM5759460), or [114(2)(b)](#DLM5759461) (which relate to serving Judges) must not be paid a superannuation subsidy at a rate that is higher than the rate that would have been payable calculated only on the basis of the person’s permanent appointment.
+(2) A person who is appointed as an acting Judge or acting Associate Judge under [section 110](#DLM5759457), [113(2)(b)](#DLM5759460), or [114(2)(a)](#DLM5759461) (which relate to serving Judges) must not be paid a superannuation subsidy at a rate that is higher than the rate that would have been payable calculated only on the basis of the person’s permanent appointment.
 
 (3) Subsection (1) does not apply to a compulsory employer contribution within the meaning of [section 101A](../2006/40-kiwisaver-act-2006.md#DLM1233469) of the KiwiSaver Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 138(1): amended, on 30 November 2022, by [section 123(1)](../2022/75-statutes-amendment-act-2022.md#LMS600257) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 138(2): amended, on 30 November 2022, by [section 123(2)](../2022/75-statutes-amendment-act-2022.md#LMS600257) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM5759489"></a>
 
@@ -5049,6 +5100,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 39](../2022/75-statutes-amendment-act-2022.md#LMS600258)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
