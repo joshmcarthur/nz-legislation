@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Oaths and Declarations Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 November 2022
 
 **Assent:** 24 October 1957
 
@@ -164,6 +164,7 @@ Where by any law in force in New Zealand (whether made before or after the comme
 - (ca) the Registrar or a Deputy Registrar of the Supreme Court; or
 - (d) the Registrar or a Deputy Registrar of the Court of Appeal; or
 - (e) a Registrar or Deputy Registrar of the High Court or the District Court; or
+- (ea) a Registrar (including the Chief Registrar) or Deputy Registrar of the Māori Land Court; or
 - (f) some other person authorised by law to administer an oath; or
 - (g) a member of Parliament; or
 - (h) a person who—
@@ -180,6 +181,7 @@ Where by any law in force in New Zealand (whether made before or after the comme
 - Section 9: replaced, on 27 September 2001, by [section 3](../2001/75-oaths-and-declarations-amendment-act-2001.md#DLM113328) of the Oaths and Declarations Amendment Act 2001 (2001 No 75).
 - Section 9(1)(ca): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 9(1)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 9(1)(ea): inserted, on 30 November 2022, by [section 86](../2022/75-statutes-amendment-act-2022.md#LMS600200) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 9(1)(i): replaced, on 19 December 2002, by [section 4(1)](../2002/71-oaths-and-declarations-amendment-act-2002.md#DLM169214) of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
 - Section 9(1)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9(1)(ia): inserted, on 19 December 2002, by [section 4(1)](../2002/71-oaths-and-declarations-amendment-act-2002.md#DLM169214) of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
@@ -801,6 +803,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 27](../2022/75-statutes-amendment-act-2022.md#LMS600201)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
