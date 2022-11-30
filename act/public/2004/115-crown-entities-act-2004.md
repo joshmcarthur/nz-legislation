@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2022-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 21 December 2004
 
@@ -212,7 +212,9 @@ A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Cro
 - (c) omit the name of a Crown agent from [Part 1](#DLM331114) of Schedule 1 and add that name to another Part of that schedule:
 - (d) omit the name of an autonomous Crown entity from [Part 2](#DLM331118) of Schedule 1 and add that name to [Part 3](#DLM331121) of that schedule:
 - (e) omit the name of an entity or company and substitute another name in recognition of a change in the entity's or company's name:
-- (f) omit the name of an entity or company in recognition of the entity's dissolution or the company's removal from the register under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+- (f) omit the name of an entity or company in recognition of the entity's dissolution or the company's removal from the register under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (g) remove the exemption for an entity or company from all or any of [sections 161](#DLM330566), [162](#DLM330567), [163](#DLM330568), and [164](#DLM330569) of this Act:
+- (h) exempt an entity or company from all or any of [sections 161](#DLM330566), [162](#DLM330567), [163](#DLM330568), [164](#DLM330569), and [165](#DLM330571) of this Act.
 
 (2) An Order in Council cannot be made under this section in relation to a school board or a tertiary education institution.
 
@@ -232,6 +234,8 @@ A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Cro
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1)(g): inserted, on 30 November 2022, by [section 26](../2022/75-statutes-amendment-act-2022.md#LMS600078) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 9(1)(h): inserted, on 30 November 2022, by [section 26](../2022/75-statutes-amendment-act-2022.md#LMS600078) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 9(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 9(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -5287,6 +5291,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 10](../2022/75-statutes-amendment-act-2022.md#LMS600079)
 
 [Crown Entities (Auckland Light Rail Limited) Order 2022](../../../secondary-legislation/pco-drafted/2022/271-crown-entities-auckland-light-rail-limited-order-2022.md#LMS758027) (SL 2022/271)
 
