@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 17 November 1994
 
@@ -2353,8 +2353,6 @@ In this Part, unless the context otherwise requires,—
 - (b) a document outlining the shipboard procedures for the ship:
 - (c) the employment contract for an individual seafarer
 
-**doctor's surgery** means a medical practitioner's surgery or any other place where a medical examination or medical care or treatment is carried out or given, including (but not limited to) a place on board a ship
-
 **enforcement officer** means—
 
 - (a) a constable:
@@ -2367,6 +2365,8 @@ In this Part, unless the context otherwise requires,—
 **hospital** means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
 **lawyer** has the same meaning as in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
+
+**medical centre** means any place where a medical examination or medical care or treatment is carried out or given, including a place on board a ship
 
 **medical expenses** means the expenses incurred by a medical practitioner or medical officer in taking a blood specimen
 
@@ -2394,6 +2394,8 @@ In this Part, unless the context otherwise requires,—
 
 - Section 40A: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 40A **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 40A **doctor’s surgery**: repealed, on 30 November 2022, by [section 72(1)](../2022/75-statutes-amendment-act-2022.md#LMS600171) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40A **medical centre**: inserted, on 30 November 2022, by [section 72(2)](../2022/75-statutes-amendment-act-2022.md#LMS600171) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
 
@@ -2531,7 +2533,7 @@ A seafarer may not perform, or attempt to perform, designated safety, security, 
 - (a) the officer has good cause to suspect that the seafarer has recently committed an offence against [section 40C](#DLM5689966); or
 - (b) a safety, security, or marine environmental incident involving the use of the ship has occurred while the seafarer was performing designated safety, security, or marine environmental duties and the officer has good cause to suspect that alcohol was a contributing factor.
 
-(2) An enforcement officer may not require a seafarer who is in a hospital or doctor's surgery as a result of a safety, security, or marine environmental incident involving the use of a ship to undergo a breath screening test.
+(2) An enforcement officer may not require a seafarer who is in a hospital or medical centre as a result of a safety, security, or marine environmental incident involving the use of a ship to undergo a breath screening test.
 
 (3) A seafarer who has undergone a breath screening test under this section must remain at the place where the seafarer underwent the test until after the result of the test is ascertained, and an enforcement officer may arrest the seafarer without warrant if the seafarer refuses or fails to remain at that place.
 
@@ -2544,6 +2546,7 @@ A seafarer may not perform, or attempt to perform, designated safety, security, 
 <details><summary>Amendment history</summary>
 
 - Section 40H: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 40H(2): amended, on 30 November 2022, by [section 73](../2022/75-statutes-amendment-act-2022.md#LMS600172) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
 
@@ -2579,13 +2582,14 @@ A seafarer may not perform, or attempt to perform, designated safety, security, 
 
 (6) An enforcement officer may arrest without warrant a seafarer who contravenes subsection (5).
 
-(7) An enforcement officer may not require a seafarer who is in a hospital or doctor's surgery as a result of a safety, security, or marine environmental incident involving the use of a ship to undergo an evidential breath test.
+(7) An enforcement officer may not require a seafarer who is in a hospital or medical centre as a result of a safety, security, or marine environmental incident involving the use of a ship to undergo an evidential breath test.
 
 1998 No 110 [s 69](../1998/110-land-transport-act-1998.md#DLM434828)
 
 <details><summary>Amendment history</summary>
 
 - Section 40I: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 40I(7): amended, on 30 November 2022, by [section 74](../2022/75-statutes-amendment-act-2022.md#LMS600173) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
 
@@ -2660,19 +2664,19 @@ If the result of a seafarer's evidential breath test appears to be positive, the
 
 <a id="DLM5689976"></a>
 
-#### 40M Who must give blood specimen in hospital or surgery
+#### 40M Who must give blood specimen in hospital or medical centre
 
-(1) A person who is under examination, care, or treatment in a hospital or doctor's surgery must permit a blood specimen to be taken from the person by—
-
-- (a) the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
-- (b) another medical practitioner or a medical officer.
-
-(2) If a person under examination, care, or treatment in a hospital or doctor's surgery is unconscious, a blood specimen may be taken from the person under this section by—
+(1) A person who is under examination, care, or treatment in a hospital or medical centre must permit a blood specimen to be taken from the person by—
 
 - (a) the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
 - (b) another medical practitioner or a medical officer.
 
-(3) Whether or not a person has consented to the taking of the specimen and whether or not the person is capable of giving consent, the medical practitioner who is in immediate charge of the examination, care, or treatment of the person in a hospital or doctor's surgery—
+(2) If a person under examination, care, or treatment in a hospital or medical centre is unconscious, a blood specimen may be taken from the person under this section by—
+
+- (a) the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
+- (b) another medical practitioner or a medical officer.
+
+(3) Whether or not a person has consented to the taking of the specimen and whether or not the person is capable of giving consent, the medical practitioner who is in immediate charge of the examination, care, or treatment of the person in a hospital or medical centre—
 
 - (a) may take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer; and
 - (b) must either take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer, if an enforcement officer requests him or her to do so.
@@ -2683,7 +2687,7 @@ If the result of a seafarer's evidential breath test appears to be positive, the
 
 - (a) has reasonable grounds to suspect that the person—
   - (i) is a seafarer; and
-  - (ii) is in the hospital or doctor's surgery as a result of—
+  - (ii) is in the hospital or medical centre as a result of—
     - (A) an accident or incident involving the use of a ship:
     - (B) an injury or a medical condition arising subsequent to an accident or incident involving the use of a ship; and
 - (b) has examined the person and is satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
@@ -2700,6 +2704,11 @@ If the result of a seafarer's evidential breath test appears to be positive, the
 <details><summary>Amendment history</summary>
 
 - Section 40M: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 40M heading: amended, on 30 November 2022, by [section 75(1)](../2022/75-statutes-amendment-act-2022.md#LMS600174) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40M(1): amended, on 30 November 2022, by [section 75(2)](../2022/75-statutes-amendment-act-2022.md#LMS600174) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40M(2): amended, on 30 November 2022, by [section 75(2)](../2022/75-statutes-amendment-act-2022.md#LMS600174) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40M(3): amended, on 30 November 2022, by [section 75(2)](../2022/75-statutes-amendment-act-2022.md#LMS600174) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40M(5)(a)(ii): amended, on 30 November 2022, by [section 75(2)](../2022/75-statutes-amendment-act-2022.md#LMS600174) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 40M(7): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -2765,11 +2774,11 @@ If the result of a seafarer's evidential breath test appears to be positive, the
 
 (3) This section also applies to a certificate purporting to be signed by a medical practitioner and certifying that—
 
-- (a) the person named in the certificate was in a hospital or doctor's surgery; and
+- (a) the person named in the certificate was in a hospital or medical centre; and
 - (b) the medical practitioner, being a medical practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other medical practitioner or any medical officer from the person under [section 40M](#DLM5689976); and
 - (c) the medical practitioner has reasonable grounds to suspect that the person—
   - (i) is a seafarer; and
-  - (ii) was in the hospital or doctor's surgery as a result of—
+  - (ii) was in the hospital or medical centre as a result of—
     - (A) an accident or incident involving a ship:
     - (B) an injury or a medical condition arising subsequent to an accident or incident involving the use of a ship; and
 - (d) before taking the blood specimen or causing the blood specimen to be taken from the person, the medical practitioner examined the person and was satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
@@ -2798,6 +2807,8 @@ If the result of a seafarer's evidential breath test appears to be positive, the
 <details><summary>Amendment history</summary>
 
 - Section 40O: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 40O(3)(a): amended, on 30 November 2022, by [section 76](../2022/75-statutes-amendment-act-2022.md#LMS600175) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 40O(3)(c)(ii): amended, on 30 November 2022, by [section 76](../2022/75-statutes-amendment-act-2022.md#LMS600175) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
 
@@ -3115,7 +3126,7 @@ In this Part, unless the context otherwise requires,—
 
 (6) The statement required under subsection (5)(e) must contain the following:
 
-- (a) the matters set out in the document referred to in subsection (5)(b):
+- (a) the matters set out in the document referred to in subsection (5)(a):
 - (b) the purpose of the test:
 - (c) a general description of how the test will be carried out, including how the bodily sample will be taken and how it will be analysed:
 - (d) an explanation of the consequences of refusing to consent or of the worker’s test returning a result other than a negative result:
@@ -3130,6 +3141,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 40Z: inserted, on 16 December 2017, by [section 5](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028230) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 40Z(6)(a): amended, on 30 November 2022, by [section 77](../2022/75-statutes-amendment-act-2022.md#LMS600176) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
 
@@ -6584,7 +6596,7 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 
 (1) On application made by—
 
-- (a) a regional council that has navigational safety jurisdiction over the area or areas concerned under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); or
+- (a) a regional council that has navigational safety jurisdiction over the area or areas concerned under [Part 3A](#DLM5689750); or
 - (b) any other person or organisation, if no regional council has such jurisdiction in that case,—
 
 the Minister may, by notice in the *Gazette*, declare a major maritime event or occasion to be an event or occasion to which [section 200B](#DLM336908) applies.
@@ -6623,6 +6635,7 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 <details><summary>Amendment history</summary>
 
 - Section 200A: inserted, on 19 December 1998, by [section 2](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18077) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 200A(1)(a): amended, on 30 November 2022, by [section 78](../2022/75-statutes-amendment-act-2022.md#LMS600177) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
 
@@ -16712,6 +16725,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 24](../2022/75-statutes-amendment-act-2022.md#LMS600178)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
