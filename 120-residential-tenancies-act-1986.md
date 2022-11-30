@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 17 December 1986
 
@@ -4669,7 +4669,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 (1) Registrars must keep the records and papers of the Tribunal in the way (including by electronic means) approved by the chief executive of the Ministry of Justice.
 
-(2) Except where the Tribunal otherwise orders under [section 95(3)](#DLM95910), the records and papers of the Tribunal shall be available for public inspection, on payment of the prescribed fee (if any), at all reasonable times.
+(2) Except where the Tribunal otherwise orders under [section 95A](#LMS453079), the records and papers of the Tribunal shall be available for public inspection, on payment of the prescribed fee (if any), at all reasonable times.
 
 (3) The chief executive of the Ministry of Justice must make arrangements under which a true copy of any record or paper of the Tribunal that is available for public inspection will be provided to any person on—
 
@@ -4683,6 +4683,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 <details><summary>Amendment history</summary>
 
 - Section 74(1): replaced, on 1 July 2016, by [section 22(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809504) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 74(2): amended, on 30 November 2022, by [section 107](../2022/75-statutes-amendment-act-2022.md#LMS600229) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 74(3): replaced, on 1 July 2016, by [section 22(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809504) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 74(4): amended, on 1 July 2016, by [section 22(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809504) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
@@ -9338,6 +9339,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 34](../2022/75-statutes-amendment-act-2022.md#LMS600230)
 
 COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66): [sections 31–33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md)
 
