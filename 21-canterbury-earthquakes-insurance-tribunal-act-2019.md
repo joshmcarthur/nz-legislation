@@ -9,9 +9,9 @@ assent: "2019-05-31"
 
 # Canterbury Earthquakes Insurance Tribunal Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/21/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/21/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 November 2022
 
 **Assent:** 31 May 2019
 
@@ -845,7 +845,10 @@ Further provisions relating to the tribunal’s procedure, evidence, expert advi
   - (i) the law of contract as it relates to contracts of insurance:
   - (ii) the [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md).
 
-(2) The [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) and any other enactment that prescribes a limitation period or other limitation defence apply to a claim brought before the tribunal.
+(2) For the purposes of the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) (and any other enactment that imposes a limitation period), each of the following has effect as if it were the filing of proceedings in a court:
+
+- (a) the making of an application under [section 12](#LMS35714) of this Act:
+- (b) the transfer of proceedings to the tribunal under [section 16](#LMS35719) of this Act.
 
 (3) An order may require the payment of general damages in accordance with the general law of New Zealand.
 
@@ -867,6 +870,12 @@ Further provisions relating to the tribunal’s procedure, evidence, expert advi
 (10) The resulting decision is enforceable under [section 52](#LMS35752).
 
 2006 No 84 [s 90](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404136)
+
+<details><summary>Amendment history</summary>
+
+- Section 46(2): replaced, on 30 November 2022, by [section 18](../2022/75-statutes-amendment-act-2022.md#LMS600066) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS35746"></a>
 
@@ -1690,6 +1699,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 6](../2022/75-statutes-amendment-act-2022.md#LMS600067)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
