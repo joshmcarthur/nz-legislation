@@ -9,9 +9,9 @@ assent: "1989-10-25"
 
 # Crown Forest Assets Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/99-crown-forest-assets-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/99/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/99-crown-forest-assets-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/99/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 November 2022
 
 **Assent:** 25 October 1989
 
@@ -711,7 +711,13 @@ A Crown forestry licence does not transfer to, or confer on, the licensee an est
 
 (2) Except as otherwise provided in this Act or any relevant Crown forestry licence, the return of any land to Maori ownership shall not affect any Crown forestry licence or the rights of the licensee or any other person under the licence.
 
-(3) Any money required to be paid as compensation pursuant to this section may be paid without further appropriation than this section.
+(3) Any expenses incurred in returning land to Māori ownership, or in paying compensation required to be paid, under this section may be incurred without further appropriation than this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(3): replaced, on 30 November 2022, by [section 28](../2022/75-statutes-amendment-act-2022.md#LMS600081) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM192359"></a>
 
@@ -970,6 +976,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 11](../2022/75-statutes-amendment-act-2022.md#LMS600082)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
