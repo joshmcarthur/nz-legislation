@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 26 July 1989
 
@@ -3952,10 +3952,11 @@ Section 45DA is repealed at the close of 30 June 2021
 - (b) [sections 154 to 156](../2004/115-crown-entities-act-2004.md#DLM330556) (which relate to annual financial statements, statements of responsibility, and audit reports):
 - (c) [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) (which relates to bank accounts):
 - (d) if there is a tick in a column of the table in [Schedule 4](#DLM163544) of this Act alongside the name or description of the organisation, the section indicated in the heading of that column:
-- (e) if [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004 (which is the obligation to prepare a statement of intent) applies to the organisation under paragraph (d), [sections 138](../2004/115-crown-entities-act-2004.md#DLM330539), [139A](../2004/115-crown-entities-act-2004.md#DLM6176626), [139](../2004/115-crown-entities-act-2004.md#DLM330540), [141](../2004/115-crown-entities-act-2004.md#DLM330542), and [144 to 149A](../2004/115-crown-entities-act-2004.md#DLM330545) of that Act (which also relate to statements of intent):
+- (e) if [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004 (which is the obligation to prepare a statement of intent) applies to the organisation under paragraph (d), [sections 138](../2004/115-crown-entities-act-2004.md#DLM330539), [139A](../2004/115-crown-entities-act-2004.md#DLM6176626), [139B](../2004/115-crown-entities-act-2004.md#DLM6176627), [141](../2004/115-crown-entities-act-2004.md#DLM330542), and [144 to 149A](../2004/115-crown-entities-act-2004.md#DLM330545) of that Act (which also relate to statements of intent):
+- (ea) if [section 149C](../2004/115-crown-entities-act-2004.md#DLM6176675) of the Crown Entities Act 2004 (which is the obligation to prepare a statement of performance expectations) applies to the organisation under paragraph (d), [sections 149E to 149M](../2004/115-crown-entities-act-2004.md#DLM6176677) of that Act (which also relate to statements of performance expectations):
 - (f) if [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 (which is the obligation to prepare, present, and publish an annual report) applies to the organisation under paragraph (d), [sections 151](../2004/115-crown-entities-act-2004.md#DLM330553) (other than subsection (1)(b)), [152](../2004/115-crown-entities-act-2004.md#DLM330554), and [154 to 157A](../2004/115-crown-entities-act-2004.md#DLM330556) of that Act (which also relate to annual reports).
 
-(1A) If [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 does not apply to a Schedule 4 organisation under subsection (1)(d), the organisation and the responsible Minister for that organisation must, in relation to the annual financial statements, statement of responsibility, and audit report required under subsection (1)(b), comply with the provision, presentation, and publication obligations set out in section 150(1)(b) and (3) to (6) of the Crown Entities Act 2004—
+(1A) If [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 does not apply to a Schedule 4 organisation under subsection (1)(d), the organisation and the responsible Minister for that organisation must, in relation to the annual financial statements, statement of responsibility, and audit report required under subsection (1)(b), comply with the provision, presentation, and publication obligations set out in [section 150(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330552) and (3) to (6) of the Crown Entities Act 2004—
 
 - (a) as if, in those provisions,—
   - (i) every reference to a Crown entity were a reference to a Schedule 4 organisation; and
@@ -3969,7 +3970,9 @@ Section 45DA is repealed at the close of 30 June 2021
 <details><summary>Amendment history</summary>
 
 - Section 45M: replaced, on 18 July 2013, by [section 30](../2013/50-public-finance-amendment-act-2013.md#DLM5326098) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45M(1)(e): amended, on 30 November 2022, by [section 103(1)](../2022/75-statutes-amendment-act-2022.md#LMS600223) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 45M(1)(e): amended, on 1 July 2014, by [section 94(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328651) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45M(1)(ea): inserted, on 30 November 2022, by [section 103(2)](../2022/75-statutes-amendment-act-2022.md#LMS600223) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 45M(1)(f): amended, on 1 July 2014, by [section 94(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328651) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45M(1A): inserted, on 17 December 2016, by [section 85](../2016/104-statutes-amendment-act-2016.md#DLM6623874) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 45M(2): amended, on 1 July 2014, by [section 94(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5328651) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -6814,6 +6817,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 32](../2022/75-statutes-amendment-act-2022.md#LMS600224)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
