@@ -9,9 +9,9 @@ assent: "1972-10-19"
 
 # Equal Pay Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/118-equal-pay-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/118-equal-pay-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/118-equal-pay-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/118/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/118-equal-pay-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/118-equal-pay-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/118-equal-pay-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/118/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 November 2022
 
 **Assent:** 20 October 1972
 
@@ -2334,6 +2334,8 @@ In performing its functions under this Act, or in respect of any breach of this 
 - (a) prescribing matters that must be taken into account when assessing a pay equity claim; and
 - (b) prescribing matters that must be taken into account when identifying comparable work under [section 13ZE](#LMS427322).
 
+(1A) Regulations may not be made under this section that require the comparators against which a pay equity claim is to be assessed to be ranked or weighted.
+
 (2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
@@ -2343,7 +2345,7 @@ In performing its functions under this Act, or in respect of any breach of this 
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 ss 115, [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
@@ -2351,6 +2353,7 @@ In performing its functions under this Act, or in respect of any breach of this 
 - Section 19(1): amended, on 6 November 2020, by [section 24(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86555) (see also [section 24(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86555)) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 19(1)(a): inserted, on 6 November 2020, by [section 24(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86555) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 19(1)(b): inserted, on 6 November 2020, by [section 24(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86555) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 19(1A): inserted, on 30 November 2022, by [section 34](../2022/75-statutes-amendment-act-2022.md#LMS600092) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 19(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2606,6 +2609,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [section 34](../2022/75-statutes-amendment-act-2022.md#LMS600092)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
