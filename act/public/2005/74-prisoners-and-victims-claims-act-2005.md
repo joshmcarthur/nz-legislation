@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 3 June 2005
 
@@ -754,7 +754,7 @@ In [sections 22](#DLM351449) and [28](#DLM351457), **sending date**, in relation
 
 (2) The claim must be—
 
-- (a) in a form approved for the purpose by the Secretary; and
+- (a) in a form approved for the purpose by the chief executive of the Ministry of Justice after consulting the Chief District Court Judge; and
 - (b) filed with the Secretary of the Tribunal; and
 - (c) filed before the deadline specified in subsection (3).
 
@@ -772,6 +772,7 @@ In [sections 22](#DLM351449) and [28](#DLM351457), **sending date**, in relation
 <details><summary>Amendment history</summary>
 
 - Section 28(1)(c)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 28(2)(a): replaced, on 30 November 2022, by [section 92](../2022/75-statutes-amendment-act-2022.md#LMS600210) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
 
@@ -1763,7 +1764,7 @@ This Act is deemed to have come into force on 30 June 2007.
 
 #### 6 Continuation of subpart 1 of Part 2
 
-Despite [section 16](#DLM351432) of the principal Act (as in force immediately before the commencement of this Act), [subpart 1](#DLM351424) of Part 2 of the principal Act is deemed to have continued in force after 30 June 2007.
+Despite section 16 of the principal Act (as in force immediately before the commencement of this Act), subpart 1 of Part 2 of the principal Act is deemed to have continued in force after 30 June 2007.
 
 **Notes**
 
@@ -1782,6 +1783,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 30](../2022/75-statutes-amendment-act-2022.md#LMS600211)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
