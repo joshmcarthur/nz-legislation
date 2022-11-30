@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 30 November 2022
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -1207,8 +1207,6 @@ This Act shall bind the Crown.
 
 (1) In this Part,—
 
-**Chief Surveyor** means the Chief Surveyor appointed for the land district in which is situated any land to be dealt with under this Act; and includes the Chief Surveyor's deputy
-
 **Crown land** means all land included within that term in the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), except lands held or occupied by any person under the Crown on deferred payment, occupation with right of purchase, perpetual lease, lease in perpetuity, renewable lease, or under any other kind of lease or licence, or for any other estate or interest
 
 **drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
@@ -1228,12 +1226,14 @@ This Act shall bind the Crown.
 - (a) Crown land over which a road is laid out and marked on the record maps:
 - (b) land over which right of way has in any manner been granted or dedicated to the public by any person entitled to make such grant or dedication:
 - (c) land taken for road under the provisions of this Act, the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), or any other Act or Provincial Ordinance formerly in force:
-- (d) land over which a road has been or is in use by the public which has been formed or improved out of the public funds, or out of the funds of any former province, or out of the ordinary funds of any local authority, for the width formed, used, agreed upon, or fenced, and a sufficient plan of which, approved by the Chief Surveyor of the land district in which such road is situated, has been or is hereafter registered by the District Land Registrar against the properties affected by it; and the Registrar is hereby authorised and required to register any such plans accordingly, anything in any other Act notwithstanding, when the plans are presented for registration by or on behalf of the Minister:
+- (d) land over which a road has been or is in use by the public which has been formed or improved out of the public funds, or out of the funds of any former province, or out of the ordinary funds of any local authority, for the width formed, used, agreed upon, or fenced, and a sufficient plan of which, approved by the Surveyor-General, has been or is hereafter registered by the District Land Registrar against the properties affected by it; and the Registrar is hereby authorised and required to register any such plans accordingly, anything in any other Act notwithstanding, when the plans are presented for registration by or on behalf of the Minister:
 - (e) land over which any road, notwithstanding any legal or technical informality in its taking or construction, has been taken, constructed, or used under the authority of the Government of any former province, or of any local authority, and a sufficient plan of which is registered in the manner provided for in paragraph (d),—
 
 and, unless repugnant to the context, includes all roads which have been or may hereafter be set apart, defined, proclaimed, or declared roads under any law or authority for the time being in force, and all bridges, culverts, drains, ferries, fords, gates, buildings, and other things thereto belonging, upon the line and within the limits of the road
 
 **stopping**, in relation to a road, includes diverting
+
+**Surveyor-General** means the Surveyor-General appointed under [section 5](../2002/12-cadastral-survey-act-2002.md#DLM142447) of the Cadastral Survey Act 2002
 
 **urban area** means any area within the boundaries of any district within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) that immediately before 1 November 1989 was or formed part of any borough, town district, or community as those terms were then defined in that Act
 
@@ -1249,10 +1249,13 @@ and, unless repugnant to the context, includes all roads which have been or may 
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1) **Chief Surveyor**: repealed, on 30 November 2022, by [section 60(1)](../2022/75-statutes-amendment-act-2022.md#LMS600146) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 43(1) **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 43(1) **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 43(1) **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 43(1) **road** paragraph (c): amended, on 31 August 1990, by section 4 of the Transit New Zealand Amendment Act 1990 (1990 No 122).
+- Section 43(1) **road** paragraph (d): amended, on 30 November 2022, by [section 60(2)](../2022/75-statutes-amendment-act-2022.md#LMS600146) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 43(1) **Surveyor-General**: inserted, on 30 November 2022, by [section 60(3)](../2022/75-statutes-amendment-act-2022.md#LMS600146) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 43(1) **urban area**: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 43(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 43(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -3479,6 +3482,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 19](../2022/75-statutes-amendment-act-2022.md#LMS600147)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
