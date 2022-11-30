@@ -9,17 +9,17 @@ assent: "2015-11-18"
 
 # Returning Offenders (Management and Information) Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/112/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/112/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 30 November 2022
 
 **Assent:** 18 November 2015
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -78,6 +78,19 @@ The purpose of this Act is to obtain information from returning offenders and es
 - (a) excludes the islands and territories within the Realm of New Zealand; but
 - (b) includes the self-governing state of the Cook Islands, the self-governing state of Niue, Tokelau, and the Ross Dependency
 
+**overturned**, in relation to a conviction for an overseas jurisdiction offence (*see* [sections 23A](#LMS793911) and [34A](#LMS793922)), means that the conviction is set aside—
+
+- (a) without an order for retrial; or
+- (b) with a retrial being ordered but—
+  - (i) not being proceeded with; or
+  - (ii) not resulting in a conviction; or
+  - (iii) being ended by a stay of proceedings
+
+**pardoned**, in relation to a person and an overseas jurisdiction offence (*see* [sections 23A](#LMS793911) and [34A](#LMS793922)), means that the person—
+
+- (a) has been granted a free pardon for the offence; or
+- (b) is, because of the exercise of other applicable legal powers of clemency or mercy, otherwise taken never to have committed the offence
+
 **Parole Act** means the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631)
 
 **Police** means the New Zealand Police
@@ -102,6 +115,8 @@ The purpose of this Act is to obtain information from returning offenders and es
 
 - Section 4(1) **Customs place**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) **drug or alcohol condition**: inserted, on 15 May 2017, by [section 4](../2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md#DLM7017409) of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).
+- Section 4(1) **overturned**: inserted, on 30 November 2022, by [section 114](../2022/75-statutes-amendment-act-2022.md#LMS600243) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 4(1) **pardoned**: inserted, on 30 November 2022, by [section 114](../2022/75-statutes-amendment-act-2022.md#LMS600243) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
 
@@ -335,6 +350,32 @@ A court may, on the application of the Commissioner, issue a warrant for entry t
 
 An application for a review under [section 22](#DLM6660085) does not affect the operation of the applicant’s release conditions, which remain in force during the period of review.
 
+<a id="LMS793911"></a>
+
+#### 23A Commissioner must revoke determination if conviction overturned, or person pardoned, for overseas jurisdiction offence
+
+(1) The Commissioner must revoke a determination that a person is a returning prisoner if, after considering information provided by or on behalf of the person, the Commissioner is satisfied—
+
+- (a) that the person has been convicted in an overseas jurisdiction of an offence for conduct that constitutes an imprisonable offence in New Zealand; and
+- (b) that the determination was made in respect of the conviction; and
+- (c) that the conviction has been overturned, or that the person has been pardoned for that overseas jurisdiction offence.
+
+(2) This section does not limit any other duty or power of the Commissioner or of a court to amend or revoke the determination.
+
+(3) After the revocation, the person—
+
+- (a) is no longer a returning prisoner because of the determination; and
+- (b) is no longer subject to, and required to comply with, standard release conditions because of service on the person of a determination notice related to the determination; and
+- (c) is no longer required to comply with any special conditions, or interim special conditions, imposed on the person by the District Court because of the determination.
+
+(4) Subsection (3) overrides [sections 24 to 30](#DLM6660088).
+
+<details><summary>Amendment history</summary>
+
+- Section 23A: inserted, on 30 November 2022, by [section 115](../2022/75-statutes-amendment-act-2022.md#LMS600245) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
 ### Consequences of determination as returning prisoner
 
 <a id="DLM6660088"></a>
@@ -510,6 +551,30 @@ In relation to a returning offender to whom this subpart applies, [sections 26 t
 - (a) the returning offender were a returning prisoner; and
 - (b) the reference in those provisions to a release condition or a special condition were a reference to a condition imposed under [section 33(1)](#DLM6660101).
 
+<a id="LMS793922"></a>
+
+#### 34A Application to court to revoke conditions imposed if conviction overturned, or person pardoned, for overseas jurisdiction offence
+
+(1) The chief executive must make an application to a court to revoke conditions imposed under this subpart on a person if, after considering information provided by or on behalf of the person, the chief executive is satisfied—
+
+- (a) that the person has been convicted in an overseas jurisdiction of an offence for conduct that constitutes an imprisonable offence in New Zealand; and
+- (b) that the conditions were imposed under this subpart by a court in respect of the conviction; and
+- (c) that the conviction has been overturned, or that the person has been pardoned for that overseas jurisdiction offence.
+
+(2) A court must revoke the conditions if, on an application made under this section by the chief executive, the court is satisfied of the matters specified in subsection (1)(a), (b), and (c).
+
+(3) This section does not limit any other power of a court to amend or revoke the conditions.
+
+(4) After the revocation, the person is no longer required to comply with any conditions imposed on the person by a court under [section 33(1)](#DLM6660101) because of the conviction.
+
+(5) Subsection (4) overrides [sections 26 to 34](#DLM6660091).
+
+<details><summary>Amendment history</summary>
+
+- Section 34A: inserted, on 30 November 2022, by [section 116](../2022/75-statutes-amendment-act-2022.md#LMS600247) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
 <a id="DLM6660103"></a>
 
 ### Subpart 4 Amendments to other Acts and review
@@ -668,21 +733,25 @@ This Part comes into force on the date on which [section 39](../2019/30-oranga-t
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Returning Offenders (Management and Information) Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Returning Offenders (Management and Information) Act 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 37](../2022/75-statutes-amendment-act-2022.md#LMS600248)
 
 Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 7](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158739)
 
