@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 28 October 2019
 
@@ -329,7 +329,7 @@ In legislation,—
 - (a) means the islands and territories within the Realm of New Zealand; but
 - (b) does not include the self-governing State of the Cook Islands, the self-governing State of Niue, Tokelau, or the Ross Dependency
 
-**North Island** or **Te Ika-a-Māui**, both official alternative names, means the island commonly known as the North Island, and includes the islands adjacent to it north of Cook Strait
+**North Island** or **Te Ika-a-Māui**, both official alternative names, means the island commonly known as the North Island, and includes the islands adjacent to it
 
 **office** includes position
 
@@ -364,7 +364,7 @@ In legislation,—
 
 **secondary legislation** has the meaning set out in [section 5(1)](#DLM7298133)
 
-**South Island** or **Te Waipounamu**, both official alternative names, means the island commonly known as the South Island, and includes the islands adjacent to it south of Cook Strait
+**South Island** or **Te Waipounamu**, both official alternative names, means the island commonly known as the South Island, and includes the islands adjacent to it
 
 **territorial limits of New Zealand**, **limits of New Zealand**, or a similar expression, when used as a territorial description, means the outer limits of the territorial sea of New Zealand
 
@@ -384,6 +384,8 @@ In legislation,—
 
 - Section 13 **department**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 13 **Ministry**: replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 13 **North Island** or **Te Ika-a-Māui**: amended, on 30 November 2022, by [section 68(1)](../2022/75-statutes-amendment-act-2022.md#LMS600162) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 13 **South Island** or **Te Waipounamu**: amended, on 30 November 2022, by [section 68(2)](../2022/75-statutes-amendment-act-2022.md#LMS600162) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 13 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
@@ -3770,6 +3772,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 22](../2022/75-statutes-amendment-act-2022.md#LMS600163)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
