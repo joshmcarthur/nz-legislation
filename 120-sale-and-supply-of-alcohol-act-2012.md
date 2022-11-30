@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 18 December 2012
 
@@ -3304,7 +3304,7 @@ A person who is in doubt as to the appropriate licensing committee to apply to m
 
 #### 178 Annual report
 
-(1) Within 3 months after the end of its financial year, the licensing authority must prepare and send to the Minister a report—
+(1) Within 6 months after the end of its financial year, the licensing authority must prepare and send to the Minister a report—
 
 - (a) of the authority's proceedings and operations during the year; and
 - (b) on the working of this Act and the desirability or otherwise of amending it.
@@ -3312,6 +3312,12 @@ A person who is in doubt as to the appropriate licensing committee to apply to m
 (2) The Minister must lay a copy of the report before the House of Representatives within 20 sitting days after the day on which he or she receives it.
 
 1989 No 63 [s 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 178(1): amended, on 30 November 2022, by [section 118](../2022/75-statutes-amendment-act-2022.md#LMS600250) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM3339668"></a>
 
@@ -8012,6 +8018,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 38](../2022/75-statutes-amendment-act-2022.md#LMS600251)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
