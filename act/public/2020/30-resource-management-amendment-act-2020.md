@@ -9,11 +9,19 @@ assent: "2020-06-30"
 
 # Resource Management Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/30-resource-management-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/30-resource-management-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/30-resource-management-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/30/en/2020-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/30-resource-management-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/30-resource-management-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/30-resource-management-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/30/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 November 2022
 
 **Assent:** 30 June 2020
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -34,6 +42,12 @@ This Act is the Resource Management Amendment Act 2020.
 (3) [Sections 17 to 21](#LMS323614), [35](#LMS323668), and [36](#LMS323669) come into force on 31 December 2021 or a later date specified by Order in Council made under subsection (4).
 
 (4) The Governor-General may, by Order in Council made before 31 December 2021, specify that [sections 17 to 21](#LMS323614), [35](#LMS323668), and [36](#LMS323669) come into force on a date no later than 30 November 2022.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(4): sections 17 to 21, 35, and 36 brought into force, on 30 November 2022, by [clause 2](../../../secondary-legislation/pco-drafted/2021/433-resource-management-amendment-act-2020-commencement-order-2021.md#LMS590741) of the Resource Management Amendment Act 2020 Commencement Order 2021 (SL 2021/433).
+
+</details>
 
 <a id="LMS259272"></a>
 
@@ -61,7 +75,7 @@ OIC SL 2021/433 2022-11-30
 
 [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-refer to section 2(3), (4)
+Sections 17 to 21, 35, and 36 (refer to section 2(3), (4))
 
 <a id="LMS259104"></a>
 
@@ -2249,18 +2263,22 @@ In [section 12B(1)(b)](../1977/110-higher-salaries-commission-act-1977.md#DLM161
 
 In the Schedule, [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md), replace “Principal Environment Judge” with “Chief Environment Court Judge”.
 
-**Legislative history**
+**Notes**
 
-2019-09-23 Introduction (Bill 180–1)
+### 1 General
 
-2019-09-26 First reading and referral to Environment Committee
+This is a consolidation of the Resource Management Amendment Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2020-03-30 Reported from Environment Committee (Bill 180–2)
+### 2 Legal status
 
-2020-06-03 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2020-06-24 Committee of the whole House, third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2020-06-30 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry for the Environment.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Resource Management Amendment Act 2020 Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/433-resource-management-amendment-act-2020-commencement-order-2021.md#LMS590737) (SL 2021/433)
