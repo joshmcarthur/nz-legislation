@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 16 October 2009
 
@@ -373,7 +373,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (iii) the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
   - (iv) the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
   - (v) the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
-  - (vi) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
+  - (vi) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
   - (vii) the [Russia Sanctions Act 2022](../2022/6-russia-sanctions-act-2022.md#LMS652882):
 - (c) the performance by the New Zealand Security Intelligence Service or the Government Communications Security Bureau of its functions under the [Intelligence and Security Act 2017](../2017/10-intelligence-and-security-act-2017.md#DLM6920802):
 - (d) the detection and prevention of the harms specified in [section 58(2)](../2017/10-intelligence-and-security-act-2017.md#DLM7118931) of the Intelligence and Security Act 2017:
@@ -589,6 +589,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **international wire transfer**: inserted, on 1 July 2017, by [section 5(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602209) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) **KiwiSaver scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **law enforcement purposes**: replaced, on 11 August 2017, by [section 5(5)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **law enforcement purposes** paragraph (b)(vi): amended, on 30 November 2022, by [section 11](../2022/75-statutes-amendment-act-2022.md#LMS600041) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 5(1) **law enforcement purposes** paragraph (b)(vii): inserted, on 12 March 2022, by [section 33(2)](../2022/6-russia-sanctions-act-2022.md#LMS654614) of the Russia Sanctions Act 2022 (2022 No 6).
 - Section 5(1) **law firm**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **lawyer**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -1812,7 +1813,7 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 - (e) if applicable, the facility through which the transaction was conducted, and any other facilities (whether or not provided by the reporting entity) directly involved in the transaction:
 - (f) the name of the officer or employee or agent of the reporting entity who handled the transaction, if that officer, employee, or agent—
   - (i) has face-to-face dealings in respect of the transaction with any of the parties to the transaction; and
-  - (ii) has formed a suspicion (of the kind referred to in [section 40(1)(b)](#DLM2140892)) about the transaction:
+  - (ii) has formed a suspicion (of the kind referred to in paragraph (b) of the definition of suspicious activity in [section 39A](#DLM7407616)) about the transaction:
 - (g) any other information prescribed by regulations.
 
 (3) A reporting entity must retain the records kept by that reporting entity, in accordance with this section, in relation to a transaction for—
@@ -1821,6 +1822,12 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 - (b) any longer period that the AML/CFT supervisor for the reporting entity, or the Commissioner, specifies.
 
 1996 No 9 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2)(f)(ii): amended, on 30 November 2022, by [section 12](../2022/75-statutes-amendment-act-2022.md#LMS600042) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM7407674"></a>
 
@@ -3562,14 +3569,14 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 
 #### 140 Power to use and disclose information supplied or obtained under other enactments for AML/CFT purposes
 
-(1) A government agency or an AML/CFT supervisor may disclose to any other AML/CFT supervisor or government agency any information supplied or obtained under an enactment listed in subsection (2) if the disclosing entity has reasonable grounds to believe that the disclosure of that information is necessary or desirable for the purpose of ensuring compliance with this Act and regulations.
+(1) A government agency, an AML/CFT supervisor, or a regulator may disclose to another government agency or AML/CFT supervisor any information supplied or obtained under an enactment listed in subsection (2) if the disclosing entity has reasonable grounds to believe that the disclosure of that information is necessary or desirable for the purpose of ensuring compliance with this Act and regulations.
 
 (2) The enactments referred to in subsection (1) are—
 
 - (a) the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
 - (b) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
-- (c) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
-- (d) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
+- (c) the [Criminal Proceeds (Recovery) Act 2009](8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
+- (d) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
 - (e) *\[Repealed\]*
 - (f) the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004):
 - (g) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
@@ -3596,9 +3603,11 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 
 <details><summary>Amendment history</summary>
 
-- Section 140(1): amended, on 11 August 2017, by [section 52(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161332) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 140(1): replaced, on 30 November 2022, by [section 13(1)](../2022/75-statutes-amendment-act-2022.md#LMS600043) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 140(2): replaced, on 11 August 2017, by [section 52(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161332) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2)(c): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 140(2)(c): amended, on 30 November 2022, by [section 13(2)](../2022/75-statutes-amendment-act-2022.md#LMS600043) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 140(2)(d): amended, on 30 November 2022, by [section 13(3)](../2022/75-statutes-amendment-act-2022.md#LMS600043) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 140(2)(e): repealed, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 140(2)(h): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 140(2)(ha): inserted, on 24 October 2019, by [section 5](../2019/56-statutes-amendment-act-2019.md#LMS58873) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -3695,9 +3704,9 @@ The financial intelligence functions of the Commissioner are to—
 
 (1) The Commissioner may from time to time in writing, either generally or particularly, delegate to a constable of a level of position not less than inspector or an equally senior or more senior Police employee the Commissioner's powers under [section 143(1)(a)](#DLM2141048).
 
-(2) Where any constable exercises any power conferred under subsection (1), that constable must, within 5 days after the day on which the constable exercises the power, give the Commissioner a written report on the exercise of that power and the circumstances in which it was exercised.
+(2) Where any constable or Police employee exercises any power conferred under subsection (1), that constable or Police employee must, within 5 days after the day on which the constable or Police employee exercises the power, give the Commissioner a written report on the exercise of that power and the circumstances in which it was exercised.
 
-(3) A constable who purports to perform a power under a delegation—
+(3) A constable or Police employee who purports to perform a power under a delegation—
 
 - (a) is, in the absence of proof to the contrary, presumed to do so in accordance with the terms of that delegation; and
 - (b) must produce evidence of his or her authority to do so, if reasonably requested to do so.
@@ -3707,6 +3716,8 @@ The financial intelligence functions of the Commissioner are to—
 <details><summary>Amendment history</summary>
 
 - Section 144(1): amended, on 11 August 2017, by [section 55](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161338) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 144(2): amended, on 30 November 2022, by [section 14](../2022/75-statutes-amendment-act-2022.md#LMS600044) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 144(3): amended, on 30 November 2022, by [section 14](../2022/75-statutes-amendment-act-2022.md#LMS600044) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
 
@@ -4564,6 +4575,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 4](../2022/75-statutes-amendment-act-2022.md#LMS600045)
 
 Russia Sanctions Act 2022 (2022 No 6): [section 33](../2022/6-russia-sanctions-act-2022.md#LMS654614)
 
