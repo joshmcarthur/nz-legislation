@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 29 March 2018
 
@@ -2466,36 +2466,6 @@ No person may interfere with a Customs-approved export seal that has been applie
 [Customs Export Prohibition (Green-lipped Mussel Spat) Order 2022](../../../secondary-legislation/pco-drafted/2022/248-customs-export-prohibition-green-lipped-mussel-spat-order-2022.md#LMS738326)
 
 This order is a confirmable instrument and will be revoked at the close of 31 December 2023, unless confirmed by an Act of Parliament.
-
-2023-01-01
-
-[Customs Import Prohibition (Trout) Order 2021](../../../secondary-legislation/pco-drafted/2021/217-customs-import-prohibition-trout-order-2021.md#LMS531143)
-
-This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament.
-
-2023-01-01
-
-[Customs Export Prohibition (Strategic Goods) Order 2021](../../../secondary-legislation/pco-drafted/2021/216-customs-export-prohibition-strategic-goods-order-2021.md#LMS531263)
-
-This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament.
-
-2023-01-01
-
-[Customs Import Prohibition (Offensive Weapons) Order 2021](../../../secondary-legislation/pco-drafted/2021/215-customs-import-prohibition-offensive-weapons-order-2021.md#LMS532039)
-
-This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament.
-
-2023-01-01
-
-[Customs Export Prohibition (Pounamu) Order 2021](../../../secondary-legislation/pco-drafted/2021/214-customs-export-prohibition-pounamu-order-2021.md#LMS531099)
-
-This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament.
-
-2023-01-01
-
-[Customs Import Prohibition (Motor Vehicles) Order 2021](../../../secondary-legislation/pco-drafted/2021/213-customs-import-prohibition-motor-vehicles-order-2021.md#LMS531118)
-
-This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament.
 
 **Example**
 
@@ -11403,6 +11373,34 @@ In this Part,—
 
 </details>
 
+<a id="LMS792894"></a>
+
+## Part 5 Provisions relating to 2019 and 2020 increases in rates of excise duty for Excise item 99.44
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 30 November 2022, by [section 30(a)](../2022/75-statutes-amendment-act-2022.md#LMS600086) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
+<a id="LMS792893"></a>
+
+#### 44 Adjustment of rates of excise duty for Excise item 99.44
+
+(1) The Governor-General may, by Order in Council, amend the Excise and Excise-equivalent Duties Table to change the rates of duty that apply to Excise item 99.44.
+
+(2) The new rates must not exceed what the rates would have been on the date on which the order is made had the rates that applied on 30 June 2019 been increased by the maximum amount permitted under [clause 21](#DLM7040040) of Schedule 3 on 1 July 2019 and each subsequent 1 July until the order under this clause is made.
+
+(3) Only 1 order may be made under this clause, and it cannot be made more than 12 months after this clause comes into force.
+
+(4) An order made under this clause is taken to be an order made under [clause 21](#DLM7040040) of Schedule 3, and this Act (other than clause 21(4) of Schedule 3) applies accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 44: inserted, on 30 November 2022, by [section 30(a)](../2022/75-statutes-amendment-act-2022.md#LMS600086) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
 <a id="DLM7039980"></a>
 
 ## Schedule 2 Application of Act to Defence Force
@@ -16368,6 +16366,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 12](../2022/75-statutes-amendment-act-2022.md#LMS600087)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
