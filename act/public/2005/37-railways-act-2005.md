@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Railways Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 November 2022
 
 **Assent:** 20 April 2005
 
@@ -2721,16 +2721,24 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 (1) Except as otherwise specified in this Act or in regulations, if a notice or other document is to be given, served on, or provided to a person under this Act, that notice or document may be—
 
 - (a) given to that person personally; or
-- (b) sent by registered post to that person at that person's usual or last known place of business or abode; or
+- (b) sent by post to that person at that person's usual or last known place of business or abode; or
 - (c) given personally to any other person authorised to act on behalf of that person; or
-- (d) sent by registered post to that other person at that other person's usual or last known place of business or abode; or
+- (d) sent by post to that other person at that other person's usual or last known place of business or abode; or
 - (e) except in the case of a notice or other document to be given or served in the course of, or for the purpose of, any court proceedings for an offence against this Act or an appeal under this Act, sent by post to that person, or any other person authorised to act on that person's behalf, at that person's or other person's usual or last known place of business or abode.
 
-(2) A notice or other document sent by post or registered post is deemed to have been given, served, or received 7 days after the date on which it was posted, unless the person to whom it was posted proves that, otherwise than through that person's fault, the notice or other document was not received.
+(2) A notice or other document sent by post is deemed to have been given, served, or received 7 days after the date on which it was posted, unless the person to whom it was posted proves that, otherwise than through that person's fault, the notice or other document was not received.
 
 (3) To avoid doubt, a notice may be in electronic form.
 
 1989 No 74 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 94(1)(b): amended, on 30 November 2022, by [section 105(1)](../2022/75-statutes-amendment-act-2022.md#LMS600226) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 94(1)(d): amended, on 30 November 2022, by [section 105(1)](../2022/75-statutes-amendment-act-2022.md#LMS600226) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 94(2): amended, on 30 November 2022, by [section 105(2)](../2022/75-statutes-amendment-act-2022.md#LMS600226) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="DLM342691"></a>
 
@@ -3360,6 +3368,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 33](../2022/75-statutes-amendment-act-2022.md#LMS600227)
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [Part 4](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290398)
 
