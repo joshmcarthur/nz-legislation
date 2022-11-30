@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) 路 [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) 路 [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) 路 [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2022-10-20/) 路 [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) 路 [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) 路 [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) 路 [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2022-11-30/) 路 [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 17 July 1987
 
@@ -760,7 +760,7 @@ Where a request is made under [section 23(1)](#DLM123023), the local authority鈥
 
 (5) Undue delay in making official information available in response to a request for that information shall be deemed, for the purposes of subsection (1), to be a refusal to make that information available.
 
-(6) If an Ombudsman receives a complaint that a local authority has refused to make official information available for any of the reasons specified in [section 17(1)(e) to (g)](#DLM123005), the Ombudsman may notify the Chief Archivist appointed under the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
+(6) If an Ombudsman receives a complaint that a local authority has refused to make official information available for any of the reasons specified in [section 17(e) to (g)](#DLM123005), the Ombudsman may notify the Chief Archivist appointed under the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
 
 1982 No 156 [s 28](../1982/156-official-information-act-1982.md#DLM65654); 1987 No 8 [s 16(1)](8-official-information-amendment-act-1987.md#DLM101343)
 
@@ -771,6 +771,7 @@ Where a request is made under [section 23(1)](#DLM123023), the local authority鈥
 - Section 27(3A): inserted, on 22 October 2003, by [section 4](../2003/82-local-government-official-information-and-meetings-amendment-act-2003.md#DLM217656) of the Local Government Official Information and Meetings Amendment Act 2003 (2003 No 82).
 - Section 27(4): replaced, on 26 March 2015, by [section 11(1)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403828) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 - Section 27(6): inserted, on 26 March 2015, by [section 11(2)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403828) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
+- Section 27(6): amended, on 30 November 2022, by [section 70](../2022/75-statutes-amendment-act-2022.md#LMS600165) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
 
@@ -2096,6 +2097,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 23](../2022/75-statutes-amendment-act-2022.md#LMS600166)
 
 Te Ture m艒 te Hararei T奴matanui o te K膩hui o Matariki 2022/Te K膩hui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
