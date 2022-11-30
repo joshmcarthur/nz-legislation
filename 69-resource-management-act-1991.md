@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 22 July 1991
 
@@ -4435,7 +4435,7 @@ A national environmental standard for an activity that is a discharge may descri
 
 (1) This section and [sections 47 to 51](#DLM233353) set out the requirements for preparing a national direction.
 
-(2) In this section and [sections 47 to 51](#DLM233353), **national direction** means both or either of the following documents:
+(2) In this section and [sections 46B to 51](#DLM233351), **national direction** means both or either of the following documents:
 
 - (a) a national environmental standard:
 - (b) a national policy statement.
@@ -4474,6 +4474,7 @@ A national environmental standard for an activity that is a discharge may descri
 <details><summary>Amendment history</summary>
 
 - Section 46A: replaced, on 19 April 2017, by [section 37](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 46A(2): amended, on 30 November 2022, by [section 109](../2022/75-statutes-amendment-act-2022.md#LMS600232) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 46A(7): amended, on 1 July 2020, by [section 14](../2020/30-resource-management-amendment-act-2020.md#LMS259111) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 46A(8): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -5603,6 +5604,8 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 
 - (b) the extent to which the regional policy statement needs to be consistent with the policy statements and plans of adjacent regional councils; and
 - (c) the extent to which the regional policy statement needs to be consistent with regulations made under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); and
+- (d) any emissions reduction plan made in accordance with [section 5ZI](../2002/40-climate-change-response-act-2002.md#LMS282045) of the Climate Change Response Act 2002; and
+- (e) any national adaptation plan made in accordance with [section 5ZS](../2002/40-climate-change-response-act-2002.md#LMS282061) of the Climate Change Response Act 2002.
 
 (2A) When a regional council is preparing or changing a regional policy statement, it must deal with the following documents, if they are lodged with the council, in the manner specified, to the extent that their content has a bearing on the resource management issues of the region:
 
@@ -5626,6 +5629,8 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 - Section 61(2)(a)(iv): repealed, on 1 August 2003, by [section 24(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195975) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 61(2)(b): amended, on 28 June 2013, by [section 176(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 61(2)(c): inserted, on 28 June 2013, by [section 176(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 61(2)(d): inserted, on 30 November 2022, by [section 17](../2020/30-resource-management-amendment-act-2020.md#LMS323614) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 61(2)(e): inserted, on 30 November 2022, by [section 17](../2020/30-resource-management-amendment-act-2020.md#LMS323614) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 61(2A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 61(3): inserted, on 17 December 1997, by [section 11](../1997/104-resource-management-amendment-act-1997.md#DLM421713) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 61(3): amended, on 1 October 2009, by [section 55](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218582) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -5824,6 +5829,8 @@ whether or not a coastal occupation charging regime applying to persons who occu
 
 - (d) the extent to which the regional plan needs to be consistent with the regional policy statements and plans, or proposed regional policy statements and proposed plans, of adjacent regional councils; and
 - (e) to the extent to which the regional plan needs to be consistent with regulations made under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); and
+- (f) any emissions reduction plan made in accordance with [section 5ZI](../2002/40-climate-change-response-act-2002.md#LMS282045) of the Climate Change Response Act 2002; and
+- (g) any national adaptation plan made in accordance with [section 5ZS](../2002/40-climate-change-response-act-2002.md#LMS282061) of the Climate Change Response Act 2002.
 
 (2A) When a regional council is preparing or changing a regional plan, it must deal with the following documents, if they are lodged with the council, in the manner specified, to the extent that their content has a bearing on the resource management issues of the region:
 
@@ -5849,6 +5856,8 @@ whether or not a coastal occupation charging regime applying to persons who occu
 - Section 66(2)(c)(v): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 66(2)(d): amended, on 28 June 2013, by [section 176(3)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 66(2)(e): inserted, on 28 June 2013, by [section 176(3)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 66(2)(f): inserted, on 30 November 2022, by [section 18](../2020/30-resource-management-amendment-act-2020.md#LMS323615) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 66(2)(g): inserted, on 30 November 2022, by [section 18](../2020/30-resource-management-amendment-act-2020.md#LMS323615) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 66(2A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 66(3): inserted, on 17 December 1997, by [section 13](../1997/104-resource-management-amendment-act-1997.md#DLM421715) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 66(3): amended, on 1 October 2009, by [section 56](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218583) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -6053,7 +6062,7 @@ the inclusion of that rule in the plan is the most efficient and effective means
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 2 March 2004, by [section 6](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM238100) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
+- Heading: repealed, on 30 November 2022, pursuant to [section 20](../2020/30-resource-management-amendment-act-2020.md#LMS323632) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
 
@@ -6061,31 +6070,25 @@ the inclusion of that rule in the plan is the most efficient and effective means
 
 #### 70A Application to climate change of rules relating to discharge of greenhouse gases
 
-Despite [section 68(3)](#DLM233635), when making a rule to control the discharge into air of greenhouse gases under its functions under [section 30(1)(d)(iv) or (f)](#DLM232560), a regional council must not have regard to the effects of such a discharge on climate change, except to the extent that the use and development of renewable energy enables a reduction in the discharge into air of greenhouse gases, either—
-
-- (a) in absolute terms; or
-- (b) relative to the use and development of non-renewable energy.
-
 <details><summary>Amendment history</summary>
 
-- Section 70A: inserted, on 2 March 2004, by [section 6](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM238100) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
+- Section 70A: repealed, on 30 November 2022, by [section 19](../2020/30-resource-management-amendment-act-2020.md#LMS323631) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233658"></a>
 
 #### 70B Implementation of national environmental standards
 
-If a national environmental standard is made to control the effects on climate change of the discharge into air of greenhouse gases, a regional council may make rules that are necessary to implement the standard, provided the rules are no more or less restrictive than the standard.
-
 <details><summary>Amendment history</summary>
 
-- Section 70B: inserted, on 2 March 2004, by [section 6](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM238100) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
-- Section 70B heading: amended, on 10 August 2005, by [section 43(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359995) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 70B: amended, on 10 August 2005, by [section 43(2)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM359995) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 70B: amended, on 10 August 2005, by [section 43(2)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM359995) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 70B: repealed, on 30 November 2022, by [section 20](../2020/30-resource-management-amendment-act-2020.md#LMS323632) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233663"></a>
 
@@ -6179,7 +6182,9 @@ The purpose of the preparation, implementation, and administration of district p
 
   to the extent that their content has a bearing on resource management issues of the district; and
 
-- (c) the extent to which the district plan needs to be consistent with the plans or proposed plans of adjacent territorial authorities.
+- (c) the extent to which the district plan needs to be consistent with the plans or proposed plans of adjacent territorial authorities; and
+- (d) any emissions reduction plan made in accordance with [section 5ZI](../2002/40-climate-change-response-act-2002.md#LMS282045) of the Climate Change Response Act 2002; and
+- (e) any national adaptation plan made in accordance with [section 5ZS](../2002/40-climate-change-response-act-2002.md#LMS282061) of the Climate Change Response Act 2002.
 
 (2A) A territorial authority, when preparing or changing a district plan, must take into account any relevant planning document recognised by an iwi authority and lodged with the territorial authority, to the extent that its content has a bearing on the resource management issues of the district.
 
@@ -6196,6 +6201,8 @@ The purpose of the preparation, implementation, and administration of district p
 - Section 74(2)(b)(iia): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 74(2)(b)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 74(2)(b)(iv): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 74(2)(d): inserted, on 30 November 2022, by [section 21](../2020/30-resource-management-amendment-act-2020.md#LMS323616) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 74(2)(e): inserted, on 30 November 2022, by [section 21](../2020/30-resource-management-amendment-act-2020.md#LMS323616) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 74(2A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 74(3): inserted, on 17 December 1997, by [section 15(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 74(3): amended, on 1 October 2009, by [section 58](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218584) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -10066,35 +10073,25 @@ After considering an application for a resource consent for a discretionary acti
 
 #### 104E Applications relating to discharge of greenhouse gases
 
-When considering an application for a discharge permit or coastal permit to do something that would otherwise contravene [section 15](#DLM231978) or [section 15B](#DLM231985) relating to the discharge into air of greenhouse gases, a consent authority must not have regard to the effects of such a discharge on climate change, except to the extent that the use and development of renewable energy enables a reduction in the discharge into air of greenhouse gases, either—
-
-- (a) in absolute terms; or
-- (b) relative to the use and development of non-renewable energy.
-
 <details><summary>Amendment history</summary>
 
-- Section 104E: inserted, on 2 March 2004, by [section 7](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM238104) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
+- Section 104E: repealed, on 30 November 2022, by [section 35](../2020/30-resource-management-amendment-act-2020.md#LMS323668) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM234375"></a>
 
 #### 104F Implementation of national environmental standards
 
-If a national environmental standard is made to control the effects on climate change of the discharge into air of greenhouse gases, a consent authority, when considering an application for a discharge permit or coastal permit to do something that would otherwise contravene [section 15](#DLM231978) or [section 15B](#DLM231985),—
-
-- (a) may grant the application, with or without conditions, or decline it, as necessary to implement the standard; but
-- (b) in making its determination, must be no more or less restrictive than is necessary to implement the standard.
-
 <details><summary>Amendment history</summary>
 
-- Section 104F: inserted, on 2 March 2004, by [section 7](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM238104) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
-- Section 104F heading: amended, on 10 August 2005, by [section 61(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 104F: amended, on 10 August 2005, by [section 61(2)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 104F(a): amended, on 10 August 2005, by [section 61(2)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 104F(b): amended, on 10 August 2005, by [section 61(2)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 104F: repealed, on 30 November 2022, by [section 36](../2020/30-resource-management-amendment-act-2020.md#LMS323669) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS607938"></a>
 
@@ -20737,21 +20734,13 @@ if it considers that the reasons for doing so outweigh the public interest in a 
 
 #### 277A Powers of Environment Court in relation to evidence heard on appeal by way of rehearing
 
-(1) This section applies to an appeal brought by way of a rehearing under [clause 60](#DLM7239193) of Schedule 1.
-
-(2) In conducting the appeal, the Environment Court has full discretion to rehear all or any part of the evidence received by the local authority or panel whose decision is the subject of the appeal.
-
-(3) The Environment Court must rehear the evidence of a witness if the court has reason to believe that the record of evidence of that person made by direction of the local authority or panel is or may be incomplete in any material way.
-
-(4) A party to the appeal may introduce new evidence with the leave of the Environment Court.
-
-(5) The Environment Court may grant leave under subsection (4), but only if it considers that the proposed new evidence was not able to be produced at the hearing conducted by the local authority or panel.
-
 <details><summary>Amendment history</summary>
 
-- Section 277A: inserted, on 19 April 2017, by [section 104](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669322) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 277A: repealed, on 30 November 2022, by [section 110](../2022/75-statutes-amendment-act-2022.md#LMS600233) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM237771"></a>
 
@@ -33526,6 +33515,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 35](../2022/75-statutes-amendment-act-2022.md#LMS600234)
 
 Maniapoto Claims Settlement Act 2022 (2022 No 50): [section 44](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS295831)
 
