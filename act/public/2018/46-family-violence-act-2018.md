@@ -9,9 +9,9 @@ assent: "2018-11-12"
 
 # Family Violence Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 12 November 2018
 
@@ -1021,11 +1021,17 @@ While an order that has been issued is in force,—
 
 #### 49 Police safety order: contravention: standard of proof
 
-(1) Every question of fact arising in any proceeding under [section 46](#LMS113085) or [51](#LMS113090) must (in accordance with, but without limiting, [section 171](#LMS113246)) be decided on the balance of probabilities.
+(1) Every question of fact arising in any proceeding under [section 46](#LMS113085) or [51](#LMS113090) must be decided on the balance of probabilities.
 
 (2) Subsection (1) applies despite [section 48](#LMS113087) and despite any other contrary law (for example, every enactment or other law in the decision in *Mark v Police* \[2013\] NZHC 1041).
 
 1995 No 86 [s 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1): amended, on 30 November 2022, by [section 40](../2022/75-statutes-amendment-act-2022.md#LMS600099) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS113089"></a>
 
@@ -1891,11 +1897,18 @@ No consent under [section 91](#LMS113150) can authorise contact inconsistent wit
 (6) An interim order made under subsection (2) must be taken to be an interim parenting order made under [section 48(1)](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004 (so that, for example,—
 
 - (a) [section 49A](../2004/90-care-of-children-act-2004.md#DLM6027830) of that Act applies to it; and
-- (b) it may be varied or discharged under [section 56](../2004/90-care-of-children-act-2004.md#DLM317622) of that Act).
+- (b) it may be varied or discharged under [section 56](../2004/90-care-of-children-act-2004.md#DLM317622) of that Act); and
+- (c) a lawyer may be appointed under [section 7](../2004/90-care-of-children-act-2004.md#DLM317243) of that Act to represent a child who is the subject of proceedings under that Act for the replacement, variation, or discharge of the interim order).
 
 (7) This section does not limit the court’s power under [section 152](#LMS113225), in making a temporary protection order, to direct a review of the arrangements for contact between the respondent and a child of the applicant’s family.
 
 1995 No 86 [s 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 105(6)(c): inserted, on 30 November 2022, by [section 41](../2022/75-statutes-amendment-act-2022.md#LMS600100) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS113168"></a>
 
@@ -1905,12 +1918,18 @@ No consent under [section 91](#LMS113150) can authorise contact inconsistent wit
 
 - (a) [section 105](#LMS113167) of this Act applies, because an application has been made to the court for a protection order, and there is a child of the applicant’s family; and
 - (b) the court makes under [section 105(2)](#LMS113167) of this Act, and in respect of the child concerned, an interim order; and
-- (c) [section 105(4)](#LMS113167) of this Act requires that interim order to be taken to be an interim parenting order made under [section 48(1)](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004; and
+- (c) [section 105(6)](#LMS113167) of this Act requires that interim order to be taken to be an interim parenting order made under [section 48(1)](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004; and
 - (d) the proceedings under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) relate to that interim order being varied, or discharged, or replaced with a further interim parenting order or with a final parenting order.
 
 (2) For the purposes of [section 19(1)](../2011/4-legal-services-act-2011.md#DLM3142833) of the Legal Services Act 2011 (which contains special provisions about conditions on grants of legal aid to people involved in proceedings under this Act), proceedings to which this section applies are a kind of proceedings that relate to, or arise out of, an application for a protection order under [Part 4](#LMS112848) of the Family Violence Act 2018.
 
 1995 No 86 [s 28D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 106(1)(c): amended, on 30 November 2022, by [section 42](../2022/75-statutes-amendment-act-2022.md#LMS600101) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 ### Duration, variation, and discharge of protection orders
 
@@ -5629,6 +5648,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 16](../2022/75-statutes-amendment-act-2022.md#LMS600102)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
