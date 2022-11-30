@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2022-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 30 June 2020
 
@@ -372,7 +372,7 @@ In this Act, **overseas agency** means an overseas person, body corporate, or un
 
 #### 11 Personal information treated as being held by another agency in certain circumstances
 
-(1) This section applies if an agency (**A**) holds information as an agent for another agency (**B**) (for example, the information is held by A on behalf of B for safe custody or processing).
+(1) This section applies if an agency (**A**) holds information for or on behalf of another agency (**B**) (for example, the information is held by A as a representative or agent of B, or for safe custody or processing on behalf of B).
 
 (2) For the purposes of this Act, the personal information is to be treated as being held by B, and not A.
 
@@ -389,6 +389,12 @@ In this Act, **overseas agency** means an overseas person, body corporate, or un
 - (b) the transfer of the information, and any information derived from the processing of that information, to B by A is not a use or disclosure of the information by A.
 
 1993 No 28 [s 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): replaced, on 30 November 2022, by [section 94](../2022/75-statutes-amendment-act-2022.md#LMS600213) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS23319"></a>
 
@@ -2399,12 +2405,21 @@ If any provision of this Act, or any code of practice, excepts or exempts any ac
 
 (1) The Chairperson of the Tribunal may make an interim order suspending an access direction until an appeal is determined if the Chairperson is satisfied that it is necessary and in the interests of justice to make the order.
 
-(2) If an interim order is made, a party may apply to the High Court to vary or rescind the order, unless the order was made with that party's consent.
+(2) If an interim order is made under subsection (1), a party may apply to the High Court to vary or rescind the order, unless the order was made with that party's consent.
 
 (3) An application under subsection (2) may be—
 
 - (a) made only with the leave of the Chairperson:
 - (b) made instead of, but not as well as, an appeal against the interim order under [section 123(1)](../1993/82-human-rights-act-1993.md#DLM305447) of the Human Rights Act 1993.
+
+(4) An interim order may be made under subsection (1) (and varied or rescinded by the High Court under subsection (2)) whether or not the Chairperson or a Deputy Chairperson of the Tribunal makes an interim order under [section 95](../1993/82-human-rights-act-1993.md#DLM304990) of the Human Rights Act 1993 (that may be varied or rescinded by the High Court under [section 96](../1993/82-human-rights-act-1993.md#DLM304992) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 107(2): amended, on 30 November 2022, by [section 95(1)](../2022/75-statutes-amendment-act-2022.md#LMS600214) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 107(4): inserted, on 30 November 2022, by [section 95(2)](../2022/75-statutes-amendment-act-2022.md#LMS600214) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS23487"></a>
 
@@ -2469,9 +2484,15 @@ If any provision of this Act, or any code of practice, excepts or exempts any ac
 - (a) [sections 92Q to 92W](../1993/82-human-rights-act-1993.md#DLM304965); and
 - (b) [Part 4](../1993/82-human-rights-act-1993.md#DLM304981), except—
   - (i) [sections 97](../1993/82-human-rights-act-1993.md#DLM304993), [108A](../1993/82-human-rights-act-1993.md#DLM305416), and [108B](../1993/82-human-rights-act-1993.md#DLM305418), in relation to proceedings commenced under [section 97](#LMS23472), [98](#LMS23473), or [104](#LMS23480) of this Act; and
-  - (ii) [sections 95](../1993/82-human-rights-act-1993.md#DLM304990), [96](../1993/82-human-rights-act-1993.md#DLM304992), [97](../1993/82-human-rights-act-1993.md#DLM304993), [108A](../1993/82-human-rights-act-1993.md#DLM305416), and [108B](../1993/82-human-rights-act-1993.md#DLM305418) in relation to proceedings commenced under [section 105](#LMS23482) of this Act.
+  - (ii) sections [97](../1993/82-human-rights-act-1993.md#DLM304993), [108A](../1993/82-human-rights-act-1993.md#DLM305416), and [108B](../1993/82-human-rights-act-1993.md#DLM305418) in relation to proceedings commenced under [section 105](#LMS23482) of this Act.
 
 1993 No 28 [s 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 111(2)(b)(ii): amended, on 30 November 2022, by [section 96](../2022/75-statutes-amendment-act-2022.md#LMS600215) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS23530"></a>
 
@@ -2639,29 +2660,44 @@ An agency must notify the Commissioner as soon as practicable after becoming awa
 
 <a id="LMS288541"></a>
 
-#### 120 Liability for actions of employees, agents, and members of agencies
+#### 120 Liability for actions of officers, employees, agents, and members of agencies
 
 (1) This section applies to processes and proceedings under this Act relating to the obligations under [section 114](#LMS23503) or [115](#LMS23504).
 
-(2) An employee or a member of an agency is not liable in those processes or proceedings if anything done or omitted by them results in the employer or agency failing to notify the Commissioner or an affected person (or their representative) or give public notice of a notifiable privacy breach.
+(2) An officer, an employee, or a member of an agency is not liable in those processes or proceedings if anything done or omitted by them results in the employer or agency failing to notify the Commissioner or an affected person (or their representative) or give public notice of a notifiable privacy breach.
 
-(3) For the purpose of those processes and proceedings, anything done or omitted by an employee or a member of an agency is to be treated as being done or omitted by the employer or agency.
+(3) For the purpose of those processes and proceedings, anything done or omitted by an officer, an employee, or a member of an agency is to be treated as being done or omitted by the employer or agency.
 
 (4) For the purpose of those processes and proceedings, anything done or omitted by an agent of another agency is to be treated as being done or omitted by both the agent and the principal agency.
 
 (5) However, the extent of liability of an agent is affected by whether they hold personal information that is the subject of a notifiable privacy breach. *See* the definition of privacy breach in [section 112](#LMS23502) and *see* [section 11](#LMS23318), which applies and which provides that information held by an agent is to be treated as being held by the principal agency unless section 11(3) applies.
 
+<details><summary>Amendment history</summary>
+
+- Section 120 heading: amended, on 30 November 2022, by [section 97(1)](../2022/75-statutes-amendment-act-2022.md#LMS600216) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 120(2): amended, on 30 November 2022, by [section 97(2)](../2022/75-statutes-amendment-act-2022.md#LMS600216) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 120(3): amended, on 30 November 2022, by [section 97(3)](../2022/75-statutes-amendment-act-2022.md#LMS600216) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
 <a id="LMS288542"></a>
 
-#### 121 Knowledge of employees, agents, and members of agencies to be treated as knowledge of employers, principal agencies, and agencies
+#### 121 Knowledge of officers, employees, agents, and members of agencies to be treated as knowledge of employers, principal agencies, and agencies
 
 (1) Subsection (2) applies to processes and proceedings under this Act relating to the obligations under [section 114](#LMS23503) or [115](#LMS23504).
 
-(2) Anything relating to a notifiable privacy breach that is known by an employee or a member of an agency is to be treated as being known by the employer or agency.
+(2) Anything relating to a notifiable privacy breach that is known by an officer, an employee, or a member of an agency is to be treated as being known by the employer or agency.
 
 (3) Subsection (4) applies to processes and proceedings under this Act relating to the obligations under [section 114](#LMS23503) or [115](#LMS23504) except a proceeding under [section 118](#LMS23508).
 
 (4) Anything relating to a notifiable privacy breach that is known by an agent is to be treated as being known by the principal agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 121 heading: amended, on 30 November 2022, by [section 98(1)](../2022/75-statutes-amendment-act-2022.md#LMS600217) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 121(2): amended, on 30 November 2022, by [section 98(2)](../2022/75-statutes-amendment-act-2022.md#LMS600217) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS23509"></a>
 
@@ -2865,14 +2901,23 @@ The Commissioner may publish or delay publication of any of the following inform
 
 (1) The Chairperson may make an interim order suspending all or part of a compliance notice until an appeal is determined if satisfied that it is necessary and in the interests of justice to make the order.
 
-(2) If an interim order is made, a party may apply to the High Court to vary or rescind the order, unless the order was made with that party's consent.
+(2) If an interim order is made, a party may apply to the High Court to vary or rescind the order, unless the order was made under subsection (1) with that party's consent.
 
 (3) An application under subsection (2) may be—
 
 - (a) made only with the leave of the Tribunal:
 - (b) made instead of, but not as well as, an appeal against the interim order under [section 123(1)](../1993/82-human-rights-act-1993.md#DLM305447) of the Human Rights Act 1993.
 
+(4) An interim order may be made under subsection (1) (and varied or rescinded by the High Court under subsection (2)) whether or not the Chairperson or a Deputy Chairperson of the Tribunal makes an interim order under [section 95](../1993/82-human-rights-act-1993.md#DLM304990) of the Human Rights Act 1993 (that may be varied or rescinded by the High Court under [section 96](../1993/82-human-rights-act-1993.md#DLM304992) of that Act).
+
 1993 No 82 [ss 95](../1993/82-human-rights-act-1993.md#DLM304990), [96](../1993/82-human-rights-act-1993.md#DLM304992)
+
+<details><summary>Amendment history</summary>
+
+- Section 132(2): amended, on 30 November 2022, by [section 99(1)](../2022/75-statutes-amendment-act-2022.md#LMS600218) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 132(4): inserted, on 30 November 2022, by [section 99(2)](../2022/75-statutes-amendment-act-2022.md#LMS600218) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS23526"></a>
 
@@ -2898,9 +2943,15 @@ The Commissioner may publish or delay publication of any of the following inform
 
 #### 134 Application of Human Rights Act 1993
 
-Except to the extent modified by this subpart, [Part 4](../1993/82-human-rights-act-1993.md#DLM304981) of the Human Rights Act 1993 (except [sections 95](../1993/82-human-rights-act-1993.md#DLM304990), [96](../1993/82-human-rights-act-1993.md#DLM304992), [97](../1993/82-human-rights-act-1993.md#DLM304993), [108A](../1993/82-human-rights-act-1993.md#DLM305416), and [108B](../1993/82-human-rights-act-1993.md#DLM305418)) applies to proceedings under this subpart with any necessary modifications.
+Except to the extent modified by this subpart, [Part 4](../1993/82-human-rights-act-1993.md#DLM304981) of the Human Rights Act 1993 (except sections [97](../1993/82-human-rights-act-1993.md#DLM304993), [108A](../1993/82-human-rights-act-1993.md#DLM305416), and [108B](../1993/82-human-rights-act-1993.md#DLM305418)) applies to proceedings under this subpart with any necessary modifications.
 
 1993 No 28 [s 114H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 134: amended, on 30 November 2022, by [section 100](../2022/75-statutes-amendment-act-2022.md#LMS600219) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS23528"></a>
 
@@ -4394,12 +4445,19 @@ For the purpose of enabling the Commissioner to respond to inquiries from the pu
 - (a) an Ombudsman:
 - (b) the Health and Disability Commissioner:
 - (c) the Inspector-General of Intelligence and Security.
+- (d) the Independent Police Conduct Authority.
 
 (2) For the purpose of consulting a person specified in subsection (1), the Commissioner may disclose to that person any information that the Commissioner considers necessary.
 
 (3) This section overrides [section 206(1)](#LMS23688).
 
 1993 No 28 [ss 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [117A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [117B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 208(1)(d): inserted, on 30 November 2022, by [section 101](../2022/75-statutes-amendment-act-2022.md#LMS600220) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
 
 <a id="LMS23691"></a>
 
@@ -5141,6 +5199,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 31](../2022/75-statutes-amendment-act-2022.md#LMS600221)
 
 Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): [section 16](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618392)
 
