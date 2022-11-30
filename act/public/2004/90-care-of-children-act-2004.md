@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 November 2022
 
 **Assent:** 21 November 2004
 
@@ -1663,7 +1663,7 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 - (e) is brought by a person, who is not the parent or guardian of the child, and is brought by that person in response to the chief executive of Oranga Tamariki—Ministry for Children exercising a power or carrying out a function in relation to that child under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) or [4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) of the Oranga Tamariki Act 1989; or
 - (f) is accompanied by an affidavit providing evidence that—
   - (i) the applicant is unable to participate effectively in a parenting information programme; or
-  - (ii) at least 1 of the parties to the proceedings, or a child of one of the parties, has been subject to domestic violence by one of the other parties to the application.
+  - (ii) at least 1 of the parties to the proceedings, or a child of one of the parties, has been subject to family violence (as defined in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018) by one of the other parties to the application.
 
 (4) A Registrar may refuse to accept an application if the Registrar considers that the evidence provided under subsection (2)(b) or (3)(f) is insufficient.
 
@@ -1672,6 +1672,7 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 - Section 47B: inserted, on 31 March 2014, by [section 11](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897319) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 47B(2): replaced, on 14 November 2018, by [section 104](../2018/50-courts-matters-act-2018.md#DLM7371812) of the Courts Matters Act 2018 (2018 No 50).
 - Section 47B(3): replaced, on 14 November 2018, by [section 104](../2018/50-courts-matters-act-2018.md#DLM7371812) of the Courts Matters Act 2018 (2018 No 50).
+- Section 47B(3)(f)(ii): amended, on 30 November 2022, by [section 20](../2022/75-statutes-amendment-act-2022.md#LMS600069) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 47B(4): replaced, on 14 November 2018, by [section 104](../2018/50-courts-matters-act-2018.md#DLM7371812) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
@@ -5101,6 +5102,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 7](../2022/75-statutes-amendment-act-2022.md#LMS600070)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
