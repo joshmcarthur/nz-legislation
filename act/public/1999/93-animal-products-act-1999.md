@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2022-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2022
+**Version as at:** 30 November 2022
 
 **Assent:** 8 September 1999
 
@@ -5208,12 +5208,6 @@ The methods by which costs may be recovered under this Part are as follows:
 - (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
 - (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
-2023-07-01
-
-[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692345)
-
-This regulation deemed revoked on close of 30 June 2023 unless confirmed prior to that date
-
 **Example**
 
 |  |  |  |
@@ -5336,18 +5330,6 @@ The obligation of a person to pay any fee, levy, or charge under this Act (inclu
 [Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md)
 
 These regulations deemed revoked on close of 30 June 2015 unless confirmed prior to that date.
-
-2023-01-01
-
-[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021](../../../secondary-legislation/pco-drafted/2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548929)
-
-These regulations deemed revoked on close of 31 December 2022, unless confirmed prior to that date.
-
-2023-01-01
-
-[Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021](../../../secondary-legislation/pco-drafted/2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548968)
-
-These regulations deemed revoked on close of 31 December 2022, unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -6906,6 +6888,67 @@ Except where the court making the order appealed from otherwise directs,—
 
 </details>
 
+<a id="LMS793281"></a>
+
+#### 167B Certain secondary legislation or published instruments may be consolidated
+
+**Secondary legislation made by same maker and with same publishing requirements**
+
+(1) The Minister or the Director-General (the **maker**) may at any time apply this section to any secondary legislation that—
+
+- (a) the maker has made, or may make, under a provision of this Act, or of regulations made under this Act, by satisfying the same requirements for publishing the secondary legislation; and
+- (b) is not drafted by the PCO (*see* [section 67](../2019/58-legislation-act-2019.md#DLM7298346) of the Legislation Act 2019).
+
+**Other instruments made by same maker with same publishing requirements**
+
+(2) The Minister or the Director-General (the **maker**) may at any time apply this section to any instruments that—
+
+- (a) the maker has made, or may make, under any provisions of this Act, or of regulations made under this Act, by satisfying the same requirements for publishing the instruments; and
+- (b) are not secondary legislation.
+
+**Once this section is applied to specific instruments**
+
+(3) The powers of the maker to amend or replace the specific instruments (whether given by a specific empowering provision, [section 48](../2019/58-legislation-act-2019.md#DLM7298307) of the Legislation Act 2019, or otherwise) authorise the maker to—
+
+- (a) revoke any specific instruments that have been made (a **revoked instrument**); and
+- (b) make an instrument under any of the specific empowering provisions (the **new instrument**) that—
+  - (i) has the same effect that all or part of the revoked instrument or instruments had immediately before being revoked; and
+  - (ii) otherwise has any further effect (if any) authorised by the specific empowering provisions (the **new or amended parts**).
+
+(4) For each part of the new instrument (the **replacement part**) that has the same effect as part of a revoked instrument (the **revoked part**),—
+
+- (a) the replacement part must be treated as being made under the specific empowering provision under which the revoked part was made; and
+- (b) any requirements for making the replacement part or for revoking the revoked part, other than the requirements for publication, must be treated as being satisfied to the extent that the requirements for making the revoked part were satisfied when it was made.
+
+(5) To avoid doubt,—
+
+- (a) the new or amended parts of the new instrument (if any) are made under the relevant specific empowering provisions; and
+- (b) any requirements of the relevant specific empowering provisions must be satisfied in making those parts.
+
+(6) A revoked instrument continues to have effect, as if it had not been revoked, in relation to any matter in a period to which the revoked instrument applied.
+
+(7) In this section,—
+
+**instrument** has the meaning given in [section 5](../2019/58-legislation-act-2019.md#DLM7298133) of the Legislation Act 2019
+
+**maker**, in relation to an instrument, means the person empowered to make it, as defined by subsection (1) or (2)
+
+**specific empowering provisions** means the provisions of this Act, or of regulations, that—
+
+- (a) empower the making of the specific instruments; and
+- (b) are referred to in the subsection under which the maker applies this section to the specific instruments
+
+**specific instruments** means the 1 or more instruments to which the maker applies this section, whether the instruments—
+
+- (a) have been made (and are to be revoked); or
+- (b) are able to be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 167B: inserted, on 30 November 2022, by [section 6](../2022/75-statutes-amendment-act-2022.md#LMS600016) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
 <a id="DLM36143"></a>
 
 #### 168 Incorporation of material by reference into regulations, notices, and orders
@@ -7122,6 +7165,28 @@ In this clause and [clauses 3 to 5](#LMS19820),—
 
 </details>
 
+<a id="LMS793284"></a>
+
+## Part 2 Provision relating to Statutes Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 30 November 2022, by [section 7](../2022/75-statutes-amendment-act-2022.md#LMS600017) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
+<a id="LMS793300"></a>
+
+#### 6 No consolidation of existing notices that are not continuing notices
+
+[Section 167B](#LMS793281) does not apply to a notice to which [clause 4](#LMS19821) applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 30 November 2022, by [section 7](../2022/75-statutes-amendment-act-2022.md#LMS600017) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
 <a id="DLM36149"></a>
 
 ## Schedule
@@ -7181,6 +7246,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2022 (2022 No 75): [Part 2](../2022/75-statutes-amendment-act-2022.md#LMS600018)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 15](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS509437)
 
