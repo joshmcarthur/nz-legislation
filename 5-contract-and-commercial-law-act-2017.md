@@ -9,9 +9,9 @@ assent: "2017-03-01"
 
 # Contract and Commercial Law Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2021
+**Version as at:** 1 December 2022
 
 **Assent:** 1 March 2017
 
@@ -3743,115 +3743,53 @@ The copyright in a work is not infringed by either of the following acts if they
 
 #### 240A Temporary modification relating to powers of attorney and COVID-19
 
-(1) Despite [section 218(2)(d)](#DLM6844463) and paragraph (e) of [Part 3](#DLM6844945) of Schedule 5, this subpart applies to a deed—
-
-- (a) that creates a power of attorney in connection with a security interest; and
-- (b) that is made during the period specified in [section 240B](#LMS592768).
-
-(2) In subsection (1), **security interest** means an interest in property created or provided for by a transaction that, in substance, secures payment or performance of an obligation, without regard to—
-
-- (a) the form of the transaction; and
-- (b) the identity of the person who has title to the property that is subject to the security interest.
-
 <details><summary>Amendment history</summary>
 
-- Section 240A: inserted, on 3 November 2021, by Schedule 4 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558138) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 240A: repealed, on the close of 30 November 2022, by [section 240E](#LMS592777).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS592768"></a>
 
 #### 240B Period for which temporary modification applies
 
-(1) The modification in [section 240A(1)](#LMS592729)—
-
-- (a) applies on and from the day on which this section comes into force; and
-- (b) ceases to apply—
-  - (i) immediately after the expiry of the 6-month period that starts on the day on which this section comes into force; or
-  - (ii) if an Order in Council is made under [section 240C](#LMS592775), immediately after the expiry of the period specified in that order.
-
-(2) Despite subsection (1)(b), if an Order in Council is made under [section 240D](#LMS592776), the modification ceases to apply on the date appointed in that order.
-
 <details><summary>Amendment history</summary>
 
-- Section 240B: inserted, on 3 November 2021, by Schedule 4 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558138) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 240B: repealed, on the close of 30 November 2022, by [section 240E](#LMS592777).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS592775"></a>
 
 #### 240C Order in Council may extend application period
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Ministers, extend the application period by up to 6 months from the end of the initial period.
-
-(2) The application period may be extended under this section only once.
-
-(3) The Ministers must not recommend the making of an order under this section unless the Ministers are satisfied that the extension—
-
-- (a) is necessary or desirable to address the effects of COVID-19; and
-- (b) is no longer than is reasonably necessary to address those effects.
-
-(4) The Ministers’ reasons for making the recommendation (including why the order is necessary or desirable) must be published together with the order.
-
-(5) An order made under this section must be notified in the *Gazette* at least 7 days before the end of the initial period.
-
-(6) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-(7) In this section and [section 240D](#LMS592776),—
-
-**application period** means the period during which the modification in [section 240A(1)](#LMS592729) applies
-
-**initial period** means the initial 6-month period during which the modification applies in accordance with [section 240B(1)(a) and (b)(i)](#LMS592768)
-
-**Ministers** means the Minister of Finance and the Minister of Commerce and Consumer Affairs.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 240C: inserted, on 3 November 2021, by Schedule 4 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558138) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 240C: repealed, on the close of 30 November 2022, by [section 240E](#LMS592777).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS592776"></a>
 
 #### 240D Order in Council may provide for modification to cease to apply
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Ministers, appoint a date (within the initial period or, if an order is made under [section 240C](#LMS592775), within the further period) on which the modification ceases to apply.
-
-(2) The Ministers must not recommend the making of an order under this section unless the Ministers are satisfied that the modification is no longer necessary or desirable to address the effects of COVID-19.
-
-(3) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 240D: inserted, on 3 November 2021, by Schedule 4 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558138) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 240D: repealed, on the close of 30 November 2022, by [section 240E](#LMS592777).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS592777"></a>
 
 #### 240E Repeal of temporary modification provisions
-
-This section and [sections 240A to 240D](#LMS592729) are repealed on the close of 30 November 2022.
 
 2022-12-01
 
@@ -3861,9 +3799,11 @@ Sections 240A to 240E repealed.
 
 <details><summary>Amendment history</summary>
 
-- Section 240E: inserted, on 3 November 2021, by Schedule 4 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558138) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 240E: repealed, on the close of 30 November 2022, by [section 240E](#LMS592777).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6844493"></a>
 
@@ -8025,8 +7965,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 4 [Part 1](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558139)
-
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
@@ -8043,4 +7981,4 @@ Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
-Contract and Commercial Law Act 2017 (2017 No 5): [section 218D](#LMS348240)
+Contract and Commercial Law Act 2017 (2017 No 5): [sections 218D](#LMS348240), [240E](#LMS592777)
