@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 December 2022
 
 **Former title:** Disputes Tribunals Act 1988
 
@@ -344,11 +344,12 @@ The Minister may from time to time, by notice in the *Gazette*,—
 
 (4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
 
-(5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [section 8A](#DLM133633) for work undertaken in that capacity.
+(5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [section 9](#DLM133636) for work undertaken in that capacity.
 
 <details><summary>Amendment history</summary>
 
 - Section 6D: inserted, on 29 October 2019, by [section 32](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374219) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 6D(5): amended, on 1 December 2022, by [section 6](../2022/74-remuneration-authority-legislation-act-2022.md#LMS770869) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
 </details>
 
@@ -435,24 +436,32 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 #### 8A Salary and allowances of Principal Disputes Referee
 
-(1) The Principal Disputes Referee is to be paid such remuneration as may from time to time be fixed by the Remuneration Authority.
-
-(2) Travelling allowances and travelling expenses are to be paid to the Principal Disputes Referee in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly.
-
 <details><summary>Amendment history</summary>
 
-- Section 8A: inserted, on 3 July 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
-- Section 8A(1): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 8A: repealed, on 1 December 2022, by [section 7](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563725) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM133636"></a>
 
-#### 9 Salary and allowances
+#### 9 Remuneration of Principal Disputes Referee and Referees
 
-There shall be paid to every Referee, out of money appropriated by Parliament for the purpose, remuneration by way of fees, salary, and allowances (including travelling allowances and expenses) in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if a Referee were a member of a statutory board within the meaning of that Act.
+(1) The Principal Disputes Referee and each Referee—
 
-1976 No 35 s 8
+- (a) must be paid a salary, or a fee, or an allowance, at the rate determined by the Remuneration Authority; and
+- (b) must be paid any additional allowances (including travelling allowances and expenses) in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+
+(2) Expenses may be incurred, without further appropriation than this section, to meet the salaries, fees, or allowances determined under subsection (1)(a).
+
+(3) For the purposes of subsection (1)(b), the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) applies as if the Principal Disputes Referee and each Referee were a member of a statutory Board as defined in [section 2](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264958) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: replaced, on 1 December 2022, by [section 8](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563727) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
 
 <a id="DLM133637"></a>
 
@@ -2273,6 +2282,34 @@ Every reference to a Small Claims Tribunal in any enactment (other than an enact
 
 </details>
 
+<a id="LMS795845"></a>
+
+## Part 2 Provision relating to Remuneration Authority Legislation Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 December 2022, by [section 9(a)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563728) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
+<a id="LMS795852"></a>
+
+#### 2 Remuneration of Principal Disputes Referee and Referees
+
+(1) A person who immediately before the commencement date held office as the Principal Disputes Referee or a Referee continues to be paid the same amount of remuneration and allowances that applied to that office immediately before that date, until new remuneration and allowances are determined by the Remuneration Authority under [section 9(1)(a)](#DLM133636).
+
+(2) In this clause,—
+
+**commencement date** means the date on which the [Remuneration Authority Legislation Act 2022](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563706) comes into force
+
+**Principal Disputes Referee** includes a person appointed as an Acting Principal Disputes Referee under [section 6B](#DLM133626).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 December 2022, by [section 9(a)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563728) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
 <a id="DLM134172"></a>
 
 ## Schedule 1 Powers and jurisdiction of Disputes Tribunal
@@ -2396,6 +2433,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Remuneration Authority Legislation Act 2022 (2022 No 74): Part 2 [subpart 1](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563729)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Statutes Amendment Act 2019 (2019 No 56): [section 45](../2019/56-statutes-amendment-act-2019.md#LMS148912)
@@ -2427,8 +2466,6 @@ Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 139](../20
 Motor Vehicle Sales Act 2003 (2003 No 12): [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945)
 
 [Disputes Tribunals Amendment Act 2002](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169821) (2002 No 80)
-
-Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443)
 
 Trade Marks Act 2002 (2002 No 49): [section 201](../2002/49-trade-marks-act-2002.md#DLM165256)
 
