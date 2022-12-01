@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2022-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2022
+**Version as at:** 1 December 2022
 
 Catherine A Tizard, Governor-General
 
@@ -2678,52 +2678,13 @@ The compensation and related provisions in [Schedule 2](#LMS452465) apply accord
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 8 October 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/303-arms-extension-of-licences-and-endorsements-amendment-regulations-2021.md) of the Arms (Extension of Licences and Endorsements) Amendment Regulations 2021 (LI 2021/303).
+- Heading: revoked, on the close of 30 November 2022, pursuant to [regulation 28ZD(9)](#LMS565742).
 
 </details>
 
 <a id="LMS565732"></a>
 
 #### 28ZB Extension of licences
-
-(1) This regulation applies despite [sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
-
-(2) Subclause (3) applies if—
-
-- (a) a licence (an **original licence**) expired on a date during the period commencing on 26 September 2020 and ending on 16 August 2021 (the **expiry date**); and
-- (b) the holder of the original licence applied before the expiry date—
-  - (i) to renew the original licence, if the original licence was a dealer’s licence; or
-  - (ii) for a new firearms licence to replace the original licence, if the original licence was a firearms licence; and
-- (c) the application referred to in paragraph (b) has not been determined before the commencement of this regulation.
-
-(3) If this subclause applies, the original licence, unless it is sooner surrendered or revoked, does not expire on its expiry date but must be treated as continuing in force until the earlier of the following:
-
-- (a) the date on which the licence holder is notified of the determination made on their application referred to in subclause (2)(b):
-- (b) the date that is 12 months after the expiry date.
-
-(4) Subclause (5) applies if a licence (an **original licence**) expires on a date during the period commencing on 17 August 2021 and ending on 30 November 2021, or under [section 65I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act is treated as continuing in force until a date that is during this period, (the **expiry date**).
-
-(5) If this subclause applies, the original licence (as defined in subclause (4)), unless it is sooner surrendered or revoked, does not expire on its expiry date (as defined in subclause (4)) but must be treated as continuing in force until the date that is 4 months after the expiry date (the **extended expiry date**).
-
-(6) If the holder of a licence that continues in force under subclause (5) (an **extended licence**) applies for a licence to replace the extended licence before the extended expiry date, the extended licence, unless it is sooner surrendered or revoked, does not expire on its extended expiry date but must be treated as continuing in force until the earlier of the following:
-
-- (a) the date on which the licence holder is notified of the determination made on their application:
-- (b) the date that is 12 months after the expiry date (as defined in subclause (4)).
-
-(7) While a licence is treated as continuing in force under subclause (3), (5), or (6),—
-
-- (a) any endorsement on the licence (not being an endorsement of a kind referred to in [regulation 28ZC](#LMS565740) or [28ZD](#LMS565742)) continues to apply unless sooner surrendered or revoked; and,
-- (b) any condition to which an endorsement is subject continues to apply unless sooner revoked; and
-- (c) any condition to which the licence is subject continues to apply.
-
-(8) A licence issued on the application for a new firearms licence referred to in subclause (2)(b)(ii) or (6) comes into force on the date on which it is issued (*see* [section 8A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act for the date on which a renewal of a dealer’s licence takes effect).
-
-(9) In this regulation, **licence** means—
-
-- (a) a dealer’s licence; or
-- (b) a firearms licence (other than a licence referred to in [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act granted to a visitor to New Zealand).
-
-(10) This regulation is revoked on the close of 30 November 2022.
 
 2022-12-01
 
@@ -2733,49 +2694,15 @@ see r 28ZB(10)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28ZB: inserted, on 8 October 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/303-arms-extension-of-licences-and-endorsements-amendment-regulations-2021.md) of the Arms (Extension of Licences and Endorsements) Amendment Regulations 2021 (LI 2021/303).
+- Regulation 28ZB: revoked, on the close of 30 November 2022, by regulation 28ZB(10).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS565740"></a>
 
 #### 28ZC Extension of endorsements made under section 30 or 30B of Act on licences held by employees of licensed dealers
-
-(1) This regulation applies despite [section 33C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
-
-(2) Subclause (3) applies if—
-
-- (a) an endorsement was made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) on a firearms licence held by an employee of a licensed dealer in their capacity as an employee of a licensed dealer (an **original endorsement**); and
-- (b) the 12-month period for which the endorsement was issued (and any extended period for which the endorsement is treated as continuing in force under [section 65I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act) expired on or before 16 August 2021 (the **expiry date**); and
-- (c) the employee applied before the expiry date for a new endorsement; and
-- (d) the application referred to in paragraph (c) has not been determined before the commencement of this regulation.
-
-(3) If this subclause applies, the original endorsement does not expire on its expiry date but must be treated as continuing in force until the earlier of the following:
-
-- (a) the date on which the employee is notified of the determination made on their application referred to in subclause (2)(c):
-- (b) the date on which an event specified in [section 33C(1)(a) to (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act occurs:
-- (c) the date that is 12 months after the expiry date.
-
-(4) Subclause (5) applies if the 12-month period for which an original endorsement referred to in subclause (2)(a) was issued (or any extended period for which the endorsement is treated as continuing in force under [section 65I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act) expires on a date during the period commencing on 17 August 2021 and ending on 30 November 2021 (the **expiry date**).
-
-(5) If this subclause applies, the original endorsement does not expire on its expiry date (as defined in subclause (4)) but must be treated as continuing in force until the date (the **extended expiry date**) that is the earlier of the following:
-
-- (a) the date on which an event specified in [section 33C(1)(a) to (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act occurs:
-- (b) the date that is 4 months after the expiry date (as defined in subclause (4)).
-
-(6) Subclause (7) applies if an employee holding a licence bearing an endorsement that has an extended expiry date under subclause (5)(b) (an **extended endorsement**) applies for a new endorsement to replace the extended endorsement before the extended expiry date.
-
-(7) If this subclause applies, the extended endorsement does not expire on its extended expiry date but must be treated as continuing in force until the earlier of the following:
-
-- (a) the date on which the employee is notified of the determination made on their application referred to in subclause (6):
-- (b) the date on which an event specified in [section 33C(1)(a) to (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act occurs:
-- (c) the date that is 12 months after the expiry date (as defined in subclause (4).
-
-(8) While an endorsement is treated as continuing in force under subclause (3), (5), or (7), any condition to which the endorsement is subject continues to apply.
-
-(9) An endorsement issued on an application referred to in subclause (2)(b) or (6) comes into force on the date on which it is made.
-
-(10) This regulation is revoked on the close of 30 November 2022.
 
 2022-12-01
 
@@ -2785,47 +2712,15 @@ see r 28ZC(10)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28ZC: inserted, on 8 October 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/303-arms-extension-of-licences-and-endorsements-amendment-regulations-2021.md) of the Arms (Extension of Licences and Endorsements) Amendment Regulations 2021 (LI 2021/303).
+- Regulation 28ZC: revoked, on the close of 30 November 2022, by regulation 28ZC(10).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS565742"></a>
 
 #### 28ZD Extension of endorsements made under section 30B of Act on licences held by specified exempt persons for purposes of wild animal and pest control
-
-(1) This regulation applies despite [section 33C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
-
-(2) Subclause (3) applies if an endorsement made under [section 30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act at any time after 12 April 2019 on a firearms licence held by a specified exempt person (an **original endorsement**)—
-
-- (a) permits the specified exempt person to possess a prohibited firearm or prohibited magazine in their capacity as a specified exempt person; and
-- (b) expires on or before 30 November 2021 other than because the specified exempt person’s licence expires (the **expiry date**).
-
-(3) If this subclause applies, the original endorsement does not expire on its expiry date but must be treated as continuing in force until the date (the **extended expiry date**) that is the earlier of the following:
-
-- (a) the date on which the endorsement is surrendered or revoked:
-- (b) the date on which the licence on which the endorsement is made is—
-  - (i) surrendered or revoked; or
-  - (ii) expires:
-- (c) the date that is 4 months after the expiry date.
-
-(4) Subclause (5) applies if the holder of the licence bearing an endorsement that has an extended expiry date under subclause (3)(c) (an **extended endorsement**) applies for a new endorsement to replace the extended endorsement before the extended expiry date.
-
-(5) If this subclause applies, the extended endorsement does not expire on its extended expiry date but must be treated as continuing in force until the earlier of the following:
-
-- (a) the date on which the licence holder is notified of the determination made on their application referred to in subclause (4):
-- (b) the date on which the endorsement is surrendered or revoked:
-- (c) the date on which the licence on which the endorsement is made—
-  - (i) is surrendered or revoked; or
-  - (ii) expires:
-- (d) the date that is 12 months after the expiry date (as defined in subclause (2)(b).
-
-(6) While an endorsement is treated as continuing in force under subclause (3) or (5), any condition to which the endorsement is subject continues to apply.
-
-(7) An endorsement issued on an application referred to in subclause (4) comes into force on the date on which it is made.
-
-(8) In this regulation, **specified exempt person** means a person described in [section 4A(1)(f), (g), (h), (i), or (j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
-
-(9) This regulation is revoked on the close of 30 November 2022.
 
 2022-12-01
 
@@ -2835,9 +2730,11 @@ see r 28ZD(9)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28ZD: inserted, on 8 October 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/303-arms-extension-of-licences-and-endorsements-amendment-regulations-2021.md) of the Arms (Extension of Licences and Endorsements) Amendment Regulations 2021 (LI 2021/303).
+- Regulation 28ZD: revoked, on the close of 30 November 2022, by regulation 28ZD(9).
 
 </details>
+
+*\[Revoked\]*
 
 ### Miscellaneous provisions
 
@@ -3850,8 +3747,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Arms Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) (SL 2021/434)
 
-[Arms (Extension of Licences and Endorsements) Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/303-arms-extension-of-licences-and-endorsements-amendment-regulations-2021.md) (LI 2021/303)
-
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 137](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509257), [138](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473456)
 
 [Arms Amendment Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/309-arms-amendment-regulations-2020.md) (LI 2020/309)
@@ -3880,7 +3775,7 @@ Corrections Act 2004 (2004 No 50): [section 207](../../../act/public/2004/50-cor
 
 [Arms Amendment Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/155-arms-amendment-regulations-1998.md) (SR 1998/155)
 
-Arms Regulations 1992 (SR 1992/346): [regulation 28WA(3)](#LMS289567)
+Arms Regulations 1992 (SR 1992/346): [regulations 28WA(3)](#LMS289567), [28ZB(10)](#LMS565732), [28ZC(10)](#LMS565740), [28ZD(9)](#LMS565742)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../../../act/public/1989/44-public-finance-act-1989.md#DLM162942)
 
