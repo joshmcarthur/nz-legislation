@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 1 December 2022
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -1279,13 +1279,15 @@ The adjudicator of the Motor Vehicle Disputes Tribunal appointed under [section 
 
 The chair of the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529)
 
+The Chairperson and Deputy Chairpersons of the Human Rights Review Tribunal
+
 The Chief of Air Force
 
 The Chief of Army
 
 The Chief Censor of Film and Literature and the Deputy Chief Censor of Film and Literature
 
-The Chief Community Magistrate
+The Chief Community Magistrate and the Community Magistrates
 
 The Chief of Defence Force
 
@@ -1307,7 +1309,11 @@ The Commissioners of Intelligence Warrants
 
 The Controller and Auditor-General and the Deputy Controller and Auditor-General
 
+The deputy chairs and members of the Immigration and Protection Tribunal
+
 The Deputy Health and Disability Commissioners
+
+The Environment Commissioners and Deputy Environment Commissioners of the Environment Court
 
 The Governor of the Reserve Bank of New Zealand
 
@@ -1351,9 +1357,9 @@ The Ombudsmen (including the Chief Ombudsman)
 
 The Parliamentary Commissioner for the Environment
 
-The Principal Disputes Referee
+The Principal Disputes Referee and the Referees of the Disputes Tribunal
 
-The Principal Tenancy Adjudicator and the Deputy Principal Tenancy Adjudicator
+The Principal Tenancy Adjudicator, the Deputy Principal Tenancy Adjudicator, and the Tenancy Adjudicators of the Tenancy Tribunal
 
 The Privacy Commissioner and the Deputy Privacy Commissioner
 
@@ -1369,6 +1375,8 @@ The Solicitor-General
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 December 2022, by [section 4(1)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563722) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+- Schedule 4: amended, on 1 December 2022, by [section 4(2)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563722) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 - Schedule 4: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule 4: amended, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Schedule 4: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -1553,6 +1561,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Remuneration Authority Legislation Act 2022 (2022 No 74): [Part 1](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563723)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
