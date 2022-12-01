@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 December 2022
 
 **Assent:** 1 April 1990
 
@@ -1234,6 +1234,8 @@ shall be determined from time to time by the Remuneration Authority.
 
 (5) Nothing in the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) applies to the conditions of service of members of the Armed Forces.
 
+(5A) Nothing in the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) applies to members of the Armed Forces.
+
 (6) Nothing in this section affects any conditions of service in force in respect of members of the Armed Forces immediately before 1 April 1988.
 
 1971 No 52 s 46; 1988 No 30 s 2
@@ -1249,6 +1251,7 @@ shall be determined from time to time by the Remuneration Authority.
 - Section 45(4)(c): substituted, on 17 May 2005, by [section 6](../2005/49-defence-amendment-act-2005.md#DLM347661) of the Defence Amendment Act 2005 (2005 No 49).
 - Section 45(4)(d): substituted, on 17 May 2005, by [section 6](../2005/49-defence-amendment-act-2005.md#DLM347661) of the Defence Amendment Act 2005 (2005 No 49).
 - Section 45(5): substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 45(5A): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
 
 </details>
 
@@ -2753,6 +2756,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
