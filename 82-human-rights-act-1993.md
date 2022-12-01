@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2022-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2022
+**Version as at:** 1 December 2022
 
 **Assent:** 10 August 1993
 
@@ -72,6 +72,8 @@ An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights
 
 **employment contract** has the meaning given to that term by section 2 of the Employment Contracts Act 1991
 
+**fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest
+
 **general manager** means the general manager of the Commission appointed by the Chief Commissioner under [section 18](#DLM304420); and includes any acting general manager of the Commission
 
 **Human Rights Review Tribunal** or **Tribunal** means the Tribunal continued by [section 93](#DLM304983)
@@ -108,6 +110,7 @@ An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights
 - Section 2(1) **Commission**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **disability assist dog**: inserted, on 10 May 2022, by [section 4](../2022/18-human-rights-disability-assist-dogs-non-discrimination-amendment-act-2022.md#LMS477424) of the Human Rights (Disability Assist Dogs Non-Discrimination) Amendment Act 2022 (2022 No 18).
 - Section 2(1) **Equal Employment Opportunities Commissioner**: repealed, on 15 June 2016, by [section 5(2)](../2016/28-human-rights-amendment-act-2016.md#DLM4097513) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 2(1) **fees framework**: inserted, on 1 December 2022, by [section 15](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563741) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 - Section 2(1) **Race Relations Commissioner**: repealed, on 15 June 2016, by [section 5(2)](../2016/28-human-rights-amendment-act-2016.md#DLM4097513) of the Human Rights Amendment Act 2016 (2016 No 28).
 - Section 2(1) **relative** paragraph (a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -3411,11 +3414,12 @@ Subject to any directions issued by the Chairperson, a Deputy Chairperson of the
 
 (4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
 
-(5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [section 119](#DLM305433) for work undertaken in that capacity.
+(5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [section 118A](#LMS796642) for work undertaken in that capacity.
 
 <details><summary>Amendment history</summary>
 
 - Section 101B: inserted, on 14 November 2018, by [section 85](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374290) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 101B(5): amended, on 1 December 2022, by [section 16](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563742) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
 </details>
 
@@ -3862,20 +3866,39 @@ No member of the Tribunal shall be personally liable for any act done or omitted
 
 1977 No 49 s 58
 
+<a id="LMS796642"></a>
+
+#### 118A Remuneration of Chairperson and Deputy Chairpersons
+
+(1) The Chairperson, and each Deputy Chairperson, of the Tribunal—
+
+- (a) must be paid a salary, or a fee, or an allowance, at the rate determined by the Remuneration Authority; and
+- (b) is entitled in accordance with the fees framework to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out their office as a Chairperson or Deputy Chairperson.
+
+(2) Expenses may be incurred, without further appropriation than this section, to meet the salaries, fees, or allowances determined under subsection (1)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 118A: inserted, on 1 December 2022, by [section 17](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563744) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
 <a id="DLM305433"></a>
 
 #### 119 Fees of members of Tribunal
 
-(1) A member of the Tribunal is entitled—
+(1) A member of the Tribunal appointed in accordance with [section 98(b)](#DLM304996) is entitled—
 
 - (a) to receive remuneration not within paragraph (b) for services as a member at a rate and of a kind determined by the Minister in accordance with the fees framework; and
 - (b) in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member.
 
-(2) For the purposes of subsection (1), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 119: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 119(1): amended, on 1 December 2022, by [section 18(1)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563745) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+- Section 119(2): repealed, on 1 December 2022, by [section 18(2)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563745) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
 </details>
 
@@ -5111,6 +5134,34 @@ In this Part, **2018 Part** means [Part 3](../2018/21-domestic-violencevictims-p
 
 (4) For the purpose of this clause, **commencement date** means the date on which [section 83](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374288) of the Tribunals Powers and Procedures Legislation Act 2018 comes into force.
 
+<a id="LMS796650"></a>
+
+## Part 3 Provision relating to Remuneration Authority Legislation Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 1 December 2022, by [section 19](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563746) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
+<a id="LMS796657"></a>
+
+#### 3 Remuneration of Chairperson and Deputy Chairpersons of Human Rights Review Tribunal
+
+(1) A person who immediately before the commencement date held office as the Chairperson or a Deputy Chairperson of the Human Rights Review Tribunal continues to be paid the same amount of remuneration that applied to that office immediately before that date, until new remuneration and allowances are determined by the Remuneration Authority under [section 118A(1)(a)](#LMS796642).
+
+(2) In this clause,—
+
+**Chairperson** includes a temporary acting Chairperson appointed under [section 102](#DLM305404)
+
+**commencement date** means the date on which the [Remuneration Authority Legislation Act 2022](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563706) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 December 2022, by [section 19](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563746) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
 <a id="DLM305766"></a>
 
 ## Schedule 1 Administrative provisions applying in respect of Commission
@@ -5612,6 +5663,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Remuneration Authority Legislation Act 2022 (2022 No 74): [subpart 3](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563747)
 
 New Zealand Bill of Rights (Declarations of Inconsistency) Amendment Act 2022 (2022 No 45): [Part 2](../2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md#LMS324108)
 
