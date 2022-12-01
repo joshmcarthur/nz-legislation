@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 December 2022
 
 **Assent:** 17 December 2003
 
@@ -231,6 +231,23 @@ The purpose of this Act is to promote balance between work and other aspects of 
 <details><summary>Amendment history</summary>
 
 - Section 6(3)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
+
+<a id="LMS795489"></a>
+
+#### 6A Relationship between Act and fair pay agreements
+
+(1) If an employee is a covered employee in relation to a fair pay agreement under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), the employee is entitled to receive no less than the greater of—
+
+- (a) each entitlement under this Act; and
+- (b) the corresponding entitlement under the fair pay agreement.
+
+(2) In subsection (1), **covered employee** and **fair pay agreement**  have the meanings as in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
 
 </details>
 
@@ -2903,6 +2920,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
