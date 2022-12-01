@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 December 2022
 
 **Assent:** 16 November 2009
 
@@ -12642,6 +12642,34 @@ Nothing in regulations made under [section 400](#DLM1441233) for the purpose in 
 
 </details>
 
+<a id="LMS796219"></a>
+
+## Part 2 Provision relating to Remuneration Authority Legislation Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 December 2022, by [section 21(a)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563749) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
+<a id="LMS796218"></a>
+
+#### 4 Remuneration of deputy chair and other members of Tribunal
+
+(1) A person who immediately before the commencement date held office as a deputy chair or other member of the Tribunal continues to be paid the same amount of remuneration and allowances that applied to that office immediately before that date, until new remuneration and allowances are determined by the Remuneration Authority under [clause 4(2)(a)](#DLM1441517) of Schedule 2.
+
+(2) In this clause,—
+
+**commencement date** means the date on which the [Remuneration Authority Legislation Act 2022](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563706) comes into force
+
+**member of the Tribunal** includes an acting member appointed under [section 219A(1)(b)](#LMS136705).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 December 2022, by [section 21(a)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563749) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
 <a id="DLM1441433"></a>
 
 ## Schedule 1 Convention Relating to the Status of Refugees
@@ -13246,7 +13274,22 @@ Each member of the Tribunal must, before entering on the performance of any of h
 
 (1) The remuneration of the District Court Judge who is chair of the Tribunal, and of any other member who is a District Court Judge, is that set under the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636).
 
-(2) The other members of the Tribunal must be paid remuneration by way of fees, salary, and allowances (including travelling allowances and expenses) in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and that Act applies as if the members were members of a statutory Board within the meaning of that Act.
+(2) Each deputy chair and the other members of the Tribunal (including an acting member appointed under [section 219A](#LMS136705))—
+
+- (a) must be paid a salary, or a fee, or an allowance, at the rate determined by the Remuneration Authority; and
+- (b) must be paid any additional allowances (including travelling allowances and expenses) in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+
+(3) Expenses may be incurred, without further appropriation than this clause, to meet the salaries, fees, or allowances determined under subclause (2)(a).
+
+(4) For the purposes of subclause (2)(b), the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) applies as if each deputy chair and other member of the Tribunal were a member of a statutory Board as defined in [section 2](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264958) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4(2): replaced, on 1 December 2022, by [section 22](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563750) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+- Schedule 2 clause 4(3): inserted, on 1 December 2022, by [section 22](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563750) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+- Schedule 2 clause 4(4): inserted, on 1 December 2022, by [section 22](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563750) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
 
 <a id="DLM1441518"></a>
 
@@ -14831,6 +14874,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Remuneration Authority Legislation Act 2022 (2022 No 74): [subpart 4](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563751)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
