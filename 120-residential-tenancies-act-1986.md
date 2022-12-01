@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 1 December 2022
 
 **Assent:** 17 December 1986
 
@@ -4544,19 +4544,22 @@ A boarding house tenancy terminates 48 hours after the death of a sole tenant un
 
 #### 69 Remuneration of Tenancy Adjudicators
 
-(1) There shall be paid to the Principal Tenancy Adjudicator and the Deputy Principal Tenancy Adjudicator remuneration by way of salary, fees, or otherwise, and allowances and expenses, at such rate as the Remuneration Authority may from time to time determine in accordance with the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636).
+(1) Each Tenancy Adjudicator—
 
-(2) There shall be paid to each Tenancy Adjudicator (other than the Principal Tenancy Adjudicator and the Deputy Principal Tenancy Adjudicator) remuneration by way of salary, fees, or otherwise, and allowances and expenses, at such rate as the Minister of Finance, from time to time determines by written instrument, and different forms of remuneration and different rates may be so determined for different classes of Tenancy Adjudicators.
+- (a) must be paid a salary, or a fee, or an allowance, at the rate determined by the Remuneration Authority; and
+- (b) must be paid any additional allowances (including travelling allowances and expenses) in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(3) The remuneration of a Tenancy Adjudicator shall not be diminished during the continuance of the Tenancy Adjudicator's appointment.
+(2) Expenses may be incurred, without further appropriation than this section, to meet the salaries, fees, or allowances determined under subsection (1)(a).
 
-(4) Any determination under subsection (2), and any provision of any such determination, may be made so as to come into force on a date to be specified in that behalf in the determination, being the date of the making of the determination or any other date, whether before or after the date of the making of the determination.
+(3) For the purposes of subsection (1)(b), the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) applies as if each Tenancy Adjudicator were a member of a statutory Board as defined in [section 2](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264958) of that Act.
 
-(5) Every such determination, and every provision of any such determination, in respect of which no date is specified under subsection (4) shall come into force on the date of the making of the determination.
+(4) The remuneration of a Tenancy Adjudicator must not be reduced during the term of the Tenancy Adjudicator’s appointment.
+
+(5) In this section, **Tenancy Adjudicator** includes the Principal Tenancy Adjudicator and the Deputy Principal Tenancy Adjudicator.
 
 <details><summary>Amendment history</summary>
 
-- Section 69(1): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 69: replaced, on 1 December 2022, by [section 24](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563755) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
 </details>
 
@@ -4609,11 +4612,12 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 (4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
 
-(5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [section 69(1)](#DLM95557) for work undertaken in that capacity.
+(5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [section 69](#DLM95557) for work undertaken in that capacity.
 
 <details><summary>Amendment history</summary>
 
 - Section 71A: inserted, on 29 October 2019, by [section 258](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374574) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 71A(5): amended, on 1 December 2022, by [section 25](../2022/74-remuneration-authority-legislation-act-2022.md#LMS770870) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
 </details>
 
@@ -8620,6 +8624,38 @@ Any action taken before the enactment or commencement of the [COVID-19 Response 
 
 </details>
 
+<a id="LMS796878"></a>
+
+## Part 7 Provision relating to Remuneration Authority Legislation Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 7: inserted, on 1 December 2022, by [section 26](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563756) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
+<a id="LMS796890"></a>
+
+#### 40 Remuneration of Principal Tenancy Adjudicator, Deputy Principal Tenancy Adjudicator, and Tenancy Adjudicators
+
+(1) A person who immediately before the commencement date held office as the Principal Tenancy Adjudicator, the Deputy Principal Tenancy Adjudicator, or a Tenancy Adjudicator continues to be paid the same amount of remuneration and allowances that applied to that office immediately before that date, until new remuneration and allowances are determined by the Remuneration Authority under [section 69(1)(a)](#DLM95557).
+
+(2) In this clause,—
+
+**commencement date** means the date on which the [Remuneration Authority Legislation Act 2022](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563706) comes into force
+
+**Deputy Principal Tenancy Adjudicator** includes an acting Deputy Principal Tenancy Adjudicator appointed under [section 67A](#LMS137793)
+
+**Principal Tenancy Adjudicator** includes an acting Principal Tenancy Adjudicator appointed under [section 67A](#LMS137793)
+
+**Tenancy Adjudicator** includes an acting Tenancy Adjudicator appointed under [section 67A](#LMS137793).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 40: inserted, on 1 December 2022, by [section 26](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563756) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
 <a id="DLM96428"></a>
 
 ## Schedule 1 Clauses for rent increases in fixed-term tenancy agreements
@@ -9341,6 +9377,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 34](../2022/75-statutes-amendment-act-2022.md#LMS600230)
+
+Remuneration Authority Legislation Act 2022 (2022 No 74): [subpart 5](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563757)
 
 COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66): [sections 31–33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md)
 
