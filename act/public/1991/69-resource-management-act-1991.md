@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 1 December 2022
 
 **Assent:** 22 July 1991
 
@@ -20294,18 +20294,22 @@ A member of the Environment Court is not to be considered to have an interest in
 
 <a id="DLM237713"></a>
 
-#### 263 Remuneration of Environment Commissioners and special advisors
+#### 263 Remuneration of Environment Commissioners, Deputy Environment Commissioners, and special advisors
 
-There shall be paid, out of money appropriated by Parliament for the purpose, to every Environment Commissioner, Deputy Environment Commissioner, and special advisor, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly, and—
+(1) Each Environment Commissioner and Deputy Environment Commissioner—
 
-- (a) the court shall be a statutory Board for the purposes of that Act; and
-- (b) every special advisor shall be deemed to be a member of a statutory Board.
+- (a) must be paid a salary, or a fee, or an allowance, at the rate determined by the Remuneration Authority; and
+- (b) must be paid any additional allowances (including travelling allowances and expenses) in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+
+(2) Expenses may be incurred, without further appropriation than this section, to meet the salaries, fees, or allowances determined under subsection (1)(a).
+
+(3) Each special advisor must be paid, out of money appropriated by Parliament for the purpose, remuneration by way of a salary, a fee, or an allowance, and travelling allowances and expenses, in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+
+(4) For the purposes of subsections (1)(b) and (3), the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) applies as if each Environment Commissioner, Deputy Environment Commissioner, and special advisor were a member of a statutory Board as defined in [section 2](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264958) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 263 heading: amended, on 2 September 1996, pursuant to [section 6(2)(c)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 263: amended, on 2 September 1996, pursuant to [section 6(2)(c)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 263(a): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 263: replaced, on 1 December 2022, by [section 28](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563760) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
 </details>
 
@@ -32989,6 +32993,30 @@ In this Part,—
 
 </details>
 
+<a id="LMS796713"></a>
+
+## Part 6 Provision relating to Remuneration Authority Legislation Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 part 6: inserted, on 1 December 2022, by [section 29](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563761) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
+<a id="LMS796717"></a>
+
+#### 38 Remuneration of Environment Commissioners and Deputy Environment Commissioners
+
+(1) A person who immediately before the commencement date held office as an Environment Commissioner or a Deputy Environment Commissioner continues to be paid the same amount of remuneration and allowances that applied to that office immediately before that date, until new remuneration and allowances are determined by the Remuneration Authority under [section 263(1)(a)](#DLM237713).
+
+(2) In this clause, **commencement date** means the date on which the [Remuneration Authority Legislation Act 2022](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563706) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 38: inserted, on 1 December 2022, by [section 29](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563761) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
 **Resource Management Amendment Act 2003**
 
 2003-05-19
@@ -33517,6 +33545,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 35](../2022/75-statutes-amendment-act-2022.md#LMS600234)
+
+Remuneration Authority Legislation Act 2022 (2022 No 74): [subpart 6](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563762)
 
 Maniapoto Claims Settlement Act 2022 (2022 No 50): [section 44](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS295831)
 
