@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 1 December 2022
 
 **Assent:** 17 October 2016
 
@@ -153,6 +153,18 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **officer of the court**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **prescribed rate**: repealed, on 1 January 2018, by [section 29](51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 - Section 4 **working day** paragraph (a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
+
+<a id="LMS795866"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS795868) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 1 December 2022, by [section 11](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563732) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
 </details>
 
@@ -977,24 +989,19 @@ A person may be appointed as Chief Community Magistrate if he or she has held a 
 
 #### 60 Remuneration of Chief Community Magistrate and Community Magistrates
 
-(1) The Chief Community Magistrate must be paid, out of public money, without further appropriation than this section,—
+(1) The Chief Community Magistrate and each Community Magistrate must be paid, out of public money, without further appropriation than this section,—
 
-- (a) a salary or a fee, or an allowance, at the rate determined by the Remuneration Authority; and
+- (a) a salary, or a fee, or an allowance, at the rate determined by the Remuneration Authority; and
 - (b) any additional allowances, such as travelling allowances or other incidental or minor allowances, as determined by the Governor-General by Order in Council.
 
-(2) Each Community Magistrate must be paid, out of public money, without further appropriation than this section,—
-
-- (a) a salary, or a fee, or an allowance at the rate determined by the Governor-General by Order in Council; and
-- (b) any additional allowances, such as travelling allowances or other incidental or minor allowances, as determined by the Governor-General by Order in Council.
-
-(2A) An Order in Council made under subsection (1)(b) or (2), or a provision of any such order, may be made so as to come into force on a specified date that is—
+(2) An Order in Council made under subsection (1)(b), or a provision of any such order, may be made so as to come into force on a specified date that is—
 
 - (a) the date on which the order is made; or
 - (b) any other date, whether that date is before or after the date on which the order is made.
 
-(2B) If no date is specified under subsection (2A) for the coming into force of an Order in Council or a provision of any such order, the order or provision comes into force on the date on which the order is made.
+(3) If no date is specified under subsection (2), the order or provision comes into force on the date on which the order is made.
 
-(3) An order under subsection (1)(b) or (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements) and comes into force in accordance with subsection (2A) or (2B) even if it is not yet published.
+(4) An order under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements) and comes into force in accordance with subsection (2) or (3) even if it is not yet published.
 
 1947 No 16 [s 11G(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
 
@@ -1010,19 +1017,25 @@ A person may be appointed as Chief Community Magistrate if he or she has held a 
 
 <details><summary>Amendment history</summary>
 
-- Section 60(2A): inserted, on 24 October 2019, by [section 49](../2019/56-statutes-amendment-act-2019.md#LMS58952) of the Statutes Amendment Act 2019 (2019 No 56).
-- Section 60(2B): inserted, on 24 October 2019, by [section 49](../2019/56-statutes-amendment-act-2019.md#LMS58952) of the Statutes Amendment Act 2019 (2019 No 56).
-- Section 60(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 60: replaced, on 1 December 2022, by [section 12](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563735) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
 </details>
 
 <a id="DLM6942352"></a>
 
-#### 61 Remuneration of acting Community Magistrate
+#### 61 Remuneration of acting Chief Community Magistrate and acting Community Magistrates
 
-For the period that an acting Community Magistrate acts as authorised under [section 59](#DLM6942349), the acting Community Magistrate must be paid the salary, fee, and allowances determined for a Community Magistrate under [section 60](#DLM6942351).
+(1) For the period during which an acting Chief Community Magistrate acts as authorised under [section 56](#DLM6942344), the acting Chief Community Magistrate must be paid the salary, fee, or allowances determined for a Chief Community Magistrate under [section 60(1)](#DLM6942351).
 
-1947 No 16 [s 11H(4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md))
+(2) For the period during which an acting Community Magistrate acts as authorised under [section 59](#DLM6942349), the acting Community Magistrate must be paid the salary, fee, or allowances determined for a Community Magistrate under [section 60(1)](#DLM6942351).
+
+1947 No 16 [s 11H(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 61: replaced, on 1 December 2022, by [section 12](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563735) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
 
 ### Registrars, bailiffs, and other officers of court
 
@@ -1096,17 +1109,18 @@ For the period that an acting Community Magistrate acts as authorised under [sec
 
 *English form*
 
-“I, \[*name*\], swear that I will faithfully and diligently serve Her (*or* His) Majesty \[*specify the name of the reigning Sovereign, as in Queen Elizabeth the Second*\], Queen (*or* King) of New Zealand, her (*or* his) heirs and successors, as a bailiff at \[*place*\], without favour or affection, malice or ill-will. While I hold this office I will, to the best of my power, keep the peace and prevent offences against the peace and will, to the best of my skill and knowledge, perform all the duties of the office of bailiff according to law. So help me God.”
+“I, \[*name*\], swear that I will faithfully and diligently serve His (*or* Her) Majesty \[*specify the name of the reigning Sovereign, as in King Charles the Third*\], King (*or* Queen) of New Zealand, his (*or* her) heirs and successors, as a bailiff at \[*place*\], without favour or affection, malice or ill-will. While I hold this office I will, to the best of my power, keep the peace and prevent offences against the peace and will, to the best of my skill and knowledge, perform all the duties of the office of bailiff according to law. So help me God.”
 
 *Māori form*
 
-“Tēnei au, a \[*ingoa*\], e kī taurangi nei, ka rato pirihonga, urupū hoki ahau i Ia Arikinui \[*tohua te ingoa o te Arikinui kei runga i te torona, pērā ki a Kuini Irahāpeti te Tuarua*\], Kuini (Kīngi *rānei*) o Niu Tīreni, me ōna uri whakaheke, hei kaituku hāmene ki \[*wāhi*\] i roto i te kore tautoko, kore aroha rānei, kore mahi kino, kore whakaaro kino rānei. I te wā ke tēnei tūranga ahau ka pōkaikaha ahau ki te hohou i te rongo me te kaupare atu i nga mahi kotikoti i te rongo, ā, i roto i ōku tino pūkenga me ōku mōhio, ka whakatutuki i ngā mahi kua whakaritea hei mahi mā te kaituku hāmene, e ai ki te ture. Nō reira, āwhina mai i ahau e te Atua.”
+“Tēnei au, a \[*ingoa*\], e kī taurangi nei, ka rato pirihonga, urupū hoki ahau i Ia Arikinui \[*tohua te ingoa o te Arikinui kei runga i te torona, pērā ki a Kīngi Tiāre te Tuatoru*\], Kīngi (Kuini *rānei*) o Niu Tīreni, me ōna uri whakaheke, hei kaituku hāmene ki \[*wāhi*\] i roto i te kore tautoko, kore aroha rānei, kore mahi kino, kore whakaaro kino rānei. I te wā ke tēnei tūranga ahau ka pōkaikaha ahau ki te hohou i te rongo me te kaupare atu i nga mahi kotikoti i te rongo, ā, i roto i ōku tino pūkenga me ōku mōhio, ka whakatutuki i ngā mahi kua whakaritea hei mahi mā te kaituku hāmene, e ai ki te ture. Nō reira, āwhina mai i ahau e te Atua.”
 
 1947 No 16 [ss 15(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [17(1)(a), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 66(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 66(3): editorial changes made by the PCO, on 5 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -2683,7 +2697,7 @@ An employer commits an offence, and is liable on conviction to a fine not exceed
 
 **servant of the Crown**—
 
-- (a) means a person in the service of Her Majesty in respect of the Government of New Zealand:
+- (a) means a person in the service of the Sovereign in respect of the Government of New Zealand:
 - (b) includes a person in temporary or casual service:
 - (c) does not include a person in honorary service:
 - (d) includes any person serving in any of the New Zealand Armed Forces:
@@ -2704,6 +2718,7 @@ An employer commits an offence, and is liable on conviction to a fine not exceed
 
 <details><summary>Amendment history</summary>
 
+- Section 160(1) **servant of the Crown** paragraph (a): editorial change made by the PCO, on 5 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 160(4): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
@@ -4365,6 +4380,48 @@ The enactments specified in [Schedule 2](#DLM6942694) are consequentially amende
 #### 262 Transitional, savings, and related provisions
 
 The transitional, savings, and related provisions set out in [Schedule 3](#DLM6943064) have effect according to their terms.
+
+<a id="LMS795868"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 4A](#LMS795866)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 December 2022, by [section 13](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563736) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
+<a id="LMS795876"></a>
+
+## Part 1 Provision relating to Remuneration Authority Legislation Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 December 2022, by [section 13](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563736) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
+<a id="LMS795875"></a>
+
+#### 1 Remuneration of Chief Community Magistrate and Community Magistrates
+
+(1) A person who immediately before the commencement date held office as the Chief Community Magistrate or a Community Magistrate continues to be paid the same amount of remuneration and allowances that applied to that office immediately before that date, until new remuneration and allowances are determined by the Remuneration Authority under [section 60(1)(a)](#DLM6942351).
+
+(2) In this clause,—
+
+**Chief Community Magistrate** includes an Acting Chief Community Magistrate appointed under [section 56](#DLM6942344)
+
+**commencement date** means the date on which the [Remuneration Authority Legislation Act 2022](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563706) comes into force
+
+**Community Magistrate** includes an acting Community Magistrate appointed under [section 57](#DLM6942346).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 December 2022, by [section 13](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563736) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
 
 <a id="DLM6942683"></a>
 
@@ -9778,6 +9835,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Remuneration Authority Legislation Act 2022 (2022 No 74): Part 2 [subpart 2](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563737)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
