@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2022-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2022-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 November 2022
+**Version as at:** 2 December 2022
 
 Patsy Reddy, Governor-General
 
@@ -11169,6 +11169,221 @@ The Minister has accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS792529"></a>
+
+## Schedule 59 Waiterimu Solar Farm
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 59: inserted, on 2 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022 (SL 2022/311).
+
+</details>
+
+<a id="LMS792513"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022 (SL 2022/311).
+
+</details>
+
+<a id="LMS792515"></a>
+
+#### 1 Name of project
+
+The name of the project is the Waiterimu Solar Farm (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 59 clause 1: inserted, on 2 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022 (SL 2022/311).
+
+</details>
+
+<a id="LMS792516"></a>
+
+#### 2 Authorised person
+
+The authorised persons for the project are Waikato Solar Farms Limited and Transpower New Zealand Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 59 clause 2: inserted, on 2 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022 (SL 2022/311).
+
+</details>
+
+<a id="LMS792517"></a>
+
+#### 3 Description of project
+
+(1) The scope of the project is to develop approximately 380 hectares of land in Waiterimu, Waikato by—
+
+- (a) constructing and operating a solar farm (with an output of approximately 140 megawatts peak) for the purpose of supplying electricity to the national grid; and
+- (b) constructing or installing associated buildings, infrastructure, and structures, including—
+  - (i) a substation and a transmission line for the purpose of supplying electricity to the national grid; and
+  - (ii) an energy storage facility; and
+  - (iii) underground electricity cables; and
+  - (iv) private accessways for vehicles; and
+  - (v) driveways and parking areas; and
+- (c) upgrading roads; and
+- (d) carrying out landscaping and planting (including to restore natural wetlands and streams).
+
+(2) The solar farm is proposed to contain, on approximately 63 hectares of the land,—
+
+- (a) approximately 225,000 photovoltaic panels (with an installed height of approximately 3.5 metres from ground level); and
+- (b) inverter cabinets, arrays, mounting structures, poles to support the photovoltaic panels, and motors.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 59 clause 3: inserted, on 2 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022 (SL 2022/311).
+
+</details>
+
+<a id="LMS792518"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) carrying out earthworks (including earthworks that disturb potentially contaminated soils and earthworks within 10 metres of natural wetlands):
+- (b) removing vegetation (including within 10 metres of natural wetlands):
+- (c) taking, using, and diverting groundwater and discharging it onto land or into water:
+- (d) discharging stormwater (which may contain contaminants) onto land or into water:
+- (e) constructing or installing buildings, infrastructure, or structures for the purposes of the solar farm, including—
+  - (i) approximately 225,000 photovoltaic panels; and
+  - (ii) inverter cabinets, arrays, mounting structures, poles to support the photovoltaic panels, and motors; and
+  - (iii) a substation and a transmission line for the purpose of supplying electricity to the national grid; and
+  - (iv) an energy storage facility; and
+  - (v) underground electricity cables; and
+  - (vi) private accessways for vehicles; and
+  - (vii) driveways and parking areas; and
+  - (viii) fencing; and
+  - (ix) security lighting:
+- (f) operating the solar farm:
+- (g) landscaping and planting (including to restore natural wetlands and streams):
+- (h) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (g); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS792517) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 59 clause 4: inserted, on 2 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022 (SL 2022/311).
+
+</details>
+
+<a id="LMS792520"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur on the following land (the **project site**):
+
+- (a) 304 and 345 Waiterimu Road, Waiterimu, Waikato:
+- (b) the road reserve adjacent to the land referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 59 clause 5: inserted, on 2 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022 (SL 2022/311).
+
+</details>
+
+<a id="LMS792522"></a>
+
+#### 6 Further information to be submitted
+
+(1) The following information must be submitted to the panel with any consent application or notice of requirement relating to the project (in addition to the information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) an integrated transport assessment that identifies—
+  - (i) the existing capacity of the local road network to service project-associated traffic; and
+  - (ii) the effects of that traffic on the safety and durability of the local road network:
+- (b) an assessment of glint and glare caused by the sun striking the photovoltaic panels that—
+  - (i) contains modelling that shows the locations at which glint and glare will affect sensitive receptors (such as road users and occupants of dwellings) and the intensity of glint and glare at those locations; and
+  - (ii) identifies any measures to mitigate the effect of glint and glare at those locations:
+- (c) an assessment of the effects of the activities involved in the project (including the operation of the solar farm) on the local ecology, including on—
+  - (i) significant natural areas (within the meaning of the proposed Waikato District Plan—Decisions Version, as at 17 January 2022); and
+  - (ii) native vegetation; and
+  - (iii) natural wetlands; and
+  - (iv) streams; and
+  - (v) birds, lizards, and bats:
+- (d) a description of measures to avoid or mitigate these effects, including a bat management plan that specifies—
+  - (i) how the loss of native and other vegetation will be mitigated and how the loss of roost trees will be avoided; and
+  - (ii) how the effects of lighting and noise on bats will be mitigated or avoided:
+- (e) an assessment of the visual effects of the solar farm (including associated buildings, infrastructure, and structures) on the natural and rural character of the surrounding landscape:
+- (f) the following information:
+  - (i) the amount of electricity expected to be generated by the solar farm, in gigawatts per year, together with information and calculations showing how that amount has been determined:
+  - (ii) the amount of carbon dioxide emissions, in kilograms per year, that would be emitted if that amount of electricity were to be generated using fossil fuels:
+- (g) an assessment of the risk of flooding, including as an anticipated effect of climate change, on the activities involved in the project (including the construction and operation of the solar farm):
+- (h) a description of measures to mitigate the anticipated effect of flooding due to climate change on the activities referred to in paragraph (g) (including measures relating to batteries and substation infrastructure):
+- (i) an archaeological assessment of the project site.
+
+(2) In this clause, **project-associated traffic** means traffic that is associated with the earthworks, construction, and other activities involved in the project (including the operation of the solar farm).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 59 clause 6: inserted, on 2 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022 (SL 2022/311).
+
+</details>
+
+<a id="LMS792523"></a>
+
+#### 7 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application or notice of requirement relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) Ngāti Koheriki Claims Committee:
+- (b) Waahi Whaanui Trust:
+- (c) the Minister of Energy and Resources.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 59 clause 7: inserted, on 2 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022 (SL 2022/311).
+
+</details>
+
+<a id="LMS792524"></a>
+
+#### 8 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 59 clause 8: inserted, on 2 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022 (SL 2022/311).
+
+</details>
+
+<a id="LMS792525"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022 (SL 2022/311).
+
+</details>
+
+<a id="LMS792526"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister of Energy and Resources:
+- Waikato District Council:
+- Waikato Regional Council.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 105 to 127 direct full-time equivalent jobs (**FTE jobs**), over a 15- to 18-month construction period, and approximately 15 ongoing FTE jobs; and
+  - it has the potential to provide infrastructure that will contribute to improving economic and employment outcomes; and
+  - it has the potential to contribute to New Zealand’s efforts to mitigate climate change and transition more quickly to a low-emissions economy by generating renewable energy; and
+  - it has the potential to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -11192,6 +11407,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/311-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) (SL 2022/311)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 13) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/294-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-13.md) (SL 2022/294)
 
