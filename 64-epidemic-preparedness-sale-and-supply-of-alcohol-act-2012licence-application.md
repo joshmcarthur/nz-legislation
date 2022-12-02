@@ -10,7 +10,9 @@ gazetted: "2020-04-16"
 
 # Epidemic Preparedness (Sale and Supply of Alcohol Act 2012—Licence Application Inquiries) Immediate Modification Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/64-epidemic-preparedness-sale-and-supply-of-alcohol-act-2012licence-application.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/64-epidemic-preparedness-sale-and-supply-of-alcohol-act-2012licence-application.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/64-epidemic-preparedness-sale-and-supply-of-alcohol-act-2012licence-application.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/64/en/2020-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/64-epidemic-preparedness-sale-and-supply-of-alcohol-act-2012licence-application.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/64-epidemic-preparedness-sale-and-supply-of-alcohol-act-2012licence-application.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/64-epidemic-preparedness-sale-and-supply-of-alcohol-act-2012licence-application.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/64/en/2022-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 December 2022
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,18 @@ Patsy Reddy, Governor-General
 At Wellington this 16th day of April 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Epidemic Preparedness (Sale and Supply of Alcohol Act 2012—Licence Application Inquiries) Immediate Modification Order 2020: revoked, on 2 December 2022, by [clause 9](#LMS337240).
+
+</details>
 
 This order is made under [section 15](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404495) of the [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404458)—
 
@@ -130,8 +144,26 @@ The policy intent of these provisions is to temporarily relieve the Police and M
 
 The provisions have retrospective effect on licence applications that, on the commencement of this order, had not been decided by a DLC. This reflects the fact that the obligations became essentially impossible for Police and Medical Officers of Health to perform from 25 March 2020, and therefore retrospective application is a part of fulfilling the policy intention of the provisions. The impact of retrospectivity on applicants is likely to be marginal. It is unlikely that DLCs had sent many applications to Police and Medical Officers of Health after the time of the notice. The review of applications by Police and Medical Officers of Health is only one part of the licensing process that may not be able to progress as normal during the response to the COVID-19 epidemic.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 16 April 2020.
 
-This order is administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Epidemic Preparedness (Sale and Supply of Alcohol Act 2012—Licence Application Inquiries) Immediate Modification Order 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Epidemic Preparedness (Sale and Supply of Alcohol Act 2012—Licence Application Inquiries) Immediate Modification Order 2020 (LI 2020/64): [clause 9](#LMS337240)
