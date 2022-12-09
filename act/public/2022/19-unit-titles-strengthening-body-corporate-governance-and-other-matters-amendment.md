@@ -9,11 +9,19 @@ assent: "2022-05-09"
 
 # Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/19/en/2022-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/19/en/2022-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 9 December 2022
 
 **Assent:** 9 May 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Housing and Urban Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -46,6 +54,12 @@ This Act is the Unit Titles (Strengthening Body Corporate Governance and Other M
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1)(a): sections 12, 16, and 54(2) brought into force, on 9 December 2022, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2022/281-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS769517) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 Commencement Order 2022 (SL 2022/281).
+
+</details>
+
 <a id="LMS368053"></a>
 
 ## Part 1 Amendments to Unit Titles Act 2010
@@ -66,7 +80,7 @@ OIC SL 2022/281 2022-12-09
 
 [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400)
 
-Sections 12 and 16 are brought into force on 9 December 2022 by SL 2022/281/2(1)
+Sections 12, 16, and 54(2) are brought into force on 9 December 2022 by SL 2022/281/2(1)
 
 OIC SL 2022/281 2023-05-09
 
@@ -1428,7 +1442,7 @@ After [Schedule 1](../../../secondary-legislation/pco-drafted/2011/122-unit-titl
 
 #### 65 Schedule 2 amended
 
-(1) In [Schedule 2](../2010/22-unit-titles-act-2010.md#DLM2319310), form 11, replace the table under the heading “**Motions**” with:
+(1) In [Schedule 2](../../../secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md#DLM3695772), form 11, replace the table under the heading “**Motions**” with:
 
 > |  |  |  |
 > | --- | --- | --- |
@@ -1632,20 +1646,22 @@ Revoke [regulation 7](../../../secondary-legislation/pco-drafted/2011/123-unit-t
 > - (b) the body corporate committee for which the manager has responsibility; and
 > - (c) body corporate managers.
 
-**Legislative history**
+**Notes**
 
-2020-07-02 Introduction (Bill 306–1)
+### 1 General
 
-2021-03-10 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2021-12-03 Reported from Finance and Expenditure Committee (Bill 306–2)
+### 2 Legal status
 
-2022-04-06 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-04-13 Committee of the whole House (Bill 306–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2022-05-04 Third reading
+### 3 Editorial and format changes
 
-2022-05-09 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Housing and Urban Development.
+### 4 Amendments incorporated in this consolidation
+
+[Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 Commencement Order 2022](../../../secondary-legislation/pco-drafted/2022/281-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS769513) (SL 2022/281)
