@@ -9,9 +9,9 @@ assent: "2010-04-19"
 
 # Unit Titles Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2022-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 9 December 2022
 
 **Assent:** 19 April 2010
 
@@ -2074,14 +2074,11 @@ An owner of a principal unit—
 
 (2) A general meeting is either an annual general meeting or extraordinary general meeting.
 
-(3) Members of a body corporate may attend a general meeting (and members of a body corporate committee may attend a committee meeting) in person, by audio link, or by audiovisual link despite—
+(3) Members of a body corporate may attend and vote at a general meeting (and members of a body corporate committee may attend and vote at a committee meeting) in person or by audio link, audiovisual link, or other remote access facility despite any limitation or condition on the use of an audio link, audiovisual link, or remote access facility that is contained in the body corporate operational rules.
 
-- (a) any limitation or condition on the use of an audio link or audiovisual link that is contained in the body corporate operational rules; or
-- (b) anything to the contrary in this Act or the regulations.
+(4) A meeting conducted under this section must comply with any procedures or other matters prescribed in the regulations, including those relating to electronic voting.
 
-(4) Subsection (3) applies on and from 25 March 2020.
-
-(5) This subsection and subsections (3) and (4) are repealed immediately after the expiry of the 12-week period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+(5) *\[Repealed\]*
 
 1972 No 15 [Schedule 2 cl 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
@@ -2093,9 +2090,9 @@ Subsections (3), (4), and (5) are repealed immediately after the expiry of the 1
 
 <details><summary>Amendment history</summary>
 
-- Section 88(3): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 88(4): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 88(5): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 88(3): replaced, on 9 December 2022, by [section 12](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS566226) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 88(4): replaced, on 9 December 2022, by [section 12](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS566226) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 88(5): repealed, on 9 December 2022, by [section 12](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS566226) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 
 </details>
 
@@ -2331,7 +2328,10 @@ An extraordinary general meeting must be held in accordance with the regulations
 
 #### 102 Voting: proxies
 
-(1) An eligible voter may exercise the right to vote either by being present in person or by proxy.
+(1) An eligible voter may exercise the right to vote—
+
+- (a) by being present in person or by audio link, audiovisual link, or other remote access facility; or
+- (b) by proxy.
 
 (2) A proxy for an eligible voter is entitled to attend and be heard at a body corporate meeting as if the proxy were the eligible voter.
 
@@ -2340,6 +2340,12 @@ An extraordinary general meeting must be held in accordance with the regulations
 (4) If there are 2 or more eligible voters who own 1 principal unit and they are jointly entitled to exercise 1 vote and wish to do so by proxy, that proxy must be jointly appointed by them and may be 1 of them.
 
 1972 No 15 [Schedule 2 cl 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 102(1): replaced, on 9 December 2022, by [section 16](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS640291) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
 
 <a id="DLM1160682"></a>
 
@@ -5100,11 +5106,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19): [sections 12](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS566226), [16](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS640291)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Residential Tenancies Amendment Act 2020 (2020 No 59): [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976)
-
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Residential Tenancies Amendment Act 2019 (2019 No 37): [section 25](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247561)
 
