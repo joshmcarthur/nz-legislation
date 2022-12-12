@@ -9,7 +9,7 @@ assent: "2022-12-12"
 
 # Te Rohe o Rongokako Joint Redress Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/76-te-rohe-o-rongokako-joint-redress-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/76-te-rohe-o-rongokako-joint-redress-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/76-te-rohe-o-rongokako-joint-redress-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/76/en/2022-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/76-te-rohe-o-rongokako-joint-redress-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/76-te-rohe-o-rongokako-joint-redress-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/76-te-rohe-o-rongokako-joint-redress-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/76/en/2022-12-12C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 12 December 2022
 
@@ -313,7 +313,7 @@ In this subpart,—
 The only purposes of the overlay classification are—
 
 - (a) to require the New Zealand Conservation Authority and relevant Conservation Boards to comply with the obligations in [section 13](#LMS14576); and
-- (b) to enable the taking of action under [sections 14](#LMS14577) to [19](#LMS14582).
+- (b) to enable the taking of action under [sections 14 to 19](#LMS14577).
 
 <a id="LMS14575"></a>
 
@@ -683,7 +683,7 @@ In [sections 31 to 34](#LMS14609), a reference to the vesting of a cultural redr
   - (i) that [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 does not apply; and
   - (ii) that the land is subject to [sections 40](#LMS14624) and [108(2)](#LMS14724); and
 - (c) for the Mākirikiri property—
-  - (i) that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that section 24 of that Act does not apply; and
+  - (i) that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act does not apply; and
   - (ii) that the land is subject to [section 28(8) and (11)](#LMS14604).
 
 (2) A notation made under subsection (1) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with [section 24D(1)](../1987/65-conservation-act-1987.md#DLM104928) of that Act.
@@ -1698,9 +1698,15 @@ Each conservation area described in the following table is declared a reserve an
 
 | **Name of reserve** | **Description** |
 | --- | --- |
-| Part of Matthews and Boggy Pond Wildlife Reserve | 385.5245 hectares, more or less, being Section 1 SO 532197 and Section 54 Kahutara District. |
+| Part of Matthews and Boggy Pond Wildlife Reserve | 385.5245 hectares, more or less, being Section 2 SO 532197 and Section 54 Kahutara District. |
 
 (2) [Section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977 does not apply to the change of classification under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 102(1): editorial change made by the PCO, on 6 August 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 ### Statutory Board's powers as administering body of Wairarapa Moana reserves
 
@@ -2194,4 +2200,4 @@ The Statutory Board is the manager of the Wairarapa Moana marginal strips as if 
 
 2022-12-12 Royal assent
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
