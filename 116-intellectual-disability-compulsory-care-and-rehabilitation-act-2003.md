@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2022-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 13 December 2022
 
 **Assent:** 30 October 2003
 
@@ -212,6 +212,13 @@ Every care and rehabilitation plan must be preceded by a needs assessment of the
 - (a) helping the care recipient express his or her wishes or needs; and
 - (b) trying to explain to the care recipient the recommendations and requirements of persons exercising authority over the care recipient
 
+**victim** means (unless otherwise provided),—
+
+- (a) in relation to a care recipient or a special care recipient, a person who has, under [section 32B](../2002/39-victims-rights-act-2002.md#DLM6361330) of the Victims’ Rights Act 2002,—
+  - (i) asked for notice, or for advice and copies; and
+  - (ii) given their address:
+- (b) an individual appointed under [section 40](../2002/39-victims-rights-act-2002.md#DLM158534) of that Act
+
 **welfare guardian** has the same meaning as in [section 2](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533) of the Protection of Personal and Property Rights Act 1988
 
 **without notice**, in relation to an application, has the same meaning as *ex parte*
@@ -232,6 +239,7 @@ Every care and rehabilitation plan must be preceded by a needs assessment of the
 - Section 5(1) **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 5(1) **prison**: substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 5(1) **prisoner**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 5(1) **victim**: inserted, on 13 December 2022, by [section 21](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS472606) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 5(1) **young person**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -346,6 +354,18 @@ Every care and rehabilitation plan must be preceded by a needs assessment of the
 (4) In no case can a prison be used as a facility.
 
 (5) Subsection (3) is subject to any other enactment.
+
+<a id="LMS802651"></a>
+
+#### 9A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS802762) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 13 December 2022, by [section 22](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479575) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
 
 <a id="DLM225184"></a>
 
@@ -1242,13 +1262,127 @@ Every care recipient is entitled to medical treatment and other health care appr
 
 1992 No 46 [s 31](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263058)
 
+<a id="LMS802653"></a>
+
+#### 65A When victims must be notified of impending decision under section 65
+
+(1) This section applies if—
+
+- (a) a care manager intends to decide whether to authorise a care recipient to be on leave under [section 65(1)](#DLM225484); and
+- (b) that period of leave would permit the care recipient to exercise greater autonomy outside the facility than has any other period of leave previously granted to the care recipient.
+
+(2) The care manager must take all reasonable steps to—
+
+- (a) give notice to a victim that the care manager intends to decide whether to authorise a care recipient to be on leave under [section 65(1)](#DLM225484); and
+- (b) explain to the victim—
+  - (i) the process under [section 65](#DLM225484) for granting a care recipient a period of leave; and
+  - (ii) how the victim may participate in that process.
+
+<details><summary>Amendment history</summary>
+
+- Section 65A: inserted, on 13 December 2022, by [section 23](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS473192) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802660"></a>
+
+#### 65B Right of victims to make submissions on proposed leave
+
+(1) This section applies to a person notified under [section 65A](#LMS802653).
+
+(2) The person may write to the care manager, making submissions on the decision of whether to authorise leave under [section 65(1)](#DLM225484).
+
+(3) The person’s submissions may address—
+
+- (a) any concerns that the person has, on reasonable grounds, about any risk that the care recipient presents to—
+  - (i) the person’s physical safety or security; or
+  - (ii) the physical safety or security of 1 or more members of the person’s immediate family; and
+- (b) any other information that the person considers relevant to the decision of whether to authorise leave under [section 65(1)](#DLM225484).
+
+(4) The person must send the submission to the care manager by the date specified by the care manager.
+
+(5) The care manager must have regard to any written submissions made by a victim under this section or [section 65C](#LMS802661).
+
+(6) In this section, **immediate family** has the same meaning as in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 65B: inserted, on 13 December 2022, by [section 23](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS473192) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802661"></a>
+
+#### 65C Submissions from certain victims
+
+(1) This section applies to a person who—
+
+- (a) is not a victim as defined in [section 5(1)](#DLM224587); but
+- (b) is a victim as defined in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002.
+
+(2) The person may make written submissions to the care manager about the decision of whether to authorise leave under [section 65(1)](#DLM225484).
+
+(3) If the person seeks information from the care manager for the purpose of making submissions under subsection (2), the care manager may—
+
+- (a) advise the person of the date on which the care manager intends to decide whether to authorise a care recipient to be on leave; and
+- (b) give the person any other information that is reasonably necessary to enable the person to make submissions.
+
+(4) [Section 65B](#LMS802660) applies with any necessary modifications.
+
+(5) Neither the care manager nor any other person has any liability for an act done in pursuance, or intended pursuance, of the care manager’s functions under this section or [section 65D(1)(b)](#LMS802662), unless the act was done in bad faith.
+
+<details><summary>Amendment history</summary>
+
+- Section 65C: inserted, on 13 December 2022, by [section 23](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS473192) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802662"></a>
+
+#### 65D Victims must be notified of decisions made under section 65
+
+(1) The care manager must advise the following persons of the matters specified in subsection (2):
+
+- (a) a person notified under [section 65A](#LMS802653):
+- (b) a person who makes a submission under [section 65C(2)](#LMS802661).
+
+(2) The specified matters are—
+
+- (a) whether the care manager has authorised a care recipient to be on leave under [section 65(1)](#DLM225484):
+- (b) if the care manager has authorised the care recipient to be on leave, any terms and conditions applying to the care recipient under [section 65(1)](#DLM225484).
+
+(3) The care manager may withhold advice of a particular term or condition if, in the care manager’s opinion, disclosing the term or condition would unduly interfere with the privacy of any other person (other than the care recipient).
+
+<details><summary>Amendment history</summary>
+
+- Section 65D: inserted, on 13 December 2022, by [section 23](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS473192) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802663"></a>
+
+#### 65E Information about victims not to be disclosed
+
+(1) This section applies to [sections 65A to 65D](#LMS802653).
+
+(2) No person may, directly or indirectly, disclose to the care recipient the current address or contact details of any victim of the care recipient.
+
+<details><summary>Amendment history</summary>
+
+- Section 65E: inserted, on 13 December 2022, by [section 23](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS473192) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
 ### Leave for special care recipients
 
 <a id="DLM225486"></a>
 
 #### 66 Minister may authorise leave for special care recipients
 
-(1) The Minister may authorise a special care recipient to be on leave from the care recipient's secure facility on any terms and conditions that the Minister specifies, if a specialist assessor certifies that the care recipient is fit to be on leave.
+(1) The Minister may authorise a special care recipient to be on leave from the care recipient’s secure facility on any terms and conditions that the Minister specifies, if—
+
+- (a) a specialist assessor certifies that the care recipient is fit to be on leave; and
+- (b) the Director-General of Health supports the proposed leave, taking into account any submission from a victim made in accordance with [section 67D](#LMS802709) or [67E](#LMS802710).
 
 (2) The Minister may (at the Minister's discretion) include in the conditions specified under subsection (1) a condition that the care recipient return to the secure facility on a specified date or within a specified period.
 
@@ -1263,6 +1397,12 @@ Every care recipient is entitled to medical treatment and other health care appr
 (4) The Minister may, at any time during a period of leave authorised under this section, cancel that leave by notifying the person who has undertaken the care of the care recipient during the period of leave or, if there is no such person, by notifying the care recipient.
 
 1992 No 46 [s 50](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263431)
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1): replaced, on 13 December 2022, by [section 24](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479873) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
 
 <a id="DLM225487"></a>
 
@@ -1313,6 +1453,161 @@ Every care recipient is entitled to medical treatment and other health care appr
 <details><summary>Amendment history</summary>
 
 - Section 67A: inserted, on 22 August 2017, by [section 34](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887932) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="LMS802706"></a>
+
+#### 67B When victims must be notified of impending decision under section 66
+
+(1) This section applies if the Director-General of Health is required to decide whether to support the proposed leave of a special care recipient under [section 66(1)](#DLM225486).
+
+(2) The Director-General must take all reasonable steps to—
+
+- (a) give notice to a victim that the Director-General is required to decide whether to support the proposed leave of a special care recipient under [section 66(1)](#DLM225486); and
+- (b) explain to the victim—
+  - (i) the process under [section 66](#DLM225486) for granting a special care recipient a period of leave; and
+  - (ii) how the victim may participate in that process.
+
+<details><summary>Amendment history</summary>
+
+- Section 67B: inserted, on 13 December 2022, by [section 25](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS472712) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802707"></a>
+
+#### 67C When victims must be notified of impending decision under section 67
+
+(1) This section applies if—
+
+- (a) the Director-General of Health intends to decide whether to authorise a special care recipient to be on leave under [section 67(1)](#DLM225487); and
+- (b) that period of leave would permit the special care recipient to exercise greater autonomy outside the secure facility than has any other period of leave previously granted to the special care recipient.
+
+(2) The Director-General must take all reasonable steps to—
+
+- (a) give notice to a victim that the Director-General intends to decide whether to authorise a special care recipient to be on leave under [section 67(1)](#DLM225487); and
+- (b) provide the victim with an explanation of—
+  - (i) the process under [section 67](#DLM225487) for granting a special care recipient a period of leave; and
+  - (ii) how the victim may participate in that process.
+
+<details><summary>Amendment history</summary>
+
+- Section 67C: inserted, on 13 December 2022, by [section 25](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS472712) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802709"></a>
+
+#### 67D Right of victims to make submissions on proposed leave
+
+(1) This section applies to a person notified under [section 67B](#LMS802706) or [67C](#LMS802707).
+
+(2) The person may write to the Director-General, making submissions on, or giving information relevant to, the decision of whether to authorise leave under [section 66(1)](#DLM225486) or [67(1)](#DLM225487).
+
+(3) The person’s submissions may address—
+
+- (a) any concerns that the person has, on reasonable grounds, about any risk that the special care recipient presents to—
+  - (i) the person’s physical safety or security; or
+  - (ii) the physical safety or security of 1 or more members of the person’s immediate family; and
+- (b) any other information that the person considers relevant to the decision of whether to authorise leave under [section 66(1)](#DLM225486) or [67(1)](#DLM225487).
+
+(4) The person must send the submissions to the Director-General by the date specified by the Director-General.
+
+(5) The Director-General must have regard to any written submissions made by a victim under this section or [section 67E](#LMS802710).
+
+(6) In this section, **immediate family** has the same meaning as in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 67D: inserted, on 13 December 2022, by [section 25](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS472712) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802710"></a>
+
+#### 67E Submissions from certain victims
+
+(1) This section applies to a person who—
+
+- (a) is not a victim as defined in [section 5(1)](#DLM224587); but
+- (b) is a victim as defined in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002.
+
+(2) The person may make written submissions to the Director-General of Health about the decision of whether to authorise leave under [section 66(1)](#DLM225486) or [67(1)](#DLM225487).
+
+(3) If the person seeks information from the Director-General for the purpose of making submissions under subsection (2), the Director-General may—
+
+- (a) advise the person of the date on which the Director-General intends to decide whether to—
+  - (i) support the proposed leave of the special care recipient under [section 66(1)](#DLM225486); or
+  - (ii) authorise a special care recipient to be on leave under [section 67(1)](#DLM225487); and
+- (b) give the person any other information that is reasonably necessary to enable the person to make submissions.
+
+(4) [Section 67D](#LMS802709) applies with any necessary modifications.
+
+(5) Neither the Director-General nor any other person has any liability for an act done in pursuance, or intended pursuance, of the Director-General’s functions under this section, [section 67F(1)(b)](#LMS802711), or [67G(1)(b)](#LMS802712), unless the act was done in bad faith.
+
+<details><summary>Amendment history</summary>
+
+- Section 67E: inserted, on 13 December 2022, by [section 25](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS472712) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802711"></a>
+
+#### 67F Victims must be notified of decisions made under section 66
+
+(1) The Director-General must advise the following persons of the matters specified in subsection (2):
+
+- (a) a person notified under [section 67B](#LMS802706):
+- (b) a person who makes a submission under [section 67E(2)](#LMS802710) about the decision of whether to authorise leave under [section 66(1)](#DLM225486).
+
+(2) The specified matters are—
+
+- (a) whether the Director-General supports the proposed leave of the special care recipient under [section 66(1)](#DLM225486):
+- (b) if the Director-General supports the proposed leave, whether the Minister has authorised the special care recipient leave under [section 66(1)](#DLM225486):
+- (c) if the Minister has authorised the special care recipient leave, any terms and conditions applying to the special care recipient under [section 66(1)](#DLM225486).
+
+(3) The Director-General may withhold advice of a particular term or condition if, in the Director-General’s opinion, disclosing the term or condition would unduly interfere with the privacy of any other person (other than the special care recipient).
+
+<details><summary>Amendment history</summary>
+
+- Section 67F: inserted, on 13 December 2022, by [section 25](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS472712) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802712"></a>
+
+#### 67G Victims must be notified of decisions made under section 67
+
+(1) The Director-General must advise the following persons of the matters specified in subsection (2):
+
+- (a) a person notified under [section 67C](#LMS802707):
+- (b) a person who makes a submission under [section 67E(2)](#LMS802710) about the decision of whether to authorise leave under [section 67(1)](#DLM225487).
+
+(2) The specified matters are—
+
+- (a) whether the Director-General has authorised a special care recipient to be on leave under [section 67(1)](#DLM225487):
+- (b) if the Director-General has authorised the special care recipient leave, any terms and conditions applying to the special care recipient under [section 67(1)](#DLM225487).
+
+(3) The Director-General may withhold advice of a particular term or condition if, in the Director-General’s opinion, disclosing the term or condition would unduly interfere with the privacy of any other person (other than the special care recipient).
+
+<details><summary>Amendment history</summary>
+
+- Section 67G: inserted, on 13 December 2022, by [section 25](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS472712) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802713"></a>
+
+#### 67H Information about victims not to be disclosed
+
+(1) This section applies to [sections 67B to 67G](#LMS802706).
+
+(2) No person may, directly or indirectly, disclose to the special care recipient the current address or contact details of any victim of the special care recipient.
+
+<details><summary>Amendment history</summary>
+
+- Section 67H: inserted, on 13 December 2022, by [section 25](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS472712) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -2585,6 +2880,82 @@ Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM4
 
 </details>
 
+<a id="LMS802762"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 9A](#LMS802651)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 13 December 2022, by [section 26](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479580) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802761"></a>
+
+## Part 1 Provisions relating to Rights for Victims of Insane Offenders Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 13 December 2022, by [section 26](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479580) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802758"></a>
+
+#### 1 Transitional provision
+
+(1) This clause applies to any matter initiated under [section 66](#DLM225486) before the commencement of this clause.
+
+(2) If this clause applies, the provisions of the relevant section, as they read immediately before the commencement of this clause, continue to apply to the matter as if they had not been amended or replaced by the [Rights for Victims of Insane Offenders Act 2021](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS182988).
+
+(3) In this clause, **matter** includes any—
+
+- (a) action undertaken:
+- (b) decision taken:
+- (c) notice given:
+- (d) proceeding commenced:
+- (e) application made:
+- (f) agreement entered into:
+- (g) requirement imposed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 13 December 2022, by [section 26](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479580) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802760"></a>
+
+#### 2 Transitional provision if leave decision and resulting leave fall either side of commencement date
+
+(1) This clause applies if—
+
+- (a) a leave decision has been made; and
+- (b) as a consequence of the leave decision, a care recipient or a special care recipient is due to take, or is taking, leave when this clause commences.
+
+(2) The Director-General of Health may, to the extent that the Director-General considers appropriate in the circumstances, advise a victim of the leave decision as specified in [sections 65D(2)](#LMS802662) and [67F(2)](#LMS802711).
+
+(3) In this clause, **leave decision** means a decision made before the commencement of this clause by—
+
+- (a) a care manager to—
+  - (i) authorise a care recipient to be on leave under [section 65(1)](#DLM225484); or
+  - (ii) extend a care recipient’s leave under [section 65(2)](#DLM225484); or
+  - (iii) cancel a care recipient’s leave under [section 65(3)](#DLM225484); or
+- (b) the Minister to—
+  - (i) authorise a special care recipient to be on leave under [section 66(1)](#DLM225486); or
+  - (ii) cancel a special care recipient’s leave under [section 66(4)](#DLM225486); or
+- (c) the Director-General of Health to—
+  - (i) authorise a special care recipient to be on leave under [section 67(1)](#DLM225487); or
+  - (ii) cancel a special care recipient’s leave under [section 67(3)](#DLM225487).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 13 December 2022, by [section 26](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479580) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -2602,6 +2973,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Rights for Victims of Insane Offenders Act 2021 (2021 No 55): [Part 3](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS183023)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
