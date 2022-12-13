@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2022-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2022-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2022
+**Version as at:** 13 December 2022
 
 **Assent:** 15 June 1992
 
@@ -166,6 +166,13 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 - (da) a person who is liable to be detained in a hospital under [section 191(2)(a)](../1971/53-armed-forces-discipline-act-1971.md#DLM404027) of the Armed Forces Discipline Act 1971; or
 - (e) a person who, in accordance with [section 136(5)(a)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225986) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, must be held as a special patient
 
+**victim** means (unless otherwise provided),—
+
+- (a) in relation to a special patient, a person who has, under [section 32B](../2002/39-victims-rights-act-2002.md#DLM6361330) of the Victims’ Rights Act 2002,—
+  - (i) asked for notice, or for advice and copies; and
+  - (ii) given their address:
+- (b) an individual appointed under [section 40](../2002/39-victims-rights-act-2002.md#DLM158534) of that Act
+
 **welfare guardian** has the same meaning as it has in [section 2](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533) of the Protection of Personal and Property Rights Act 1988.
 
 (2) *\[Repealed\]*
@@ -206,6 +213,7 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 - Section 2(1) **special patient**: replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2(1) **special patient** paragraph (a)(ii): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **special patient** paragraph (da): inserted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) **victim**: inserted, on 13 December 2022, by [section 11](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS459108) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 2(2): repealed, on 1 April 2000, by [section 2(6)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
@@ -251,6 +259,18 @@ A person—
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS802573"></a>
+
+#### 2C Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS802966) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2C: inserted, on 13 December 2022, by [section 12](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479568) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
 
 <a id="DLM262782"></a>
 
@@ -1692,12 +1712,13 @@ Subject to the provisions of any other enactment, every special patient shall be
 
 #### 46 Detained persons in need of care and treatment
 
-If it appears to the chief executive of the Department of Corrections that any person who is detained in a prison or in a residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014, whether or not that person is mentally disordered, would benefit from psychiatric care and treatment available in a hospital but not available in the institution in which the person is detained, the chief executive of the Department of Corrections may, with the consent of that person, make arrangements with the Director for the person to be admitted to and detained in that hospital, and, subject to [section 50](#DLM263431), the person shall be so detained accordingly.
+If it appears to the chief executive of the Department of Corrections that any person who is detained in a prison or in a residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014, whether or not that person is mentally disordered, would benefit from psychiatric care and treatment available in a hospital but not available in the institution in which the person is detained, the chief executive of the Department of Corrections may, with the consent of that person, make arrangements with the Director for the person to be admitted to and detained in that hospital, and, subject to [section 50A](#LMS802585), the person shall be so detained accordingly.
 
 1969 No 16 s 43; 1985 No 122 s 5
 
 <details><summary>Amendment history</summary>
 
+- Section 46: amended, on 13 December 2022, by [section 19](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475278) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 46: amended, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 46: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 46: amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
@@ -1780,7 +1801,7 @@ If it appears to the chief executive of the Department of Corrections that any p
 - (a) a reference to a person means a person who—
   - (i) is detained in a hospital, either following an application under [section 45(2)](#DLM263090) or under [section 46](#DLM263406) of this Act or under [section 34(1)(a)(i)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
   - (ii) having been so detained, is on leave:
-- (b) a reference to leave means leave under [section 50](#DLM263431) or [section 52](#DLM263435):
+- (b) a reference to leave means leave under [section 50A](#LMS802585) or [section 52](#DLM263435):
 - (c) a reference to a sentence means a sentence, an order of committal, or an order of detention:
 - (d) liability to detention under a sentence ceases on the earliest of the following dates:
   - (i) the date specified in an order of the New Zealand Parole Board that the person be released on parole or compassionate leave:
@@ -1807,6 +1828,7 @@ If it appears to the chief executive of the Department of Corrections that any p
 
 - Section 48: replaced, on 1 April 2000, by [section 33](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49339) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 48(1)(a)(i): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 48(1)(b): amended, on 13 December 2022, by [section 19](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475278) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 48(1)(d): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 48(1)(d)(iv): inserted, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 48(3)(ba): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -1829,26 +1851,176 @@ If it appears to the chief executive of the Department of Corrections that any p
 
 <a id="DLM263431"></a>
 
-#### 50 Leave of special patients
+#### 50 Special patient defined
 
-(1) Subject to subsection (2), if 2 medical practitioners certify that a person who is detained in a hospital as a special patient acquitted on account of insanity or pursuant to an order made under [section 45](#DLM263090) or pursuant to [section 46](#DLM263406) of this Act or under [section 34(1)(a)(i)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 is fit to be allowed to be absent from the hospital, the Minister may grant leave of absence from the hospital on such conditions as the Minister thinks fit, including (at the Minister's discretion) a condition that the person will return to the hospital on such date or within such period as the Minister may specify.
+In this section and in [sections 50A to 50G](#LMS802585), **special patient** means a person who is detained in a hospital under—
 
-(2) The power to grant leave under this section shall not be exercised in respect of any person who—
-
-- (a) was, immediately before his or her admission to the hospital, detained in a prison while awaiting or during the course of a trial or hearing before any court or while awaiting sentence by any court or pending the determination of any appeal to any court against conviction; or
-- (b) is subject to a sentence of imprisonment for life or to a sentence of preventive detention.
-
-(3) The Minister may, at any time during any period of leave granted under this section to any patient, cancel that leave; and in any such case the Director shall, in writing under his or her hand, direct that the patient be admitted or re-admitted to a specified hospital.
-
-(4) In any case to which subsection (3) applies, the patient may be taken to the specified hospital by the Director, or by the Director of Area Mental Health Services, or by a duly authorised officer, or by any constable, or by any person to whom the charge of the patient has been entrusted during the period of leave.
-
-(5) If the specified hospital is not the one from which the patient was on leave, the patient shall be received and detained there as if he or she had been transferred to that hospital pursuant to [section 49](#DLM263430).
+- (a) [section 24(2)(a)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 as a person acquitted on account of insanity; or
+- (b) [section 34(1)(a)(i)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
+- (c) an order made under [section 45](#DLM263090); or
+- (d) [section 46](#DLM263406).
 
 <details><summary>Amendment history</summary>
 
-- Section 50(1): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 50(2)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 50(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 50: replaced, on 13 December 2022, by [section 13](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS464968) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802585"></a>
+
+#### 50A Minister may grant leave to special patients
+
+(1) The Minister may grant a special patient leave of absence from the hospital if—
+
+- (a) 2 medical practitioners certify that the special patient is fit to be allowed to be absent from the hospital; and
+- (b) the Director supports the proposed leave of absence, taking into account any submission from a victim made in accordance with [section 50C](#LMS802599) or [50D](#LMS802600).
+
+(2) The Minister may grant the leave of absence subject to any conditions the Minister considers appropriate, including (at the Minister’s discretion) a condition that the person must return to the hospital on the date or within the period that the Minister specifies.
+
+(3) The Minister may not exercise the power to grant leave under this section in respect of any person who—
+
+- (a) was, immediately before that person’s admission to the hospital, detained in a prison—
+  - (i) while awaiting, or during the course of, a trial or hearing before a court; or
+  - (ii) while awaiting sentence by a court; or
+  - (iii) pending the determination of an appeal to a court against conviction; or
+- (b) is subject to a sentence of imprisonment for life or to a sentence of preventive detention.
+
+<details><summary>Amendment history</summary>
+
+- Section 50A: inserted, on 13 December 2022, by [section 13](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS464968) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802598"></a>
+
+#### 50B When victims must be notified of impending decision under section 50A
+
+(1) This section applies if the Director is required to decide whether to support the proposed leave of absence of a special patient under [section 50A(1)](#LMS802585).
+
+(2) The Director must take all reasonable steps to—
+
+- (a) give notice to a victim that the Director is required to decide whether to support the proposed leave of absence of the special patient under [section 50A(1)](#LMS802585); and
+- (b) explain to the victim—
+  - (i) the process under [section 50A](#LMS802585) for granting a special patient leave of absence; and
+  - (ii) how the victim may participate in that process.
+
+<details><summary>Amendment history</summary>
+
+- Section 50B: inserted, on 13 December 2022, by [section 13](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS464968) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802599"></a>
+
+#### 50C Right of victims to make submissions on proposed leave of absence
+
+(1) This section applies to a person notified under [section 50B](#LMS802598).
+
+(2) The person may write to the Director, making submissions on the decision of whether to grant leave of absence under [section 50A(1)](#LMS802585).
+
+(3) The person’s submissions may address—
+
+- (a) any concerns that the person has, on reasonable grounds, about any risk that the special patient presents to—
+  - (i) the person’s physical safety or security; or
+  - (ii) the physical safety or security of 1 or more members of the person’s immediate family; and
+- (b) any other information that the person considers relevant to the decision of whether to grant leave of absence under [section 50A(1)](#LMS802585).
+
+(4) The person must send the submissions to the Director by the date specified by the Director.
+
+(5) The Director must have regard to any written submissions made by a victim under this section or [section 50D](#LMS802600).
+
+(6) In this section, **immediate family** has the same meaning as in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 50C: inserted, on 13 December 2022, by [section 13](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS464968) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802600"></a>
+
+#### 50D Submissions from certain victims
+
+(1) This section applies to a person who—
+
+- (a) is not a victim as defined in [section 2(1)](#DLM262181); but
+- (b) is a victim as defined in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002.
+
+(2) The person may make written submissions to the Director about the decision of whether to grant leave of absence under [section 50A(1)](#LMS802585).
+
+(3) If the person seeks information from the Director for the purpose of making submissions under subsection (2), the Director may—
+
+- (a) advise the person of the date on which the Director intends to decide whether to support the proposed leave of absence of the special patient; and
+- (b) give the person any other information that is reasonably necessary to enable the person to make submissions.
+
+(4) [Section 50C](#LMS802599) applies with any necessary modifications.
+
+(5) Neither the Director nor any other person has any liability for an act done in pursuance, or intended pursuance, of the Director’s functions under this section or [section 50E(1)(b)](#LMS802601), unless the act was done in bad faith.
+
+<details><summary>Amendment history</summary>
+
+- Section 50D: inserted, on 13 December 2022, by [section 13](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS464968) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802601"></a>
+
+#### 50E Victims must be notified of decisions made under section 50A
+
+(1) The Director must advise the following persons of the matters specified in subsection (2):
+
+- (a) a person notified under [section 50B](#LMS802598):
+- (b) a person who makes a submission under [section 50D(2)](#LMS802600).
+
+(2) The specified matters are—
+
+- (a) whether the Director supports the proposed leave of absence of the special patient under [section 50A(1)](#LMS802585):
+- (b) if the Director supports the proposed leave of absence, whether the Minister has granted the special patient leave of absence under [section 50A(1)](#LMS802585):
+- (c) if the Minister has granted the special patient leave of absence, any conditions applying to the special patient under [section 50A(2)](#LMS802585).
+
+(3) The Director may withhold advice of a particular condition if, in the Director’s opinion, disclosing the condition would unduly interfere with the privacy of any other person (other than the special patient).
+
+<details><summary>Amendment history</summary>
+
+- Section 50E: inserted, on 13 December 2022, by [section 13](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS464968) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802602"></a>
+
+#### 50F Information about victims not to be disclosed
+
+(1) This section applies to [sections 50A to 50E](#LMS802585).
+
+(2) No person may, directly or indirectly, disclose to the special patient the current address or contact details of any victim of the special patient.
+
+<details><summary>Amendment history</summary>
+
+- Section 50F: inserted, on 13 December 2022, by [section 13](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS464968) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802604"></a>
+
+#### 50G Minister may cancel leave of special patients
+
+(1) The Minister may, during a period of leave of absence granted under [section 50A(1)](#LMS802585) to a special patient, cancel that leave of absence.
+
+(2) If the Minister cancels a leave of absence, the Director must direct, in writing, that the special patient be admitted or re-admitted to a specified hospital.
+
+(3) The special patient may be taken to the specified hospital by any of the following:
+
+- (a) the Director:
+- (b) the Director of Area Mental Health Services:
+- (c) a duly authorised officer:
+- (d) a constable:
+- (e) a person to whom the charge of the special patient has been entrusted during the period of leave.
+
+(4) If the specified hospital is not the one from which the special patient was on leave of absence, the special patient must be received and detained there as if the special patient had been transferred to that hospital under [section 49](#DLM263430).
+
+<details><summary>Amendment history</summary>
+
+- Section 50G: inserted, on 13 December 2022, by [section 13](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS464968) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -1856,44 +2028,50 @@ If it appears to the chief executive of the Department of Corrections that any p
 
 #### 51 Power to direct temporary return to hospital of special patients
 
-(1) Where any patient is, under [section 50](#DLM263431), on leave of absence from a hospital, the Director of Area Mental Health Services may, if he or she is satisfied that it is necessary, in the interests of the safety of that patient or the public, direct in writing that that patient be admitted or re-admitted to a specified hospital.
+(1) Where any patient is, under [section 50A](#LMS802585), on leave of absence from a hospital, the Director of Area Mental Health Services may, if he or she is satisfied that it is necessary, in the interests of the safety of that patient or the public, direct in writing that that patient be admitted or re-admitted to a specified hospital.
 
 (2) Where a direction is given under subsection (1), the Director of Area Mental Health Services shall—
 
 - (a) record in writing the reasons for the direction; and
 - (b) ensure that both a copy of the direction and a copy of the reasons for the direction are given to the patient as soon as practicable.
 
-(3) Where a direction is given under subsection (1), the patient may, notwithstanding the leave granted under [section 50(1)](#DLM263431), be taken to the specified hospital by the Director, or by the Director of Area Mental Health Services, or by a duly authorised officer, or by any constable, or by any person to whom the charge of the patient has been entrusted during the period of leave.
+(3) Where a direction is given under subsection (1), the patient may, notwithstanding the leave granted under [section 50A(1)](#LMS802585), be taken to the specified hospital by the Director, or by the Director of Area Mental Health Services, or by a duly authorised officer, or by any constable, or by any person to whom the charge of the patient has been entrusted during the period of leave.
 
 (4) If the specified hospital is not the one from which the patient was on leave, the patient shall, subject to subsections (5) to (7), be received and detained there as if he or she had been transferred to that hospital pursuant to [section 49](#DLM263430).
 
-(5) Where a patient is admitted or re-admitted to a hospital pursuant to a direction under subsection (1), that patient shall not, unless his or her leave is cancelled under [section 50(3)](#DLM263431), be detained in that hospital for more than 72 hours.
+(5) Where a patient is admitted or re-admitted to a hospital pursuant to a direction under subsection (1), that patient shall not, unless his or her leave is cancelled under [section 50G(1)](#LMS802604), be detained in that hospital for more than 72 hours.
 
-(6) If the leave of a patient who is admitted or re-admitted to a hospital pursuant to a direction under subsection (1) is not cancelled before the expiration of his or her period of detention pursuant to that direction, that patient shall, at the end of his or her period of detention pursuant to that direction, be again released on leave subject to the conditions imposed by the Minister under [section 50(1)](#DLM263431).
+(6) If the leave of a patient who is admitted or re-admitted to a hospital pursuant to a direction under subsection (1) is not cancelled before the expiration of his or her period of detention pursuant to that direction, that patient shall, at the end of his or her period of detention pursuant to that direction, be again released on leave subject to the conditions imposed by the Minister under [section 50A(2)](#LMS802585).
 
-(7) Where the Minister decides, within 72 hours after the time at which a patient is admitted or re-admitted to a hospital pursuant to a direction under subsection (1), that that patient's leave is not to be cancelled under [section 50(3)](#DLM263431), that patient shall forthwith be again released on leave subject to the conditions imposed by the Minister under section 50(1).
+(7) Where the Minister decides, within 72 hours after the time at which a patient is admitted or re-admitted to a hospital pursuant to a direction under subsection (1), that that patient's leave is not to be cancelled under [section 50G(1)](#LMS802604), that patient shall forthwith be again released on leave subject to the conditions imposed by the Minister under [section 50A(2)](#LMS802585).
 
 <details><summary>Amendment history</summary>
 
+- Section 51(1): amended, on 13 December 2022, by [section 19](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475278) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 51(3): amended, on 13 December 2022, by [section 19](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475278) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 51(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 51(5): amended, on 13 December 2022, by [section 19](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475278) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 51(6): amended, on 13 December 2022, by [section 19](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475278) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 51(7): amended, on 13 December 2022, by [section 19](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475278) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
 <a id="DLM263435"></a>
 
-#### 52 Director may grant short-term leave
+#### 52 Director may grant short-term leave to special patients
 
-(1) Subject to subsection (2) but notwithstanding any other provision of this Act, the Director may, subject to such conditions as the Director thinks fit, grant to any special patient leave of absence from the hospital in which the patient is detained for any period not exceeding 7 days, exclusive of the days of the patient's departure and return.
+(1) The Director may grant a special patient leave of absence from the hospital for a period of up to 7 days, excluding the days of the patient’s departure and return.
 
-(2) The power to grant leave under this section shall not be exercised in respect of any patient described in [section 50(2)(a)](#DLM263431).
+(2) The Director may grant the leave of absence subject to any conditions the Director considers appropriate.
 
-(3) The Director may, at any time during the period of leave granted under this section to any patient, cancel the leave; and, in any such case, the provisions of subsections (3) to (5) of section 50 shall apply with any necessary modifications.
+(3) The Director’s power to grant leave under this section—
 
-(4) With the authority of the Director and subject to such conditions as the Director may impose, the Director of Area Mental Health Services may, after consultation (in the case of a patient who is detained in hospital pursuant to an order made under [section 45](#DLM263090) or pursuant to [section 46](#DLM263406)) with the manager of the appropriate prison, exercise in any particular case the powers conferred on the Director by this section.
+- (a) must not be exercised in respect of any special patient described in [section 50A(3)(a)](#LMS802585); and
+- (b) applies despite any other provision of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 52(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 52: replaced, on 13 December 2022, by [section 14](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS465506) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -1903,12 +2081,12 @@ If it appears to the chief executive of the Department of Corrections that any p
 
 (1) A special patient may not leave the hospital in which the special patient is detained unless—
 
-- (a) granted leave of absence by the Minister under [section 50](#DLM263431); or
+- (a) granted leave of absence by the Minister under [section 50A](#LMS802585); or
 - (b) granted leave of absence by the Director under [section 52](#DLM263435).
 
 (2) A special patient may not depart from New Zealand unless—
 
-- (a) the special patient has been granted leave of absence under [section 50](#DLM263431) or [52](#DLM263435); and
+- (a) the special patient has been granted leave of absence under [section 50A](#LMS802585) or [52](#DLM263435); and
 - (b) the special patient is permitted by the Minister, on terms and conditions specified by the Minister, to be absent from New Zealand during that leave; and
 - (c) the special patient’s departure from New Zealand is in accordance with the terms and conditions of the Minister’s permission given under paragraph (b).
 
@@ -1922,6 +2100,150 @@ If it appears to the chief executive of the Department of Corrections that any p
 <details><summary>Amendment history</summary>
 
 - Section 52A: inserted, on 22 August 2017, by [section 45](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887956) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 52A(1)(a): amended, on 13 December 2022, by [section 19](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475278) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 52A(2)(a): amended, on 13 December 2022, by [section 19](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475278) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802887"></a>
+
+#### 52B When victims must be notified of impending decision under section 52
+
+(1) This section applies if—
+
+- (a) the Director intends to decide whether to grant a special patient leave of absence under [section 52(1)](#DLM263435); and
+- (b) that leave of absence would permit the patient to exercise greater autonomy outside the hospital than has any other leave of absence previously granted to the patient.
+
+(2) The Director must take all reasonable steps to—
+
+- (a) give notice to a victim that the Director intends to decide whether to grant leave of absence to the special patient under [section 52(1)](#DLM263435); and
+- (b) explain to the victim—
+  - (i) the process under [section 52](#DLM263435) for granting a special patient leave of absence; and
+  - (ii) how the victim may participate in that process.
+
+<details><summary>Amendment history</summary>
+
+- Section 52B: inserted, on 13 December 2022, by [section 15](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475423) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802889"></a>
+
+#### 52C Right of victims to make submissions on proposed leave of absence
+
+(1) This section applies to a person notified under [section 52B](#LMS802887).
+
+(2) The person may write to the Director, making submissions on the decision of whether to grant leave of absence under [section 52(1)](#DLM263435).
+
+(3) The person’s submissions may address—
+
+- (a) any concerns that the person has, on reasonable grounds, about any risk that the special patient presents to—
+  - (i) the person’s physical safety or security; or
+  - (ii) the physical safety or security of 1 or more members of the person’s immediate family; and
+- (b) any other information that the person considers relevant to the decision of whether to grant leave of absence under [section 52(1)](#DLM263435).
+
+(4) The person must send the submissions to the Director by the date specified by the Director.
+
+(5) The Director must have regard to any written submissions made by a victim under this section or [section 52D](#LMS802928).
+
+(6) In this section, **immediate family** has the same meaning as in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 52C: inserted, on 13 December 2022, by [section 15](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475423) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802928"></a>
+
+#### 52D Submissions from certain victims
+
+(1) This section applies to a person who—
+
+- (a) is not a victim as defined in [section 2(1)](#DLM262181); but
+- (b) is a victim as defined in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002.
+
+(2) The person may make written submissions to the Director about the decision of whether to grant leave of absence under [section 52(1)](#DLM263435).
+
+(3) If the person seeks information from the Director for the purpose of making submissions under subsection (2), the Director may—
+
+- (a) advise the person of the date on which the Director intends to decide whether to grant the leave of absence to the special patient; and
+- (b) give the person any other information that is reasonably necessary to enable the person to make submissions.
+
+(4) [Section 52C](#LMS802889) applies with any necessary modifications.
+
+(5) Neither the Director nor any other person has any liability for an act done in pursuance, or intended pursuance, of the Director’s functions under this section or [section 52E(1)(b)](#LMS802935), unless the act was done in bad faith.
+
+<details><summary>Amendment history</summary>
+
+- Section 52D: inserted, on 13 December 2022, by [section 15](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475423) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802935"></a>
+
+#### 52E Victims must be notified of decisions made under section 52
+
+(1) The Director must advise the following persons of the matters specified in subsection (2):
+
+- (a) a person notified under [section 52B](#LMS802887):
+- (b) a person who makes a submission under [section 52D(2)](#LMS802928).
+
+(2) The specified matters are—
+
+- (a) whether the Director has granted a special patient leave of absence under [section 52(1)](#DLM263435):
+- (b) if the Director has granted the special patient leave of absence, any conditions applying to the special patient under [section 52(2)](#DLM263435).
+
+(3) The Director may withhold advice of a particular condition if, in the Director’s opinion, disclosing the condition would unduly interfere with the privacy of any other person (other than the special patient).
+
+<details><summary>Amendment history</summary>
+
+- Section 52E: inserted, on 13 December 2022, by [section 15](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475423) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802943"></a>
+
+#### 52F Information about victims not to be disclosed
+
+(1) This section applies to [sections 52](#DLM263435) and [52B to 52E](#LMS802887).
+
+(2) No person may, directly or indirectly, disclose to the special patient the current address or contact details of any victim of the special patient.
+
+<details><summary>Amendment history</summary>
+
+- Section 52F: inserted, on 13 December 2022, by [section 15](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475423) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802945"></a>
+
+#### 52G Director may cancel short-term leave of special patients
+
+(1) The Director may, during a period of leave of absence granted under [section 52(1)](#DLM263435) to a special patient, cancel that leave of absence.
+
+(2) If the Director cancels a leave of absence, [section 50G(2) to (4)](#LMS802604) applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 52G: inserted, on 13 December 2022, by [section 15](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475423) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802947"></a>
+
+#### 52H Director may authorise Director of Area Mental Health Services to exercise certain powers
+
+(1) The Director of Area Mental Health Services may exercise the powers and duties conferred on the Director by [sections 50B](#LMS802598), [50D](#LMS802600), [50E](#LMS802601), [52](#DLM263435), and [52B to 52G](#LMS802887) in respect of a special patient—
+
+- (a) with the authority of the Director; and
+- (b) subject to any conditions imposed by the Director.
+
+(2) If the special patient is a special patient under [section 50(c) or (d)](#DLM263431), the Director of Area Mental Health Services may exercise a power under subsection (1) only after consulting the manager of the appropriate prison.
+
+<details><summary>Amendment history</summary>
+
+- Section 52H: inserted, on 13 December 2022, by [section 15](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475423) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -2486,6 +2808,15 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
 
 (2) Without limiting anything in subsection (1), the Review Tribunal shall review the patient's condition on the application of the Attorney-General pursuant to subsection (3)(d) of [section 77](#DLM263482) or of the Minister of Health pursuant to subsection (4)(d) of that section.
 
+(2A) The convener of the Review Tribunal must notify the Director of an application under subsection (1) for a review of the special patient’s condition.
+
+(2B) On receiving notice, the Director must take all reasonable steps to—
+
+- (a) give notice to each victim of the special patient that the Review Tribunal has received an application under subsection (1) for a review of the special patient’s condition; and
+- (b) provide the victim with an explanation of—
+  - (i) the process under this section for reviewing a special patient’s condition; and
+  - (ii) how the victim may participate in that process.
+
 (3) The provisions of subsections (2) to (6) of [section 79](#DLM263496) shall apply in respect of every review under this section as if it were a review under that section.
 
 (4) In the case of a special patient who was ordered to be detained following a finding of unfitness to stand trial, the following provisions shall apply to any review of that patient's condition under this section:
@@ -2505,6 +2836,8 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
 
 <details><summary>Amendment history</summary>
 
+- Section 80(2A): inserted, on 13 December 2022, by [section 16](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS183016) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 80(2B): inserted, on 13 December 2022, by [section 16](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS183016) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 80(4): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 80(4)(a)(i): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 80(4)(a)(ii): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -4296,6 +4629,78 @@ Every reception order made under section 24 of the Mental Health Act 1969 and in
 
 Every person who, immediately before the commencement of this Act, was detained in a hospital as a committed patient pursuant to an order made under subsection (2) or subsection (6) of [section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) or [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, or pursuant to a direction given under subsection (4) or subsection (5) or subsection (6)(b) of [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) or [section 117(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of that Act, shall be deemed for the purposes of this Act to be detained as a patient, and that order or direction shall be deemed for those purposes to be a compulsory treatment order.
 
+<a id="LMS802966"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2C](#LMS802573)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 13 December 2022, by [section 18](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479573) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802988"></a>
+
+## Part 1 Provisions relating to Rights for Victims of Insane Offenders Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 13 December 2022, by [section 18](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479573) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802985"></a>
+
+#### 1 Transitional provision
+
+(1) This clause applies to any matter initiated under [section 50](#DLM263431), [52](#DLM263435), [80](#DLM263801), or [Schedule 1](#DLM264262) before the commencement of this clause.
+
+(2) If this clause applies, the provisions of the relevant section or [Schedule 1](#DLM264262), as they read immediately before the commencement of this clause, continue to apply to the matter as if they had not been amended or replaced by the [Rights for Victims of Insane Offenders Act 2021](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS182988).
+
+(3) In this clause, **matter** includes any—
+
+- (a) action undertaken:
+- (b) decision taken:
+- (c) notice given:
+- (d) proceeding commenced:
+- (e) application made:
+- (f) agreement entered into:
+- (g) requirement imposed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 13 December 2022, by [section 18](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479573) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS802987"></a>
+
+#### 2 Transitional provision if leave decision and resulting leave of absence fall either side of commencement date
+
+(1) This clause applies if—
+
+- (a) a leave decision has been made; and
+- (b) as a consequence of the leave decision, a special patient is due to take, or is taking, leave of absence when this clause commences.
+
+(2) The Director may, to the extent that the Director considers appropriate in the circumstances, advise a victim of the leave decision as specified in [sections 50E(2)](#LMS802601) and [52E(2)](#LMS802935).
+
+(3) In this clause, **leave decision** means a decision made before the commencement of this clause by—
+
+- (a) the Minister to—
+  - (i) grant a special patient leave of absence under [section 50(1)](#DLM263431); or
+  - (ii) cancel a special patient’s leave of absence under [section 50(3)](#DLM263431); or
+- (b) the Director to—
+  - (i) grant a special patient leave of absence under [section 52(1)](#DLM263435); or
+  - (ii) cancel a special patient’s leave of absence under [section 52(3)](#DLM263435).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 13 December 2022, by [section 18](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479573) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
 <a id="DLM264262"></a>
 
 ## Schedule 1 Procedural provisions relating to Review Tribunals
@@ -4340,6 +4745,18 @@ Where a Review Tribunal is to review the condition of any patient under any of t
 (1) The patient, and any person referred to in [clause 2(6)](#DLM264264), shall be entitled to be heard by the Tribunal, whether in person or through a barrister or solicitor, and to call witnesses, and to cross-examine any witness called by any other party to the proceedings.
 
 (2) Without limiting anything in subclause (1), where the patient is present and appears capable of addressing the Tribunal, the Tribunal shall give the patient an opportunity to do so; and, in any such case, the Tribunal may, if it thinks it desirable to do so, require any parent or guardian of the patient, or any other person with whom the patient is living, or any barrister or solicitor representing any such parent, guardian, or other person, to withdraw from the Tribunal while the patient is addressing the Tribunal.
+
+<a id="LMS802964"></a>
+
+#### 3AAA Right of victim to make a submission
+
+Any person notified under [section 80(2B)](#DLM263801) may write to the Review Tribunal, by the date specified by the Tribunal, making submissions on the Tribunal’s review of the special patient’s condition.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3AAA: inserted, on 13 December 2022, by [section 17](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS183018) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
 
 <a id="LMS348312"></a>
 
@@ -4622,6 +5039,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
+Rights for Victims of Insane Offenders Act 2021 (2021 No 55): [Part 2](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS183019)
 
 [Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463518) (2021 No 41)
 
