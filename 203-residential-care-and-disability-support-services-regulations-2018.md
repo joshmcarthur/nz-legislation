@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2022-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 13 December 2022
 
 Patsy Reddy, Governor-General
 
@@ -103,7 +103,7 @@ A resident assessed as requiring care belongs to a class of exempt persons for t
 - (d) is subject to a compulsory treatment order made under [section 30](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263057) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
 - (e) is declared a restricted patient (as defined in [section 2](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992) under [section 55](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263442) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
 - (f) is a special patient (as defined in [section 2](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992), whether or not that person has been granted leave of absence from a hospital—
-  - (i) under [section 50](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263431) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+  - (i) under [section 50A](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#LMS802585) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
   - (ii) under [section 52](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263435) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
 - (g) is subject to a compulsory care order (as defined in [section 5](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003); or
 - (h) is residing in a hospital or other place of residence as a result of the making of a direction or an order under [section 92I(4)(f)](../../../act/public/1956/65-health-act-1956.md#DLM307440), [92J(4)(f)](../../../act/public/1956/65-health-act-1956.md#DLM307444), [92K(3)(f)](../../../act/public/1956/65-health-act-1956.md#DLM307448), [92ZA(1)(a) or (b)](../../../act/public/1956/65-health-act-1956.md#DLM7086342), or [92ZJ(2)](../../../act/public/1956/65-health-act-1956.md#DLM7086353) of the Health Act 1956; or
@@ -111,6 +111,12 @@ A resident assessed as requiring care belongs to a class of exempt persons for t
 - (j) was receiving continuing hospital care in a rest home or hospital before 1 July 1993.
 
 SR 2005/183 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 6(f)(i): amended, on 13 December 2022, by [section 46](../../../act/public/2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS474845) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
 
 <a id="LMS95891"></a>
 
@@ -1376,6 +1382,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 [Residential Care and Disability Support Services Amendment Regulations 2022](../2022/29-residential-care-and-disability-support-services-amendment-regulations-2022.md#LMS645074) (SL 2022/29)
+
+Rights for Victims of Insane Offenders Act 2021 (2021 No 55): [section 46](../../../act/public/2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS474845)
 
 [Residential Care and Disability Support Services (Income and Cash Assets Exemption) Amendment Regulations 2021](../2021/139-residential-care-and-disability-support-services-income-and-cash-assets.md#LMS501392) (LI 2021/139)
 
