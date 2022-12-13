@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2022-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2022
+**Version as at:** 13 December 2022
 
 **Assent:** 17 October 2011
 
@@ -4354,9 +4354,15 @@ For the purposes of this subpart, **publication** means publication in the conte
 
 (5) An interim order made in accordance with subsection (4) expires at the person's next court appearance, and may only be renewed if the court is satisfied that one of the grounds in subsection (2) applies.
 
-(6) When determining whether to make an order or further order under subsection (1) that is to have effect permanently, a court must take into account any views of a victim of the offence conveyed in accordance with [section 28](../2002/39-victims-rights-act-2002.md#DLM157890) of the Victims' Rights Act 2002.
+(6) When determining whether to make an order or further order under subsection (1) that is to have effect permanently, a court must take into account any views of a victim of the offence conveyed in accordance with [section 16B](../2002/39-victims-rights-act-2002.md#DLM157890) of the Victims' Rights Act 2002.
 
 1985 No 120 [s 140(1), (4A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 200(6): amended, on 13 December 2022, by [section 46](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS474845) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
 
 <a id="DLM3360347"></a>
 
@@ -17747,6 +17753,8 @@ COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16): [section 3]
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Sexual Violence Legislation Act 2021 (2021 No 60): [Part 3](../2021/60-sexual-violence-legislation-act-2021.md#LMS268355)
+
+Rights for Victims of Insane Offenders Act 2021 (2021 No 55): [section 46](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS474845)
 
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [Part 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558249)
 
