@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2022-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 13 December 2022
 
 **Assent:** 17 October 2002
 
@@ -53,6 +53,8 @@ In this Act, unless the context otherwise requires,—
 
 **accused** or **person accused of the offence**, in relation to a victim, means a person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of the offence that affected the victim
 
+**act proven but not criminally responsible on account of insanity** has the same meaning as in [section 4(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223825) of the Criminal Procedure (Mentally Impaired Persons) Act 2003
+
 **address**, in relation to a victim or representative, means the address to which notices may be sent by post or electronic means (including by fax or email) and received by the victim or representative
 
 **audio record** means a recording on any medium from which a sound track may be produced by any means
@@ -92,11 +94,16 @@ In this Act, unless the context otherwise requires,—
   - (i) committed against the victim (or committed against a child or young person of whom the victim is a parent or legal guardian); or
   - (ii) through which, or by means of which, the victim (or a child or young person of whom the victim is a parent or legal guardian) suffered physical injury or emotional harm, or loss of, or damage to, property; or
   - (iii) that resulted in the death of a member of the victim's immediate family, or in a member of the victim's immediate family being incapable; and
-- (b) includes an alleged offence (whether or not a person is convicted of the offence) committed against the victim (or committed against a child or young person of whom the victim is a parent or legal guardian), or that has affected the victim (or a child or young person of whom the victim is a parent or legal guardian) in any of the ways referred to in paragraph (a)(ii) or (iii)
+- (b) includes an alleged offence (whether or not a person is convicted of the offence) committed against the victim (or committed against a child or young person of whom the victim is a parent or legal guardian), or that has affected the victim (or a child or young person of whom the victim is a parent or legal guardian) in any of the ways referred to in paragraph (a)(ii) or (iii); and
+- (c) includes an offence—
+  - (i) committed against the victim; and
+  - (ii) in respect of which the court recorded a finding of act proven but not criminally responsible on account of insanity under [section 20](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223883) of the Criminal Procedure (Mentally Impaired Persons) Act 2003
 
 **offender**, in relation to a victim,—
 
-- (a) means a person convicted of the crime or offence that affected the victim; and
+- (a) means a person—
+  - (i) convicted of the crime or offence that affected the victim; or
+  - (ii) charged with the crime or offence that affected the victim, and in respect of which the court recorded a finding of act proven but not criminally responsible on account of insanity under [section 20](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223883) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; and
 - (b) in [section 9](#DLM157861) (which relates to meetings requested by victims) and [sections 17AA to 27](#DLM6361317) (which relate to victim impact statements), includes a person found guilty of, or who pleads guilty to, that crime or offence
 
 **representative** means a person appointed under [section 40](#DLM158534)
@@ -151,6 +158,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **act proven but not criminally responsible on account of insanity**: inserted, on 13 December 2022, by [section 28(3)](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS457963) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 4 **address**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **audio record**: inserted, on 21 December 2021, by [section 26](../2021/60-sexual-violence-legislation-act-2021.md#LMS268311) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4 **child**: amended, on 1 July 2019, by [section 60(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158760) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
@@ -159,7 +167,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **family violence**: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4 **immediate family** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 4 **offender** paragraph (b): replaced, on 6 December 2014, by [section 4(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **offence** paragraph (c): inserted, on 13 December 2022, by [section 28(1)](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS457963) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 4 **offender**: replaced, on 13 December 2022, by [section 28(2)](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS457963) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 - Section 4 **representative**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **Secretary**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **sexual case**: inserted, on 21 December 2021, by [section 26](../2021/60-sexual-violence-legislation-act-2021.md#LMS268311) of the Sexual Violence Legislation Act 2021 (2021 No 60).
@@ -434,7 +443,60 @@ Nothing in [section 16](#DLM157872) applies to a criminal proceeding if it is ne
 
 </details>
 
+### Victim's views on application for order prohibiting permanently publication of name of accused or offender
+
+<details><summary>Amendment history</summary>
+
+- Heading (formerly above section 28): repositioned, on 13 December 2022, by [section 42](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS457415) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="DLM157890"></a>
+
+#### 16B Victim's views on application for order prohibiting permanently publication of name of accused or offender
+
+(1) This section applies to a victim if the person accused of the offence or, as the case requires, the offender applies to a court under [section 200](../2011/81-criminal-procedure-act-2011.md#DLM3360346) of the Criminal Procedure Act 2011 for an order or further order—
+
+- (a) prohibiting the publication of his or her name, address, or occupation, or of any particulars likely to lead to his or her identification; and
+- (b) having effect permanently.
+
+(2) If this section applies to a victim, the prosecutor—
+
+- (a) must make all reasonable efforts to ensure that any views the victim has on the application are ascertained; and
+- (b) must inform the court of any views ascertained under paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 16B (former section 28): renumbered, on 13 December 2022, by [section 42](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS457415) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 16B(1) (former section 28(1): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
 ### Victim impact statements
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 December 2022, by [section 30](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS456133) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS812725"></a>
+
+## Part 2AA Victim impact statements
+
+<details><summary>Amendment history</summary>
+
+- Part 2AA heading: inserted, on 13 December 2022, by [section 30](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS456133) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+### Definitions and purpose
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 December 2022, by [section 30](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS456133) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
 
 <a id="DLM6361317"></a>
 
@@ -445,10 +507,10 @@ Nothing in [section 16](#DLM157872) applies to a criminal proceeding if it is ne
 - (a) means information that—
   - (i) is ascertained under [section 17](#DLM157874) from—
     - (A) a victim; or
-    - (B) a person who, under [section 20](#DLM157878), is treated as a victim; and
+    - (B) a person who, under [section 17AAB](#DLM157878), is treated as a victim; and
   - (ii) is to be, or has been, submitted—
     - (A) under [section 21AA](#DLM6361323), on request, to a judicial officer for the purpose of giving the accused a sentence indication:
-    - (B) under [section 21](#DLM157879) to the judicial officer sentencing the offender; and
+    - (B) under [section 21](#DLM157879) to the judicial officer sentencing the offender or making an order under [section 24(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [25(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223890) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 in relation to a defendant who is acquitted on account of insanity; and
 - (b) includes any recording, summary, transcript, or other copy of that information.
 
 (2) In this section, **information** may include any photographs, drawings, or other visual representations provided by the victim.
@@ -456,6 +518,26 @@ Nothing in [section 16](#DLM157872) applies to a criminal proceeding if it is ne
 <details><summary>Amendment history</summary>
 
 - Section 17AA: inserted, on 6 December 2014, by [section 11](../2014/35-victims-rights-amendment-act-2014.md#DLM3942642) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 17AA(1)(a)(i)(B): amended, on 13 December 2022, by [section 45](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475447) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 17AA(1)(a)(ii)(B): amended, on 13 December 2022, by [section 31](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS458004) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="DLM157878"></a>
+
+#### 17AAB Statements by others disadvantaged by offence
+
+(1) The prosecutor may, if he or she considers it appropriate to do so, decide to treat as a victim, for the purposes of [sections 17 to 19](#DLM157874) and [sections 21 to 27](#DLM157879), a person—
+
+- (a) who was disadvantaged by an offence; and
+- (b) from whom information on the effects of the offence has been, or could be, ascertained by or on behalf of the prosecutor; and
+- (c) who is not a victim of the offence, a person accused of the offence, or the offender.
+
+(2) If the prosecutor decides under subsection (1) to treat a person as a victim of an offence, the person must be treated for the purposes of [sections 17 to 19](#DLM157874) and [sections 21 to 27](#DLM157879) as if he or she were a victim of the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 17AAB (former section 20): renumbered, on 13 December 2022, by [section 33](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS458254) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -472,6 +554,14 @@ The purpose of a victim impact statement is to—
 <details><summary>Amendment history</summary>
 
 - Section 17AB: inserted, on 6 December 2014, by [section 11](../2014/35-victims-rights-amendment-act-2014.md#DLM3942642) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+### Information to be ascertained
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 December 2022, by [section 32](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS458006) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -550,17 +640,13 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 
 </details>
 
-<a id="DLM157878"></a>
+### Sentence indication
 
-#### 20 Statements by others disadvantaged by offence
+<details><summary>Amendment history</summary>
 
-(1) The prosecutor may, if he or she considers it appropriate to do so, decide to treat as a victim, for the purposes of [sections 17 to 19](#DLM157874) and [sections 21 to 27](#DLM157879), a person—
+- Heading: inserted, on 13 December 2022, by [section 34](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS457408) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
-- (a) who was disadvantaged by an offence; and
-- (b) from whom information on the effects of the offence has been, or could be, ascertained by or on behalf of the prosecutor; and
-- (c) who is not a victim of the offence, a person accused of the offence, or the offender.
-
-(2) If the prosecutor decides under subsection (1) to treat a person as a victim of an offence, the person must be treated for the purposes of [sections 17 to 19](#DLM157874) and [sections 21 to 27](#DLM157879) as if he or she were a victim of the offence.
+</details>
 
 <a id="DLM6361323"></a>
 
@@ -578,20 +664,32 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 
 </details>
 
+### Use by judicial officer
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 December 2022, by [section 35](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS458256) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
 <a id="DLM157879"></a>
 
 #### 21 Victim impact statement to be submitted to judicial officer
 
 (1) If a victim impact statement has been prepared, the victim impact statement must be submitted by the prosecutor—
 
-- (a) to the judicial officer sentencing the offender; and
+- (a) to the judicial officer—
+  - (i) sentencing the offender; or
+  - (ii) making an order under [section 24(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [25(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223890) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 in relation to a defendant who is acquitted on account of insanity; and
 - (b) in the form in which it was recorded under [section 19](#DLM157877) unless the judicial officer directs otherwise.
 
-(2) Despite subsection (1), a victim impact statement containing information ascertained from a person treated as a victim under [section 20](#DLM157878) may only be submitted with the leave of the judicial officer.
+(2) Despite subsection (1), a victim impact statement containing information ascertained from a person treated as a victim under [section 17AAB](#DLM157878) may only be submitted with the leave of the judicial officer.
 
 <details><summary>Amendment history</summary>
 
 - Section 21: replaced, on 6 December 2014, by [section 15](../2014/35-victims-rights-amendment-act-2014.md#DLM3942652) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 21(1)(a): replaced, on 13 December 2022, by [section 36](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS458346) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 21(2): amended, on 13 December 2022, by [section 45](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS475447) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -611,7 +709,7 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 
 #### 22 Victim impact statement may be read to court
 
-(1) A victim may make a request to the judicial officer sentencing the offender to have all or any part of a victim impact statement submitted under [section 21](#DLM157879) read to the court by—
+(1) A victim may make a request to the judicial officer sentencing the offender or making an order under [section 24(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [25(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223890) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 in relation to a defendant who is acquitted on account of insanity to have all or any part of a victim impact statement submitted under [section 21](#DLM157879) read to the court by—
 
 - (a) the victim; or
 - (b) the prosecutor; or
@@ -633,6 +731,7 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 <details><summary>Amendment history</summary>
 
 - Section 22: replaced, on 6 December 2014, by [section 15](../2014/35-victims-rights-amendment-act-2014.md#DLM3942652) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 22(1): amended, on 13 December 2022, by [section 37](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS458349) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -640,7 +739,7 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 
 #### 22A Victim impact statement may be presented to court in some other manner
 
-(1) The judicial officer sentencing the offender may, at the request of the prosecutor, agree that all or any part of a victim impact statement submitted under [section 21](#DLM157879) be presented to the court in any manner other than by reading it in accordance with [section 22](#DLM157880).
+(1) The judicial officer sentencing the offender or making an order under [section 24(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [25(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223890) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 in relation to a defendant who is acquitted on account of insanity may, at the request of the prosecutor, agree that all or any part of a victim impact statement submitted under [section 21](#DLM157879) be presented to the court in any manner other than by reading it in accordance with [section 22](#DLM157880).
 
 (2) For example, the manner in which all or any part of the statement may be presented to the court under this section may be any of the following:
 
@@ -652,6 +751,7 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 <details><summary>Amendment history</summary>
 
 - Section 22A: replaced, on 21 December 2021, by [section 29](../2021/60-sexual-violence-legislation-act-2021.md#LMS268318) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 22A(1): amended, on 13 December 2022, by [section 38](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS458367) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -668,6 +768,31 @@ In determining the weight to give to a victim impact statement, the judicial off
 <details><summary>Amendment history</summary>
 
 - Section 22B: inserted, on 6 December 2014, by [section 15](../2014/35-victims-rights-amendment-act-2014.md#DLM3942652) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+<a id="LMS799144"></a>
+
+#### 22C Judicial officer not to take into account withheld part
+
+(1) In this section, **withheld part** means a part of a victim impact statement withheld under an order made under [section 25](#DLM157886).
+
+(2) A judicial officer must not take into account a withheld part in—
+
+- (a) sentencing the offender; or
+- (b) making an order under [section 24(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [25(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223890) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 in relation to a defendant who is acquitted on account of insanity.
+
+<details><summary>Amendment history</summary>
+
+- Section 22C: inserted, on 13 December 2022, by [section 39](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS458377) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+### Distribution or disclosure
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 December 2022, by [section 40](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS457413) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -724,7 +849,13 @@ A judicial officer may, on his or her own initiative or on an application for th
 
 #### 26 Judicial officer not to take into account withheld part
 
-A judicial officer must not take into account in sentencing the offender a part of a victim impact statement withheld under an order made under [section 25](#DLM157886).
+<details><summary>Amendment history</summary>
+
+- Section 26: repealed, on 13 December 2022, by [section 41](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS458376) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM157888"></a>
 
@@ -747,28 +878,6 @@ A judicial officer must not take into account in sentencing the offender a part 
 - (g) give directions, and impose conditions, about any other matters to do with the disclosure and distribution of the statement that the judicial officer considers necessary or appropriate in the circumstances.
 
 (3) No direction given, or condition imposed, under subsection (1) may be in the same terms or have the same effect as an order made under [section 24(3)(b)](#DLM157884) or [section 25](#DLM157886).
-
-### Victim's views on application for order prohibiting permanently publication of name of accused or offender
-
-<a id="DLM157890"></a>
-
-#### 28 Victim's views on application for order prohibiting permanently publication of name of accused or offender
-
-(1) This section applies to a victim if the person accused of the offence or, as the case requires, the offender applies to a court under [section 200](../2011/81-criminal-procedure-act-2011.md#DLM3360346) of the Criminal Procedure Act 2011 for an order or further order—
-
-- (a) prohibiting the publication of his or her name, address, or occupation, or of any particulars likely to lead to his or her identification; and
-- (b) having effect permanently.
-
-(2) If this section applies to a victim, the prosecutor—
-
-- (a) must make all reasonable efforts to ensure that any views the victim has on the application are ascertained; and
-- (b) must inform the court of any views ascertained under paragraph (a).
-
-<details><summary>Amendment history</summary>
-
-- Section 28(1): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
-
-</details>
 
 <a id="LMS631258"></a>
 
@@ -798,12 +907,13 @@ A judicial officer must not take into account in sentencing the offender a part 
 
 If a victim impact statement of the victim as a sexual case complainant is to be, or has been, submitted under [section 21(1)](#DLM157879), the prosecutor must make all reasonable efforts to ensure that—
 
-- (a) the victim is informed about the ways in which the victim impact statement may, with the agreement of the judicial officer sentencing the offender, be read to the court, or presented to the court in some other manner, under [sections 22](#DLM157880) and [22A](#DLM6361324); and
+- (a) the victim is informed about the ways in which the victim impact statement may, with the agreement of the judicial officer sentencing the offender or making an order under [section 24(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [25(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223890) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 in relation to a defendant who is acquitted on account of insanity, be read to the court, or presented to the court in some other manner, under [sections 22](#DLM157880) and [22A](#DLM6361324); and
 - (b) any preferences the victim has on that matter are ascertained and taken into account in the operation of those sections.
 
 <details><summary>Amendment history</summary>
 
 - Section 28BA: inserted, on 21 December 2021, by [section 30](../2021/60-sexual-violence-legislation-act-2021.md#LMS268324) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 28BA(a): amended, on 13 December 2022, by [section 42A](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS631864) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -889,6 +999,43 @@ As soon as practicable after a victim comes into contact with the New Zealand Po
 <details><summary>Amendment history</summary>
 
 - Section 30: replaced, on 6 December 2014, by [section 16](../2014/35-victims-rights-amendment-act-2014.md#DLM3942657) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+</details>
+
+### Notice for victims of persons or offenders subject to mental health or intellectual disability care
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 December 2022, by [section 43](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS473996) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS801174"></a>
+
+#### 30A Victims of persons or offenders subject to mental health or intellectual disability care must be notified of person’s or offender’s designation
+
+(1) Without limiting [sections 29](#DLM157893) and [32B](#DLM6361330), this section applies to a victim if the person accused of the offence or, as the case requires, the offender—
+
+- (a) is liable to be detained in a hospital or facility in connection with the offence; and
+- (b) when their liability of that kind began, they were liable to be detained in a hospital or facility—
+  - (i) as a special patient as defined in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 or as a special care recipient as defined in [section 6(2)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225172) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; or
+  - (ii) under an order made under [section 25(1)(a) or (b)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223890) or [34(1)(b)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
+
+(2) The Director-General of Health must give a victim to whom this section applies—
+
+- (a) notice of whether the person or offender has been designated as—
+  - (i) a special patient as defined in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+  - (ii) a special care recipient as defined in [section 6(2)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225172) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; or
+  - (iii) a patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175), under an order made under [section 25(1)(a)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223890) or [34(1)(b)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
+  - (iv) a care recipient under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577), under an order made under [section 25(1)(b)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223890) or [34(1)(b)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; and
+- (b) an explanation of the meaning and consequences of the person or offender’s designation; and
+- (c) a list of the future notifications that the victim is eligible to receive.
+
+(3) The Director-General of Health must give notice under subsection (2) to the victim as soon as practicable after the person or offender has been designated as one of the classes of people described in subsection (2)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 30A: inserted, on 13 December 2022, by [section 43](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS473996) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
 
 </details>
 
@@ -1807,6 +1954,40 @@ The Victims of Offences Act 1987 (1987 No 173) is repealed.
 
 </details>
 
+<a id="LMS801550"></a>
+
+## Part 2 Provision relating to Rights for Victims of Insane Offenders Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 13 December 2022, by [section 44](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479584) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
+<a id="LMS801555"></a>
+
+#### 2 Transitional provision
+
+(1) This clause applies to any matter initiated under [section 17AA](#DLM6361317), [20](#DLM157878), [21](#DLM157879), [22](#DLM157880), [22A](#DLM6361324), [26](#DLM157887), or [28](#DLM157890) before the commencement of this clause.
+
+(2) If this clause applies, the provisions of the relevant section, as they read immediately before the commencement of this clause, continue to apply to the matter as if they had not been amended or replaced by the [Rights for Victims of Insane Offenders Act 2021](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS182988).
+
+(3) In this clause, **matter** includes any—
+
+- (a) action undertaken:
+- (b) decision taken:
+- (c) notice given:
+- (d) proceeding commenced:
+- (e) application made:
+- (f) agreement entered into:
+- (g) requirement imposed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 13 December 2022, by [section 44](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS479584) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+
+</details>
+
 <a id="DLM158565"></a>
 
 ## Schedule 1 Enactments amended
@@ -1894,6 +2075,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Sexual Violence Legislation Act 2021 (2021 No 60): [Part 2](../2021/60-sexual-violence-legislation-act-2021.md#LMS268336)
+
+Rights for Victims of Insane Offenders Act 2021 (2021 No 55): [Part 4](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS183027)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
