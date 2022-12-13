@@ -10,9 +10,23 @@ gazetted: "2017-08-17"
 
 # Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Area/Rohe Moana of Te Taumutu Rūnanga) Notice 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/245-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/245-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/245-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/245/en/2017-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/245-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/245-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/245-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/245/en/2022-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [regulation 9](../1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297629) of the Fisheries (South Island Customary Fishing) Regulations 1999, the Minister for Primary Industries gives the following notice.
+**Version as at:** 13 December 2022
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Area/Rohe Moana of Te Taumutu Rūnanga) Notice 2017: revoked, at the end of 12 December 2022, by [clause 3](#DLM7399806).
+
+</details>
+
+Pursuant to [regulation 9](../1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297629) of the [Fisheries (South Island Customary Fishing) Regulations 1999](../1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM296892), the Minister for Primary Industries gives the following notice.
 
 **Notice**
 
@@ -78,8 +92,28 @@ Notice is given of the reappointment of 4 Tāngata Tiaki/Kaitiaki for the area/r
 
 The powers of Tāngata Tiaki/Kaitiaki are set out in the regulations.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 August 2017.
 
 This notice is administered by the Ministry for Primary Industries.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Area/Rohe Moana of Te Taumutu Rūnanga) Notice 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Area/Rohe Moana of Te Taumutu Rūnanga) Notice 2017 (LI 2017/245): [clause 3](#DLM7399806)
