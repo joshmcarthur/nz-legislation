@@ -9,7 +9,7 @@ assent: "2022-12-14"
 
 # Water Services Entities Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/77-water-services-entities-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/77-water-services-entities-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/77/en/2022-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/77-water-services-entities-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/77-water-services-entities-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/77/en/2022-12-14B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 14 December 2022
 
@@ -36,7 +36,7 @@ This Act is the Water Services Entities Act 2022.
 - (e) [section 210](#LMS534618) (which contains regulation-making powers) and [section 206](#LMS540102) so far as it relates to regulations made under [section 210(1)(a)](#LMS534618):
 - (f) [section 218](#LMS768638) (which ensures that a support package payment made by a water services entity is charged with GST at the rate of 0%):
 - (g) [section 223](#LMS752312) (which amends the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) in respect of matters related to water services):
-- (h) [sections 234](#LMS789040) and [225](#LMS769585) (which amend the [Taumata Arowai–the Water Services Regulator Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335) in respect of te Mana o te Wai):
+- (h) [section 234](#LMS789040) (which amends the [Taumata Arowai–the Water Services Regulator Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335) in respect of te Mana o te Wai):
 - (i) [sections 236](#LMS781517) and [237](#LMS758414) (which amend the [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529) in respect of—
   - (i) te Mana o te Wai; and
   - (ii) consultation on, and accounting for and banking of, cost-recovery levies):
@@ -1713,7 +1713,7 @@ The constitution of a water services entity must provide for the following matte
 
 (9) For that Act, the regional representative group is, despite the Minister’s approval, taken to be the maker of the constitution.
 
-(10) This section applies, without limitation, to an amendment or new constitution increasing the number of regional representatives (*see* [section 210(4)(b)](#LMS534618)), but does not apply to an amendment of a type described in [section 98(1)](#LMS699362).
+(10) This section applies, without limitation, to an amendment or new constitution increasing the number of regional representatives (*see* [section 210(4)](#LMS534618)), but does not apply to an amendment of a type described in [section 98(1)](#LMS699362).
 
 **Example**
 
@@ -2020,7 +2020,7 @@ The water services entity must disclose an interest to which a permission under 
 (2) However, the act of a board member—
 
 - (a) may be avoided only within 3 months of the affected act being notified—
-  - (i) to the chairperson of the regional representative group, under [section 103)(a)](#LMS538286); or
+  - (i) to the chairperson of the regional representative group, under [section 108(1)(a)](#LMS538305); or
   - (ii) under [section 108(1)(b)](#LMS538305), and in accordance with the procedure specified, for the purposes of section 108(1)(b), in the constitution; and
 - (b) cannot be avoided if the entity receives fair value in respect of the act.
 
@@ -3544,7 +3544,7 @@ In this subpart, **problem** means a matter, circumstance, or failure (for examp
   - (i) an outline of the problem it has been appointed to manage; and
   - (ii) the extent of the Crown manager’s authority; and
 - (b) the start and end dates of the Crown manager’s appointment; and
-- (c) the start and dates of the management period.
+- (c) the start and end dates of the management period.
 
 2002 No 84 [s 258E](../2002/84-local-government-act-2002.md#DLM4925974)
 
@@ -4186,17 +4186,11 @@ Amend the Act as set out in [Schedule 5](#LMS757404) of this Act.
 
 [Sections 225](#LMS769585) and [226](#LMS585675) amend the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).
 
-2022-12-15
-
-[Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241)
-
-Section 225 comes into force the day after the date of Royal assent (see section 2(1)(h))
-
 2024-07-01
 
 [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241)
 
-Section 226 comes into force on 1 July 2024 if not brought into force earlier by OIC (see section 2(2)(a) and (b)
+Section 225 and 226 come into force on 1 July 2024 if not brought into force earlier by OIC (see section 2(2)(a) and (b)
 
 <a id="LMS769585"></a>
 
@@ -4300,7 +4294,7 @@ In [section 4](../2005/40-public-records-act-2005.md#DLM345537), definition of *
 
 [Taumata Arowai–the Water Services Regulator Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335)
 
-Section 234 Section 225 comes into force the day after the date of Royal assent (see section 2(1)(h))
+Section 234 comes into force the day after the date of Royal assent (see section 2(1)(h))
 
 <a id="LMS789040"></a>
 
@@ -5720,7 +5714,7 @@ In this schedule, unless the context otherwise requires,—
 
 (4) The costs of the poll are to be apportioned among the affected water services entities on the basis of the number of affected electors on the electoral rolls of the water services entity.
 
-2002 No 84 Schedule 3 [cl 26](../2002/84-local-government-act-2002.md#DLM4927122)
+2002 No 84 Schedule 3 [cl 25](../2002/84-local-government-act-2002.md#DLM4927121)
 
 <a id="LMS540523"></a>
 
