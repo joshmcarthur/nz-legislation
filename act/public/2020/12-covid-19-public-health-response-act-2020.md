@@ -9,9 +9,9 @@ assent: "2020-05-13"
 
 # COVID-19 Public Health Response Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2022
+**Version as at:** 15 December 2022
 
 **Assent:** 13 May 2020
 
@@ -163,16 +163,6 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 - (b) they have returned a positive result from an authorised test.
 
 (4) *\[Repealed\]*
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1601,11 +1591,23 @@ Order approved by Parliament on 26/10/2022 and ED entry closed off. See https://
 
 s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period. See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 19 December 2022 is expiry of 60 day period after order made on 19 October 2022.
 
-2023-03-15
+2023-03-28
 
 [COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md)
 
 See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 15 March 2023 is expiry of period of 10 sitting days after order made on 15 December 2022.
+
+2023-06-26
+
+[COVID-19 Public Health Response (Point-of-care Tests) Order Revocation Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/57-covid-19-public-health-response-point-of-care-tests-order-revocation-order-2023.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period. See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 26 June 2023 is expiry of 60 day period after order made on 26 April 2023.
+
+2023-10-14
+
+[COVID-19 Public Health Response (Revocations) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/196-covid-19-public-health-response-revocations-order-2023.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period. See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 14 October 2023 is expiry of 60 day period after order made on 14 August 2023.
 
 **Example**
 
@@ -1931,7 +1933,7 @@ A direction under this subpart may be given verbally or in writing.
 
 - (a) for an individual,—
   - (i) imprisonment for a term not exceeding 6 months; or
-  - (ii) a fine not exceeding $12,000:
+  - (ii) a fine not exceeding $5,000:
 - (b) for any other person, a fine not exceeding $15,000.
 
 (3) A person commits an infringement offence if the person does anything specified as an infringement offence in this Act or a COVID-19 order.
@@ -1939,17 +1941,22 @@ A direction under this subpart may be given verbally or in writing.
 (4) A person who commits an infringement offence is liable to—
 
 - (a) an infringement fee of,—
-  - (i) for an individual, $4,000 or any lesser or equal amount prescribed by regulations made under [section 33](#LMS344209); or
-  - (ii) for any other person, $12,000 or any lesser or equal amount prescribed by the regulations; or
+  - (i) for an individual, $1,000 or any lesser or equal amount prescribed by regulations made under [section 33](#LMS344209); or
+  - (ii) for any other person, $3,000 or any lesser or equal amount prescribed by the regulations; or
 - (b) a fine imposed by a court not exceeding,—
-  - (i) for an individual, $12,000 or any lesser or equal amount prescribed by the regulations; or
-  - (ii) for any other person, $15,000 or any lesser or equal amount prescribed by the regulations.
+  - (i) for an individual, $3,000 or any lesser or equal amount prescribed by the regulations; or
+  - (ii) for any other person, $9,000 or any lesser or equal amount prescribed by the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 26: replaced, on 20 November 2021, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 26(2)(a)(ii): amended, on 15 December 2022, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 26(3): replaced, on 26 November 2022, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 26(4): inserted, on 4 December 2021, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 26(4)(a)(i): amended, on 15 December 2022, by [section 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 26(4)(a)(ii): amended, on 15 December 2022, by [section 21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 26(4)(b)(i): amended, on 15 December 2022, by [section 21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 26(4)(b)(ii): amended, on 15 December 2022, by [section 21(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 
 </details>
 
@@ -1967,7 +1974,7 @@ A direction under this subpart may be given verbally or in writing.
 
 - (a) for an individual,—
   - (i) imprisonment for a term not exceeding 6 months; or
-  - (ii) a fine not exceeding $12,000:
+  - (ii) a fine not exceeding $5,000:
 - (b) for any other person, a fine not exceeding $15,000.
 
 <details><summary>Amendment history</summary>
@@ -1975,6 +1982,7 @@ A direction under this subpart may be given verbally or in writing.
 - Section 27(3): repealed, on 26 November 2022, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 27(4): replaced, on 20 November 2021, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 27(4): amended, on 26 November 2022, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 27(4)(a)(ii): amended, on 15 December 2022, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 
 </details>
 
@@ -2334,11 +2342,11 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 - (a) prescribing penalties for infringement offences, which,—
   - (i) in the case of infringement fees, must not be more than—
-    - (A) $4,000, for an individual; or
-    - (B) $12,000, for any other person; and
+    - (A) $1,000, for an individual; or
+    - (B) $3,000, for any other person; and
   - (ii) in the case of fines, must not be more than—
-    - (A) $12,000, for an individual; or
-    - (B) $15,000, for any other person:
+    - (A) $3,000, for an individual; or
+    - (B) $9,000, for any other person:
 - (b) prescribing different penalties for different infringement offences or classes of infringement offences, defined in any way (including by the seriousness of the offence or whether it is a repeat offence), so that (for example) a COVID-19 order may specify that an infringement offence belongs to a certain class and has corresponding penalties:
 - (c) prescribing the form of infringement notices and reminder notices, and the information to be included in the notices:
 - (d) providing for anything that this Act says may or must be provided for by regulations:
@@ -2365,6 +2373,10 @@ All infringement fees paid in respect of infringement offences must be paid into
 <details><summary>Amendment history</summary>
 
 - Section 33: replaced, on 20 November 2021, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 33(1)(a)(i)(A): amended, on 15 December 2022, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 33(1)(a)(i)(B): amended, on 15 December 2022, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 33(1)(a)(ii)(A): amended, on 15 December 2022, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 33(1)(a)(ii)(B): amended, on 15 December 2022, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 33(1)(b): replaced, on 26 November 2022, by [section 24(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 
 </details>
@@ -2487,13 +2499,14 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 - (a) for an individual,—
   - (i) imprisonment for a term not exceeding 6 months; or
-  - (ii) a fine not exceeding $12,000:
+  - (ii) a fine not exceeding $5,000:
 - (b) for any other person, a fine not exceeding $15,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 20 November 2021, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 34A(1): replaced, on 26 November 2021, by [section 14](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603432) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 34A(4)(a)(ii): amended, on 15 December 2022, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 
 </details>
 
@@ -2516,7 +2529,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 - (a) for an individual,—
   - (i) imprisonment for a term not exceeding 6 months; or
-  - (ii) a fine not exceeding $12,000:
+  - (ii) a fine not exceeding $5,000:
 - (b) for any other person, a fine not exceeding $15,000.
 
 <details><summary>Amendment history</summary>
@@ -2525,6 +2538,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 - Section 34B heading: amended, on 26 November 2022, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 34B(1): amended, on 26 November 2022, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 - Section 34B(1)(a): amended, on 26 November 2022, by [section 27(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
+- Section 34B(4)(a)(ii): amended, on 15 December 2022, by [section 27(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66).
 
 </details>
 
