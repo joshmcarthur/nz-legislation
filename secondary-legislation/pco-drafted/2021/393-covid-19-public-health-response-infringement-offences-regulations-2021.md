@@ -10,9 +10,9 @@ gazetted: "2021-12-02"
 
 # COVID-19 Public Health Response (Infringement Offences) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/393/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/393/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2022
+**Version as at:** 15 December 2022
 
 Cindy Kiro, Governor-General
 
@@ -75,17 +75,24 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 | **Class of offence** | **Fee: individual ($)** | **Fee: any other person ($)** |
 | --- | --- | --- |
-| Low risk | 500 | 1,500 |
-| Medium risk | 1,000 | 4,000 |
-| High risk | 4,000 | 12,000 |
+| Low risk | 250 | 500 |
+| Medium risk | 500 | 1,000 |
+| High risk | 1,000 | 3,000 |
 
 (3) The prescribed maximum fines for each class of infringement offence are set out in the following table:
 
 | **Class of offence** | **Fine: individual ($)** | **Fine: any other person ($)** |
 | --- | --- | --- |
-| Low risk | 1,500 | 4,500 |
-| Medium risk | 4,000 | 12,000 |
-| High risk | 12,000 | 15,000 |
+| Low risk | 500 | 2,000 |
+| Medium risk | 1,000 | 6,000 |
+| High risk | 3,000 | 9,000 |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2) table: replaced, on 15 December 2022, by [regulation 4(1)](../2022/331-covid-19-public-health-response-infringement-offences-amendment-regulations-2022.md#LMS791980) of the COVID-19 Public Health Response (Infringement Offences) Amendment Regulations 2022 (SL 2022/331).
+- Regulation 5(3) table: replaced, on 15 December 2022, by [regulation 4(2)](../2022/331-covid-19-public-health-response-infringement-offences-amendment-regulations-2022.md#LMS791980) of the COVID-19 Public Health Response (Infringement Offences) Amendment Regulations 2022 (SL 2022/331).
+
+</details>
 
 <a id="LMS600714"></a>
 
@@ -197,5 +204,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Infringement Offences) Amendment Regulations 2022](../2022/331-covid-19-public-health-response-infringement-offences-amendment-regulations-2022.md#LMS791972) (SL 2022/331)
 
 COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66): [sections 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md)-[37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md)
