@@ -9,9 +9,9 @@ assent: "1996-06-24"
 
 # Chemical Weapons (Prohibition) Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/37/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/37/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 December 2022
 
 **Assent:** 24 June 1996
 
@@ -667,7 +667,7 @@ For the purposes of this Convention:
     - (iv) Declare whether it has transferred or received, directly or indirectly, any equipment for the production of chemical weapons since 1 January 1946 and specify the transfer or receipt of such equipment, in accordance with Part V, paragraphs 3 to 5, of the Verification Annex;
     - (v) Provide its general plan for destruction of any chemical weapons production facility it owns or possesses, or that is located in any place under its jurisdiction or control, in accordance with Part V, paragraph 6, of the Verification Annex;
     - (vi) Specify actions to be taken for closure of any chemical weapons production facility it owns or possesses, or that is located in any place under its jurisdiction or control, in accordance with Part V, paragraph 1(i), of the Verification Annex;
-    - (vii) Provide its general plan for any temporary conversion of any chemical weapons production facility it owns or possesses, or that is located in any place under its jurisdiction on control, into a chemical weapons destruction facility, in accordance with Part V, paragraph 7, of the Verification Annex;
+    - (vii) Provide its general plan for any temporary conversion of any chemical weapons production facility it owns or possesses, or that is located in any place under its jurisdiction or control, into a chemical weapons destruction facility, in accordance with Part V, paragraph 7, of the Verification Annex;
   - (d) With respect to other facilities:
 
     Specify the precise location, nature and general scope of activities of any facility or establishment under its ownership or possession, or located in any place under its jurisdiction or control, and that has been designed, constructed or used since 1 January 1946 primarily for development of chemical weapons. Such declaration shall include, inter alia, laboratories and test and evaluation sites;
@@ -1179,12 +1179,12 @@ The following Schedules list toxic chemicals and their precursors. For the purpo
 |  |  |  | (CAS registry number) |
 | --- | --- | --- | --- |
 | A. Toxic chemicals: |  |  |  |
-| (1) | O-Alkyl (\_C<sub>10</sub>, incl. cycloalkyl) alkyl<br>(Me, Et, n-Pr or i-Pr)-phosphonofluoridates |  |  |
+| (1) | O-Alkyl (≤C<sub>10</sub>, incl. cycloalkyl) alkyl<br>(Me, Et, n-Pr or i-Pr)-phosphonofluoridates |  |  |
 |  | e.g. | Sarin: O-Isopropyl methylphosphonofluoridate | (107–44–8) |
 |  |  | Soman: O-Pinacolyl methylphosphonofluoridate | (96–64–0) |
-| (2) | O-Alkyl (\_C<sub>10</sub>, incl. cycloalkyl) N,N-dialkyl<br>(Me, Et, n-Pr or i-Pr) phosphoramidocyanidates |  |  |
+| (2) | O-Alkyl (≤C<sub>10</sub>, incl. cycloalkyl) N,N-dialkyl<br>(Me, Et, n-Pr or i-Pr) phosphoramidocyanidates |  |  |
 |  | e.g. | Tabun: O-Ethyl N,N-dimethyl phosphoramidocyanidate | (77–81–6) |
-| (3) | O-Alkyl (H or \_C<sub>10</sub>, incl. cycloalkyl) S-2-dialkyl<br>(Me, Et, n-Pr or i-Pr)-aminoethyl alkyl<br>(Me, Et, n-Pr or i-Pr) phosphonothiolates<br>and corresponding alkylated or protonated salts |  |  |
+| (3) | O-Alkyl (H or ≤C<sub>10</sub>, incl. cycloalkyl) S-2-dialkyl<br>(Me, Et, n-Pr or i-Pr)-aminoethyl alkyl<br>(Me, Et, n-Pr or i-Pr) phosphonothiolates<br>and corresponding alkylated or protonated salts |  |  |
 |  | e.g. | VX: O-Ethyl S-2-diisopropylaminoethyl methyl phosphonothiolate | (50782–69–9) |
 | (4) | Sulfur mustards: |  |  |
 |  | 2-Chloroethylchloromethylsulfide |  | (2625–76–5) |
@@ -1206,13 +1206,34 @@ The following Schedules list toxic chemicals and their precursors. For the purpo
 |  | HN3: Tris(2-chloroethyl)amine |  | (555–77–1) |
 | (7) | Saxitoxin |  | (35523–89–8) |
 | (8) | Ricin |  | (9009–86–3) |
+| (13) | P-alkyl (H or ≤C<sub>10</sub>, incl. cycloalkyl) N-(1-(dialkyl(≤C<sub>10</sub>, incl. cycloalkyl)amino)) alkylidene(H or ≤C<sub>10</sub>, incl. cycloalkyl) phosphonamidic fluorides and corresponding alkylated or protonated salts |  |  |
+|  | e.g. | N-(1-(di-n-decylamino)-n-decylidene)-P-decylphosphonamidic fluoride | (2387495-99-8) |
+|  |  | Methyl-(1-(diethylamino)ethylidene) phosphonamidofluoridate | (2387496-12-8) |
+| (14) |  | O-alkyl (H or ≤C<sub>10</sub>, incl. cycloalkyl) N-(1-(dialkyl(≤C<sub>10</sub>, incl. cycloalkyl)amino)) alkylidene(H or ≤C<sub>10</sub>, incl. cycloalkyl) phosphoramidofluoridates and corresponding alkylated or protonated salts |  |
+|  | e.g. | O-n-Decyl N-(1-(di-n-decylamino)-n-decylidene)phosphoramidofluoridate | (2387496-00-4) |
+|  |  | Methyl (1-(diethylamino)ethylidene) phosphoramidofluoridate | (2387496-04-8) |
+|  |  | Ethyl (1-(diethylamino)ethylidene) phosphoramidofluoridate | (2387496-06-0) |
+| (15) |  | Methyl-(bis(diethylamino)methylene) phosphonamidofluoridate | (2387496-14-0) |
+| (16) |  | Carbamates (quaternaries and bisquaternaries of dimethylcarbamoyloxypyridines) |  |
+|  |  | Quaternaries of dimethylcarbamoyloxypyridines: |  |
+|  |  | 1-\[N,N-dialkyl(≤C<sub>10</sub>)-N-(n-(hydroxyl, cyano, acetoxy)alkyl(≤C<sub>10</sub>)) ammonio\]-n-\[N-(3-dimethylcarbamoxy-α-picolinyl)-N,N-dialkyl(≤C<sub>10</sub>) ammonio\]decane dibromide (n=1-8) |  |
+|  | e.g. | 1-\[N,N-dimethyl-N-(2-hydroxy)ethylammonio)-10-\[N-(3-dimethylcarbamoxy-α-picolinyl)-N,N-dimethylammonio\]decane dibromide | (77104-62-2) |
+|  |  | Bisquaternaries of dimethylcarbamoyloxypyridines: |  |
+|  |  | 1,n-Bis\[N-(3-dimethylcarbamoxy-α-picolyl)-N,N-dialkyl(≤C<sub>10</sub>) ammonio\]-alkane-(2,(n-1)-dione) dibromide (n=2-12) |  |
+|  | e.g. | 1,10-Bis\[N-(3-dimethylcarbamoxy-α-picolyl)-N-ethyl-N-methylammonio\]decane-2,9-dione dibromide | (77104-00-8) |
 | B. Precursors: |  |  |  |
 | (9) | Alkyl (Me, Et, n-Pr or i-Pr) phosphonyldifluorides |  |  |
 |  | e.g. | DF: Methylphosphonyldifluoride | (676–99–3) |
-| (10) | O-Alykl (H or \_C<sub>10</sub>, incl. cycloalkyl) o-2-dialkyl<br>(Me, Et, n-Pr or i-Pr)-aminoethyl alkyl<br>(Me, Et, n-Pr or i-Pr) phosphonites<br>and corresponding alkylated or protonated salts |  |  |
+| (10) | O-Alykl (H or ≤C<sub>10</sub>, incl. cycloalkyl) O-2-dialkyl<br>(Me, Et, n-Pr or i-Pr)-aminoethyl alkyl<br>(Me, Et, n-Pr or i-Pr) phosphonites<br>and corresponding alkylated or protonated salts |  |  |
 |  | e.g. | QL: O-Ethyl O-2-diisopropylaminoethyl methylphosphonite | (57856–11–8) |
 | (11) | Chlorosarin: O-Isopropyl methylphosphonochloridate |  | (1445–76–7) |
 | (12) | Chlorosoman: O-Pinacolyl methylphosphonochloridate |  | (7040–57–5) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part A: amended, on 15 December 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/297-chemical-weapons-prohibition-act-schedule-amendment-order-2022.md#LMS777799) of the Chemical Weapons (Prohibition) Act Schedule Amendment Order 2022 (SL 2022/297).
+
+</details>
 
 <a id="DLM3109504"></a>
 
@@ -1627,7 +1648,7 @@ The following Schedules list toxic chemicals and their precursors. For the purpo
 
 <a id="DLM2210441"></a>
 
-##### Declarations of past tranfers and receipts
+##### Declarations of past transfers and receipts
 
 - (5.) A State Party that has transferred or received chemical weapons since 1 January 1946 shall declare these transfers or receipts pursuant to Article III, paragraph 1(a)(iv), provided the amount transferred or received exceeded 1 tonne per chemical per year in bulk and/or munition form. This declaration shall be made according to the inventory format specified in paragraphs 1 and 2. This declaration shall also indicate the supplier and recipient countries, the dates of the transfers or receipts and, as precisely as possible, the current location of the transferred items. When not all the specified information is available for transfers or receipts of chemical weapons for the period between 1 January 1946 and 1 January 1970, the State Party shall declare whatever information is still available to it and provide an explanation as to why it cannot submit a full declaration.
 
@@ -2085,7 +2106,7 @@ The following Schedules list toxic chemicals and their precursors. For the purpo
 - (37.) To ensure that the provisions of Article V and this Part are fulfilled, the combined plans for destruction and verification shall be agreed upon between the Executive Council and the State Party. This agreement should be completed, not less than 60 days before the planned initiation of destruction.
 - (38.) Each member of the Executive Council may consult with the Technical Secretariat on any issues regarding the adequacy of the combined plan for destruction and verification. If there are no objections by any member of the Executive Council, the plan shall be put into action.
 - (39.) If there are any difficulties, the Executive Council shall enter into consultations with the State Party to reconcile them. If any difficulties remain unresolved they shall be referred to the Conference. The resolution of any differences over methods of destruction shall not delay the execution of other parts of the destruction plan that are acceptable.
-- (40.) If agreement is not reached with the Executive Council on aspects of verification, or it the approved verification plan cannot be put into action, verification of destruction shall proceed through continuous monitoring with on-site instruments and physical presence of inspectors.
+- (40.) If agreement is not reached with the Executive Council on aspects of verification, or if the approved verification plan cannot be put into action, verification of destruction shall proceed through continuous monitoring with on-site instruments and physical presence of inspectors.
 - (41.) Destruction and verification shall proceed according to the agreed plan. The verification shall not unduly interfere with the destruction process and shall be conducted through the presence of inspectors on-site to witness the destruction.
 - (42.) If required verification or destruction actions are not taken as planned, all States Parties shall be so informed.
 
@@ -2473,7 +2494,7 @@ The following Schedules list toxic chemicals and their precursors. For the purpo
 
 ##### Initial inspections
 
-- (16.) Each plant site to be inspected pursuant to paragraph 12 shall receive an initial inspection as soon as possible but preferably not later than three years after entry into force of this Convention. Plant sites declares after this period shall receive an initial inspection not later than one year after production, processing or consumption is first declared. Selection of plant sites for initial inspections shall be made by the Technical Secretariat in such a way as to preclude the prediction of precisely when the plant site is to be inspected.
+- (16.) Each plant site to be inspected pursuant to paragraph 12 shall receive an initial inspection as soon as possible but preferably not later than three years after entry into force of this Convention. Plant sites declared after this period shall receive an initial inspection not later than one year after production, processing or consumption is first declared. Selection of plant sites for initial inspections shall be made by the Technical Secretariat in such a way as to preclude the prediction of precisely when the plant site is to be inspected.
 - (17.) During the initial inspection, a draft facility agreement for the plant site shall be prepared unless the inspected State Party and the Technical Secretariat agree that it is not needed.
 - (18.) With regard to frequency and intensity of subsequent inspections, inspectors shall during the initial inspection assess the risk to the object and purpose of this Convention posed by the relevant chemicals, the characteristics of the plant site and the nature of the activities carried out there, taking into account, inter alia, the following criteria:
   - (a) The toxicity of the scheduled chemicals and of the end-products produced with it, if any;
@@ -3134,6 +3155,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Chemical Weapons (Prohibition) Act Schedule Amendment Order 2022](../../../secondary-legislation/pco-drafted/2022/297-chemical-weapons-prohibition-act-schedule-amendment-order-2022.md#LMS777792) (SL 2022/297)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
