@@ -9,11 +9,19 @@ assent: "2022-11-25"
 
 # COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/66/en/2022-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/66/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 December 2022
 
 **Assent:** 25 November 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -45,6 +53,12 @@ This Act is the COVID-19 Public Health Response (Extension of Act and Reduction 
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2)(a): sections 21(1) and (3) to (5), 22(3), 24(1) to (3), 26, and 27(4) brought into force, on 15 December 2022, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/330-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act Commencement Order 2022 (SL 2022/330).
+
+</details>
 
 <a id="LMS774969"></a>
 
@@ -540,7 +554,7 @@ Revoke [regulations 6A to 8](../../../secondary-legislation/pco-drafted/2021/393
 >
 > (5) In this clause,—
 >
-> **2022** **amendment Act** means the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022
+> **2022 amendment Act** means the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022
 >
 > **chief executive** has the meaning given in section 5(1) of the COVID-19 Public Health Response Act 2020 before the commencement of section 6 of the 2022 amendment Act
 >
@@ -550,10 +564,22 @@ Revoke [regulations 6A to 8](../../../secondary-legislation/pco-drafted/2021/393
 >
 > **old subpart 3A of Part 2** means subpart 3A of Part 2 of this Act as in force before its repeal by section 23 of the 2022 amendment Act.
 
-**Legislative history**
+**Notes**
 
-2022-11-22 Introduction (Bill 197–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2022-11-25 Royal assent
+This is a consolidation of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Ministry of Health.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act Commencement Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/330-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) (SL 2022/330)
