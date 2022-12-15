@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 15 December 2022
 
 **Assent:** 3 December 1985
 
@@ -7519,6 +7519,25 @@ the supplier may increase the consideration for the supply by an amount equal to
 
 </details>
 
+<a id="LMS805865"></a>
+
+#### 78I Support package payment made by water services entity to be zero-rated
+
+(1) A support package payment made by a water services entity is, when and after it is made, treated as being consideration for a taxable supply that is charged with tax at the rate of 0%.
+
+(2) In this section, **support package payment made by a water services entity** means a payment (of an amount, if any, determined by the chief executive of the department under [clause 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of Schedule 1 of the Water Services Entities Act 2022)—
+
+- (a) made by a water services entity to a local authority (within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)); and
+- (b) made under the Three Waters Reforms Programme—Support package (announced in July 2021); and
+- (c) made under that package’s “better off” component or under that package’s “no worse off” component; and
+- (d) arising from a funding proposal made or finalised before, on, or after the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 78I: inserted, on 15 December 2022, by [section 218](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+
+</details>
+
 <a id="DLM85543"></a>
 
 #### 79 Disclosure of information
@@ -8673,6 +8692,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Entities Act 2022 (2022 No 77): [section 218](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
