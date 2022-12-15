@@ -10,9 +10,9 @@ gazetted: "1977-03-09"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2022-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 May 2022
+**Version as at:** 15 December 2022
 
 Denis Blundell, Governor-General
 
@@ -726,18 +726,20 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 (2) However, the approval of the Minister under subclause (1) is not required for the supply, administration, or prescribing of—
 
 - (a) cocaine, or anything to which any of [clauses 2 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436582) of Schedule 1 of the Act for the time being applies in relation to cocaine:
-- (b) morphine or opium, or anything to which any of [clauses 2 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436594) of Part 1 of Schedule 2 of the Act for the time being applies in relation to morphine or opium.
+- (b) morphine or opium, or anything to which any of [clauses 2 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436594) of Part 1 of Schedule 2 of the Act for the time being applies in relation to morphine or opium:
 - (c) any of the following that have been assessed as complying with the minimum quality standard, and specified in a medicinal cannabis licence accordingly, under the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242):
   - (i) a consignment of starting material for export:
   - (ii) a cannabis-based ingredient:
-  - (iii) a medicinal cannabis product.
+  - (iii) a medicinal cannabis product:
 - (c) *\[Revoked\]*
+- (d) fentanyl.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22: replaced, on 11 October 2001, by regulation 9 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 22(2)(c): inserted, on 1 April 2020, by [regulation 89](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285403) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
 - Regulation 22(2)(c): revoked, on 18 December 2018, by [section 12(4)](../../../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518730) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Regulation 22(2)(d): inserted, on 15 December 2022, by [regulation 4](../2022/36-misuse-of-drugs-fentanyl-and-tramadol-amendment-regulations-2022.md#LMS643119) of the Misuse of Drugs (Fentanyl and Tramadol) Amendment Regulations 2022 (SL 2022/36).
 
 </details>
 
@@ -942,6 +944,7 @@ provided that in cases of emergency a controlled drug may be supplied without th
 - (c) *\[Revoked\]*
 - (d) any controlled drug for the time being named or described in [Part 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436749) of Schedule 3 of the Act:
 - (e) a preparation of pseudoephedrine as described in paragraph (b) of the definition of partially exempted drug:
+- (f) tramadol.
 - (f) *\[Revoked\]*
 
 (4AAA) *\[Revoked\]*
@@ -972,6 +975,7 @@ provided that a room shall be deemed to be attended—
 - Regulation 28(4)(c): revoked, on 11 October 2001, by regulation 11 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 28(4)(d): inserted, on 19 May 1978, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
 - Regulation 28(4)(e): inserted, on 15 October 2004, by regulation 7 of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
+- Regulation 28(4)(f): inserted, on 15 December 2022, by [regulation 5](../2022/36-misuse-of-drugs-fentanyl-and-tramadol-amendment-regulations-2022.md#LMS643120) of the Misuse of Drugs (Fentanyl and Tramadol) Amendment Regulations 2022 (SL 2022/36).
 - Regulation 28(4)(f): revoked, on 5 May 2022, by [regulation 21](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666213) of the Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93).
 - Regulation 28(4AAA): revoked, on 5 May 2022, by [regulation 21](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666213) of the Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93).
 - Regulation 28(4A): inserted, on 7 September 2017, by [regulation 7(2)](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371414) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
@@ -1674,6 +1678,13 @@ A reference in this schedule to a substance is a reference to the substance in e
 - (1) Fentanyl
 - (2) Morphine
 - (3) Pethidine
+- (4) Tramadol
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1C item 4: inserted, on 15 December 2022, by [regulation 6](../2022/36-misuse-of-drugs-fentanyl-and-tramadol-amendment-regulations-2022.md#LMS643121) of the Misuse of Drugs (Fentanyl and Tramadol) Amendment Regulations 2022 (SL 2022/36).
+
+</details>
 
 <a id="DLM56104"></a>
 
@@ -1777,6 +1788,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93): [Part 3](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666216)
+
+[Misuse of Drugs (Fentanyl and Tramadol) Amendment Regulations 2022](../2022/36-misuse-of-drugs-fentanyl-and-tramadol-amendment-regulations-2022.md#LMS643113) (SL 2022/36)
 
 Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321): [regulations 87–89](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285401)
 
