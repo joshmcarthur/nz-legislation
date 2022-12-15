@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2022-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2022
+**Version as at:** 15 December 2022
 
 **Assent:** 4 October 2021
 
@@ -404,11 +404,24 @@ In this Act, unless the context otherwise requires, **point of supply**, in rela
 
 <a id="LMS374682"></a>
 
-#### 14 Effect and interpretation of Te Mana o te Wai
+#### 14 Te Mana o te Wai: meaning, application, effect
 
-(1) In this Act, **Te Mana o te Wai** has the meaning set out in the National Policy Statement for Freshwater Management.
+**Meaning and application**
+
+(1) In this Act, **Te Mana o te Wai**—
+
+- (a) has the meaning set out in the National Policy Statement for Freshwater Management (as that term is defined in [section 5](#LMS374656) of this Act); and
+- (b) applies, for the purposes of this Act, to water (as that term is defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991).
+
+**Effect**
 
 (2) When exercising or performing a function, power, or duty under this Act, a person must give effect to Te Mana o te Wai, to the extent that Te Mana o te Wai applies to the function, power, or duty.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: replaced, on 15 December 2022, by [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+
+</details>
 
 <a id="LMS374683"></a>
 
@@ -3882,6 +3895,13 @@ If a court finds a person guilty of an offence against this Act, the court may i
 - (b) request, and have regard to, advice from Taumata Arowai on the proposed levy; and
 - (c) consult the persons listed in subsection (1) who will be affected by the levy.
 
+(2A) Before making a recommendation under subsection (1) during the establishment period (as defined in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of Schedule 1 of the Water Services Entities Act 2022), the Minister must also consult the following as if they were levy payers:
+
+- (a) water services entities established under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of that Act:
+- (b) their territorial authority owners (as defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of that Act).
+
+(2B) Subsection (2A) and this subsection are repealed on the establishment date (as defined in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of Schedule 1 of the Water Services Entities Act 2022).
+
 (3) Regulations made under this section must—
 
 - (a) specify the amount of the levy, or method of calculating or ascertaining the amount of the levy; and
@@ -3894,10 +3914,10 @@ If a court finds a person guilty of an offence against this Act, the court may i
 - (b) prescribe different levies for different classes of person; and
 - (c) prescribe the circumstances and the way in which the levy, or any part of the levy, can be refunded or waived.
 
-(5) Taumata Arowai must—
+(5) Taumata Arowai—
 
-- (a) pay into a Crown Bank Account each levy payment received under the regulations; and
-- (b) ensure that each payment is separately accounted for.
+- (a) must ensure that each levy payment received under the regulations is separately accounted for; and
+- (b) may, but need not, pay each such payment into a Crown Bank Account.
 
 (6) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -3912,6 +3932,14 @@ If a court finds a person guilty of an offence against this Act, the court may i
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 201(2A): inserted, on 15 December 2022, by [section 237(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Section 201(2B): inserted, on 15 December 2022, by [section 237(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Section 201(5): replaced, on 15 December 2022, by [section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+
+</details>
 
 <a id="LMS374946"></a>
 
@@ -4829,5 +4857,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Entities Act 2022 (2022 No 77): [sections 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md), [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md)
 
 [Water Services Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/354-water-services-act-commencement-order-2021.md#LMS576360) (SL 2021/354)
