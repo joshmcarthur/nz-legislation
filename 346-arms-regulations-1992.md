@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2022
+**Version as at:** 15 December 2022
 
 Catherine A Tizard, Governor-General
 
@@ -40,11 +40,21 @@ Pursuant to [section 74](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (2) These regulations shall come into force on 11 December 1992.
 
+<a id="LMS799182"></a>
+
+## Part 1 Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: inserted, on 15 December 2022, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
 ### Preliminary provisions
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 17 January 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Heading: revoked, on 15 December 2022, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -72,12 +82,18 @@ In these regulations, unless the context otherwise requires,—
 - (b) the frame of a pistol:
 - (c) a calibre conversion component or kit of a pistol.
 
+**ordinarily resident in New Zealand**, in relation to a person, means the person—
+
+- (a) is domiciled in New Zealand; or
+- (b) is living in New Zealand and the place where that person usually lives is, and has been for the immediately preceding 12 months, in New Zealand, whether or not that person has on occasion been away from New Zealand during that period
+
 <details><summary>Amendment history</summary>
 
 - Regulation 2: substituted, on 15 June 1998, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/155-arms-amendment-regulations-1998.md) of the Arms Amendment Regulations 1998 (SR 1998/155).
 - Regulation 2 **commissioned officer of Police**: inserted, on 17 January 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 2 **Internet site**: inserted, on 17 January 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 2 **major firearm part**: inserted, on 1 February 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 2 **ordinarily resident in New Zealand**: inserted, on 15 December 2022, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 - Regulation 2 **reclassified MSSA**: revoked, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
 </details>
@@ -112,7 +128,7 @@ Despite a provision in these regulations for an application to be made electroni
 
 #### 2C Prescribed wild animals and animal pests
 
-The following wild animals and animal pests are prescribed for the purposes of [section 4A(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act:
+The following wild animals and animal pests are prescribed for the purposes of [section 4A(1)(i) and (j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act:
 
 - (a) a wild animal as defined in paragraph (a) of the definition of that term in [section 2(1)](../../../act/public/1977/111-wild-animal-control-act-1977.md#DLM16628) of the Wild Animal Control Act 1977:
 - (b) wallaby (*family Macropodidae*):
@@ -123,10 +139,27 @@ The following wild animals and animal pests are prescribed for the purposes of [
 <details><summary>Amendment history</summary>
 
 - Regulation 2C: inserted, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 2C: amended, on 15 December 2022, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS799183"></a>
+
+## Part 2 Licensed dealers, ammunition sellers, etc
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: inserted, on 15 December 2022, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
 ### Licensed dealers
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 15 December 2022, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
 
 <a id="DLM169104"></a>
 
@@ -268,10 +301,10 @@ An applicant for a dealer’s licence must, in addition to providing the informa
     - (E) identification number; and
     - (F) magazine capacity (for firearms with a non-detachable magazine):
   - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
-  - (iii) for a major firearms part, whether or not it is incorporated or integrated into a firearm, detail of its marking:
+  - (iii) for a major firearm part not integrated into a firearm, its identification number:
   - (iv) for ammunition, its type and quantity; and
 - (b) the date the item was received; and
-- (c) the name and address of the person from whom the item is received, unless the item is an airgun or a firearm, pistol, pistol carbine conversion kit, prohibited item, or restricted weapon and the item is immediately surrendered by the licensed dealer to a member of the Police; and
+- (c) the name and address of the person from whom the item is received, unless the item is an airgun or a firearm, pistol, pistol carbine conversion kit, prohibited item, or restricted weapon and within 5 working days of receiving the item the licensed dealer surrenders it to a member of the Police; and
 - (d) the number of the firearms licence of the person from whom the item is received, unless—
   - (i) the item is a pistol, prohibited item, or restricted weapon and the item is immediately surrendered by the licensed dealer to a member of the Police; or
   - (ii) the item is a restricted airgun received from a person of or over the age of 18 years.
@@ -287,7 +320,7 @@ An applicant for a dealer’s licence must, in addition to providing the informa
     - (E) identification number; and
     - (F) magazine capacity (for firearms with a non-detachable magazine):
   - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
-  - (iii) for a major firearms part, whether or not it is incorporated or integrated into a firearm, detail of its marking; and
+  - (iii) for a major firearm part not integrated into a firearm, its identification number; and
 - (b) the date on which the item's manufacture is completed.
 
 (4) Every licensed dealer must record, in respect of every item to which this regulation applies delivered by the licensed dealer,—
@@ -301,7 +334,7 @@ An applicant for a dealer’s licence must, in addition to providing the informa
     - (E) identification number; and
     - (F) magazine capacity (for firearms with a non-detachable magazine):
   - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
-  - (iii) for a major firearms part, whether or not it is incorporated or integrated into a firearm at the time of delivery, detail of its marking:
+  - (iii) for a major firearm part not integrated into a firearm, its identification number:
   - (iv) for ammunition, its type and quantity; and
 - (b) the date on which the item is delivered; and
 - (c) the name and address of the person to whom the item is delivered; and
@@ -341,11 +374,15 @@ An applicant for a dealer’s licence must, in addition to providing the informa
 - Regulation 7 heading: replaced, on 1 February 2022, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(1): replaced, on 1 February 2022, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(2)(a): replaced, on 1 February 2022, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(2)(a)(iii): replaced, on 15 December 2022, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 - Regulation 7(2)(c): replaced, on 21 June 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 7(2)(c): amended, on 15 December 2022, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 - Regulation 7(2)(c): amended, on 1 February 2022, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(2)(d): replaced, on 21 June 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 7(3)(a): replaced, on 1 February 2022, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(3)(a)(iii): replaced, on 15 December 2022, by [regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 - Regulation 7(4)(a): replaced, on 1 February 2022, by [regulation 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(4)(a)(iii): replaced, on 15 December 2022, by [regulation 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 - Regulation 7(4)(e): replaced, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 7(4)(e): amended, on 1 February 2022, by [regulation 8(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(4AAA): inserted, on 1 February 2022, by [regulation 8(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
@@ -375,11 +412,12 @@ An applicant for a dealer’s licence must, in addition to providing the informa
   - (v) identification number (if any); and
   - (vi) magazine capacity (for a firearm with a non-detachable magazine):
 - (b) if the item is a magazine, its type and capacity and, in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
-- (c) if the item is a major firearm part, detail of its marking.
+- (c) if the item is a major firearm part, its identification number.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7A: inserted, on 1 February 2022, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7A(2)(c): replaced, on 15 December 2022, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -539,14 +577,16 @@ A dealer’s licence is subject to the following conditions:
     - (B) in a locked storeroom or strongroom:
   - (ii) if the ammunition is on display, be stored in a locked container or a locked display case that is soundly constructed and secured to the building to prevent its removal and may be handled by a customer only under the immediate and continuous supervision of the dealer or an employee of the dealer.
 
-(2) If a director or curator of a bona fide museum keeps any firearms or ammunition that are on display to members of the public, the director or curator must ensure that they are not able to be handled by members of the public and that—
+(2) If a director or curator of a bona fide museum keeps any firearms, prohibited magazines, restricted weapons, or ammunition that are on display to members of the public (**display items**), the director or curator must ensure that—
 
-- (a) the firearms are rendered inoperable; and
-- (b) the firearms and ammunition are adequately secured in a manner approved in each case by a member of the Police to prevent unlawful removal.
+- (a) the display items cannot be handled by members of the public; and
+- (b) the firearms and restricted weapons are rendered inoperable; and
+- (c) the display items are adequately secured in a manner approved in each case by a member of the Police to prevent unlawful removal.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 1 February 2022, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 8A(2): replaced, on 15 December 2022, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -636,7 +676,7 @@ A dealer’s licence is issued subject to the condition that any arms item or am
 
 #### 9D Condition of dealer’s licence: testing of certain arms items
 
-A dealer’s licence is issued subject to the condition that the licensed dealer may, in the course of carrying on a dealer activity in respect of which their licence has been issued for any class of arms item, fire a prohibited firearm, pistol, or restricted weapon only if the firing of the firearm, pistol, or restricted weapon—
+A dealer’s licence is issued subject to the condition that the licensed dealer may, in the course of carrying on a dealer activity in respect of which their licence has been issued for any class of arms item, fire a prohibited firearm, pistol, or restricted weapon only if the firing of the prohibited firearm, pistol, or restricted weapon—
 
 - (a) is necessary for the purpose of testing—
   - (i) the prohibited firearm, pistol, or restricted weapon; or
@@ -647,6 +687,7 @@ A dealer’s licence is issued subject to the condition that the licensed dealer
 <details><summary>Amendment history</summary>
 
 - Regulation 9D: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 9D: amended, on 15 December 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -734,11 +775,11 @@ A dealer’s licence is issued subject to the condition that the licensed dealer
 
 </details>
 
-### Provisions relating to ammunition sellers
+### Ammunition sellers
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Heading: replaced, on 15 December 2022, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -807,11 +848,68 @@ In their book that records the details required by [section 22E](https://github.
 
 </details>
 
+### Prohibited ammunition
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2022, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS803044"></a>
+
+#### 9J Certain persons may possess prohibited ammunition
+
+(1) The following persons may possess prohibited ammunition that is manufactured for small arms:
+
+- (a) a director or curator of a bona fide museum:
+- (b) a bona fide collector of ammunition.
+
+(2) A researcher may possess prohibited ammunition if the researcher is—
+
+- (a) employed or contracted by—
+  - (i) the New Zealand Defence Force; or
+  - (ii) the Institute of Environmental Science and Research Limited; and
+- (b) researching the chemical makeup of certain types of prohibited ammunition.
+
+(3) A person to whom subclause (1) or (2) applies and who possesses prohibited ammunition must, as soon as is reasonably practicable, notify a member of the Police of any prohibited ammunition that the person—
+
+- (a) possesses as at the commencement of the [Arms (Prohibited Ammunition) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/137-arms-prohibited-ammunition-order-2019.md) (the **Order**); and
+- (b) takes possession of after the commencement of the Order; and
+- (c) disposes of after the commencement of the Order.
+
+(4) If a person required to notify a member of the Police under subclause (4) does not wish to dispose of the ammunition,—
+
+- (a) the person must apply to the Police for approval to continue to possess the ammunition as a bona fide collector of ammunition, director or curator of a bona fide museum, or researcher for the New Zealand Defence Force or the Institute of Environmental Science and Research Limited; and
+- (b) when applying for approval, the person must hold a firearms licence and be able to demonstrate that they can securely store the prohibited ammunition in a manner approved by a member of the Police; and
+- (c) the person must not use the ammunition, unless authorised by an approval issued on an application under paragraph (a).
+
+(5) In this regulation, **small arms** means—
+
+- (a) a rifle of a calibre up to 20 millimetres:
+- (b) a pistol of a calibre up to 20 millimetres.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9J: inserted, on 15 December 2022, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS799184"></a>
+
+## Part 3 Importation of firearms, etc
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: inserted, on 15 December 2022, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
 ### Importation of firearms, etc
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 1 February 2022, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Heading: revoked, on 15 December 2022, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -891,11 +989,11 @@ In their book that records the details required by [section 22E](https://github.
 
 (1) A person who imports into New Zealand a firearm, pistol, pistol carbine conversion kit, prohibited firearm, restricted airgun, blank-firing gun, restricted weapon, or major firearm part that does not bear an identification number must stamp or engrave, or cause to be stamped or engraved, in clear view on the frame or receiver, or upper and lower receiver, of that item, within 30 days after the day on which it is imported, a number by which that item may be identified.
 
-(2) A person who manufactures a firearm, pistol, pistol carbine conversion kit, prohibited firearm, restricted airgun, blank-firing gun, restricted weapon, or major firearm part must stamp, cast, or engrave an identification number on it at the time of its manufacture.
+(2) A person who manufactures a firearm, pistol, pistol carbine conversion kit, restricted airgun, blank-firing gun, restricted weapon, or major firearm part must stamp, cast, or engrave an identification number on it at the time of its manufacture.
 
 (3) A person who imports into New Zealand a prohibited magazine that does not bear an identification number must, within 30 days after the day on which it is imported, stamp or engrave, or cause to be stamped or engraved, in clear view on that magazine, a number by which the magazine may be identified.
 
-(4) A dealer who receives a firearm, pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, restricted airgun, blank-firing gun, restricted weapon, or major firearm part that does not bear an identification number must, within 30 days after the day on which it is received, stamp or engrave or cause to be stamped or engraved in clear view (which must be on the frame or receiver, or upper receiver and lower receiver, of the item if it is a firearm, restricted airgun, pistol, pistol carbine conversion kit, air pistol carbine conversion kit, or restricted weapon) a number by which the item may be identified.
+(4) A dealer who receives a firearm, pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, restricted airgun, blank-firing gun, restricted weapon, or major firearm part that does not bear an identification number must, within 30 days after the day on which it is received, stamp or engrave or cause to be stamped or engraved in clear view (which must be on the frame or receiver, or upper receiver and lower receiver, of the item if it is a firearm, restricted airgun, pistol, pistol carbine conversion kit, or restricted weapon) a number by which the item may be identified.
 
 (5) Subclauses (1), (2), and (4) do not apply to—
 
@@ -903,11 +1001,14 @@ In their book that records the details required by [section 22E](https://github.
 - (b) a major firearm part that is an integrated part of a firearm and the firearm has an identification number; or
 - (c) a restricted airgun designed for use in airsoft or paintball sports.
 
-(6) A person who contravenes subclause (1) or (4) commits an offence and is liable on conviction to a fine not exceeding $400.
+(6) A person who contravenes any of subclauses (1) to (4) commits an offence and is liable on conviction to a fine not exceeding $400.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12: replaced, on 1 February 2022, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 12(2): amended, on 15 December 2022, by [regulation 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 12(4): amended, on 15 December 2022, by [regulation 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 12(6): amended, on 15 December 2022, by [regulation 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -969,6 +1070,16 @@ In their book that records the details required by [section 22E](https://github.
 - Regulation 13(2)(f): replaced, on 1 February 2022, by [regulation 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 13(3): amended, on 17 January 2019, by [regulation 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 13(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="LMS799185"></a>
+
+## Part 4 Firearms licences, endorsements, and permits to possess
+
+<details><summary>Amendment history</summary>
+
+- Part 4 heading: inserted, on 15 December 2022, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -1111,7 +1222,7 @@ Where the holder of a firearms licence in respect of a pistol, prohibited firear
   - (ii) a lockable steel and concrete strongroom in which firearms may be stored; or
   - (iii) a lockable display cabinet or rack in which firearms are immobilised so that none of them may be fired; and
 - (b) securely fixing to the premises all locked cabinets, containers, racks, and receptacles in which firearms are stored; and
-- (c) keeping locked or immobilised and locked in the cabinet, container, receptacle, strongroom, display cabinet, or rack required by paragraph (a) every firearm that is on the holder’s premises and that is not under the immediate and personal supervision of the holder or some other holder of a firearms licence; and
+- (c) keeping locked in, or immobilised and locked in, the cabinet, container, receptacle, strongroom, display cabinet, or rack required by paragraph (a) every firearm that is on the holder’s premises and that is not under the immediate and personal supervision of the holder or some other holder of a firearms licence; and
 - (d) complying with guidance notices issued by the Commissioner under [section 87(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act (if any) that relate to the secure storage of firearms by licence holders.
 
 (3) The steps taken under subclause (2) must be approved by a member of the Police following an inspection carried out—
@@ -1137,6 +1248,7 @@ Where the holder of a firearms licence in respect of a pistol, prohibited firear
 <details><summary>Amendment history</summary>
 
 - Regulation 19: replaced, on 1 February 2022, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 19(2)(c): amended, on 15 December 2022, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -1170,7 +1282,7 @@ Where the holder of a firearms licence in respect of a pistol, prohibited firear
 
 (2) Subclause (1) does not apply to a firearms licence holder if—
 
-- (a) the holder is using a vehicle on a farm and undertaking farm-related activities, or is actively engaged in legally authorised hunting or wild animal pest control on farmland, public land, or land used for an agricultural, a horticultural, or a silviculture business on which they are permitted to use firearms; and
+- (a) the holder is using a vehicle on a farm and undertaking farm-related activities, or is actively engaged in legally authorised hunting or wild animal or animal pest control on farmland, public land, or land used for an agricultural, a horticultural, or a silviculture business on which they are permitted to use firearms; and
 - (b) the licence holder is in the vehicle with the firearms or in the immediate vicinity of the vehicle in which the firearms are located.
 
 (3) Any firearms or ammunition may be left unattended in a vehicle during a break in a journey for up to 60 minutes if—
@@ -1197,6 +1309,7 @@ Where the holder of a firearms licence in respect of a pistol, prohibited firear
 <details><summary>Amendment history</summary>
 
 - Regulation 19B: inserted, on 1 February 2022, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 19B(2)(a): amended, on 15 December 2022, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -1284,13 +1397,14 @@ An application for an endorsement in respect of a prohibited firearm or prohibit
 
 #### 21A Condition of endorsements for employees of licensed dealers
 
-(1) An endorsement made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act authorising an employee of a licensed dealer to possess a pistol, pistol carbine conversion kit, restricted weapon, prohibited firearm, or prohibited magazine in connection with their duties as an employee of a licensed dealer is issued subject to the condition in subclause (2).
+(1) An endorsement made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act authorising an employee of a licensed dealer to possess a pistol, restricted weapon, prohibited firearm, or prohibited magazine in connection with their duties as an employee of a licensed dealer is issued subject to the condition in subclause (2).
 
 (2) The condition is that the employee must notify a member of the Police when the employee resigns from, or otherwise leaves, the employment of the licensed dealer.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 21A: inserted, on 1 February 2022, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 21A(1): amended, on 15 December 2022, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -1306,10 +1420,14 @@ An application for an endorsement in respect of a prohibited firearm or prohibit
 
 #### 22 Conditions of endorsements in respect of pistols and restricted weapons
 
-(1) Where an endorsement made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act permits a person to have possession of a pistol in his or her capacity as a member of an incorporated pistol shooting club for the time being recognised by the Commissioner for the purposes of [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, that endorsement shall be subject to the following conditions:
+(1) An endorsement made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act on a person’s firearms licence that permits the person to possess a pistol in the capacity specified in [section 29(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act is subject to the following conditions:
 
-- (a) a condition that that person may use the pistol only for target pistol shooting on a pistol range that has been certified under [section 38P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md):
-- (b) a condition that that person participate actively in the affairs of the pistol shooting club by taking part in its activities, on the pistol range used by that club, on at least 12 days in each year.
+- (a) the person uses the pistol only for target pistol shooting on a pistol range that has been certified under [section 38P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act; and
+- (b) the person participates in scheduled shooting activities organised by the pistol shooting club of which the person is a member, on the pistol ranges used by that club, on at least 12 days in each year ending on 30 June; and
+- (c) the person notifies the Police within 28 days if any of the following events occur:
+  - (i) the person becomes a member of another pistol shooting club:
+  - (ii) the person’s membership application to another pistol shooting club is declined:
+  - (iii) the person ceases to be a member of any pistol shooting club for any reason (for example, the person resigns, has their membership terminated by the club, or has not renewed their club membership within 28 days after the end of the membership year).
 
 (2) Where an endorsement made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act permits a person to have possession of a pistol or a restricted weapon in his or her capacity as—
 
@@ -1326,7 +1444,7 @@ that endorsement shall be subject to the condition that that person shall not un
 
 <details><summary>Amendment history</summary>
 
-- Regulation 22(1)(a): amended, on 24 June 2022, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 22(1): replaced, on 15 December 2022, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -1656,7 +1774,7 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 - (a) in the case of an item that is a pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of the item, a number by which it may be identified:
 - (b) in the case of an item that is a prohibited magazine, stamp or engrave, or cause to be stamped or engraved, in clear view on the item, a number by which it may be identified.
 
-(3) A person who obtains a permit to possess an item in the circumstances set out in [regulation 23A(1B) or (1C)](#LMS153545) must, within 7 days of the issue of the permit,—
+(3) A person who obtains a permit to possess an item in the circumstances set out in [regulation 23A(1B)](#LMS153545) must, within 7 days of the issue of the permit,—
 
 - (a) in the case of an item that is a pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of the item, a number by which it may be identified:
 - (b) in the case of an item that is a prohibited magazine, stamp or engrave, or cause to be stamped or engraved, in clear view on the item, a number by which it may be identified.
@@ -1669,7 +1787,16 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 - Regulation 27(1): amended, on 1 February 2022, by [regulation 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 27(1)(b): replaced, on 1 February 2022, by [regulation 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 27(2)(a): amended, on 1 February 2022, by [regulation 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 27(3): amended, on 15 December 2022, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 - Regulation 27(3)(a): amended, on 1 February 2022, by [regulation 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+### Security precautions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2022, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -1677,7 +1804,7 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 
 #### 28 Security precautions in relation to pistols, prohibited firearms, prohibited magazines, and restricted weapons
 
-(1) Every person who is lawfully entitled to possession of a pistol, prohibited firearm, prohibited magazine, or restricted weapon other than an air pistol by virtue of a permit under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act or a firearms licence endorsed under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [section 30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act shall ensure that, except when the pistol, prohibited firearm, prohibited magazine, or restricted weapon is in his or her immediate physical possession or is being used, in accordance with [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, for the purpose of making a broadcast or producing or staging a play or filming a cinematic production or television film or is in the custody of a licensed dealer or a member of the Police, it is—
+(1) Every person who is lawfully entitled to possession of a pistol, prohibited firearm, prohibited magazine, or restricted weapon other than an air pistol by virtue of a firearms licence endorsed under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act and a permit issued under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act must ensure that, except when the pistol, prohibited firearm, prohibited magazine, or restricted weapon is in his or her immediate physical possession or is being used, in accordance with [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, for the purpose of making a broadcast or producing or staging a play or filming a cinematic production or television film or is in the custody of a licensed dealer or a member of the Police, it is—
 
 - (a) kept in a steel and concrete strongroom of sound construction and of a type approved for the time being in writing either generally or in the particular case by a member of the Police; or
 - (b) kept in a room of stout and secure construction capable of being adequately secured against unlawful entry, being in every case a room which is approved for the purpose by a member of the Police and which meets the following requirements:
@@ -1689,20 +1816,20 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 
 (2) Where a pistol, prohibited firearm, prohibited magazine, or restricted weapon is kept in a steel box, steel cabinet, or steel safe in accordance with subclause (1)(c), ammunition for that firearm shall not be kept in that steel box, steel cabinet, or steel safe.
 
-(3) Where the director or curator of a bona fide museum keeps a pistol, prohibited firearm, prohibited magazine, or restricted weapon in a room in accordance with subclause (1)(b), the director or curator must ensure, if the room is one to which members of the public have access, that the pistol, prohibited firearm, prohibited magazine, or restricted weapon is adequately secured, in a manner approved in each case by a member of the Police, to prevent unlawful removal.
+(3) *\[Revoked\]*
 
-(4) The Commissioner may, by writing, exempt any person from compliance with any of the provisions of subclauses (1) to (3) where the Commissioner is satisfied that the precautions being taken by that person are sufficient to prevent unlawful removal of the pistol, prohibited firearm, prohibited magazine, or restricted weapon; and any such exemption may in like manner be revoked.
+(4) The Commissioner may, by writing, exempt any person from compliance with subclauses (1) and (2) where the Commissioner is satisfied that the precautions being taken by that person are sufficient to prevent unlawful removal of the pistol, prohibited firearm, prohibited magazine, or restricted weapon; and any such exemption may in like manner be revoked.
 
 (5) Every permit under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act and every firearms licence that is endorsed under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [section 30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act shall be deemed to be issued subject to the condition that every person who is lawfully entitled to possession of a pistol, prohibited firearm, prohibited magazine, or restricted weapon by virtue of that permit or firearms licence (as so endorsed) will observe the provisions of this regulation to the extent that they are applicable to that person.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 28(1): amended, on 15 December 2022, by [regulation 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 - Regulation 28(1): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 28(1)(c): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 28(2): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 28(3): amended, on 1 February 2022, by [regulation 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
-- Regulation 28(3): amended, on 1 February 2022, by [regulation 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
-- Regulation 28(3): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 28(3): revoked, on 15 December 2022, by [regulation 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28(4): amended, on 15 December 2022, by [regulation 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 - Regulation 28(4): amended, on 21 June 2019, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 28(5): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
@@ -1730,56 +1857,19 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 
 </details>
 
-### Authorisations for Commissioner to prescribe forms, etc, and give directions
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-
-</details>
-
-<a id="LMS153587"></a>
-
-#### 28A Applications, etc, in electronic form must comply with other prescribed requirements
-
-An application or other thing that, under these regulations, may be made or done electronically through an Internet site must be made or done in accordance with the requirements that the Commissioner prescribes under [regulation 28B](#LMS153591) (if any) as well as the requirements specified in these regulations.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28A: inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-
-</details>
-
-<a id="LMS153591"></a>
-
-#### 28B Commissioner may prescribe, approve, and require use of forms, etc
-
-The Commissioner may prescribe or approve forms (including electronic forms) of applications, permits, licences, endorsements, registers, and other documents required for the purposes of the Act and require that those forms be used.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28B: inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-
-</details>
-
-<a id="LMS153661"></a>
-
-#### 28C Commissioner may direct who may issue licences, etc, and grant endorsements
-
-The Commissioner may direct that only certain members of the Police may issue permits or licences or grant endorsements or issue improvement notices or temporary suspension notices under the Act.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28C: inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 28C: amended, on 1 February 2022, by [regulation 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
-
-</details>
-
 ### Amnesty scheme for reclassified MSSAs
 
 <details><summary>Amendment history</summary>
 
 - Heading: revoked, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+
+</details>
+
+### Conditions on licences, endorsements, and permits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2022, by [regulation 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -1803,11 +1893,59 @@ The Commissioner may prescribe conditions on—
 
 </details>
 
+<a id="LMS799186"></a>
+
+## Part 5 Shooting clubs
+
+<details><summary>Amendment history</summary>
+
+- Part 5 heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
 ### Transitional and savings provisions relating to Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019
 
 <details><summary>Amendment history</summary>
 
 - Heading: revoked, on the close of 31 December 2020, pursuant to [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
+
+</details>
+
+<a id="LMS802002"></a>
+
+#### 28E Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**club member**, in relation to a shooting club, means a member of the club
+
+**committee**, in relation to a shooting club, means the governing body of the club however described (for example, a board)
+
+**contact details**, for a person, means that person’s—
+
+- (a) physical address; and
+- (b) electronic address (if any); and
+- (c) telephone number
+
+**contact person**, in relation to a shooting club, means a person—
+
+- (a) who is—
+  - (i) of or over the age of 18 years; and
+  - (ii) ordinarily resident in New Zealand; and
+- (b) whom a member of the Police is able to contact, when needed, about the affairs of the shooting club
+
+**endorsement**, in relation to a person’s firearms licence, means an endorsement made on a licence under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act permitting the person to possess a pistol in the person’s capacity specified in [section 29(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act
+
+**officer**, in relation to a shooting club, means—
+
+- (a) an individual who is a member of the committee of the club; or
+- (b) an individual who occupies a position in the club that allows the person to exercise significant influence over the management or administration of the club (for example, a treasurer or a chief executive)
+
+**sell** includes to supply.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28E: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -1823,6 +1961,29 @@ The Commissioner may prescribe conditions on—
 
 *\[Revoked\]*
 
+### Application for certificate of approval
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802481"></a>
+
+#### 28F How application for approval must be made
+
+An application for approval must be made to the Commissioner—
+
+- (a) in writing in hard copy form; or
+- (b) electronically (for example, by email or through an Internet site).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28F: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
 <a id="LMS188119"></a>
 
 #### 28F Existing businesses involved in permitted supply of prohibited magazines or prohibited parts are exempt persons
@@ -1835,6 +1996,38 @@ The Commissioner may prescribe conditions on—
 
 *\[Revoked\]*
 
+<a id="LMS802484"></a>
+
+#### 28G Content of application for approval: general requirements
+
+(1) An application for approval made in respect of a shooting club must state—
+
+- (a) the name and contact details of the applicant; and
+- (b) the name of the club; and
+- (c) the address of the premises used by the club, if any; and
+- (d) the name and contact details of at least 1 contact person for the club; and
+- (e) the names of officers of the club; and
+- (f) whether the club is an incorporated society; and
+- (g) the New Zealand Business Number of the club, if the club has a New Zealand Business Number; and
+- (h) the shooting discipline or shooting disciplines of the club; and
+- (i) the aims, objectives, and proposed activities of the club; and
+- (j) the name and address of each shooting range used by the club for its shooting activities; and
+- (k) whether firearms or ammunition will be stored at any premises used by the club or at any shooting range used by the club; and
+- (l) any other information the Commissioner may reasonably require.
+
+(2) An application must include a declaration by the applicant that all of the information provided in the application is true and correct.
+
+(3) The applicant must—
+
+- (a) sign the application form; or
+- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28G: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
 <a id="LMS215938"></a>
 
 #### 28G Conditions of temporary amnesty for persons possessing prohibited items before commencement
@@ -1846,6 +2039,763 @@ The Commissioner may prescribe conditions on—
 </details>
 
 *\[Revoked\]*
+
+<a id="LMS802487"></a>
+
+#### 28GA Supporting information and documents
+
+(1) An application for a certificate of approval that is made in respect of a shooting club must be supported by the following:
+
+- (a) a copy of the club’s constitution or rules; and
+- (b) either—
+  - (i) a copy of the minutes of the club’s last annual general meeting, if the club holds annual general meetings and the minutes of its last annual general meeting are available; or
+  - (ii) a copy of the minutes of the club’s inaugural meeting, if the club has not yet had an annual general meeting (because it is newly constituted) and the minutes of its inaugural meeting are available; and
+- (c) evidence that the applicant is authorised by the club to make the application on its behalf.
+
+(2) Additionally,—
+
+- (a) an application for approval made in respect of a pistol shooting club must be supported by the following:
+  - (i) the names of all club members; and
+  - (ii) the firearms licence numbers of all club members who hold a firearms licence; and
+  - (iii) details of the process for recording club member and visitor participation in shooting activities organised by the club; and
+- (b) an application for approval made in respect of a shooting club on whose behalf firearms or ammunition (or both) are sold must also be supported by a financial report, approved in accordance with the club’s rules, that contains sufficient detail to provide—
+  - (i) a reconciliation of all firearms and ammunition purchased, held, and sold on behalf of the club; and
+  - (ii) evidence that the revenue will be used for the benefit of the club.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GA: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802490"></a>
+
+#### 28GB Publicly available information not required to be provided under regulations 28G and 28GA
+
+Despite [regulations 28G](#LMS802484) and [28GA](#LMS802487), an applicant need not provide the information required by either of those regulations if that information is publicly available on—
+
+- (a) the register of incorporated societies established under [section 231](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101123) of the Incorporated Societies Act 2022; or
+- (b) an electronic register kept by the Registrar of Incorporated Societies under [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GB: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+### Conditions relating to certificates of approval
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802496"></a>
+
+#### 28GC Certificates of approval issued subject to conditions
+
+A certificate of approval issued to a shooting club is subject to the conditions set out in [regulations 28GD to 28GN](#LMS802502).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GC: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802502"></a>
+
+#### 28GD Conditions relating to status of shooting club
+
+(1) A shooting club must notify the Commissioner if the club ceases to operate or amalgamates with another shooting club.
+
+(2) A pistol shooting club must—
+
+- (a) continue to be registered as an incorporated society to hold a certificate of approval; and
+- (b) notify the Commissioner if it ceases to be registered as an incorporated society.
+
+(3) A shooting club on whose behalf firearms or ammunition (or both) are sold must notify the Commissioner if it ceases to be registered as an incorporated society.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GD: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802505"></a>
+
+#### 28GE Conditions relating to shooting club membership
+
+(1) A shooting club must at all times maintain a list of—
+
+- (a) all current club members; and
+- (b) the firearms licence numbers of all current club members who hold a firearms licence.
+
+(2) A pistol shooting club must notify the Police if any of the following events occur:
+
+- (a) a person joins the club as a new member:
+- (b) the club declines a person’s membership application:
+- (c) a person ceases to be a club member for any reason (for example, the person resigns, has their membership terminated by the club, or has not renewed their club membership within 28 days after the end of the membership year).
+
+(3) A notification given by a pistol shooting club under subclause (2) must be given not later than 28 days after the event occurred and include the following information:
+
+- (a) if the notification is given under subclause (2)(a), the name of the new member and the new member’s firearms licence number (if the new club member has a firearms licence):
+- (b) if the notification is given under subclause (2)(b), the applicant’s name and the reason for declining the applicant’s application:
+- (c) if the notification is given under subclause (2)(c), the name of the former member and the date on which the former member’s membership ceased.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GE: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802520"></a>
+
+#### 28GF Conditions relating to membership of shooting club committee
+
+(1) A person must not be a member of the committee of a shooting club if the person—
+
+- (a) is disqualified under [section 22H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act from holding a firearms licence; or
+- (b) has had a firearms licence revoked within the previous 5 years.
+
+(2) A person must not be a member of the committee of a pistol shooting club if the person—
+
+- (a) is a person described in subclause (1)(a) or (b); or
+- (b) has had an endorsement on their firearms licence revoked within the previous 5 years.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GF: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802523"></a>
+
+#### 28GG Conditions relating to notification of change of contact person
+
+(1) A shooting club must ensure that notice is given to the Commissioner of—
+
+- (a) a change in a contact person for the club:
+- (b) a change in the name or the contact details of a contact person for the club.
+
+(2) The notice must be given to the Commissioner within 28 days after the change.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GG: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802527"></a>
+
+#### 28GH Conditions relating to security of premises used by shooting club
+
+(1) This regulation applies if any firearms or ammunition, or both, are stored on the premises used by the shooting club.
+
+(2) The shooting club must ensure that the premises—
+
+- (a) are structurally sound; and
+- (b) have strong, well-maintained exterior doors with strong locks, bolts, hinges, and other fastenings that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police; and
+- (c) have well-maintained windows and skylights with locks, bolts, hinges, and other fastenings maintained in good condition that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police.
+
+(3) The shooting club must ensure that when the premises are unoccupied, all reasonable steps are taken to secure the premises against unlawful entry.
+
+(4) In this regulation, **stored**, in relation to firearms or ammunition, includes firearms or ammunition that are on the premises used by a shooting club and not in the physical possession of a firearms licence holder.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GH: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802531"></a>
+
+#### 28GI Conditions relating to secure storage of firearms and ammunition on premises used by shooting club
+
+(1) This regulation applies if any firearms or ammunition, or both, are stored on the premises used by the shooting club.
+
+(2) The shooting club must ensure that the premises have storage facilities to enable firearms stored on the premises to be locked up in a steel box, steel cabinet, or steel safe, that is secured to the premises, or in a steel and concrete strongroom or secure storeroom, and the box, cabinet, safe, strongroom, or storeroom is of sound construction and of a type approved for the time being either generally or in the particular case by a member of the Police.
+
+(3) The shooting club must ensure that the premises have storage facilities for ammunition stored on the premises that are approved for the time being either generally or in the particular case by a member of the Police, and that the ammunition can be stored in—
+
+- (a) an area not accessible to the public in a steel cabinet or container that is soundly constructed and secured to the premises to prevent its removal; or
+- (b) a locked storeroom or strongroom.
+
+(4) The shooting club must ensure that pistols, pistol magazines, and pistol carbine conversion kits are not stored overnight on premises used by the shooting club without the prior written consent of a member of the Police.
+
+(5) In this regulation, **stored**, in relation to firearms or ammunition, includes firearms or ammunition that are on the premises used by a shooting club and not in the physical possession of a firearms licence holder.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GI: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802534"></a>
+
+#### 28GJ Conditions relating to participation of young club members in shooting activities of pistol shooting club
+
+(1) A person under the age of 17 years who is a club member (**A**) may be allowed to participate in shooting activities organised by a pistol shooting club on a certified range if, at all times when A is on the certified range participating in the shooting activities and in possession of a pistol, A is under the immediate supervision of another club member who holds a firearms licence bearing an endorsement.
+
+(2) When A attains the age of 17 years, then, unless A has a firearms licence bearing an endorsement, A may only be allowed to continue to participate in shooting activities organised by a pistol shooting club on a certified range if, at all times when A is on the certified range participating in the shooting activities and in possession of a pistol, A is under the immediate supervision of a club member who holds a firearms licence bearing an endorsement, and—
+
+- (a) A remains a member of the club; and
+- (b) A has passed an examination conducted by a member of the Police, or a person approved for the purpose by a member of the Police, that is designed to demonstrate knowledge of—
+  - (i) the safe possession and use of a pistol; and
+  - (ii) the obligations of a licence holder whose licence bears an endorsement; and
+- (c) A is awaiting the outcome of an application for—
+  - (i) an endorsement on their firearms licence; or
+  - (ii) a firearms licence and an endorsement on the licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GJ: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802539"></a>
+
+#### 28GK Conditions relating to participation in shooting activities of pistol shooting club by persons aged 16 years or over who do not hold firearms licence with pistol endorsement
+
+(1) Any person aged 16 years or over who is not a member of a pistol shooting club and who does not hold a firearms licence bearing an endorsement (**A**) may be allowed to participate in no more than 3 shooting activities organised by the pistol shooting club on a certified range over any 6-month period (an **initial period**) if, at all times when A is on the certified range participating in the shooting activities and in possession of a pistol, A is under the immediate supervision of a club member who holds a firearms licence bearing an endorsement.
+
+(2) A may be permitted to continue to participate in further shooting activities organised by the pistol shooting club on a certified range without a firearms licence bearing an endorsement for a period of 12 months after expiry of the initial period (a **further period**) if A—
+
+- (a) becomes and remains a member of the club; and
+- (b) at all times when A is on the certified range participating in the shooting activities and in possession of a pistol, A is under the immediate supervision of a club member who holds a firearms licence bearing an endorsement.
+
+(3) A may be permitted to continue to participate in further shooting activities organised by the pistol shooting club on a certified range without a firearms licence bearing an endorsement after expiry of the further period if A—
+
+- (a) remains a club member; and
+- (b) at all times when A is on the certified range participating in the shooting activities and in possession of a pistol, A is under the immediate supervision of a club member who holds a firearms licence bearing an endorsement; and
+- (c) has passed an examination conducted by a member of the Police, or a person approved for the purpose by a member of the Police, that is designed to demonstrate knowledge of—
+  - (i) the safe possession and use of a pistol; and
+  - (ii) the obligations of a licence holder whose licence bears an endorsement; and
+- (d) is awaiting the outcome of an application for—
+  - (i) an endorsement on their firearms licence; or
+  - (ii) a firearms licence and an endorsement on the licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GK: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802544"></a>
+
+#### 28GL Conditions relating to records of participation in activities of pistol shooting club
+
+(1) A pistol shooting club must keep a record of the shooting activities organised by the club each year.
+
+(2) The record referred to in subclause (1) must show for each shooting activity—
+
+- (a) the date of the shooting activity; and
+- (b) the names of all persons (including persons who are not club members) who participated in the shooting activity (the **participants)**; and
+- (c) the firearms licence numbers of all participants who hold a firearms licence.
+
+(3) The pistol shooting club must provide to the Police the record for each year not later than 28 days after the end of the year.
+
+(4) However, a pistol shooting club need not comply with subclauses (1) and (3) if, in accordance with any regulations made for the purpose, the club provides the details specified in subclause (2) to the Police for inclusion in the registry.
+
+(5) In this regulation, **year** means a period of 12 months commencing on 1 July and ending on 30 June.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GL: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802549"></a>
+
+#### 28GM Conditions relating to ammunition sales
+
+(1) If, on behalf of a shooting club, ammunition is sold by a club member to another club member, or on the premises used by the club to any person, the shooting club must keep a record (in hard copy or electronically) of the following details in respect of the sale:
+
+- (a) the name of the person who sold the ammunition (the **seller**); and
+- (b) the seller’s firearms licence number; and
+- (c) the name of the person to whom the ammunition was sold (the **purchaser**); and
+- (d) the purchaser’s firearms licence number or, if the ammunition was sold to the purchaser for use under the immediate supervision of another person who holds a firearms licence, the name and firearms licence number of that other person; and
+- (e) the quantity and type of ammunition sold.
+
+(2) However, a shooting club need not comply with subclause (1) if, in accordance with any regulations made for the purpose, the shooting club provides the details specified in subclause (1) to the Police for inclusion in the registry.
+
+(3) A shooting club that keeps its record under subclause (1) in hard copy form must retain the record for at least 10 years from the date of the last entry in the record.
+
+(4) A shooting club that keeps its record under subclause (1) electronically must retain each electronic record for at least 10 years from the date on which the record is entered.
+
+(5) When a shooting club’s certificate of approval is surrendered or cancelled, the shooting club must immediately surrender to the Police all records it is required by this regulation to keep that have not been included in the registry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GM: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802552"></a>
+
+#### 28GN Conditions relating to incidents and safety breaches that occur during shooting activity
+
+(1) A shooting club must maintain an up-to-date record of any incidents or safety breaches that have occurred during any shooting activity organised by the club and that did not result in injury to, or the death of, any person but had the potential to do so.
+
+(2) The record may be kept in hard copy or electronic form.
+
+(3) Each entry in the record must be kept for at least 5 years from the date on which the incident or safety breach occurred.
+
+(4) However, a shooting club need not comply with this regulation if, in accordance with any regulations made for the purpose, the shooting club provides information about each entry in the record to the Police for inclusion in the registry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GN: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+### Annual reports
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802560"></a>
+
+#### 28GO Annual report on shooting club’s operation
+
+(1) A shooting club’s annual report must—
+
+- (a) provide detail of any changes made to the club’s constitution or rules since the date on which the club applied for a certificate of approval or since the date of the club’s last annual report, whichever date is the later; and
+- (b) provide detail of any changes to the club’s officers since the date on which the club applied for a certificate of approval or since the date on which of the club’s last annual report, whichever date is the later; and
+- (c) include the minutes of the club’s last annual general meeting.
+
+(2) A pistol shooting club’s annual report must, additionally, include the following:
+
+- (a) the names of all club members; and
+- (b) the firearms licence numbers of all club members who hold a firearms licence; and
+- (c) a list of the shooting activities organised by the club that were held during the financial year and the location of those activities; and
+- (d) a list of the shooting activities organised by the club that are planned to be held in the following financial year and the location of those activities.
+
+(3) The annual report of a shooting club on whose behalf firearms or ammunition, or firearms and ammunition, are sold must, additionally, include a financial report approved in accordance with the club’s rules, containing sufficient detail to provide—
+
+- (a) a reconciliation of all firearms and ammunition purchased on behalf of the club with the firearms and ammunition held or sold on behalf of the club; and
+- (b) evidence that all revenue generated by the sales was used, or is to be used, for the benefit of the club.
+
+(4) In this regulation, **annual report**, in relation to a shooting club, means the annual report the shooting club is required to provide to the Commissioner under [section 38K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GO: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802563"></a>
+
+#### 28GP Publicly available information not required to be provided under regulation 28GO
+
+Despite [regulation 28GO](#LMS802560), an annual report need not include the information required by that regulation if the information is publicly available on—
+
+- (a) the register of incorporated societies established under [section 231](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101123) of the Incorporated Societies Act 2022; or
+- (b) an electronic register kept by the Registrar of Incorporated Societies under [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GP: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+### Compliance activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802569"></a>
+
+#### 28GQ Compliance activities
+
+(1) A shooting club must pay the annual compliance activities fee prescribed in [Schedule 1A](#LMS801541).
+
+(2) The compliance activities fee must be paid no later than 30 June in each year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GQ: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS799187"></a>
+
+## Part 6 Shooting ranges
+
+<details><summary>Amendment history</summary>
+
+- Part 6: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+### Application for certification of shooting range
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802732"></a>
+
+#### 28GR Interpretation
+
+In this Part and [Schedule 1A](#LMS801541), unless the context otherwise requires,—
+
+**contact details**, for a person, means that person’s—
+
+- (a) physical address; and
+- (b) electronic address (if any); and
+- (c) telephone number
+
+**contact person**, in relation to a shooting range, means a person—
+
+- (a) who is—
+  - (i) of or over the age of 18 years; and
+  - (ii) ordinarily resident in New Zealand; and
+- (b) whom a member of the Police is able to contact, when needed, about the affairs of the shooting range
+
+**one-time-use shooting range** means a shooting range that is used on 1 occasion only for a period of no more than several days
+
+**range operator** means the person who is operating, or proposing to operate, the shooting range
+
+**range standing orders**, in relation to a shooting range, means a document that—
+
+- (a) describes the design of the shooting range; and
+- (b) sets out the operational detail, and conditions of use, of the shooting range
+
+**significant changes to the circumstances of a certified shooting range**, in relation to a shooting range, means any changes to the design, construction, or operation of the shooting range that have, or may have, a material impact on the safety or ballistic characteristics of the shooting range.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GR: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802735"></a>
+
+#### 28GS How application for certification must be made
+
+An application for certification of a shooting range must be made to the Commissioner—
+
+- (a) in writing in hard copy form; or
+- (b) electronically (for example, by email or through an Internet site).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GS: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802738"></a>
+
+#### 28GT Content of application
+
+(1) An application for certification made in respect of a shooting range must state—
+
+- (a) the name and contact details of the applicant; and
+- (b) the name and contact details of the range operator, if the range operator is not the applicant; and
+- (c) the name of the shooting range; and
+- (d) the address of the shooting range; and
+- (e) the New Zealand topographical map number and co-ordinates on that map of the shooting range; and
+- (f) the name and contact details of at least 1 contact person for the shooting range; and
+- (g) the New Zealand Business Number of the range operator, if the range operator has a New Zealand Business Number; and
+- (h) the firearms licence number of the range operator, if the range operator is an individual; and
+- (i) the types of firearms and the maximum calibre to be used at the shooting range; and
+- (j) the date or dates on which the shooting range is proposed to be used, if the shooting range is a one-time-use shooting range; and
+- (k) any other information the Commissioner may reasonably require.
+
+(2) An application must include a declaration by the applicant that—
+
+- (a) all necessary territorial authority and regional council consents in respect of the shooting range have been obtained; and
+- (b) all landowners affected, or likely to be affected, by the operation of the shooting range have consented to its operation; and
+- (c) all of the information provided in the application is true and correct.
+
+(3) The applicant must—
+
+- (a) sign the application form; or
+- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GT: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802741"></a>
+
+#### 28GU Supporting information and documents
+
+An application for certification must be supported by the following:
+
+- (a) a copy of the range standing orders for the shooting range; and
+- (b) a copy of an inspection report undertaken in respect of the shooting range by a shooting range inspector recognised by the Commissioner; and
+- (c) evidence that the applicant is authorised to make the application, if the applicant is a person authorised to make the application and makes the application under [section 38M(1)(b) or (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GU: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802744"></a>
+
+#### 28GV Application for certification of multiple shooting ranges operated by same range operator
+
+(1) An application may be made under [regulation 28GT](#LMS802738) for the certification of multiple shooting ranges that are—
+
+- (a) on the same site; and
+- (b) operated by the same range operator.
+
+(2) [Regulations 28GT](#LMS802738) and [28GU](#LMS802741) apply to an application for the certification of multiple shooting ranges with the modifications set out in subclause (3).
+
+(3) The application must—
+
+- (a) contain in respect of each shooting range the information required by [regulation 28GT(1)(c), (e), (i), and (j)](#LMS802738); and
+- (b) include for each shooting range a declaration of the kind required by [regulation 28GT(2)(a) and (b)](#LMS802738); and
+- (c) be supported by a copy of—
+  - (i) the range standing orders for each shooting range; and
+  - (ii) an inspection report undertaken in respect of each shooting range of the kind required by [regulation 28GU(b)](#LMS802741).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GV: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+### Renewal of certification
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802807"></a>
+
+#### 28GW Renewal of certification of shooting range if significant change to circumstances
+
+If there have been any significant changes to the circumstances of a certified shooting range in the previous 5 years, an application for renewal of certification may be made in accordance with [regulations 28GS to 28GV](#LMS802735).
+
+<a id="LMS802808"></a>
+
+#### 28GX Renewal of certification of shooting range if no significant change to circumstances
+
+(1) If there has been no significant change to the circumstances of a certified shooting range in the previous 5 years, an application may be made for the renewal of the shooting range’s certification in the form approved for the purpose by the Commissioner stating—
+
+- (a) the name and contact details of the applicant; and
+- (b) the name and contact details of the range operator, if the range operator is not the applicant; and
+- (c) the name of the shooting range; and
+- (d) the address of the shooting range; and
+- (e) the New Zealand topographical map number and co-ordinates on that map of the shooting range; and
+- (f) the name and contact details of at least 1 contact person for the shooting range who is of or over the age of 18 years and ordinarily resident in New Zealand; and
+- (g) the New Zealand Business Number of the range operator, if the range operator has a New Zealand Business Number; and
+- (h) the firearms licence number of the range operator, if the range operator is an individual; and
+- (i) the details of any changes to the circumstances of the shooting range in the previous 5 years, if any; and
+- (j) any other information the Commissioner may reasonably require.
+
+(2) An application must be supported by—
+
+- (a) a copy of an inspection report undertaken in respect of the shooting range by a shooting range inspector recognised by the Commissioner; and
+- (b) evidence that the applicant is authorised to make the application, if the applicant is a person authorised to make the application and makes the application under [section 38M(1)(b) or (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+(3) The applicant must—
+
+- (a) sign the application form; or
+- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GX: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802811"></a>
+
+#### 28GY Renewal of certifications of multiple shooting ranges operated by same range operator if no significant change to circumstances
+
+(1) An application may be made for the renewal of the certification of multiple shooting ranges that are—
+
+- (a) on the same site; and
+- (b) operated by the same range operator.
+
+(2) [Regulation 28GX](#LMS802808) applies to an application for the certification of multiple shooting ranges with the modifications set out in subclause (3).
+
+(3) The application must—
+
+- (a) contain in respect of each shooting range the information required by [regulation 28GX(1)(c), (e), and (i)](#LMS802808); and
+- (b) be supported by a copy of an inspection report undertaken in respect of each shooting range of the kind required by [regulation 28GX(2)(a)](#LMS802808).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GY: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+### Conditions relating to certifications
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802821"></a>
+
+#### 28GZ Certifications granted in respect of shooting ranges subject to conditions
+
+A certification granted in respect of a shooting range is subject to the conditions set out in [regulations 28GZA to 28GZF](#LMS802824).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZ: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802824"></a>
+
+#### 28GZA Conditions relating to notification of change of contact person
+
+(1) The range operator must ensure that notice is given to the Commissioner of—
+
+- (a) a change in a contact person for the shooting range:
+- (b) a change in the name or the contact details of a contact person for the shooting range.
+
+(2) The notice must be given to the Commissioner within 28 days after the change.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZA: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802827"></a>
+
+#### 28GZB Conditions relating to duty officers
+
+(1) The range operator of a certified shooting range must maintain for each year ending on 30 June a record of the officers who—
+
+- (a) are on duty at the shooting range from time to time during the year; and
+- (b) satisfy the requirements in [section 38Q(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+(2) The record must state—
+
+- (a) the name of the officer; and
+- (b) the firearms licence number of the officer; and
+- (c) the training that the officer has had in shooting range safety management.
+
+(3) The record for each year must be retained for a period of 2 years from the end of the year to which the record relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZB: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802846"></a>
+
+#### 28GZC Conditions relating to range standing orders
+
+(1) The range operator of a certified shooting range must maintain range standing orders for the shooting range that include all information required by the Police.
+
+(2) The range standing orders for a shooting range must be approved by the Police.
+
+(3) The range operator of a certified shooting range must, at all times while operating the shooting range, comply with the range standing orders for the shooting range approved by the Police.
+
+(4) Any change to approved range standing orders may only be made with the prior approval of the Police if the change will, or may, affect—
+
+- (a) the ballistic characteristics of the shooting range; or
+- (b) the operation or safety of the shooting range.
+
+(5) The range operator of a certified shooting range must take all reasonable and practicable steps to ensure that all persons using the shooting range—
+
+- (a) have access to the current version of the range standing orders, whether in hard copy or electronic form; and
+- (b) are advised of any change that is made to the range standing orders.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZC: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802851"></a>
+
+#### 28GZD Conditions relating to security of shooting range premises
+
+(1) This regulation applies if any firearms or ammunition, or both, are stored on the premises of a shooting range.
+
+(2) The range operator must ensure that the premises—
+
+- (a) are structurally sound; and
+- (b) have strong, well-maintained exterior doors with strong locks, bolts, hinges, and other fastenings that are capable of being secured against unlawful entry, in a manner approved for the time being either generally or in the particular case by a member of the Police; and
+- (c) have well-maintained windows and skylights with locks, bolts, hinges, and other fastenings maintained in good condition that are capable of being secured against unlawful entry, in a manner approved for the time being either generally or in the particular case by a member of the Police.
+
+(3) The range operator must ensure that when the premises are unoccupied, all reasonable steps are taken to secure the premises against unlawful entry.
+
+(4) In this regulation, **stored**, in relation to firearms or ammunition, includes firearms or ammunition that are on the premises of a shooting range and not in the physical possession of a firearms licence holder.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZD: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802859"></a>
+
+#### 28GZE Conditions relating to secure storage of firearms and ammunition on premises of shooting range
+
+(1) This regulation applies if any firearms or ammunition, or both, are stored on the premises of a shooting range.
+
+(2) The range operator must ensure that the premises have storage facilities to enable firearms stored on the premises to be locked up in a steel box, steel cabinet, or steel safe, that is secured to the premises, or in a steel and concrete strongroom or secure storeroom, and the box, cabinet, safe, or strongroom is of sound construction and of a type approved for the time being either generally or in the particular case by a member of the Police.
+
+(3) The range operator must ensure that the premises have storage facilities for ammunition stored on the premises that are approved for the time being either generally or in the particular case by a member of the Police and that the ammunition can be stored in—
+
+- (a) an area that is not accessible to the public in a steel cabinet or container that is soundly constructed and secured to the premises to prevent its removal; or
+- (b) a locked storeroom or strongroom.
+
+(4) The range operator must ensure that pistols, pistol magazines, and pistol carbine conversion kits are not stored overnight on the premises of the shooting range without the prior written consent of a member of the Police.
+
+(5) In this regulation, **stored**, in relation to firearms or ammunition, includes firearms or ammunition that are on the premises of the shooting range and not in the physical possession of a firearms licence holder.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZE: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS802862"></a>
+
+#### 28GZF Conditions relating to incidents and safety breaches that occur on shooting range
+
+(1) A range operator must maintain an up-to-date record of any incidents or safety breaches that have occurred on any shooting range operated by the range operator and that did not result in injury to, or the death of, any person but had the potential to do so.
+
+(2) The record may be kept in hard copy or electronic form.
+
+(3) Each entry in the record must be kept for at least 5 years from the date on which the incident or safety breach occurred.
+
+(4) However, a range operator need not comply with this regulation if, in accordance with any regulations made for the purpose, the range operator provides information about each entry in the record to the Police for inclusion in the registry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZF: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS799688"></a>
+
+## Part 7 Compensation
+
+<details><summary>Amendment history</summary>
+
+- Part 7 heading: inserted, on 15 December 2022, by [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
 
 ### Compensation for prohibited items
 
@@ -2595,7 +3545,7 @@ As per Michelle’s discussion with Cassie on 3/12/19, (3) is to be treated as r
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Heading: revoked, on 15 December 2022, by [regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -2603,44 +3553,13 @@ As per Michelle’s discussion with Cassie on 3/12/19, (3) is to be treated as r
 
 #### 28Y Certain persons may possess prohibited ammunition
 
-(1) The following persons may possess prohibited ammunition that is manufactured for small arms:
-
-- (a) a director or curator of a bona fide museum:
-- (b) a bona fide collector of ammunition.
-
-(2) A researcher may possess prohibited ammunition if the researcher is—
-
-- (a) employed or contracted by—
-  - (i) the New Zealand Defence Force; or
-  - (ii) the Institute of Environmental Science and Research Limited; and
-- (b) researching the chemical makeup of certain types of prohibited ammunition.
-
-(3) Subclauses (1) and (2) apply despite [section 50CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
-
-(4) A person to whom subclause (1) or (2) applies and who possesses prohibited ammunition must, as soon as is reasonably practicable, notify a member of the Police of any prohibited ammunition that the person—
-
-- (a) possesses as at the commencement of the [Arms (Prohibited Ammunition) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/137-arms-prohibited-ammunition-order-2019.md) (the **Order**); and
-- (b) takes possession of after the commencement of the Order; and
-- (c) disposes of after the commencement of the Order.
-
-(4A) If a person required to notify a member of the Police under subclause (4) does not wish to dispose of the ammunition,—
-
-- (a) the person must apply to the Police for approval to continue to possess the ammunition as a bona fide collector of ammunition, director or curator of a bona fide museum, or researcher for the New Zealand Defence Force or Institute of Environmental Science and Research Ltd; and
-- (b) when applying for approval, the person must hold a firearms licence and be able to demonstrate that they can securely store the prohibited ammunition in a manner approved by a member of the Police; and
-- (c) the person must not use the ammunition, unless authorised by an approval issued on an application under paragraph (a).
-
-(5) In this regulation, **small arms** means—
-
-- (a) a rifle of a calibre up to 20 millimetres:
-- (b) a pistol of a calibre up to 20 millimetres.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28Y: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
-- Regulation 28Y(3): amended, on 1 February 2022, by [regulation 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
-- Regulation 28Y(4A): inserted, on 1 February 2022, by [regulation 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 28Y: revoked, on 15 December 2022, by [regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS216121"></a>
 
@@ -2671,6 +3590,16 @@ The compensation and related provisions in [Schedule 2](#LMS452465) apply accord
 <details><summary>Amendment history</summary>
 
 - Regulation 28ZA: inserted, on 1 February 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/309-arms-amendment-regulations-2020.md) of the Arms Amendment Regulations 2020 (LI 2020/309).
+
+</details>
+
+<a id="LMS799909"></a>
+
+## Part 8 Miscellaneous matters
+
+<details><summary>Amendment history</summary>
+
+- Part 8 heading: inserted, on 15 December 2022, by [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -2736,7 +3665,62 @@ see r 28ZD(9)
 
 *\[Revoked\]*
 
-### Miscellaneous provisions
+### Authorisations for Commissioner to prescribe forms, etc, and give directions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Heading (formerly above regulation 28A): repositioned, on 15 December 2022, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS153587"></a>
+
+#### 28ZE Applications, etc, in electronic form must comply with other prescribed requirements
+
+An application or other thing that, under these regulations, may be made or done electronically through an Internet site must be made or done in accordance with the requirements that the Commissioner prescribes under [regulation 28ZF](#LMS153591) (if any) as well as the requirements specified in these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28ZE (former regulation 28A): inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 28ZE: renumbered, on 15 December 2022, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS153591"></a>
+
+#### 28ZF Commissioner may prescribe, approve, and require use of forms, etc
+
+The Commissioner may prescribe or approve forms (including electronic forms) of applications, permits, licences, endorsements, registers, and other documents required for the purposes of the Act and require that those forms be used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28ZF (former regulation 28B): inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 28ZF: renumbered, on 15 December 2022, by [regulation 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS153661"></a>
+
+#### 28ZG Commissioner may direct who may issue licences, etc, and grant endorsements
+
+The Commissioner may direct that only certain members of the Police may issue permits or licences or grant endorsements or issue improvement notices or temporary suspension notices under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28ZG (former regulation 28C): inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 28ZG: renumbered, on 15 December 2022, by [regulation 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28ZG: amended, on 1 February 2022, by [regulation 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+### Other miscellaneous matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 15 December 2022, by [regulation 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
 
 <a id="LMS643307"></a>
 
@@ -2936,21 +3920,31 @@ These regulations do not limit or affect any Defence Force Order issued under [s
 
 <a id="DLM169151"></a>
 
-#### 33 Fees
+#### 33 Fees for applications and matters relating to licences
 
-(1) The fees specified in column A of the Schedule are payable in respect of the applications and matters set out in the Schedule, in respect of the period beginning on 1 February 1999 and ending with the close of 31 July 1999.
+(1) The fees specified in column A of [Schedule 1](#DLM169157) are payable, in respect of the licence applications and matters set out in that schedule, in respect of the period beginning on 1 February 1999 and ending with the close of 31 July 1999.
 
-(1A) The fees specified in column B of the Schedule are payable in respect of the applications and matters set out in the Schedule, on and after 1 August 1999.
+(2) The fees specified in column B of [Schedule 1](#DLM169157) are payable, in respect of the licence applications and matters set out in that schedule, on and after 1 August 1999.
 
-(2) All such fees shall be prepaid.
-
-(3) All amounts received as fees shall be paid into a Crown Bank Account or a Departmental Bank Account.
+(3) All fees must be prepaid.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 33(1): substituted, on 1 February 1999, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/466-arms-amendment-regulations-1998.md) of the Arms Amendment Regulations 1998 (SR 1998/466).
-- Regulation 33(1A): inserted, on 1 February 1999, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/466-arms-amendment-regulations-1998.md) of the Arms Amendment Regulations 1998 (SR 1998/466).
-- Regulation 33(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../../../act/public/1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Regulation 33: replaced, on 15 December 2022, by [regulation 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+<a id="LMS801536"></a>
+
+#### 33A Fees relating to shooting clubs and shooting ranges
+
+(1) The fees in [Schedule 1A](#LMS801541) are payable in respect of the applications and matters set out in that schedule.
+
+(2) The fees must be prepaid.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33A: inserted, on 15 December 2022, by [regulation 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -2968,13 +3962,14 @@ The Arms Regulations 1984 (SR 1984/121) and the Arms Regulations 1984, Amendment
 
 <a id="DLM169157"></a>
 
-## Schedule 1 Fees payable
+## Schedule 1 Fees for licence applications and matters
 
 [r 33](#DLM169151)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1: substituted, on 1 February 1999, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/466-arms-amendment-regulations-1998.md) of the Arms Amendment Regulations 1998 (SR 1998/466).
+- Schedule 1 heading: replaced, on 15 December 2022, by [regulation 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 
 </details>
 
@@ -2998,6 +3993,37 @@ The Arms Regulations 1984 (SR 1984/121) and the Arms Regulations 1984, Amendment
 - Schedule 1: amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
 </details>
+
+<a id="LMS801541"></a>
+
+## Schedule 1A Fees relating to shooting clubs and shooting ranges
+
+[r 33A](#LMS801536)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 15 December 2022, by [regulation 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+| **Applications** |  | **Fees ($)** |
+| --- | --- | --- |
+| *Shooting clubs* |  |  |
+| 1 | Application for certificate of approval | 140 |
+| 2 | Compliance activities in relation to shooting club on whose behalf firearms or ammunition (or both) are sold | 40 per year |
+| 3 | Compliance activities in relation to shooting club on whose behalf firearms or ammunition (or both) are not sold | 30 per year |
+| *Shooting ranges* |  |  |
+| 4 | Application for certification of— |  |
+|  | - (a) a single shooting range (excluding clay target): | 400 |
+|  | - (b) multiple shooting ranges on the same site operated by the same range operator: | 400, plus an additional fee of $45 for each additional range, up to a maximum total fee of 625 |
+|  | - (c) a clay target shooting range (skeet, trap, sporting): | 400 |
+|  | - (d) a one-time-use shooting range | 250 |
+| 5 | Application for renewal of certification of the following if significant change to circumstances of shooting range in previous 5 years: |  |
+|  | - (a) a single shooting range (excluding clay target): | 400 |
+|  | - (b) multiple shooting ranges on the same site operated by the same range operator: | 400, plus an additional fee of $45 for each additional range, up to a maximum total fee of 625 |
+|  | - (c) a clay target shooting range (skeet, trap, sporting): | 400 |
+|  | - (d) a one-time-use shooting range | 250 |
+| 6 | Application for renewal of certification if no significant change to circumstances of shooting range in previous 5 years | 200 |
 
 <a id="LMS452465"></a>
 
@@ -3745,6 +4771,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Arms Amendment Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) (SL 2022/291)
+
 [Arms Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) (SL 2021/434)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 137](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509257), [138](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473456)
@@ -3776,7 +4804,5 @@ Corrections Act 2004 (2004 No 50): [section 207](../../../act/public/2004/50-cor
 [Arms Amendment Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/155-arms-amendment-regulations-1998.md) (SR 1998/155)
 
 Arms Regulations 1992 (SR 1992/346): [regulations 28WA(3)](#LMS289567), [28ZB(10)](#LMS565732), [28ZC(10)](#LMS565740), [28ZD(9)](#LMS565742)
-
-Public Finance Act 1989 (1989 No 44): [section 65R(3)](../../../act/public/1989/44-public-finance-act-1989.md#DLM162942)
 
 Arms Act 1983 (1983 No 44): [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
