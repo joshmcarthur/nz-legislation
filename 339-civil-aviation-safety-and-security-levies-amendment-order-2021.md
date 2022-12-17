@@ -10,7 +10,9 @@ gazetted: "2021-10-28"
 
 # Civil Aviation (Safety and Security) Levies Amendment Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/339/en/2021-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/339/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 December 2022
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 26th day of October 2021
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Transport.
 
 This order is made under [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)—
 
@@ -40,6 +48,12 @@ This order is the Civil Aviation (Safety and Security) Levies Amendment Order 20
 #### 2 Commencement
 
 This order comes into force on 1 November 2021.
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 17 December 2022, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md) of the Secondary Legislation Confirmation Act 2022 (2022 No 82).
+
+</details>
 
 <a id="LMS553675"></a>
 
@@ -97,8 +111,26 @@ The amendments reduce the level of the domestic passenger and international pass
 
 This order is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. It is revoked at the close of 31 December 2022, unless earlier confirmed by an Act of Parliament. That stated time is the applicable deadline under [section 47C(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 28 October 2021.
 
-This order is administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Civil Aviation (Safety and Security) Levies Amendment Order 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Confirmation Act 2022 (2022 No 82): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md)
