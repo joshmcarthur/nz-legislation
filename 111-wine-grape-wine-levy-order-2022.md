@@ -10,7 +10,9 @@ gazetted: "2022-04-14"
 
 # Wine (Grape Wine Levy) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/111/en/2022-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/111/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 December 2022
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 11th day of April 2022
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for Primary Industries.
 
 This order is made under [sections 111](../../../act/public/2003/114-wine-act-2003.md#DLM223266) and [119](../../../act/public/2003/114-wine-act-2003.md#DLM223280) of the [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md#DLM222446)—
 
@@ -38,6 +46,12 @@ This order is the Wine (Grape Wine Levy) Order 2022.
 #### 2 Commencement
 
 This order comes into force on 30 May 2022.
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 17 December 2022, by [section 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md) of the Secondary Legislation Confirmation Act 2022 (2022 No 82).
+
+</details>
 
 <a id="LMS668578"></a>
 
@@ -81,7 +95,7 @@ In this order, unless the context otherwise requires,—
 
 **quarter** means a 3-month period ending on 31 March, 30 June, 30 September, or 31 December
 
-**winegrapes** has the same meaning as in clause 3 of the Commodity Levies (Winegrapes) Order 2022
+**winegrapes** has the same meaning as in [clause 3](110-commodity-levies-winegrapes-order-2022.md#LMS668700) of the Commodity Levies (Winegrapes) Order 2022
 
 **winery** means a person whose business is, or includes,—
 
@@ -477,7 +491,7 @@ This order imposes a levy on grape wine (including the grape wine component of a
 
 The levy is payable to New Zealand Winegrowers Incorporated (**NZW**), which is the industry body for both winegrapes and grape wine. The winery that sells the grape wine (or on whose behalf the wine is sold) is responsible for paying the levy.
 
-The levy may be used for the purposes of the winegrape and grape wine industry (and NZW also administers the levy under the Commodity Levies (Winegrapes) Order 2022 for those purposes).
+The levy may be used for the purposes of the winegrape and grape wine industry (and NZW also administers the levy under the [Commodity Levies (Winegrapes) Order 2022](110-commodity-levies-winegrapes-order-2022.md#LMS668657) for those purposes).
 
 The [Wine (Grape Wine Levy) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/113-wine-grape-wine-levy-order-2016.md) is revoked. However, the revocation does not affect obligations that arose before 30 May 2022 to pay the previous levy to the industry body (*see* [section 32](../../../act/public/2019/58-legislation-act-2019.md#DLM7298282) of the Legislation Act 2019).
 
@@ -487,4 +501,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 14 April 2022.
 
-This order is administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Wine (Grape Wine Levy) Order 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Confirmation Act 2022 (2022 No 82): [section 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md)
