@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2022-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2022
+**Version as at:** 17 December 2022
 
 **Assent:** 10 October 1975
 
@@ -1514,6 +1514,8 @@ Ngāti Hauā Claims Settlement Act 2014, [section 15(4) and (5)](../2014/75-ngat
 
 Ngāti Hinerangi Claims Settlement Act 2021, [section 15(4) and (5)](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252222)
 
+Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022, [section 15(4) and (5)](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15100)
+
 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014, [section 25(4) and (5)](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954834)
 
 Ngāti Koroki Kahukura Claims Settlement Act 2014, [section 15(6) and (7)](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541024)
@@ -1608,6 +1610,7 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 17 December 2022, by [section 16(2)](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15102) of the Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78).
 - Schedule 3: amended, on 28 September 2022, by [section 16(2)](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS295774) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
 - Schedule 3: amended, on 31 March 2022, by [section 16(2)](../2022/9-ngati-maru-taranaki-claims-settlement-act-2022.md#LMS493635) of the Ngāti Maru (Taranaki) Claims Settlement Act 2022 (2022 No 9).
 - Schedule 3: amended, on 19 March 2022, by [section 16(2)](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466262) of the Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7).
@@ -1683,6 +1686,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78): [section 16](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15102)
 
 Maniapoto Claims Settlement Act 2022 (2022 No 50): [section 16](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS295774)
 
