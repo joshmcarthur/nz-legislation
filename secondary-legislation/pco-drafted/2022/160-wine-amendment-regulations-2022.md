@@ -10,7 +10,9 @@ gazetted: "2022-05-26"
 
 # Wine Amendment Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/160-wine-amendment-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/160-wine-amendment-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/160-wine-amendment-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/160/en/2022-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/160-wine-amendment-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/160-wine-amendment-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/160-wine-amendment-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/160/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 December 2022
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 23rd day of May 2022
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 These regulations are made under [section 89](../../../act/public/2003/114-wine-act-2003.md#DLM223241) of the [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md#DLM222446)—
 
@@ -38,6 +46,12 @@ These regulations are the Wine Amendment Regulations 2022.
 #### 2 Commencement
 
 These regulations come into force on 1 July 2022.
+
+<details><summary>Amendment history</summary>
+
+- Regulations: confirmed, on 17 December 2022, by [section 24(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md) of the Secondary Legislation Confirmation Act 2022 (2022 No 82).
+
+</details>
 
 <a id="LMS691912"></a>
 
@@ -92,4 +106,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 26 May 2022.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Wine Amendment Regulations 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Confirmation Act 2022 (2022 No 82): [section 24(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md)
