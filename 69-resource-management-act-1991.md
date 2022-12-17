@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2022
+**Version as at:** 17 December 2022
 
 **Assent:** 22 July 1991
 
@@ -32098,127 +32098,129 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 </details>
 
-Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008
+[Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375500)
 
-Ahuriri Hapū Claims Settlement Act 2021
+[Ahuriri Hapū Claims Settlement Act 2021](../2021/54-ahuriri-hapu-claims-settlement-act-2021.md#LMS300266)
 
-Heretaunga Tamatea Claims Settlement Act 2018
+[Heretaunga Tamatea Claims Settlement Act 2018](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317601)
 
-Hineuru Claims Settlement Act 2016
+[Hineuru Claims Settlement Act 2016](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491601)
 
-Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018
+[Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018](../2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md#DLM7072301)
 
-Maniapoto Claims Settlement Act 2022
+[Maniapoto Claims Settlement Act 2022](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS295653)
 
-Maraeroa A and B Blocks Claims Settlement Act 2012
+[Maraeroa A and B Blocks Claims Settlement Act 2012](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4328900)
 
-Maungaharuru-Tangitū Hapū Claims Settlement Act 2014
+[Maungaharuru-Tangitū Hapū Claims Settlement Act 2014](../2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5322900)
 
-Moriori Claims Settlement Act 2021
+[Moriori Claims Settlement Act 2021](../2021/49-moriori-claims-settlement-act-2021.md#LMS238049)
 
-Ngaa Rauru Kiitahi Claims Settlement Act 2005
+[Ngaa Rauru Kiitahi Claims Settlement Act 2005](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359210)
 
-Ngāi Tahu Claims Settlement Act 1998
+[Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089)
 
-Ngāi Tai ki Tāmaki Claims Settlement Act 2018
+[Ngāi Tai ki Tāmaki Claims Settlement Act 2018](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396001)
 
-Ngai Tāmanuhiri Claims Settlement Act 2012
+[Ngai Tāmanuhiri Claims Settlement Act 2012](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947000)
 
-NgāiTakoto Claims Settlement Act 2015
+[NgāiTakoto Claims Settlement Act 2015](../2015/78-ngaitakoto-claims-settlement-act-2015.md#DLM6578300)
 
-Ngāruahine Claims Settlement Act 2016
+[Ngāruahine Claims Settlement Act 2016](../2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6536701)
 
-Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
+[Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014](../2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214200)
 
-Ngāti Apa (North Island) Claims Settlement Act 2010
+[Ngāti Apa (North Island) Claims Settlement Act 2010](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274700)
 
-Ngāti Awa Claims Settlement Act 2005
+[Ngāti Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760)
 
-Ngāti Hauā Claims Settlement Act 2014
+[Ngāti Hauā Claims Settlement Act 2014](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM5657901)
 
-Ngāti Hinerangi Claims Settlement Act 2021
+[Ngāti Hinerangi Claims Settlement Act 2021](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252107)
 
-Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014
+[Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS14999)
 
-Ngāti Koroki Kahukura Claims Settlement Act 2014
+[Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954600)
 
-Ngāti Kuri Claims Settlement Act 2015
+[Ngāti Koroki Kahukura Claims Settlement Act 2014](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5540900)
 
-Ngāti Mākino Claims Settlement Act 2012
+[Ngāti Kuri Claims Settlement Act 2015](../2015/76-ngati-kuri-claims-settlement-act-2015.md#DLM6055801)
 
-Ngāti Manawa Claims Settlement Act 2012
+[Ngāti Mākino Claims Settlement Act 2012](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062601)
 
-Ngāti Manuhiri Claims Settlement Act 2012
+[Ngāti Manawa Claims Settlement Act 2012](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276800)
 
-Ngāti Maru (Taranaki) Claims Settlement Act 2022
+[Ngāti Manuhiri Claims Settlement Act 2012](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326600)
 
-Ngāti Mutunga Claims Settlement Act 2006
+[Ngāti Maru (Taranaki) Claims Settlement Act 2022](../2022/9-ngati-maru-taranaki-claims-settlement-act-2022.md#LMS493495)
 
-Ngāti Pāhauwera Treaty Claims Settlement Act 2012
+[Ngāti Mutunga Claims Settlement Act 2006](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391105)
 
-Ngati Porou Claims Settlement Act 2012
+[Ngāti Pāhauwera Treaty Claims Settlement Act 2012](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562500)
 
-Ngāti Pūkenga Claims Settlement Act 2017
+[Ngati Porou Claims Settlement Act 2012](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548700)
 
-Ngāti Rangi Claims Settlement Act 2019
+[Ngāti Pūkenga Claims Settlement Act 2017](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745601)
 
-Ngāti Rangiteaorere Claims Settlement Act 2014
+[Ngāti Rangi Claims Settlement Act 2019](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS47924)
 
-Ngāti Rangitihi Claims Settlement Act 2022
+[Ngāti Rangiteaorere Claims Settlement Act 2014](../2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324100)
 
-Ngāti Rangiwewehi Claims Settlement Act 2014
+[Ngāti Rangitihi Claims Settlement Act 2022](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466132)
 
-Ngati Ruanui Claims Settlement Act 2003
+[Ngāti Rangiwewehi Claims Settlement Act 2014](../2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992402)
 
-Ngati Tama Claims Settlement Act 2003
+[Ngati Ruanui Claims Settlement Act 2003](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192292)
 
-Ngāti Tamaoho Claims Settlement Act 2018
+[Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714)
 
-Ngati Toa Rangatira Claims Settlement Act 2014
+[Ngāti Tamaoho Claims Settlement Act 2018](../2018/19-ngati-tamaoho-claims-settlement-act-2018.md#DLM7311601)
 
-Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005
+[Ngati Toa Rangatira Claims Settlement Act 2014](../2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953602)
 
-Ngāti Tūwharetoa Claims Settlement Act 2018
+[Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349701)
 
-Ngāti Whare Claims Settlement Act 2012
+[Ngāti Tūwharetoa Claims Settlement Act 2018](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7381701)
 
-Ngāti Whātua o Kaipara Claims Settlement Act 2013
+[Ngāti Whare Claims Settlement Act 2012](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339901)
 
-Ngāti Whātua Ōrākei Claims Settlement Act 2012
+[Ngāti Whātua o Kaipara Claims Settlement Act 2013](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653000)
 
-Ngatikahu ki Whangaroa Claims Settlement Act 2017
+[Ngāti Whātua Ōrākei Claims Settlement Act 2012](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4324813)
 
-Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009
+[Ngatikahu ki Whangaroa Claims Settlement Act 2017](../2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md#DLM6774801)
 
-Pouakani Claims Settlement Act 2000
+[Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525700)
 
-Rangitāne o Manawatu Claims Settlement Act 2016
+[Pouakani Claims Settlement Act 2000](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79573)
 
-Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017
+[Rangitāne o Manawatu Claims Settlement Act 2016](../2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md#DLM6679901)
 
-Raukawa Claims Settlement Act 2014
+[Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017](../2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md#DLM6929701)
 
-Rongowhakaata Claims Settlement Act 2012
+[Raukawa Claims Settlement Act 2014](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323400)
 
-Tapuika Claims Settlement Act 2014
+[Rongowhakaata Claims Settlement Act 2012](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321600)
 
-Taranaki Iwi Claims Settlement Act 2016
+[Tapuika Claims Settlement Act 2014](../2014/15-tapuika-claims-settlement-act-2014.md#DLM5992902)
 
-Te Arawa Lakes Settlement Act 2006
+[Taranaki Iwi Claims Settlement Act 2016](../2016/95-taranaki-iwi-claims-settlement-act-2016.md#DLM6684801)
 
-Te Atiawa Claims Settlement Act 2016
+[Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397)
 
-Te Aupouri Claims Settlement Act 2015
+[Te Atiawa Claims Settlement Act 2016](../2016/94-te-atiawa-claims-settlement-act-2016.md#DLM6460000)
 
-Te Kawerau ā Maki Claims Settlement Act 2015
+[Te Aupouri Claims Settlement Act 2015](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576302)
 
-Te Rarawa Claims Settlement Act 2015
+[Te Kawerau ā Maki Claims Settlement Act 2015](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055201)
 
-Te Roroa Claims Settlement Act 2008
+[Te Rarawa Claims Settlement Act 2015](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577202)
 
-Te Uri o Hau Claims Settlement Act 2002
+[Te Roroa Claims Settlement Act 2008](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132300)
 
-Waitaha Claims Settlement Act 2013
+[Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882)
+
+[Waitaha Claims Settlement Act 2013](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732300)
 
 <details><summary>Amendment history</summary>
 
@@ -32241,6 +32243,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Awa Claims Settlement Act 2005: inserted, on 25 March 2005, by [section 58](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339735) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
 - Schedule 11 Ngāti Hauā Claims Settlement Act 2014: inserted, on 16 December 2014, by [section 43(2)](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM5658092) of the Ngāti Hauā Claims Settlement Act 2014 (2014 No 75).
 - Schedule 11 Ngāti Hinerangi Claims Settlement Act 2021: inserted, on 13 April 2021, by [section 47(2)](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252297) of the Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11).
+- Schedule 11 Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022: inserted, on 17 December 2022, by [section 39(2)](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15158) of the Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78).
 - Schedule 11 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014: inserted, on 23 April 2014, by [section 55](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954900) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20).
 - Schedule 11 Ngāti Koroki Kahukura Claims Settlement Act 2014: inserted, on 16 December 2014, by [section 34(2)](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541067) of the Ngāti Koroki Kahukura Claims Settlement Act 2014 (2014 No 74).
 - Schedule 11 Ngāti Kuri Claims Settlement Act 2015: inserted, on 23 September 2015, by [section 121(2)](../2015/76-ngati-kuri-claims-settlement-act-2015.md#DLM6056298) of the Ngāti Kuri Claims Settlement Act 2015 (2015 No 76).
@@ -33543,6 +33546,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78): [section 39](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15158)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 35](../2022/75-statutes-amendment-act-2022.md#LMS600234)
 
