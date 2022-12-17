@@ -10,9 +10,9 @@ gazetted: "2021-09-30"
 
 # Wine (Non-grape Wine Levy) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/273-wine-non-grape-wine-levy-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/273-wine-non-grape-wine-levy-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/273-wine-non-grape-wine-levy-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/273/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/273-wine-non-grape-wine-levy-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/273-wine-non-grape-wine-levy-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/273-wine-non-grape-wine-levy-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/273/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 17 December 2022
 
 Patsy Reddy, Governor-General
 
@@ -46,6 +46,12 @@ This order is the Wine (Non-grape Wine Levy) Order 2021.
 #### 2 Commencement
 
 This order comes into force on 9 November 2021.
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 17 December 2022, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md) of the Secondary Legislation Confirmation Act 2022 (2022 No 82).
+
+</details>
 
 <a id="LMS546220"></a>
 
@@ -470,5 +476,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Confirmation Act 2022 (2022 No 82): [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634)
