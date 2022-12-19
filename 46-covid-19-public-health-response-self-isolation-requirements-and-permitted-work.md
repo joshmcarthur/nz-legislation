@@ -10,9 +10,9 @@ gazetted: "2022-02-24"
 
 # COVID-19 Public Health Response (Self-isolation Requirements) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2022-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2022-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 September 2022
+**Version as at:** 19 December 2022
 
 **Former title:** COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022
 
@@ -176,8 +176,6 @@ The purpose of this order is to limit the spread of COVID-19 by requiring COVID-
 - (a) is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; and
 - (b) holds a current practising certificate
 
-**passenger** means a person carried on a ship during a voyage who is not crew or a pilot
-
 **period of self-isolation**, for a relevant person, has the meaning given by [clause 8](#LMS647727)
 
 **permitted activities** means activities of a kind permitted under [clauses 13](#LMS647736) and [13A](#LMS686786)
@@ -229,7 +227,7 @@ The purpose of this order is to limit the spread of COVID-19 by requiring COVID-
 - Clause 5(1) **mask**: inserted, at 11.59 pm on 12 September 2022, by [clause 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 5(1) **medical practitioner**: inserted, at 11.59 pm on 12 September 2022, by [clause 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 5(1) **medium risk infringement offence**: revoked, at 11.59 pm on 12 September 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
-- Clause 5(1) **passenger**: replaced, at 11.59 pm on 12 September 2022, by [clause 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
+- Clause 5(1) **passenger**: revoked, on 19 December 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
 - Clause 5(1) **period of MIQF isolation**: revoked, at 11.59 pm on 12 September 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 5(1) **permitted activities**: inserted, at 11.59 pm on 12 September 2022, by [clause 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 5(1) **permitted work**: revoked, at 11.59 pm on 12 September 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
@@ -426,7 +424,7 @@ A COVID-19 case’s **period of self-isolation** is the period that—
 - (b) to do any outdoor exercise, either alone or with fellow residents only, in the neighbourhood of their place of self-isolation (but not at any shared exercise facility, such as a swimming pool); or
 - (c) to access an essential health service for treatment that cannot be deferred until after their period of self-isolation; or
 - (d) to attend any hearing of a court, a tribunal, the New Zealand Parole Board, or another judicial institution that they are required to attend in person by that institution; or
-- (e) to move to another place of self-isolation in order to preserve the COVID-19 case’s own or another person’s life, health, or safety; or
+- (e) to move to a new place of self-isolation in order to preserve the COVID-19 case’s own or another person’s life, health, or safety; or
 - (f) to visit a dying relative who is not expected to live beyond the COVID-19 case’s period of self-isolation; or
 - (g) to visit the body of a relative before a funeral or tangihanga, if the COVID-19 case will not be able to visit the body after their period of self-isolation; or
 - (h) *\[Revoked\]*
@@ -435,25 +433,43 @@ A COVID-19 case’s **period of self-isolation** is the period that—
   - (i) the settlement of a sale and purchase agreement:
   - (ii) the end of a tenancy agreement:
   - (iii) an order made by a court or tribunal, by the New Zealand Parole Board, or by another judicial institution; or
-- (k) to drive a fellow resident to a medical appointment by means of private motor vehicle.
+- (k) to drive a fellow resident to a medical appointment by means of private motor vehicle; or
+- (l) to move to a new place of self-isolation if—
+  - (i) the COVID-19 case’s period of self-isolation starts while they are not at their home or ordinary place of residence; and
+  - (ii) the new place of self-isolation is their home or ordinary place of residence.
 
 (3) However, subclause (2)(f) and (g) does not permit the COVID-19 case to attend a funeral or tangihanga.
 
-(4) A COVID-19 case travelling from their place of self-isolation to any other place to undertake essential permitted movement must—
+(3A) To undertake essential permitted movement described in subclause (2)(l), the COVID-19 case must—
 
 - (a) travel—
-  - (i) by a private means of transport, either alone or with a fellow resident only; or
+  - (i) by a private means of transport (including, for example, a vehicle hired privately), either alone or with a fellow resident only; or
   - (ii) by walking alone; or
   - (iii) if it is not practicable for the COVID-19 case to comply with subparagraph (i) or (ii), in a manner specified in a Director-General notice; and
-- (b) return directly to their place of self-isolation after completing the essential permitted movement.
+- (b) travel as directly as is reasonably practicable to the new place of self-isolation.
 
-(5) The COVID-19 case must wear a face covering at all times while undertaking essential permitted movement, except in the circumstances specified in the self-isolation schedule that applies to the COVID-19 case.
+(4) To undertake any other essential permitted movement, the COVID-19 case must—
+
+- (a) travel—
+  - (i) by a private means of transport (including, for example, a vehicle hired privately), either alone or with a fellow resident only; or
+  - (ii) by walking alone; or
+  - (iii) by any other means of transport; and
+- (b) travel as directly as is reasonably practicable; and
+- (c) return as directly as is reasonably practicable to their place of self-isolation, unless they are moving to a new place of self-isolation.
+
+(5) At all times while undertaking the essential permitted movement, the COVID-19 case must—
+
+- (a) wear a mask; and
+- (b) maintain a reasonable physical distance (to the greatest extent practicable) from any other person.
+
+(6) Nothing in or under the [COVID-19 Public Health Response (Masks) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/255-covid-19-public-health-response-masks-order-2022.md) exempts a person from the requirement under clause 13(5)(a) to wear a mask.
 
 <details><summary>Amendment history</summary>
 
 - Clause 13(1): amended, at 11.59 pm on 12 September 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 13(2)(b): amended, at 11.59 pm on 25 June 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 13(2)(d): amended, at 11.59 pm on 25 June 2022, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 13(2)(e): amended, on 19 December 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
 - Clause 13(2)(e): amended, at 11.59 pm on 12 September 2022, by [clause 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 13(2)(f): amended, at 11.59 pm on 12 September 2022, by [clause 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 13(2)(g): amended, at 11.59 pm on 12 September 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
@@ -462,12 +478,12 @@ A COVID-19 case’s **period of self-isolation** is the period that—
 - Clause 13(2)(j): inserted, at 11.59 pm on 25 June 2022, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 13(2)(j): amended, at 11.59 pm on 12 September 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 13(2)(k): inserted, at 11.59 pm on 25 June 2022, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 13(2)(l): inserted, on 19 December 2022, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
 - Clause 13(3): amended, at 11.59 pm on 12 September 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
-- Clause 13(4): amended, at 11.59 pm on 12 September 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
-- Clause 13(4)(a)(iii): amended, at 11.59 pm on 12 September 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
-- Clause 13(4)(b): replaced, at 11.59 pm on 12 September 2022, by [clause 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
-- Clause 13(5): amended, at 11.59 pm on 12 September 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
-- Clause 13(5): amended, at 11.59 pm on 25 June 2022, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 13(3A): inserted, on 19 December 2022, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
+- Clause 13(4): replaced, on 19 December 2022, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
+- Clause 13(5): replaced, on 19 December 2022, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
+- Clause 13(6): inserted, on 19 December 2022, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
 
 </details>
 
@@ -477,12 +493,12 @@ A COVID-19 case’s **period of self-isolation** is the period that—
 
 (1) A COVID-19 case whose place of self-isolation is a ship (other than a cruise ship) is permitted to leave their place of self-isolation—
 
-- (a) to move to another place of self-isolation that is not a ship; or
+- (a) to move to a new place of self-isolation that is not a ship; or
 - (b) to undertake an essential task on, or immediately adjacent to, that ship.
 
-(1A) A COVID-19 case whose place of self-isolation is a cabin on a cruise ship is permitted to leave their place of self-isolation to move to another place of self-isolation that is not a ship.
+(1A) A COVID-19 case whose place of self-isolation is a cabin on a cruise ship is permitted to leave their place of self-isolation to move to a new place of self-isolation that is not a ship.
 
-(2) A COVID-19 case travelling from their place of self-isolation to any other place for the purpose set out in subclause (1)(a) must comply with [clause 13(4)(a) and (5)](#LMS647736) as if the movement were essential permitted movement within the meaning of that clause.
+(2) A COVID-19 case travelling from their place of self-isolation to any other place for the purpose set out in subclause (1)(a) or (1A) must comply with [clause 13(4)(a) and (5)](#LMS647736) as if the movement were essential permitted movement within the meaning of that clause.
 
 (3) A COVID-19 case who leaves their place of self-isolation for the purpose set out in subclause (1)(b)—
 
@@ -507,8 +523,11 @@ LI 2020/240 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Clause 13A: inserted, at 11.59 pm on 2 May 2022, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 13A(1): amended, at 11.59 pm on 12 September 2022, by [clause 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 13A(1): amended, at 11.59 pm on 31 July 2022, by [clause 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 13A(1)(a): amended, on 19 December 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
 - Clause 13A(1A): inserted, at 11.59 pm on 31 July 2022, by [clause 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 13A(1A): amended, on 19 December 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
 - Clause 13A(1A): amended, at 11.59 pm on 12 September 2022, by [clause 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
+- Clause 13A(2): amended, on 19 December 2022, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
 - Clause 13A(2): amended, at 11.59 pm on 12 September 2022, by [clause 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 13A(3): amended, at 11.59 pm on 12 September 2022, by [clause 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 13A(3)(b)(iii): amended, at 11.59 pm on 12 September 2022, by [clause 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
@@ -1172,6 +1191,34 @@ Every reference in any enactment and in any document to the COVID-19 Public Heal
 
 </details>
 
+<a id="LMS803591"></a>
+
+## Part 5 Provisions relating to COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 19 December 2022, by [clause 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
+
+</details>
+
+<a id="LMS803590"></a>
+
+#### 12 Changes to essential permitted movement apply to existing COVID-19 cases
+
+(1) To avoid doubt, [clause 13](#LMS647736) (as amended by the Amendment Order) applies to a person who is a COVID-19 case immediately before commencement.
+
+(2) In this clause,—
+
+**Amendment Order** means the [COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md)
+
+**commencement** means the commencement of the Amendment Order.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 19 December 2022, by [clause 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022 (SL 2022/339).
+
+</details>
+
 <a id="LMS647794"></a>
 
 ## Schedule 1 Self-isolation for COVID-19 cases
@@ -1472,7 +1519,7 @@ Date of notification in *Gazette*: 24 February 2022.
 
 ### 1 General
 
-This is a consolidation of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+This is a consolidation of the COVID-19 Public Health Response (Self-isolation Requirements) Order 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
@@ -1485,6 +1532,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) (SL 2022/339)
 
 [COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) (SL 2022/257)
 
