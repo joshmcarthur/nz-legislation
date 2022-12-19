@@ -10,7 +10,7 @@ gazetted: "2022-12-22"
 
 # Plant Variety Rights Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/346/en/2022-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/346/en/2022-12-19B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -1953,7 +1953,6 @@ There are no transitional, savings, or related provisions in these regulations a
 | Grasses: cocksfoot | 100 |  |
 | Grasses: crested dogstail, koeleria, paspalum | 50 |  |
 | Grasses: fescue | 500 |  |
-| Grasses: bents, phalaris, Yorkshire fog | 20 |  |
 | Linseed | 1000 |  |
 | Lotus, Lucerne, plantain, red clover | 50 |  |
 | Peas | 3000 |  |
