@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2022-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2022-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2022
+**Version as at:** 21 December 2022
 
 **Assent:** 17 October 2002
 
@@ -891,13 +891,30 @@ A judicial officer may, on his or her own initiative or on an application for th
 
 <a id="LMS631260"></a>
 
-#### 28A Sections 28BA and 28D apply only to individual victims who are sexual case complainants
+#### 28A Sections 28B to 28D apply only to individual victims, or all victims, who are sexual case complainants
 
-[Sections 28BA](#LMS631267) and [28D](#LMS631465) apply only to an individual victim who is a sexual case complainant (the **victim**).
+(1) [Sections 28B](#LMS813345), [28BA](#LMS631267), and [28D](#LMS631465) apply only to an individual victim who is a sexual case complainant (the **victim**).
+
+(2) [Section 28C](#LMS813348) applies only to all victims who are sexual case complainants (the **victims**).
 
 <details><summary>Amendment history</summary>
 
-- Section 28A: inserted, on 21 December 2021, by [section 30](../2021/60-sexual-violence-legislation-act-2021.md#LMS268324) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 28A: replaced, on 21 December 2022, by [section 31](../2021/60-sexual-violence-legislation-act-2021.md#LMS268330) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS813345"></a>
+
+#### 28B Victim’s preferences on ways of giving evidence
+
+The prosecutor must make all reasonable efforts to ensure that—
+
+- (a) the victim is informed about the ways in which the victim may give evidence (whether in chief or under cross-examination or on re-examination) as a sexual case complainant; and
+- (b) any preferences the victim has on the ways of giving evidence as a sexual case complainant are ascertained and taken into account in the operation of [sections 106C to 106J](../2006/69-evidence-act-2006.md#LMS805375) of the Evidence Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: inserted, on 21 December 2022, by [section 31](../2021/60-sexual-violence-legislation-act-2021.md#LMS268330) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -907,13 +924,35 @@ A judicial officer may, on his or her own initiative or on an application for th
 
 If a victim impact statement of the victim as a sexual case complainant is to be, or has been, submitted under [section 21(1)](#DLM157879), the prosecutor must make all reasonable efforts to ensure that—
 
-- (a) the victim is informed about the ways in which the victim impact statement may, with the agreement of the judicial officer sentencing the offender or making an order under [section 24(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [25(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223890) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 in relation to a defendant who is acquitted on account of insanity, be read to the court, or presented to the court in some other manner, under [sections 22](#DLM157880) and [22A](#DLM6361324); and
+- (a) the victim is informed about the ways in which the victim impact statement may, with the agreement of the judicial officer sentencing the offender, be read to the court, or presented to the court in some other manner, under [sections 22](#DLM157880) and [22A](#DLM6361324); and
 - (b) any preferences the victim has on that matter are ascertained and taken into account in the operation of those sections.
 
 <details><summary>Amendment history</summary>
 
-- Section 28BA: inserted, on 21 December 2021, by [section 30](../2021/60-sexual-violence-legislation-act-2021.md#LMS268324) of the Sexual Violence Legislation Act 2021 (2021 No 60).
-- Section 28BA(a): amended, on 13 December 2022, by [section 42A](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS631864) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 28BA: replaced, on 21 December 2022, by [section 31](../2021/60-sexual-violence-legislation-act-2021.md#LMS268330) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS813348"></a>
+
+#### 28C Availability of appropriate facilities when attending court
+
+(1) The Secretary must make all reasonable efforts to ensure that appropriate facilities are available to the victims when attending court, or participating in or viewing the proceeding related to the offences concerned, as sexual case complainants.
+
+(2) In determining whether facilities for those purposes are appropriate, the Secretary must, in addition to any other factors that the Secretary considers relevant, take into account—
+
+- (a) the victims’ physical and emotional comfort and safety:
+- (b) any physical constraints posed by the courtroom or courthouse.
+
+(3) Examples of appropriate facilities may include—
+
+- (a) alternative waiting areas away from the general public:
+- (b) alternative bathroom facilities:
+- (c) other measures to minimise the likelihood that the victims encounter the defendants or the defendants’ supporters.
+
+<details><summary>Amendment history</summary>
+
+- Section 28C: inserted, on 21 December 2022, by [section 31](../2021/60-sexual-violence-legislation-act-2021.md#LMS268330) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
