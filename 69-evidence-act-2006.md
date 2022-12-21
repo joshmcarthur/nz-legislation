@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2022-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 21 December 2022
 
 **Assent:** 4 December 2006
 
@@ -89,12 +89,10 @@ This Act binds the Crown.
 - (a) is prepared in accordance with rules of court or the practice of a court; and
 - (b) is filed in court
 
-**communication assistance** means oral or written interpretation of a language, written assistance, technological assistance, and any other assistance that enables or facilitates communication with a person who—
+**communication assistance** means any assistance (for example, oral or written interpretation of a language, written assistance, or technological assistance) that enables or facilitates communication with a person who for any reason (for example, insufficient proficiency in the English language, age, or a disability) requires assistance to—
 
-- (a) does not have sufficient proficiency in the English language to—
-  - (i) understand court proceedings conducted in English; or
-  - (ii) give evidence in English; or
-- (b) has a communication disability
+- (a) understand court proceedings; or
+- (b) give evidence
 
 **conviction** means,—
 
@@ -220,6 +218,11 @@ This Act binds the Crown.
   - (ii) any other offence against a person of a sexual nature; and
 - (b) for the purpose of [sections 40(3)(b)](#DLM393629), [44 to 44A](#DLM393635), and [95(1)](#DLM393926) only, a civil proceeding that involves issues in dispute of a sexual nature
 
+**sexual case complainant or propensity witness** means a person of any age who is 1 or both of the following:
+
+- (a) a complainant who is to give or is giving evidence in a sexual case:
+- (b) a witness for the prosecution who is to give or is giving evidence in a sexual case that is or includes propensity evidence (as defined in [section 40(1)](#DLM393629)) related to their personal experience of a sexual nature with any 1 or more defendants
+
 **sexual reputation**, of a complainant, for the purposes of [section 44AA](#LMS630796),—
 
 - (a) means the way in which the complainant is regarded, by others, in sexual matters (including, without limitation, as having a particular sexual disposition or experience); but
@@ -263,6 +266,7 @@ This amends note was missed in the amending Act section 55(4). I am including he
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **child witness**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 4(1) **communication assistance**: replaced, on 21 December 2022, by [section 4(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268253) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **District Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **domestic violence**: repealed, on 3 December 2018, by [section 55(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
@@ -272,6 +276,7 @@ This amends note was missed in the amending Act section 55(4). I am including he
 - Section 4(1) **lawyer**: amended, on 8 January 2017, by [section 4(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(1) **Police employee**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4(1) **sexual case**: replaced, on 21 December 2021, by [section 4(2)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268253) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 4(1) **sexual case complainant or propensity witness**: inserted, on 21 December 2022, by [section 4(3)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268253) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4(1) **sexual reputation**: inserted, on 21 December 2021, by [section 4(4)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268253) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4(1) **veracity**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(1) **violent case**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
@@ -2241,6 +2246,14 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 - (a) if there is a jury, at any time until the jury retires to consider its verdict:
 - (b) in any other proceeding, at any time until judgment is delivered.
 
+(3) This section is subject to [section 106H](#LMS805384) (further cross-examination if all evidence of sexual case complainant or propensity witness has been or is to be given by video record made before trial).
+
+<details><summary>Amendment history</summary>
+
+- Section 99(3): inserted, on 21 December 2022, by [section 11](../2021/60-sexual-violence-legislation-act-2021.md#LMS268269) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
 <a id="DLM393931"></a>
 
 #### 100 Questioning of witnesses by Judge
@@ -2274,34 +2287,34 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 <a id="DLM393934"></a>
 
-#### 102 Application
+#### 102 General provisions are subject to provisions for specific situations
 
 [Sections 103 to 106](#DLM393936) (which provide for alternative ways of giving evidence) are subject to the following provisions (which deal with specific situations):
 
-- (aa) [section 106A](#LMS140046) (which relates to family violence complainants):
-- (a) [sections 107 to 107B](#DLM393941) (which relate to child witnesses in criminal proceedings):
-- (b) [sections 108](#DLM393943) and [109](#DLM393945) (which relate to undercover Police officers):
-- (c) [sections 110 to 119](#DLM393947) (which relate to anonymous witnesses).
+- (a) [sections 106AA to 106B](#LMS805232) (which relate to family violence complainants):
+- (b) [sections 106C to 106J](#LMS805375) (which relate to sexual case complainants or propensity witnesses):
+- (c) [sections 107AA to 107B](#LMS805439) (which relate to child witnesses in criminal proceedings):
+- (d) [sections 108](#DLM393943) and [109](#DLM393945) (which relate to undercover Police officers):
+- (e) [sections 110 to 118](#DLM393947) (which relate to anonymous witnesses).
 
 <details><summary>Amendment history</summary>
 
-- Section 102(aa): inserted, on 3 December 2018, by [section 57](../2018/47-family-violence-amendments-act-2018.md#LMS113559) of the Family Violence (Amendments) Act 2018 (2018 No 47).
-- Section 102(a): replaced, on 8 January 2017, by [section 27](../2016/44-evidence-amendment-act-2016.md#DLM6488751) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 102: replaced, on 21 December 2022, by [section 12](../2021/60-sexual-violence-legislation-act-2021.md#LMS268272) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
 <a id="DLM3096401"></a>
 
-#### 102A Relationship of Courts (Remote Participation) Act 2010 to sections 103 to 106
+#### 102A Relationship of Courts (Remote Participation) Act 2010 to this subpart
 
 Nothing in the [Courts (Remote Participation) Act 2010](../2010/94-courts-remote-participation-act-2010.md#DLM2600700) affects or limits the ability of—
 
-- (a) a party to apply under [section 103(1)](#DLM393936) for evidence to be given in an alternative way; or
-- (b) a Judge to make directions under that subsection.
+- (a) a witness to give evidence, or a party to apply for evidence to be given, under a provision of this subpart; or
+- (b) a Judge to make directions under a provision of this subpart.
 
 <details><summary>Amendment history</summary>
 
-- Section 102A: inserted, on 7 July 2010, by [section 19(2)](../2010/94-courts-remote-participation-act-2010.md#DLM2600770) of the Courts (Remote Participation) Act 2010 (2010 No 94).
+- Section 102A: replaced, on 21 December 2022, by [section 13](../2021/60-sexual-violence-legislation-act-2021.md#LMS313506) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -2377,13 +2390,13 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 #### 106 Video record evidence
 
-(1) Without limiting [section 105(1)(a)(iii)](#DLM393938), in a criminal proceeding, the video record evidence of a witness that is to be offered as an alternative way of giving evidence at the trial must, if a video record of that witness's evidence was filed as a formal statement under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or the witness gave oral evidence by way of a video record in accordance with an oral evidence order made under that Act, include that video record.
+(1) Without limiting [section 105(1)(a)(iii)](#DLM393938), in a criminal proceeding, the video record evidence of a witness that is to be offered as an alternative way of giving evidence in chief at the trial must, if a video record of that witness's evidence was filed as a formal statement under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or the witness gave oral evidence by way of a video record in accordance with an oral evidence order made under that Act, include that video record.
 
-(2) A video record offered by the prosecution as an alternative way of giving evidence must be recorded and dealt with in compliance with any regulations made under this Act.
+(2) A video record offered by the prosecution as an alternative way of giving evidence in chief must be recorded and dealt with in compliance with any regulations made under this Act.
 
-(3) A video record that is to be offered by the prosecution as an alternative way of giving evidence must be offered for viewing by a defendant or his or her lawyer before it is offered in evidence (including prior to any pre-trial consideration of admissibility), unless the Judge directs otherwise.
+(3) A video record that is to be offered by the prosecution as an alternative way of giving evidence in chief must be offered for viewing by a defendant or his or her lawyer before it is offered in evidence (including prior to any pre-trial consideration of admissibility), unless the Judge directs otherwise.
 
-(4) A copy of a video record that is to be offered by the prosecution as an alternative way of giving evidence must be given to a defendant’s lawyer unless subsection (4A) applies, or, if subsection (4A) does not apply, the Judge directs otherwise.
+(4) A copy of a video record that is to be offered by the prosecution as an alternative way of giving evidence in chief must be given to a defendant’s lawyer, subject to compliance with any conditions the Judge directs, unless subsection (4A) applies, or, if subsection (4A) does not apply, the Judge directs otherwise.
 
 (4A) Subject to subsections (4B) and (4C), a defendant’s lawyer is not entitled to be given a copy of a video record under subsection (4) of—
 
@@ -2400,27 +2413,35 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 (5) All parties must be given the opportunity to make submissions about the admissibility of all or any part of a video record that is to be offered as an alternative way of giving evidence.
 
-(6) If the defendant indicates he or she wishes to object to the admissibility of all or any part of a video record that is to be offered as an alternative way of giving evidence, that video record must be viewed by the Judge.
+(6) If the defendant indicates he or she wishes to object to the admissibility of all or any part of a video record that is to be offered by the prosecution as an alternative way of giving evidence in chief, that video record must be viewed by the Judge.
 
 (7) The Judge may order to be excised from a video record offered as evidence any material that, if the evidence were given in the ordinary way, would or could be excluded in accordance with this Act.
 
 (8) The Judge may admit a video record that is recorded and offered as evidence substantially in accordance with the terms of any direction under this subpart and the terms of regulations referred to in subsection (2), despite a failure to observe strictly all of those terms.
 
-(9) To avoid doubt, subsections (3) to (4C) do not apply to any lawyer representing the Crown who may be given a copy of a video record (which may or may not be offered as an alternative way of giving evidence) at any time for the purpose of providing legal advice to the Police before a charging document is filed and for conducting the prosecution once proceedings have commenced.
+(9) To avoid doubt, subsections (3) to (4C) do not apply to any lawyer representing the Crown who may be given a copy of a video record (which may or may not be offered by the prosecution as an alternative way of giving evidence) at any time for the purpose of providing legal advice to the Police before a charging document is filed and for conducting the prosecution once proceedings have commenced.
 
 (10) In this section, a reference to a person being given a video record includes a reference to the person being given access to the video record, for example, being given access to an electronic copy of the video record through an Internet site.
 
 <details><summary>Amendment history</summary>
 
 - Section 106(1): replaced, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 106(1): amended, on 21 December 2022, by [section 14(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268274) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 106(2): replaced, on 8 January 2017, by [section 29(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(2): amended, on 21 December 2022, by [section 14(2)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268274) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 106(3): replaced, on 8 January 2017, by [section 29(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(3): amended, on 21 December 2022, by [section 14(3)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268274) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 106(4): replaced, on 8 January 2017, by [section 29(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(4): amended, on 21 December 2022, by [section 14(3)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268274) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 106(4): amended, on 21 December 2022, by [section 14(4)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268274) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 106(4A): inserted, on 8 January 2017, by [section 29(4)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 106(4B): inserted, on 8 January 2017, by [section 29(4)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 106(4C): inserted, on 8 January 2017, by [section 29(4)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(6): amended, on 21 December 2022, by [section 14(3)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268274) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 106(6): amended, on 21 December 2022, by [section 14(5)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268274) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 106(6): amended, on 8 January 2017, by [section 29(5)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 106(9): inserted, on 8 January 2017, by [section 29(6)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(9): amended, on 21 December 2022, by [section 14(6)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268274) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 106(10): inserted, on 3 December 2018, by [section 59](../2018/47-family-violence-amendments-act-2018.md#LMS113561) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
@@ -2433,30 +2454,40 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 </details>
 
+<a id="LMS805232"></a>
+
+#### 106AA Sections 106A and 106B apply to family violence complainants
+
+[Sections 106A](#LMS140046) and [106B](#LMS140047) apply to a complainant (a **family violence complainant**) who is not a child and who is to give or is giving evidence in a family violence case (which does not include a sexual case).
+
+<details><summary>Amendment history</summary>
+
+- Section 106AA: inserted, on 21 December 2022, by [section 15](../2021/60-sexual-violence-legislation-act-2021.md#LMS268279) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
 <a id="LMS140046"></a>
 
 #### 106A Giving of evidence by family violence complainants
 
-(1) This section applies to a complainant who is not a child and who is to give or is giving evidence in a family violence case (a **family violence complainant**).
+(1) A family violence complainant is entitled to give their evidence in chief by a video record made before the hearing.
 
-(2) A family violence complainant is entitled to give his or her evidence in chief by a video record made before the hearing.
-
-(3) The video record must be one recorded—
+(2) The video record must be one recorded—
 
 - (a) by a Police employee; and
 - (b) no later than 2 weeks after the incident in which it is alleged a family violence offence occurred.
 
-(4) If a video record is to be or has been used as the complainant’s evidence in chief, a Judge must give a direction under [section 103](#DLM393936) about how the complainant will give the other parts of his or her evidence, including any further evidence in chief.
+(3) If a video record is to be or has been used as the complainant’s evidence in chief, a Judge must give a direction under [section 103](#DLM393936) about how the complainant will give the other parts of their evidence, including any further evidence in chief.
 
-(5) To avoid doubt, [section 106](#DLM393939) applies to a video record offered as the complainant’s evidence in chief under this section.
+(4) [Section 106](#DLM393939) applies to a video record offered as the complainant’s evidence in chief under this section.
 
-(6) If the prosecution intends to use a video record as a complainant’s evidence in chief, the prosecution must provide the defendant and the court with a written notice stating that intention to do so.
+(5) If the prosecution intends to use a video record as a complainant’s evidence in chief, the prosecution must provide the defendant and the court with a written notice stating that intention to do so.
 
-(7) Unless a Judge permits otherwise, the notice must be given no later than when a case management memorandum (for a Judge-alone trial) or a trial callover memorandum (for a jury trial) is filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+(6) Unless a Judge permits otherwise, the notice must be given no later than when a case management memorandum (for a Judge-alone trial) or a trial callover memorandum (for a jury trial) is filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 <details><summary>Amendment history</summary>
 
-- Section 106A: inserted, on 3 December 2018, by [section 60](../2018/47-family-violence-amendments-act-2018.md#LMS113566) of the Family Violence (Amendments) Act 2018 (2018 No 48).
+- Section 106A: replaced, on 21 December 2022, by [section 15](../2021/60-sexual-violence-legislation-act-2021.md#LMS268279) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -2484,11 +2515,267 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 </details>
 
+### Giving of evidence by sexual case complainants or propensity witnesses
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2022, by [section 16](../2021/60-sexual-violence-legislation-act-2021.md#LMS268291) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS805375"></a>
+
+#### 106C Sections 106D to 106J apply to sexual case complainants or propensity witnesses
+
+[Sections 106D to 106J](#LMS805380) apply to a sexual case complainant or propensity witness of any age.
+
+<details><summary>Amendment history</summary>
+
+- Section 106C: inserted, on 21 December 2022, by [section 16](../2021/60-sexual-violence-legislation-act-2021.md#LMS268291) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS805380"></a>
+
+#### 106D Giving of evidence by sexual case complainants or propensity witnesses
+
+(1) A sexual case complainant or propensity witness is entitled to give evidence in 1 or more alternative ways so that—
+
+- (a) the complainant or witness gives evidence in 1 or more of the following ways:
+  - (i) by a video record made before the trial:
+  - (ii) while in the courtroom but unable to see the defendant or some other specified person:
+  - (iii) from an appropriate place outside the courtroom, either in New Zealand or elsewhere:
+- (b) by use of any appropriate practical and technical means the Judge, the jury (if any), and any lawyers can see and hear the complainant or witness giving evidence, in accordance with any regulations made under [section 201](#DLM394532):
+- (c) the defendant can see and hear the complainant or witness, unless the Judge directs otherwise.
+
+(2) A sexual case complainant or propensity witness who gives evidence of any kind in one way is entitled to give the other parts of their evidence, including any further evidence in chief, in 1 or more other ways.
+
+(3) A prosecutor intending to call a sexual case complainant or propensity witness must provide every other party and the court with a written notice stating—
+
+- (a) the 1 or more ways in which the complainant or witness will give their evidence (which may, unless the complainant or witness is a child, be or include the ordinary way); and
+- (b) if the complainant’s or witness’s cross-examination evidence (as defined in subsection (7)) is to be given by a video record made before the trial, any 1 or more other alternative ways in which their evidence is to be given during the recording.
+
+(4) However, no notice is required under subsection (3) if—
+
+- (a) the complainant or witness is a child who indicates their wish to give evidence or any part of their evidence in the ordinary way under [section 83](#DLM393914); and
+- (b) the prosecutor applies under [section 106E](#LMS805381) to a Judge for a direction that the complainant or witness be permitted to do so.
+
+(5) Unless a Judge permits otherwise, the notice required under subsection (3) must be given,—
+
+- (a) if the notice states that the complainant or witness will give all or any of their cross-examination evidence (as defined in subsection (7)) by a video record made before the trial, as early as practicable; and
+- (b) in every case, no later than when a case management memorandum (for a Judge-alone trial) or a trial callover memorandum (for a jury trial) is filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+(6) If a prosecutor has given notice under subsection (3) and it is no longer possible or desirable for the complainant or witness to give evidence by the means stated in the notice, the prosecutor may file an amended notice but must do so as early as practicable.
+
+(7) In this section and [sections 106G to 106IA](#LMS805383), **cross-examination evidence**, for a complainant or witness, includes the following evidence (if any) that they give with their evidence given in cross-examination:
+
+- (a) evidence in chief given by them further to their evidence recorded and offered under [section 106](#DLM393939):
+- (b) evidence in re-examination given by them about matters arising out of their evidence given in cross-examination.
+
+(8) This section is subject to [sections 106E to 106I](#LMS805381).
+
+<details><summary>Amendment history</summary>
+
+- Section 106D: inserted, on 21 December 2022, by [section 16](../2021/60-sexual-violence-legislation-act-2021.md#LMS268291) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS805381"></a>
+
+#### 106E Application by prosecutor for sexual case complainant or propensity witness who is child to give evidence in ordinary way
+
+(1) If a sexual case complainant or propensity witness who is a child indicates their wish to give evidence or any part of their evidence in the ordinary way under [section 83](#DLM393914), the prosecutor may apply to a Judge for a direction that the complainant or witness be permitted to do so.
+
+(2) Unless a Judge permits otherwise, an application under subsection (1) must be made no later than when a case management memorandum (for a Judge-alone trial) or a trial callover memorandum (for a jury trial) is filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+(3) The Judge—
+
+- (a) may direct that the complainant or witness give evidence or any part of their evidence in the ordinary way, if satisfied that the complainant or witness fully appreciates the likely effect on the complainant or witness of doing so; and
+- (b) before giving a direction, may call for and receive a report, from any person considered by the Judge to be qualified to advise, on the effect on the complainant or witness of giving evidence in the ordinary way or any alternative way.
+
+(4) When considering whether to give a direction under this section, the Judge must have regard to—
+
+- (a) whether the interests of justice require a departure from the usual procedure under [section 106D(3)](#LMS805380) in the particular case; and
+- (b) the matters in [section 103(3) and (4)](#DLM393936).
+
+<details><summary>Amendment history</summary>
+
+- Section 106E: inserted, on 21 December 2022, by [section 16](../2021/60-sexual-violence-legislation-act-2021.md#LMS268291) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS805382"></a>
+
+#### 106F Application by any other party for sexual case complainant or propensity witness to give evidence in ordinary way or different alternative way
+
+(1) Despite [section 106D](#LMS805380), if a notice given under section 106D(3) states that a sexual case complainant or propensity witness is to give all or any part of their evidence in an alternative way, any other party may apply to a Judge for a direction that the complainant or witness give evidence or that part of their evidence in the ordinary way under [section 83](#DLM393914), or in a different alternative way under section 106D.
+
+(2) An application for a direction under subsection (1) must be made as early as practicable before the trial, or at a later time permitted by a Judge.
+
+(3) Before giving a direction under this section, the Judge—
+
+- (a) must give each party an opportunity to be heard in chambers; and
+- (b) may call for and receive a report, from any person considered by the Judge to be qualified to advise, on the effect on the complainant or witness of giving evidence in the ordinary way or any alternative way.
+
+(4) When considering whether to give a direction under this section, the Judge must, in addition to any other matter that the Judge considers relevant, have regard to—
+
+- (a) whether the interests of justice require a departure from the usual procedure under [section 106D(3)](#LMS805380) in the particular case; and
+- (b) the matters in [section 103(3) and (4)](#DLM393936).
+
+<details><summary>Amendment history</summary>
+
+- Section 106F: inserted, on 21 December 2022, by [section 16](../2021/60-sexual-violence-legislation-act-2021.md#LMS268291) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS805383"></a>
+
+#### 106G Direction that sexual case complainant’s or propensity witness’s cross-examination evidence not be given by video record made before trial
+
+(1) Despite [section 106F(4)](#LMS805382), the Judge may give a direction under section 106F that all or any of the complainant’s or witness’s cross-examination evidence (as defined in [section 106D(7)](#LMS805380)) not be given by a video record made before the trial only if the Judge considers that—
+
+- (a) the giving of that evidence in that way would present a real risk to the fairness of the trial; and
+- (b) that risk cannot be mitigated adequately in any other way.
+
+(2) A direction referred to in subsection (1) may be made—
+
+- (a) on an application made under [section 106F](#LMS805382); or
+- (b) on the Judge’s own initiative.
+
+(3) For the purposes of subsection (1), the Judge must, in addition to any other matter that the Judge considers relevant, have regard to whether the witness is likely to need to give further evidence (including cross-examination evidence) after the making of a video record (for example, due to further disclosure).
+
+(4) For the purposes of subsection (1), it must not be presumed, and must be shown clearly in the circumstances of the case, that the following consequences of cross-examination before trial would present a real risk to the fairness of the trial:
+
+- (a) the making of a video record will require the defence to disclose all or any of its strategy earlier than if all of the evidence of the complainant or witness were given in the ordinary way or in a different alternative way:
+- (b) the defence will be unable to tailor its cross-examination to a jury’s reaction:
+- (c) the making of a video record before the trial will involve preparation and other effort extra to that required for the trial:
+- (d) complying with or using any appropriate practical and technical means for the making of a video record will involve more difficulty for all or any parties than if all of the complainant’s or witness’s evidence were given at the trial.
+
+<details><summary>Amendment history</summary>
+
+- Section 106G: inserted, on 21 December 2022, by [section 16](../2021/60-sexual-violence-legislation-act-2021.md#LMS268291) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS805384"></a>
+
+#### 106H Further cross-examination if all evidence of sexual case complainant or propensity witness has been or is to be given by video record made before trial
+
+(1) This section applies to a sexual case complainant or propensity witness only if all of their evidence (except any further cross-examination evidence they give under this section) has been or is to be given by video record made before the trial.
+
+(2) The defence may apply to a Judge for a direction that the defence be permitted to further cross-examine the complainant or propensity witness after a video record is made of their cross-examination evidence.
+
+(3) The Judge may give the direction,—
+
+- (a) if all parties agree that a recall of the complainant or propensity witness is necessary or desirable, under [section 99](#DLM393930) of this Act; and
+- (b) in any other case, only if the Judge considers it would be contrary to the interests of justice not to do so (despite [section 99](#DLM393930) of this Act).
+
+(4) For the purposes of subsection (3), the Judge must, in addition to any other matter that the Judge considers relevant, have regard to—
+
+- (a) whether further evidence, or an additional matter, has been disclosed, or has otherwise come to light, that is directly relevant to the determination of the case:
+- (b) whether that further evidence, or that additional matter, can be adequately addressed without requiring the complainant to be further cross-examined.
+
+(5) If the Judge gives the direction, the complainant or propensity witness must give the further cross-examination evidence at trial (and so not by video record made before the trial).
+
+(6) However, the Judge may, if satisfied that exceptional circumstances make it impossible or impracticable for the further cross-examination evidence to be given at trial, amend the direction so that the complainant or propensity witness must give the further cross-examination evidence by video record made before the trial.
+
+<details><summary>Amendment history</summary>
+
+- Section 106H: inserted, on 21 December 2022, by [section 16](../2021/60-sexual-violence-legislation-act-2021.md#LMS268291) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS805385"></a>
+
+#### 106I Video record evidence: sexual case complainant’s or propensity witness’s cross-examination evidence given by video record made before trial
+
+(1) A sexual case complainant’s or propensity witness’s cross-examination evidence given by video record made before trial must comply with all applicable enactments in or made under this Act and any other relevant Act (and those enactments apply with all necessary modifications) as if that evidence were being given at trial.
+
+(2) A video record made before trial of the complainant’s or propensity witness’s cross-examination evidence must be recorded and dealt with in compliance with any regulations made under this Act.
+
+(3) All parties must be given secure access to the recording, including a version edited under subsection (5), subject to compliance with any conditions the Judge directs, unless a Judge directs otherwise.
+
+(4) All parties must be given the opportunity to make submissions about the admissibility of all or any part of the complainant’s or propensity witness’s cross-examination evidence that is given by a video record made before the trial.
+
+(5) The Judge may, on an application for the purpose made by any party or on the Judge’s own initiative, order to be excised from a video record made before the trial of the complainant’s or propensity witness’s cross-examination evidence all or any of the following material:
+
+- (a) any material that, if the evidence were given in the ordinary way, would or could be excluded in accordance with this Act:
+- (b) procedural content that is irrelevant to the determination of the proceeding (for example, witness breaks):
+- (c) any other material that the parties agree is not to form part of the evidence.
+
+(6) After edits to a video record are ordered under subsection (5), further edits to the video record may be made (on an application for the purpose made by any party or on the Judge’s own initiative) only if any new relevant issues have arisen and the interests of justice require the edited version to be revisited.
+
+(7) The Judge may admit a video record made before the trial of evidence, and that is recorded and dealt with substantially in accordance with the terms of any direction under this subpart and the terms of regulations referred to in subsection (2), despite a failure to observe strictly all of those terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 106I: inserted, on 21 December 2022, by [section 16](../2021/60-sexual-violence-legislation-act-2021.md#LMS268291) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS805386"></a>
+
+#### 106IA Procedure if video record evidence under section 106 not offered, or not admitted, as evidence in chief
+
+(1) This section applies if,—
+
+- (a) a prosecutor gives a notice under [section 106D(3)](#LMS805380) stating that a sexual case complainant or propensity witness is to give all of their evidence by a video record made before trial; and
+- (b) for any reason, video record evidence under [section 106](#DLM393939) is not offered as an alternative way of the complainant or witness giving, or is not admitted as, evidence in chief (for example, because the record is of poor quality, or it contains inadmissible, or other non-complying, material).
+
+(2) The complainant or witness may give both their evidence in chief and their cross-examination evidence by a video record made before the trial.
+
+(3) The making and use of that video record must comply with—
+
+- (a) the process, and requirements, specified in [sections 106D to 106I](#LMS805380) for a sexual case complainant’s or propensity witness’s cross-examination evidence given by video record made before trial (and that process, and those requirements, apply with any necessary modifications); and
+- (b) the process, and requirements, specified in regulations made under this Act that apply to a video record made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 106IA: inserted, on 21 December 2022, by [section 16](../2021/60-sexual-violence-legislation-act-2021.md#LMS268291) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS805387"></a>
+
+#### 106J Making of video record of sexual case complainant’s or propensity witness’s evidence given at trial and not given by video record made before trial
+
+(1) A video record must be made, in accordance with any applicable regulations made under [section 201](#DLM394532), of evidence (of any kind)—
+
+- (a) given at trial by a sexual case complainant or propensity witness; and
+- (b) not given by video record made before trial.
+
+(2) That video record may be used by the complainant or witness to give evidence in an alternative way under this Act (for example, in or for a retrial)—
+
+- (a) in a sexual case, and under [section 106D(1)(a)(i)](#LMS805380); or
+- (b) in any other proceeding, and under any other provisions of this subpart.
+
+(3) [Section 106](#DLM393939) (except section 106(4A) to (4C)) applies, with any necessary modifications, to the video record.
+
+(4) This section does not limit or affect a video record of a witness’s evidence being filed as a formal statement under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), or [section 99](../2011/81-criminal-procedure-act-2011.md#DLM2568024) (Oral evidence must be recorded) of that Act, or a witness giving oral evidence by way of a video record in accordance with an oral evidence order made under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 106J: inserted, on 21 December 2022, by [section 16](../2021/60-sexual-violence-legislation-act-2021.md#LMS268291) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
 ### Giving of evidence by child witnesses
 
 <details><summary>Amendment history</summary>
 
 - Heading: replaced, on 8 January 2017, by [section 30](../2016/44-evidence-amendment-act-2016.md#DLM6488754) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
+
+<a id="LMS805439"></a>
+
+#### 107AA Sections 107 to 107B apply to child witnesses
+
+[Sections 107 to 107B](#DLM393941) apply to a child witness when giving evidence in a criminal proceeding unless the witness is a defendant who is a child or a sexual case complainant or propensity witness who is a child.
+
+<details><summary>Amendment history</summary>
+
+- Section 107AA: inserted, on 21 December 2022, by [section 17](../2021/60-sexual-violence-legislation-act-2021.md#LMS268294) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -2869,11 +3156,12 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 1908 No 56 [s 13I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
-### Offences and requirements for disclosure of video records in proceedings other than under section 106 or in Family Court proceedings
+### Offences and requirements for disclosure of video records in proceedings that are not criminal proceedings or Family Court proceedings
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 8 January 2017, by [section 32](../2016/44-evidence-amendment-act-2016.md#DLM6665326) of the Evidence Amendment Act 2016 (2016 No 44).
+- Heading: amended, on 21 December 2022, by [section 18](../2021/60-sexual-violence-legislation-act-2021.md#LMS455884) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -2881,20 +3169,35 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 #### 119 Offences
 
-(1AA) A person who is in possession of a video record of any of the types specified in [section 106(4A)](#DLM393939), other than as permitted by an Act or any regulations, commits an offence and is liable on conviction,—
+**Unauthorised possession of, or dealing with, any video record**
 
-- (a) in the case of an individual, to a fine not exceeding $2,000:
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
+(1AA) A person who is in possession of, or who deals with, a video record (whether a video record made under [section 106](#DLM393939), or a video record made before or at the hearing or the trial under any of [sections 106AA to 106J](#LMS805232)), other than as permitted by legislation or court order, commits an offence and is liable on conviction,—
 
-(1AB) A person who is in possession of a video record of any of the types specified in [section 106(4A)](#DLM393939) with the intention of copying, supplying, or showing the video record, other than as permitted by an Act or any regulations, commits an offence and is liable on conviction,—
+- (a) if the person is an individual, to a fine not exceeding $2,000:
+- (b) if the person is a body corporate, to a fine not exceeding $10,000.
 
-- (a) in the case of an individual, to a term of imprisonment not exceeding 6 months:
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
+**Video records to which offences in subsections (1AB) and (1AC) apply**
 
-(1AC) A person who copies, supplies, or shows a video record of any of the types specified in [section 106(4A)](#DLM393939), other than as permitted by an Act or any regulations, commits an offence and is liable on conviction,—
+(1ABA) The offences in subsections (1AB) and (1AC) apply to a video record (whether a video record made under [section 106](#DLM393939), or a video record made before or at the hearing or the trial under any of [sections 106AA to 106J](#LMS805232)) of—
 
-- (a) in the case of an individual, to a term of imprisonment not exceeding 6 months:
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
+- (a) any child complainant; or
+- (b) any witness (including an adult complainant) in a sexual case or a violent case.
+
+**Possession of video record with intention of unauthorised copying, supplying, or showing**
+
+(1AB) A person who is in possession of a video record of a type specified in subsection (1ABA), with the intention of copying, supplying, or showing the video record, other than as permitted by legislation or court order, commits an offence and is liable on conviction,—
+
+- (a) if the person is an individual, to a term of imprisonment not exceeding 6 months:
+- (b) if the person is a body corporate, to a fine not exceeding $10,000.
+
+**Unauthorised copying, supplying, or showing of video record**
+
+(1AC) A person who copies, supplies, or shows a video record of a type specified in subsection (1ABA), other than as permitted by legislation or court order, commits an offence and is liable on conviction,—
+
+- (a) if the person is an individual, to a term of imprisonment not exceeding 6 months:
+- (b) if the person is a body corporate, to a fine not exceeding $10,000.
+
+**Contravention of witness anonymity order**
 
 (1) A person commits an offence and is liable on conviction to a term of imprisonment not exceeding 7 years who, with knowledge of a pre-trial witness anonymity order made under [section 110](#DLM393947), intentionally contravenes [section 111(b) or (d)](#DLM393948).
 
@@ -2905,56 +3208,81 @@ If, at any time after the events that are the subject of a charge, a witness und
 - (a) in the case of an individual, to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
+**Contempt of court**
+
 (4) Nothing in this section limits the power of any court to punish any contempt of court.
 
 1908 No 56 [s 13J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 119(1AA): inserted, on 8 January 2017, by [section 33](../2016/44-evidence-amendment-act-2016.md#DLM6488760) of the Evidence Amendment Act 2016 (2016 No 44).
-- Section 119(1AB): inserted, on 8 January 2017, by [section 33](../2016/44-evidence-amendment-act-2016.md#DLM6488760) of the Evidence Amendment Act 2016 (2016 No 44).
-- Section 119(1AC): inserted, on 8 January 2017, by [section 33](../2016/44-evidence-amendment-act-2016.md#DLM6488760) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 119(1AA) heading: inserted, on 21 December 2022, by [section 19(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS612986) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 119(1AA): replaced, on 21 December 2022, by [section 19(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS612986) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 119(1ABA) heading: inserted, on 21 December 2022, by [section 19(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS612986) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 119(1ABA): inserted, on 21 December 2022, by [section 19(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS612986) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 119(1AB) heading: inserted, on 21 December 2022, by [section 19(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS612986) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 119(1AB): replaced, on 21 December 2022, by [section 19(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS612986) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 119(1AC) heading: inserted, on 21 December 2022, by [section 19(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS612986) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 119(1AC): replaced, on 21 December 2022, by [section 19(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS612986) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 119(1) heading: inserted, on 21 December 2022, by [section 19(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS612986) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 119(1): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 119(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 119(3): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 119(4) heading: inserted, on 21 December 2022, by [section 19(2)](../2021/60-sexual-violence-legislation-act-2021.md#LMS612986) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
 <a id="DLM7089112"></a>
 
-#### 119A Requirements for disclosure of video records in proceedings other than under section 106 or in Family Court proceedings
+#### 119A Requirements for disclosure of video records in proceedings that are not criminal proceedings or Family Court proceedings
 
-(1) Unless subsection (2) applies, the Police must not disclose a copy or a transcript of any video record to which this section applies to parties in any proceedings other than—
+**Definitions of disclose, proceedings, and video record**
 
-- (a) criminal proceedings (disclosure of which is provided for in [section 106](#DLM393939)); or
-- (b) Family Court proceedings (disclosure of which is provided for in regulations made under [section 201](#DLM394532)).
+(1A) In this section,—
 
-(2) A Judge or judicial officer may order disclosure of a video record to the parties, if he or she is satisfied that—
+**disclose**, in relation to a video record, means to disclose or produce the video record under an order—
 
-- (a) the disclosure will not prejudice any criminal proceedings for which the video record may be offered as evidence; and
-- (b) it is in the interests of justice to do so after considering the matters in [section 119B](#DLM7089114).
+- (a) made by a Judge or judicial officer; and
+- (b) made under a power existing under legislation other than this section
 
-(3) If a Judge or judicial officer makes an order for disclosure, he or she must, subject to subsection (4), give directions for the way in which disclosure is to be made, which may include the Police providing the parties with—
+**proceedings** means proceedings that are not—
 
-- (a) a copy, a transcript, or a summary of the video record:
+- (a) criminal proceedings; or
+- (b) Family Court proceedings
+
+**video record** means all, or any extract from or part, of—
+
+- (a) any video record (whether a video record made under [section 106](#DLM393939), or a video record made before or at the hearing or the trial under any of [sections 106AA to 106J](#LMS805232)); or
+- (b) any copy, transcript, or summary of any video record referred to in paragraph (a).
+
+**Police must not disclose video record unless order for disclosure complies**
+
+(1) The Police must not disclose a video record to all or any parties to proceedings unless the order for disclosure is made in compliance with subsection (2).
+
+**Restriction on Judge or judicial officer making order for disclosure**
+
+(2) A Judge or judicial officer may make an order for disclosure of a video record to all or any parties to proceedings only if satisfied—
+
+- (a) that the disclosure will not prejudice any criminal proceedings for which the video record may be offered as evidence; and
+- (b) that, after considering the matters in [section 119B](#DLM7089114), it is in the interests of justice to do so.
+
+**Directions for how video record to be disclosed under order for disclosure**
+
+(3) A Judge or judicial officer who makes an order for disclosure must, subject to subsection (4), give directions for the way in which the video record is to be disclosed, which may include the Police or court providing all or any parties to proceedings with—
+
+- (a) the video record, or a transcript or a summary of the video record:
 - (b) an opportunity to view the video record:
 - (c) access to 1 or more extracts or parts of the video record by any of the means in paragraphs (a) and (b).
 
-(4) A Judge or judicial officer may make a particular direction for the way in which disclosure is to be made, if he or she is satisfied that the direction is in the interests of justice after considering the matters in [section 119B](#DLM7089114).
+(4) A Judge or judicial officer may make a particular direction for the way in which the video record is to be disclosed if satisfied that, after considering the matters in [section 119B](#DLM7089114), the direction is in the interests of justice.
 
-(5) A video record that is disclosed in proceedings under this section must be dealt with in compliance with any regulations made under [section 201](#DLM394532).
+**Disclosed video record must be dealt with in compliance with regulations made under section 201**
 
-(6) To avoid doubt, this section applies to the exercise of existing powers to order the production and disclosure of evidence, and does not create a new power to do so.
-
-(7) For the purposes of this section,—
-
-**proceedings** means proceedings in any court or tribunal, other than the proceedings listed in subsection (1)(a) and (b)
-
-**video record** means a video record of an interview with a witness it is intended may be offered by the prosecution as evidence in a criminal proceeding.
+(5) A video record disclosed under this section to all or any parties to proceedings must be dealt with in compliance with any regulations made under [section 201](#DLM394532).
 
 <details><summary>Amendment history</summary>
 
-- Section 119A: inserted, on 8 January 2017, by [section 34](../2016/44-evidence-amendment-act-2016.md#DLM6665328) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 119A: replaced, on 21 December 2022, by [section 20](../2021/60-sexual-violence-legislation-act-2021.md#LMS437798) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -2985,7 +3313,7 @@ The matters that a Judge or judicial officer must consider for the purposes of [
 
 (1) A deposition or other written statement of evidence given by an undercover Police officer may be given and signed in the name by which the officer was known during the relevant investigation.
 
-(2) A deposition or other written statement given by a witness who is the subject of an application for an anonymity order made under [section 112](#DLM393949), or who is the subject of an anonymity order made under [section 110](#DLM393947) or 112, may be given and signed by the witness using the term “witness” followed by an initial or mark.
+(2) A deposition or other written statement given by a witness who is the subject of an application for an anonymity order made under [section 112](#DLM393949), or who is the subject of an anonymity order made under [section 110](#DLM393947) or [112](#DLM393949), may be given and signed by the witness using the term “witness” followed by an initial or mark.
 
 (3) This section overrides any contrary provision in this Act or any other enactment.
 
@@ -3100,6 +3428,36 @@ The matters that a Judge or judicial officer must consider for the purposes of [
 <details><summary>Amendment history</summary>
 
 - Section 126(3): inserted, on 8 January 2017, by [section 35](../2016/44-evidence-amendment-act-2016.md#DLM6488761) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
+
+<a id="LMS805470"></a>
+
+#### 126A Judicial directions about misconceptions arising in sexual cases
+
+(1) In a sexual case tried before a jury, the Judge must give the jury any direction the Judge considers necessary or desirable to address any relevant misconception relating to sexual cases.
+
+(2) Misconceptions relating to sexual cases (all or any of which the Judge may consider relevant in the case) include, but are not limited to, misconceptions—
+
+- (a) about the prevalence or features of false complaints in sexual cases:
+- (b) that a victim or an offender in a sexual case has, or does not have, particular stereotypical characteristics:
+- (c) that sexual offending is committed only by strangers, or is less serious when committed by a family member (including, but not limited to, a spouse, civil union partner, or de facto partner) or by an acquaintance:
+- (d) that sexual offending always involves force or the infliction of physical injuries:
+- (e) that, in a sexual case, a complainant is less credible or more likely to have consented, or a defendant’s belief in consent is reasonable, based solely on the complainant—
+  - (i) dressing provocatively, acting flirtatiously, or drinking alcohol or taking drugs:
+  - (ii) being in a relationship with a defendant, including a sexual relationship:
+  - (iii) maintaining contact with a defendant, or showing a lack of visible distress, after the alleged offending.
+
+(3) This section does not limit or affect—
+
+- (a) [section 127](#DLM393966) (delayed complaints or failure to complain in sexual cases):
+- (b) any regulations made under [section 201(1)(m)](#DLM394532) (warning or informing jury about very young children’s evidence).
+
+1961 No 43 [s 128A](../1961/43-crimes-act-1961.md#DLM329057); SR 2007/204 [r 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 126A: inserted, on 21 December 2022, by [section 21](../2021/60-sexual-violence-legislation-act-2021.md#LMS268297) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -4673,21 +5031,19 @@ Every witness required to attend for examination by an order made under [section
 
 (1) The Governor-General may, by Order in Council, make regulations—
 
-- (a) prescribing the procedure to be followed, the type of equipment to be used, and the arrangements to be made where a person’s evidence is to be video recorded:
+- (a) prescribing the procedure to be followed (*see also* [section 201A](#LMS805556)), the type of equipment to be used, and the arrangements to be made where a person’s evidence is to be video recorded:
 - (b) providing for the approval of interviewers, or classes of interviewers, for child complainants, and providing for such approvals to be proved by production of certificates in the prescribed form:
 - (c) regulating the way in which evidence of a witness may be given in an alternative way:
 - (d) prescribing the form of certificate by which an interviewer is to formally identify a video record:
 - (e) regulating the video recording of evidence:
 - (f) providing for the consent of persons to be video recorded and specifying who may give consent on behalf of children who are to be video recorded:
 - (g) prescribing the uses to which any video records may be put and prohibiting their use for other purposes:
-- (ga) prescribing the ways in which video records may be dealt with, including the custody or return of video records, or prohibiting or restricting their copying:
+- (ga) prescribing the ways in which video records may be dealt with, including access to or the disclosure or sharing of video records, or the custody or return of video records, or prohibiting or restricting their copying:
 - (h) providing for the safe custody of video records intended to be offered as evidence:
 - (ha) prescribing requirements for viewing video records of evidence by defendants, their lawyers, and expert witnesses, including where and when viewing can take place:
 - (i) providing for the preparation of transcripts of video records and for their uses and safe custody:
-- (ia) regulating the destruction of video records:
-- (ib) prescribing offences for non-compliance with regulations relating to the use of video records of evidence and any transcripts of such evidence, with a maximum penalty of,—
-  - (i) in the case of an individual, a fine not exceeding $2,000:
-  - (ii) in the case of a body corporate, a fine not exceeding $10,000:
+- (ia) regulating the destruction of video records or of transcripts of video records (including the destruction of copies or summaries of, or of extracts or parts of, video records or transcripts of video records):
+- (ib) *\[Repealed\]*
 - (j) regulating the provision of communication assistance to defendants and witnesses:
 - (k) providing for requirements, in addition to those set out in [section 45(3)](#DLM393637), for formal procedures that are held to obtain visual identification evidence:
 - (l) providing for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by counsel appointed under [section 115](#DLM393952):
@@ -4709,10 +5065,13 @@ Every witness required to attend for examination by an order made under [section
 
 <details><summary>Amendment history</summary>
 
+- Section 201(1)(a): amended, on 21 December 2022, by [section 22(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS437501) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 201(1)(ga): inserted, on 8 January 2017, by [section 36(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488762) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 201(1)(ga): amended, on 21 December 2022, by [section 22(2)](../2021/60-sexual-violence-legislation-act-2021.md#LMS437501) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 201(1)(ha): inserted, on 8 January 2017, by [section 36(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488762) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 201(1)(ia): inserted, on 8 January 2017, by [section 36(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488762) of the Evidence Amendment Act 2016 (2016 No 44).
-- Section 201(1)(ib): inserted, on 8 January 2017, by [section 36(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488762) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 201(1)(ia): amended, on 21 December 2022, by [section 22(3)](../2021/60-sexual-violence-legislation-act-2021.md#LMS437501) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 201(1)(ib): repealed, on 21 December 2022, by [section 22(4)](../2021/60-sexual-violence-legislation-act-2021.md#LMS437501) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 201(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4722,6 +5081,22 @@ Every witness required to attend for examination by an order made under [section
 <details><summary>Amendment history</summary>
 
 - Heading: repealed, on 30 November 2022, by [section 38](../2022/75-statutes-amendment-act-2022.md#LMS600096) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
+<a id="LMS805556"></a>
+
+#### 201A Regulations made under section 201(1)(a) may authorise Judge to make order restricting attendance by, or excluding, members of media at making, before trial, of video record of sexual case complainant’s or propensity witness’s evidence
+
+(1) Regulations made under [section 201(1)(a)](#DLM394532) may authorise a Judge to make an order restricting attendance by, or excluding, any member of the media at any making, before trial, of a video record of a sexual case complainant’s or propensity witness’s evidence.
+
+(2) In this section, **member of the media** has the same meaning as in [section 198(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360341) of the Criminal Procedure Act 2011.
+
+(3) This section does not limit the generality of [section 201(1)(a)](#DLM394532), and applies despite anything to the contrary in the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+<details><summary>Amendment history</summary>
+
+- Section 201A: inserted, on 21 December 2022, by [section 23](../2021/60-sexual-violence-legislation-act-2021.md#LMS486334) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
