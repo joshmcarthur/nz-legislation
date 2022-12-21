@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2022-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2022-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2022
+**Version as at:** 21 December 2022
 
 **Assent:** 17 October 2011
 
@@ -2008,9 +2008,16 @@ Despite [section 95(1)](#DLM2568018), the oral evidence of a complainant may be 
 
 <a id="DLM2568020"></a>
 
-#### 98 Application of sections 103 to 105 of Evidence Act 2006
+#### 98 Application of subpart 5 of Part 3 of Evidence Act 2006
 
-If an oral evidence order is made, [sections 103 to 105](../2006/69-evidence-act-2006.md#DLM393936) of the Evidence Act 2006 apply with any necessary modifications to the taking of the oral evidence.
+If an oral evidence order is made, [subpart 5](../2006/69-evidence-act-2006.md#DLM393933) (alternative ways of giving evidence) of Part 3 (trial process) of the Evidence Act 2006 applies with any necessary modifications to the taking of the oral evidence.
+
+<details><summary>Amendment history</summary>
+
+- Section 98 heading: amended, on 21 December 2022, by [section 42(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS324153) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 98: amended, on 21 December 2022, by [section 42(2)](../2021/60-sexual-violence-legislation-act-2021.md#LMS324153) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 <a id="DLM2568024"></a>
 
@@ -4065,12 +4072,13 @@ In this subpart, unless the context otherwise requires,—
 **suppression order** means an order made under—
 
 - (a) any of [sections 199C](#LMS409654), [200](#DLM3360346), [202](#DLM3360349), and [205](#DLM3360354); or
-- (b) [section 199A(3)](#LMS409626) that varies the effect of automatic suppression in any proceedings; or
+- (b) [section 199A(3)](#LMS409626) or [199BA(3)](#LMS806143) that varies the effect of automatic suppression in any proceedings; or
 - (c) [section 199B(1)](#LMS409636) or [199D(2)](#LMS409656).
 
 <details><summary>Amendment history</summary>
 
 - Section 194 **suppression order**: replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 194 **suppression order** paragraph (b): amended, on 21 December 2022, by [section 43](../2021/60-sexual-violence-legislation-act-2021.md#LMS486190) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -4158,7 +4166,7 @@ For the purposes of this subpart, **publication** means publication in the conte
 - (d) any lawyer engaged in the proceedings:
 - (e) any officer of the court:
 - (f) the Police employee in charge of the case:
-- (g) any member of the media (as defined in [section 198(2)](#DLM3360341)):
+- (g) any member of the media (as defined in [section 198(2)](#DLM3360341)), except that this paragraph is subject to an order of the kind specified in subsection (4)(a):
 - (h) any person whose presence is requested by the complainant:
 - (i) any person expressly permitted by the Judge to be present.
 
@@ -4175,7 +4183,19 @@ For the purposes of this subpart, **publication** means publication in the conte
 - (d) being a party to the commission of any offence referred to in paragraphs (a) to (c):
 - (e) conspiring with any person to commit any such offence.
 
+(4) Nothing in this Act limits the following:
+
+- (a) an order restricting attendance by, or excluding, members of the media at any making, before trial, of a video record of a sexual case complainant’s or propensity witness’s evidence:
+- (b) regulations made under [section 201(1)(a)](../2006/69-evidence-act-2006.md#DLM394532) of the Evidence Act 2006 authorising a Judge to make an order of that kind.
+
 1961 No 43, [s 375A](../1961/43-crimes-act-1961.md#DLM331778)
+
+<details><summary>Amendment history</summary>
+
+- Section 199(1)(g): replaced, on 21 December 2022, by [section 45(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS486361) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 199(4): inserted, on 21 December 2022, by [section 45(2)](../2021/60-sexual-violence-legislation-act-2021.md#LMS486361) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 <a id="LMS628915"></a>
 
@@ -4269,6 +4289,38 @@ For the purposes of this subpart, **publication** means publication in the conte
 <details><summary>Amendment history</summary>
 
 - Section 199B: inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
+
+### Automatic suppression of sexual case complainant’s or propensity witness’s evidence that is video recorded before trial
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2022, by [section 47](../2021/60-sexual-violence-legislation-act-2021.md#LMS486111) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS806143"></a>
+
+#### 199BA Automatic suppression of sexual case complainant’s or propensity witness’s evidence that is video recorded before trial
+
+(1) No person may publish the whole or any part of a sexual case complainant’s or propensity witness’s evidence that is video recorded before trial (*see* [sections 106C to 106J](../2006/69-evidence-act-2006.md#LMS805375) of the Evidence Act 2006) except as permitted by or under this section.
+
+(2) The automatic suppression in subsection (1) remains in force, unless earlier lifted by the court, until—
+
+- (a) the evidence is presented at trial in the sexual case; or
+- (b) the relevant charges in the sexual case are withdrawn, dismissed, stayed, or otherwise disposed of.
+
+(3) However, the court may, by order made on application or on its own initiative,—
+
+- (a) lift the suppression:
+- (b) vary the effect of the suppression by permitting the publication of any evidence as specified in the order.
+
+(4) This section does not limit other suppression provisions or orders.
+
+<details><summary>Amendment history</summary>
+
+- Section 199BA: inserted, on 21 December 2022, by [section 47](../2021/60-sexual-violence-legislation-act-2021.md#LMS486111) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -4586,13 +4638,13 @@ For the purposes of this subpart, **publication** means publication in the conte
 (1) Every person commits an offence who knowingly or recklessly publishes any name, address, occupation, or other information in breach of—
 
 - (a) a suppression order; or
-- (b) any of [sections 199A](#LMS409626), [201](#DLM3360347), [203](#DLM3360350), and [204](#DLM3360352); or
+- (b) any of [sections 199A](#LMS409626), [199BA](#LMS806143), [201](#DLM3360347), [203](#DLM3360350), and [204](#DLM3360352); or
 - (c) an order made under [section 286](#DLM3360472) or [292](#DLM3865782).
 
 (2) Every person commits an offence who publishes any name, address, occupation, or other information in breach of—
 
 - (a) a suppression order; or
-- (b) any of [sections 199A](#LMS409626), [201](#DLM3360347), [203](#DLM3360350), and [204](#DLM3360352); or
+- (b) any of [sections 199A](#LMS409626), [199BA](#LMS806143), [201](#DLM3360347), [203](#DLM3360350), and [204](#DLM3360352); or
 - (c) an order made under [section 286](#DLM3360472) or [292](#DLM3865782).
 
 (3) Subsection (2) does not apply to a person who hosts material on websites or other electronic retrieval systems that can be accessed by a user unless the specific information has been placed or entered on the site or system by that person.
@@ -4617,7 +4669,9 @@ For the purposes of this subpart, **publication** means publication in the conte
 <details><summary>Amendment history</summary>
 
 - Section 211(1): replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 211(1)(b): amended, on 21 December 2022, by [section 48](../2021/60-sexual-violence-legislation-act-2021.md#LMS486137) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 211(2): replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 211(2)(b): amended, on 21 December 2022, by [section 48](../2021/60-sexual-violence-legislation-act-2021.md#LMS486137) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 211(7): inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
@@ -4688,6 +4742,8 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 
 - (a) making or refusing to make an order under [section 79](#DLM3360143) (as to admissibility of evidence):
 - (b) granting or refusing to grant permission under [section 44](../2006/69-evidence-act-2006.md#DLM393635) of the Evidence Act 2006 (which relates to the cross-examination of a complainant):
+- (ba) granting or refusing to grant an application for a direction under [section 106F](../2006/69-evidence-act-2006.md#LMS805382) of the Evidence Act 2006 in respect of a notification under [section 106D](../2006/69-evidence-act-2006.md#LMS805380) of that Act that cross-examination evidence is to be given by video record made before trial:
+- (bb) granting or refusing to grant an application under [section 106H](../2006/69-evidence-act-2006.md#LMS805384) of the Evidence Act 2006 for further cross-examination of a sexual case complainant or propensity witness all of whose evidence has been or is to be given by video record made before trial:
 - (c) giving or refusing to give leave on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006 (which relates to the identity of a witness):
 - (ca) making or refusing to make a pre-trial witness anonymity order under [section 110](../2006/69-evidence-act-2006.md#DLM393947) of the Evidence Act 2006:
 - (d) making or refusing to make a witness anonymity order under [section 112](../2006/69-evidence-act-2006.md#DLM393949) of the Evidence Act 2006.
@@ -4697,6 +4753,8 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 215(1): amended, on 1 July 2013, by [section 24](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785537) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
+- Section 215(2)(ba): inserted, on 21 December 2022, by [section 49](../2021/60-sexual-violence-legislation-act-2021.md#LMS268351) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 215(2)(bb): inserted, on 21 December 2022, by [section 49](../2021/60-sexual-violence-legislation-act-2021.md#LMS268351) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 215(2)(ca): inserted, on 24 October 2019, by [section 31](../2019/56-statutes-amendment-act-2019.md#LMS58929) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
@@ -4731,6 +4789,8 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 - (g) making or refusing to make an order under [section 151](#DLM3360243) (for a person to be retried on ground that acquittal tainted):
 - (h) refusing to make an order under [section 157](#DLM3360268) (to transfer proceeding to a court at another place):
 - (i) granting or refusing to grant permission under [section 44](../2006/69-evidence-act-2006.md#DLM393635) of the Evidence Act 2006 (relating to the cross-examination of a complainant):
+- (ia) granting or refusing to grant an application for a direction under [section 106F](../2006/69-evidence-act-2006.md#LMS805382) of the Evidence Act 2006 in respect of a notification under [section 106D](../2006/69-evidence-act-2006.md#LMS805380) of that Act that cross-examination evidence is to be given by video record made before trial:
+- (ib) granting or refusing to grant an application under [section 106H](../2006/69-evidence-act-2006.md#LMS805384) of the Evidence Act 2006 for further cross-examination of a sexual case complainant or propensity witness all of whose evidence has been or is to be given by video record made before trial:
 - (j) giving or refusing to give leave on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006 (relating to the identity of a witness):
 - (ja) making or refusing to make a pre-trial witness anonymity order under [section 110](../2006/69-evidence-act-2006.md#DLM393947) of the Evidence Act 2006:
 - (k) making or refusing to make a witness anonymity order under [section 112](../2006/69-evidence-act-2006.md#DLM393949) of the Evidence Act 2006.
@@ -4739,6 +4799,8 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 217(2)(ia): inserted, on 21 December 2022, by [section 50](../2021/60-sexual-violence-legislation-act-2021.md#LMS268352) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 217(2)(ib): inserted, on 21 December 2022, by [section 50](../2021/60-sexual-violence-legislation-act-2021.md#LMS268352) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 217(2)(ja): inserted, on 8 January 2017, by [section 38(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488765) of the Evidence Amendment Act 2016 (2016 No 44).
 
 </details>
@@ -5654,11 +5716,12 @@ Every determination of a second appeal under this subpart by the High Court is f
 
 #### 282 Interpretation
 
-In this subpart, **suppression order** means an order made under [section 199A(3)](#LMS409626), [199B(1)](#LMS409636), [199C](#LMS409654), [199D(2)](#LMS409656), [200](#DLM3360346), [202](#DLM3360349), or [205](#DLM3360354).
+In this subpart, **suppression order** means an order made under [section 199A(3)](#LMS409626), [199B(1)](#LMS409636), [199BA(3)](#LMS806143), [199C](#LMS409654), [199D(2)](#LMS409656), [200](#DLM3360346), [202](#DLM3360349), or [205](#DLM3360354).
 
 <details><summary>Amendment history</summary>
 
-- Section 282(2): amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 282: amended, on 21 December 2022, by [section 51](../2021/60-sexual-violence-legislation-act-2021.md#LMS486200) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 282: amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
