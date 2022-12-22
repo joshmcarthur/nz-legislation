@@ -10,9 +10,9 @@ gazetted: "1977-03-09"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2022-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2022
+**Version as at:** 22 December 2022
 
 Denis Blundell, Governor-General
 
@@ -505,13 +505,14 @@ provided that the Director-General may, at his or her discretion, remit the whol
 
 (3) Any veterinarian within the meaning of [section 4](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005 may use any controlled drug in the manufacture of any other controlled drug required for the treatment of an animal under his or her care.
 
-(4) Any pharmacist may use any controlled drug in the manufacture of any other controlled drug that he or she is authorised to produce or manufacture by [section 8(2)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act.
+(4) Any pharmacist may use any controlled drug in the manufacture of any other controlled drug that he or she is authorised to produce or manufacture by [section 8(1)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act.
 
 (5) Nothing in subclauses (2) to (4) shall apply to any practitioner or pharmacist who is for the time being prohibited under [section 23](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436458) of the Act from prescribing, producing, manufacturing, or supplying controlled drugs.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13(3): amended, on 22 December 2005, pursuant to [section 95](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364659) of the Veterinarians Act 2005 (2005 No 126).
+- Regulation 13(4): amended, on 22 December 2022, by [regulation 4](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784026) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 
 </details>
 
@@ -539,11 +540,12 @@ provided that the Director-General may, at his or her discretion, remit the whol
 
 #### 15 Hospitals and other institutions
 
-Without prejudice to any provision of [section 8(2)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act, every manager of a hospital, and every manager of an institution for the care of the sick or aged that is for the time being approved by the Director-General for the purposes of this regulation, may possess any controlled drug named or described in [Part 2](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436727) of Schedule 3 of the Act and any partially exempted drug.
+Without prejudice to any provision of [section 8(1)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act, every manager of a hospital, and every manager of an institution for the care of the sick or aged that is for the time being approved by the Director-General for the purposes of this regulation, may possess any controlled drug named or described in [Part 2](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436727) of Schedule 3 of the Act and any partially exempted drug.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15 heading: amended, on 1 July 1993, by regulation 4 of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
+- Regulation 15: amended, on 22 December 2022, by [regulation 5](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784027) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 15: amended, on 15 October 2004, by [regulation 4(1)](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287562) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
 - Regulation 15: amended, on 15 October 2004, by [regulation 4(2)](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287562) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
 - Regulation 15: amended, on 1 July 1993, by regulation 4 of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
@@ -623,11 +625,11 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 
 #### 20 Supply and administration of controlled drugs without prescription
 
-(1) Notwithstanding anything in [section 8(2)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act or [regulation 4(5)](#DLM55331), a controlled drug may be supplied, otherwise than pursuant to a prescription, to or for—
+(1) Despite [section 8(1)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act or [regulation 4(5)](#DLM55331), a controlled drug may be supplied, otherwise than pursuant to a prescription, to or for—
 
 - (a) a person licensed or otherwise authorised to export, use in manufacture, or supply that drug:
 - (b) a person to whom the drug is supplied in an emergency in accordance with [regulation 34](#DLM55937):
-- (c) a person authorised to possess that drug by paragraph (g) or paragraph (i) of [section 8(2)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act:
+- (c) a person authorised to possess that drug by [section 8(1)(g) or (i)](#DLM55339) of the Act:
 - (d) a person licensed to possess the drug or authorised to possess the drug by any of [regulations 15](#DLM55352), [17](#DLM55357), and [18](#DLM55358):
 - (e) a person authorised to possess the drug by [regulation 19](#DLM55359) if the person supplying the drug has been authorised in writing by the Medical Officer of Health to supply the drug, on the particular occasion, to the person procuring it.
 
@@ -643,6 +645,8 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 
 <details><summary>Amendment history</summary>
 
+- Regulation 20(1): amended, on 22 December 2022, by [regulation 6(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784028) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 20(1)(c): amended, on 22 December 2022, by [regulation 6(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784028) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 20(2)(a): amended, on 15 October 2004, by [regulation 5(1)](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287563) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
 - Regulation 20(3): inserted, on 15 October 2004, by [regulation 5(2)](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287563) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
 
@@ -658,14 +662,14 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 
 (1) Nothing in [section 8](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act or in these regulations, or in any licence granted under these regulations, shall authorise any dealing in a controlled drug contrary to any provision of these regulations or of [section 20](../../../act/public/1981/118-medicines-act-1981.md#DLM55054) or [section 24](../../../act/public/1981/118-medicines-act-1981.md#DLM55089) of the Medicines Act 1981.
 
-(2) No medical practitioner shall give a prescription for the supply of a controlled drug otherwise than for the medical treatment of a patient under his or her care, unless the medical practitioner is acting in the course of his or her employment in the service of the Crown.
+(2) No medical practitioner may issue a prescription for the supply of a controlled drug otherwise than for the medical treatment of a patient under his or her care, unless the medical practitioner is acting in the course of his or her employment in the service of the Crown.
 
-(3) No dentist may give a prescription for the supply of a controlled drug—
+(3) No dentist may issue a prescription for the supply of a controlled drug—
 
 - (a) otherwise than for the treatment of a patient under the dentist’s care; and
 - (b) in any quantity greater than the quantity reasonably required for the treatment of the patient for a period of 7 days.
 
-(4) No designated prescriber nurse may (within the authority given by [regulation 12A(1)(a)](#DLM55345)) give a prescription for the supply of a controlled drug—
+(4) No designated prescriber nurse may (within the authority given by [regulation 12A(1)(a)](#DLM55345)) issue a prescription for the supply of a controlled drug—
 
 - (a) otherwise than for the treatment of a patient under the designated prescriber nurse’s care; and
 - (b) *\[Revoked\]*
@@ -677,14 +681,14 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 
 (4C) *\[Revoked\]*
 
-(5) No designated prescriber pharmacist may (within the authority given by [regulation 12A(1)(b)](#DLM55345)) give a prescription for the supply of a controlled drug—
+(5) No designated prescriber pharmacist may (within the authority given by [regulation 12A(1)(b)](#DLM55345)) issue a prescription for the supply of a controlled drug—
 
 - (a) otherwise than for the treatment of a patient under the designated prescriber pharmacist’s care; and
 - (b) in any quantity greater than the quantity reasonably required for the treatment of the patient for a period of 3 days.
 
-(5A) No midwife may (within the authority given by [regulation 12A(1)(c)](#DLM55345)) give a prescription for the supply of a controlled drug otherwise than for the treatment of a patient under the midwife’s care.
+(5A) No midwife may (within the authority given by [regulation 12A(1)(c)](#DLM55345)) issue a prescription for the supply of a controlled drug otherwise than for the treatment of a patient under the midwife’s care.
 
-(5B) No nurse practitioner may (within the authority given by [regulation 12A(1)(d)](#DLM55345)) give a prescription for the supply of a controlled drug—
+(5B) No nurse practitioner may (within the authority given by [regulation 12A(1)(d)](#DLM55345)) issue a prescription for the supply of a controlled drug—
 
 - (a) otherwise than for the treatment of a patient under the nurse practitioner’s care; and
 - (b) in any quantity greater than the quantity reasonably required for the treatment of the patient for—
@@ -692,24 +696,37 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
   - (ii) a period of 1 month, in the case of a Class B controlled drug; or
   - (iii) a period of 3 months, in the case of a Class C controlled drug.
 
-(5C) No veterinarian may give a prescription for the supply of a controlled drug otherwise than for administration to an animal under the veterinarian’s care.
+(5C) No veterinarian may issue a prescription for the supply of a controlled drug otherwise than for administration to an animal under the veterinarian’s care.
 
-(6) Paragraph (c) of [section 8(2)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act shall not apply where the person for whose benefit the controlled drug is supplied or prescribed is in the course of being supplied with the same controlled drug for the same purpose by another practitioner, or pursuant to a prescription given by another practitioner, and does not disclose that fact to the practitioner referred to in that paragraph before the supply of the controlled drug, or the giving of the material prescription, by that practitioner.
+(5D) Despite subclauses (4), (5), and (5B), if a designated prescriber nurse, designated prescriber pharmacist, or nurse practitioner issues an electronic prescription for a Class B controlled drug using an approved system under [regulation 29](#DLM55901), the supply must not be for any quantity greater than is reasonably required for the treatment of the patient for 3 months (*see* [regulation 31A(6B)](#DLM6198227)).
+
+(6) [Section 8(1)(c)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act does not apply where the person for whose benefit the controlled drug is supplied or prescribed is in the course of being supplied with the same controlled drug for the same purpose by another practitioner, or pursuant to a prescription issued by another practitioner, and does not disclose that fact to the practitioner referred to in that paragraph before the supply of the controlled drug, or the issuing of the prescription, by that practitioner.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 21(1): amended, on 1 July 1993, by regulation 5 of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
+- Regulation 21(2): amended, on 22 December 2022, by [regulation 7(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 21(3): replaced, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 21(3): amended, on 22 December 2022, by [regulation 7(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 21(4): replaced, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 21(4): amended, on 22 December 2022, by [regulation 7(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 21(4)(b): revoked, on 20 September 2016, by [regulation 5(1)](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870428) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
 - Regulation 21(4)(c): amended, on 20 September 2016, by [regulation 5(2)](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870428) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
 - Regulation 21(4A): revoked, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 21(4B): revoked, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 21(4C): revoked, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 21(5): replaced, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 21(5): amended, on 22 December 2022, by [regulation 7(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 21(5A): inserted, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 21(5A): amended, on 22 December 2022, by [regulation 7(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 21(5B): inserted, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 21(5B): amended, on 22 December 2022, by [regulation 7(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 21(5C): inserted, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 21(5C): amended, on 22 December 2022, by [regulation 7(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 21(5D): inserted, on 22 December 2022, by [regulation 7(3)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 21(6): amended, on 22 December 2022, by [regulation 7(4)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 21(6): amended, on 22 December 2022, by [regulation 7(4)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 21(6): amended, on 22 December 2022, by [regulation 7(4)(c)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 
 </details>
 
@@ -823,7 +840,7 @@ provided that in cases of emergency a controlled drug may be supplied without th
   - (i) the drug is contained in a safety container within the meaning of [regulation 2(1)](../1984/143-medicines-regulations-1984.md#DLM95672) of the Medicines Regulations 1984; and
   - (ii) the labelling of the safety container complies with the [Medicines Regulations 1984](../1984/143-medicines-regulations-1984.md#DLM95667).
 
-(3A) Subclause (1) does not apply in respect of any controlled drug supplied pursuant to a prescription signed by a controlled drug prescriber.
+(3A) Subclause (1) does not apply in respect of any controlled drug supplied pursuant to a prescription issued by a controlled drug prescriber.
 
 (4) No person shall, in the course of any profession or business, supply any controlled drug (other than an exempted drug) as a medicine for human use, with reference to the needs of a particular patient, unless the container of the controlled drug bears a label setting out the following:
 
@@ -855,6 +872,7 @@ provided that in cases of emergency a controlled drug may be supplied without th
 - Regulation 25(3)(a)(i): amended, on 1 August 2011, by [regulation 30(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3856704) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 25(3)(b)(ii): replaced, on 1 August 2011, by [regulation 30(3)](../2011/245-medicines-amendment-regulations-2011.md#DLM3856704) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 25(3A): replaced, on 1 July 2014, by [regulation 8](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156055) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 25(3A): amended, on 22 December 2022, by [regulation 8](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784030) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 
 </details>
 
@@ -993,33 +1011,45 @@ provided that a room shall be deemed to be attended—
 
 (1) A prescription for the supply of a controlled drug that is intended for human use and that is a Class A controlled drug, a Class B controlled drug, or a specified Class C controlled drug must be—
 
-- (a) on a paper form provided by the Director-General and completed in the handwriting of the controlled drug prescriber; or
-- (b) on a paper form that is electronically generated by the controlled drug prescriber from an approved system.
+- (a) issued in a paper form that is provided by the Director-General and is completed in the handwriting of the controlled drug prescriber; or
+- (b) issued in an electronic form that is completed by the controlled drug prescriber using an approved system and is transmitted through that system.
 
 (1A) *\[Revoked\]*
 
-(2) Notwithstanding subclause (1), a prescription for the supply of methadone given by a medical practitioner, nurse practitioner, or designated prescriber nurse working in a place for the time being specified by the Minister under [section 24(7)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436475) of the Act may also be in any paper form approved by the Director-General.
+(2) Notwithstanding subclause (1), a prescription for the supply of methadone issued by a medical practitioner, nurse practitioner, or designated prescriber nurse working in a place for the time being specified by the Minister under [section 24(7)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436475) of the Act may also be in any paper or electronic form approved by the Director-General.
 
-(3) Every prescription for the supply of a Class C controlled drug, not being a specified Class C controlled drug, must be on paper and in handwriting, in print, or both.
+(3) A prescription for the supply of a Class C controlled drug, other than a specified Class C controlled drug, must be—
+
+- (a) issued in a paper form; or
+- (b) issued in an electronic form that is completed by the controlled drug prescriber using an approved system and is transmitted through that system.
 
 (4) Every prescription for a controlled drug must—
 
-- (a) be signed physically by the controlled drug prescriber in his or her own handwriting; and
-- (b) be legible and indelible; and
-- (c) be dated with the date on which it was signed; and
-- (d) set out, or be stamped with, the address of the controlled drug prescriber; and
+- (a) *\[Revoked\]*
+- (b) *\[Revoked\]*
+- (c) be dated with the date on which it was issued; and
+- (d) set out the address of the controlled drug prescriber; and
 - (e) set out the surname, initials of the first names, and address of—
   - (i) the person to whom the controlled drug is intended to be administered; or
   - (ii) the person who has custody of the animal to which the controlled drug is intended to be administered; and
 - (f) if it is for a person who is under the age of 12 years, set out in words the age in years and months of that person; and
-- (g) bear the words “for dental treatment only”, if given by a dentist; and
-- (h) bear the words “for midwifery use only”, if given by a midwife; and
-- (i) bear the words “for animal treatment only”, if given by a veterinarian; and
+- (g) include the words “for dental treatment only”, if issued by a dentist; and
+- (h) include the words “for midwifery use only”, if issued by a midwife; and
+- (i) include the words “for animal treatment only”, if issued by a veterinarian; and
 - (j) set out the name of the controlled drug to be supplied; and
 - (k) not be in cipher, or abbreviated, otherwise than by abbreviations recognised in the British Pharmacopoeia, the British Pharmaceutical Codex, or other standard reference books on materia medica or pharmacy; and
 - (l) indicate the total amount of the controlled drug that may be sold or dispensed on the 1 occasion, or on each of the several occasions, authorised by that prescription; and
 - (m) set out the dose and frequency of the dose, or, in the case of a controlled drug for external use, directions for use; and
-- (n) where it prescribes an unusual dose, or what may be regarded as a dangerous dose, of any controlled drug, have the amount of the dose emphasised by being underlined, with the initials of the controlled drug prescriber set out in the margin opposite.
+- (n) where it prescribes an unusual dose, or what may be regarded as a dangerous dose, of any controlled drug, have the amount of the dose emphasised,—
+  - (i) in a paper form, by being underlined, with the initials of the controlled drug prescriber set out in the margin opposite; or
+  - (ii) in an electronic form, as required by the approved system.
+
+(4A) In addition, every prescription for a controlled drug in paper form must—
+
+- (a) be legible and indelible; and
+- (b) be signed physically by the controlled drug prescriber in their own handwriting.
+
+(4B) Any reference in these regulations that relates to including or recording anything in or on a prescription means, for an electronic prescription, including or recording it in the electronic records for the electronic prescription.
 
 (5) In this regulation,—
 
@@ -1040,8 +1070,26 @@ provided that a room shall be deemed to be attended—
 <details><summary>Amendment history</summary>
 
 - Regulation 29: replaced, on 1 July 2014, by [regulation 9](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156056) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 29(1)(a): replaced, on 22 December 2022, by [regulation 9(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(1)(b): replaced, on 22 December 2022, by [regulation 9(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 29(1A): revoked, on 18 December 2018, by [section 12(6)](../../../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518730) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Regulation 29(2): amended, on 22 December 2022, by [regulation 9(2)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(2): amended, on 22 December 2022, by [regulation 9(2)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 29(2): amended, on 31 January 2018, by [section 8(3)](../../../act/public/2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984433) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
+- Regulation 29(3): replaced, on 22 December 2022, by [regulation 9(3)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4)(a): revoked, on 22 December 2022, by [regulation 9(4)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4)(b): revoked, on 22 December 2022, by [regulation 9(4)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4)(c): amended, on 22 December 2022, by [regulation 9(5)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4)(d): amended, on 22 December 2022, by [regulation 9(6)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4)(g): amended, on 22 December 2022, by [regulation 9(7)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4)(g): amended, on 22 December 2022, by [regulation 9(7)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4)(h): amended, on 22 December 2022, by [regulation 9(7)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4)(h): amended, on 22 December 2022, by [regulation 9(7)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4)(i): amended, on 22 December 2022, by [regulation 9(7)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4)(i): amended, on 22 December 2022, by [regulation 9(7)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4)(n): replaced, on 22 December 2022, by [regulation 9(8)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4A): inserted, on 22 December 2022, by [regulation 9(9)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 29(4B): inserted, on 22 December 2022, by [regulation 9(9)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784031) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 
 </details>
 
@@ -1057,12 +1105,13 @@ provided that a room shall be deemed to be attended—
 
 (2) The following regulations do not apply to the extent that they are inconsistent with the terms of the licence in respect of anything done for the purpose of enabling compliance with the condition imposed on the licence:
 
-- (a) [regulation 21(2) to (5C)](#DLM55366):
+- (a) [regulation 21(2) to (5D)](#DLM55366):
 - (b) [regulation 29(4)(e), (f), (g), (h), (i), (m), and (n)](#DLM55901).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 30: replaced, on 1 July 2014, by [regulation 10](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156062) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 30(2)(a): amended, on 22 December 2022, by [regulation 10](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784032) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 
 </details>
 
@@ -1079,25 +1128,34 @@ provided that a room shall be deemed to be attended—
 
 (2) Subclause (1) is subject to [regulation 31A](#DLM6198227).
 
-(3) A person may not supply a controlled drug on an oral prescription more than once before receiving the written confirmation of that prescription under [regulation 34(4)](#DLM55937).
+(3) A person may not supply a controlled drug on an oral prescription more than once before receiving the confirmation of that prescription under [regulation 34(4)](#DLM55937).
 
-(4) On the first occasion of dispensing a prescription or, in the case of an oral prescription, on receipt of the written confirmation of that prescription, there must be written or stamped on the face of the prescription, above the signature of the controlled drug prescriber, in such manner and place that no part of the prescription is obliterated,—
+(4) On the first occasion of dispensing a prescription or, in the case of an oral prescription, on receipt of the confirmation of that prescription, there must be recorded in or on the prescription—
 
 - (a) the name of the proprietor of the business at which the prescription is dispensed; and
 - (b) the address of the premises from which the prescription is dispensed; and
 - (c) the date on which the prescription is dispensed.
 
-(5) On every subsequent occasion of dispensing a prescription, there must be written or stamped on the face or back of the prescription, in such manner and place that no part of the prescription is obliterated,—
+(5) On every subsequent occasion of dispensing a prescription, there must be recorded in or on the prescription—
 
 - (a) the name of the proprietor of the business at which the prescription is dispensed; and
 - (b) the address of the premises from which the prescription is dispensed; and
 - (c) the date on which the prescription, or any indicated part or portion of the prescription, is dispensed.
+
+(5A) If information is recorded on a paper prescription—
+
+- (a) under subclause (4), it must be written or stamped on the face or back of the prescription, above the signature of the controlled drug prescriber, in a manner and place that does not obscure any details of the prescription:
+- (b) under subclause (5), it must be written or stamped on the face or back of the prescription, in a manner and place that does not obscure any details of the prescription.
 
 (6) In this regulation, **oral prescription** means a prescription communicated under [regulation 34(1)](#DLM55937).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 31: replaced, on 1 July 2014, by [regulation 11](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156064) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 31(3): amended, on 22 December 2022, by [regulation 11(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784033) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31(4): amended, on 22 December 2022, by [regulation 11(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784033) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31(5): amended, on 22 December 2022, by [regulation 11(3)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784033) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31(5A): inserted, on 22 December 2022, by [regulation 11(4)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784033) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 
 </details>
 
@@ -1105,32 +1163,65 @@ provided that a room shall be deemed to be attended—
 
 #### 31A Exceptions to restrictions in regulation 31(1)
 
-(1) A medical practitioner or nurse practitioner who signs a prescription for a Class A controlled drug or a Class B controlled drug may direct on the prescription that the drug be supplied on 2 occasions at a specified interval, with—
+**Medical or nurse practitioners: prescriptions for Class A or Class B controlled drugs**
+
+(1) A medical practitioner or nurse practitioner who issues a prescription for a Class A controlled drug or a Class B controlled drug may direct in the prescription that the drug be supplied on 2 occasions at a specified interval, with—
 
 - (a) the first occasion being not more than 7 days after the date of prescription; and
 - (b) the second occasion being not more than 7 days after the termination of that interval.
 
 (2) In the case of a controlled drug supplied pursuant to a direction under subclause (1), the total quantity supplied, having regard to the dose and frequency of dose or the directions of the medical practitioner or nurse practitioner, must not be greater than a quantity sufficient for use for a period of 1 month.
 
-(3) A medical practitioner or nurse practitioner who signs a prescription for a Class C controlled drug may direct on the prescription that the drug be supplied on not more than 3 occasions, which, unless specified otherwise, are to be at monthly intervals.
+**Medical or nurse practitioners: prescriptions for Class C controlled drugs**
+
+(3) A medical practitioner or nurse practitioner who issues a prescription for a Class C controlled drug may direct in the prescription that the drug be supplied on not more than 3 occasions, which, unless specified otherwise, are to be at monthly intervals.
 
 (4) In the case of a controlled drug supplied pursuant to a direction under subclause (3), the total quantity supplied, having regard to the dose and frequency of dose or the directions of the medical practitioner or nurse practitioner, must not be greater than a quantity sufficient for use for a period of 3 months.
 
-(5) A midwife who signs a prescription for a controlled drug specified in [Schedule 1C](#DLM6198245) may direct on the prescription that the drug be supplied on 2 occasions at a specified interval, with—
+**Midwives: prescriptions for controlled drugs in Schedule 1C**
+
+(5) A midwife who issues a prescription for a controlled drug specified in [Schedule 1C](#DLM6198245) may direct in the prescription that the drug be supplied on 2 occasions at a specified interval, with—
 
 - (a) the first occasion being not more than 4 days after the date of the prescription; and
 - (b) the second occasion being not more than 4 days after the termination of that interval.
 
 (6) In the case of a controlled drug supplied pursuant to a direction under subclause (5), the total quantity supplied, having regard to the dose and frequency of dose or the directions of the midwife, must not be greater than a quantity sufficient for use for a period of 1 month.
 
-(7) If, for special reasons relating to the protection of the patient, or for the purpose of limiting the quantity of any controlled drug in the possession of any person, the controlled drug prescriber (not being a dentist or veterinarian) who signs a prescription directs on the prescription that the controlled drug is to be dispensed daily or at such other regular intervals as the controlled drug prescriber considers necessary for a specified period not exceeding 1 month, the controlled drug may be supplied on not more than the number of occasions indicated, and not more frequently than the intervals directed.
+**Certain controlled drug prescribers: electronic prescriptions for Class B controlled drugs**
+
+(6A) Despite subclauses (1), (2), (5), and (6), if a controlled drug prescriber (other than a dentist or veterinarian) issues an electronic prescription for a Class B controlled drug using an approved system under [regulation 29](#DLM55901), they may direct in the prescription that the drug be supplied on 3 or more occasions, which must be at monthly or shorter intervals.
+
+(6B) The controlled drug covered by the direction must not be supplied in a total quantity greater than is sufficient for 3 months of use, having regard to the amount and frequency of the dose or the direction.
+
+**Certain controlled drug prescribers: prescriptions to protect patients or limit quantities in possession**
+
+(7) If, for special reasons relating to the protection of the patient, or for the purpose of limiting the quantity of any controlled drug in the possession of any person, the controlled drug prescriber (not being a dentist or veterinarian) who issues a prescription directs in the prescription that the controlled drug is to be dispensed daily or at such other regular intervals as the controlled drug prescriber considers necessary for a specified period not exceeding 3 months, the controlled drug may be supplied on not more than the number of occasions indicated, and not more frequently than the intervals directed.
+
+**Supply by authorised persons to restricted persons**
 
 (8) If a Medical Officer of Health has issued to a person a notice under [section 25](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436488) of the Act that authorises him or her to supply a controlled drug for a restricted person on more than 2 occasions on any prescription, that person may supply the controlled drug in such quantity, at such frequency, and for such period as the notice specifies.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 31A: inserted, on 1 July 2014, by [regulation 11](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156064) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 31A(1) heading: inserted, on 22 December 2022, by [regulation 12(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(1): amended, on 22 December 2022, by [regulation 12(2)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(1): amended, on 22 December 2022, by [regulation 12(2)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 31A(2): amended, on 18 December 2018, by [section 12(7)](../../../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518730) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Regulation 31A(3) heading: inserted, on 22 December 2022, by [regulation 12(3)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(3): amended, on 22 December 2022, by [regulation 12(2)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(3): amended, on 22 December 2022, by [regulation 12(2)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(5) heading: inserted, on 22 December 2022, by [regulation 12(4)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(5): amended, on 22 December 2022, by [regulation 12(2)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(5): amended, on 22 December 2022, by [regulation 12(2)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(6A) heading: inserted, on 22 December 2022, by [regulation 12(5)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(6A): inserted, on 22 December 2022, by [regulation 12(5)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(6B): inserted, on 22 December 2022, by [regulation 12(5)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(7) heading: inserted, on 22 December 2022, by [regulation 12(5)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(7): amended, on 22 December 2022, by [regulation 12(6)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(7): amended, on 22 December 2022, by [regulation 12(6)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(7): amended, on 22 December 2022, by [regulation 12(6)(c)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(8) heading: inserted, on 22 December 2022, by [regulation 12(7)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 
 </details>
 
@@ -1138,35 +1229,43 @@ provided that a room shall be deemed to be attended—
 
 #### 32 Verification of prescriptions
 
-(1) No person may supply a controlled drug pursuant to a prescription purporting to be signed by a controlled drug prescriber, with whose signature the person is not acquainted, until the person has satisfied himself or herself that the signature is genuine.
+(1) No person may supply a controlled drug pursuant to a paper prescription purporting to be signed by a controlled drug prescriber, with whose signature the person is not acquainted, until the person has satisfied himself or herself that the signature is genuine.
 
 (2) No person may—
 
-- (a) alter any prescription appearing to be signed by a controlled drug prescriber that purports to authorise the supply of any controlled drug; or
-- (b) alter any prescription in such a manner that it purports to authorise the supply of any controlled drug.
+- (a) alter any paper or electronic prescription appearing to be signed or issued by a controlled drug prescriber that purports to authorise the supply of any controlled drug; or
+- (b) alter any paper or electronic prescription in such a manner that it purports to authorise the supply of any controlled drug.
 
-(3) However, subclause (2) does not apply to a controlled drug prescriber who, after signing a prescription, alters that prescription in his or her own handwriting and then signs the prescription again beside the alteration.
+(3) However, subclause (2) does not apply to a controlled drug prescriber who, after signing a paper prescription, alters that prescription in his or her own handwriting and then signs the prescription again beside the alteration.
 
-(4) A person authorised to deal in controlled drugs must keep a prescription purporting to authorise the supply of a controlled drug and notify immediately the officer in charge of the nearest Police station or the Medical Officer of Health if the person believes on reasonable grounds—
+(4) A person authorised to deal in controlled drugs must keep a prescription purporting to authorise the supply of a controlled drug and notify immediately the officer in charge of the nearest Police station or the Medical Officer of Health if the person believes on reasonable grounds,—
 
-- (a) that any signature purporting to be that of a controlled drug prescriber, and appearing on the prescription, is not genuine; or
-- (b) that the prescription has been altered by an unauthorised person.
+- (a) for a paper prescription, that any signature purporting to be that of a controlled drug prescriber, and appearing on the prescription, is not genuine; or
+- (b) for a paper or electronic prescription, that the prescription has been altered by an unauthorised person.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 32: replaced, on 11 October 2001, by regulation 15 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 32(1): amended, on 22 December 2022, by [regulation 13(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784035) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 32(1): amended, on 1 July 2014, by [regulation 12(1)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156068) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 32(2)(a): amended, on 22 December 2022, by [regulation 13(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784035) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 32(2)(a): amended, on 22 December 2022, by [regulation 13(3)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784035) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 32(2)(a): amended, on 1 July 2014, by [regulation 12(2)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156068) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 32(2)(b): amended, on 22 December 2022, by [regulation 13(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784035) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 32(3): replaced, on 1 July 2014, by [regulation 12(3)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156068) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 32(3): amended, on 22 December 2022, by [regulation 13(4)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784035) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 32(4): amended, on 22 December 2022, by [regulation 13(5)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784035) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 32(4)(a): amended, on 22 December 2022, by [regulation 13(6)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784035) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 32(4)(a): amended, on 1 July 2014, by [regulation 12(1)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156068) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 32(4)(b): amended, on 22 December 2022, by [regulation 13(7)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784035) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 
 </details>
 
 <a id="DLM55936"></a>
 
-#### 33 Retention of prescriptions
+#### 33 Retention of paper prescriptions
 
-(1) No person shall supply any controlled drug (other than a Class C controlled drug) pursuant to any written prescription except on condition that the prescription is retained by him or her.
+(1) No person shall supply any controlled drug (other than a Class C controlled drug) pursuant to any paper prescription except on condition that the prescription is retained by him or her.
 
 (2) Every person so supplying any such controlled drug shall retain the prescription for a period of 4 years from the date on which the controlled drug is supplied, or, if the controlled drug is supplied pursuant to the same prescription on more than 1 occasion, from the last of the dates on which it is so supplied. All such prescriptions shall be retained on the premises in an orderly and consecutive manner, and shall at all times be available to any constable or any officer, who may inspect them and make copies thereof:
 
@@ -1174,6 +1273,8 @@ provided that, if the proprietor of the business from which the controlled drug 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 33 heading: amended, on 22 December 2022, by [regulation 14(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784036) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 33(1): amended, on 22 December 2022, by [regulation 14(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784036) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Section 33(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1188,14 +1289,14 @@ provided that, if the proprietor of the business from which the controlled drug 
 
 (3) Immediately after communicating an oral prescription, a prescriber must—
 
-- (a) prepare a prescription in accordance with the requirements of [regulation 29](#DLM55901) confirming the oral prescription; and
-- (b) endorse the prescription with—
+- (a) issue a prescription in paper or electronic form in accordance with the requirements of [regulation 29](#DLM55901) confirming the oral prescription; and
+- (b) include in the prescription—
   - (i) a statement to the effect that the prescription is intended only as confirmation of the oral prescription; and
   - (ii) the date of the oral prescription.
 
-(4) Not later than 2 business days after the date of the oral prescription, the prescriber must deliver the prescription to the pharmacist to whom the oral prescription was communicated.
+(4) Not later than 2 business days after the date of the oral prescription, the prescriber must deliver the paper prescription, or transmit the electronic prescription, to the pharmacist to whom the oral prescription was communicated.
 
-(5) After delivery of the prescription in accordance with subclause (4), the prescription and the pharmacist are subject to all provisions in these regulations relating to prescriptions for the supply of controlled drugs and to the duties of persons in respect of such prescriptions.
+(5) After delivery or transmission of the prescription in accordance with subclause (4), the prescription and the pharmacist are subject to all provisions in these regulations relating to prescriptions for the supply of controlled drugs and to the duties of persons in respect of such prescriptions.
 
 (6) In this regulation, **prescriber** means any of the following persons:
 
@@ -1208,6 +1309,10 @@ provided that, if the proprietor of the business from which the controlled drug 
 <details><summary>Amendment history</summary>
 
 - Regulation 34: replaced, on 1 July 2014, by [regulation 13](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156069) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 34(3)(a): amended, on 22 December 2022, by [regulation 15(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784037) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 34(3)(b): amended, on 22 December 2022, by [regulation 15(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784037) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 34(4): amended, on 22 December 2022, by [regulation 15(3)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784037) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 34(5): amended, on 22 December 2022, by [regulation 15(4)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784037) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 
 </details>
 
@@ -1249,7 +1354,7 @@ provided that subclause (2)(a) shall not apply to any such authority, order, or 
 
 #### 36 Special provisions for hospitals
 
-(1) Where a controlled drug is required for the treatment of a patient for the time being maintained in a hospital or other institution, the medical practitioner, nurse practitioner, midwife, designated prescriber nurse, or designated prescriber pharmacist attending the patient may, instead of writing a prescription, enter on the patient's chart, or other clinical record appertaining to the patient, the particulars required by [regulation 29(4)(c), (j), and (m)](#DLM55901), in the manner required and subject to the limitations imposed by paragraphs (a), (b), (k), and (n) of that subclause, and such entry shall have the same effect as a prescription.
+(1) Where a controlled drug is required for the treatment of a patient for the time being maintained in a hospital or other institution, the medical practitioner, nurse practitioner, midwife, designated prescriber nurse, or designated prescriber pharmacist attending the patient may, instead of issuing a prescription, enter on the patient's chart, or other clinical record appertaining to the patient, the particulars required by [regulation 29(4)(c), (j), and (m)](#DLM55901), in the manner required and subject to the limitations imposed by [regulation 29(4)(k) and (n) and (4A)(a) and (b)](#DLM55901), and such entry shall have the same effect as a prescription.
 
 (2) In the case of a maternity hospital, the medical superintendent, if any, may generally, and any medical practitioner, nurse practitioner, midwife, designated prescriber nurse, or designated prescriber pharmacist attending a patient may in relation to any patient or patients attended by him or her, by an instruction in writing recorded in a book set aside for the purpose containing the same particulars and written in the like manner as are required in the case of an entry under subclause (1), authorise the administration, in the absence of complications requiring the presence of a medical practitioner or midwife, of a controlled drug (being a controlled drug that, if there is no medical superintendent of the hospital, the manager of the hospital is authorised to possess) to a maternity patient between the commencement and the termination of labour.
 
@@ -1257,6 +1362,8 @@ provided that subclause (2)(a) shall not apply to any such authority, order, or 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 36(1): amended, on 22 December 2022, by [regulation 16(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784038) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 36(1): amended, on 22 December 2022, by [regulation 16(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784038) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 36(1): amended, on 1 July 2014, by [regulation 15](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156074) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 36(1): amended, on 11 October 2001, by regulation 18(1) of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 36(2): amended, on 1 July 2014, by [regulation 15](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156074) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
@@ -1441,7 +1548,7 @@ provided that—
 
 #### 48 Exemptions from Part 6
 
-(1) Nothing in this Part shall apply in relation to the acquisition, possession, supply, or administration of any Class C controlled drug by a person to whom any of paragraphs (a), (b), and (f) of subsection (2) of [section 8](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act applies.
+(1) Nothing in this Part shall apply in relation to the acquisition, possession, supply, or administration of any Class C controlled drug by a person to whom any of [section 8(1)(a), (b), and (f)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act applies.
 
 (2) Nothing in this Part shall apply in respect of any exempted drug, or any controlled drug for the time being named or described in any of [Parts 2 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436727) of Schedule 3 of the Act.
 
@@ -1449,6 +1556,7 @@ provided that—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 48(1): amended, on 22 December 2022, by [regulation 17](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784039) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 48(2): replaced, on 3 January 1980, by regulation 5(1) of the Misuse of Drugs Regulations 1977, Amendment No 3 (SR 1979/274).
 - Regulation 48(3): revoked, on 18 December 2018, by [section 12(8)](../../../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518730) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 
@@ -1622,13 +1730,14 @@ Triazolam
 
 <a id="DLM5461161"></a>
 
-## Schedule 1B Controlled drugs that designated pharmacist prescribers may prescribe
+## Schedule 1B Controlled drugs that designated prescriber pharmacists may prescribe
 
 [r 12A(1)(b)](#DLM55345)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1B: inserted, on 4 July 2013, by [regulation 16](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227723) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
+- Schedule 1B heading: amended, on 22 December 2022, by [regulation 19(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784041) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Schedule 1B heading: amended, on 20 September 2016, by [regulation 7](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870429) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
 
 </details>
@@ -1786,6 +1895,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Misuse of Drugs Amendment Regulations 2022](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784020) (SL 2022/303)
 
 Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93): [Part 3](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666216)
 
