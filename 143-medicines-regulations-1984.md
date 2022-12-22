@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2022-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 22 December 2022
 
 David Beattie, Governor-General
 
@@ -1090,18 +1090,20 @@ tricyclic, tetracyclic, and analogous antidepressants.
 
 <a id="DLM96532"></a>
 
-#### 40A Urgently required prescriptions of prescription medicines may be communicated orally if later confirmed in writing
+#### 40A Urgently required prescriptions of prescription medicines may be communicated orally if later confirmed
 
 (1) Where an authorised prescriber or veterinarian finds it necessary to do so, he or she may communicate orally to a pharmacist to whom he or she is known personally (whether in the pharmacist's presence or by speaking to the pharmacist on the telephone) a prescription relating to a prescription medicine that the authorised prescriber or veterinarian requires urgently.
 
-(2) Within 7 days after a communication made by an authorised prescriber or veterinarian to a pharmacist under subclause (1), the authorised prescriber or veterinarian must forward to the pharmacist a written prescription confirming the oral communication.
+(2) Within 7 days after a communication made by an authorised prescriber or veterinarian to a pharmacist under subclause (1), the authorised prescriber or veterinarian must issue a prescription in paper or electronic form that confirms the oral communication and forward or transmit the prescription to the pharmacist.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 40A: inserted, on 11 October 2001, by [regulation 11](../2001/232-medicines-amendment-regulations-2001.md#DLM69571) of the Medicines Amendment Regulations 2001 (SR 2001/232).
+- Regulation 40A heading: amended, on 22 December 2022, by [regulation 4(1)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784260) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
 - Regulation 40A(1): amended, on 1 August 2011, by [regulation 17](../2011/245-medicines-amendment-regulations-2011.md#DLM3831949) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 40A(1): amended, on 1 October 2005, by [regulation 10(1)](../2005/255-medicines-amendment-regulations-2005.md#DLM347893) of the Medicines Amendment Regulations 2005 (SR 2005/255).
 - Regulation 40A(1): amended, on 1 October 2005, by [regulation 10(2)](../2005/255-medicines-amendment-regulations-2005.md#DLM347893) of the Medicines Amendment Regulations 2005 (SR 2005/255).
+- Regulation 40A(2): amended, on 22 December 2022, by [regulation 4(2)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784260) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
 - Regulation 40A(2): amended, on 1 August 2011, by [regulation 17](../2011/245-medicines-amendment-regulations-2011.md#DLM3831949) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 40A(2): amended, on 1 October 2005, by [regulation 10(3)](../2005/255-medicines-amendment-regulations-2005.md#DLM347893) of the Medicines Amendment Regulations 2005 (SR 2005/255).
 - Regulation 40A(2): amended, on 1 October 2005, by [regulation 10(4)](../2005/255-medicines-amendment-regulations-2005.md#DLM347893) of the Medicines Amendment Regulations 2005 (SR 2005/255).
@@ -1112,10 +1114,12 @@ tricyclic, tetracyclic, and analogous antidepressants.
 
 #### 41 Form of prescription
 
-Every prescription given under these regulations shall—
+(1) A prescription issued or given under these regulations must be in paper or electronic form.
 
-- (a) be legibly and indelibly printed; and
-- (b) be signed personally by the prescriber with his usual signature (not being a facsimile or other stamp), and dated; and
+(2) Every prescription must—
+
+- (a) *\[Revoked\]*
+- (b) be dated with the date on which it was issued; and
 - (c) set out the following information in relation to the prescriber:
   - (i) the prescriber's full name; and
   - (ii) the full street address of the prescriber's place of work or, in the absence of the prescriber having a place of work, the postal address of the prescriber; and
@@ -1134,13 +1138,32 @@ Every prescription given under these regulations shall—
 
     “Not for human use”.
 
+(3) A paper prescription must—
+
+- (a) be legible and indelible; and
+- (b) be signed physically by the prescriber in their own handwriting.
+
+(4) An electronic prescription must be completed using, and transmitted through, an approved system.
+
+(5) Any reference in these regulations that relates to including or recording anything in or on a prescription means, for an electronic prescription, including or recording it in the electronic records for the electronic prescription.
+
+(6) In this regulation, **approved system** means a system approved by the Director-General by notice in the *Gazette*.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 41(c): substituted, on 1 December 2011, by [regulation 18(1)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
-- Regulation 41(d)(i): substituted, on 1 December 2011, by [regulation 18(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
-- Regulation 41(f): substituted, on 1 December 2011, by [regulation 18(3)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
-- Regulation 41(i): revoked, on 1 December 2011, by [regulation 18(4)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
-- Regulation 41(j)(i): substituted, on 1 December 2011, by [regulation 18(5)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 41(1): inserted, on 22 December 2022, by [regulation 5(1)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784262) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 41(2): amended, on 22 December 2022, by [regulation 5(2)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784262) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 41(2)(a): revoked, on 22 December 2022, by [regulation 5(3)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784262) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 41(2)(b): replaced, on 22 December 2022, by [regulation 5(3)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784262) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 41(2)(c): substituted, on 1 December 2011, by [regulation 18(1)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 41(2)(d)(i): substituted, on 1 December 2011, by [regulation 18(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 41(2)(f): substituted, on 1 December 2011, by [regulation 18(3)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 41(2)(i): revoked, on 1 December 2011, by [regulation 18(4)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 41(2)(j)(i): substituted, on 1 December 2011, by [regulation 18(5)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831950) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 41(3): inserted, on 22 December 2022, by [regulation 5(4)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784262) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 41(4): inserted, on 22 December 2022, by [regulation 5(4)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784262) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 41(5): inserted, on 22 December 2022, by [regulation 5(4)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784262) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 41(6): inserted, on 22 December 2022, by [regulation 5(4)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784262) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
 
 </details>
 
@@ -1161,15 +1184,15 @@ Every prescription given under these regulations shall—
 
 (3) Every person dispensing a prescription relating to a prescription medicine must comply with the following requirements:
 
-- (a) if the prescription has been communicated orally under [regulation 40A(1)](#DLM96532), the prescription must not be dispensed on more than 1 occasion before the pharmacist has received the written confirmation of the prescription, as required by regulation 40A(2):
+- (a) if the prescription has been communicated orally under [regulation 40A(1)](#DLM96532), the prescription must not be dispensed on more than 1 occasion before the pharmacist has received the confirmation of the prescription, as required by regulation 40A(2):
 - (b) the following information must be recorded on the prescription:
   - (i) the name and address of the proprietor of the business at which the prescription is dispensed; and
   - (ii) the date on which the prescription is dispensed; and
   - (iii) the quantity of medicine dispensed; and
   - (iv) a unique identifying number or code for the prescription:
-- (c) a prescription for a medicine other than an oral contraceptive must not be dispensed on any occasion after 6 months have elapsed from the date on which it was printed or, if given under [regulation 40A(1)](#DLM96532), communicated orally:
-- (d) a prescription for a medicine that is an oral contraceptive must not be dispensed on any occasion after 9 months have elapsed from the date on which it was printed or, if given under [regulation 40A(1)](#DLM96532), communicated orally:
-- (e) every prescription must be retained for a period of 3 years by the pharmacist on the premises on which it was dispensed or at a place approved by the Medical Officer of Health and must be kept in an orderly and consecutive manner so as to be readily available for inspection.
+- (c) a prescription for a medicine other than an oral contraceptive must not be dispensed on any occasion after 6 months have elapsed from the date on which the prescription was issued or, if given under [regulation 40A(1)](#DLM96532), communicated orally:
+- (d) a prescription for a medicine that is an oral contraceptive must not be dispensed on any occasion after 9 months have elapsed from the date on which the prescription was issued or, if given under [regulation 40A(1)](#DLM96532), communicated orally:
+- (e) every paper prescription must be retained for a period of 3 years by the pharmacist on the premises on which it was dispensed or at a place approved by the Medical Officer of Health and must be kept in an orderly and consecutive manner so as to be readily available for inspection.
 
 (4) If an authorised prescriber or a veterinarian refers in a prescription to a medicine by its trade mark or trade name, or by reference to the name of its manufacturer, a pharmacist may supply an alternative brand of medicine, provided that—
 
@@ -1178,7 +1201,8 @@ Every prescription given under these regulations shall—
 - (c) the substituted brand is in the same dose form and strength as the prescribed brand; and
 - (d) there is no clinical reason why the substituted brand should not be supplied; and
 - (e) the pharmacist records the brand substitution on the prescription; and
-- (f) the pharmacist signs and dates the prescription; and
+- (f) the pharmacist dates the prescription; and
+- (fa) for a paper prescription, the pharmacist signs the prescription; and
 - (g) the pharmacist informs the patient of the brand substitution.
 
 (5) This regulation is subject to [regulation 43](#DLM96551).
@@ -1192,7 +1216,13 @@ Every prescription given under these regulations shall—
 - Regulation 42(1A): inserted, on 19 December 2002, by [regulation 4(2)](../2002/374-medicines-amendment-regulations-no-2-2002.md#DLM170162) of the Medicines Amendment Regulations (No 2) 2002 (SR 2002/374).
 - Regulation 42(2): amended, on 1 August 2011, by [regulation 19(1)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831951) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 42(3): substituted, on 1 August 2011, by [regulation 19(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831951) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 42(3)(a): amended, on 22 December 2022, by [regulation 6(1)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784263) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 42(3)(c): amended, on 22 December 2022, by [regulation 6(2)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784263) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 42(3)(d): amended, on 22 December 2022, by [regulation 6(2)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784263) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 42(3)(e): amended, on 22 December 2022, by [regulation 6(3)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784263) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
 - Regulation 42(4): substituted, on 1 August 2011, by [regulation 19(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831951) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 42(4)(f): amended, on 22 December 2022, by [regulation 6(4)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784263) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 42(4)(fa): inserted, on 22 December 2022, by [regulation 6(5)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784263) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
 - Regulation 42(5): added, on 1 August 2011, by [regulation 19(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831951) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 
 </details>
@@ -5700,6 +5730,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Medicines Amendment Regulations (No 2) 2022](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784254) (SL 2022/304)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
