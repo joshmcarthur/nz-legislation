@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2022-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 23 December 2022
 
 **Former title:** Family Courts Rules 2002
 
@@ -228,7 +228,7 @@ A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014
 
 (1) In these rules, unless the context otherwise requires,—
 
-**address for service**, in relation to any party, means the address of a place in New Zealand at which any document may be left for, or sent to, that party in accordance with these rules or, if the party is a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the address of a place in New Zealand or Australia that, under [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant's address for service for the proceeding
+**address for service**, in relation to any party, means the address of a place in New Zealand at which any document may be left for, or sent or transmitted to, that party in accordance with these rules or, if the party is a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the address of a place in New Zealand or Australia that, under [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant's address for service for the proceeding
 
 **application** means an application (other than an interlocutory application) under a family law Act
 
@@ -341,6 +341,7 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Rule 8(1) **address for service**: amended, on 23 December 2022, by [rule 4](../2022/344-family-court-amendment-rules-2022.md#LMS795633) of the Family Court Amendment Rules 2022 (SL 2022/344).
 - Rule 8(1) **address for service**: amended, on 11 October 2013, by [rule 4](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499138) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Rule 8(1) **approved organisation**: inserted, on 1 July 2019, by [rule 5(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **authorised approved organisation**: inserted, on 1 July 2019, by [rule 5(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -427,16 +428,13 @@ A requirement imposed on a Registrar by these rules to do a thing is a requireme
 
 (4) An order made by a Judge may be signed by a Registrar in his or her own name and description.
 
-(5) In the event that there is an emergency in the area in which a court office is situated and an order made by a Registrar or Judge in that office is to be transmitted electronically, a Registrar of the office, or any other office, may sign the order electronically if the electronic signature—
-
-- (a) adequately identifies the Registrar; and
-- (b) is as reliable as is appropriate given the purpose for which, and the circumstances in which, the signature is required.
+(5) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Rule 12(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 12(2)(a): amended, on 1 July 2005, by [rule 4](../2005/101-family-courts-amendment-rules-2005.md#DLM326610) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 12(5): inserted, on 5 June 2020, by [rule 5](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349051) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 12(5): revoked, on 23 December 2022, by [rule 5](../2022/344-family-court-amendment-rules-2022.md#LMS795634) of the Family Court Amendment Rules 2022 (SL 2022/344).
 
 </details>
 
@@ -1876,26 +1874,26 @@ If a document is the first document filed by, or on behalf of, a party in any pa
 (1) Any document may be presented for filing at a court office by—
 
 - (a) delivering it to a Registrar by hand; or
-- (b) sending it to the court office by prepaid post.
+- (b) sending it to the court office by prepaid post; or
+- (c) sending it to an electronic system used by the court.
 
-(2) If the document is an application made without notice or a document required or permitted by a family law Act or these rules to be filed with that kind of application, the document may be presented for filing at a court office—
+(2) If there is an emergency in the area in which a court office is situated and the Registrar is satisfied that presenting a document for filing in the court office in the way specified in subclause (1)(a) or (b) would cause, or risk causing, disruption to the orderly and safe dispatch of court business, the Registrar may require that the document be presented for filing in the court office in the way specified in subclause (1)(c).
 
-- (a) by either of the ways specified in subclause (1); or
-- (b) by sending it to an electronic system used by the court.
+(2A) *\[Revoked\]*
 
-(2A) If there is an emergency in the area in which a court office is situated and a Registrar is satisfied that presenting a document for filing at the court office in either of the ways specified in subclause (1) would cause, or risk causing, disruption to the orderly and safe dispatch of court business, the Registrar may require that the document be presented for filing in the court office by sending it to an electronic system used by the court.
+(3) Subclause (4) applies if any document that is presented for filing under subclause (1)(c) or (2) contains a signature or other mark or writing that the person responsible for the inclusion of that signature or other mark or writing in the document intends to convey their authorisation, certification, endorsement, or authentication of any matter contained within the document copied.
 
-(3) Where a document has been presented for filing in accordance with subclause (2)(b), a Registrar may require that document to also be presented for filing in either of the ways specified in subclause (1).
-
-(4) If a document has been presented for filing in accordance with subclause (2A), a Registrar may require the document to be subsequently presented for filing in either of the ways specified in subclause (1).
+(4) In respect of a document to which this subclause applies, despite any provision in these rules, or in any enactment, regulation, or rule of law to the contrary, that document, and any matter contained within it, is deemed to have been sufficiently authorised, certified, authenticated, signed, or otherwise endorsed for the purposes of these rules as if the original document had been filed.
 
 <details><summary>Amendment history</summary>
 
 - Rule 76: replaced, on 1 March 2014, by [rule 6](../2014/3-family-courts-amendment-rules-2014.md#DLM5883470) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 76(1)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 76(2A): inserted, on 5 June 2020, by [rule 6(1)](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349052) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
-- Rule 76(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 76(4): inserted, on 5 June 2020, by [rule 6(2)](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349052) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 76(1)(c): inserted, on 23 December 2022, by [rule 6(1)](../2022/344-family-court-amendment-rules-2022.md#LMS795635) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 76(2): replaced, on 23 December 2022, by [rule 6(2)](../2022/344-family-court-amendment-rules-2022.md#LMS795635) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 76(2A): revoked, on 23 December 2022, by [rule 6(2)](../2022/344-family-court-amendment-rules-2022.md#LMS795635) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 76(3): replaced, on 23 December 2022, by [rule 6(3)](../2022/344-family-court-amendment-rules-2022.md#LMS795635) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 76(4): replaced, on 23 December 2022, by [rule 6(3)](../2022/344-family-court-amendment-rules-2022.md#LMS795635) of the Family Court Amendment Rules 2022 (SL 2022/344).
 
 </details>
 
@@ -2639,6 +2637,7 @@ SR 1981/261 [r 39](../1981/261-family-proceedings-rules-1981.md#DLM76347)
 (2) A document not required by a family law Act or these rules to be served on a person in a particular manner may be served on the person—
 
 - (a) by personal service on the person (*see* [rules 105 to 113](#DLM145608)); or
+- (ab) by transmitting a copy to the person’s electronic address for service (*see* [rule 113A](#LMS805960)); or
 - (b) by service on a lawyer on behalf of the person (*see* [rule 114](#DLM145628)); or
 - (c) by service at the person's address for service (*see* [rules 115 to 121](#DLM145630)); or
 - (ca) if a defendant has been served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 with an initiating document for the proceeding, by sending the document to an address for service of the person to be served; or
@@ -2653,6 +2652,7 @@ SR 1992/109 [rr 214(1)(a)–(c), (2)](https://github.com/joshmcarthur/nz-legisla
 
 <details><summary>Amendment history</summary>
 
+- Rule 102(2)(ab): inserted, on 23 December 2022, by [rule 7](../2022/344-family-court-amendment-rules-2022.md#LMS795636) of the Family Court Amendment Rules 2022 (SL 2022/344).
 - Rule 102(2)(ca): inserted, on 11 October 2013, by [rule 8](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499144) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Rule 102(2)(ca): amended, on 1 September 2017, by [rule 7](../2017/189-family-court-amendment-rules-2017.md#DLM7377212) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 102(2)(f): amended, on 7 August 2008, by [rule 14](../2008/207-family-courts-amendment-rules-2008.md#DLM1425822) of the Family Courts Amendment Rules 2008 (SR 2008/207).
@@ -2709,12 +2709,15 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (iii) [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232):
 - (b) a summons issued under any of these rules or a family law Act referred to in paragraph (a).
 
+(1A) *But see* [rule 113A](#LMS805960) (which allows a document specified in subclause (1) to be served electronically by certain persons if an electronic address for service has been provided for the purpose of receiving service of the document).
+
 (2) This rule does not limit any requirement in any other of these rules or a family law Act that a document be served by personal service on the person to be served.
 
 <details><summary>Amendment history</summary>
 
 - Rule 105(1)(a)(i): amended, on 1 July 2019, by [rule 30](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194001) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 105(1)(a)(iii): replaced, on 1 July 2005, by [rule 14](../2005/101-family-courts-amendment-rules-2005.md#DLM326620) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 105(1A): inserted, on 23 December 2022, by [rule 8](../2022/344-family-court-amendment-rules-2022.md#LMS795637) of the Family Court Amendment Rules 2022 (SL 2022/344).
 
 </details>
 
@@ -2800,20 +2803,13 @@ SR 1989/295 [r 37(1)(b)](../1989/295-children-young-persons-and-their-families-r
 
 #### 107A Personal service during emergency
 
-(1) Despite [rule 107](#DLM145615), personal service of a document may be effected during an emergency by transmitting a copy of the document to an electronic address of the recipient.
-
-(2) The electronic address must be known by the person effecting service to be an electronic address regularly used by the recipient.
-
-(3) In this rule, **recipient**—
-
-- (a) means the person to be served; and
-- (b) includes the person’s representative referred to in [rule 107(3)(a), (4), or (5)](#DLM145615).
-
 <details><summary>Amendment history</summary>
 
-- Rule 107A: inserted, on 5 June 2020, by [rule 7](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349055) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 107A: revoked, on 23 December 2022, by [rule 9](../2022/344-family-court-amendment-rules-2022.md#LMS795638) of the Family Court Amendment Rules 2022 (SL 2022/344).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM145616"></a>
 
@@ -2904,6 +2900,28 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 - Rule 113: replaced, on 1 July 2014, by [rule 11](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095321) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 113 heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 113: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+### Service: By transmission to electronic address for service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 December 2022, by [rule 10](../2022/344-family-court-amendment-rules-2022.md#LMS795641) of the Family Court Amendment Rules 2022 (SL 2022/344).
+
+</details>
+
+<a id="LMS805960"></a>
+
+#### 113A Service by transmission to electronic address for service
+
+(1) Despite [rule 105(1)](#DLM145608), a document specified in paragraph (a) or (b) of that provision may be served electronically by transmitting a copy of the document to an electronic address for service that the person to be served has provided for the purpose of receiving the document.
+
+(2) A document may be served electronically in accordance with subclause (1) only by a person described in [rule 106(1)(a), (aa), (ab), or (c)](#DLM145610).
+
+<details><summary>Amendment history</summary>
+
+- Rule 113A: inserted, on 23 December 2022, by [rule 10](../2022/344-family-court-amendment-rules-2022.md#LMS795641) of the Family Court Amendment Rules 2022 (SL 2022/344).
 
 </details>
 
@@ -3260,17 +3278,17 @@ SR 1981/261 [r 44(2), (3)](../1981/261-family-proceedings-rules-1981.md#DLM76356
 
 <a id="LMS353214"></a>
 
-#### 127A Proof of personal service by electronic transmission during emergency
+#### 127A Proof of service by transmission to electronic address for service
 
-Despite [rule 127](#DLM145648), if during an emergency personal service of a document is effected by electronic transmission under [rule 107A](#LMS353211), service of the document is treated as being effected on the recipient at the time the document was sent, and in proving service it is sufficient to prove that—
+If service of a document is effected by transmission to an electronic address for service under [rule 113A](#LMS805960), service of the document is treated as being effected on the person to be served (the **recipient**) at the time the document was sent, and in proving service it is sufficient to prove that—
 
-- (a) the document was properly addressed to the recipient’s electronic address; and
-- (b) at the time of service, the recipient regularly used that electronic address; and
-- (c) the document was sent to that address.
+- (a) the document was properly addressed to the recipient’s electronic address for service; and
+- (b) the electronic address for service was provided by the recipient for the purpose of receiving the document; and
+- (c) the document was transmitted to that address.
 
 <details><summary>Amendment history</summary>
 
-- Rule 127A: inserted, on 5 June 2020, by [rule 8](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349057) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 127A: replaced, on 23 December 2022, by [rule 11](../2022/344-family-court-amendment-rules-2022.md#LMS795644) of the Family Court Amendment Rules 2022 (SL 2022/344).
 
 </details>
 
@@ -4979,17 +4997,14 @@ SR 1992/109 [r 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) the date on which, under [rule 197(3) or (4)](#DLM146746), the judgment is given; and
 - (b) the date on which it is sealed.
 
-(4) In the event that there is an emergency in the area in which a court office is situated and a judgment given in that office is to be transmitted electronically, a Registrar of the office, or any other office, may seal the judgment electronically if the electronic seal—
-
-- (a) adequately identifies the Registrar; and
-- (b) is as reliable as is appropriate given the purpose for which, and the circumstances in which, the seal is required.
+(4) *\[Revoked\]*
 
 SR 1992/109 [rr 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [290(3), (4),](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) [531](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 198(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 198(4): inserted, on 5 June 2020, by [rule 10](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349062) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 198(4): revoked, on 23 December 2022, by [rule 12](../2022/344-family-court-amendment-rules-2022.md#LMS795645) of the Family Court Amendment Rules 2022 (SL 2022/344).
 
 </details>
 
@@ -5174,6 +5189,25 @@ A document (including an order or direction) that is to be transmitted electroni
 <details><summary>Amendment history</summary>
 
 - Rule 206A: inserted, on 1 September 2017, by [rule 21](../2017/189-family-court-amendment-rules-2017.md#DLM7377227) of the Family Court Amendment Rules 2017 (LI 2017/189).
+
+</details>
+
+<a id="LMS806284"></a>
+
+#### 206B Electronic transmission of judgment by Registrar
+
+A judgment that is to be transmitted to an electronic address may be—
+
+- (a) signed electronically by a Registrar, if the electronic signature—
+  - (i) adequately identifies the Registrar; and
+  - (ii) is as reliable as is appropriate given the purpose for which, and the circumstances in which, the signature is required; and
+- (b) sealed electronically by a Registrar, if the electronic seal—
+  - (i) adequately identifies the Registrar; and
+  - (ii) is as reliable as is appropriate given the purpose for which, and the circumstances in which, the seal is required.
+
+<details><summary>Amendment history</summary>
+
+- Rule 206B: inserted, on 23 December 2022, by [rule 13](../2022/344-family-court-amendment-rules-2022.md#LMS795647) of the Family Court Amendment Rules 2022 (SL 2022/344).
 
 </details>
 
@@ -22854,6 +22888,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Family Court Amendment Rules 2022](../2022/344-family-court-amendment-rules-2022.md#LMS795626) (SL 2022/344)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
