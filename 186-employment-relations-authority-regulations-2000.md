@@ -10,9 +10,9 @@ gazetted: "2000-09-21"
 
 # Employment Relations Authority Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/186/en/2020-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/186/en/2022-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2020
+**Version as at:** 30 December 2022
 
 Michael Hardie Boys, Governor-General
 
@@ -22,13 +22,19 @@ At Wellington this 18th day of September 2000
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) and [section 98](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS296917) of the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+<details><summary>Amendment history</summary>
+
+- Enacting statement: amended, on 30 December 2022, by [regulation 4](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777314) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
 
 **Regulations**
 
@@ -56,6 +62,8 @@ These regulations come into force on 2 October 2000.
 
 **Authority** means the Employment Relations Authority established by [section 156](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60932) of the Act
 
+**bargaining notice** means a bargaining notice provided to the Authority with an application for approval to initiate bargaining for an occupational contract (*see* [section 36(3)](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS296881) of the Screen Industry Workers Act 2022), and published by the Authority on an Internet site in accordance with [section 38(2)(a)](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS296883) of that Act
+
 **court** means the Employment Court established by [section 186](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60981) of the Act
 
 **officer of the Authority** means any employee of the department designated by the chief executive under [section 185](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60979) of the Act to act as an officer of the Authority
@@ -69,14 +77,18 @@ These regulations come into force on 2 October 2000.
 
 (2) In these regulations, unless the context otherwise requires,—
 
-- (a) a word or expression defined in the Act has the same meaning as it has in the Act:
+- (a) any word or expression that is defined in the Act or the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341), and that is used, but not defined, in these regulations—
+  - (i) has the same meaning as in the Act, for the purpose of any matter that relates to the Act; and
+  - (ii) has the same meaning as in the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341), for the purpose of any matter that relates to the Screen Industry Workers Act 2022:
 - (b) a reference to a numbered form is a reference to the form so numbered in [Schedule 1](#DLM8240).
 
 SR 1991/227 r 2
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **bargaining notice**: inserted, on 30 December 2022, by [regulation 5(1)](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777317) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
 - Regulation 3(1) **overseas party**: inserted, on 10 December 2004, by [regulation 3](../2004/423-employment-relations-authority-amendment-regulations-2004.md#DLM302146) of the Employment Relations Authority Amendment Regulations 2004 (SR 2004/423).
+- Regulation 3(2)(a): replaced, on 30 December 2022, by [regulation 5(2)](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777317) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
 
 </details>
 
@@ -87,12 +99,19 @@ SR 1991/227 r 2
 (1) These regulations are not to be strictly interpreted or applied, but are to be interpreted and applied in a way that best enables the Authority—
 
 - (a) to support successful employment relationships and the good faith obligations that underpin them; and
+- (aa) to support successful workplace relationships under the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341) and the good faith obligations that underpin them; and
 - (b) to determine the substantial merits of any case, without regard to technicalities; and
 - (c) to deliver speedy, informal, and practical justice to the parties to any matter before it.
 
 (2) Subclause (1) does not limit the power of the Authority to give, in relation to any case before it, any directions that are necessary or expedient in the circumstances of the case.
 
 SR 1991/227 r 3
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1)(aa): inserted, on 30 December 2022, by [regulation 6](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777318) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
 
 ### Commencement of proceedings
 
@@ -107,12 +126,12 @@ SR 1991/227 r 3
 
 (2) A person commences proceedings by lodging with an officer of the Authority an application that complies with these regulations.
 
-(3) Except as provided in [regulations 9A](#DLM6407804), [10](#DLM8208), and [12](#DLM8212), the application must be in [form 1](#DLM8243).
+(3) Except as provided in [regulations 9A](#DLM6407804), [10](#DLM8208), [12](#DLM8212), [26A](#LMS806620), [26G](#LMS806701), and [26I](#LMS806703), the application must be in [form 1](#DLM8243).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5(2): amended, on 28 June 2020, by [regulation 4](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348490) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
-- Regulation 5(3): amended, on 12 March 2015, by [regulation 4](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377534) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+- Regulation 5(3): amended, on 30 December 2022, by [regulation 7](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777319) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
 
 </details>
 
@@ -136,7 +155,7 @@ SR 1991/227 r 3
 - (a) that are sustained by the other party through the granting of the order for interim reinstatement; and
 - (b) that the Authority decides that the employee ought to pay.
 
-(2) the undertaking must be in [form 2](#DLM8244).
+(2) The undertaking must be in [form 2](#DLM8244).
 
 <details><summary>Amendment history</summary>
 
@@ -150,7 +169,7 @@ SR 1991/227 r 3
 
 #### 8 Statement in reply
 
-(1) Subject to any directions given by the Authority in relation to any particular case, a party who has been served with an application lodged under [regulation 5](#DLM8200) or [regulation 10](#DLM8208) or [regulation 12](#DLM8212) and who intends to reply or respond to the application must, within 14 days after the date of the service of the application on that party, lodge with an officer of the Authority a statement in reply.
+(1) Subject to any directions given by the Authority in relation to any particular case, a party who has been served with an application lodged under [regulation 5](#DLM8200), [10](#DLM8208), [12](#DLM8212), [26G](#LMS806701), or [26I](#LMS806703) and who intends to reply or respond to the application must, within 14 days after the date of the service of the application on that party, lodge with an officer of the Authority a statement in reply.
 
 (1A) Subclause (1B) applies to a controlling third party—
 
@@ -161,10 +180,12 @@ SR 1991/227 r 3
 
 (1C) Subclauses (1A) and (1B) apply subject to any directions given by the Authority.
 
-(2) The statement in reply must be—
+(2) The statement in reply must—
 
-- (a) in [form 5](#DLM8247) if it relates to an application for joining a controlling third party to proceedings to resolve a personal grievance:
-- (b) in [form 3](#DLM8245) in any other case.
+- (a) be in [form 5](#DLM8247) if it relates to an application for joining a controlling third party to proceedings to resolve a personal grievance:
+- (b) be made in accordance with [regulation 26H](#LMS806702), if it relates to an application for determination of a dispute under the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341):
+- (c) be made in accordance with [regulation 26J](#LMS806704), if it relates to an application for the Authority to fix disputed terms under the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341):
+- (d) be in [form 3](#DLM8245) in any other case.
 
 (3) If a party fails to lodge a statement in reply within the time specified in subclause (1) or (1B), that party is entitled to reply or respond to the application only with the leave of the Authority.
 
@@ -174,12 +195,12 @@ SR 1991/227 r 3
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8(1): amended, on 30 December 2022, by [regulation 8(1)](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777320) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
 - Regulation 8(1): amended, on 28 June 2020, by [regulation 6(1)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Regulation 8(1A): inserted, on 28 June 2020, by [regulation 6(2)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Regulation 8(1B): inserted, on 28 June 2020, by [regulation 6(2)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Regulation 8(1C): inserted, on 28 June 2020, by [regulation 6(2)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
-- Regulation 8(2): replaced, on 12 March 2015, by [regulation 5](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377535) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
-- Regulation 8(2)(a): amended, on 28 June 2020, by [regulation 6(3)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
+- Regulation 8(2): replaced, on 30 December 2022, by [regulation 8(2)](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777320) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
 - Regulation 8(3): amended, on 28 June 2020, by [regulation 6(4)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Regulation 8(5): amended, on 28 June 2020, by [regulation 6(5)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 
@@ -370,7 +391,7 @@ SR 1991/227 r 38
 - (b) by an authorised agent of the Authority; or
 - (c) with the consent of an officer of the Authority, by any party to the proceedings before the Authority.
 
-(2) If a party lodges a document under any provision of [regulations 5](#DLM8200), [9A](#DLM6407804), [10](#DLM8208), and [12](#DLM8212), a copy of that document must, as soon as practicable after the lodging of that document, be served on the other party to the proceedings.
+(2) If a party lodges a document under any provision of [regulations 5](#DLM8200), [9A](#DLM6407804), [10](#DLM8208), [12](#DLM8212), [26G](#LMS806701), and [26I](#LMS806703), a copy of that document must, as soon as practicable after the lodging of that document, be served on the other party to the proceedings.
 
 (3) Except where an Act, or these regulations, prescribes a particular or exclusive mode of service, service of a notice, order, or other document required to be served by the Act or these regulations may be effected,—
 
@@ -395,7 +416,7 @@ SR 1991/227 r 39
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16(2): amended, on 28 June 2020, by [regulation 11(1)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348501) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
+- Regulation 16(2): amended, on 30 December 2022, by [regulation 9](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777321) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
 - Regulation 16(3)(b)(iii): revoked, on 28 June 2020, by [regulation 11(2)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348501) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Regulation 16(3)(b)(iv): revoked, on 28 June 2020, by [regulation 11(2)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348501) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 
@@ -596,6 +617,253 @@ that are payable by any party to any proceedings to any other party to those pro
 
 SR 1991/227 r 50
 
+### Applications under Screen Industry Workers Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
+<a id="LMS806620"></a>
+
+#### 26A Application for approval to initiate bargaining
+
+(1) An application for approval to initiate bargaining for an occupational contract must be made in accordance with [regulations 12A to 14](#LMS369295).
+
+(2) In addition to the information specified in [section 36](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS296881) of the Screen Industry Workers Act 2022, the applicant must include the following information in the application:
+
+- (a) the name of the applicant organisation:
+- (b) whether the applicant organisation is registered as a worker organisation or an engager organisation:
+- (c) the name of each proposed bargaining party:
+- (d) whether each proposed bargaining party is registered as a worker organisation or an engager organisation:
+- (e) the name of a contact person for the applicant organisation, and that person’s postal address, phone number, and email address.
+
+(3) The applicant must also use their best endeavours to include in the application the name of a contact person for each proposed bargaining party, and that person’s postal address, phone number, and email address.
+
+(4) The application must be dated and signed by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26A: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
+<a id="LMS806621"></a>
+
+#### 26B Form of all submissions in response to application to initiate bargaining
+
+(1) Submissions to the Authority in response to an application for approval to initiate bargaining for an occupational contract must be made in accordance with [regulations 12A to 14](#LMS369295).
+
+(2) The submitter must include the following information in the submission:
+
+- (a) the name of the submitter:
+- (b) in the case of a submitter who is an engager organisation or a worker organisation, the name of the organisation:
+- (c) the submitter’s phone number and email address:
+- (d) the applicable information specified in whichever of the following regulations applies (if any):
+  - (i) in the case of an individual worker submitting in respect of a worker organisation’s application to initiate bargaining, [regulation 26C](#LMS806697):
+  - (ii) in the case of an individual engager submitting in respect of an engager organisation’s application to initiate bargaining, [regulation 26D](#LMS806698):
+  - (iii) in the case of a worker organisation submitting in respect of an application by another worker organisation to initiate bargaining, [regulation 26E](#LMS806699):
+  - (iv) in the case of an engager organisation submitting in respect of an application by another engager organisation to initiate bargaining, [regulation 26F](#LMS806700).
+
+(3) A submission may also contain other information, including the following:
+
+- (a) any comments the submitter wishes to make about the potential bargaining parties identified in the bargaining notice:
+- (b) the names of any worker organisations that are not identified in the bargaining notice and that the submitter believes have 1 or more members who are within the specified occupational group:
+- (c) the names of any engager organisations that are not identified in the bargaining notice and that the submitter believes have 1 or more members who engage workers who are within the specified occupational group:
+- (d) any comments the submitter wishes to make on how the ratification vote ought to be run to allow eligible voters to vote.
+
+(4) The submission must be dated and signed by the submitter.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26B: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
+<a id="LMS806697"></a>
+
+#### 26C Individual worker’s submission in respect of worker organisation’s application to initiate bargaining
+
+(1) This regulation applies to an individual worker who wishes to make a submission in respect of a worker organisation’s application to initiate bargaining for an occupational contract.
+
+(2) The worker must, in addition to the information specified in [regulation 26B(2)(a) to (c)](#LMS806621), include the following information in their submission:
+
+- (a) the name of any worker organisations the worker is a member of:
+- (b) whether the worker works in the specified occupational group:
+- (c) whether the worker supports or opposes the initiation of bargaining for an occupational contract that will apply to the worker.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26C: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
+<a id="LMS806698"></a>
+
+#### 26D Individual engager’s submission in respect of engager organisation’s application to initiate bargaining
+
+(1) This regulation applies to an individual engager who wishes to make a submission in respect of an engager organisation’s application to initiate bargaining for an occupational contract.
+
+(2) The engager must, in addition to the information specified in [regulation 26B(2)(a) to (c)](#LMS806621), include the following information in their submission:
+
+- (a) the name of any engager organisations the engager is a member of:
+- (b) whether the engager engages workers in the specified occupational group:
+- (c) whether the engager supports or opposes the initiation of bargaining for an occupational contract that will apply to the engager.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26D: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
+<a id="LMS806699"></a>
+
+#### 26E Worker organisation’s submission in respect of application by another worker organisation to initiate bargaining
+
+(1) This regulation applies to a worker organisation that wishes to make a submission in respect of an application by another worker organisation to initiate bargaining for an occupational contract.
+
+(2) The worker organisation must, in addition to the information specified in [regulation 26B(2)(a) to (c)](#LMS806621), include the following information in its submission:
+
+- (a) how many members of the worker organisation are within coverage of the proposed occupational contract:
+- (b) whether a simple majority of its members who are within coverage support bargaining being initiated.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26E: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
+<a id="LMS806700"></a>
+
+#### 26F Engager organisation’s submission in respect of application by another engager organisation to initiate bargaining
+
+(1) This regulation applies to an engager organisation that wishes to make a submission in respect of an application by another engager organisation to initiate bargaining for an occupational contract.
+
+(2) The engager organisation must, in addition to the information specified in [regulation 26B(2)(a) to (c)](#LMS806621), include the following information in its submission:
+
+- (a) how many members of the engager organisation are within coverage of the proposed occupational contract:
+- (b) whether a simple majority of its members who are within coverage support bargaining being initiated.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26F: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
+<a id="LMS806701"></a>
+
+#### 26G Application for determination of dispute under Screen Industry Workers Act 2022
+
+(1) An application for determination of a dispute under [section 72](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS292537) of the Screen Industry Workers Act 2022 must be made in accordance with [regulations 12A to 15](#LMS369295).
+
+(2) The application must include the following information:
+
+- (a) the full name, address, phone number, and email address of the respondent:
+- (b) a statement of the facts that have given rise to the dispute:
+- (c) a statement of how the applicant wishes the dispute to be resolved:
+- (d) a list of all of the documents to be provided with the application in accordance with subclause (3):
+- (e) a statement of whether the parties have tried to resolve the dispute by using mediation services provided by the Ministry of Business, Innovation, and Employment (and, if so, the date or dates on which mediations took place):
+- (f) a statement of whether the parties have tried to resolve the dispute by using mediation services other than those provided by the Ministry of Business, Innovation, and Employment:
+- (g) if the parties have not attempted to resolve the dispute by using mediation services, a statement explaining why not:
+- (h) a description of any other steps taken to resolve the dispute.
+
+(3) The applicant must provide the following, along with the application:
+
+- (a) a copy of the applicable individual contract or collective contract (if any):
+- (b) other documents that are relevant to the dispute (if any).
+
+(4) The application must be dated and signed by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26G: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
+<a id="LMS806702"></a>
+
+#### 26H Statement in reply to application for determination
+
+(1) A statement in reply to an application for determination of a dispute under the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341) must be made in accordance with [regulations 8](#DLM8204) and [12A to 15](#LMS369295).
+
+(2) The statement must include the following information:
+
+- (a) the full name, address, phone number, and email address of the applicant:
+- (b) the respondent’s view in relation to the dispute:
+- (c) the respondent’s view of the relevant facts:
+- (d) any other comments the respondent wishes the Authority to consider:
+- (e) a list of all of the documents to be provided with the statement in accordance with subclause (3):
+- (f) a statement of whether the parties have tried to resolve the dispute by using mediation services provided by the Ministry of Business, Innovation, and Employment (and, if so, the date or dates on which mediations took place):
+- (g) a statement of whether the parties have tried to resolve the dispute by using mediation services other than those provided by the Ministry of Business, Innovation, and Employment:
+- (h) if the parties have not attempted to resolve the dispute by using mediation services, a statement explaining why not:
+- (i) a description of any other steps taken to resolve the dispute.
+
+(3) The respondent must provide the following, along with the statement in reply:
+
+- (a) a copy of the applicable individual contract or collective contract (if any):
+- (b) other documents that are relevant to the dispute (if any).
+
+(4) The statement in reply must be dated and signed by the respondent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26H: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
+<a id="LMS806703"></a>
+
+#### 26I Application for Authority to fix disputed terms
+
+(1) An application for the Authority to fix disputed terms in a collective contract under [section 73](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS680559) of the Screen Industry Workers Act 2022 must be made in accordance with [regulations 12A to 15](#LMS369295).
+
+(2) The application must include the following information:
+
+- (a) the full name, address, phone number, and email address of the respondent:
+- (b) whether the parties have tried to settle the disputed terms by using mediation services provided by the Ministry of Business, Innovation, and Employment (and, if so, the date or dates on which mediations took place):
+- (c) whether the parties have tried to settle the disputed terms by using mediation services other than those provided by the Ministry of Business, Innovation, and Employment:
+- (d) if the parties have not attempted to resolve the dispute by using mediation services, a statement explaining why not:
+- (e) whether the parties have tried to settle the disputed terms by using facilitated bargaining provided by the Authority (and, if so, the date or dates of the facilitated bargaining):
+- (f) if the parties have not attempted to settle the disputed terms by using facilitated bargaining, a statement explaining why not:
+- (g) a description of any other steps taken to settle the disputed terms.
+
+(3) The applicant must provide, along with the application, the applicant’s signed statement as to the state of negotiations (including full particulars of the final offer being made by the applicant) as required by [clause 3](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS307000) of Schedule 4 of the Screen Industry Workers Act 2022.
+
+(4) The application must be dated and signed by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26I: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
+<a id="LMS806704"></a>
+
+#### 26J Statement in reply to application for Authority to fix disputed terms
+
+(1) A statement in reply to an application for the Authority to fix disputed terms using the final offer arbitration process under [section 74](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS737809) of the Screen Industry Workers Act 2022 must be made in accordance with [regulations 8](#DLM8204) and [12A to 15](#LMS369295).
+
+(2) The statement must include the following information:
+
+- (a) the full name, address, phone number, and email address of the applicant:
+- (b) whether the parties have tried to resolve the dispute by using mediation services provided by the Ministry of Business, Innovation, and Employment (and, if so, the date or dates on which mediations took place):
+- (c) whether the parties have tried to resolve the dispute by using mediation services other than those provided by the Ministry of Business, Innovation, and Employment:
+- (d) if the parties have not attempted to resolve the dispute by using mediation services, a statement explaining why not:
+- (e) whether the parties have tried to settle the disputed terms by using facilitated bargaining provided by the Authority (and, if so, the date or dates of the facilitated bargaining):
+- (f) if the parties have not attempted to settle the disputed terms by using facilitated bargaining, a statement explaining why not:
+- (g) a description of any other steps taken to resolve the dispute.
+
+(3) The respondent must provide, along with the statement in reply, the respondent’s signed statement as to the state of negotiations (including full particulars of the final offer being made by the respondent) as required by [clause 3](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS307000) of Schedule 4 of the Screen Industry Workers Act 2022.
+
+(4) The statement in reply must be dated and signed by the respondent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26J: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
 ### Miscellaneous provisions
 
 <a id="DLM8238"></a>
@@ -606,9 +874,15 @@ SR 1991/227 r 50
 
 (2) Every fee prescribed by these regulations is payable by the person commencing the proceeding in respect of which the fee is payable.
 
-(3) The fees prescribed by these regulations are inclusive of goods and service tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+(3) The fees are exclusive of goods and services tax.
 
 SR 1997/122 rr 3(1), 4, 5
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(3): replaced, on 30 December 2022, by [regulation 11](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777334) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
 
 <a id="DLM8239"></a>
 
@@ -1379,40 +1653,46 @@ Schedule 2, [clause 4A](../../../act/public/2000/24-employment-relations-act-200
 
 [r 27](#DLM8238)
 
-|  |  | $ |
-| --- | --- | --- |
-| 1 | Lodging application under [regulation 5](#DLM8200) | 70 |
-| 2 | Lodging application for investigation to be reopened | 150 |
-| 3 | Lodging application for removal of a matter, or part of a matter, to the Employment Court | 150 |
-| 4 | Investigation meeting fee, for each half day or part thereof after the first day | 150 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 1A: revoked, on 28 June 2020, by [regulation 13](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348503) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
+- Schedule 2: replaced, on 30 December 2022, by [regulation 12](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777335) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
 
 </details>
 
+|  |  | **Amount ($) (excluding GST)** |
+| --- | --- | --- |
+| 1 | Lodging an application under [regulation 5](#DLM8200) | 62.22 |
+| 2 | Lodging an application for investigation to be reopened | 133.33 |
+| 3 | Lodging an application for the removal of a matter, or part of a matter, to the Employment Court | 133.33 |
+| 4 | Investigation meeting fee, for each half day or part thereof after the first day | 133.33 |
+| 5 | Lodging an application under [regulation 26G](#LMS806701) for the determination of a dispute under the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341) | 62.22 |
+| 6 | Lodging an application under [regulation 26I](#LMS806703) for the Authority to fix disputed terms in a collective contract under the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341) | 62.22 |
+
 Martin Bell,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 September 2000.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Employment Relations Authority Regulations 2000 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Employment Relations Authority Regulations 2000 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777308) (SL 2022/298)
 
 [Employment Relations Authority Amendment Regulations 2020](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348483) (LI 2020/107)
 
