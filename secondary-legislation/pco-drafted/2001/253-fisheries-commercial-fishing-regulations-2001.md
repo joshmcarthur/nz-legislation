@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2022-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2022-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 January 2022
+**Version as at:** 30 December 2022
 
 Silvia Cartwright, Governor-General
 
@@ -1325,7 +1325,7 @@ No person may sell live brown bullhead catfish.
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2020, by [regulation 34](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382985) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Part 3A: revoked, on 30 December 2022, by [regulation 7](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785807) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
 
 </details>
 
@@ -1333,33 +1333,25 @@ No person may sell live brown bullhead catfish.
 
 #### 52D Māui Dolphin habitat zone
 
-In these regulations, the **Māui Dolphin habitat zone** means the waters within the area bounded by a line that—
-
-- (a) starts at the Cape Egmont lighthouse (at 39°16.575′S and 173°45.300′E); and
-- (b) then proceeds due west to the outer limit of the Territorial Sea (at 39°16.575′S and 173°29.583′E); and
-- (c) then proceeds in a generally northerly direction along the outer limit of the Territorial Sea to a point (at 34°13.193′S and 172°40.780′E); and
-- (d) then proceeds due south to Cape Reinga (at 34°25.210′S and 172°40.780′E); and
-- (e) then proceeds in a generally southerly direction along the mean high-water mark of the west coast of the North Island to the starting point at Cape Egmont lighthouse (at 39°16.575′S and 173°45.300′E).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 52D: inserted, on 1 October 2020, by [regulation 34](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382985) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 52D: revoked, on 30 December 2022, by [regulation 7](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785807) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS416729"></a>
 
 #### 52E Fishing-related mortality limit for Hector’s or Māui Dolphin within Māui Dolphin habitat zone
 
-(1) The fishing-related mortality limit for a Hector’s or Māui Dolphin within the Māui Dolphin habitat zone is 1.
-
-(2) In this regulation, a **Hector’s or Māui Dolphin** means a dolphin of the subspecies *Cephalorhynchus hectori hectori* or *Cephalorhynchus hectori maui*.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 52E: inserted, on 1 October 2020, by [regulation 34](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382985) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 52E: revoked, on 30 December 2022, by [regulation 7](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785807) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM78003"></a>
 
@@ -2962,6 +2954,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314): [Part 2](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785808)
 
 [Commercial Fishing (Sea Lion Exclusion Device) Amendment Regulations 2021](../2021/398-commercial-fishing-sea-lion-exclusion-device-amendment-regulations-2021.md#LMS602126) (SL 2021/398)
 
