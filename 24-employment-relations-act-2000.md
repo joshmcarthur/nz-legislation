@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2022-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2022
+**Version as at:** 30 December 2022
 
 **Assent:** 19 August 2000
 
@@ -393,12 +393,10 @@ In this Act, unless the context otherwise requires,—
   - (ii) a person intending to work; but
 - (c) excludes a volunteer who—
   - (i) does not expect to be rewarded for work to be performed as a volunteer; and
-  - (ii) receives no reward for work performed as a volunteer; and
-- (d) excludes, in relation to a film production, any of the following persons:
-  - (i) a person engaged in film production work as an actor, voice-over actor, stand-in, body double, stunt performer, extra, singer, musician, dancer, or entertainer:
-  - (ii) a person engaged in film production work in any other capacity.
+  - (ii) receives no reward for work performed as a volunteer.
+- (d) *\[Repealed\]*
 
-(1A) However, subsection (1)(d) does not apply if the person is a party to, or covered by, a written employment agreement that provides that the person is an employee.
+(1A) *\[Repealed\]*
 
 (2) In deciding for the purposes of subsection (1)(a) whether a person is employed by another person under a contract of service, the court or the Authority (as the case may be) must determine the real nature of the relationship between them.
 
@@ -408,6 +406,8 @@ In this Act, unless the context otherwise requires,—
 - (b) is not to treat as a determining matter any statement by the persons that describes the nature of their relationship.
 
 (4) Subsections (2) and (3) do not limit or affect the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) or the [Sharemilking Agreements Act 1937](../1937/37-share-milking-agreements-act-1937.md#DLM222098).
+
+(4A) Nothing in this section applies to determine the employment status of a person who falls within the meaning of screen production worker in [section 11](../2022/52-screen-industry-workers-act-2022.md#LMS259743) of the Screen Industry Workers Act 2022.
 
 (5) The court may, on the application of a union, a Labour Inspector, or 1 or more other persons, by order declare whether the person or persons named in the application are—
 
@@ -421,32 +421,15 @@ In this Act, unless the context otherwise requires,—
   - (ii) has consented in writing to another person applying for the order; and
 - (b) the other person who is alleged to be the employer of the person is a party to the application or has an opportunity to be heard on the application.
 
-(7) In this section,—
-
-**film** means a cinematograph film, a video recording, and any other material record of visual moving images that is capable of being used for the subsequent display of those images; and includes any part of any film, and any copy or part of a copy of the whole or any part of a film
-
-**film production** means the production of a film or video game
-
-**film production work**—
-
-- (a) means the following work performed, or services provided, in relation to a film production:
-  - (i) work performed, or services provided, by an actor, voice-over actor, stand-in, body double, stunt performer, extra, singer, musician, dancer, or entertainer (whether as an individual or not):
-  - (ii) pre-production work or services (whether on the set or off the set):
-  - (iii) production work or services (whether on the set or off the set):
-  - (iv) post-production work or services (whether on the set or off the set):
-  - (v) promotional or advertising work or services (whether on the set or off the set) by a person referred to in subparagraphs (i) to (iv); but
-- (b) excludes work performed, or services provided, in respect of the production of any programme intended initially for broadcast on television
-
-**video game** means any video recording that is designed for use wholly or principally as a game
-
-**video recording** means any disc, magnetic tape, or solid state recording device containing information by the use of which 1 or more series of visual images may be produced electronically and shown as a moving picture.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1)(d): added, on 30 October 2010, by [section 4(1)](../2010/120-employment-relations-film-production-work-amendment-act-2010.md#DLM3329608) of the Employment Relations (Film Production Work) Amendment Act 2010 (2010 No 120).
-- Section 6(1A): inserted, on 30 October 2010, by [section 4(2)](../2010/120-employment-relations-film-production-work-amendment-act-2010.md#DLM3329608) of the Employment Relations (Film Production Work) Amendment Act 2010 (2010 No 120).
+- Section 6(1)(d): repealed, on 30 December 2022, by [section 101(1)](../2022/52-screen-industry-workers-act-2022.md#LMS239080) of the Screen Industry Workers Act 2022 (2022 No 52).
+- Section 6(1A): repealed, on 30 December 2022, by [section 101(1)](../2022/52-screen-industry-workers-act-2022.md#LMS239080) of the Screen Industry Workers Act 2022 (2022 No 52).
 - Section 6(4): amended, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
-- Section 6(7): added, on 30 October 2010, by [section 4(3)](../2010/120-employment-relations-film-production-work-amendment-act-2010.md#DLM3329608) of the Employment Relations (Film Production Work) Amendment Act 2010 (2010 No 120).
+- Section 6(4A): inserted, on 30 December 2022, by [section 101(2)](../2022/52-screen-industry-workers-act-2022.md#LMS239080) of the Screen Industry Workers Act 2022 (2022 No 52).
+- Section 6(7): repealed, on 30 December 2022, by [section 101(3)](../2022/52-screen-industry-workers-act-2022.md#LMS239080) of the Screen Industry Workers Act 2022 (2022 No 52).
 
 </details>
 
@@ -627,7 +610,15 @@ The object of this Part is—
 
 #### 16 Annual return of members
 
-A union must deliver to the Registrar of Unions, not later than 1 June in each calendar year, an annual return of members, stating how many members it had as at 1 March in that year.
+(1) A union must deliver to the Registrar of Unions, not later than 1 June in each calendar year, an annual return of members, stating how many members it had as at 1 March in that year.
+
+(2) If a union has delivered, or will deliver, information required under this section to the Registrar of Screen Industry Organisations under [section 85](../2022/52-screen-industry-workers-act-2022.md#LMS566248) of the Screen Industry Workers Act 2022, the union may permit the Registrar of Unions to obtain that information from the Registrar of Screen Industry Organisations.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): inserted, on 30 December 2022, by [section 102](../2022/52-screen-industry-workers-act-2022.md#LMS563188) of the Screen Industry Workers Act 2022 (2022 No 52).
+
+</details>
 
 <a id="DLM58638"></a>
 
@@ -7190,6 +7181,7 @@ The chief executive or a Labour Inspector may recover in the District Court as a
   - (xi) *\[Repealed\]*
 - (xii) the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md).
 - (b) any order, determination, direction, or requirement made or given under this Act by the Authority or a member or officer of the Authority.
+- (c) any order, determination, direction, or requirement made or given under the [Screen Industry Workers Act 2022](../2022/52-screen-industry-workers-act-2022.md#LMS230341) by the Authority or a member or an officer of the Authority.
 
 (2) Where this section applies, the Authority may, in addition to any other power it may exercise, by order require, in or in conjunction with any matter before the Authority under this Act to which that person is a party or in respect of which that person is a witness, that person to do any specified thing or to cease any specified activity, for the purpose of preventing further non-observance of or non-compliance with that provision, order, determination, direction, or requirement.
 
@@ -7217,6 +7209,7 @@ The chief executive or a Labour Inspector may recover in the District Court as a
 - Section 137(1)(a)(xi): inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 137(1)(a)(xi): repealed, on 4 April 2016, by [section 10](../2015/73-employment-relations-amendment-act-2015.md#DLM6565319) of the Employment Relations Amendment Act 2015 (2015 No 73).
 - Section 137(1)(a)(xii): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 137(1)(c): inserted, on 30 December 2022, by [section 103](../2022/52-screen-industry-workers-act-2022.md#LMS566244) of the Screen Industry Workers Act 2022 (2022 No 52).
 - Section 137(4): substituted, on 5 May 2003, by [section 33(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 137(4)(b): repealed, on 4 April 2016, by [section 10](../2015/73-employment-relations-amendment-act-2015.md#DLM6565319) of the Employment Relations Amendment Act 2015 (2015 No 73).
 
@@ -8671,6 +8664,8 @@ If a matter before the Authority relates principally to an alleged breach of emp
 
 (3) Except as provided in this Act, no court has jurisdiction in relation to any matter that, under subsection (1), is within the exclusive jurisdiction of the Authority.
 
+(4) The Authority has jurisdiction to perform and exercise the functions and powers conferred on it by the [Screen Industry Workers Act 2022](../2022/52-screen-industry-workers-act-2022.md#LMS230341).
+
 1991 No 22 s 79(1)(b)–(g), (j)
 
 <details><summary>Amendment history</summary>
@@ -8700,6 +8695,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - Section 161(2): amended, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 161(2): amended, on 12 December 2018, by [section 35(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 161(2): amended, on 1 December 2004, by [section 55(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 161(4): inserted, on 30 December 2022, by [section 104](../2022/52-screen-industry-workers-act-2022.md#LMS306875) of the Screen Industry Workers Act 2022 (2022 No 52).
 
 </details>
 
@@ -9486,7 +9482,7 @@ the court must direct, in relation to the issues involved in the matter, the nat
 - (k) to issue warrants under [section 231](#DLM61462):
 - (ka) to hear and determine any application for review of the type referred to in [section 237D](#DLM7133735):
 - (l) to exercise its powers in respect of any offence against this Act:
-- (m) to exercise such other functions and powers as are conferred on it by this or any other Act.
+- (m) to exercise such other functions and powers as are conferred on it by this or any other Act, including the [Screen Industry Workers Act 2022](../2022/52-screen-industry-workers-act-2022.md#LMS230341).
 
 (2) The court does not have jurisdiction to entertain an application for summary judgment.
 
@@ -9498,6 +9494,7 @@ the court must direct, in relation to the issues involved in the matter, the nat
 
 - Section 187(1)(ga): inserted, on 1 April 2016, by [section 23](../2016/9-employment-relations-amendment-act-2016.md#DLM6774208) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 187(1)(ka): inserted, on 1 March 2017, by [section 5](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944133) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 187(1)(m): amended, on 30 December 2022, by [section 105](../2022/52-screen-industry-workers-act-2022.md#LMS310139) of the Screen Industry Workers Act 2022 (2022 No 52).
 
 </details>
 
@@ -14328,6 +14325,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
 
+Screen Industry Workers Act 2022 (2022 No 52): [sections 101–105](../2022/52-screen-industry-workers-act-2022.md#LMS239080)
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207)
@@ -14403,8 +14402,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Holidays Amendment Act 2010 (2010 No 126): [section 18](../2010/126-holidays-amendment-act-2010.md#DLM3172356)
 
 [Employment Relations Amendment Act 2010](../2010/125-employment-relations-amendment-act-2010.md#DLM3172502) (2010 No 125)
-
-[Employment Relations (Film Production Work) Amendment Act 2010](../2010/120-employment-relations-film-production-work-amendment-act-2010.md#DLM3329600) (2010 No 120)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
