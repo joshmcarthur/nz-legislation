@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2022-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2022
+**Version as at:** 30 December 2022
 
 Jerry Mateparae, Governor-General
 
@@ -4516,7 +4516,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 <details><summary>Amendment history</summary>
 
-- Part 7C: inserted, on 1 October 2020, by [regulation 10](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382914) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Part 7C: revoked, on 30 December 2022, by [regulation 4](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785803) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
 
 </details>
 
@@ -4524,33 +4524,25 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 #### 155O Māui Dolphin habitat zone
 
-In these regulations, the **Māui Dolphin habitat zone** means the waters within the area bounded by a line—
-
-- (a) commencing at the Cape Egmont lighthouse (at 39°16.575′S and 173°45.300′E); then
-- (b) proceeding due west to the outer limit of the Territorial Sea (at 39°16.575′S and 173°29.583′E); then
-- (c) proceeding in a generally northerly direction along the outer limit of the Territorial Sea to a point (at 34°13.193′S and 172°40.780′E); then
-- (d) proceeding due south to Cape Reinga (at 34°25.210′S and 172°40.780′E); then
-- (e) proceeding in a generally southerly direction along the mean high-water mark of the west coast of the North Island to the starting point at Cape Egmont lighthouse (at 39°16.575′S and 173°45.300′E).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 155O: inserted, on 1 October 2020, by [regulation 10](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382914) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 155O: revoked, on 30 December 2022, by [regulation 4](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785803) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS416566"></a>
 
 #### 155P Fishing-related mortality limit for Hector’s or Māui Dolphin within Māui Dolphin habitat zone
 
-(1) The fishing-related mortality limit for a Hector’s or Māui Dolphin within the Māui Dolphin habitat zone is 1.
-
-(2) In this regulation, a **Hector’s or Māui Dolphin** means a dolphin of the subspecies *Cephalorhynchus hectori hectori* or *Cephalorhynchus hectori maui*.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 155P: inserted, on 1 October 2020, by [regulation 10](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382914) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 155P: revoked, on 30 December 2022, by [regulation 4](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785803) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM5790104"></a>
 
@@ -6270,10 +6262,10 @@ SR 1986/225 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (46) proceeding 4 nautical miles in a south-easterly direction along the South-East FMA boundary from Slope Point to a point (at 46°44.369′S and 169°03.604′E); then
 - (47) proceeding in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point east of the Waitaki River (at 44°56.300′S and 171°14.720′E); then
 - (48) proceeding in a north-easterly direction to a point (at 44°25.560′S and 171°32.670′E); then
-- (49) proceeding in a northerly direction at a distance of 12 nautical miles from the mean high-water mark to a point (at 44°01.929′S and 172°37.374′E); then
-- (50) proceeding in a north-easterly direction to a point (at 43°56.275′S and 172°45.382′E); then
-- (51) proceeding in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point (at 43°49.986′S and 173°11.770′E); then
-- (52) proceeding in a easterly direction to a point (at 43°49.986′S and 173°16.201′E); then
+- (49) proceeding in a northerly direction at a distance of 12 nautical miles from the mean high-water mark to a point (at 43°33.340′S and 173°18.178′E); then
+- (50) *\[Revoked\]*
+- (51) *\[Revoked\]*
+- (52) *\[Revoked\]*
 - (53) proceeding in a northerly direction to a point (at 43°18.000′S and 173°20.000′E); then
 - (54) proceeding in a north-westerly direction to a point (at 43°06.580′S and 173°08.680′E); then
 - (55) proceeding in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point 4 nautical miles east of Clarence Point (at 42°10.00′S and 174°01.775′E); then
@@ -6297,10 +6289,10 @@ SR 1986/225 [r 6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - Schedule 17 clause 2(1)(46): replaced, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Schedule 17 clause 2(1)(47): replaced, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Schedule 17 clause 2(1)(48): replaced, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
-- Schedule 17 clause 2(1)(49): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
-- Schedule 17 clause 2(1)(50): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
-- Schedule 17 clause 2(1)(51): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
-- Schedule 17 clause 2(1)(52): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(49): replaced, on 30 December 2022, by [regulation 5](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785804) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
+- Schedule 17 clause 2(1)(50): revoked, on 30 December 2022, by [regulation 5](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785804) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
+- Schedule 17 clause 2(1)(51): revoked, on 30 December 2022, by [regulation 5](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785804) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
+- Schedule 17 clause 2(1)(52): revoked, on 30 December 2022, by [regulation 5](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785804) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
 - Schedule 17 clause 2(1)(53): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Schedule 17 clause 2(1)(54): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Schedule 17 clause 2(1)(55): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
@@ -7185,6 +7177,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314): [Part 1](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785805)
 
 Fisheries Amendment Act 2022 (2022 No 56): [sections 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993), [25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096)
 
