@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2022-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 30 December 2022
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -907,10 +907,10 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 - (44) then proceeds 4 nautical miles in a south-easterly direction along the South-East fishery management area boundary to a point (at 46°44.369′S and 169°03.604′E); and
 - (45) then proceeds in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point east of the Waitaki River (at 44°56.300′S and 171°14.720′E); and
 - (46) then proceeds in a north-easterly direction to a point (at 44°25.560′S and 171°32.670′E); and
-- (47) then proceeds in a northerly direction at a distance of 12 nautical miles from the mean high-water mark to a point (at 44°01.929′S and 172°37.374′E); and
-- (48) then proceeds in a north-easterly direction to a point (at 43°56.275′S and 172°45.382′E); and
-- (49) then proceeds in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point (at 43°49.986′S and 173°11.770′E); and
-- (50) then proceeds in an easterly direction to a point (at 43°49.986′S and 173°16.201′E); and
+- (47) then proceeds in a northerly direction at a distance of 12 nautical miles from the mean high-water mark to a point (at 43°33.340′S and 173°18.178′E); and
+- (48) *\[Revoked\]*
+- (49) *\[Revoked\]*
+- (50) *\[Revoked\]*
 - (51) then proceeds in a northerly direction to a point (at 43°18.000′S and 173°20.000′E); and
 - (52) then proceeds in a north-westerly direction to a point (at 43°06.580′S and 173°08.680′E); and
 - (53) then proceeds in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point (at 42°41.925′S and 173°31.154′E); and
@@ -947,10 +947,10 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 - Regulation 5AAC(1)(44): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAC(1)(45): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 5AAC(1)(46): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
-- Regulation 5AAC(1)(47): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
-- Regulation 5AAC(1)(48): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
-- Regulation 5AAC(1)(49): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
-- Regulation 5AAC(1)(50): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(47): replaced, on 30 December 2022, by [regulation 9](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785810) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
+- Regulation 5AAC(1)(48): revoked, on 30 December 2022, by [regulation 9](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785810) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
+- Regulation 5AAC(1)(49): revoked, on 30 December 2022, by [regulation 9](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785810) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
+- Regulation 5AAC(1)(50): revoked, on 30 December 2022, by [regulation 9](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785810) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
 - Regulation 5AAC(1)(51): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 5AAC(1)(52): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 5AAC(1)(53): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
@@ -1939,25 +1939,29 @@ The following notices are hereby revoked:
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 September 1986.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Fisheries (South-East Area Commercial Fishing) Regulations 1986 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314): [Part 3](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785811)
 
 Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 6](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382998)
 
