@@ -9,9 +9,9 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2022-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 31 December 2022
 
 **Assent:** 5 October 2010
 
@@ -486,11 +486,24 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM2634339"></a>
 
-#### 15 Objective of Authority
+#### 15 Objectives of Authority
 
-The objective of the Authority is to promote competition in, reliable supply by, and the efficient operation of, the electricity industry for the long-term benefit of consumers.
+(1) The main objective of the Authority is to promote competition in, reliable supply by, and the efficient operation of, the electricity industry for the long-term benefit of consumers.
+
+(2) The additional objective of the Authority is to protect the interests of domestic consumers and small business consumers in relation to the supply of electricity to those consumers.
+
+(3) The additional objective applies only to the Authority’s activities in relation to the dealings of industry participants with domestic consumers and small business consumers.
 
 1992 No 122 [s 172N](../1992/122-electricity-act-1992.md#DLM284009)
+
+<details><summary>Amendment history</summary>
+
+- Section 15 heading: amended, on 31 December 2022, by [section 10(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543405) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 15(1): amended, on 31 December 2022, by [section 10(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543405) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 15(2): inserted, on 31 December 2022, by [section 10(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543405) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 15(3): inserted, on 31 December 2022, by [section 10(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543405) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+
+</details>
 
 <a id="DLM2634340"></a>
 
@@ -2476,7 +2489,7 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 #### 107 Proposal to supply electricity from alternative source
 
-(1) A distributor to whom section 105 applies, and who proposes to comply with [section 105(2)](#DLM2634508) by supplying a place with electricity from an alternative source, must give at least 6 months' notice of the proposal to—
+(1) A distributor to whom [section 105](#DLM2634508) applies, and who proposes to comply with section 105(2) by supplying a place with electricity from an alternative source, must give at least 6 months' notice of the proposal to—
 
 - (a) every consumer affected by the proposal; and
 - (b) if the landowner is not the consumer, the landowner; and
@@ -3812,7 +3825,7 @@ Part 2 is repealed.
 
 #### 162 Interpretation
 
-(1) Section 2(1) is amended by repealing the definition of **electrical installation** and substituting the following definition:
+(1) [Section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) is amended by repealing the definition of **electrical installation** and substituting the following definition:
 
 > **electrical installation**—
 >
@@ -3824,7 +3837,7 @@ Part 2 is repealed.
 >   - (ii) any fittings that are owned or operated by an electricity generator and that are used, designed, or intended for use in or in association with the generation of electricity, or used to convey electricity from a source of generation to distribution or transmission lines:
 >   - (iii) any fittings that are used, designed, or intended for use in or in association with the conversion, transformation, or conveyance of electricity by distribution or transmission lines
 
-(2) The definition of **works** in section 2(1) is amended by omitting paragraph (b) and substituting the following paragraph:
+(2) The definition of **works** in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) is amended by omitting paragraph (b) and substituting the following paragraph:
 
 > - (b) does not include any part of an electrical installation.
 
@@ -4953,7 +4966,7 @@ Section 43E: repeal and substitute:
 >
 > (4) The procedures for making complaints to the dispute resolution scheme are as set out in the rules of the dispute resolution scheme.
 >
-> 1992 No 122 [s 158G](../1992/122-electricity-act-1992.md#DLM283333)
+> 1992 No 122 s 158G
 >
 > #### 43EA Membership of dispute resolution scheme
 >
