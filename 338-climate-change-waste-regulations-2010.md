@@ -10,9 +10,9 @@ gazetted: "2010-09-24"
 
 # Climate Change (Waste) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/338/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/338/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2022
+**Version as at:** 1 January 2023
 
 Anand Satyanand, Governor-General
 
@@ -92,7 +92,7 @@ where—
 
 *B* is the diverted tonnage of the class of waste
 
-*C* is,—<br>- (a) in relation to a class of waste for which no unique emissions factor is approved by the EPA under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, the default emissions factor of 0.91; and<br>- (b) in relation to a class of waste for which a unique emissions factor is approved by the EPA under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, the unique emissions factor that the EPA has approved for that class of waste.
+*C* is,—<br>- (a) in relation to a class of waste for which no unique emissions factor is approved by the EPA under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, the default emissions factor of 1.023; and<br>- (b) in relation to a class of waste for which a unique emissions factor is approved by the EPA under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, the unique emissions factor that the EPA has approved for that class of waste.
 
 (2) An annual emissions return submitted by a waste participant must record the waste participant's total emissions from the activity, calculated by adding together the emissions for each class of waste disposed of at each facility that the waste participant operates.
 
@@ -100,7 +100,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1) formula item C paragraph (a): amended, on 1 January 2022, by [regulation 3](../2021/291-climate-change-waste-amendment-regulations-2021.md#LMS548330) of the Climate Change (Waste) Amendment Regulations 2021 (LI 2021/291).
+- Regulation 5(1) formula item C paragraph (a): amended, on 1 January 2023, by [regulation 35](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759173) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 - Regulation 5(1) formula item C paragraph (a): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 5(1) formula item C paragraph (b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
@@ -130,6 +130,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Climate Change (Waste) Amendment Regulations 2021](../2021/291-climate-change-waste-amendment-regulations-2021.md#LMS548325) (LI 2021/291)
+Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 7](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759174)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
