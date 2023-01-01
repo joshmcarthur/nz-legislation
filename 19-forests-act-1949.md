@@ -9,9 +9,9 @@ assent: "1949-10-10"
 
 # Forests Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 1 January 2023
 
 **Assent:** 11 October 1949
 
@@ -2765,12 +2765,6 @@ The obligation of a person to pay any fee, levy, charge, or penalty under this P
 - (a) an instrument granting an exemption, waiver, or refund is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
 - (b) the regulations must contain a statement to that effect.
 
-2023-07-01
-
-[Forests (Regulation of Log Traders and Forestry Advisers) Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/202-forests-regulation-of-log-traders-and-forestry-advisers-regulations-2022.md)
-
-Revoked on close of 30 June 2023 if not confirmed by an Act before that.
-
 **Example**
 
 |  |  |  |
@@ -3197,7 +3191,8 @@ The purpose of this Part is to promote the sustainable forest management of indi
 - (g) any indigenous timber—
   - (i) from a planted indigenous forest, if that timber is, or is from, a shrub, bush, seedling, or sapling; or
   - (ii) other than indigenous timber to which subparagraph (i) applies, if the Secretary has stated in writing that he or she is satisfied that the timber has been harvested from a planted indigenous forest; or
-  - (iii) harvested from a forest subject to a forest sink covenant established in accordance with [Part 3B](#DLM256695).
+  - (iii) harvested from a forest subject to a forest sink covenant established in accordance with [Part 3B](#DLM256695); or
+  - (iv) harvested from a forest on land in respect of which a person is registered as a participant in permanent forestry under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583).
 
 (2) Before giving approval under subsection (1)(f)(ii), the Secretary must be satisfied that the area concerned can continue to supply an annual or periodic non-diminishing yield of tree fern trunks in perpetuity.
 
@@ -3223,6 +3218,7 @@ of any length that has a cross-sectional area not exceeding 30 000 square millim
 - Section 67C(1)(g): inserted, on 20 May 2004, by [section 5(1)](../2004/49-forests-amendment-act-2004.md#DLM294808) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67C(1)(g)(ii): amended, on 14 November 2006, by [section 31(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390495) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 67C(1)(g)(iii): inserted, on 14 November 2006, by [section 31(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390495) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67C(1)(g)(iv): inserted, on 1 January 2023, by [section 281](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254582) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 67C(3): replaced, on 20 May 2004, by [section 5(2)](../2004/49-forests-amendment-act-2004.md#DLM294808) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67C(4): replaced, on 30 March 1995, by section 3(2) of the Forests Amendment Act 1995 (1995 No 10).
 
@@ -3249,6 +3245,7 @@ of any length that has a cross-sectional area not exceeding 30 000 square millim
     - (B) land held, managed, or administered by the Crown under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any Act listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act; or
     - (C) a planted indigenous forest; or
     - (D) a forest subject to a forest sink covenant established in accordance with [Part 3B](#DLM256695); or
+    - (E) a forest on land in respect of which a person is registered as a participant in permanent forestry under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583); or
   - (ii) the timber has been or will be felled—
     - (A) for a public work as defined in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426); or
     - (B) with the approval of the owner, for a mining operation; or
@@ -3272,6 +3269,7 @@ of any length that has a cross-sectional area not exceeding 30 000 square millim
 - Section 67D: inserted, on 1 July 1993, by [section 3](../1993/7-forests-amendment-act-1993.md#DLM293067) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 67D(1): replaced, on 20 May 2004, by [section 6(1)](../2004/49-forests-amendment-act-2004.md#DLM294809) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67D(1)(b)(i)(D): inserted, on 14 November 2006, by [section 31(3)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390495) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67D(1)(b)(i)(E): inserted, on 1 January 2023, by [section 281](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254582) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 67D(1)(e): amended, on 1 October 2012, by [section 317(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137107) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 67D(2): replaced, on 20 May 2004, by [section 6(1)](../2004/49-forests-amendment-act-2004.md#DLM294809) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67D(3): amended, on 20 May 2004, by [section 6(2)](../2004/49-forests-amendment-act-2004.md#DLM294809) of the Forests Amendment Act 2004 (2004 No 49).
@@ -5090,6 +5088,8 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 [Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324326) (2020 No 43) (as amended by [Legislation Act (Amendments to Legislation) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504243) (LI 2021/247) and [Secondary Legislation Act 2021](../2021/7-secondary-legislation-act-2021.md#LMS268923) (2021 No 7))
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 281](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254582)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
