@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Other Removal Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 January 2023
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -923,7 +923,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 2013, by [regulation 9](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923713) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+- Heading: revoked, on 1 January 2023, by [regulation 9](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759107) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
@@ -931,16 +931,13 @@ where—
 
 #### 22 Criteria for registering as participant in relation to hydrofluorocarbon and perfluorocarbon removal activity
 
-A person who exports or destroys hydrofluorocarbons or perfluorocarbons may register as a participant in relation to an activity listed in [subpart 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662872) of Part 2 of Schedule 4 of the Act if—
-
-- (a) the person is the manager of a product stewardship scheme accredited under the [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM999800); or
-- (b) the hydrofluorocarbon or perfluorocarbon that is the subject of the activity or goods that contain the hydrofluorocarbon or perfluorocarbon that is the subject of the activity were imported on or after 1 January 2013.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 22: inserted, on 1 January 2013, by [regulation 9](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923713) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+- Regulation 22: revoked, on 1 January 2023, by [regulation 9](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759107) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7448940"></a>
 
@@ -984,58 +981,70 @@ The following apply on and from 1 January 2017:
 
 ### Table 1 Figures for synthetic greenhouse gases
 
-| **Gas** | **Chemical formula** | **GWP**<br>**figure** |
+| **Gas** | **Chemical formula** | **GWP figure** |
 | --- | --- | --- |
 | *Hydrofluorocarbons* |  |  |
-| HFC-23 | CHF<sub>3</sub> | 14 800 |
-| HFC-32 | CH<sub>2</sub>F<sub>2</sub> | 675 |
-| HFC-41 | CH<sub>3</sub>F | 92 |
-| HFC-125 | CHF<sub>2</sub>CF<sub>3</sub> | 3 500 |
-| HFC-134 | CHF<sub>2</sub>CHF<sub>2</sub> | 1 100 |
-| HFC-134a | CH<sub>2</sub>FCF<sub>3</sub> | 1 430 |
-| HFC-143 | CH<sub>2</sub>FCHF<sub>2</sub> | 353 |
-| HFC-143a | CH<sub>3</sub>CF<sub>3</sub> | 4 470 |
-| HFC-152 | CH<sub>2</sub>FCH<sub>2</sub>F | 53 |
-| HFC-152a | CH<sub>3</sub>CHF<sub>2</sub> | 124 |
-| HFC-161 | CH<sub>3</sub>CH<sub>2</sub>F | 12 |
-| HFC-227ea | CF<sub>3</sub>CHFCF<sub>3</sub> | 3 220 |
-| HFC-236cb | CH<sub>2</sub>FCF<sub>2</sub>CF<sub>3</sub> | 1 340 |
-| HFC-236ea | CHF<sub>2</sub>CHFCF<sub>3</sub> | 1 370 |
-| HFC-236fa | CF<sub>3</sub>CH<sub>2</sub>CF<sub>3</sub> | 9 810 |
-| HFC-245ca | CH<sub>2</sub>FCF<sub>2</sub>CHF<sub>2</sub> | 693 |
-| HFC-245fa | CHF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 1 030 |
-| HFC-365mfc | CH<sub>3</sub>CF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 794 |
-| HFC-43-10mee | CF<sub>3</sub>CHFCHFCF<sub>2</sub>CF<sub>3</sub> | 1 640 |
+| HFC-23 | CHF<sub>3</sub> | 12 400 |
+| HFC-32 | CH<sub>2</sub>F<sub>2</sub> | 677 |
+| HFC-41 | CH<sub>3</sub>F | 116 |
+| HFC-125 | CHF<sub>2</sub>CF<sub>3</sub> | 3 170 |
+| HFC-134 | CHF<sub>2</sub>CHF<sub>2</sub> | 1 120 |
+| HCF-134a | CH<sub>2</sub>FCF<sub>3</sub> | 1 300 |
+| HFC-143 | CH<sub>2</sub>FCHF<sub>2</sub> | 328 |
+| HFC-143a | CH<sub>3</sub>CF<sub>3</sub> | 4 800 |
+| HFC-152 | CH<sub>2</sub>FCH<sub>2</sub>F | 16 |
+| HFC-152a | CH<sub>3</sub>CHF<sub>2</sub> | 138 |
+| HFC-161 | CH<sub>3</sub>CH<sub>2</sub>F | 4 |
+| HFC-227ea | CF<sub>3</sub>CHFCF<sub>3</sub> | 3 350 |
+| HFC-236cb | CH<sub>2</sub>FCF<sub>2</sub>CF<sub>3</sub> | 1 210 |
+| HFC-236ea | CHF<sub>2</sub>CHFCF<sub>3</sub> | 1 330 |
+| HFC-236fa | CF<sub>3</sub>CH<sub>2</sub>CF<sub>3</sub> | 8 060 |
+| HFC-245ca | CH<sub>2</sub>FCF<sub>2</sub>CHF<sub>2</sub> | 716 |
+| HFC-245fa | CHF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 858 |
+| HFC-365mfc | CH<sub>3</sub>CF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 804 |
+| HFC-43-10mee | CF<sub>3</sub>CHFCHFCF<sub>2</sub>CF<sub>3</sub> | 1 650 |
 | *Perfluorocarbons* |  |  |
-| PFC-14 (perfluoromethane) | CF<sub>4</sub> | 7 390 |
-| PFC-116 (perfluoroethane) | C<sub>2</sub>F<sub>6</sub> | 12 200 |
-| PFC-218 (perfluoropropane) | C<sub>3</sub>F<sub>8</sub> | 8 830 |
-| PFC-318 (perfluorocyclobutane) | c-C<sub>4</sub>F<sub>8</sub> | 10 300 |
-| PFC-3-1-10 (perfluorobutane) | C<sub>4</sub>F<sub>10</sub> | 8 860 |
-| PFC-4-1-12 (perfluoropentane) | C<sub>5</sub>F<sub>12</sub> | 9 160 |
-| PFC-5-1-14 (perfluorohexane) | C<sub>6</sub>F<sub>14</sub> | 9 300 |
-| PFC-9-1-18 | C<sub>10</sub>F<sub>18</sub> | 7 500 |
+| PFC-14 (perfluoromethane) | CF<sub>4</sub> | 6 630 |
+| PFC-116 (perfluoroethane) | C<sub>2</sub>F<sub>6</sub> | 11 100 |
+| PFC-218 (perfluoropropane) | C<sub>3</sub>F<sub>8</sub> | 8 900 |
+| PFC-318 (perfluorocyclobutane) | c-C<sub>4</sub>F<sub>8</sub> | 9 540 |
+| PFC-3-1-10 (perfluorobutane) | C<sub>4</sub>F<sub>10</sub> | 9 200 |
+| PFC-4-1-12 (perfluoropentane) | C<sub>5</sub>F<sub>12</sub> | 8 550 |
+| PFC-5-1-14 (perfluorohexane) | C<sub>6</sub>F<sub>14</sub> | 7 910 |
+| PFC-9-1-18 (perfluorodecalin) | C<sub>10</sub>F<sub>18</sub> | 7 190 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 table 1: replaced, on 1 January 2023, by [regulation 10(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759110) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+
+</details>
 
 <a id="DLM3512571"></a>
 
 ### Table 2 GWP figures for classes of hydrofluorocarbons or perfluorocarbons
 
-| **Class**<br>*GWP* | **Type of hydrofluorocarbon**<br>**HFC-****23**<br>*14 800* | **HFC-****32**<br>*675* | **HFC-125**<br>*3 500* | **HFC-134a**<br>*1 430* | **HFC-143a**<br>*4 470* | **HFC-152a**<br>*124* | **Type of perfluorocarbon**<br>**PFC-218**<br>*8 830* | **Other**<br>**gas**<br>*0* | **GWP**<br>**figure**<br>**for class** |
+| **Class**<br>*GWP* | **Type of hydrofluorocarbon**<br>**HFC-****23**<br>*14 800* | **HFC-****32**<br>*675* | **HFC-125**<br>*3 500* | **HFC-134a**<br>*1 430* | **HFC-143a**<br>*4 470* | **HFC-152a**<br>*124* | **Type of perfluoro-carbon**<br>**PFC-218**<br>*8 830* | **Other**<br>**gas**<br>*0* | **GWP**<br>**figure**<br>**for class** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R23 | 100% |  |  |  |  |  |  |  | 14 800 |
-| R134a |  |  |  | 100% |  |  |  |  | 1 430 |
-| R403B: 5% R290, 56% R22, 39% R218 |  |  |  |  |  |  | 39% | 61% | 3 440 |
-| R404A: 44% R125, 52% R143a, 4% R134a |  |  | 44% | 4% | 52% |  |  |  | 3 920 |
-| R407C: 23% R32, 25% R125, 52% R134a |  | 23% | 25% | 52% |  |  |  |  | 1 770 |
-| R408A: 7% R125, 46% R143a, 47% R22 |  |  | 7% |  | 46% |  |  | 47% | 2 300 |
-| R410A: 50% R32, 50% R125 |  | 50% | 50% |  |  |  |  |  | 2 090 |
-| R413A: 9% R218, 88% R134a, 3% R600a |  |  |  | 88% |  |  | 9% | 3% | 2 050 |
-| R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 840 |
-| R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 2 350 |
-| R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 3 140 |
-| R448A |  | 26% | 26% | 21% |  |  |  | 27% | 1273 |
-| R449A |  | 24% | 25% | 26% |  |  |  | 25% | 1397 |
+| R23 | 100% |  |  |  |  |  |  |  | 12 400 |
+| R134a |  |  |  | 100% |  |  |  |  | 1 300 |
+| R403B: 5% R290, 56% R22, 39% R218 |  |  |  |  |  |  | 39% | 61% | 3 470 |
+| R404A: 44% R125, 52% R143a, 4% R134a |  |  | 44% | 4% | 52% |  |  |  | 3 940 |
+| R407C: 23% R32, 25% R125, 52% R134a |  | 23% | 25% | 52% |  |  |  |  | 1 640 |
+| R408A: 7% R125, 46% R143a, 47% R22 |  |  | 7% |  | 46% |  |  | 47% | 2 430 |
+| R410A: 50% R32, 50% R125 |  | 50% | 50% |  |  |  |  |  | 1 920 |
+| R413A: 9% R218, 88% R134a, 3% R600a |  |  |  | 88% |  |  | 9% | 3% | 1 950 |
+| R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 770 |
+| R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 2 130 |
+| R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 2 850 |
+| R448A |  | 26% | 26% | 21% |  |  |  | 27% | 1 270 |
+| R449A |  | 24% | 25% | 26% |  |  |  | 25% | 1 280 |
 | R507A: 50% R125, 50% R143a |  |  | 50% |  | 50% |  |  |  | 3 980 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 table 2: replaced, on 1 January 2023, by [regulation 10(2)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759110) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+
+</details>
 
 <a id="DLM3512573"></a>
 
@@ -1046,14 +1055,6 @@ The following apply on and from 1 January 2017:
 | Cars, vans, and utes | 700 |
 | Trucks | 1 200 |
 | Buses and off-engine refrigerated trucks and trailers | 2 500 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 table 1: replaced, on 1 April 2013, by [regulation 10](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923716) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
-- Schedule 1 table 2: replaced, on 1 April 2013, by [regulation 10](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923716) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
-- Schedule 1 table 2: amended, on 21 September 2017, by [regulation 21(2)](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403979) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
-
-</details>
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
@@ -1078,6 +1079,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 2](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759111)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 76](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509231), [77](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS503514)
 
