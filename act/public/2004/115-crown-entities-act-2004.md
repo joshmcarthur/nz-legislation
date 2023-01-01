@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 1 January 2023
 
 **Assent:** 21 December 2004
 
@@ -4149,10 +4149,16 @@ The commencement of this Act does not affect the completion of a matter or thing
 
 (3) Despite subsections (1) and (2),—
 
-- (a) [section 87(2)(ca)(iv) and (v)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 applies in respect of each financial year that ends on or after 31 December 2004; and
+- (a) [section 134(2)(d)(iv) and (v)](../2020/38-education-and-training-act-2020.md#LMS262217) of the Education and Training Act 2020 applies in respect of each financial year that ends on or after 31 December 2004; and
 - (b) [section 152](#DLM330554) applies in respect of the financial year commencing on 1 July 2005 and each subsequent financial year.
 
 (4) In this section, **Crown entity** includes any entity that is required by any other Act to report as though it were a Crown entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 198(3)(a): amended, on 1 January 2023, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM331109"></a>
 
@@ -4521,13 +4527,13 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | [Section 135](#DLM330503) | Officials for the purposes of sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) |
 | [Section 136](#DLM330506) | Interpretation for [Part 4](#DLM330504) |
 | [Section 137](#DLM330537) | Application of [subpart 2](#DLM330536) of Part 4 |
-| [Section 155](#DLM330557), with the variation specified in [section 87(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 | Statement of responsibility for financial statements |
+| [Section 155](#DLM330557), with the variation specified in [section 134(5)](../2020/38-education-and-training-act-2020.md#LMS262217) of the Education and Training Act 2020 | Statement of responsibility for financial statements |
 | [Section 157](#DLM330559) | Variation of reporting requirements of multi-parent subsidiaries |
 | [Section 158](#DLM330562) | Bank accounts |
 | [Section 159](#DLM330564) | Application of acquisition of financial products, borrowing, guarantees, indemnities, and derivatives rules |
 | [Sections 160 to 164](#DLM330565) | Restrictions on acquisition of financial products, borrowing, guarantees, indemnities, and derivatives |
 | [Section 167](#DLM330573) | Gifts |
-| [Section 168(1) and (2)](#DLM330574), except that the reference to [section 154](#DLM330556) must be read as a reference to [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 | Accounting records |
+| [Section 168(1) and (2)](#DLM330574), except that the reference to [section 154](#DLM330556) must be read as a reference to [section 134(3)](../2020/38-education-and-training-act-2020.md#LMS262217) of the Education and Training Act 2020 | Accounting records |
 | [Section 173](#DLM330580) | Regulations |
 | [Section 176](#DLM330583) | Application of provisions of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) |
 | [Section 178](#DLM330587) | Application of Archives Act 1957 |
@@ -4538,6 +4544,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 <details><summary>Amendment history</summary>
 
 - Schedule 3 heading: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 3: amended, on 1 January 2023, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 3: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 3: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 3: amended, on 18 July 2013, by [section 40](../2013/51-crown-entities-amendment-act-2013.md#DLM5326975) of the Crown Entities Amendment Act 2013 (2013 No 51).
