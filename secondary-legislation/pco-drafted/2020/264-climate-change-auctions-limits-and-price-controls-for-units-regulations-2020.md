@@ -10,9 +10,9 @@ gazetted: "2020-09-24"
 
 # Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2022
+**Version as at:** 1 January 2023
 
 Patsy Reddy, Governor-General
 
@@ -978,7 +978,7 @@ If an auction is held within 30 days after the amendments commence, the notice u
 
 ## Schedule 3 Limits and price control settings
 
-rr [14](#LMS376564), [15](#LMS376570)
+[rr 14](#LMS376564), [15](#LMS376570)
 
 <a id="LMS382579"></a>
 
@@ -986,11 +986,11 @@ rr [14](#LMS376564), [15](#LMS376570)
 
 | **Column 1**<br>**Calendar year** | **Column 2**<br>**New Zealand units available by auction**<br> **(millions)** | **Column 3**<br>**Approved overseas units used**<br> **(millions)** | **Column 4**<br>**Overall limit on units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2022 | 26.3 | 0.0 | 34.5 |
-| 2023 | 25.6 | 0.0 | 34.5 |
-| 2024 | 25.0 | 0.0 | 32.9 |
-| 2025 | 23.3 | 0.0 | 29.6 |
-| 2026 | 21.7 | 0.0 | 27.9 |
+| 2023 | 25.9 | 0.0 | 32.3 |
+| 2024 | 24.8 | 0.0 | 31.1 |
+| 2025 | 22.5 | 0.0 | 28.8 |
+| 2026 | 20.0 | 0.0 | 26.2 |
+| 2027 | 17.6 | 0.0 | 23.7 |
 
 <a id="LMS382581"></a>
 
@@ -998,15 +998,15 @@ rr [14](#LMS376564), [15](#LMS376570)
 
 | **Column 1**<br>**Calendar year** | **Column 2**<br>**Minimum price below which units must not be sold by auction**<br> **($)** | **Column 3**<br>**Trigger price for sale of reserve amount of New Zealand units**<br> **($)** | **Column 4**<br>**Reserve amount of New Zealand units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2022 | 30.00 | 70.00 | 7.0 |
-| 2023 | 32.10 | 78.40 | 7.0 |
-| 2024 | 34.35 | 87.81 | 7.0 |
-| 2025 | 36.75 | 98.34 | 6.8 |
-| 2026 | 39.32 | 110.15 | 6.7 |
+| 2023 | 33.06 | 80.64 | 8.0 |
+| 2024 | 35.90 | 91.61 | 7.7 |
+| 2025 | 38.67 | 103.24 | 7.2 |
+| 2026 | 41.45 | 115.84 | 6.5 |
+| 2027 | 44.35 | 129.97 | 5.9 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 1 January 2022, by [regulation 4](../2021/290-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS548488) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2021 (LI 2021/290).
+- Schedule 3: amended, on 1 January 2023, by [regulation 4](../2022/338-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS792133) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2022 (SL 2022/338).
 
 </details>
 
@@ -1034,6 +1034,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2021](../2021/290-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS548482) (LI 2021/290)
+[Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2022](../2022/338-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS792127) (SL 2022/338)
 
 Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4): [Part 2](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438663)
