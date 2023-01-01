@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 January 2023
 
 **Assent:** 26 September 2001
 
@@ -3622,7 +3622,7 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 - (aa) fails, without reasonable excuse, to comply with a requirement to provide periodic returns or periodic forecasts specified in regulations made under [section 115](#DLM109519); or
 - (a) fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under [section 116](#DLM109520); or
-- (b) fails, without reasonable excuse, to comply with the requirements of [section 117(1) and (3)](#DLM109521).
+- (b) fails, without reasonable excuse, to comply with the requirements of [section 117(1) and (3)](#DLM109521):
 - (c) *\[Repealed\]*
 
 (2) Every person commits an offence against this section who makes a false declaration under [section 117(4)](#DLM109521) in relation to any information, statement, or report supplied under section 117(1) or (3).
@@ -3863,7 +3863,7 @@ The Commission may amend a determination to clarify it if—
 
 #### 134 New co-op must pay levy
 
-(1) New co-op must pay, in each financial year, a levy to the Minister that is determined in accordance with regulations made under subsection (2).
+(1) New co-op must pay, for each financial year, a levy to the Minister that is determined in accordance with regulations made under subsection (2).
 
 (2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
@@ -3876,7 +3876,7 @@ The Commission may amend a determination to clarify it if—
 - (g) requiring payment of the levy for a financial year or part financial year, even though the regulations may be made after that financial year has commenced:
 - (h) exempting or providing for exemptions from, and providing for waivers of, the whole or any part of the levy.
 
-(3) The regulations may provide for the levy to apply, and be calculated in respect of, 1 or more financial years (with the levy being collected in each of those years from new co-op).
+(3) The regulations may provide for the levy to apply, and be calculated in respect of, 1 or more financial years (with the levy being collected for each of those years from new co-op).
 
 (4) In calculating estimated costs for the purposes of subsection (2)(a), the Commission—
 
@@ -3911,6 +3911,8 @@ The Commission may amend a determination to clarify it if—
 <details><summary>Amendment history</summary>
 
 - Section 134: replaced, on 1 June 2021, by [section 32](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243546) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 134(1): amended, on 1 January 2023, by [section 9(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750919) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 134(3): amended, on 1 January 2023, by [section 9(2)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750919) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 134(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4248,16 +4250,19 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 #### 150B Certain assumptions do not detract from purpose of subpart
 
-It does not detract from the achievement of the purpose set out in [section 150A](#DLM4640151) that new co-op sets the base milk price using assumptions that include any of the following:
+(1) It does not detract from the achievement of the purpose set out in [section 150A](#DLM4640151) that new co-op sets the base milk price using assumptions that include any of the following:
 
 - (a) that new co-op operates a national network of facilities for the collection and processing of milk:
 - (b) that the size of new co-op's assumed units of processing capacity approximates to the average size of new co-op's actual units of processing capacity:
 - (c) that gains and losses experienced by new co-op resulting from foreign currency fluctuations, including from new co-op's foreign currency risk-management strategies, are incorporated in the base milk price:
 - (d) that all milk collected by new co-op is processed into commodities at yields that are practically feasible.
 
+(2) Subsection (1) does not extend to the way in which new co-op uses an assumption in setting the base milk price.
+
 <details><summary>Amendment history</summary>
 
 - Section 150B: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150B(2): inserted, on 1 January 2023, by [section 14](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750928) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -4463,6 +4468,8 @@ The Commission must, for each season, review the milk price manual and make a re
 
 (1) The Commission must make a report on the extent to which the milk price manual is consistent with the purpose of this subpart (*see* [section 150A](#DLM4640151)).
 
+(1A) To avoid doubt, a report under subsection (1) may include the extent to which the way new co-op uses an assumption described in [section 150B(1)](#DLM4640152) in relation to the milk price manual is consistent with the achievement of the purpose set out in [section 150A](#DLM4640151).
+
 (2) In making the report, the Commission must—
 
 - (a) have regard to the information provided to it by new co-op under [section 150L](#DLM4640166) or under the procedure agreed under [section 150K](#DLM4640165); and
@@ -4472,6 +4479,7 @@ The Commission must, for each season, review the milk price manual and make a re
 <details><summary>Amendment history</summary>
 
 - Section 150I: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150I(1A): inserted, on 1 January 2023, by [section 18](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750939) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -4603,6 +4611,8 @@ New co-op must, not later than 1 August in each year,—
 
 (1) The Commission must make a report on the extent to which the assumptions adopted and the inputs and process used by new co-op in calculating the base milk price for the season are consistent with the purpose of this subpart (*see* section 150A).
 
+(1A) To avoid doubt, a report under subsection (1) may include the extent to which the way new co-op uses an assumption described in [section 150B(1)](#DLM4640152) in calculating the base milk price is consistent with the achievement of the purpose set out in [section 150A](#DLM4640151).
+
 (2) In making the report, the Commission must—
 
 - (a) have regard to the information provided to it by new co-op under [section 150T](#DLM4640176) or under the procedure agreed under [section 150S](#DLM4640175); and
@@ -4617,6 +4627,7 @@ New co-op must, not later than 1 August in each year,—
 <details><summary>Amendment history</summary>
 
 - Section 150P: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150P(1A): inserted, on 1 January 2023, by [section 21](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750944) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -4684,7 +4695,7 @@ The Commission must finalise its report under [section 150P](#DLM4640171) and ma
 
 #### 150T New co-op must provide Commission with certain information
 
-New co-op must, not later than 1 July in each year,—
+New co-op must, not later than 15 June in each year,—
 
 - (a) provide the Commission with the assumptions adopted and the inputs and process used by new co-op in calculating the base milk price for the preceding season; and
 - (b) certify to the Commission the extent to which, in new co-op's view, the assumptions adopted and the inputs and process used by new co-op in calculating the proposed base milk price are consistent with the purpose of this subpart (*see* [section 150A](#DLM4640151)); and
@@ -4693,6 +4704,7 @@ New co-op must, not later than 1 July in each year,—
 <details><summary>Amendment history</summary>
 
 - Section 150T: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150T: amended, on 1 January 2023, by [section 23(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750948) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -4700,9 +4712,9 @@ New co-op must, not later than 1 July in each year,—
 
 #### 150U Draft Commission report
 
-(1) No later than 15 August following the season to which the report under [section 150P](#DLM4640171) relates, the Commission must provide new co-op with a draft of its report.
+(1) No later than 1 August following the season to which the report under [section 150P](#DLM4640171) relates, the Commission must provide new co-op with a draft of its report.
 
-(2) No later than 1 September following the season to which the report relates, new co-op must—
+(2) No later than 15 August following the season to which the report relates, new co-op must—
 
 - (a) make a submission to the Commission on the draft report; or
 - (b) notify the Commission that it does not wish to make a submission.
@@ -4710,6 +4722,8 @@ New co-op must, not later than 1 July in each year,—
 <details><summary>Amendment history</summary>
 
 - Section 150U: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150U(1): amended, on 1 January 2023, by [section 24(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750949) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 150U(2): amended, on 1 January 2023, by [section 24(2)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750949) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -6094,6 +6108,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750899) (2022 No 67)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 20](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504259)
 
