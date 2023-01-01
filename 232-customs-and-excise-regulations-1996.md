@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2022-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2022
+**Version as at:** 1 January 2023
 
 Michael Hardie Boys, Governor General
 
@@ -3772,12 +3772,13 @@ In this regulation and [regulation 51ZZJ](#LMS636299), unless the context otherw
 Particular goods are treated for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) as being the produce or manufacture of an RCEP party if the goods meet all applicable requirements set out in the following provisions of the RCEP:
 
 - (a) Chapter 3 (Rules of Origin); and
-- (b) Annex 3A (Product-Specific Rules); and
+- (b) the document entitled *Product Specific Rules for Regional Comprehensive Economic Partnership—Annex 3A (Product Specific Rules) 2022*, as certified on 4 October 2022 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298602) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022); and
 - (c) Annex 3B (Minimum Information Requirements).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZZJ: inserted, on 1 January 2022, by [regulation 4](../2021/404-customs-and-excise-rules-of-origin-for-rcep-goods-amendment-regulations-2021.md#LMS603522) of the Customs and Excise (Rules of Origin for RCEP Goods) Amendment Regulations 2021 (SL 2021/404).
+- Regulation 51ZZJ(b): replaced, on 1 January 2023, by [regulation 4](../2022/286-customs-and-excise-rules-of-origin-for-rcep-goodsharmonised-system-amendment.md#LMS770877) of the Customs and Excise (Rules of Origin for RCEP Goods—Harmonised System) Amendment Regulations 2022 (SL 2022/286).
 
 </details>
 
@@ -4768,7 +4769,7 @@ Regulation 71E revoked on 25 March 2022.
 
 2024-03-25
 
-[Customs and Excise (Refunds and Remissions) Amendment Regulations 2022](../2022/129-customs-and-excise-refunds-and-remissions-amendment-regulations-2022.md#LMS684423)
+[Customs and Excise Regulations 1996](#DLM220030)
 
 <details><summary>Amendment history</summary>
 
@@ -4806,7 +4807,7 @@ Regulation 71E revoked on 25 March 2022.
 
 2023-03-25
 
-[Customs and Excise (Refunds and Remissions) Amendment Regulations 2022](../2022/129-customs-and-excise-refunds-and-remissions-amendment-regulations-2022.md#LMS684423)
+[Customs and Excise Regulations 1996](#DLM220030)
 
 <details><summary>Amendment history</summary>
 
@@ -6786,6 +6787,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Customs and Excise (Rules of Origin for RCEP Goods—Harmonised System) Amendment Regulations 2022](../2022/286-customs-and-excise-rules-of-origin-for-rcep-goodsharmonised-system-amendment.md#LMS770871) (SL 2022/286)
 
 [Customs and Excise (Refunds and Remissions) Amendment Regulations 2022](../2022/129-customs-and-excise-refunds-and-remissions-amendment-regulations-2022.md#LMS684423) (SL 2022/129)
 
