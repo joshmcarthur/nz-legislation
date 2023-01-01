@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2022
+**Version as at:** 1 January 2023
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -769,7 +769,7 @@ where—
 
 (3) Emissions in relation to venting from each field, including (but not limited to) a field listed in [table 10](#LMS4241) of Schedule 2, by the person in the year must be calculated in accordance with the following formula:
 
-V = (m<sub>CO2</sub> + (25× m<sub>CH4</sub>)) × C
+V = (m<sub>CO2</sub> + (28× m<sub>CH4</sub>)) × C
 
 where—
 
@@ -811,8 +811,8 @@ where—
 - Regulation 17(1)(a): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 17(1)(b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 17(1)(ba): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Regulation 17(3): amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 6](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578709) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
 - Regulation 17(3): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 17(3) formula: amended, on 1 January 2023, by [regulation 12](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759113) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 - Regulation 17(4) formula: replaced, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 17(4) formula item EE: amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 17(4) formula item EO: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -1042,7 +1042,7 @@ A person who wishes to use the standard method option 2 to calculate emissions f
 
 - (f) calculate the emissions for the class of used or waste oil, used tyres, or municipal waste in accordance with the following formula:
 
-  E<sub>3</sub> = (E<sub>CO2 year</sub> × G) + (E<sub>CH4 year</sub> × 25) + (E<sub>N2O year</sub> × 298)
+  E<sub>3</sub> = (E<sub>CO2 year</sub> × G) + (E<sub>CH4 year</sub> × 28) + (E<sub>N2O year</sub> × 265)
 
   where—
 
@@ -1064,10 +1064,10 @@ A person who wishes to use the standard method option 2 to calculate emissions f
 - Regulation 24(1): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 12(2)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077380) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 - Regulation 24(1)(a)(i): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 12(3)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077380) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 - Regulation 24(1)(e): replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 10](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256684) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
-- Regulation 24(1)(f): amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 7(1)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578710) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Regulation 24(1)(f): amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 7(2)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578710) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
 - Regulation 24(1)(f): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 12(4)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077380) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 - Regulation 24(1)(f): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 12(5)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077380) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 24(1)(f) formula: amended, on 1 January 2023, by [regulation 13(a)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759114) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Regulation 24(1)(f) formula: amended, on 1 January 2023, by [regulation 13(b)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759114) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 - Regulation 24(1)(f) formula item E<sub>3</sub>: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 12(6)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077380) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 
 </details>
@@ -1083,7 +1083,7 @@ A person who wishes to use the periodic source testing method to calculate emiss
 - (c) estimate total tonnes of emissions for the year of each of CO<sub>2</sub>, CH<sub>4</sub>, and N<sub>2</sub>O by reference to the results of the calculations under paragraph (b), the number of seconds during the year when the particular equipment was operating, and the full range of operating conditions for the year; and
 - (d) estimate total tonnes of emissions for the class of used or waste oil, used tyres, or municipal waste, in accordance with the following formula:
 
-  E<sub>4</sub> = (E<sub>CO2 year</sub> × G) + (E<sub>CH4 year</sub> × 25) + (E<sub>N2O year</sub> × 298)
+  E<sub>4</sub> = (E<sub>CO2 year</sub> × G) + (E<sub>CH4 year</sub> × 28) + (E<sub>N2O year</sub> × 265)
 
   where—
 
@@ -1097,9 +1097,9 @@ A person who wishes to use the periodic source testing method to calculate emiss
 
 - Regulation 25 heading: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 13(1)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077381) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 - Regulation 25: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 13(2)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077381) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
-- Regulation 25(d): amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 8(1)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578711) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Regulation 25(d): amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 8(2)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578711) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
 - Regulation 25(d): amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 13(3)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077381) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
+- Regulation 25(d) formula: amended, on 1 January 2023, by [regulation 14(a)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759115) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Regulation 25(d) formula: amended, on 1 January 2023, by [regulation 14(b)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759115) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 - Regulation 25(d) formula item E<sub>4</sub>: amended, on 1 February 2012 (applying on and from 1 January 2011), by [regulation 13(4)](../2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4077381) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2011 (SR 2011/364).
 
 </details>
@@ -1370,11 +1370,11 @@ where—
 
 *G* is the slope coefficient for C<sub>2</sub>F<sub>6</sub>, as recorded under [regulation 34(f)](#DLM2391668)
 
-*H* is 12 200 (the global warming potential for C<sub>2</sub>F<sub>6</sub>)
+*H* is 11 100 (the global warming potential for C<sub>2</sub>F<sub>6</sub>)
 
 *I* is the slope coefficient for CF<sub>4</sub>, as recorded under [regulation 34(f)](#DLM2391668)
 
-*J* is 7 390 (the global warming potential for CF<sub>4</sub>)
+*J* is 6 630 (the global warming potential for CF<sub>4</sub>)
 
 *TE* is the total emissions for the activity of producing aluminium for the year in tonnes.
 
@@ -1382,8 +1382,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 35(1) formula item H: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 10(1)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578718) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Regulation 35(1) formula item J: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 5](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313842) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
+- Regulation 35(1) formula item H: amended, on 1 January 2023, by [regulation 15(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759116) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Regulation 35(1) formula item J: amended, on 1 January 2023, by [regulation 15(2)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759116) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
@@ -2503,22 +2503,34 @@ In this schedule—
 
 ### Table 1 Importing coal
 
-| **Class** | **Emissions**<br> **factor** | **Unit** |
+| **Class** | **Emissions factor** | **Unit** |
 | --- | --- | --- |
-| Lignite or peat | 94.40 | tCO<sub>2</sub>e/TJ |
-| Sub-bituminous | 90.48 | tCO<sub>2</sub>e/TJ |
-| Bituminous | 87.68 | tCO<sub>2</sub>e/TJ |
+| Lignite or peat | 94.35 | tCO<sub>2</sub>e/TJ |
+| Sub-bituminous | 90.43 | tCO<sub>2</sub>e/TJ |
+| Bituminous | 87.63 | tCO<sub>2</sub>e/TJ |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table 1: replaced, on 1 January 2023, by [regulation 16(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759139) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+
+</details>
 
 <a id="DLM2390349"></a>
 
 ### Table 2 Mining or purchasing coal
 
-| **Class** | **Emissions** <br>**factor** | **Unit** |
+| **Class** | **Emissions factor** | **Unit** |
 | --- | --- | --- |
-| Lignite—Waimumu and Roxburgh fields | 91.57 | tCO<sub>2</sub>e/TJ |
-| Lignite—all other fields, or peat | 94.40 | tCO<sub>2</sub>e/TJ |
-| Sub-bituminous | 90.48 | tCO<sub>2</sub>e/TJ |
-| Bituminous | 87.68 | tCO<sub>2</sub>e/TJ |
+| Lignite—Waimumu and Roxburgh fields | 91.53 | tCO<sub>2</sub>e/TJ |
+| Lignite—all other fields, or peat | 94.35 | tCO<sub>2</sub>e/TJ |
+| Sub-bitunimous | 90.43 | tCO<sub>2</sub>e/TJ |
+| Bituminous | 87.63 | tCO<sub>2</sub>e/TJ |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table 2: replaced, on 1 January 2023, by [regulation 16(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759139) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+
+</details>
 
 <a id="DLM2394473"></a>
 
@@ -2530,39 +2542,57 @@ In this schedule—
 
 | **Category of coal** | **Emissions**<br>**factor** | **Unit** |
 | --- | --- | --- |
-| Coal mined from surface mining | 0.022 | tCO<sub>2</sub>e/t coal |
-| Bituminous coal mined from underground mining | 0.459 | tCO<sub>2</sub>e/t coal |
-| Sub-bituminous coal mined from underground mining | 0.343 | tCO<sub>2</sub>e/t coal |
+| Coal mined from surface mining | 0.024 | tCO<sub>2</sub>e/t coal |
+| Bituminous coal mined from underground mining | 0.514 | tCO<sub>2</sub>e/t coal |
+| Sub-bituminous coal mined from underground mining | 0.384 | tCO<sub>2</sub>e/t coal |
 
 <a id="DLM2390390"></a>
 
 #### Part B Flaring and combusting for energy
 
-|  | **Emissions** <br>**factor** | **Unit** |
+|  | **Emissions**<br>**factor** | **Unit** |
 | --- | --- | --- |
-| Flaring, combusting for energy, or otherwise oxidising coal seam gas | 21.81 | tCO<sub>2</sub>e/t methane |
+| Flaring, combusting for energy, or otherwise oxidising coal seam gas | 24.75 | tCO<sub>2</sub>e/t methane |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table 3: replaced, on 1 January 2023, by [regulation 16(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759139) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+
+</details>
 
 <a id="DLM2390351"></a>
 
 ### Table 4 Importing or purchasing natural gas
 
-| **Class** | **Emissions** <br>**factor** | **Unit** |
+| **Class** | **Emissions factor** | **Unit** |
 | --- | --- | --- |
-| Propane | 2.988 | tCO<sub>2</sub>e/t |
-| Butane | 3.024 | tCO<sub>2</sub>e/t |
+| Propane | 2.987 | tCO<sub>2</sub>e/t |
+| Butane | 3.023 | tCO<sub>2</sub>e/t |
 | LPG (P60:B40) | 3.003 | tCO<sub>2</sub>e/t |
-| LNG | 53.64 | tCO<sub>2</sub>e/TJ |
+| LNG | 53.65 | tCO<sub>2</sub>e/TJ |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table 4: replaced, on 1 January 2023, by [regulation 16(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759139) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+
+</details>
 
 <a id="DLM2391207"></a>
 
 ### Table 5 Combustion of natural gas (mined or purchased)
 
-|  | **Class** | **Emissions** <br>**factor** | **Unit** |
-| --- | --- | --- | --- |
-| EF<sub>M+N</sub> | Aggregate CH<sub>4</sub> and N<sub>2</sub>O | 0.058 | tCO<sub>2</sub>e/TJ |
-|  | Aggregate CH<sub>4</sub> and N<sub>2</sub>O | 0.011 | tCO<sub>2</sub>e/t |
-| OF<sub>GAS</sub> | Oxidation factor for gas other than flared | 0.995 | n/a |
-|  | Oxidation factor for flared gas | 0.980 | n/a |
+|  |  | **Class** |  | **Emissions factor** |  | **Unit** |
+| --- | --- | --- | --- | --- | --- | --- |
+| EF <sub>M+N</sub> |  | Aggregate CH<sub>4</sub> and N<sub>2</sub>O |  | 0.059 |  | tCO<sub>2</sub>e/TJ |
+|  | Aggregate CH<sub>4</sub> and N<sub>2</sub>O |  | 0.011 |  | tCO<sub>2</sub>e/t |  |
+| OF<sub>GAS</sub> |  | Oxidisation factor for gas other than flared |  | 0.995 |  | n/a |
+|  | Oxidisation factor for flared gas |  | 0.980 |  | n/a |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table 5: replaced, on 1 January 2023, by [regulation 16(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759139) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+
+</details>
 
 <a id="DLM2394478"></a>
 
@@ -2572,40 +2602,52 @@ In this schedule—
 
 #### Part A
 
-| **Class**<br>**Geothermal fluid used by** | **Emissions** <br>**factor** | **Unit** |
+| **Class**<br>**Geothermal fluid used by** | **Emissions**<br>**factor** | **Unit** |
 | --- | --- | --- |
-| Kawerau II | 0.0194 | tCO<sub>2</sub>e/t steam |
-| Kawerau Industrial | 0.0194 | tCO<sub>2</sub>e/t steam |
-| Kawerau KA24 | 0.0194 | tCO<sub>2</sub>e/t steam |
-| Mokai I and II | 0.0052 | tCO<sub>2</sub>e/t steam |
-| Nga Awa Purua | 0.0176 | tCO<sub>2</sub>e/t steam |
-| Ngawha I and II | 0.0930 | tCO<sub>2</sub>e/t steam |
-| Ohaaki | 0.0591 | tCO<sub>2</sub>e/t steam |
+| Kawerau II | 0.0202 | tCO<sub>2</sub>e/t steam |
+| Kawerau Industrial | 0.0202 | tCO<sub>2</sub>e/t steam |
+| Kawerau KA24 | 0.0202 | tCO<sub>2</sub>e/t steam |
+| Mokai I and II | 0.0053 | tCO<sub>2</sub>e/t steam |
+| Nga Awa Purua | 0.0181 | tCO<sub>2</sub>e/t steam |
+| Nga Wha I and II | 0.0930 | tCO<sub>2</sub>e/t steam |
+| Ohaaki | 0.0604 | tCO<sub>2</sub>e/t steam |
 | Poihipi Road | 0.0049 | tCO<sub>2</sub>e/t steam |
-| Rotokawa I | 0.0220 | tCO<sub>2</sub>e/t steam |
-| Wairakei station site | 0.0050 | tCO<sub>2</sub>e/t steam |
+| Rotokawa I | 0.0228 | tCO<sub>2</sub>e/t steam |
+| Wairakei station site | 0.0051 | tCO<sub>2</sub>e/t steam |
 | Any other plant or process using geothermal steam to produce electricity or industrial heat | 0.0300 | tCO<sub>2</sub>e/t steam |
 
 <a id="DLM2390357"></a>
 
 #### Part B
 
-| **Class**<br>**Geothermal fluid used by** | **Emissions** <br>**factor** | **Unit** |
+| **Class**<br>**Geothermal fluid used by** | **Emissions**<br>**factor** | **Unit** |
 | --- | --- | --- |
-| Mokai Greenhouse | 0.0000 | tCO<sub>2</sub>e/t2-phase fluid |
-| Tauhara Tenon | 0.0008 | tCO<sub>2</sub>e/t2-phase fluid |
-| Any other plant or process using geothermal fluid to produce electricity or industrial heat through a process other than production of geothermal steam | 0.0008 | tCO<sub>2</sub>e/t2-phase fluid |
+| Mokai Greenhouse | 0.0000 | tCO<sub>2</sub>e/t2–phase fluid |
+| Tauhara Tenon | 0.0009 | tCO<sub>2</sub>e/t2–phase fluid |
+| Any other plant or process using geothermal fluid to produce electricity or industrial heat through a process other than production of geothermal steam | 0.0009 | tCO<sub>2</sub>e/t2–phase fluid |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table 6: replaced, on 1 January 2023, by [regulation 16(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759139) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+
+</details>
 
 <a id="DLM2390359"></a>
 
 ### Table 7 Combusting used oil, waste oil, used tyres, and waste
 
-| **Class** | **Emissions** <br>**factor** | **Unit** |
+| **Class** | **Emissions factor** | **Unit** |
 | --- | --- | --- |
-| Used or waste oil | 70.71 | tCO<sub>2</sub>e/TJ |
-| Used tyres | 61.13 | tCO<sub>2</sub>e/TJ |
-| Municipal waste—biomass | 1.78 | tCO<sub>2</sub>e/TJ |
-| Municipal waste—non-biomass | 88.02 | tCO<sub>2</sub>e/TJ |
+| Used waste or oil | 70.74 | tCO<sub>2</sub>e/TJ |
+| Used tyres | 58.87 | tCO<sub>2</sub>e/TJ |
+| Municipal waste—biomass | 1.81 | tCO<sub>2</sub>e/TJ |
+| Municipal waste—non-biomass | 88.05 | tCO<sub>2</sub>e/TJ |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table 7: replaced, on 1 January 2023, by [regulation 16(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759139) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+
+</details>
 
 <a id="DLM2391651"></a>
 
@@ -2628,6 +2670,12 @@ In this schedule—
 | EF<sub>M+N</sub> | Aggregate CH<sub>4</sub> and N<sub>2</sub>O | 0.011 | tCO<sub>2</sub>e/TJ |
 | OF<sub>SLH</sub> | Oxidation factor | 0.995 | n/a |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table 8A: inserted, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(7)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
+
+</details>
+
 <a id="DLM2391664"></a>
 
 ### Table 9 Chemical ratios
@@ -2647,47 +2695,30 @@ In this schedule—
 
 | **Class** | **Emissions factor** | **Unit** |
 | --- | --- | --- |
-| Cheal | 52.65 | tCO<sub>2</sub>e/TJ |
+| Cheal | 53.03 | tCO<sub>2</sub>e/TJ |
 | Cheal and Cardiff | 54.47 | tCO<sub>2</sub>e/TJ |
-| Copper Moki | 62.46 | tCO<sub>2</sub>e/TJ |
+| Copper Moki | 55.81 | tCO<sub>2</sub>e/TJ |
 | Kapuni | 53.40 | tCO<sub>2</sub>e/TJ |
-| Kapuni LTS | 86.46 | tCO<sub>2</sub>e/TJ |
-| Kowhai | 54.28 | tCO<sub>2</sub>e/TJ |
-| Kupe | 53.38 | tCO<sub>2</sub>e/TJ |
+| Kapuni LTS | 86.96 | tCO<sub>2</sub>e/TJ |
+| Kowhai | 54.15 | tCO<sub>2</sub>e/TJ |
+| Kupe | 53.18 | tCO<sub>2</sub>e/TJ |
 | Maari | 53.48 | tCO<sub>2</sub>e/TJ |
-| McKee | 54.36 | tCO<sub>2</sub>e/TJ |
+| McKee | 54.38 | tCO<sub>2</sub>e/TJ |
 | Mangahewa | 54.36 | tCO<sub>2</sub>e/TJ |
-| Maui | 52.63 | tCO<sub>2</sub>e/TJ |
-| Ngatoro–Kaimiro | 63.99 | tCO<sub>2</sub>e/TJ |
-| Pohokura | 54.88 | tCO<sub>2</sub>e/TJ |
+| Maui | 52.84 | tCO<sub>2</sub>e/TJ |
+| Ngatoro-Kaimiro | 54.41 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 55.20 | tCO<sub>2</sub>e/TJ |
 | Radnor | 61.46 | tCO<sub>2</sub>e/TJ |
 | Rimū/Kauri | 50.89 | tCO<sub>2</sub>e/TJ |
-| Sidewinder | 54.13 | tCO<sub>2</sub>e/TJ |
+| Sidewinder | 53.32 | tCO<sub>2</sub>e/TJ |
 | Supplejack | 49.46 | tCO<sub>2</sub>e/TJ |
-| Turangi | 55.61 | tCO<sub>2</sub>e/TJ |
+| Turangi | 55.47 | tCO<sub>2</sub>e/TJ |
 | Waihapa | 52.47 | tCO<sub>2</sub>e/TJ |
 | National average | 55.73 | tCO<sub>2</sub>e/TJ |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 table 1: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(2)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 2: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(3)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 3 Part A: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(4)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 3 Part B: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(4)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 5: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(5)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(1)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
-- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(2)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
-- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(3)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
-- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(4)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
-- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(5)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
-- Schedule 2 table 6 Part A: amended, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(6)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
-- Schedule 2 table 6 Part A: amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(6)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
-- Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
-- Schedule 2 table 7: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
-- Schedule 2 table 7: amended, on 1 January 2019, by [regulation 7(1)](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87478) of the Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185).
-- Schedule 2 table 8A: inserted, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(7)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 10: replaced, on 1 January 2022, by [regulation 4](../2021/293-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS548372) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2021 (LI 2021/293).
+- Schedule 2 table 10: replaced, on 1 January 2023, by [regulation 16(2)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759139) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
@@ -2708,42 +2739,42 @@ In this schedule—
 
 ### Table 1 Figures for synthetic greenhouse gases
 
-| **Gas** | **Chemical formula** | **GWP**<br>**figure** |
+| **Gas** | **Chemical formula** | **GWP figure** |
 | --- | --- | --- |
 | *Hydrofluorocarbons* |  |  |
-| HFC-23 | CHF<sub>3</sub> | 14 800 |
-| HFC-32 | CH<sub>2</sub>F<sub>2</sub> | 675 |
-| HFC-41 | CH<sub>3</sub>F | 92 |
-| HFC-125 | CHF<sub>2</sub>CF<sub>3</sub> | 3 500 |
-| HFC-134 | CHF<sub>2</sub>CHF<sub>2</sub> | 1 100 |
-| HFC-134a | CH<sub>2</sub>FCF<sub>3</sub> | 1 430 |
-| HFC-143 | CH<sub>2</sub>FCHF<sub>2</sub> | 353 |
-| HFC-143a | CH<sub>3</sub>CF<sub>3</sub> | 4 470 |
-| HFC-152 | CH<sub>2</sub>FCH<sub>2</sub>F | 53 |
-| HFC-152a | CH<sub>3</sub>CHF<sub>2</sub> | 124 |
-| HFC-161 | CH<sub>3</sub>CH<sub>2</sub>F | 12 |
-| HFC-227ea | CF<sub>3</sub>CHFCF<sub>3</sub> | 3 220 |
-| HFC-236cb | CH<sub>2</sub>FCF<sub>2</sub>CF<sub>3</sub> | 1 340 |
-| HFC-236ea | CHF<sub>2</sub>CHFCF<sub>3</sub> | 1 370 |
-| HFC-236fa | CF<sub>3</sub>CH<sub>2</sub>CF<sub>3</sub> | 9 810 |
-| HFC-245ca | CH<sub>2</sub>FCF<sub>2</sub>CHF<sub>2</sub> | 693 |
-| HFC-245fa | CHF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 1 030 |
-| HFC-365mfc | CH<sub>3</sub>CF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 794 |
-| HFC-43-10mee | CF<sub>3</sub>CHFCHFCF<sub>2</sub>CF<sub>3</sub> | 1 640 |
+| HFC-23 | CHF<sub>3</sub> | 12 400 |
+| HFC-32 | CH<sub>2</sub>F<sub>2</sub> | 677 |
+| HFC-41 | CH<sub>3</sub>F | 116 |
+| HFC-125 | CHF<sub>2</sub>CF<sub>3</sub> | 3 170 |
+| HFC-134 | CHF<sub>2</sub>CHF<sub>2</sub> | 1 120 |
+| HCF-134a | CH<sub>2</sub>FCF<sub>3</sub> | 1 300 |
+| HFC-143 | CH<sub>2</sub>FCHF<sub>2</sub> | 328 |
+| HFC-143a | CH<sub>3</sub>CF<sub>3</sub> | 4 800 |
+| HFC-152 | CH<sub>2</sub>FCH<sub>2</sub>F | 16 |
+| HFC-152a | CH<sub>3</sub>CHF<sub>2</sub> | 138 |
+| HFC-161 | CH<sub>3</sub>CH<sub>2</sub>F | 4 |
+| HFC-227ea | CF<sub>3</sub>CHFCF<sub>3</sub> | 3 350 |
+| HFC-236cb | CH<sub>2</sub>FCF<sub>2</sub>CF<sub>3</sub> | 1 210 |
+| HFC-236ea | CHF<sub>2</sub>CHFCF<sub>3</sub> | 1 330 |
+| HFC-236fa | CF<sub>3</sub>CH<sub>2</sub>CF<sub>3</sub> | 8 060 |
+| HFC-245ca | CH<sub>2</sub>FCF<sub>2</sub>CHF<sub>2</sub> | 716 |
+| HFC-245fa | CHF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 858 |
+| HFC-365mfc | CH<sub>3</sub>CF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 804 |
+| HFC-43-10mee | CF<sub>3</sub>CHFCHFCF<sub>2</sub>CF<sub>3</sub> | 1 650 |
 | *Perfluorocarbons* |  |  |
-| PFC-14 (perfluoromethane) | CF<sub>4</sub> | 7 390 |
-| PFC-116 (perfluoroethane) | C<sub>2</sub>F<sub>6</sub> | 12 200 |
-| PFC-218 (perfluoropropane) | C<sub>3</sub>F<sub>8</sub> | 8 830 |
-| PFC-318 (perfluorocyclobutane) | c-C<sub>4</sub>F<sub>8</sub> | 10 300 |
-| PFC-3-1-10 (perfluorobutane) | C<sub>4</sub>F<sub>10</sub> | 8 860 |
-| PFC-4-1-12 (perfluoropentane) | C<sub>5</sub>F<sub>12</sub> | 9 160 |
-| PFC-5-1-14 (perfluorohexane) | C<sub>6</sub>F<sub>14</sub> | 9 300 |
-| PFC-9-1-18 | C<sub>10</sub>F<sub>18</sub> | 7 500 |
-| Sulphur hexafluoride | SF<sub>6</sub> | 22 800 |
+| PFC-14 (perfluoromethane) | CF<sub>4</sub> | 6 630 |
+| PFC-116 (perfluoroethane) | C<sub>2</sub>F<sub>6</sub> | 11 100 |
+| PFC-218 (perfluoropropane) | C<sub>3</sub>F<sub>8</sub> | 8 900 |
+| PFC-318 (perfluorocyclobutane) | c-C<sub>4</sub>F<sub>8</sub> | 9 540 |
+| PFC-3-1-10 (perfluorobutane) | C<sub>4</sub>F<sub>10</sub> | 9 200 |
+| PFC-4-1-12 (perfluoropentane) | C<sub>5</sub>F<sub>12</sub> | 8 550 |
+| PFC-5-1-14 (perfluorohexane) | C<sub>6</sub>F<sub>14</sub> | 7 910 |
+| PFC-9-1-18 (perfluorodecalin) | C<sub>10</sub>F<sub>18</sub> | 7 190 |
+| Sulphur hexafluoride | SF<sub>6</sub> | 23 500 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A table 1: replaced, on 1 April 2013, by [regulation 5](../2012/401-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4922613) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2012 (SR 2012/401).
+- Schedule 2A table 1: replaced, on 1 January 2023, by [regulation 17(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759142) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
@@ -2751,28 +2782,26 @@ In this schedule—
 
 ### Table 2 GWP figures for classes of hydrofluorocarbons or perfluorocarbons
 
-| **Class**<br>*GWP* | **Type of hydrofluorocarbon**<br>**HFC-23**<br>*14 800* | **HFC-32**<br>*675* | **HFC-125**<br>*3 500* | **HFC-134a**<br>*1 430* | **HFC-143a**<br>*4 470* | **HFC-152a**<br>*124* | **Type of per-**<br>**fluorocarbon**<br>**PFC-218**<br>*8 830* | **Other**<br>**gas**<br>*0* | **GWP**<br>**figure**<br>**for class** |
+| **Class**<br>*GWP* | **Type of hydrofluorocarbon**<br>**HFC-****23**<br>*14 800* | **HFC-****32**<br>*675* | **HFC-125**<br>*3 500* | **HFC-134a**<br>*1 430* | **HFC-143a**<br>*4 470* | **HFC-152a**<br>*124* | **Type of perfluoro-carbon**<br>**PFC-218**<br>*8 830* | **Other**<br>**gas**<br>*0* | **GWP**<br>**figure**<br>**for class** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R23 | 100% |  |  |  |  |  |  |  | 14 800 |
-| R134a |  |  |  | 100% |  |  |  |  | 1 430 |
-| R403B: 5% R290, 56% R22, 39% R218 |  |  |  |  |  |  | 39% | 61% | 3 440 |
-| R404A: 44% R125, 52% R143a, 4% R134a |  |  | 44% | 4% | 52% |  |  |  | 3 920 |
-| R407C: 23% R32, 25% R125, 52% R134a |  | 23% | 25% | 52% |  |  |  |  | 1 770 |
-| R408A: 7% R125, 46% R143a, 47% R22 |  |  | 7% |  | 46% |  |  | 47% | 2 300 |
-| R410A: 50% R32, 50% R125 |  | 50% | 50% |  |  |  |  |  | 2 090 |
-| R413A: 9% R218, 88% R134a, 3% R600a |  |  |  | 88% |  |  | 9% | 3% | 2 050 |
-| R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 840 |
-| R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 2 350 |
-| R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 3 140 |
-| R448A |  | 26% | 26% | 21% |  |  |  | 27% | 1387 |
-| R449A |  | 24% | 25% | 26% |  |  |  | 25% | 1397 |
+| R23 | 100% |  |  |  |  |  |  |  | 12 400 |
+| R134a |  |  |  | 100% |  |  |  |  | 1 300 |
+| R403B: 5% R290, 56% R22, 39% R218 |  |  |  |  |  |  | 39% | 61% | 3 470 |
+| R404A: 44% R125, 52% R143a, 4% R134a |  |  | 44% | 4% | 52% |  |  |  | 3 940 |
+| R407C: 23% R32, 25% R125, 52% R134a |  | 23% | 25% | 52% |  |  |  |  | 1 640 |
+| R408A: 7% R125, 46% R143a, 47% R22 |  |  | 7% |  | 46% |  |  | 47% | 2 430 |
+| R410A: 50% R32, 50% R125 |  | 50% | 50% |  |  |  |  |  | 1 920 |
+| R413A: 9% R218, 88% R134a, 3% R600a |  |  |  | 88% |  |  | 9% | 3% | 1 950 |
+| R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 770 |
+| R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 2 130 |
+| R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 2 850 |
+| R448A |  | 26% | 26% | 21% |  |  |  | 27% | 1 270 |
+| R449A |  | 24% | 25% | 26% |  |  |  | 25% | 1 280 |
 | R507A: 50% R125, 50% R143a |  |  | 50% |  | 50% |  |  |  | 3 980 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A table 2: replaced, on 1 April 2013, by [regulation 5](../2012/401-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4922613) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2012 (SR 2012/401).
-- Schedule 2A table 2: amended (with effect on 1 January 2018), on 27 September 2018, by [regulation 8](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87479) of the Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185).
-- Schedule 2A table 2: amended, on 1 January 2018, by [regulation 7(2)](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7404400) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017 (LI 2017/248).
+- Schedule 2A table 2: replaced, on 1 January 2023, by [regulation 17(2)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759142) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
@@ -2875,21 +2904,17 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2021](../2021/293-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS548366) (LI 2021/293)
+Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 3](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759143)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 79](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473412)
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
-
-Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185): [Part 2](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87480)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7404410) (LI 2017/248)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586418) (LI 2015/218)
-
-[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313833) (LI 2014/365)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578700) (SR 2013/381)
 
