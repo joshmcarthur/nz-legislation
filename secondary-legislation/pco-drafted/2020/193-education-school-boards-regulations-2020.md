@@ -10,7 +10,9 @@ gazetted: "2020-08-13"
 
 # Education (School Boards) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/193/en/2020-08-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/193/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2023
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 10th day of August 2020
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [section 638](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171547) of the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674) on the advice and with the consent of the Executive Council.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Education.
+
+These regulations are made under [sections 638](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171547) and [639](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172994) of the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674) on the advice and with the consent of the Executive Council.
+
+<details><summary>Amendment history</summary>
+
+- Enacting statement: amended, on 1 January 2023, by [regulation 4](../2022/290-education-school-boards-amendment-regulations-2022.md#LMS778048) of the Education (School Boards) Amendment Regulations 2022 (SL 2022/290).
+
+</details>
 
 **Regulations**
 
@@ -292,18 +306,78 @@ If a casual vacancy occurs, the presiding member, or, if there is no presiding m
 
 1989 No 80 [s 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+### Promotion of healthy food and nutrition
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2023, by [regulation 5](../2022/290-education-school-boards-amendment-regulations-2022.md#LMS778054) of the Education (School Boards) Amendment Regulations 2022 (SL 2022/290).
+
+</details>
+
+<a id="LMS808438"></a>
+
+#### 20 Duty to promote healthy food and nutrition
+
+The board of a school must promote healthy food and nutrition for all of the school’s students.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: inserted, on 1 January 2023, by [regulation 5](../2022/290-education-school-boards-amendment-regulations-2022.md#LMS778054) of the Education (School Boards) Amendment Regulations 2022 (SL 2022/290).
+
+</details>
+
+### Reporting on progress and achievement of students
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2023, by [regulation 5](../2022/290-education-school-boards-amendment-regulations-2022.md#LMS778054) of the Education (School Boards) Amendment Regulations 2022 (SL 2022/290).
+
+</details>
+
+<a id="LMS808456"></a>
+
+#### 21 Duty to report on progress and achievement of students
+
+(1) The board of a school, together with the school’s principal and teaching staff, must use good quality assessment or aromatawai information to report to each student at the school and their parents on the student’s progress and achievement.
+
+(2) The reports must—
+
+- (a) be written in plain language; and
+- (b) include the student’s progress and achievement—
+  - (i) across any relevant foundation curriculum policy statements and national curriculum statements made under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act; and
+  - (ii) in literacy and mathematics or te reo matatini and pāngarau; and
+- (c) be provided at least twice per year.
+
+(3) In this regulation, **good quality**, in relation to assessment or aromatawai information, means that the information draws on a range of evidence to evaluate the progress and achievement of each student and build a comprehensive picture of that student’s learning.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21: inserted, on 1 January 2023, by [regulation 5](../2022/290-education-school-boards-amendment-regulations-2022.md#LMS778054) of the Education (School Boards) Amendment Regulations 2022 (SL 2022/290).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS382697"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 15 September 2020, are made under the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674) and deal with matters relating to the name, powers, and procedure of school boards under that Act.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 13 August 2020.
 
-These regulations are administered by the Ministry of Education.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Education (School Boards) Regulations 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Education (School Boards) Amendment Regulations 2022](../2022/290-education-school-boards-amendment-regulations-2022.md#LMS778042) (SL 2022/290)
