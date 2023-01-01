@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 1 January 2023
 
 **Assent:** 31 July 2020
 
@@ -1082,7 +1082,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (11)** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
@@ -1092,8 +1092,8 @@ The purpose of this Act is to establish and regulate an education system that—
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it on a website maintained by, or on behalf of, the Ministry | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (13)** |  |  |
+| **Publication** | The maker must publish it on an Internet site maintained by, or on behalf of, the Ministry | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
@@ -2838,7 +2838,7 @@ The purpose of [sections 79 to 89](#LMS176232) relating to the standing-down, su
 <details><summary>Amendment history</summary>
 
 - Section 89(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 89(1)(f): amended, on 1 December 2020, by [section 667(3)(a)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Section 89(1)(f): amended, on 1 December 2020, by [section 667(3)(a)](#LMS272352).
 - Section 89(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -13153,7 +13153,7 @@ A provider must enrol a person as an international student if the person is not 
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Publication** | The maker must publish it on an Internet site maintained by, or on behalf of, the Ministry | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
@@ -16365,7 +16365,7 @@ The right of parents who have children in early childhood centres to enter the p
 
 (2) The Secretary may renew, amend, or revoke a direction while the relevant state of emergency, transition period, or epidemic notice is in force.
 
-(3) [Schedule 25](#LMS339282) provides for directions in relation to COVID-19.
+(3) .
 
 (4) A direction, or a renewal, an amendment, or a revocation of a direction, under this section—
 
@@ -16388,6 +16388,7 @@ The right of parents who have children in early childhood centres to enter the p
 
 <details><summary>Amendment history</summary>
 
+- Section 654(3): repealed, on 1 January 2023, by [section 669(1)(a)](#LMS172572).
 - Section 654(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -18984,9 +18985,9 @@ The Teaching Council must deregister a person if—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 9(2): amended, on 1 December 2020, by [section 667(3)(b)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 3 clause 9(3): amended, on 1 December 2020, by [section 667(3)(c)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 3 clause 9(4): inserted, on 1 December 2020, by [section 667(4)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 3 clause 9(2): amended, on 1 December 2020, by [section 667(3)(b)](#LMS272352).
+- Schedule 3 clause 9(3): amended, on 1 December 2020, by [section 667(3)(c)](#LMS272352).
+- Schedule 3 clause 9(4): inserted, on 1 December 2020, by [section 667(4)](#LMS272352).
 
 </details>
 
@@ -21100,7 +21101,7 @@ MSD may use the following information as specified:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 clause 7(2): inserted, on 1 December 2020, by [section 667(5)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 9 clause 7(2): inserted, on 1 December 2020, by [section 667(5)](#LMS272352).
 
 </details>
 
@@ -21157,11 +21158,11 @@ MSD may use the following information as specified:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 clause 8(2): amended, on 1 December 2020, by [section 667(6)(a)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 9 clause 8(7): amended, on 1 December 2020, by [section 667(6)(b)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 9 clause 8(8): amended, on 1 December 2020, by [section 667(6)(c)(i)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 9 clause 8(8): amended, on 1 December 2020, by [section 667(6)(c)(ii)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 9 clause 8(9): inserted, on 1 December 2020, by [section 667(7)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 9 clause 8(2): amended, on 1 December 2020, by [section 667(6)(a)](#LMS272352).
+- Schedule 9 clause 8(7): amended, on 1 December 2020, by [section 667(6)(b)](#LMS272352).
+- Schedule 9 clause 8(8): amended, on 1 December 2020, by [section 667(6)(c)(i)](#LMS272352).
+- Schedule 9 clause 8(8): amended, on 1 December 2020, by [section 667(6)(c)(ii)](#LMS272352).
+- Schedule 9 clause 8(9): inserted, on 1 December 2020, by [section 667(7)](#LMS272352).
 
 </details>
 
@@ -21218,11 +21219,11 @@ MSD may use the following information as specified:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 clause 9(2): amended, on 1 December 2020, by [section 667(8)(a)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 9 clause 9(7): amended, on 1 December 2020, by [section 667(8)(b)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 9 clause 9(8): amended, on 1 December 2020, by [section 667(8)(c)(i)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 9 clause 9(8): amended, on 1 December 2020, by [section 667(8)(c)(ii)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 9 clause 9(9): inserted, on 1 December 2020, by [section 667(9)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 9 clause 9(2): amended, on 1 December 2020, by [section 667(8)(a)](#LMS272352).
+- Schedule 9 clause 9(7): amended, on 1 December 2020, by [section 667(8)(b)](#LMS272352).
+- Schedule 9 clause 9(8): amended, on 1 December 2020, by [section 667(8)(c)(i)](#LMS272352).
+- Schedule 9 clause 9(8): amended, on 1 December 2020, by [section 667(8)(c)(ii)](#LMS272352).
+- Schedule 9 clause 9(9): inserted, on 1 December 2020, by [section 667(9)](#LMS272352).
 
 </details>
 
@@ -24164,187 +24165,95 @@ The Secretary must, at least once every 3 years after the date on which an enrol
 
 [ss 115](#LMS200429), [659(1), (2)](#LMS357081)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 21: repealed, on 1 January 2023, by [section 669(1)(c)](#LMS172572).
+
+</details>
+
 <a id="LMS176266"></a>
 
 #### 1 Length of school year
 
-(1) The Minister may, by notice before 1 July in any year, specify the number of half-days on which schools must be open during the next year.
-
-(2) For the purposes of subclause (1), different numbers may be fixed for schools of different classes or descriptions.
-
-(3) Except as provided in this Act, a board must ensure that each school it administers is open for instruction on the number of half-days specified under subclause (1).
-
-(4) If, because of a strike or lockout, a school is not open for instruction on any half-day, the school is, for the purposes of subclause (2), treated as having been open for instruction on that half-day.
-
-(5) If the Minister fails to specify the number of half-days on which schools must be open in any year, the number specified for the previous year applies for that year.
-
-(6) A notice under subclause (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-1989 No 80 [s 65A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 21 clause 1(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 21 clause 1(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 21 clause 1: repealed, on 1 January 2023, by [section 669(1)(c)](#LMS172572).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS177710"></a>
 
 #### 2 Terms
 
-(1) The Minister may, by notice before 1 July in any year, specify (by reference to specific dates, specified days, the number of half-days determined under [clause 1](#LMS176266), or any 2 or more of those means)—
-
-- (a) the terms that schools must observe during the next year; or
-- (b) a means for ascertaining or determining those terms.
-
-(2) A board must ensure that each school it administers is open for instruction for 1 half-day that finishes at or before noon and 1 half-day that starts at or after noon on every day during the terms specified, ascertained, or determined under subclause (1).
-
-(3) However, a board may vary the time at which any 1 or more half-days take place (for example, by starting a second half-day before noon) if the board—
-
-- (a) has adequately consulted parents, staff, the local community, and any other person who the board considers may be affected about the proposed variation and it is generally acceptable; and
-- (b) is satisfied that the adoption of the proposal would not result in the students of the school spending less time in school than other students in comparable schools and other local schools; and
-- (c) has taken all reasonable steps to notify students and parents in writing of the board’s final decision on the proposed variation.
-
-(4) A board may also vary the time at which any 1 or more half-days take place without satisfying the requirements in subclause (3)(a) if—
-
-- (a) the variation is made for operational reasons; and
-- (b) the variation applies for no more than 2 days; and
-- (c) the board has not made a variation under this subclause during the previous 6 weeks.
-
-(5) A student enrolled at a State school must comply with [section 36](#LMS171382) even if the school’s board varies the time of any 1 or more half-days.
-
-(6) On any day, a school is not open for instruction at all if it is open for less than 1 half-day.
-
-(7) To avoid doubt, if a school opens on any day for only 1 half-day, that half-day may be counted towards the number of half-days fixed by the Minister under clause 1(1).
-
-(8) If the Minister fails to specify terms, or a means of ascertaining or determining them, in any year, the terms specified for the previous year apply for that year.
-
-(9) A notice under subclause (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-1989 No 80 [s 65B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 21 clause 2(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 21 clause 2(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 21 clause 2: repealed, on 1 January 2023, by [section 669(1)(c)](#LMS172572).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS177711"></a>
 
 #### 3 Holidays
 
-(1) A board must ensure that each school it administers is closed on—
-
-- (a) Saturdays, Sundays, New Year's Day, 2 January, Waitangi Day, Good Friday, Easter Monday, Easter Tuesday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, Christmas Day, and Boxing Day; and
-- (b) the day observed as anniversary day in the locality in which the school is situated; and
-- (c) if 1 January falls on a Friday, the following Monday; and
-- (d) if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday; and
-- (e) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday.
-
-(2) However, the Minister may, by notice, specify the circumstances in which boards may open the schools they administer or any of them on Saturdays or Sundays, and if the Minister does so, the schools may open.
-
-(3) The Minister may, by notice, before 1 July in any year, specify days during the next year (in addition to those specified in subclause (1)) on which boards may close the schools they administer or any of them, and, if the Minister does so, schools may be closed accordingly.
-
-(4) If the Minister fails to specify days on which schools may be closed for any year, the days on which the schools may be closed are the days specified for the previous year.
-
-(5) The Minister may, by notice, specify the circumstances in which boards may close the schools they administer or any of them, and, if the Minister does so, subject to [clause 1](#LMS176266), the schools may be closed accordingly.
-
-(6) A notice under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-1989 No 80 [s 65C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 21 clause 3(1)(a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
-- Schedule 21 clause 3(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 21 clause 3(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 21 clause 3(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 21 clause 3(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 21 clause 3: repealed, on 1 January 2023, by [section 669(1)(c)](#LMS172572).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS177712"></a>
 
 #### 4 Exceptions in particular cases
 
-(1) The Minister may authorise a board to open any particular school it administers for fewer half-days in any year than required by [clause 1(3)](#LMS176266) and, if the Minister does so, the school may be closed accordingly.
+<details><summary>Amendment history</summary>
 
-(2) The Minister may authorise a board to open and close any particular school it administers in accordance with terms and holidays (specified by the Minister) that differ from those otherwise required by this Act to be observed, and, subject to any terms and conditions specified by the Minister when giving the authority, the school may be open and closed accordingly.
+- Schedule 21 clause 4: repealed, on 1 January 2023, by [section 669(1)(c)](#LMS172572).
 
-1989 No 80 [s 65D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS177715"></a>
 
 #### 5 Multiple timetable arrangements
 
-(1) The Minister may authorise a board to run a multiple timetable arrangement for a specified period at a specified school if the Minister—
+<details><summary>Amendment history</summary>
 
-- (a) is satisfied that the board has adequately consulted parents, staff, and the local community about the proposed multiple timetable arrangement; and
-- (b) considers that the proposed multiple timetable arrangement is appropriate in the circumstances.
+- Schedule 21 clause 5: repealed, on 1 January 2023, by [section 669(1)(c)](#LMS172572).
 
-(2) An authorisation under subclause (1) may be given unconditionally or subject to any conditions the Minister thinks fit.
+</details>
 
-(3) A board must take all reasonable steps to notify every affected student and a parent of the student in writing of—
-
-- (a) a multiple timetable arrangement authorised under subclause (1); and
-- (b) the time periods for each day during which the affected student's timetable runs.
-
-1989 No 80 [s 65DA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+*\[Repealed\]*
 
 <a id="LMS177717"></a>
 
 #### 6 Application of provisions
 
-(1) The powers conferred on the Minister by [clauses 1 to 5](#LMS176266) may be exercised in respect of all schools, schools of a particular classification or description, or specified schools.
+<details><summary>Amendment history</summary>
 
-(2) [Clauses 1 to 5](#LMS176266) have effect as if specialist schools and special services were State schools.
+- Schedule 21 clause 6: repealed, on 1 January 2023, by [section 669(1)(c)](#LMS172572).
 
-1989 No 80 [s 65F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS177718"></a>
 
 #### 7 Minister to act by means of instructions
 
-(1) The Minister’s powers under [clauses 1 to 6](#LMS176266) may be exercised only by written instruction signed by the Minister.
+<details><summary>Amendment history</summary>
 
-(2) However, the Minister may delegate their powers under clause 4(2) to the Secretary and, if the Minister does so,—
+- Schedule 21 clause 7: repealed, on 1 January 2023, by [section 669(1)(c)](#LMS172572).
 
-- (a) the Secretary must exercise the powers in respect of individual schools only; and
-- (b) the delegation does not limit or affect the exercise of the powers by the Minister.
+</details>
 
-1989 No 80 [s 65G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+*\[Repealed\]*
 
 <a id="LMS176171"></a>
 
@@ -25192,125 +25101,83 @@ Nothing in this schedule limits or prevents the provision of information (includ
 
 [s 654(3)](#LMS357076)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 25: repealed, on 1 January 2023, by [section 669(1)(e)](#LMS172572).
+
+</details>
+
 <a id="LMS339283"></a>
 
 #### 1 Application and purpose of schedule
 
-(1) This schedule applies while an epidemic notice is in force for COVID-19 under [section 5](../2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006.
+<details><summary>Amendment history</summary>
 
-(2) The purpose of this schedule is to provide a response to the outbreak of COVID-19, and a recovery from it, that—
+- Schedule 25 clause 1: repealed, on 1 January 2023, by [section 669(1)(e)](#LMS172572).
 
-- (a) avoids, remedies, or mitigates the actual or potential adverse effects of the outbreak; and
-- (b) facilitates co-ordinated processes and planning.
+</details>
 
-1989 No 80 [s 476A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+*\[Repealed\]*
 
 <a id="LMS339284"></a>
 
 #### 2 Interpretation
 
-In this schedule, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**education entity** means—
+- Schedule 25 clause 2: repealed, on 1 January 2023, by [section 669(1)(e)](#LMS172572).
 
-- (a) a registered school:
-- (b) a service provider:
-- (c) a hostel:
-- (d) a private training establishment:
-- (e) an institution:
-- (f) an educational body
+</details>
 
-**educational body**—
-
-- (a) means a body corporate that is recognised by the Minister as a body that provides any educational or developmental service or facility; and
-- (b) includes a tertiary education organisation
-
-**governing body**, in relation to an education entity, means the body that is primarily responsible for the governance of the education entity.
-
-1989 No 80 [s 476B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+*\[Repealed\]*
 
 <a id="LMS339289"></a>
 
 #### 3 Power for Secretary to direct education entities in relation to COVID-19 measures
 
-(1) The Secretary may, for the purpose of this schedule, direct the governing body of an education entity (or the governing bodies of a class of education entities) to comply with any specified requirements—
-
-- (a) to close or open the education entity or any part of it (including in relation to all students or any specified category, class, or year group of students):
-- (b) for the operation, control, or management of the education entity:
-- (c) to provide education or instruction through the education entity in any specified ways (for example, through distance or online learning).
-
-(2) A direction under this clause—
-
-- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) comes into force when it is made or at a later date specified in it, even if it is not yet published.
-
-1989 No 80 [s 476C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • publish it in the *Gazette* |  |
-|  | • publish it on an Internet site maintained by, or on behalf of, the Ministry |  |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 25 clause 3(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 25 clause 3: repealed, on 1 January 2023, by [section 669(1)(e)](#LMS172572).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS339290"></a>
 
 #### 4 Effect of directions
 
-(1) Every education entity to which a direction applies must give effect to the direction on the date on which the direction is given or on any later date that is specified in the direction.
+<details><summary>Amendment history</summary>
 
-(2) A direction overrides every other provision of this Act (apart from the provisions in this schedule).
+- Schedule 25 clause 4: repealed, on 1 January 2023, by [section 669(1)(e)](#LMS172572).
 
-1989 No 80 [s 476D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS339291"></a>
 
 #### 5 Expiry of directions
 
-(1) *\[Repealed\]*
-
-(2) A direction expires on the earlier of—
-
-- (a) its expiry date:
-- (b) the end of the period for which the epidemic notice for COVID-19 is in force.
-
-1989 No 80 [s 476E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 25 clause 5 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 25 clause 5(1): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 25 clause 5: repealed, on 1 January 2023, by [section 669(1)(e)](#LMS172572).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS339292"></a>
 
 #### 6 Academic freedom unaffected
 
-Nothing in this schedule limits the academic freedom of—
-
-- (a) an institution other than Te Pūkenga—New Zealand Institute of Skills and Technology as set out in [section 267](#LMS202276):
-- (b) Te Pūkenga—New Zealand Institute of Skills and Technology as set out in [section 318](#LMS267748).
-
-1989 No 80 [s 476F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 25 clause 6(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
-- Schedule 25 clause 6(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 25 clause 6: repealed, on 1 January 2023, by [section 669(1)(e)](#LMS172572).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS288443"></a>
 
@@ -27937,8 +27804,6 @@ Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
-Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
-
 [Education and Training Amendment Act 2021](../2021/58-education-and-training-amendment-act-2021.md#LMS485331) (2021 No 58)
 
 [Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532603) (2021 No 47)
@@ -27951,4 +27816,4 @@ Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(1)](https:
 
 Public Service Act 2020 (2020 No 40): [section 135](40-public-service-act-2020.md#LMS176959)
 
-Education and Training Act 2020 (2020 No 38): [section 667(3)-(9)](#LMS272352), Schedule 1 [clause 69(3)](#LMS357086)
+Education and Training Act 2020 (2020 No 38): [section 667(3)-(9)](#LMS272352), [section 669(1)](#LMS172572), Schedule 1 [clause 69(3)](#LMS357086)
