@@ -10,7 +10,9 @@ gazetted: "2021-02-25"
 
 # Student Allowances Amendment Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/19/en/2021-02-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/19/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2023
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,18 @@ Patsy Reddy, Governor-General
 At Wellington this 22nd day of February 2021
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Student Allowances Amendment Regulations 2021: revoked, on 1 January 2023, by Schedule 1 [clause 6(5)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS277905) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 These regulations are made under—
 
@@ -109,8 +123,26 @@ Michael Webster, <br>Clerk of the Executive Council.
 
 These regulations, which come into force on 1 April 2021, amend the [Student Allowances Regulations 1998](../1998/277-student-allowances-regulations-1998.md#DLM259350) to increase the rates of the basic grants and independent circumstances grants, and to raise income thresholds. The new rates reflect a 1.15% increase in the New Zealand Consumers Price Index from the December 2019 quarter to the December 2020 quarter (calculated for all quarters using the New Zealand Consumers Price Index (All Groups), excluding cigarettes and other tobacco products).
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 25 February 2021.
 
-These regulations are administered by the Ministry of Social Development.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Student Allowances Amendment Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Education and Training Act 2020 (2020 No 38): Schedule 1 [clause 6(5)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS277905)
