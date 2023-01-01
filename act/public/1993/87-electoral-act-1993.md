@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 1 January 2023
 
 **Assent:** 17 August 1993
 
@@ -236,7 +236,10 @@ This Act may be cited as the Electoral Act 1993.
 
 **Registrar of Births and Deaths** means Registrar within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-**regulated period** has the meaning given to it by [section 3B](#DLM3486924)
+**regulated period** has the meaning given to it by—
+
+- (a) [section 3B](#DLM3486924), in relation to a general election:
+- (b) [section 3BA](#LMS808093), in relation to a by-election
 
 **representative**, in [Part 5](#DLM308817), means,—
 
@@ -351,7 +354,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **public servant** paragraph (d)(i): amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 3(1) **Registrar of Births and Deaths**: inserted, on 28 July 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 - Section 3(1) **Registrar of Births and Deaths**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 3(1) **regulated period**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 3(1) **regulated period**: replaced, on 1 January 2023, by [section 23](../2022/80-electoral-amendment-act-2022.md#LMS722447) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 3(1) **representative**: inserted, on 25 March 2014, by [section 4](../2014/8-electoral-amendment-act-2014.md#DLM5559714) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **Returning Officer**: substituted, on 28 February 2002, by [section 3(6)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **secretary**: repealed, on 1 March 2009, by [section 4(5)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
@@ -458,9 +461,12 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 <a id="DLM3486924"></a>
 
-#### 3B Meaning of regulated period
+#### 3B Meaning of regulated period: general election
 
-(1) In this Act, **regulated period**, in relation to a general election, has the meaning given to it by subsections (2) and (3).
+(1) In this Act, **regulated period**, in relation to a general election, has the meaning given to it by—
+
+- (a) subsections (2) and (3), if the Prime Minister gives public notice of the day that is to be polling day for the general election and that day is not subsequently changed to a later day; and
+- (b) subsection (4), if the Prime Minister gives public notice of the day that is to be polling day for the general election and that day is subsequently changed to a later day.
 
 (2) If before the close of the default day the Prime Minister gives public notice of the day that is to be polling day for the election, the regulated period—
 
@@ -474,10 +480,14 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (a) commences on the close of the default day; and
 - (b) ends with the close of the day before polling day.
 
-(4) In this Act, **regulated period**, in relation to a by-election, means the period that—
+(4) If at any time after giving public notice of the day that is to be polling day (**day A**) the Prime Minister gives public notice that day A is changed to a later day (**day B**), the regulated period is the shorter of the following periods:
 
-- (a) commences on the day after the notice of the vacancy to be filled by the by-election is published under [section 129(1)](#DLM309454); and
-- (b) ends with the close of the day before polling day.
+- (a) the period—
+  - (i) commencing on the day after the date on which the Prime Minister gives public notice of day B; and
+  - (ii) ending on the close of the day before day B; and
+- (b) the period—
+  - (i) commencing 3 months before day B; and
+  - (ii) ending on the close of the day before day B.
 
 (5) In this section,—
 
@@ -488,6 +498,24 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 3B: inserted, on 1 January 2011, by [section 5](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926330) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 3B heading: replaced, on 1 January 2023, by [section 24(1)](../2022/80-electoral-amendment-act-2022.md#LMS722451) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 3B(1): replaced, on 1 January 2023, by [section 24(2)](../2022/80-electoral-amendment-act-2022.md#LMS722451) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 3B(4): replaced, on 1 January 2023, by [section 24(3)](../2022/80-electoral-amendment-act-2022.md#LMS722451) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS808093"></a>
+
+#### 3BA Meaning of regulated period: by-election
+
+In this Act, **regulated period**, in relation to a by-election, means the period that—
+
+- (a) commences on the day after the day on which the notice of the vacancy to be filled by the by-election is published under [section 129(1)](#DLM309454); and
+- (b) ends with the close of the day before polling day.
+
+<details><summary>Amendment history</summary>
+
+- Section 3BA: inserted, on 1 January 2023, by [section 25](../2022/80-electoral-amendment-act-2022.md#LMS722454) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -2434,14 +2462,12 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 
 (1) The fee payable on making an application under [section 63](#DLM6011514) is $500 (inclusive of goods and services tax).
 
-(2) The fee must be paid by—
-
-- (a) direct credit to a bank account nominated by the Electoral Commission; or
-- (b) bank cheque.
+(2) The fee must be paid by direct credit to a bank account nominated by the Electoral Commission.
 
 <details><summary>Amendment history</summary>
 
 - Section 63A: replaced, on 25 March 2014, by [section 7](../2014/8-electoral-amendment-act-2014.md#DLM5559726) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 63A(2): replaced, on 1 January 2023, by [section 30](../2022/80-electoral-amendment-act-2022.md#LMS722478) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -2533,7 +2559,12 @@ The Electoral Commission shall refuse an application for the registration of a p
 - (b) to notify the Electoral Commission of any changes in the address for service of correspondence; and
 - (c) to notify the Electoral Commission whenever a new secretary of the party is appointed; and
 - (d) to notify the Electoral Commission if the number of current financial members of the party who are eligible to enrol as electors falls below 500; and
-- (e) subject to subsection (4), to notify the Electoral Commission by way of a declaration in the manner provided by [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957 whenever there is any change in the details recorded in the Register of Political Parties in respect of the party under subsection (1)(a)(iii).
+- (da) to notify the Electoral Commission—
+  - (i) whether the party is an incorporated society and, if so, the party’s balance date:
+  - (ii) if the party is not an incorporated society, whether the party’s constitution requires the preparation of annual financial statements and, if so, the party’s balance date:
+  - (iii) whether the party’s annual financial statements prepared in accordance with any other enactment or the party’s constitution are required to be audited by a qualified auditor:
+  - (iv) of any subsequent change to the matters notified under subparagraphs (i) to (iii); and
+- (e) to notify the Electoral Commission by way of a declaration in the manner provided by [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957 whenever there is any change in the details recorded in the Register of Political Parties in respect of the party under subsection (1)(a)(iii).
 - (f) *\[Repealed\]*
 
 (4) *\[Repealed\]*
@@ -2543,7 +2574,8 @@ The Electoral Commission shall refuse an application for the registration of a p
 - Section 67: substituted, on 6 December 1995, by [section 20](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370827) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 67(1)(c): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 67(1)(d): repealed, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 67(3)(e): amended, on 28 February 2002, by [section 16](../2002/1-electoral-amendment-act-2002.md#DLM130221) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 67(3)(da): inserted, on 1 January 2023, by [section 27(1)](../2022/80-electoral-amendment-act-2022.md#LMS722459) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 67(3)(e): amended, on 1 January 2023, by [section 27(2)](../2022/80-electoral-amendment-act-2022.md#LMS722459) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 67(3)(f): repealed, on 20 December 2007, by [section 13](../2007/113-electoral-amendment-act-2007.md#DLM1093359) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 67(4): repealed, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
@@ -5523,10 +5555,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 
 (1) If a secretary of a political party submits a list under [section 127](#DLM309429), he or she must pay to the Electoral Commission, no later than noon on the day before nomination day, a deposit of $1,000 (inclusive of goods and services tax).
 
-(2) The deposit must be paid by—
-
-- (a) direct credit to a bank account nominated by the Electoral Commission; or
-- (b) bank cheque.
+(2) The deposit must be paid by direct credit to a bank account nominated by the Electoral Commission.
 
 (3) The deposit is forfeit and must be paid into a Crown Bank Account if the party neither—
 
@@ -5549,7 +5578,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 - Section 127A(1): amended, on 21 March 2017, by [section 64](../2017/9-electoral-amendment-act-2017.md#DLM6963830) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 127A(1): amended, on 5 December 2013, by [section 4(1)](../2013/115-electoral-amendment-act-2013.md#DLM5621807) of the Electoral Amendment Act 2013 (2013 No 115).
 - Section 127A(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 127A(2): replaced, on 25 March 2014, by [section 24](../2014/8-electoral-amendment-act-2014.md#DLM5812101) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 127A(2): replaced, on 1 January 2023, by [section 31](../2022/80-electoral-amendment-act-2022.md#LMS722479) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 127A(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 127A(4)(a): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 127A(4)(b): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
@@ -5567,7 +5596,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 - (a) if the list is not submitted by a political party registered under [Part 4](#DLM308569); or
 - (b) if the list is not lodged with the Electoral Commission by noon on the day before nomination day; or
 - (c) if the list does not contain the name of at least 1 candidate; or
-- (d) if the list is not accompanied by the declaration required by [section 127(3A)](#DLM309429); or
+- (d) if the list does not contain the declaration required by [section 127(2)(c)](#DLM309429); or
 - (da) *\[Repealed\]*
 - (e) if the deposit required by [section 127A](#DLM309440) is not paid by noon on the day before nomination day.
 
@@ -5587,6 +5616,7 @@ the Electoral Commission shall delete the name of that person from the list and 
 - Section 128(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 128(1)(b): amended, on 21 March 2017, by [section 65(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963831) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 128(1)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 128(1)(d): replaced, on 1 January 2023, by [section 32](../2022/80-electoral-amendment-act-2022.md#LMS722480) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 128(1)(da): repealed, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 128(1)(e): amended, on 21 March 2017, by [section 65(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963831) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 128(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -5975,10 +6005,10 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 (1) Every constituency candidate, or some person on the constituency candidate’s behalf, shall deposit with the Returning Officer the sum of $300 not later than noon on nomination day.
 
-(2) The deposit may be paid—
+(2) The deposit must be paid—
 
-- (a) in the form of money, a bank draft, or a bank cheque; or
-- (b) in any other form that the Electoral Commission approves.
+- (a) in cash; or
+- (b) by direct credit to a bank account nominated by the Electoral Commission.
 
 (3) The deposit of an unsuccessful candidate is forfeit and must be paid into a Crown Bank Account if the candidate receives in total less than 5% of the total number of votes received by constituency candidates in the district.
 
@@ -5988,7 +6018,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 <details><summary>Amendment history</summary>
 
-- Section 144(2): replaced, on 21 March 2017, by [section 70](../2017/9-electoral-amendment-act-2017.md#DLM6963836) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 144(2): replaced, on 1 January 2023, by [section 33](../2022/80-electoral-amendment-act-2022.md#LMS722481) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 144(3): substituted, on 28 February 2002, by [section 56](../2002/1-electoral-amendment-act-2002.md#DLM130610) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 144(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 144(4): added, on 28 February 2002, by [section 56](../2002/1-electoral-amendment-act-2002.md#DLM130610) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -6210,10 +6240,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 (1) If a secretary of a party lodges a bulk nomination schedule under [section 146D](#DLM309613), he or she must pay to the Electoral Commission, by noon on the day before nomination day, a deposit of $300 (inclusive of goods and services tax) for every constituency candidate nominated in the bulk nomination schedule.
 
-(2) The deposit must be paid in 1 lump sum by—
-
-- (a) direct credit to a bank account nominated by the Electoral Commission; or
-- (b) bank cheque.
+(2) The deposit must be paid in 1 lump sum by direct credit to a bank account nominated by the Electoral Commission.
 
 (3) If an unsuccessful constituency candidate nominated in a bulk nomination schedule receives in total less than 5% of the total number of votes received by constituency candidates in the district for which the unsuccessful candidate was nominated, the amount of the deposit paid under subsection (1) in respect of that unsuccessful candidate is forfeit and must be paid into a Crown Bank Account.
 
@@ -6224,7 +6251,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 - Section 146F: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146F(1): amended, on 5 December 2013, by [section 5(1)](../2013/115-electoral-amendment-act-2013.md#DLM5621808) of the Electoral Amendment Act 2013 (2013 No 115).
 - Section 146F(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 146F(2): replaced, on 25 March 2014, by [section 25](../2014/8-electoral-amendment-act-2014.md#DLM5812102) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 146F(2): replaced, on 1 January 2023, by [section 34](../2022/80-electoral-amendment-act-2022.md#LMS722482) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 146F(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 146F(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146F(4): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
@@ -6360,7 +6387,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 - (a) written notice of the nomination must be lodged with the Electoral Commission, by hand, post, or electronically, not later than noon on nomination day:
 - (b) the requirements set out in subsections (1) to (3) of [section 146E](#DLM309615) apply in relation to a notice under this section as if the nomination were made in a bulk nomination schedule:
-- (c) the secretary of the party must lodge with the Electoral Commission, by noon on nomination day, a deposit (in the form of money, a bank draft, or a bank cheque) of the amount payable under [section 146F(1)](#DLM309617) for a constituency candidate nominated in a bulk nomination schedule, unless the Electoral Commission holds the amount of the deposit paid under section 146F(1) in respect of the candidate whose nomination was withdrawn or (as the case may be) who died or became incapacitated.
+- (c) the secretary of the party must lodge with the Electoral Commission, by noon on nomination day, a deposit (in cash or in the form of direct credit to a bank account nominated by the Electoral Commission) of the amount payable under [section 146F(1)](#DLM309617) for a constituency candidate nominated in a bulk nomination schedule, unless the Electoral Commission holds the amount of the deposit paid under section 146F(1) in respect of the candidate whose nomination was withdrawn or (as the case may be) who died or became incapacitated.
 
 (2) [Sections 146F(3) and (4)](#DLM309617), [146G](#DLM309619), and [146H](#DLM309621) apply in relation to a nomination lodged under this section as if the nomination had been included in a bulk nomination schedule, except that the references in those sections to the day before nomination day are to be read as references to nomination day.
 
@@ -6369,6 +6396,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 - Section 146K: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146K(1)(a): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 146K(1)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146K(1)(c): amended, on 1 January 2023, by [section 35](../2022/80-electoral-amendment-act-2022.md#LMS722483) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 146K(1)(c): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -7270,7 +7298,9 @@ No person not actually engaged in voting may remain in a polling place other tha
 
 #### 165 Voters not to be communicated with in polling place
 
-(1) No scrutineer or other official or unofficial person shall communicate with any voter in a polling place either before or after the voter has given his or her vote, except only the issuing officer (with an interpreter if necessary), who may ask the questions he or she is authorised to put, and give such general directions as may assist any voter to give his or her vote, and in particular may on request inform a voter orally of the names of—
+(1) No person other than an electoral official may communicate with a voter in a polling place, either before or after the voter has voted.
+
+(1A) An electoral official (with an interpreter if necessary) may ask only the questions the electoral official is authorised to put and give any general directions that may assist any voter, and in particular may, on request, inform a voter orally of the names of—
 
 - (a) all the constituency candidates in alphabetical order with their party designations; and
 - (b) all the parties in alphabetical order who have submitted a party list, and the names of the candidates on each list in the order of preference submitted by the party in accordance with [section 127](#DLM309429).
@@ -7282,7 +7312,8 @@ No person not actually engaged in voting may remain in a polling place other tha
 <details><summary>Amendment history</summary>
 
 - Section 165 heading: amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 165(1): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 165(1): replaced, on 1 January 2023, by [section 36](../2022/80-electoral-amendment-act-2022.md#LMS722484) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 165(1A): inserted, on 1 January 2023, by [section 36](../2022/80-electoral-amendment-act-2022.md#LMS722484) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 165(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 165(2): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 
@@ -8093,7 +8124,7 @@ may appoint 1 or more scrutineers to be present at any such recount.
 
 (6) No candidate shall act as a scrutineer under this section.
 
-(7) A scrutineer appointed under this section may be appointed by facsimile transmission.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -8102,6 +8133,7 @@ may appoint 1 or more scrutineers to be present at any such recount.
 - Section 183(4): replaced, on 21 March 2017, by [section 90](../2017/9-electoral-amendment-act-2017.md#DLM6963856) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 183(4A): inserted, on 21 March 2017, by [section 90](../2017/9-electoral-amendment-act-2017.md#DLM6963856) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 183(5): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 183(7): repealed, on 1 January 2023, by [section 37](../2022/80-electoral-amendment-act-2022.md#LMS722485) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -9506,11 +9538,12 @@ A search of the register for personal information that has not been carried out 
 
 <a id="DLM1867438"></a>
 
-## Part 6A Election expenses and donations
+## Part 6A Election expenses, donations, and annual financial statements
 
 <details><summary>Amendment history</summary>
 
 - Part 6A: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Part 6A heading: replaced, on 1 January 2023, by [section 28](../2022/80-electoral-amendment-act-2022.md#LMS722461) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -10896,8 +10929,11 @@ Every person is guilty of—
 - (b) a body corporate incorporated outside New Zealand; or
 - (c) an unincorporated body that has its head office or principal place of business outside New Zealand
 
-**party donation** means a donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) that is made to a party, or to any person or body of persons on behalf of the party who are involved in the administration of the affairs of the party, and—
+**party donation**—
 
+- (aaa) means a donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) that is made to—
+  - (i) a party; or
+  - (ii) any person or body of persons if there are reasonable grounds to believe that the donation is intended for the benefit of the party; and
 - (a) includes,—
   - (i) where goods or services are provided by a New Zealand person to a party, or to any person on the party's behalf, under a contract or arrangement at a value less than their reasonable market value, the latter being a value that exceeds $1,500, the amount of the difference between the former value and the reasonable market value of those goods or services; and
   - (ia) where goods or services are provided by an overseas person to a party, or to any person on the party’s behalf, under a contract or an arrangement at a value less than their reasonable market value, the latter being a value that exceeds $50, the amount of the difference between the former value and the reasonable market value of those goods or services; and
@@ -10934,6 +10970,8 @@ Every person is guilty of—
 - Section 207(2) **candidate donation** paragraph (b)(iii): inserted, on 1 January 2020, by [section 5(4)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207(2) **New Zealand person**: inserted, on 1 January 2020, by [section 5(5)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207(2) **overseas person**: inserted, on 1 January 2020, by [section 5(5)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 207(2) **party donation**: amended, on 1 January 2023, by [section 4(1)](../2022/80-electoral-amendment-act-2022.md#LMS785838) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 207(2) **party donation** paragraph (aaa): inserted, on 1 January 2023, by [section 4(2)](../2022/80-electoral-amendment-act-2022.md#LMS785838) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 207(2) **party donation** paragraph (a)(i): amended, on 1 January 2020, by [section 5(6)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 207(2) **party donation** paragraph (a)(i): amended, on 1 January 2011, by [section 16(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926431) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 207(2) **party donation** paragraph (a)(ia): inserted, on 1 January 2020, by [section 5(7)](../2019/72-electoral-amendment-act-2019.md#LMS284957) of the Electoral Amendment Act 2019 (2019 No 72).
@@ -10975,6 +11013,18 @@ All references to an amount or value of a donation or contribution are inclusive
 
 - Section 207B: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 207B(2): substituted, on 1 January 2011, by [section 17](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383766) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="LMS807492"></a>
+
+#### 207BA Offence relating to contravention of section 207B
+
+A person who fails, without reasonable excuse, to comply with [section 207B](#DLM1868306) commits an offence and is liable on conviction to a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 207BA: inserted, on 1 January 2023, by [section 5](../2022/80-electoral-amendment-act-2022.md#LMS789127) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -11359,7 +11409,7 @@ In this subpart, unless the context otherwise requires,—
 - (a) the party concerned; and
 - (b) the public generally.
 
-(2) A person to whom this section applies may send a donation in excess of $1,500 by way of a cheque, cash, or a bank draft to the Electoral Commission.
+(2) A person to whom this section applies may send a donation in excess of $1,500 to the Electoral Commission by paying the amount of the donation by direct credit to a bank account nominated by the Electoral Commission.
 
 (3) A donation under subsection (2) must be accompanied by a statement specifying—
 
@@ -11377,7 +11427,7 @@ In this subpart, unless the context otherwise requires,—
 - Section 208A: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 208A(1): amended, on 1 January 2020, by [section 11(1)](../2019/72-electoral-amendment-act-2019.md#LMS284963) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 208A(1): amended, on 1 January 2011, by [section 25](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383774) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 208A(2): amended, on 1 January 2011, by [section 25](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383774) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 208A(2): replaced, on 1 January 2023, by [section 38](../2022/80-electoral-amendment-act-2022.md#LMS722486) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 208A(3): replaced, on 1 January 2020, by [section 11(2)](../2019/72-electoral-amendment-act-2019.md#LMS284963) of the Electoral Amendment Act 2019 (2019 No 72).
 
 </details>
@@ -11491,7 +11541,7 @@ The Electoral Commission—
 
 - (a) a member or employee or other person engaged by the Electoral Commission:
 - (b) a donor or contributor and any officer, employee, relative, adviser, or agent of the donor or contributor:
-- (c) any other person to whom the identifying details must be supplied to enable the donation to be made (for example, an employee of a bank who processes a cheque by which the donation is made):
+- (c) any other person to whom the identifying details must be supplied to enable the donation to be made:
 - (d) any person to whom the identifying details must be supplied to comply with 1 or more of the Inland Revenue Acts (within the meaning of [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994):
 - (e) the Auditor-General:
 - (f) any other person entitled to the information in question in accordance with any search warrant, summons, or any process under rules of court, or in the course of any proceedings.
@@ -11503,6 +11553,7 @@ The Electoral Commission—
 <details><summary>Amendment history</summary>
 
 - Section 208F: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 208F(3)(c): replaced, on 1 January 2023, by [section 39](../2022/80-electoral-amendment-act-2022.md#LMS722487) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -11729,8 +11780,8 @@ If a candidate considers that there is no relevant information to disclose under
 
 (1) A party secretary must file with the Electoral Commission, for each year, a return of party donations setting out—
 
-- (a) the details specified in subsection (2) for every party donation (other than a donation of the kind referred to in paragraphs (c) to (e)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor during the year, exceeds $15,000 in sum or value; and
-- (b) whether [section 207C](#DLM1868307) applies to any donation and, if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution received from a New Zealand person that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, or to other donations during the year, exceeds $15,000 in sum or value; and
+- (a) the details specified in subsection (2) for every party donation (other than a donation of the kind referred to in paragraphs (c) to (e)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor during the year, exceeds $5,000 in sum or value; and
+- (b) whether [section 207C](#DLM1868307) applies to any donation and, if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution received from a New Zealand person that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, or to other donations during the year, exceeds $5,000 in sum or value; and
 - (c) the details specified in subsection (4) in respect of every anonymous party donation received by him or her—
   - (i) exceeding $50, in any case where the party secretary believes or has reasonable grounds to suspect the donor is an overseas person; or
   - (ii) exceeding $1,500, in any other case; and
@@ -11781,18 +11832,35 @@ If a candidate considers that there is no relevant information to disclose under
 - (b) the amount of the payment; and
 - (c) the amount of interest included in the payment.
 
-(6A) The details referred to in subsection (1)(f) are—
+(6A) The details referred to in subsection (1)(f) are,—
 
-- (a) the number of anonymous party donations received of an amount not exceeding $1,500, and the total amount of all such donations:
-- (b) *\[Repealed\]*
-- (c) the number of all party donations received of an amount exceeding $1,500 but not exceeding $5,000, and the total amount of all such donations:
-- (d) the number of all party donations received of an amount exceeding $5,000 but not exceeding $15,000, and the total amount of all such donations.
+- (a) in respect of anonymous party donations received of an amount not exceeding $1,500,—
+  - (i) the number of donations; and
+  - (ii) the total amount of the donations; and
+- (b) in respect of all other party donations received of an amount not exceeding $1,500,—
+  - (i) the number of donations; and
+  - (ii) the total amount of the donations; and
+- (c) in respect of party donations received of an amount exceeding $1,500 but not exceeding $5,000,—
+  - (i) the number of donations; and
+  - (ii) the total amount of the donations.
+
+(6B) A return must also set out—
+
+- (a) the total amount of all of the party donations disclosed under subsection (1)(a); and
+- (b) the total amount of all of the party donations disclosed under subsection (1)(c); and
+- (c) the total amount of all of the party donations disclosed under subsection (1)(d); and
+- (d) the total amount of all of the party donations disclosed under subsection (1)(e); and
+- (e) the total amount of all of the party donations disclosed under subsection (1)(f); and
+- (f) the aggregate of the total amounts referred to in paragraphs (a) to (e); and
+- (g) a breakdown of the aggregate referred to in paragraph (f) showing the total amount of—
+  - (i) party donations received in money; and
+  - (ii) other party donations received (whether of the equivalent of money or of goods or services).
 
 (7) A return must—
 
 - (a) be filed by 30 April of the following year; and
 - (b) be in the form required by the Electoral Commission; and
-- (c) be accompanied by an auditor's report obtained under [section 210A](#DLM310311).
+- (c) be accompanied by an auditor’s report, if an auditor’s report is required to be obtained under [section 210A](#DLM310311).
 
 (8) Despite anything in subsection (1), if a party secretary is required to file under that subsection a return of party donations that relates to the year in which the party became registered, that return is to relate to the period beginning with the date of registration of the party and ending with 31 December of that year.
 
@@ -11804,8 +11872,10 @@ If a candidate considers that there is no relevant information to disclose under
 
 - Section 210: substituted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 210(1): amended, on 25 March 2014, by [section 38(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 210(1)(a): amended, on 1 January 2023, by [section 6(1)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 210(1)(a): amended, on 1 January 2011, by [section 27(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(1)(b): replaced, on 25 March 2014, by [section 38(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 210(1)(b): amended, on 1 January 2023, by [section 6(1)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 210(1)(b): amended, on 1 January 2020, by [section 14(1)](../2019/72-electoral-amendment-act-2019.md#LMS284966) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 210(1)(c): replaced, on 1 January 2020, by [section 14(2)](../2019/72-electoral-amendment-act-2019.md#LMS284966) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 210(1)(d): substituted, on 1 January 2011, by [section 27(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -11821,9 +11891,10 @@ If a candidate considers that there is no relevant information to disclose under
 - Section 210(5): substituted, on 1 January 2011, by [section 27(6)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(5A): inserted, on 1 January 2011, by [section 27(6)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(5A)(c): amended, on 25 March 2014, by [section 38(5)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 210(6A): inserted, on 1 January 2011, by [section 27(7)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 210(6A)(b): repealed, on 1 January 2020, by [section 14(4)](../2019/72-electoral-amendment-act-2019.md#LMS284966) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 210(6A): replaced, on 1 January 2023, by [section 6(2)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210(6B): inserted, on 1 January 2023, by [section 6(3)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 210(7): replaced, on 25 March 2014, by [section 38(6)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 210(7)(c): replaced, on 1 January 2023, by [section 6(4)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 210(9): inserted, on 25 March 2014, by [section 38(7)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
@@ -11832,7 +11903,14 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 210A Auditor's report on annual return of party donations
 
-(1) A party secretary must, before the Electoral Commission receives the return required by [section 210](#DLM310304), obtain from the auditor appointed under [section 206J](#DLM1867475) a report on the return.
+(1) This section applies if—
+
+- (a) an annual return of party donations required to be filed under [section 210](#DLM310304) shows that the total amount of donations received by the party secretary for the year exceeds $50,000; or
+- (b) an annual return of party donations required to be filed under [section 210](#DLM310304) shows that the total amount of donations received by the party secretary for the year does not exceed $50,000, but the annual return of party loans filed by the party secretary under [section 214C](#DLM310356) for the same year discloses that the party—
+  - (i) has entered into at least 1 loan during that year; or
+  - (ii) has an unpaid balance exceeding $15,000 on a loan entered into during any previous year.
+
+(1A) A party secretary must obtain from the auditor appointed under [section 206J](#DLM1867475) a report on the return of party donations.
 
 (2) The auditor must state in the report whether, in the auditor's opinion, the return fairly reflects the party donations received by the party secretary.
 
@@ -11854,6 +11932,8 @@ If a candidate considers that there is no relevant information to disclose under
 <details><summary>Amendment history</summary>
 
 - Section 210A: substituted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 210A(1): replaced, on 1 January 2023, by [section 7](../2022/80-electoral-amendment-act-2022.md#LMS722410) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210A(1A): inserted, on 1 January 2023, by [section 7](../2022/80-electoral-amendment-act-2022.md#LMS722410) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -11873,29 +11953,38 @@ If a party secretary considers that there is no relevant information to disclose
 
 <a id="DLM1868348"></a>
 
-#### 210C Return of party donation received from same donor exceeding $30,000
+#### 210C Return of party donation received from same donor exceeding $20,000
 
-(1) A party secretary must file with the Electoral Commission a return in respect of every party donation that exceeds $30,000.
+(1) A party secretary must file with the Electoral Commission a return in respect of every party donation received from a donor during the period specified in subsection (2) (the **specified period**) that—
 
-(2) A party secretary must file with the Electoral Commission a return in respect of every party donation that—
+- (a) exceeds $20,000; or
+- (b) when aggregated with all previous donations received from the donor in the specified period, exceeds $20,000.
 
-- (a) the party secretary knows is from a donor who in the 12 months immediately preceding the date of receipt of the donation (the **last 12 months**) has made 1 or more previous donations; and
-- (b) when aggregated with all previous donations received from the donor in the last 12 months exceeds $30,000.
+(2) The specified period is,—
 
-(3) If a return is made under subsection (2), the donations disclosed in that return must be disregarded when applying this section in relation to a party donation that is made after that return is filed.
+- (a) if a general election is held in the calendar year in which the term of Parliament is due to expire, the period—
+  - (i) commencing on the earlier of the following dates:
+    - (A) the day after the date on which the Prime Minister gives public notice of the day that is to be polling day; and
+    - (B) 1 January of that year; and
+  - (ii) ending on the close of the day before polling day; or
+- (b) if a general election is held in a year other than in the calendar year in which the term of Parliament is due to expire, the period—
+  - (i) commencing on the day after the date on which the Prime Minister gives public notice of the day that is to be polling day; and
+  - (ii) ending on the close of the day before polling day.
 
-(4) A return filed under subsection (1) must be in the form required by the Electoral Commission and set out—
+(3) If a return is made under subsection (1)(b), the donations disclosed in that return must be disregarded when applying this section in relation to a party donation that is made after that return is filed.
+
+(4) A return filed under subsection (1)(a) must be in the form required by the Electoral Commission and set out—
 
 - (a) the name of the donor (if known); and
 - (b) the address of the donor (if known); and
 - (c) the amount of the donation; and
 - (d) the date the donation was received; and
-- (e) the following details in respect of every contribution to the donation made by or on behalf of the same contributor that exceeds $30,000:
+- (e) the following details in respect of every contribution to the donation made by or on behalf of the same contributor that exceeds $20,000:
   - (i) the name of the contributor; and
   - (ii) the address of the contributor; and
   - (iii) the amount of the contribution.
 
-(5) A return filed under subsection (2) must be in the form required by the Electoral Commission and set out—
+(5) A return filed under subsection (1)(b) must be in the form required by the Electoral Commission and set out—
 
 - (a) the name of the donor; and
 - (b) the address of the donor; and
@@ -11904,18 +11993,26 @@ If a party secretary considers that there is no relevant information to disclose
 - (e) the date the donation was received; and
 - (f) the dates all previous donations were received.
 
-(6) A return must be filed under subsection (1) or (2) within 10 working days of the donation being received by the party secretary.
+(6) A return must be filed under subsection (1)(a) or (b) within 10 working days of the donation being received by the party secretary.
+
+(7) In this section, **give public notice** means issue a media statement.
 
 2007 No 111 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 210C: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 210C heading: amended, on 1 January 2011, by [section 28](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383775) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 210C(1): amended, on 1 January 2011, by [section 28](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383775) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 210C(2)(b): amended, on 1 January 2011, by [section 28](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383775) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210C heading: amended, on 1 January 2023, by [section 8(1)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210C(1): replaced, on 1 January 2023, by [section 8(2)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210C(2): replaced, on 1 January 2023, by [section 8(2)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210C(3): amended, on 1 January 2023, by [section 8(3)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210C(4): amended, on 1 January 2023, by [section 8(4)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 210C(4)(d): amended, on 25 March 2014, by [section 39(1)](../2014/8-electoral-amendment-act-2014.md#DLM5812104) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210C(4)(e): inserted, on 25 March 2014, by [section 39(2)](../2014/8-electoral-amendment-act-2014.md#DLM5812104) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 210C(4)(e): amended, on 1 January 2023, by [section 8(5)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210C(5): amended, on 1 January 2023, by [section 8(6)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210C(6): amended, on 1 January 2023, by [section 8(7)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210C(7): inserted, on 1 January 2023, by [section 8(8)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -11994,6 +12091,97 @@ If a party secretary considers that there is no relevant information to disclose
 
 </details>
 
+<a id="LMS808116"></a>
+
+### Subpart 7 Annual financial statements of parties
+
+<details><summary>Amendment history</summary>
+
+- Subpart 7: inserted, on 1 January 2023, by [section 29](../2022/80-electoral-amendment-act-2022.md#LMS722476) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS808111"></a>
+
+#### 210G Annual financial statements to be provided to Electoral Commission
+
+(1) The secretary of a party that is an incorporated society must provide a copy of the party’s annual financial statements to the Electoral Commission—
+
+- (a) on the same date as the date on which the party’s annual financial statements are given to the Registrar of Incorporated Societies; but
+- (b) in any event, not later than 6 months after the party’s balance date.
+
+(2) The secretary of a party that is not an incorporated society, but that has a constitution requiring the preparation of annual financial statements for the party, must provide a copy of the party’s annual financial statements to the Electoral Commission within 6 months after the party’s balance date.
+
+(3) The secretary of a party that is not an incorporated society and does not have a constitution requiring the preparation of annual financial statements for the party must provide to the Electoral Commission each year, within 6 months after the most recent default balance date, annual financial statements for the previous 12-month period ending on that default balance date (the **previous 12-month period**) prepared in accordance with generally accepted accounting practice and containing the following information:
+
+- (a) details of the income and expenditure, or receipts and payments, of the party during the previous 12-month period; and
+- (b) details of the assets and liabilities of the party at the close of the previous 12-month period; and
+- (c) details of all mortgages, charges, and other security interests of any description affecting any of the property of the party at the close of the previous 12-month period.
+
+(4) No annual financial statements that are in respect of any period before 1 January 2023 are required to be provided to the Electoral Commission under this section.
+
+(5) In this section,—
+
+**default balance date** means 31 March in any year
+
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
+
+**incorporated society** means an incorporated society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807).
+
+<details><summary>Amendment history</summary>
+
+- Section 210G: inserted, on 1 January 2023, by [section 29](../2022/80-electoral-amendment-act-2022.md#LMS722476) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS808112"></a>
+
+#### 210H Auditor’s report on annual financial statements
+
+(1) This section applies if an auditor’s report is required to be obtained on a party’s annual financial statements by—
+
+- (a) any enactment; or
+- (b) the party’s constitution.
+
+(2) When providing a copy of the party’s annual financial statements to the Electoral Commission in accordance with [section 210G](#LMS808111) the party secretary must also provide to the Electoral Commission a copy of the auditor’s report obtained on the statements.
+
+<details><summary>Amendment history</summary>
+
+- Section 210H: inserted, on 1 January 2023, by [section 29](../2022/80-electoral-amendment-act-2022.md#LMS722476) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS808113"></a>
+
+#### 210I Publication of annual financial statements
+
+The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, annual financial statements received under [section 210G](#LMS808111).
+
+<details><summary>Amendment history</summary>
+
+- Section 210I: inserted, on 1 January 2023, by [section 29](../2022/80-electoral-amendment-act-2022.md#LMS722476) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS808115"></a>
+
+#### 210J Offences relating to annual financial statements
+
+(1) A party secretary commits an offence and is liable on conviction to a fine not exceeding $40,000 if the party secretary, without reasonable excuse, provides the Electoral Commission with annual financial statements for the party during the late period.
+
+(2) A party secretary is guilty of a corrupt practice if the party secretary, without reasonable excuse,—
+
+- (a) provides the Electoral Commission with annual financial statements for the party after the late period; or
+- (b) fails to provide the Electoral Commission with annual financial statements for the party.
+
+(3) In this section, **late period**, in relation to providing annual financial statements, means the period commencing on the day after the date on which the statements are required to be provided to the Electoral Commission and ending on the day that is 15 working days later.
+
+<details><summary>Amendment history</summary>
+
+- Section 210J: inserted, on 1 January 2023, by [section 29](../2022/80-electoral-amendment-act-2022.md#LMS722476) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
 <a id="DLM6013329"></a>
 
 ## Part 6B Loans
@@ -12008,11 +12196,14 @@ If a party secretary considers that there is no relevant information to disclose
 
 #### 211 Application of this Part
 
-This Part applies to loans entered into on behalf of parties.
+This Part applies to loans entered into by—
+
+- (a) a party secretary on behalf of the party:
+- (b) a candidate.
 
 <details><summary>Amendment history</summary>
 
-- Section 211: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 211: replaced, on 1 January 2023, by [section 9](../2022/80-electoral-amendment-act-2022.md#LMS722416) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -12032,12 +12223,18 @@ This Part applies to loans entered into on behalf of parties.
 
 In this Part,—
 
+**late period**, in relation to the filing of a return, means the period commencing on the day after the date on which the return is required to be filed and ending on the day that is 15 working days later
+
 **lender**, in relation to a loan, means the person providing the loan
 
-**loan**—
+**loan**,—
 
-- (a) means a written or an oral agreement or arrangement under which a lender lends money or agrees to lend money in the future at specified dates or on request or on the occurrence of a particular event; but
-- (b) does not include any money lent by a registered bank at a commercial interest rate
+- (a) to a candidate,—
+  - (i) means a written or an oral agreement or arrangement under which a lender lends money or agrees to lend money at specified dates or on request or on the occurrence of a particular event for use in the candidate’s campaign for election; but
+  - (ii) does not include any money lent by a registered lender at a commercial interest rate:
+- (b) to a party,—
+  - (i) means a written or an oral agreement or arrangement under which a lender lends money or agrees to lend money at specified dates or on request or on the occurrence of a particular event; but
+  - (ii) does not include any money lent by a registered bank at a commercial interest rate
 
 **loan amount** means—
 
@@ -12045,12 +12242,17 @@ In this Part,—
 - (b) where any money may be lent under the loan in the future, the maximum amount that may be owed at any one time; or
 - (c) the total of the amounts in paragraphs (a) and (b), in any case where the lender has provided, and may in the future provide, money under the loan
 
-**registered bank** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989.
+**registered bank** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
+
+**registered lender** means a lender who is registered as a financial service provider under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400).
 
 <details><summary>Amendment history</summary>
 
 - Section 212: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 212 **late period**: inserted, on 1 January 2023, by [section 10(2)](../2022/80-electoral-amendment-act-2022.md#LMS722424) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 212 **loan**: replaced, on 1 January 2023, by [section 10(1)](../2022/80-electoral-amendment-act-2022.md#LMS722424) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 212 **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 212 **registered lender**: inserted, on 1 January 2023, by [section 10(2)](../2022/80-electoral-amendment-act-2022.md#LMS722424) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -12102,7 +12304,7 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 
 <a id="DLM310339"></a>
 
-#### 214B Records of loans
+#### 214B Records of loans: parties
 
 (1) A party secretary must keep proper records of all loans entered into on behalf of the party.
 
@@ -12111,6 +12313,21 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 <details><summary>Amendment history</summary>
 
 - Section 214B: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 214B heading: replaced, on 1 January 2023, by [section 11](../2022/80-electoral-amendment-act-2022.md#LMS722425) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS808088"></a>
+
+#### 214BA Records of loans: candidates
+
+(1) A candidate must keep proper records of all loans they enter into.
+
+(2) A candidate who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 214BA: inserted, on 1 January 2023, by [section 12](../2022/80-electoral-amendment-act-2022.md#LMS722427) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -12174,15 +12391,15 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 
 <a id="DLM310356"></a>
 
-#### 214C Annual return of loans
+#### 214C Annual return of party loans
 
-(1) A party secretary must file with the Electoral Commission, for each year, a return setting out—
+(1) A party secretary must file with the Electoral Commission, for each year, a return of party loans setting out—
 
 - (a) the details specified in subsection (2) in respect of—
   - (i) every loan entered into during the year that has a loan amount exceeding $15,000; and
   - (ii) every loan entered into in any previous year that—
     - (A) has a loan amount exceeding $15,000; and
-    - (B) at the close of 31 December of the year for which the return is filed, has an unpaid balance exceeding $15,000; and
+    - (B) at the close of 31 December of the year for which the return of party loans is filed, has an unpaid balance exceeding $15,000; and
 - (b) the details specified in subsection (3) in respect of every loan entered into during the year that has a loan amount not exceeding $15,000, but which exceeds $15,000 when aggregated with—
   - (i) the loan amounts of all other loans provided by the same lender during the year; or
   - (ii) the unpaid balances of any loans provided by the same lender during any previous year; and
@@ -12211,7 +12428,7 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 - (a) the number of loans; and
 - (b) the total of the aggregated loan amounts.
 
-(5) A return must—
+(5) A return of party loans must—
 
 - (a) be filed by 30 April of the following year; and
 - (b) be in a form required by the Electoral Commission; and
@@ -12224,22 +12441,28 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 <details><summary>Amendment history</summary>
 
 - Section 214C: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 214C heading: replaced, on 1 January 2023, by [section 13(1)](../2022/80-electoral-amendment-act-2022.md#LMS722428) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214C(1): amended, on 1 January 2023, by [section 13(2)](../2022/80-electoral-amendment-act-2022.md#LMS722428) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214C(1)(a)(ii)(B): amended, on 1 January 2023, by [section 13(2)](../2022/80-electoral-amendment-act-2022.md#LMS722428) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214C(5): amended, on 1 January 2023, by [section 13(2)](../2022/80-electoral-amendment-act-2022.md#LMS722428) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
 <a id="DLM310359"></a>
 
-#### 214D Auditor's report on annual return of loans
+#### 214D Auditor’s report on annual return of party loans
 
-(1) A party secretary must, before the Electoral Commission receives the return required by [section 214C](#DLM310356), obtain from the auditor appointed under [section 206J](#DLM1867475) a report on the return.
+(1) This section applies to a return of party loans required to be filed under [section 214C](#DLM310356), except for a nil return filed under [section 214E](#DLM310363).
 
-(2) The auditor must state in the report whether, in the auditor's opinion, the return fairly reflects the loans entered into by the party.
+(1A) A party secretary must obtain a report on the return of party loans from the auditor appointed under [section 206J](#DLM1867475).
+
+(2) The auditor must state in the report whether, in the auditor's opinion, the return of party loans fairly reflects the loans entered into by the party.
 
 (3) The auditor must make any examinations that the auditor considers necessary.
 
 (4) The auditor must specify in the report any case in which—
 
-- (a) the return does not, in the auditor's opinion, fairly reflect the loans entered into by or on behalf of the party:
+- (a) the return of party loans does not, in the auditor's opinion, fairly reflect the loans entered into by or on behalf of the party:
 - (b) the auditor has not received from the party secretary all the information that the auditor requires to carry out his or her duties:
 - (c) proper records of loans entered into by or on behalf of the party have not, in the auditor's opinion, been kept by the party secretary.
 
@@ -12251,33 +12474,40 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 <details><summary>Amendment history</summary>
 
 - Section 214D: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 214D heading: replaced, on 1 January 2023, by [section 14(1)](../2022/80-electoral-amendment-act-2022.md#LMS722429) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214D(1): replaced, on 1 January 2023, by [section 14(2)](../2022/80-electoral-amendment-act-2022.md#LMS722429) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214D(1A): inserted, on 1 January 2023, by [section 14(2)](../2022/80-electoral-amendment-act-2022.md#LMS722429) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214D(2): amended, on 1 January 2023, by [section 14(3)](../2022/80-electoral-amendment-act-2022.md#LMS722429) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214D(4)(a): amended, on 1 January 2023, by [section 14(3)](../2022/80-electoral-amendment-act-2022.md#LMS722429) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
 <a id="DLM310363"></a>
 
-#### 214E Nil return
+#### 214E Nil return: parties
 
-If a party secretary considers that there is no relevant information to disclose under [section 214C](#DLM310356), the party secretary must file a nil return under that section.
+If a party secretary considers that there is no relevant information to disclose under [section 214C](#DLM310356), the party secretary must file a nil return of party loans under that section.
 
 <details><summary>Amendment history</summary>
 
 - Section 214E: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 214E heading: replaced, on 1 January 2023, by [section 15(1)](../2022/80-electoral-amendment-act-2022.md#LMS722430) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214E: amended, on 1 January 2023, by [section 15(2)](../2022/80-electoral-amendment-act-2022.md#LMS722430) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
 <a id="DLM310369"></a>
 
-#### 214F Return of loan provided by same lender exceeding $30,000
+#### 214F Return of party loan provided by same lender exceeding $30,000
 
-(1) A party secretary must file with the Electoral Commission a return in respect of every loan entered into that has a loan amount exceeding $30,000.
+(1) A party secretary must file with the Electoral Commission a return in respect of every loan entered into on behalf of the party that has a loan amount exceeding $30,000.
 
-(2) A party secretary must file with the Electoral Commission a return in respect of every loan entered into—
+(2) A party secretary must file with the Electoral Commission a return in respect of every loan entered into on behalf of the party—
 
 - (a) that is provided by a lender who, in the 12 months immediately preceding the date on which the loan was entered into (the **last 12 months**), has provided 1 or more other loans to the party (**previous loans**); and
 - (b) that exceeds $30,000 when the amount of the loan is aggregated with the loan amounts of all the previous loans.
 
-(3) If a return is made under subsection (2), the loans disclosed in that return must be disregarded when applying this section in relation to a loan that is entered into by the party after that return is filed.
+(3) If a return is made under subsection (2), the loans disclosed in that return must be disregarded when applying this section in relation to a loan that is entered into on behalf of the party after that return is filed.
 
 (4) A return filed under subsection (1) must be in the form required by the Electoral Commission and must set out—
 
@@ -12304,6 +12534,10 @@ If a party secretary considers that there is no relevant information to disclose
 <details><summary>Amendment history</summary>
 
 - Section 214F: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 214F heading: replaced, on 1 January 2023, by [section 16(1)](../2022/80-electoral-amendment-act-2022.md#LMS722431) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214F(1): amended, on 1 January 2023, by [section 16(2)](../2022/80-electoral-amendment-act-2022.md#LMS722431) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214F(2): amended, on 1 January 2023, by [section 16(3)](../2022/80-electoral-amendment-act-2022.md#LMS722431) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214F(3): amended, on 1 January 2023, by [section 16(4)](../2022/80-electoral-amendment-act-2022.md#LMS722431) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -12332,11 +12566,77 @@ If a party secretary considers that there is no relevant information to disclose
 
 (4) A party secretary charged with an offence against subsection (3)(a) may be convicted of an offence against subsection (3)(b).
 
-(5) In this section, **late period**, in relation to the filing of a return, means the period commencing on the day after the date on which the return is required to be filed and ending on the day that is 15 working days later.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 214G: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 214G(5): repealed, on 1 January 2023, by [section 17](../2022/80-electoral-amendment-act-2022.md#LMS722432) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS807845"></a>
+
+#### 214GA Return of candidate loans
+
+(1) A candidate must, at the same time as filing a return of election expenses (under [section 205K](#DLM1867453)) and a return of donations (under [section 209](#DLM310302)), file with the Electoral Commission a return setting out the details specified in subsection (2) in respect of every loan entered into.
+
+(2) The details referred to in subsection (1) are—
+
+- (a) the name of the lender; and
+- (b) the address of the lender; and
+- (c) the loan amount; and
+- (d) the date on which the loan was entered into; and
+- (e) the repayment date for the loan, or a statement that there is no repayment date; and
+- (f) the interest rate or rates; and
+- (g) the unpaid balance of the loan amount, if any; and
+- (h) the name and address of any guarantor of the loan; and
+- (i) the details of any security given for the loan; and
+- (j) whether there is any term of the loan agreement or arrangement that enables the lender to reduce or extinguish the loan amount or interest, or both, or grant any concession in respect of repayment of that amount or interest, or both.
+
+(3) A return must be in the form required by the Electoral Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 214GA: inserted, on 1 January 2023, by [section 18](../2022/80-electoral-amendment-act-2022.md#LMS722436) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS807851"></a>
+
+#### 214GB Nil return: candidates
+
+If a candidate considers that there is no relevant information to disclose under [section 214GA](#LMS807845), the candidate must file a nil return of candidate loans under that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 214GB: inserted, on 1 January 2023, by [section 18](../2022/80-electoral-amendment-act-2022.md#LMS722436) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS807852"></a>
+
+#### 214GC Offences relating to return of candidate loans
+
+(1) A candidate commits an offence and is liable on conviction to a fine not exceeding $40,000 who, without reasonable excuse, files a return of candidate loans under [section 214GA](#LMS807845) during the late period.
+
+(2) A candidate is guilty of a corrupt practice if the candidate, without reasonable excuse,—
+
+- (a) files a return of candidate loans under [section 214GA](#LMS807845) after the late period; or
+- (b) fails to file a return of candidate loans under [section 214GA](#LMS807845).
+
+(3) A candidate who files a return of candidate loans under [section 214GA](#LMS807845) that is false in any material particular is guilty of—
+
+- (a) a corrupt practice if the candidate filed the return knowing it to be false in any material particular; or
+- (b) an illegal practice in any other case unless the candidate proves that—
+  - (i) the candidate had no intention to misstate or conceal the facts; and
+  - (ii) the candidate took all reasonable steps in the circumstances to ensure that the information in the return was accurate.
+
+(4) A candidate charged with an offence against subsection (3)(a) may be convicted of an offence against subsection (3)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 214GC: inserted, on 1 January 2023, by [section 18](../2022/80-electoral-amendment-act-2022.md#LMS722436) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -12356,27 +12656,35 @@ If a party secretary considers that there is no relevant information to disclose
 
 <a id="DLM310383"></a>
 
-#### 214I Obligation to retain records necessary to verify return of party loans
+#### 214I Obligation to retain records necessary to verify return of loans
 
 (1) A party secretary must take all reasonable steps to ensure that all records, documents, and accounts that are reasonably necessary to enable returns under [sections 214C](#DLM310356) and [214F](#DLM310369) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the returns or in relation to any matter to which the returns relate.
 
 (2) A party secretary who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $40,000.
 
+(3) A candidate must take all reasonable steps to ensure that all records, documents, and accounts that are reasonably necessary to enable returns filed under [section 214GA](#LMS807845) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the returns or in relation to any matter to which the returns relate.
+
+(4) A candidate who fails, without reasonable excuse, to comply with subsection (3) commits an offence and is liable on conviction to a fine not exceeding $40,000.
+
 <details><summary>Amendment history</summary>
 
 - Section 214I: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 214I heading: amended, on 1 January 2023, by [section 19(1)](../2022/80-electoral-amendment-act-2022.md#LMS722437) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214I(3): inserted, on 1 January 2023, by [section 19(2)](../2022/80-electoral-amendment-act-2022.md#LMS722437) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214I(4): inserted, on 1 January 2023, by [section 19(2)](../2022/80-electoral-amendment-act-2022.md#LMS722437) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
 <a id="DLM310386"></a>
 
-#### 214J Return of party loans to be publicly available
+#### 214J Returns of loans to be publicly available
 
 (1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, the following returns and reports:
 
 - (a) a return filed under [section 214C](#DLM310356); and
 - (b) a report obtained under [section 214D](#DLM310359) accompanying a return referred to in paragraph (a); and
-- (c) a return filed under [section 214F](#DLM310369).
+- (c) a return filed under [section 214F](#DLM310369); and
+- (d) a return filed under [section 214GA](#LMS807845).
 
 (2) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return and report referred to in subsection (1).
 
@@ -12385,6 +12693,8 @@ If a party secretary considers that there is no relevant information to disclose
 <details><summary>Amendment history</summary>
 
 - Section 214J: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 214J heading: replaced, on 1 January 2023, by [section 20(1)](../2022/80-electoral-amendment-act-2022.md#LMS722438) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214J(1)(d): inserted, on 1 January 2023, by [section 20(2)](../2022/80-electoral-amendment-act-2022.md#LMS722438) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -12609,6 +12919,13 @@ Where any person knowingly provides money for any purpose which is contrary to t
 - (a) any prohibition or restriction imposed in any other enactment or bylaw, or imposed by any local authority, that applies in relation to the period when an advertisement of a specified kind may be displayed; or
 - (b) any prohibition or restriction imposed in any bylaw, or imposed by any local authority, that applies in relation to the content or language used in an advertisement of a specified kind.
 
+(1A) Despite subsection (1), if at any time after the 9-week period referred to in that subsection commences the date that is to be polling day (**date A**) is changed to a later date (**date B**),—
+
+- (a) the period that began 9 weeks before date A ends at the close of 7 days after the date on which public notice is given of date B by the issue of a media statement; and
+- (b) an additional period applies for the purposes of subsection (1) in respect of the later polling day that is the shorter of the following periods; and
+  - (i) the period beginning 9 weeks before polling day and ending with the close of the day before polling day; and
+  - (ii) the period beginning on the day after the day on which the period in paragraph (a) closes and ending with the close of the day before polling day.
+
 (2) In this section, **advertisement of a specified kind** means an advertisement displayed in a public place or on private property that does not exceed 3 square metres in size and that—
 
 - (a) encourages or persuades, or appears to encourage or persuade, voters to vote for a party registered under [Part 4](#DLM308569); or
@@ -12625,6 +12942,7 @@ Where any person knowingly provides money for any purpose which is contrary to t
 
 - Section 221B: substituted, on 1 March 2009, by [section 9](../2009/1-electoral-amendment-act-2009.md#DLM1833684) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 221B(1): amended, on 21 March 2017, by [section 106](../2017/9-electoral-amendment-act-2017.md#DLM6963879) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 221B(1A): inserted, on 1 January 2023, by [section 26](../2022/80-electoral-amendment-act-2022.md#LMS722457) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
 
@@ -14003,6 +14321,40 @@ A prison manager must, as soon as is reasonably practicable after the commenceme
 
 </details>
 
+<a id="LMS808251"></a>
+
+## Part 3 Provisions relating to Electoral Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 1 January 2023, by [section 40(a)](../2022/80-electoral-amendment-act-2022.md#LMS722489) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS808249"></a>
+
+#### 5 Transitional provision relating to annual return of party donations for year ending 31 December 2022
+
+Despite [sections 6](../2022/80-electoral-amendment-act-2022.md#LMS722409) and [7](../2022/80-electoral-amendment-act-2022.md#LMS722410) of the Electoral Amendment Act 2022, [sections 210](#DLM310304) and [210A](#DLM310311) as in force immediately before 1 January 2023 continue to apply in respect of an annual return of party donations required to be filed by a party secretary with the Electoral Commission for the year ending on 31 December 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 1 January 2023, by [section 40(a)](../2022/80-electoral-amendment-act-2022.md#LMS722489) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS808250"></a>
+
+#### 6 Transitional provision relating to party donations received from same donor over $30,000
+
+Despite [section 8](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022, [section 210C](#DLM1868348) as in force immediately before 1 January 2023 continues to apply on and after that date in respect of all party donations received before the close of 31 December 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 1 January 2023, by [section 40(a)](../2022/80-electoral-amendment-act-2022.md#LMS722489) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
 <a id="DLM310834"></a>
 
 ## Schedule 1 Provisions relating to Electoral Commission
@@ -14729,6 +15081,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Electoral Amendment Act 2022](../2022/80-electoral-amendment-act-2022.md#LMS722393) (2022 No 80)
+
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 [Electoral (Expenditure Limit) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) (SL 2022/153)
@@ -14836,8 +15190,6 @@ Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004
 Holidays Act 2003 (2003 No 129): [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502)
 
 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534)
-
-Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
