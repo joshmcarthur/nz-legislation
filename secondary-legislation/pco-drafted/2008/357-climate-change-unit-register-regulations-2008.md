@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Unit Register) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2020-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2020
+**Version as at:** 1 January 2023
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 29th day of September 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for the Environment.
 
@@ -59,10 +59,6 @@ In these regulations, unless the context otherwise requires,—
 **certified emission reduction unit** means a unit derived from a clean development mechanism project, issued by the CDM registry, and designated as a certified emission reduction unit by the CDM registry
 
 **clean development mechanism project** means a project undertaken under Article 12 of the Protocol for the benefit of a Party not listed in Annex I of the Convention
-
-**conversion account** means an account in the Registry used for the purpose of converting New Zealand units into New Zealand assigned amount units
-
-**convert**, in relation to a New Zealand unit, means the transfer of the unit to a conversion account in the Registry with the effect specified in [regulation 11E](#LMS362495)
 
 **crime involving dishonesty** means—
 
@@ -133,8 +129,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **CDM registry**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Regulation 3 **certified emission reduction unit**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Regulation 3 **clean development mechanism project**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Regulation 3 **conversion account**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Regulation 3 **convert**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 3 **conversion account**: revoked, on 1 January 2023, by [regulation 4(a)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759101) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Regulation 3 **convert**: revoked, on 1 January 2023, by [regulation 4(b)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759101) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 - Regulation 3 **Crown holding account**: revoked, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 3 **emission reduction unit**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Regulation 3 **imported assigned amount unit**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -510,7 +506,7 @@ New Zealand units may not be retired.
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Heading: revoked, on 1 January 2023, by [regulation 5](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759102) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
@@ -518,37 +514,20 @@ New Zealand units may not be retired.
 
 #### 11D Conversion of New Zealand units into New Zealand assigned amount units for cancellation
 
-(1) An account holder may apply to the Registrar to convert a New Zealand unit held by that person into a New Zealand assigned amount unit held for the purposes of transferring that assigned amount unit to the general cancellation account.
-
-(2) The account holder must—
-
-- (a) submit the prescribed form to the Registrar specifying the New Zealand units that the account holder wishes to convert; and
-- (b) submit an application under [section 18C](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159543) of the Act for the transfer of an equivalent number of New Zealand assigned amount units (into which the account holder is converting the New Zealand units) to the general cancellation account.
-
-(3) On receipt of the application, the Registrar must, as soon as practicable,—
-
-- (a) transfer the New Zealand units specified in the application from the account holder’s account to the conversion account; and
-- (b) transfer to the account holder’s account an equivalent number of New Zealand assigned amount units; and
-- (c) subject to [section 21AA(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1661763) of the Act, register the transaction applied for under subclause (2)(b).
-
-(4) The Registrar's obligations under subclause (3) apply only if, and to the extent that, there are sufficient New Zealand assigned amount units to meet a request under subclause (2) to convert New Zealand units.
-
-(5) If the Registrar receives notification from an overseas registry or international transaction body under [section 21AA(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1661763) of the Act that there is a discrepancy in the transaction relating to the application submitted under subclause (2)(b), the Registrar must—
-
-- (a) comply with [section 21AA(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1661763) of the Act; and
-- (b) reverse the transfers in subclause (3)(a) and (b).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11D: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 11D: revoked, on 1 January 2023, by [regulation 5](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759102) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
-### Effect of conversion or surrender of certain units
+*\[Revoked\]*
+
+### Effect of surrender of certain units
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Heading: amended, on 1 January 2023, by [regulation 6](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759103) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
@@ -556,13 +535,13 @@ New Zealand units may not be retired.
 
 #### 11E Effect of conversion of unit
 
-A unit that is transferred to a conversion account may not be surrendered, cancelled, or otherwise further transferred except as required by [regulation 11D(5)(b)](#LMS362493).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11E: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 11E: revoked, on 1 January 2023, by [regulation 7](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759104) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS362496"></a>
 
@@ -816,25 +795,29 @@ The [Climate Change (Unit Register) Regulations 2007](https://github.com/joshmca
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 2 October 2008.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Climate Change (Unit Register) Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Climate Change (Unit Register) Regulations 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 1](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759105)
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [sections 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262), [280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576)
 
