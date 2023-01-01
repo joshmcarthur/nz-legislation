@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Unique Emissions Factors) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2022
+**Version as at:** 1 January 2023
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -1526,21 +1526,20 @@ The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue 
 
 </details>
 
-|  |  |  |  |  |
+| **Waste stream component** | **Default waste composition data (SWAP)** | **IPCC DOC** | **Equivalent methane generation potential Lo (m<sup>3</sup> CH<sub>4</sub>/tonne)** | **Decay rate constant k** |
 | --- | --- | --- | --- | --- |
-| **Waste stream component** | **Default waste composition data (SWAP)** | **IPCC DOC** | **Equivalent methane generation potential**<br>**Lo (m<sup>3</sup> CH<sub>4</sub>/tonne)** | **Decay rate constant**<br>**k** |
-| Food | 16.8% | 0.15 | 75 | 0.185 |
-| Garden | 8.3% | 0.20 | 100 | 0.100 |
-| Paper | 10.7% | 0.40 | 200 | 0.060 |
-| Wood | 11.9% | 0.43 | 215 | 0.030 |
-| Textile | 5.6% | 0.24 | 120 | 0.060 |
-| Nappies | 3.0% | 0.24 | 120 | 0.100 |
-| Sewage sludge | 3.9% | 0.05 | 25 | 0.185 |
-| Other | 39.8% | 0.00 | 0 | 0.000 |
+| Garden | 5.7% | 0.20 | 100 | 0.100 |
+| Nappies and sanitary | 2.5% | 0.24 | 120 | 0.100 |
+| Putrescibles other than garden waste | 9.0% | 0.15 | 75 | 0.185 |
+| Paper | 5.9% | 0.40 | 200 | 0.060 |
+| Sewage sludge | 1.9% | 0.05 | 25 | 0.185 |
+| Timber | 12.6% | 0.43 | 215 | 0.030 |
+| Textile | 5.0% | 0.24 | 120 | 0.060 |
+| Inert | 57.3% | 0.00 | 0 | 0.000 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 1 January 2016 (applying for the year commencing on that date and for each subsequent year), by [regulation 6](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586108) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2015 (LI 2015/219).
+- Schedule 3 table: replaced, on 1 January 2023, by [regulation 25](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759157) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
@@ -1567,6 +1566,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 4](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759158)
 
 [Climate Change (Unique Emissions Factors) Amendment Regulations 2021](../2021/284-climate-change-unique-emissions-factors-amendment-regulations-2021.md#LMS548299) (LI 2021/284)
 
