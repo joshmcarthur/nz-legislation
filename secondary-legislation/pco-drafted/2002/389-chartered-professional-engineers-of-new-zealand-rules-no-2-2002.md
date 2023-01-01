@@ -10,13 +10,13 @@ gazetted: "2002-12-05"
 
 # Chartered Professional Engineers of New Zealand Rules (No 2) 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 1 January 2023
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Institution of Professional Engineers New Zealand Incorporated.
 
@@ -1676,6 +1676,30 @@ The [Chartered Professional Engineers of New Zealand Rules 2002](https://github.
 
 If an application for registration is made prior to 1 January 2015 but no decision is made until after that date, the Registration Authority must rebate to the applicant any part of the registration application charge for which a rebate applies under [Schedule 2](#DLM172598) (if not already rebated) as though the [Chartered Professional Engineers of New Zealand Amendment Rules 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/312-chartered-professional-engineers-of-new-zealand-amendment-rules-2014.md) had not been made.
 
+<a id="LMS807406"></a>
+
+#### 2 Initial registrations in progress at 1 January 2023
+
+If an application for registration is made before 1 January 2023 but no decision is made until after that date, the Registration Authority must rebate to the applicant any part of the registration application charge for which a rebate applies under [Schedule 2](#DLM172598) (if not already rebated) as though the [Chartered Professional Engineers of New Zealand Amendment Rules 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/253-chartered-professional-engineers-of-new-zealand-amendment-rules-2022.md) had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 January 2023, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/253-chartered-professional-engineers-of-new-zealand-amendment-rules-2022.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2022 (SL 2022/253).
+
+</details>
+
+<a id="LMS807448"></a>
+
+#### 3 Continued registration in progress at 1 January 2023
+
+If a candidate is required to pay a further interactive assessment charge before 1 January 2023, the Registration Authority must rebate to the candidate any part of the charge for which a rebate applies under [Schedule 2](#DLM172598) (if not already rebated) as though the [Chartered Professional Engineers of New Zealand Amendment Rules 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/253-chartered-professional-engineers-of-new-zealand-amendment-rules-2022.md) had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 January 2023, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/253-chartered-professional-engineers-of-new-zealand-amendment-rules-2022.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2022 (SL 2022/253).
+
+</details>
+
 <a id="DLM172594"></a>
 
 ## Schedule 1 Information that must be contained in form for assessments
@@ -1708,7 +1732,7 @@ An assessment form for an applicant for registration or candidate for continued 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 January 2015, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/312-chartered-professional-engineers-of-new-zealand-amendment-rules-2014.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2014 (LI 2014/312).
+- Schedule 2: replaced, on 1 January 2023, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/253-chartered-professional-engineers-of-new-zealand-amendment-rules-2022.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2022 (SL 2022/253).
 
 </details>
 
@@ -1718,52 +1742,48 @@ An assessment form for an applicant for registration or candidate for continued 
 
 | **Charge or rebate** | **Amount ($) (excl GST)** |
 | --- | --- |
-| Registration application charge | 3,253 |
+| Registration application charge | 3,578.30 |
 | *less any of the following rebates that apply:* |  |
-| if there is no engineering knowledge assessment | 1,175 |
-| if there is no interactive assessment | 270 |
-| for each assessor (if any) who is not remunerated for an assessment during which there is an interactive assessment | 513 |
-| for each assessor (if any) who is not remunerated for an assessment during which there is no interactive assessment | 378 |
-| for applicants excused under [rule 9(2)](#DLM172055) from having to provide certain information, if the assessment panel uses only a single interactive assessment | 350 |
+| if there is no engineering knowledge assessment | 1,292.50 |
+| if there is no interactive assessment | 297.00 |
+| for each assessor (if any) who is not remunerated for an assessment during which there is an interactive assessment | 564.30 |
+| for each assessor (if any) who is not remunerated for an assessment during which there is no interactive assessment | 415.80 |
+| for applicants excused under [rule 9(2)](#DLM172055) from having to provide certain information, if the assessment panel uses only a single interactive assessment | 385.00 |
 
 <a id="DLM6370302"></a>
 
 ##### Registration certificates
 
-|  |  |
-| --- | --- |
 | **Charge** | **Amount ($) (excl GST)** |
-| Registration certificate charge for a certificate issued for 1 year commencing 1 January | 460 |
-| Registration certificate charge for each calendar month, or part of a calendar month, for which a certificate is issued, if issued for less than 1 year | 40 |
+| --- | --- |
+| Registration certificate charge for a certificate issued for 1 year commencing 1 January | 506.00 |
+| Registration certificate charge for each calendar month, or part of a calendar month, for which a certificate is issued, if issued for less than 1 year | 44.00 |
 
 <a id="DLM6370304"></a>
 
 ##### Continued registration
 
-|  |  |
-| --- | --- |
 | **Charge or rebate** | **Amount ($) (excl GST)** |
-| Further interactive assessment charge | 640 |
+| --- | --- |
+| Further interactive assessment charge | 704.00 |
 | *less the following rebate if it applies:* |  |
-| for each assessor (if any) who is not remunerated for the further interactive assessment | 225 |
+| for each assessor (if any) who is not remunerated for the further interactive assessment | 247.50 |
 
 <a id="DLM6370306"></a>
 
 ##### Review of registration decision procedures
 
-|  |  |
-| --- | --- |
 | **Charge** | **Amount ($) (excl GST)** |
-| Charge for review of decision procedures | 1,000 |
+| --- | --- |
+| Charge for review of decision procedures | 1,100.00 |
 
 <a id="DLM6370308"></a>
 
 ##### Voluntary abeyance
 
-|  |  |
-| --- | --- |
 | **Charge** | **Amount ($) (excl GST)** |
-| Charge for each 12-month period of abeyance | 289 |
+| --- | --- |
+| Charge for each 12-month period of abeyance | 317.90 |
 
 Dated at Wellington this 3rd day of December 2002.
 
@@ -1775,7 +1795,7 @@ John Webster,<br>President.
 
 A C Cleland,<br>Chief Executive.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 5 December 2002.
 
@@ -1867,21 +1887,25 @@ Dr Andrew Cleland,<br>Chief Executive.
 
 Date of notification in *Gazette*: 10 November 2011.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Chartered Professional Engineers of New Zealand Amendment Rules 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/253-chartered-professional-engineers-of-new-zealand-amendment-rules-2022.md) (SL 2022/253)
 
 Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
