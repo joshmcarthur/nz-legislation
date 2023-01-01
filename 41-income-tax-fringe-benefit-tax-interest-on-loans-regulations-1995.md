@@ -10,9 +10,9 @@ gazetted: "1995-03-02"
 
 # Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/41/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/41/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 January 2023
 
 Catherine A Tizard, Governor-General
 
@@ -120,10 +120,11 @@ The following regulations are revoked:
 | Quarter commencing 1 October 2019, and subsequent quarters | 5.26 |
 | Quarter commencing 1 July 2020, and subsequent quarters | 4.50 |
 | Quarter commencing 1 July 2022, and subsequent quarters | 4.78 |
-|  |  |
+| Quarter commencing 1 January 2023, and subsequent quarters | 6.71 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 January 2023, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/306-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2022.md) of the Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2022 (SL 2022/306).
 - Schedule 1: amended, on 1 July 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/98-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2022.md) of the Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2022 (SL 2022/98).
 - Schedule 1: amended, on 23 July 2020, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/129-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2020.md) of the Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2020 (LI 2020/129).
 - Schedule 1: amended, on 26 December 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/291-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2019.md) of the Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2019 (LI 2019/291).
@@ -236,6 +237,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/306-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2022.md) (SL 2022/306)
 
 [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/98-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2022.md) (SL 2022/98)
 
