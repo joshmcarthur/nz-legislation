@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2022
+**Version as at:** 1 January 2023
 
 **Assent:** 24 December 2002
 
@@ -3014,14 +3014,9 @@ A local authority must not lend money, or provide any other financial accommodat
 
 (4) Each local authority that receives an annual report under this section must publish the annual report on an Internet site maintained by or on behalf of the local authority within 1 month of receiving it, and must maintain the report on that site for a period of no less than 7 years.
 
-**Extension of time limits for 2020/21 and 2021/22 reports**
+(5) *\[Repealed\]*
 
-(5) Despite the time limit in subsection (1),—
-
-- (a) in relation to the financial year ending with 30 June 2021, the report referred to in that subsection must be delivered in accordance with subsection (1)(b), and made available in accordance with subsection (1)(c), no later than the close of 30 November 2021; and
-- (b) in relation to the financial year ending with 30 June 2022, the report referred to in that subsection must be delivered in accordance with subsection (1)(b), and made available in accordance with subsection (1)(c), no later than the close of 30 November 2022.
-
-(6) Subsection (5), the heading above it, and this subsection are repealed at the close of 31 December 2022.
+(6) *\[Repealed\]*
 
 2023-01-01
 
@@ -3035,9 +3030,9 @@ See section 67(6) (inserted on 13 July 2021).
 - Section 67(3): repealed, on 7 July 2004, by [section 6](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303197) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Section 67(3): inserted, on 22 October 2019, by [section 25(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS246168) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 67(4): inserted, on 22 October 2019, by [section 25(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS246168) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
-- Section 67(5) heading: inserted, on 13 July 2021, by [section 6](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517872) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
-- Section 67(5): inserted, on 13 July 2021, by [section 6](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517872) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
-- Section 67(6): inserted, on 13 July 2021, by [section 6](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517872) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
+- Section 67(5) heading: repealed, on the close of 31 December 2022, by section 67(6).
+- Section 67(5): repealed, on the close of 31 December 2022, by section 67(6).
+- Section 67(6): repealed, on the close of 31 December 2022, by section 67(6).
 
 </details>
 
@@ -22153,6 +22148,6 @@ Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 48(1)(b)](
 
 Local Government (Tauranga City Council) Order 2003 (SR 2003/275): [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811)
 
-Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203), [67A(2)](#LMS400392), [83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253), [98A(2)](#LMS402327), [160B(3)](#LMS350266), Schedule 1AA [clause 24](#LMS350281), Schedule 7 [clause 25B(7)](#LMS328875)
+Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203),[67(6)](#DLM171897), [67A(2)](#LMS400392), [83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253), [98A(2)](#LMS402327), [160B(3)](#LMS350266), Schedule 1AA [clause 24](#LMS350281), Schedule 7 [clause 25B(7)](#LMS328875)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
