@@ -10,7 +10,9 @@ gazetted: "2021-08-10"
 
 # Smokefree Environments and Regulated Products Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2021-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2023
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 9th day of August 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Health.
 
 These regulations are made under [sections 81 to 85](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS428791) of the [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223190) on the advice and with the consent of the Executive Council.
 
@@ -1141,15 +1149,21 @@ A manufacturer or an importer of smokeless tobacco products may, for the purpose
 
 #### 62 Manufactured cigarettes to be tested
 
-Manufactured cigarettes are specified as a regulated product to which [section 56](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS428641) of the Act applies.
+(1) Manufactured cigarettes are specified as a smoked tobacco product to which [section 57G](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809295) of the Act applies.
 
-LI 2017/123 [r 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md)
+(2) Manufactured cigarettes that are a herbal smoking product are specified as a notifiable product to which [section 69A](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809825) of the Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62: replaced, on 1 January 2023, by [section 64](../../../act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708321) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+</details>
 
 <a id="LMS525135"></a>
 
 #### 63 Conduct of tests of manufactured cigarettes
 
-Tests for the harmful constituents of brands of manufactured cigarettes, and the respective quantities of those constituents present in the cigarette smoke, must be conducted in accordance with the following standard methods published by the International Organization for Standardization (**ISO**):
+Tests for the constituents of brands of manufactured cigarettes, and the respective quantities of those constituents present in the cigarette smoke, must be conducted in accordance with the following standard methods published by the International Organization for Standardization (**ISO**):
 
 - (a) for tar, ISO 4387:2000 Cigarettes—Determination of total and nicotine-free dry particulate matter using a routine analytical smoking machine:
 - (b) for nicotine, ISO 10315:2013 Cigarettes—Determination of nicotine in smoke condensates—Gas-chromatographic method:
@@ -1160,6 +1174,12 @@ Tests for the harmful constituents of brands of manufactured cigarettes, and the
   - (iii) ISO 3402:1999 Tobacco and tobacco products—Atmosphere for conditioning and testing.
 
 LI 2017/123 [r 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63: amended, on 1 January 2023, by [section 65](../../../act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708322) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+</details>
 
 <a id="LMS525146"></a>
 
@@ -1222,11 +1242,17 @@ Ka patu tēnei mea i tō hauora, ka whakawara i a koe”.
 - (c) resembles a food or a cosmetic product; or
 - (d) suggests that a smokeless tobacco product (whether specifically or generally)—
   - (i) is less harmful than other regulated products; or
-  - (ii) has emissions with fewer harmful constituents than tobacco smoke; or
+  - (ii) *\[Revoked\]*
   - (iii) has vitalising, energising, healing, rejuvenating, natural, or organic properties; or
   - (iv) has other health or lifestyle benefits.
 
 (2) A feature referred to in subclause (1) includes, but is not limited to, text, symbols, names, trademarks, or figurative or other types of signs on the product.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66(1)(d)(ii): revoked, on 1 January 2023, by [section 66](../../../act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708323) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+</details>
 
 <a id="LMS525145"></a>
 
@@ -2617,7 +2643,7 @@ Test: product/emissions/other \[*specify*\]\*
 
 Test results:
 
-| **Brand and brand variant** | **Harmful constituent** | **Quantity** <br>**(mean CI†)** |
+| **Brand and brand variant** | **Constituent** | **Quantity** <br>**(mean CI†)** |
 | --- | --- | --- |
 | \_\_\_\_ |  |  |
 | \_\_\_\_ |  |  |
@@ -2637,6 +2663,12 @@ I, \[*full name*\] of \[*address*\], \[*position held*\], certify that the infor
 Place:
 
 Date:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 form 2: amended, on 1 January 2023, by [section 67](../../../act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708324) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+</details>
 
 <a id="LMS525270"></a>
 
@@ -2691,41 +2723,26 @@ Date:
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS525272"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 11 August 2021, replace the [Smoke-free Environments Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md).
-
-These regulations arise from the [Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020](../../../act/public/2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313850). That Act provided for the regulation of vaping products as a regulated product under the [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223190).
-
-*[Parts 1 to 3](#LMS525085)* and *[Schedules 2 to 4](#LMS525211)* carry forward the current provisions relating to tobacco products except that *[regulations 60 and 61](#LMS525130)* are new. *[Parts 1 and 2](#LMS525085)* do not apply to smokeless tobacco products.
-
-*[Parts 4 to 7](#LMS525146)* and *[Schedules 5 to 10](#LMS525256)* are new and contain, among other things, provisions that—
-
-- require messages to be displayed on smokeless tobacco packages and vaping product packages; and
-- specify features that are prohibited in those products; and
-- specify information that may be communicated about those products by those offering them for sale; and
-- specify information that manufacturers and importers may provide to retailers about those products; and
-- set out how those products are to be notified (those products must be notified before they may be sold in New Zealand); and
-- prescribe product safety requirements for those products; and
-- prescribe forms for annual returns and reports that must be provided to the Director-General of Health.
-
-*[Schedule 1](#LMS525185)*, which provides for transitional arrangements, delays the application of certain provisions until a specified time. For example, *[Parts 4 and 5](#LMS525146)*, which relate to smokeless tobacco products and vaping products respectively, will apply at different times depending on whether a person manufactures, imports, packages (or arranges for the packaging), distributes, sells, or supplies those products.
-
-**Regulatory impact statement**
-
-The Ministry of Health produced a regulatory impact statement in August 2021 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.health.govt.nz/about-ministry/information-releases/regulatory-impact-statements/regulations-smokefree-environments-and-regulated-products-act-1990
-- https://treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 August 2021.
 
-These regulations are administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Smokefree Environments and Regulated Products Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79): Part 2 [subpart 2](../../../act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708325)
