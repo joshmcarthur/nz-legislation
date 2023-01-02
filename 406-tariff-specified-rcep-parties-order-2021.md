@@ -10,9 +10,9 @@ gazetted: "2021-12-02"
 
 # Tariff (Specified RCEP Parties) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/406-tariff-specified-rcep-parties-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/406-tariff-specified-rcep-parties-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/406-tariff-specified-rcep-parties-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/406/en/2022-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/406-tariff-specified-rcep-parties-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/406-tariff-specified-rcep-parties-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/406-tariff-specified-rcep-parties-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/406/en/2023-01-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2022
+**Version as at:** 2 January 2023
 
 Cindy Kiro, Governor-General
 
@@ -68,6 +68,8 @@ Cambodia
 
 China
 
+Indonesia (2 January 2023)
+
 Japan
 
 Lao PDR
@@ -84,6 +86,7 @@ Viet Nam
 
 <details><summary>Amendment history</summary>
 
+- Schedule Indonesia (2 January 2023): inserted, on 2 January 2023, by [clause 4](../2022/318-tariff-specified-rcep-partiesindonesia-amendment-order-2022.md#LMS791112) of the Tariff (Specified RCEP Parties—Indonesia) Amendment Order 2022 (SL 2022/318).
 - Schedule Malaysia (18 March 2022): inserted, on 18 March 2022, by [clause 4](../2022/12-tariff-specified-rcep-partiesmalaysia-amendment-order-2022.md#LMS636224) of the Tariff (Specified RCEP Parties—Malaysia) Amendment Order 2022 (SL 2022/12).
 - Schedule Republic of Korea (1 February 2022): inserted, on 1 February 2022, by [clause 4](435-tariff-specified-rcep-partiesrepublic-of-korea-amendment-order-2021.md#LMS620472) of the Tariff (Specified RCEP Parties—Republic of Korea) Amendment Order 2021 (SL 2021/435).
 
@@ -112,6 +115,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Tariff (Specified RCEP Parties—Indonesia) Amendment Order 2022](../2022/318-tariff-specified-rcep-partiesindonesia-amendment-order-2022.md#LMS791106) (SL 2022/318)
 
 [Tariff (Specified RCEP Parties—Malaysia) Amendment Order 2022](../2022/12-tariff-specified-rcep-partiesmalaysia-amendment-order-2022.md#LMS636218) (SL 2022/12)
 
