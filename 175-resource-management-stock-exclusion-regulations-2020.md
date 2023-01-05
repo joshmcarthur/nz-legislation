@@ -10,7 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (Stock Exclusion) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/175/en/2020-08-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/175/en/2023-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 January 2023
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 3rd day of August 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for the Environment.
 
 These regulations are made under [section 360](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) on the advice and with the consent of the Executive Council.
 
@@ -83,7 +91,7 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
 
-**annual forage crop** means a crop, other than pasture, that is grazed in the place where it is grown
+**annual forage crop** has the meaning given by [regulation 3](174-resource-management-national-environmental-standards-for-freshwater-regulations.md#LMS364209) of the Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
 **beef cattle** means cattle that are reared for producing meat
 
@@ -114,8 +122,6 @@ In these regulations, unless the context otherwise requires,—
 - (a) on which stock can safely cross a lake or river; and
 - (b) that is designed so that any runoff is channelled away from the lake or river
 
-**improved pasture** means an area of land where exotic pasture species have been deliberately sown or maintained for the purpose of pasture production, and species composition and growth has been modified and is being managed for livestock grazing
-
 **intensively grazing** means—
 
 - (a) break feeding; or
@@ -124,11 +130,9 @@ In these regulations, unless the context otherwise requires,—
 
 **low slope land** means land identified as low slope land in https://www.mfe.govt.nz/fresh-water/freshwater-acts-and-regulations/stock-exclusion
 
-**natural wetland** means a wetland (as defined in the Act) that is not—
+**National Policy Statement for Freshwater Management** means the National Policy Statement for Freshwater Management whose approval under [section 52](../../../act/public/1991/69-resource-management-act-1991.md#DLM233367) of the Act was notified in August 2020 (as amended or replaced from time to time)
 
-- (a) a wetland constructed by artificial means (unless it was constructed to offset impacts on, or restore, an existing or former natural wetland); or
-- (b) a geothermal wetland; or
-- (c) any area of improved pasture that, at the commencement date, is dominated by (that is more than 50% of) exotic pasture species and is subject to temporary rain-derived water pooling
+**natural wetland** has the meaning given to **natural inland wetland** in the National Policy Statement for Freshwater Management, except that the exclusion of wetlands in the coastal marine area does not apply
 
 **new pastoral system** means any land that has been converted to pastoral land use
 
@@ -140,6 +144,15 @@ In these regulations, unless the context otherwise requires,—
 - (b) to avoid doubt, does not include any feral animal
 
 **wide river** means a river (as defined in the Act) with a bed that is wider than 1 metre anywhere in a land parcel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **annual forage crop**: replaced, on 5 January 2023, by [regulation 4(3)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
+- Regulation 4 **improved pasture**: revoked, on 5 January 2023, by [regulation 4(1)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
+- Regulation 4 **National Policy Statement for Freshwater Management**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
+- Regulation 4 **natural wetland**: replaced, on 5 January 2023, by [regulation 4(4)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
+
+</details>
 
 <a id="LMS379906"></a>
 
@@ -358,45 +371,26 @@ Despite [section 68(2)](../../../act/public/1991/69-resource-management-act-1991
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS379937"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 3 September 2020, apply to a person who owns or controls beef cattle, dairy cattle, deer, pigs, or dairy support cattle (**stock**).
-
-These regulations require the exclusion of stock from lakes, wide rivers, and specified natural wetlands. Measures for excluding stock include requiring dedicated culverts and bridges for stock crossings over water bodies and limiting the frequency of stock crossings without dedicated culverts and bridges. In addition, stock that are required to be excluded must not come closer than 3 metres to the edge of the bed of a lake or wide river unless exceptions apply.
-
-These regulations apply on and from 3 September 2020 to stock that are in a new pastoral system.
-
-On 1 July 2023, the following apply in relation to stock that are not in a new pastoral system:
-
-- dairy cattle and pigs must be excluded from lakes and wide rivers:
-- beef cattle and deer that are intensively grazing must be excluded from lakes and wide rivers:
-- all stock must be excluded from natural wetlands identified in regional or district plans that are operative on the commencement date.
-
-On 1 July 2025, the following apply in relation to stock that are not in a new pastoral system:
-
-- dairy support cattle must be excluded from lakes and wide rivers:
-- beef cattle and deer on low slope land must be excluded from lakes and wide rivers:
-- all stock must be excluded from natural wetlands identified in regional plans on the commencement date and from natural wetlands that support threatened species (as described in the compulsory value for threatened National Policy Statement for Freshwater Management 2020):
-- all stock must be excluded from natural wetlands on low slope land.
-
-**Regulatory impact statement**
-
-The Ministry for the Environment produced a regulatory impact statement on 6 May 2020 to help inform the decisions taken by the Government relating to the contents of this instrument. A copy of this regulatory impact statement can be found at—
-
-**Action for healthy waterways part 1: Summary and overall impacts**
-
-- https://www.mfe.govt.nz/regulatory-impact-statements/action-for-healthy-waterways-part-1
-
-**Action for healthy waterways part 2: Detailed analysis**
-
-- https://www.mfe.govt.nz/regulatory-impact-statements/action-for-healthy-waterways-part-11
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 5 August 2020.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Resource Management (Stock Exclusion) Regulations 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Resource Management (Stock Exclusion) Amendment Regulations 2022](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786374) (SL 2022/322)
