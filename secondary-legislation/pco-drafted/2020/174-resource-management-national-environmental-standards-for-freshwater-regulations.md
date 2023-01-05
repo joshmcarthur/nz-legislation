@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2023-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2022
+**Version as at:** 5 January 2023
 
 Patsy Reddy, Governor-General
 
@@ -84,9 +84,13 @@ In these regulations, unless the context otherwise requires,—
 
 **bed substrate** means the material that makes up the bed of any river or connected area (for example, sand, silt, gravel, cobbles, boulders, or bedrock)
 
+**biosecurity** has the meaning given by the National Policy Statement for Freshwater Management
+
 **certified freshwater farm plan** has the meaning given by [section 217B](../../../act/public/1991/69-resource-management-act-1991.md#LMS375844) of the Act
 
 **certifier** has the meaning given by [section 217B](../../../act/public/1991/69-resource-management-act-1991.md#LMS375844) of the Act
+
+**cleanfill area** has the meaning given by the National Planning Standards 2019
 
 **critical source area** means a landscape feature such as a gully, swale, or depression that—
 
@@ -131,6 +135,8 @@ In these regulations, unless the context otherwise requires,—
 
 **ecosystem health** has the meaning given by the National Policy Statement for Freshwater Management
 
+**effects management hierarchy** has the meaning given by the National Policy Statement for Freshwater Management
+
 **farm** means a landholding whose activities include agriculture
 
 **feedlot** means a stockholding area where cattle—
@@ -145,6 +151,8 @@ In these regulations, unless the context otherwise requires,—
 - (a) is artificial, shallow, and designed for crossing any river or connected area; and
 - (b) is in contact with most of the width of the bed of the river or connected area
 
+**functional need** has the meaning given by the National Policy Statement for Freshwater Management
+
 **harvest operator**, in relation to a harvest of sphagnum moss, means the person who is responsible for the organisation and operation of the harvest
 
 **horticultural land use** has the meaning given by [section 217B](../../../act/public/1991/69-resource-management-act-1991.md#LMS375844) of the Act
@@ -152,8 +160,6 @@ In these regulations, unless the context otherwise requires,—
 **hydro-electricity infrastructure** means infrastructure for generating hydro-electricity that is to be transmitted through the national grid or a distribution network
 
 **hydrological regime** means the characteristic changes in hydrological variables over time, including changes to water levels, water flows, and discharges of water
-
-**improved pasture** has the meaning given by the National Policy Statement for Freshwater Management
 
 **intensive winter grazing**—
 
@@ -163,6 +169,8 @@ In these regulations, unless the context otherwise requires,—
 **irrigation** means the activity of applying water to land by means of a constructed system for the purpose of assisting production of vegetation or stock on that land
 
 **land disturbance** has the meaning given by the National Planning Standards 2019
+
+**landfill** has the meaning given by the National Planning Standards 2019
 
 **landholding** means 1 or more parcels of land (whether or not they are contiguous) that are managed as a single operation
 
@@ -174,7 +182,7 @@ In these regulations, unless the context otherwise requires,—
 
 **National Policy Statement for Freshwater Management** means the National Policy Statement for Freshwater Management whose approval under [section 52](../../../act/public/1991/69-resource-management-act-1991.md#DLM233367) of the Act was notified in August 2020 (as amended or replaced from time to time)
 
-**natural wetland** has the meaning given by the National Policy Statement for Freshwater Management
+**natural inland wetland** has the meaning given by the National Policy Statement for Freshwater Management
 
 **non-passive flap gate** means a flap gate whose opening and closing is controlled by an automated and powered system (for example, electric or hydraulic) when the water reaches certain levels
 
@@ -192,6 +200,8 @@ In these regulations, unless the context otherwise requires,—
 **plantation forestry** has the meaning given by [regulation 3(1)](../2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md#DLM7373522) of the Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017
 
 **pugging** means the penetration of soil to a depth of 5 cm or more by the hooves of grazing livestock
+
+**quarrying activities** has the meaning given by the National Planning Standards 2019
 
 **reclamation** has the meaning given by the National Planning Standards 2019
 
@@ -215,7 +225,7 @@ In these regulations, unless the context otherwise requires,—
 - (b) slow or stop water with sediment in it so that the sediment drops out of suspension before the water reaches a water body:
 - (c) divert the flow of water so that it is does not become contaminated with sediment
 
-**setback**, in relation to an activity in the vicinity of a natural wetland, means the distance measured horizontally from the boundary of the natural wetland that creates a buffer within which the activity cannot take place except in accordance with these regulations
+**setback**, in relation to an activity in the vicinity of a natural inland wetland, means the distance measured horizontally from the boundary of the natural inland wetland that creates a buffer within which the activity cannot take place except in accordance with these regulations
 
 **shelter belt** has the meaning given by [regulation 3(1)](../2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md#DLM7373522) of the Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017
 
@@ -228,7 +238,7 @@ In these regulations, unless the context otherwise requires,—
 
 **unwanted organism** has the meaning given by [section 2(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993
 
-**values**, in relation to a natural wetland, means the ability of the wetland to provide for any of the following:
+**values**, in relation to a natural inland wetland, means the ability of the wetland to provide for any of the following:
 
 - (a) ecosystem health:
 - (b) Māori freshwater values:
@@ -245,12 +255,16 @@ In these regulations, unless the context otherwise requires,—
   - (ii) the crushing of other vegetation for the purpose of maintaining the dominance of sphagnum moss, if the crushing is carried out during a harvest of sphagnum moss or to rehabilitate the moss after it is harvested; or
   - (iii) an activity described in paragraph (a) or (b) that is for the maintenance or construction of fencing for the purpose of excluding stock or marking property boundaries; or
   - (iv) an activity described in paragraph (a) or (b) that is for the maintenance of shelter belts; or
-  - (v) the grazing of improved pasture within the relevant setback from a natural wetland
+  - (v) grazing
 
 **weir** means an open-topped structure across the full width of any river or connected area that—
 
 - (a) alters the water level and the flow characteristics of the water; and
 - (b) allows water to flow passively through or over the top
+
+**well-functioning urban environment** has the meaning given by the National Policy Statement on Urban Development 2020
+
+**wetland maintenance** has the meaning given by the National Policy Statement for Freshwater Management
 
 **wetland utility structure**—
 
@@ -274,10 +288,24 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **annual forage crop**: replaced, on 1 May 2022, by [regulation 5(1)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674176) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 3 **biosecurity**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **cleanfill area**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 3 **critical source area**: inserted, on 1 May 2022, by [regulation 5(4)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674176) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
 - Regulation 3 **drain**: replaced, on 1 May 2022, by [regulation 5(2)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674176) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 3 **effects management hierarchy**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **functional need**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **improved pasture**: revoked, on 5 January 2023, by [regulation 4(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 3 **intensive winter grazing**: replaced, on 1 May 2022, by [regulation 5(3)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674176) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 3 **landfill**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **natural inland wetland**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **natural wetland**: revoked, on 5 January 2023, by [regulation 4(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 3 **pugging**: replaced, on 28 August 2020, by [regulation 4](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS398424) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+- Regulation 3 **quarrying activities**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **setback**: amended, on 5 January 2023, by [regulation 4(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **values**: amended, on 5 January 2023, by [regulation 4(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **vegetation clearance** paragraph (c)(v): replaced, on 5 January 2023, by [regulation 4(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **well-functioning urban environment**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **wetland maintenance**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 
 </details>
 
@@ -369,9 +397,15 @@ These regulations are subject to the [Resource Management (National Environmenta
 
 (3) The conditions are that—
 
-- (a) the base area of the feedlot must be sealed to a minimum permeability standard of 10<sup>-9</sup> m/s; and
+- (a) the base area of the feedlot must be sealed so that water cannot permeate at a rate greater than 10<sup>-9</sup> m/s; and
 - (b) effluent expelled in the feedlot must be collected, stored, and disposed of in accordance with a rule in a regional or district plan, or a resource consent; and
 - (c) the feedlot must be at least 50 m away from any water body, any water abstraction bore, any drain, and the coastal marine area.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3)(a): replaced, on 5 January 2023, by [regulation 5](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786447) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364218"></a>
 
@@ -430,13 +464,19 @@ These regulations are subject to the [Resource Management (National Environmenta
 
 (4) In any other case, the conditions are that—
 
-- (a) the base area of the stockholding area must be sealed to a minimum permeability standard of 10<sup>-9</sup> m/s; and
+- (a) the base area of the stockholding area must be sealed so that water cannot permeate at a rate greater than 10<sup>-9</sup> m/s; and
 - (b) effluent expelled in the stockholding area must be collected, stored, and disposed of in accordance with a rule in a regional or district plan, or a resource consent; and
 - (c) the stockholding area must be at least 50 m away from any water body, any water abstraction bore, any drain, and the coastal marine area.
 
 **Enforcement officer may require information**
 
 (5) A person undertaking a permitted activity under this regulation must provide any information reasonably required by a regional council enforcement officer for the purpose of monitoring compliance with any of the conditions in subclause (4)(a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(4)(a): replaced, on 5 January 2023, by [regulation 6](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786448) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364222"></a>
 
@@ -620,14 +660,20 @@ These regulations are subject to the [Resource Management (National Environmenta
 
 #### 24 Discretionary activities: conditions on granting resource consents
 
-(1) A resource consent for an activity that is a discretionary activity under this subpart may be granted only if the consent authority is satisfied that granting the consent will not result in an increase in—
+(1) A resource consent for an activity that is a discretionary activity under this subpart must not be granted unless the consent authority is satisfied that granting the consent will not result in an increase in either of the following:
 
-- (a) contaminant loads in the catchment, compared with the loads as at the close of 2 September 2020; or
+- (a) contaminant loads in the catchment, compared with the loads as at the close of 2 September 2020:
 - (b) concentrations of contaminants in freshwater or other receiving environments (including the coastal marine area and geothermal water), compared with the concentrations as at the close of 2 September 2020.
 
 **Term of resource consent**
 
 (2) A resource consent granted for the discretionary activity must be for a term that ends before 1 January 2031.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1): replaced, on 5 January 2023, by [regulation 7](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786449) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 ### Revocation
 
@@ -823,14 +869,20 @@ r 29(6) & (7) (and heading above r 29(6)) revoked on 1 May 2022 (see r 29(7)), a
 
 **Conditions on granting resource consent**
 
-(3) A resource consent for the discretionary activity may be granted only if the consent authority is satisfied that granting the consent will not result in an increase in—
+(3) A resource consent for the discretionary activity must not be granted unless the consent authority is satisfied that granting the consent will not result in an increase in either of the following:
 
-- (a) contaminant loads in the catchment, compared with the loads as at the close of 2 September 2020; or
+- (a) contaminant loads in the catchment, compared with the loads as at the close of 2 September 2020:
 - (b) concentrations of contaminants in freshwater or other receiving environments (including the coastal marine area and geothermal water), compared with the concentrations as at the close of 2 September 2020.
 
 **Term of resource consent**
 
 (4) A resource consent granted for the discretionary activity must be for a term that ends before 1 January 2031.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(3): replaced, on 5 January 2023, by [regulation 8](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786450) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS378666"></a>
 
@@ -882,8 +934,14 @@ A farm is managed as a single operation on 50 ha of land, comprising 2 parts: 20
   - (ii) is applied to any plant or soil as a source of nitrogen nutrition for plants; and
 - (b) includes any manufactured urea, diammonium phosphate, or sulphate of ammonia to which paragraph (a) applies; but
 - (c) does not include a compost, soil treatment, or fertiliser that—
-  - (i) is derived from plant or animal waste or residue; and
+  - (i) is wholly derived from plant or animal waste or residue; and
   - (ii) is minimally processed (for example, by being composted, mixed, dried, and pelleted).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32 **synthetic nitrogen fertiliser** paragraph (c)(i): amended, on 5 January 2023, by [regulation 9](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786452) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364249"></a>
 
@@ -992,7 +1050,13 @@ A person who is responsible for operating a contiguous landholding that includes
 
 <a id="LMS364287"></a>
 
-### Subpart 1 Natural wetlands
+### Subpart 1 Natural inland wetlands
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: replaced, on 5 January 2023, by [regulation 10](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786454) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364255"></a>
 
@@ -1000,54 +1064,120 @@ A person who is responsible for operating a contiguous landholding that includes
 
 This subpart does not apply to the customary harvest of food or resources undertaken in accordance with tikanga Māori.
 
-### Restoration of natural wetlands
+### Meaning in subpart of applying effects management hierarchy
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 January 2023, by [regulation 11](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS791244) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
+<a id="LMS810233"></a>
+
+#### 37A Meaning in this subpart of applying effects management hierarchy
+
+In this subpart, a requirement to **apply the effects management hierarchy** includes a requirement to apply clause 3.22(3) of the National Policy Statement for Freshwater Management as if a reference in that clause to a regional council were a reference to the consent authority.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37A: inserted, on 5 January 2023, by [regulation 11](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS791244) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
+### Restoration, wetland maintenance, and biosecurity of natural inland wetlands
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 5 January 2023, by [regulation 12](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786457) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364257"></a>
 
 #### 38 Permitted activities
 
-(1) Vegetation clearance within, or within a 10 m setback from, a natural wetland is a permitted activity if it—
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
-- (a) is for the purpose of natural wetland restoration; and
+- (a) is for the purpose of natural inland wetland restoration, wetland maintenance, or biosecurity; and
 - (b) complies with the conditions.
 
-(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural wetland is a permitted activity if it—
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
-- (a) is for the purpose of natural wetland restoration; and
+- (a) is for the purpose of natural inland wetland restoration, wetland maintenance, or biosecurity; and
 - (b) complies with the conditions.
 
-(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a permitted activity if it—
+(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural inland wetland is a permitted activity if—
 
-- (a) is for the purpose of natural wetland restoration; and
-- (b) complies with the conditions.
+- (a) the activity is for the purpose of natural inland wetland restoration, wetland maintenance, or biosecurity; and
+- (b) there is a hydrological connection between the taking, use, damming, diversion, or discharge and the wetland; and
+- (c) the taking, use, damming, diversion, or discharge will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (d) the activity complies with the conditions.
 
 **Conditions**
 
 (4) The conditions are that—
 
-- (a) the activity must comply with the general conditions on natural wetland activities in [regulation 55](#LMS364285); and
-- (b) if the activity is vegetation clearance, earthworks, or land disturbance, the activity must not occur over more than 500 m<sup>2</sup> or 10% of the area of the natural wetland, whichever is smaller.
+- (a) the activity must comply with the general conditions on natural inland wetland activities in [regulation 55](#LMS364285); and
+- (b) if the activity is vegetation clearance, earthworks, or land disturbance, the activity must not occur over more than 500 m<sup>2</sup> or 10% of the area of the natural inland wetland, whichever is smaller; and
+- (c) if the activity is a discharge of water, it must not be a restricted discretionary activity as described in [regulation 39(3A)](#LMS364258).
 
-(5) However, the condition in subclause (4)(b) does not apply if the earthworks or land disturbance is for planting.
+(5) However, the condition in subclause (4)(b) does not apply if—
+
+- (a) the earthworks or land disturbance is for planting for restoration or wetland maintenance purposes; or
+- (b) the vegetation clearance, the earthworks, or the land disturbance is for clearance of exotic vegetation for biosecurity purposes; or
+- (c) the vegetation clearance, the earthworks, or the land disturbance is for clearance of indigenous vegetation that is demonstrably necessary for biosecurity purposes; or
+- (d) the vegetation clearance, the earthworks, or the land disturbance is for clearance of exotic vegetation, using hand-held tools, for restoration or wetland maintenance; or
+- (e) the vegetation clearance, the earthworks, or the land disturbance is for clearance of exotic vegetation (other than clearance to which paragraph (d) applies) for restoration or wetland maintenance that is undertaken in accordance with—
+  - (i) a restoration plan; or
+  - (ii) a certified freshwater farm plan.
+
+(6) The restoration plan referred to in subclause (5)(e)(i) must—
+
+- (a) assess any restoration or wetland maintenance activities against the relevant general conditions in [regulation 55](#LMS364285); and
+- (b) address the matters in [Schedule 2](#LMS364330) that are relevant to the activity proposed; and
+- (c) be provided to the council at least 10 working days before the clearance begins.
+
+(7) The certified freshwater farm plan referred to in subclause (5)(e)(ii) must—
+
+- (a) assess any restoration or wetland maintenance activities against the relevant general conditions in [regulation 55](#LMS364285); and
+- (b) address the matters in [Schedule 2](#LMS364330) that are relevant to the activity proposed.
+
+(8) Where a certified freshwater farm plan is used under this regulation, the activity is exempt from needing to comply with [regulation 55(2)](#LMS364285).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38: replaced, on 5 January 2023, by [regulation 12](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786457) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364258"></a>
 
 #### 39 Restricted discretionary activities
 
-(1) Vegetation clearance within, or within a 10 m setback from, a natural wetland is a restricted discretionary activity if it—
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it—
 
-- (a) is for the purpose of natural wetland restoration; and
-- (b) does not comply with either of the conditions in [regulation 38(4)](#LMS364257).
+- (a) is for the purpose of natural inland wetland restoration, wetland maintenance, or biosecurity; and
+- (b) does not comply with any of the conditions in [regulation 38(4)](#LMS364257).
 
-(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural wetland is a restricted discretionary activity if it—
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it—
 
-- (a) is for the purpose of natural wetland restoration; and
-- (b) does not comply with either of the conditions in [regulation 38(4)](#LMS364257).
+- (a) is for the purpose of natural inland wetland restoration, wetland maintenance, or biosecurity; and
+- (b) does not comply with any of the conditions in [regulation 38(4)](#LMS364257).
 
-(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a restricted discretionary activity if it—
+(3) The taking, use, damming, or diversion of water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
 
-- (a) is for the purpose of natural wetland restoration; and
-- (b) does not comply with the condition in [regulation 38(4)(a)](#LMS364257).
+- (a) the activity is for the purpose of natural inland wetland restoration, wetland maintenance, or biosecurity; and
+- (b) there is a hydrological connection between the taking, use, damming, or diversion and the wetland; and
+- (c) the taking, use, damming, or diversion will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (d) the activity does not comply with the condition in [regulation 38(4)(a)](#LMS364257).
+
+(3A) The discharge of water into water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
+
+- (a) the discharge is for the purpose of natural inland wetland restoration, wetland maintenance, or biosecurity; and
+- (b) there is a hydrological connection between the discharge and the wetland; and
+- (c) the discharge will enter the wetland; and
+- (d) the discharge will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (e) the discharge does not comply with the condition in [regulation 38(4)(a)](#LMS364257).
 
 **Matters to which discretion restricted**
 
@@ -1061,9 +1191,18 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 (6) A resource consent granted for the restricted discretionary activity must impose a condition that requires compliance with the restoration plan.
 
+**Consent authority must apply effects management hierarchy**
+
+(7) A resource consent for a restricted discretionary activity under this regulation must not be granted unless the consent authority has first applied the effects management hierarchy.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 39(3): replaced, on 28 August 2020, by [regulation 8](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395966) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+- Regulation 39(1): replaced, on 5 January 2023, by [regulation 13(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786458) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 39(2): replaced, on 5 January 2023, by [regulation 13(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786458) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 39(3): replaced, on 5 January 2023, by [regulation 13(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786458) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 39(3A): inserted, on 5 January 2023, by [regulation 13(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786458) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 39(7) heading: inserted, on 5 January 2023, by [regulation 13(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786458) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 39(7): inserted, on 5 January 2023, by [regulation 13(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786458) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 
 </details>
 
@@ -1073,36 +1212,45 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 #### 40 Permitted activities
 
-(1) Vegetation clearance within, or within a 10 m setback from, a natural wetland is a permitted activity if it—
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
 - (a) is for the purpose of scientific research; and
 - (b) complies with the conditions.
 
-(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural wetland is a permitted activity if it—
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
 - (a) is for the purpose of scientific research; and
 - (b) complies with the conditions.
 
-(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a permitted activity if it—
+(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural inland wetland is a permitted activity if—
 
-- (a) is for the purpose of scientific research; and
-- (b) complies with the conditions.
+- (a) the activity is for the purpose of scientific research; and
+- (b) there is a hydrological connection between the taking, use, damming, diversion, or discharge and the wetland; and
+- (c) the taking, use, damming, diversion, or discharge will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (d) the activity complies with the conditions.
 
 **Conditions**
 
 (4) The conditions are that—
 
-- (a) the activity must comply with the general conditions on natural wetland activities in [regulation 55](#LMS364285); and
+- (a) the activity must comply with the general conditions on natural inland wetland activities in [regulation 55](#LMS364285); and
 - (b) the activity must not result in the formation of new pathways, boardwalks, or other accessways; and
 - (c) if the activity is vegetation clearance, earthworks, or land disturbance, the activity must not—
-  - (i) occur over a single area within the natural wetland that is more than 10 m<sup>2</sup>; or
-  - (ii) occur over a total area within the natural wetland that is more than 100 m<sup>2</sup>.
+  - (i) occur over a single area within the natural inland wetland that is more than 10 m<sup>2</sup>; or
+  - (ii) occur over a total area within the natural inland wetland that is more than 100 m<sup>2</sup>; and
+- (d) if the activity is a discharge of water, it must not be a restricted discretionary activity as described in [regulation 41(3A)](#LMS364261).
 
 (5) However, the conditions in subclause (4)(c) do not apply if the earthworks or land disturbance is for planting.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 40(3): amended, on 28 August 2020, by [regulation 9](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395967) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+- Regulation 40(1): amended, on 5 January 2023, by [regulation 14(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786459) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 40(2): amended, on 5 January 2023, by [regulation 14(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786459) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 40(3): replaced, on 5 January 2023, by [regulation 14(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786459) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 40(4)(a): amended, on 5 January 2023, by [regulation 14(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786459) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 40(4)(c)(i): amended, on 5 January 2023, by [regulation 14(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786459) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 40(4)(c)(ii): amended, on 5 January 2023, by [regulation 14(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786459) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 40(4)(d): inserted, on 5 January 2023, by [regulation 14(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786459) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 
 </details>
 
@@ -1110,28 +1258,38 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 #### 41 Restricted discretionary activities
 
-(1) Vegetation clearance within, or within a 10 m setback from, a natural wetland is a restricted discretionary activity if it—
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it—
 
 - (a) is for the purpose of scientific research; and
 - (b) does not comply with any of the conditions in [regulation 40(4)](#LMS364260).
 
-(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural wetland is a restricted discretionary activity if it—
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it—
 
 - (a) is for the purpose of scientific research; and
 - (b) does not comply with any of the conditions in [regulation 40(4)](#LMS364260).
 
-(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a restricted discretionary activity if it—
+(3) The taking, use, damming, or diversion of water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
 
-- (a) is for the purpose of scientific research; and
-- (b) does not comply with any of the conditions in [regulation 40(4)](#LMS364260), but does comply with the conditions in subclause (4) of this regulation.
+- (a) the activity is for the purpose of scientific research; and
+- (b) there is a hydrological connection between the taking, use, damming, or diversion and the wetland; and
+- (c) the taking, use, damming, or diversion will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (d) the activity does not comply with the conditions in [regulation 40(4)](#LMS364260), but does comply with the conditions in subclause (4) of this regulation.
+
+(3A) The discharge of water into water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
+
+- (a) the discharge is for the purpose of scientific research; and
+- (b) there is a hydrological connection between the discharge and the wetland; and
+- (c) the discharge will enter the wetland; and
+- (d) the discharge will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (e) it does not comply with the conditions in [regulation 40(4)](#LMS364260), but does comply with the conditions in subclause (4) of this regulation.
 
 **Conditions**
 
 (4) The conditions are that—
 
 - (a) the activity must be undertaken only for as long as necessary to achieve its purpose; and
-- (b) before the activity starts, a record must be made (for example, by taking photographs) of the original condition of the natural wetland’s bed profile and hydrological regime that is sufficiently detailed to enable compliance with paragraph (c) to be verified; and
-- (c) the bed profile and hydrological regime of the natural wetland must be returned to their original condition no later than 30 days after the start of the activity.
+- (b) before the activity starts, a record must be made (for example, by taking photographs) of the original condition of the natural inland wetland’s bed profile and hydrological regime that is sufficiently detailed to enable compliance with paragraph (c) to be verified; and
+- (c) the bed profile and hydrological regime of the natural inland wetland must be returned to their original condition no later than 30 days after the start of the activity.
 
 (5) However, the condition in subclause (4)(c) does not apply to any part of the bed that is in direct contact with scientific research equipment.
 
@@ -1139,9 +1297,20 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 (6) The discretion of a consent authority is restricted to the matters set out in [regulation 56](#LMS364286).
 
+**Consent authority must apply effects management hierarchy**
+
+(7) A resource consent for a restricted discretionary activity under this regulation must not be granted unless the consent authority has first applied the effects management hierarchy.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 41(3)(b): replaced, on 28 August 2020, by [regulation 10](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395968) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+- Regulation 41(1): amended, on 5 January 2023, by [regulation 15(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786460) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 41(2): amended, on 5 January 2023, by [regulation 15(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786460) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 41(3): replaced, on 5 January 2023, by [regulation 15(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786460) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 41(3A): inserted, on 5 January 2023, by [regulation 15(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786460) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 41(4)(b): amended, on 5 January 2023, by [regulation 15(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786460) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 41(4)(c): amended, on 5 January 2023, by [regulation 15(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786460) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 41(7) heading: inserted, on 5 January 2023, by [regulation 15(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786460) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 41(7): inserted, on 5 January 2023, by [regulation 15(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786460) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 
 </details>
 
@@ -1151,22 +1320,32 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 #### 42 Restricted discretionary activities
 
-(1) Vegetation clearance within, or within a 10 m setback from, a natural wetland is a restricted discretionary activity if it is for the purpose of constructing a wetland utility structure.
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it is for the purpose of constructing a wetland utility structure.
 
-(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural wetland is a restricted discretionary activity if it is for the purpose of constructing a wetland utility structure.
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it is for the purpose of constructing a wetland utility structure.
 
-(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a restricted discretionary activity if it—
+(3) The taking, use, damming, or diversion of water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
 
-- (a) is for the purpose of constructing a wetland utility structure; and
-- (b) complies with the conditions.
+- (a) the activity is for the purpose of constructing a wetland utility structure; and
+- (b) there is a hydrological connection between the taking, use, damming, or diversion and the wetland; and
+- (c) the taking, use, damming, or diversion will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (d) the activity complies with the conditions.
+
+(3A) The discharge of water into water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
+
+- (a) the discharge is for the purpose of constructing a wetland utility structure; and
+- (b) there is a hydrological connection between the discharge and the wetland; and
+- (c) the discharge will enter the wetland; and
+- (d) the discharge will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (e) it complies with the conditions.
 
 **Conditions**
 
 (4) The conditions are that—
 
 - (a) the activity must be undertaken only for as long as necessary to achieve its purpose; and
-- (b) before the activity starts, a record must be made (for example, by taking photographs) of the original condition of the natural wetland’s bed profile and hydrological regime that is sufficiently detailed to enable compliance with paragraph (c) to be verified; and
-- (c) the bed profile and hydrological regime of the natural wetland must be returned to their original condition no later than 30 days after the start of the activity.
+- (b) before the activity starts, a record must be made (for example, by taking photographs) of the original condition of the natural inland wetland’s bed profile and hydrological regime that is sufficiently detailed to enable compliance with paragraph (c) to be verified; and
+- (c) the bed profile and hydrological regime of the natural inland wetland must be returned to their original condition no later than 30 days after the start of the activity.
 
 (5) However, the condition in subclause (4)(c) does not apply to any part of the bed that is in direct contact with the wetland utility structure.
 
@@ -1174,66 +1353,107 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 (6) The discretion of a consent authority is restricted to the matters set out in [regulation 56](#LMS364286).
 
+**Consent authority must apply effects management hierarchy**
+
+(7) A resource consent for a restricted discretionary activity under this regulation must not be granted unless the consent authority has first applied the effects management hierarchy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(1): amended, on 5 January 2023, by [regulation 16(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786461) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 42(2): amended, on 5 January 2023, by [regulation 16(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786461) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 42(3): replaced, on 5 January 2023, by [regulation 16(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786461) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 42(3A): inserted, on 5 January 2023, by [regulation 16(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786461) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 42(4)(b): amended, on 5 January 2023, by [regulation 16(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786461) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 42(4)(c): amended, on 5 January 2023, by [regulation 16(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786461) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 42(7) heading: inserted, on 5 January 2023, by [regulation 16(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786461) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 42(7): inserted, on 5 January 2023, by [regulation 16(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786461) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
 ### Maintenance of wetland utility structures
 
 <a id="LMS364265"></a>
 
 #### 43 Permitted activities
 
-(1) Vegetation clearance within, or within a 10 m setback from, a natural wetland is a permitted activity if it—
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
 - (a) is for the purpose of maintaining a wetland utility structure; and
 - (b) complies with the conditions.
 
-(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural wetland is a permitted activity if it—
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
 - (a) is for the purpose of maintaining a wetland utility structure; and
 - (b) complies with the conditions.
 
-(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a permitted activity if it—
+(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural inland wetland is a permitted activity if—
 
-- (a) is for the purpose of maintaining a wetland utility structure; and
-- (b) complies with the conditions.
+- (a) the activity is for the purpose of maintaining a wetland utility structure; and
+- (b) there is a hydrological connection between the taking, use, damming, diversion, or discharge and the wetland; and
+- (c) the taking, use, damming, diversion, or discharge will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (d) the activity complies with the conditions.
 
 **Conditions**
 
 (4) The conditions are that—
 
-- (a) the activity must comply with the general conditions on natural wetland activities in [regulation 55](#LMS364285); and
+- (a) the activity must comply with the general conditions on natural inland wetland activities in [regulation 55](#LMS364285); and
 - (b) the activity must not be for the purpose of increasing the size of the wetland utility structure; and
 - (c) the activity must not result in the formation of new pathways, boardwalks, or other accessways; and
 - (d) if the activity is vegetation clearance, earthworks, or land disturbance, the activity must not—
-  - (i) occur over more than 2 m<sup>2</sup> around the base of each pile or post of the wetland utility structure, or 10% of the area of the natural wetland, whichever is a smaller area in total; or
-  - (ii) occur more than 1 m away from the structure, if the activity is vegetation clearance.
+  - (i) occur over more than 2 m<sup>2</sup> around the base of each pile or post of the wetland utility structure, or 10% of the area of the natural inland wetland, whichever is a smaller area in total; or
+  - (ii) occur more than 1 m away from the structure, if the activity is vegetation clearance; and
+- (e) if the activity is a discharge of water, it must not be a restricted discretionary activity as described in [regulation 44(3A)](#LMS364266).
 
 (5) However, the conditions in subclause (4)(d) do not apply if the earthworks or land disturbance is for planting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(1): amended, on 5 January 2023, by [regulation 17(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786462) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 43(2): amended, on 5 January 2023, by [regulation 17(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786462) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 43(3): replaced, on 5 January 2023, by [regulation 17(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786462) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 43(4)(a): amended, on 5 January 2023, by [regulation 17(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786462) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 43(4)(d)(i): amended, on 5 January 2023, by [regulation 17(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786462) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 43(4)(e): inserted, on 5 January 2023, by [regulation 17(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786462) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364266"></a>
 
 #### 44 Restricted discretionary activities
 
-(1) Vegetation clearance within, or within a 10 m setback from, a natural wetland is a restricted discretionary activity if it—
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it—
 
 - (a) is for the purpose of maintaining a wetland utility structure; and
 - (b) does not comply with any of the conditions in [regulation 43(4)](#LMS364265).
 
-(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural wetland is a restricted discretionary activity if it—
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it—
 
 - (a) is for the purpose of maintaining a wetland utility structure; and
 - (b) does not comply with any of the conditions in [regulation 43(4)](#LMS364265).
 
-(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a restricted discretionary activity if it—
+(3) The taking, use, damming, or diversion of water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
 
-- (a) is done for the purpose of maintaining a wetland utility structure; and
-- (b) does not comply with any of the conditions in [regulation 43(4)](#LMS364265), but does comply with the conditions in subclause (4) of this regulation.
+- (a) the activity is for the purpose of maintaining a wetland utility structure; and
+- (b) there is a hydrological connection between the taking, use, damming, or diversion and the wetland; and
+- (c) the taking, use, damming, or diversion will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (d) the activity does not comply with any of the conditions in [regulation 43(4)](#LMS364265), but does comply with the conditions in subclause (4) of this regulation.
+
+(3A) The discharge of water into water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
+
+- (a) the discharge is for the purpose of maintaining a wetland utility structure; and
+- (b) there is a hydrological connection between the discharge and the wetland; and
+- (c) the discharge will enter the wetland; and
+- (d) the discharge will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (e) it does not comply with any of the conditions in [regulation 43(4)](#LMS364265), but does comply with the conditions in subclause (4) of this regulation.
 
 **Conditions**
 
 (4) The conditions are that—
 
 - (a) the activity must be undertaken only for as long as necessary to achieve its purpose; and
-- (b) before the activity starts, a record must be made (for example, by taking photographs) of the original condition of the natural wetland’s bed profile and hydrological regime that is sufficiently detailed to enable compliance with paragraph (c) to be verified; and
-- (c) the bed profile and hydrological regime of the natural wetland must be returned to their original condition no later than 30 days after the start of the activity.
+- (b) before the activity starts, a record must be made (for example, by taking photographs) of the original condition of the natural inland wetland’s bed profile and hydrological regime that is sufficiently detailed to enable compliance with paragraph (c) to be verified; and
+- (c) the bed profile and hydrological regime of the natural inland wetland must be returned to their original condition no later than 30 days after the start of the activity.
 
 (5) However, the condition in subclause (4)(c) does not apply to any part of the bed that is in direct contact with a part of the wetland utility structure that was constructed for maintenance purposes.
 
@@ -1241,22 +1461,296 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 (6) The discretion of a consent authority is restricted to the matters set out in [regulation 56](#LMS364286).
 
+**Consent authority must apply effects management hierarchy**
+
+(7) A resource consent for a restricted discretionary activity under this regulation must not be granted unless the consent authority has first applied the effects management hierarchy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44(1): amended, on 5 January 2023, by [regulation 18(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786463) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 44(2): amended, on 5 January 2023, by [regulation 18(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786463) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 44(3): replaced, on 5 January 2023, by [regulation 18(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786463) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 44(3A): inserted, on 5 January 2023, by [regulation 18(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786463) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 44(4)(b): amended, on 5 January 2023, by [regulation 18(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786463) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 44(4)(c): amended, on 5 January 2023, by [regulation 18(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786463) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 44(7) heading: inserted, on 5 January 2023, by [regulation 18(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786463) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 44(7): inserted, on 5 January 2023, by [regulation 18(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786463) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
 ### Construction of specified infrastructure
 
 <a id="LMS364268"></a>
 
 #### 45 Discretionary activities
 
-(1) Vegetation clearance within, or within a 10 m setback from, a natural wetland is a discretionary activity if it is for the purpose of constructing specified infrastructure.
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a discretionary activity if it is for the purpose of constructing specified infrastructure.
 
-(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural wetland is a discretionary activity if it is for the purpose of constructing specified infrastructure.
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a discretionary activity if it is for the purpose of constructing specified infrastructure.
 
-(3) Earthworks or land disturbance outside a 10 m, but within a 100 m, setback from a natural wetland is a discretionary activity if it—
+(3) Earthworks or land disturbance outside a 10 m, but within a 100 m, setback from a natural inland wetland is a discretionary activity if it—
 
 - (a) is for the purpose of constructing specified infrastructure; and
-- (b) results, or is likely to result, in the complete or partial drainage of all or part of the natural wetland.
+- (b) results, or is likely to result, in the complete or partial drainage of all or part of the natural inland wetland.
 
-(4) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a discretionary activity if it is for the purpose of constructing specified infrastructure.
+(4) The taking, use, damming, or diversion of water within, or within a 100 m setback from, a natural inland wetland is a discretionary activity if—
+
+- (a) the activity is for the purpose of constructing or upgrading specified infrastructure; and
+- (b) there is a hydrological connection between the taking, use, damming, or diversion and the wetland; and
+- (c) the taking, use, damming, or diversion will change, or is likely to change, the water level range or hydrological function of the wetland.
+
+(5) The discharge of water into water within, or within a 100 m setback from, a natural inland wetland is a discretionary activity if—
+
+- (a) the discharge is for the purpose of constructing or upgrading specified infrastructure; and
+- (b) there is a hydrological connection between the discharge and the wetland; and
+- (c) the discharge will enter the wetland; and
+- (d) the discharge will change, or is likely to change, the water level range or hydrological function of the wetland.
+
+(6) A resource consent for a discretionary activity under this regulation must not be granted unless the consent authority has first—
+
+- (a) satisfied itself that the specified infrastructure will provide significant national or regional benefits; and
+- (b) satisfied itself that there is a functional need for the specified infrastructure in that location; and
+- (c) applied the effects management hierarchy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45(1): amended, on 5 January 2023, by [regulation 19(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786464) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 45(2): amended, on 5 January 2023, by [regulation 19(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786464) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 45(3): amended, on 5 January 2023, by [regulation 19(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786464) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 45(3)(b): amended, on 5 January 2023, by [regulation 19(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786464) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 45(4): replaced, on 5 January 2023, by [regulation 19(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786464) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 45(5): inserted, on 5 January 2023, by [regulation 19(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786464) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 45(6): inserted, on 5 January 2023, by [regulation 19(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786464) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
+### Quarrying activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 January 2023, by [regulation 20](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786473) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
+<a id="LMS810639"></a>
+
+#### 45A Discretionary activities
+
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a discretionary activity if it is for the purpose of quarrying activities.
+
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a discretionary activity if it is for the purpose of quarrying activities.
+
+(3) Earthworks or land disturbance outside a 10 m, but within a 100 m, setback from a natural inland wetland is a discretionary activity if it—
+
+- (a) is for the purpose of quarrying activities; and
+- (b) results, or is likely to result, in the complete or partial drainage of all or part of the wetland.
+
+(4) The taking, use, damming, or diversion of water within, or within a 100 m setback from, a natural inland wetland is a discretionary activity if—
+
+- (a) the activity is for the purpose of quarrying activities; and
+- (b) there is a hydrological connection between the taking, use, damming, or diversion and the wetland; and
+- (c) the taking, use, damming, or diversion will change, or is likely to change, the water level range or hydrological function of the wetland.
+
+(5) The discharge of water into water within, or within a 100 m setback from, a natural inland wetland is a discretionary activity if—
+
+- (a) the discharge is for the purpose of quarrying activities; and
+- (b) there is a hydrological connection between the discharge and the wetland; and
+- (c) the discharge will enter the wetland; and
+- (d) the discharge will change, or is likely to change, the water level range or hydrological function of the wetland.
+
+(6) A resource consent for a discretionary activity under this regulation must not be granted unless the consent authority has first—
+
+- (a) satisfied itself that the quarrying activity will provide significant national or regional benefits; and
+- (b) satisfied itself that there is a functional need for the quarrying activity in that location; and
+- (c) applied the effects management hierarchy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45A: inserted, on 5 January 2023, by [regulation 20](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786473) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
+### Landfills and cleanfill areas
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 January 2023, by [regulation 20](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786473) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
+<a id="LMS810641"></a>
+
+#### 45B Discretionary activities
+
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a discretionary activity if it is for the purpose of constructing or operating a landfill or a cleanfill area.
+
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a discretionary activity if it is for the purpose of constructing or operating a landfill or a cleanfill area.
+
+(3) Earthworks or land disturbance outside a 10 m, but within a 100 m, setback from a natural inland wetland is a discretionary activity if it—
+
+- (a) is for the purpose of constructing or operating a landfill or a cleanfill area; and
+- (b) results, or is likely to result, in the complete or partial drainage of all or part of the wetland.
+
+(4) The taking, use, damming, or diversion of water within, or within a 100 m setback from, a natural inland wetland is a discretionary activity if—
+
+- (a) the activity is for the purpose of constructing or operating a landfill or a cleanfill area; and
+- (b) there is a hydrological connection between the taking, use, damming, or diversion and the wetland; and
+- (c) the taking, use, damming, or diversion will change, or is likely to change, the water level range or hydrological function of the wetland.
+
+(5) The discharge of water into water within, or within a 100 m setback from, a natural inland wetland is a discretionary activity if—
+
+- (a) the discharge is for the purpose of constructing or operating a landfill or a cleanfill area; and
+- (b) there is a hydrological connection between the discharge and the wetland; and
+- (c) the discharge will enter the wetland; and
+- (d) the discharge will change, or is likely to change, the water level range or hydrological function of the wetland.
+
+(6) A resource consent for a discretionary activity under this regulation must not be granted unless the consent authority has first—
+
+- (a) satisfied itself that the landfill or cleanfill area—
+  - (i) will provide significant national or regional benefits; or
+  - (ii) is required to support the quarrying activities regulated under [regulation 45A](#LMS810639); or
+  - (iii) is required to support urban development regulated under [regulation 45C](#LMS810644); or
+  - (iv) is required to support the extraction of minerals regulated under [regulation 45D](#LMS810646); and
+- (b) satisfied itself that—
+  - (i) there is no practicable alternative location for the landfill or cleanfill area in the region; or
+  - (ii) every other practicable alternative location in the region would have equal or greater adverse effects on a natural inland wetland; and
+- (c) applied the effects management hierarchy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45B: inserted, on 5 January 2023, by [regulation 20](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786473) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
+### Urban development
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 January 2023, by [regulation 20](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786473) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
+<a id="LMS810644"></a>
+
+#### 45C Restricted discretionary activities
+
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it is for the purpose of constructing urban development.
+
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it is for the purpose of constructing urban development.
+
+(3) Earthworks or land disturbance outside a 10 m, but within a 100 m, setback from a natural inland wetland is a restricted discretionary activity if it—
+
+- (a) is for the purpose of constructing urban development; and
+- (b) results in, or is likely to result in, the complete or partial drainage of all or part of the wetland.
+
+(4) The taking, use, damming, or diversion of water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
+
+- (a) the activity is for the purpose of constructing urban development; and
+- (b) there is a hydrological connection between the taking, use, damming, or diversion and the wetland; and
+- (c) the taking, use, damming, or diversion will change, or is likely to change, the water level range or hydrological function of the wetland.
+
+(5) The discharge of water into water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
+
+- (a) the discharge is for the purpose of constructing urban development; and
+- (b) there is a hydrological connection between the discharge and the wetland; and
+- (c) the discharge will enter the wetland; and
+- (d) the discharge will change, or is likely to change, the water level range or hydrological function of the wetland.
+
+(6) A resource consent for a restricted discretionary activity under this regulation must not be granted unless the consent authority has first—
+
+- (a) satisfied itself that the urban development—
+  - (i) will contribute to a well-functioning urban environment; and
+  - (ii) will provide significant national, regional, or district benefits; and
+- (b) satisfied itself that—
+  - (i) there is no practicable alternative location for the activity within the area of the development; or
+  - (ii) every other practicable alternative location in the area of the development would have equal or greater adverse effects on a natural inland wetland; and
+- (c) applied the effects management hierarchy.
+
+(7) A resource consent for a restricted discretionary activity under this regulation must not be granted if the activity—
+
+- (a) occurs on land other than land that is identified for urban development in the operative provisions of a regional or district plan; or
+- (b) occurs on land that is zoned in a district plan as general rural, rural production, or rural lifestyle.
+
+(8) The limitation in subclause (7) on granting resource consent does not apply if—
+
+- (a) the urban development is in the Bay of Plenty region; and
+- (b) the activity is necessary for the purpose of urban development in areas specifically identified as planned urban growth areas in the SmartGrowth Programme.
+
+(9) In this regulation, **SmartGrowth Programme** means the SmartGrowth Urban Form and Transport Initiative Connected Centres Programme incorporated by reference in clause 1.8 of the National Policy Statement for Freshwater Management.
+
+(10) This subclause and subclauses (8) and (9) are revoked on 8 December 2027.
+
+**Matters to which discretion restricted**
+
+(11) The discretion of a consent authority is restricted to the matters set out in [regulation 56](#LMS364286) and the extent to which—
+
+- (a) the urban development will be of significant national, regional, or district benefit; and
+- (b) the activity contributes to a well-functioning urban environment; and
+- (c) there is another practicable alternative location in the area of development for the activity, and the extent to which other practicable alternative locations within the area of development would have equal or greater adverse effects on a natural inland wetland; and
+- (d) an alternative configuration or design is practicable that would avoid, minimise, or remedy adverse effects on the natural inland wetland extent and values; and
+- (e) the effects of the activity will be managed through applying the effects management hierarchy.
+
+2027-12-08
+
+[Resource Management (National Environmental Standards for Freshwater) Regulations 2020](#LMS364098)
+
+Subclauses (8), (9), and (10) revoked on 8 December 2027; see r 45C(10).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45C: inserted, on 5 January 2023, by [regulation 20](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786473) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
+### Extraction of minerals and ancillary activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 January 2023, by [regulation 20](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786473) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
+<a id="LMS810646"></a>
+
+#### 45D Discretionary activities
+
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a discretionary activity if it is for the purpose of the extraction of minerals and ancillary activities.
+
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a discretionary activity if it is for the purpose of the extraction of minerals and ancillary activities.
+
+(3) Earthworks or land disturbance outside a 10 m, but within a 100 m, setback from a natural inland wetland is a discretionary activity if it—
+
+- (a) is for the purpose of the extraction of minerals and ancillary activities; and
+- (b) results, or is likely to result, in the complete or partial drainage of all or part of the wetland.
+
+(4) The taking, use, damming, or diversion of water within, or within a 100 m setback from, a natural inland wetland is a discretionary activity if—
+
+- (a) the activity is for the purpose of the extraction of minerals and ancillary activities; and
+- (b) there is a hydrological connection between the taking, use, damming, or diversion and the wetland; and
+- (c) the taking, use, damming, or diversion will change, or is likely to change, the water level range or hydrological function of the wetland.
+
+(5) The discharge of water into water within, or within a 100 m setback from, a natural inland wetland is a discretionary activity if—
+
+- (a) the discharge is for the purpose of the extraction of minerals and ancillary activities; and
+- (b) there is a hydrological connection between the discharge and the wetland; and
+- (c) the discharge will enter the wetland; and
+- (d) the discharge will change, or is likely to change, the water level range or hydrological function of the wetland.
+
+(6) A resource consent for a discretionary activity under this regulation must not be granted unless the consent authority has first—
+
+- (a) satisfied itself that the extraction of the minerals will provide significant national or regional benefits; and
+- (b) satisfied itself that there is a functional need for the extraction of minerals and ancillary activities in that location; and
+- (c) applied the effects management hierarchy.
+
+(7) In relation to the extraction of coal and ancillary activities, no person may apply for a consent to carry out any activity under subclauses (1) to (5) unless the activity is for the purpose of the extraction of coal or ancillary activities as part of operating or extending a coal mine that was lawfully established before 5 January 2023.
+
+(8) At the close of 31 December 2030, the extraction of coal (other than coking coal) is excluded from the purposes for which consent may be obtained under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45D: inserted, on 5 January 2023, by [regulation 20](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786473) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 ### Maintenance and operation of specified infrastructure and other infrastructure
 
@@ -1264,53 +1758,80 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 #### 46 Permitted activities
 
-(1) Vegetation clearance within, or within a 10 m setback from, a natural wetland is a permitted activity if it—
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
 - (a) is for the purpose of maintaining or operating specified infrastructure or other infrastructure; and
 - (b) complies with the conditions.
 
-(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural wetland is a permitted activity if it—
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
 - (a) is for the purpose of maintaining or operating specified infrastructure or other infrastructure; and
 - (b) complies with the conditions.
 
-(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a permitted activity if it—
+(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural inland wetland is a permitted activity if—
 
-- (a) is for the purpose of maintaining or operating specified infrastructure or other infrastructure; and
-- (b) complies with the conditions.
+- (a) the activity is for the purpose of maintaining or operating specified infrastructure or other infrastructure; and
+- (b) there is a hydrological connection between the taking, use, damming, diversion, or discharge and the wetland; and
+- (c) the taking, use, damming, diversion, or discharge will change, or is likely to change, the water level range or hydrological function of the wetland.
 
 **Conditions**
 
 (4) The conditions are that—
 
-- (a) the activity must comply with the general conditions on natural wetland activities in [regulation 55](#LMS364285) (but [regulation 55(2), (3)(b) to (d), and (5)](#LMS364285) do not apply if the activity is for the purpose of maintaining or operating hydro-electricity infrastructure); and
-- (b) the activity must not be for the purpose of increasing the size of the specified infrastructure or other infrastructure; and
+- (a) the activity must comply with the general conditions on natural inland wetland activities in [regulation 55](#LMS364285), but [regulation 55(2), (3)(b) to (d), and (5)](#LMS364285) do not apply if the activity is for the purpose of maintaining or operating—
+  - (i) hydro-electricity infrastructure; or
+  - (ii) any public flood control, flood protection, or drainage works that are specified infrastructure; and
+- (b) the activity must not be for the purpose of increasing the size, or replacing part, of the specified infrastructure or other infrastructure unless the increase or replacement is to provide for the passage of fish in accordance with these regulations; and
 - (c) the activity must not result in the formation of new pathways, boardwalks, or other accessways; and
-- (d) if the activity is vegetation clearance, earthworks, or land disturbance, the activity must not occur over more than 500 m<sup>2</sup> or 10% of the area of the natural wetland, whichever is smaller; and
+- (d) if the activity is vegetation clearance, earthworks, or land disturbance, the activity must not occur over more than 500 m<sup>2</sup> or 10% of the area of the natural inland wetland, whichever is smaller; and
 - (e) if the activity is earthworks or land disturbance,—
   - (i) trenches dug (for example, to maintain pipes) must be backfilled and compacted no later than 48 hours after being dug; and
-  - (ii) the activity must not result in drains being deeper, relative to the natural wetland’s water level, than they were before the activity.
+  - (ii) the activity must not result in drains being deeper, relative to the natural inland wetland’s water level, than they were before the activity; and
+- (f) if the activity is a discharge of water, it must not be a restricted discretionary activity as described in [regulation 47(3A)](#LMS364270).
 
 (5) However, the condition in subclause (4)(d) does not apply if the earthworks or land disturbance is for planting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46(1): amended, on 5 January 2023, by [regulation 21(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 46(2): amended, on 5 January 2023, by [regulation 21(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 46(3): replaced, on 5 January 2023, by [regulation 21(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 46(4)(a): replaced, on 5 January 2023, by [regulation 21(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 46(4)(b): replaced, on 5 January 2023, by [regulation 21(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 46(4)(d): amended, on 5 January 2023, by [regulation 21(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 46(4)(e)(ii): amended, on 5 January 2023, by [regulation 21(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 46(4)(f): inserted, on 5 January 2023, by [regulation 21(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364270"></a>
 
 #### 47 Restricted discretionary activities
 
-(1) Vegetation clearance within, or within a 10 m setback from, a natural wetland is a restricted discretionary activity if it—
+(1) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it—
 
 - (a) is for the purpose of maintaining or operating specified infrastructure or other infrastructure; and
 - (b) does not comply with any of the conditions in [regulation 46(4)](#LMS374460).
 
-(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural wetland is a restricted discretionary activity if it—
+(2) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a restricted discretionary activity if it—
 
 - (a) is for the purpose of maintaining or operating specified infrastructure or other infrastructure; and
 - (b) does not comply with any of the conditions in [regulation 46(4)](#LMS374460).
 
-(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a restricted discretionary activity if it—
+(3) The taking, use, damming, or diversion of water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
 
-- (a) is for the purpose of maintaining or operating specified infrastructure or other infrastructure; and
-- (b) does not comply with any of the conditions in [regulation 46(4)](#LMS374460), but does comply with the conditions in subclause (5) of this regulation.
+- (a) the activity is for the purpose of maintaining or operating specified infrastructure or other infrastructure; and
+- (b) there is a hydrological connection between the taking, use, damming, or diversion and the wetland; and
+- (c) the taking, use, damming, or diversion will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (d) the activity does not comply with any of the conditions in [regulation 46(4)](#LMS374460), but does comply with the conditions in subclause (5) of this regulation.
+
+(3A) The discharge of water into water within, or within a 100 m setback from, a natural inland wetland is a restricted discretionary activity if—
+
+- (a) the discharge is for the purpose of maintaining or operating specified infrastructure or other infrastructure; and
+- (b) there is a hydrological connection between the discharge and the wetland; and
+- (c) the discharge will enter the wetland; and
+- (d) the discharge will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (e) it does not comply with any of the conditions in [regulation 46(4)](#LMS374460), but does comply with the conditions in subclause (5) of this regulation.
 
 (4) However, the conditions in subclause (5) of this regulation do not apply if the activity is for the purpose of maintaining or operating hydro-electricity infrastructure.
 
@@ -1319,14 +1840,31 @@ This subpart does not apply to the customary harvest of food or resources undert
 (5) The conditions are that—
 
 - (a) the activity must be undertaken only for as long as necessary to achieve its purpose; and
-- (b) before the activity starts, a record must be made (for example, by taking photographs) of the original condition of the natural wetland’s bed profile and hydrological regime that is sufficiently detailed to enable compliance with paragraph (c) to be verified; and
-- (c) the bed profile and hydrological regime of the natural wetland must be returned to their original condition no later than 30 days after the start of the activity.
+- (b) before the activity starts, a record must be made (for example, by taking photographs) of the original condition of the natural inland wetland’s bed profile and hydrological regime that is sufficiently detailed to enable compliance with paragraph (c) to be verified; and
+- (c) the bed profile and hydrological regime of the natural inland wetland must be returned to their original condition no later than 30 days after the start of the activity.
 
-(6) However, the condition in subclause (5)(c) does not apply to any part of the bed that is in direct contact with a part of the specified infrastructure or other infrastructure that was constructed for maintenance purposes.
+(6) However,—
+
+- (a) the condition in subclause (5)(c) does not apply to any part of the bed that is in direct contact with a part of the specified infrastructure or other infrastructure that was constructed for maintenance purposes; and
+- (b) the 30-day limit in the condition in subclause (5)(c) does not apply if the maintenance and operation of the infrastructure necessitates the ongoing taking, use, damming, diversion, or discharge of water.
 
 **Matters to which discretion restricted**
 
 (7) The discretion of a consent authority is restricted to the matters set out in [regulation 56](#LMS364286).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(1): amended, on 5 January 2023, by [regulation 22(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786475) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 47(2): amended, on 5 January 2023, by [regulation 22(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786475) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 47(3): replaced, on 5 January 2023, by [regulation 22(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786475) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 47(3A): inserted, on 5 January 2023, by [regulation 22(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786475) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 47(5)(b): amended, on 5 January 2023, by [regulation 22(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786475) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 47(5)(c): amended, on 5 January 2023, by [regulation 22(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786475) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 47(6): replaced, on 5 January 2023, by [regulation 22(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786475) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 47(8) heading: inserted, on 5 January 2023, by [regulation 22(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786475) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 47(8): inserted, on 5 January 2023, by [regulation 22(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786475) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 ### Sphagnum moss harvesting
 
@@ -1334,7 +1872,7 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 #### 48 Permitted activity: existing sphagnum moss harvests
 
-(1) The harvest of sphagnum moss within a natural wetland is a permitted activity if—
+(1) The harvest of sphagnum moss within a natural inland wetland is a permitted activity if—
 
 - (a) sphagnum moss was harvested, or actively managed for harvest, in the area being harvested at any time between the start of 1 January 2010 and the close of 2 September 2020; and
 - (b) the harvest complies with the conditions.
@@ -1348,13 +1886,20 @@ This subpart does not apply to the customary harvest of food or resources undert
   - (ii) accepted by the relevant regional council on the basis that it has been prepared by a suitably qualified and experienced harvest operator and includes the information required by [Schedule 3](#LMS364333); and
 - (b) the harvest operator—
   - (i) monitors the harvesting operation throughout the harvest; and
-  - (ii) no later than 20 working days after the harvest ends, assesses the natural wetland by completing the form set out in [Schedule 4](#LMS364339) and provides the form to the relevant regional council.
+  - (ii) no later than 20 working days after the harvest ends, assesses the natural inland wetland by completing the form set out in [Schedule 4](#LMS364339) and provides the form to the relevant regional council.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(1): amended, on 5 January 2023, by [regulation 23](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786476) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 48(2)(b)(ii): amended, on 5 January 2023, by [regulation 23](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786476) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364277"></a>
 
 #### 49 Discretionary activity: new sphagnum moss harvests
 
-(1) The harvest of sphagnum moss within a natural wetland is a discretionary activity if sphagnum moss was not harvested, or actively managed for harvest, in the area being harvested at any time between the start of 1 January 2010 and the close of 2 September 2020.
+(1) The harvest of sphagnum moss within a natural inland wetland is a discretionary activity if sphagnum moss was not harvested, or actively managed for harvest, in the area being harvested at any time between the start of 1 January 2010 and the close of 2 September 2020.
 
 **Requirement when applying for resource consent**
 
@@ -1363,13 +1908,26 @@ This subpart does not apply to the customary harvest of food or resources undert
 - (a) has been prepared by a suitably qualified and experienced harvest operator; and
 - (b) includes the information required by [Schedule 3](#LMS364333).
 
+**When consent authority must not grant resource consent**
+
+(2A) A resource consent for a discretionary activity under this regulation must not be granted unless the consent authority has first applied the effects management hierarchy.
+
 **Conditions required in resource consent**
 
 (3) A resource consent granted for the harvest must impose conditions that require—
 
 - (a) the harvest to comply with the sphagnum moss harvesting plan; and
 - (b) the harvest operator to monitor the harvest operation throughout the harvest; and
-- (c) the harvest operator to assess the natural wetland after the harvest by completing the form set out in [Schedule 4](#LMS364339) and to provide the form to the consent authority no later than 20 workings days after the harvest ends.
+- (c) the harvest operator to assess the natural inland wetland after the harvest by completing the form set out in [Schedule 4](#LMS364339) and to provide the form to the consent authority no later than 20 workings days after the harvest ends.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(1): amended, on 5 January 2023, by [regulation 24(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786477) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 49(2A) heading: inserted, on 5 January 2023, by [regulation 24(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786477) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 49(2A): inserted, on 5 January 2023, by [regulation 24(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786477) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 49(3)(c): amended, on 5 January 2023, by [regulation 24(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786477) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 ### Arable and horticultural land use
 
@@ -1377,15 +1935,24 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 #### 50 Permitted activities
 
-(1) Vegetation clearance outside, but within a 10 m setback from, a natural wetland is a permitted activity if it—
+(1) Vegetation clearance outside, but within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
 - (a) is for the purpose of arable land use or horticultural land use in an area that was used for either of those uses at any time between the start of 1 January 2010 and the close of 2 September 2020; and
-- (b) complies with the general conditions on natural wetland activities in [regulation 55](#LMS364285) (but [regulation 55(2)](#LMS364285) does not apply).
+- (b) complies with the general conditions on natural inland wetland activities in [regulation 55](#LMS364285) (but [regulation 55(2)](#LMS364285) does not apply).
 
-(2) Earthworks or land disturbance outside, but within a 10 m setback from, a natural wetland is a permitted activity if it—
+(2) Earthworks or land disturbance outside, but within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
 - (a) is for the purpose of arable land use or horticultural land use in an area that was used for either of those uses at any time between the start of 1 January 2010 and the close of 2 September 2020; and
-- (b) complies with the general conditions on natural wetland activities in [regulation 55](#LMS364285) (but [regulation 55(2)](#LMS364285) does not apply).
+- (b) complies with the general conditions on natural inland wetland activities in [regulation 55](#LMS364285) (but [regulation 55(2)](#LMS364285) does not apply).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(1): amended, on 5 January 2023, by [regulation 25](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786478) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 50(1)(b): amended, on 5 January 2023, by [regulation 25](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786478) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 50(2): amended, on 5 January 2023, by [regulation 25](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786478) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 50(2)(b): amended, on 5 January 2023, by [regulation 25](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786478) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 ### Natural hazard works
 
@@ -1402,20 +1969,22 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 **Permitted activities for purpose of natural hazard works**
 
-(2) Vegetation clearance within, or within a 10 m setback from, a natural wetland is a permitted activity if it—
+(2) Vegetation clearance within, or within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
 - (a) is for the purpose of natural hazard works; and
 - (b) complies with the conditions.
 
-(3) Earthworks or land disturbance within, or within a 10 m setback from, a natural wetland is a permitted activity if it—
+(3) Earthworks or land disturbance within, or within a 10 m setback from, a natural inland wetland is a permitted activity if it—
 
 - (a) is for the purpose of natural hazard works; and
 - (b) complies with the conditions.
 
-(4) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a permitted activity if it—
+(4) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural inland wetland is a permitted activity if—
 
-- (a) is for the purpose of natural hazard works; and
-- (b) complies with the conditions.
+- (a) the activity is for the purpose of natural hazard works; and
+- (b) there is a hydrological connection between the taking, use, damming, diversion, or discharge and the wetland; and
+- (c) the taking, use, damming, diversion, or discharge will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (d) the activity complies with the conditions.
 
 **Conditions**
 
@@ -1423,45 +1992,82 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 - (a) the activity must not—
   - (i) result in land becoming unstable; or
-  - (ii) result in, or involve, debris or other materials being deposited in the natural wetland; and
+  - (ii) result in, or involve, debris or other materials being deposited in the natural inland wetland; and
 - (b) the activity must be undertaken only to the extent necessary to achieve the purpose of the natural hazard works; and
-- (c) if the activity changes the profile of the bed of the natural wetland, the profile must be restored so that it does not inhibit the passage of fish; and
+- (c) if the activity changes the profile of the bed of the natural inland wetland, the profile must be restored so that it does not inhibit the passage of fish; and
 - (d) if the activity is earthworks or land disturbance, erosion and sediment control measures must,—
-  - (i) during and after the earthworks, be applied and maintained at the site of the activity to minimise adverse effects of sediment on the natural wetland; and
+  - (i) during and after the earthworks, be applied and maintained at the site of the activity to minimise adverse effects of sediment on the natural inland wetland; and
   - (ii) include stabilising or containing soil that is exposed or disturbed by the activity as soon as practicable after the activity ends; and
 - (e) as soon as practicable (but no later than 3 months) after the activity ends,—
   - (i) debris, materials, and equipment relating to the activity must be removed from the site; and
   - (ii) the site must be free from litter.
 
-### Drainage of natural wetlands
+<details><summary>Amendment history</summary>
+
+- Regulation 51(2): amended, on 5 January 2023, by [regulation 26(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786479) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 51(3): amended, on 5 January 2023, by [regulation 26(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786479) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 51(4): replaced, on 5 January 2023, by [regulation 26(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786479) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 51(5)(a)(ii): amended, on 5 January 2023, by [regulation 26(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786479) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 51(5)(c): amended, on 5 January 2023, by [regulation 26(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786479) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 51(5)(d)(i): amended, on 5 January 2023, by [regulation 26(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786479) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
+### Drainage of natural inland wetlands
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 5 January 2023, by [regulation 27](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786481) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364272"></a>
 
 #### 52 Non-complying activities
 
-(1) Earthworks outside, but within a 100 m setback from, a natural wetland is a non-complying activity if it—
+(1) Earthworks outside, but within a 100 m setback from, a natural inland wetland is a non-complying activity if it—
 
-- (a) results, or is likely to result, in the complete or partial drainage of all or part of a natural wetland; and
+- (a) results, or is likely to result, in the complete or partial drainage of all or part of a natural inland wetland; and
 - (b) does not have another status under any of [regulations 38 to 51](#LMS364257).
 
-(2) The taking, use, damming, diversion, or discharge of water outside, but within a 100 m setback from, a natural wetland is a non-complying activity if it—
+(2) The taking, use, damming, or diversion of water outside, but within a 100 m setback from, a natural inland wetland is a non-complying activity if it—
 
-- (a) results, or is likely to result, in the complete or partial drainage of all or part of a natural wetland; and
+- (a) results, or is likely to result, in the complete or partial drainage of all or part of a natural inland wetland; and
 - (b) does not have another status under any of [regulations 38 to 51](#LMS364257).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52(1): amended, on 5 January 2023, by [regulation 28(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786482) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 52(1)(a): amended, on 5 January 2023, by [regulation 28(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786482) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 52(2): amended, on 5 January 2023, by [regulation 28(2)(a)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786482) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 52(2): amended, on 5 January 2023, by [regulation 28(2)(b)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786482) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 52(2)(a): amended, on 5 January 2023, by [regulation 28(2)(b)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786482) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS366896"></a>
 
 #### 53 Prohibited activities
 
-(1) Earthworks within a natural wetland is a prohibited activity if it—
+(1) Earthworks within a natural inland wetland is a prohibited activity if it—
 
-- (a) results, or is likely to result, in the complete or partial drainage of all or part of a natural wetland; and
+- (a) results, or is likely to result, in the complete or partial drainage of all or part of a natural inland wetland; and
 - (b) does not have another status under any of [regulations 38 to 51](#LMS364257).
 
-(2) The taking, use, damming, diversion, or discharge of water within a natural wetland is a prohibited activity if it—
+(2) The taking, use, damming, or diversion of water within a natural inland wetland is a prohibited activity if it—
 
-- (a) results, or is likely to result, in the complete or partial drainage of all or part of a natural wetland; and
+- (a) results, or is likely to result, in the complete or partial drainage of all or part of a natural inland wetland; and
 - (b) does not have another status under any of [regulations 38 to 51](#LMS364257).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53(1): amended, on 5 January 2023, by [regulation 29(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786483) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 53(1)(a): amended, on 5 January 2023, by [regulation 29(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786483) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 53(2): amended, on 5 January 2023, by [regulation 29(2)(a)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786483) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 53(2): amended, on 5 January 2023, by [regulation 29(2)(b)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786483) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 53(2)(a): amended, on 5 January 2023, by [regulation 29(2)(b)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786483) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 ### Other activities
 
@@ -1471,15 +2077,30 @@ This subpart does not apply to the customary harvest of food or resources undert
 
 The following activities are non-complying activities if they do not have another status under this subpart:
 
-- (a) vegetation clearance within, or within a 10 m setback from, a natural wetland:
-- (b) earthworks within, or within a 10 m setback from, a natural wetland:
-- (c) the taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland.
+- (a) vegetation clearance within, or within a 10 m setback from, a natural inland wetland:
+- (b) earthworks within, or within a 10 m setback from, a natural inland wetland:
+- (c) the taking, use, damming, or diversion of water within, or within a 100 m setback from, a natural inland wetland if—
+  - (i) there is a hydrological connection between the taking, use, damming, or diversion and the wetland; and
+  - (ii) the taking, use, damming, or diversion will change, or is likely to change, the water level range or hydrological function of the wetland:
+- (d) the discharge of water into water within, or within a 100 m setback from, a natural inland wetland if—
+  - (i) there is a hydrological connection between the discharge and the wetland; and
+  - (ii) the discharge will enter the wetland; and
+  - (iii) the discharge will change, or is likely to change, the water level range or hydrological function of the wetland.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54(a): amended, on 5 January 2023, by [regulation 30(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786484) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 54(b): amended, on 5 January 2023, by [regulation 30(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786484) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 54(c): replaced, on 5 January 2023, by [regulation 30(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786484) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 54(d): inserted, on 5 January 2023, by [regulation 30(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786484) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 ### General matters
 
 <a id="LMS364285"></a>
 
-#### 55 General conditions on natural wetland activities
+#### 55 General conditions on natural inland wetland activities
 
 (1) This regulation applies if a regulation in this subpart refers to the compliance of an activity with the general conditions in this regulation.
 
@@ -1497,18 +2118,18 @@ The following activities are non-complying activities if they do not have anothe
 
 (3) The general conditions relating to water quality and movement are as follows:
 
-- (a) the activity must not result in the discharge of a contaminant if the receiving environment includes any natural wetland in which the contaminant, after reasonable mixing, causes, or may cause, 1 or more of the following effects:
+- (a) the activity must not result in the discharge of a contaminant if the receiving environment includes any natural inland wetland in which the contaminant, after reasonable mixing, causes, or may cause, 1 or more of the following effects:
   - (i) the production of conspicuous oil or grease films, scums or foams, or floatable or suspended materials:
   - (ii) a conspicuous change in colour or visual clarity:
   - (iii) an emission of objectionable odour:
   - (iv) the contamination of freshwater to the extent that it is not suitable for farm animals to drink:
   - (v) adverse effects on aquatic life that are more than minor; and
 - (b) the activity must not increase the level of flood waters that would, in any flood event (regardless of probability), inundate all or any part of the 1% AEP floodplain (but *see* subclause (4)); and
-- (c) the activity must not alter the natural movement of water into, within, or from any natural wetland (but *see* subclause (5)); and
-- (d) the activity must not involve taking or discharging water to or from any natural wetland (but *see* subclause (5)); and
-- (e) debris and sediment must not—
-  - (i) be placed within a setback of 10 m from any natural wetland; or
-  - (ii) be allowed to enter any natural wetland.
+- (c) the activity must not alter the natural movement of water into, within, or from any natural inland wetland (but *see* subclause (5)); and
+- (d) the activity must not involve taking or discharging water to or from any natural inland wetland (but *see* subclause (5)); and
+- (e) debris and sediment must not be placed—
+  - (i) within a setback of 10 m from any natural inland wetland; or
+  - (ii) in a position where it may enter any natural inland wetland.
 
 (4) Subclause (3)(b) does not apply if the person undertaking the activity—
 
@@ -1521,8 +2142,8 @@ The following activities are non-complying activities if they do not have anothe
 
 - (a) the activity must be undertaken during a period when there is a low risk of flooding; and
 - (b) the activity must be undertaken only for as long as necessary to achieve its purpose; and
-- (c) before the activity starts, a record must be made (for example, by taking photographs) of the original condition of any affected natural wetland’s bed profile and hydrological regime that is sufficiently detailed to enable compliance with paragraph (d) to be verified; and
-- (d) the bed profile and hydrological regime of the natural wetland must be returned to their original condition no later than 14 days after the start of the activity; and
+- (c) before the activity starts, a record must be made (for example, by taking photographs) of the original condition of any affected natural inland wetland’s bed profile and hydrological regime that is sufficiently detailed to enable compliance with paragraph (d) to be verified; and
+- (d) the bed profile and hydrological regime of the natural inland wetland must be returned to their original condition no later than 14 days after the start of the activity; and
 - (e) if the activity is damming, the dam must be no higher than 600 mm; and
 - (f) if the activity is a diversion that uses a pump, a fish screen with mesh spacing no greater than 3 mm must be used on the intake.
 
@@ -1533,16 +2154,16 @@ The following activities are non-complying activities if they do not have anothe
 (7) The general condition relating to earth stability and drainage is that the activity must not create or contribute to—
 
 - (a) the instability or subsidence of a slope or another land surface; or
-- (b) the erosion of the bed or bank of any natural wetland; or
-- (c) a change in the points at which water flows into or out of any natural wetland; or
-- (d) a constriction on the flow of water within, into, or out of any natural wetland; or
-- (e) the flooding or overland flow of water within, or flowing into or out of, any natural wetland.
+- (b) the erosion of the bed or bank of any natural inland wetland; or
+- (c) a change in the points at which water flows into or out of any natural inland wetland; or
+- (d) a constriction on the flow of water within, into, or out of any natural inland wetland; or
+- (e) the flooding or overland flow of water within, or flowing into or out of, any natural inland wetland.
 
 **General conditions: earthworks, land disturbance, and vegetation clearance**
 
 (8) The general conditions on earthworks, land disturbance, and vegetation clearance are as follows:
 
-- (a) during and after the activity, erosion and sediment control measures must be applied and maintained at the site of the activity to minimise adverse effects of sediment on natural wetlands; and
+- (a) during and after the activity, erosion and sediment control measures must be applied and maintained at the site of the activity to minimise adverse effects of sediment on natural inland wetlands; and
 - (b) the measures must include stabilising or containing soil that is exposed or disturbed by the activity as soon as practicable after the activity ends; and
 - (c) the measures referred to in paragraph (b) must remain in place until vegetation covers more than 80% of the site; and
 - (d) if the activity is vegetation clearance, it must not result in earth remaining bare for longer than 3 months.
@@ -1551,7 +2172,7 @@ The following activities are non-complying activities if they do not have anothe
 
 (9) The general conditions relating to vegetation and bird and fish habitats are as follows:
 
-- (a) only indigenous species that are appropriate to a natural wetland (given the location and type of the natural wetland) may be planted in it; and
+- (a) only indigenous species that are appropriate to a natural inland wetland (given the location and type of the natural inland wetland) may be planted in it; and
 - (b) the activity must not result in the smothering of indigenous vegetation by debris and sediment; and
 - (c) the activity must not disturb the roosting or nesting of indigenous birds during their breeding season; and
 - (d) the activity must not disturb an area that is listed in a regional plan or water conservation order as a habitat for threatened indigenous fish; and
@@ -1567,10 +2188,10 @@ The following activities are non-complying activities if they do not have anothe
 
 (12) The general conditions on the use of vehicles, machinery, equipment, and materials are as follows:
 
-- (a) machinery, vehicles, and equipment used for the activity must be cleaned before entering any natural wetland (to avoid introducing pests, unwanted organisms, or exotic plants); and
-- (b) machinery that is used for the activity must sit outside a natural wetland, unless it is necessary for the machinery to enter the natural wetland to achieve the purpose of the activity; and
-- (c) if machinery or vehicles enter any natural wetland, they must be modified or supported to prevent them from damaging the natural wetland (for example, by widening the tracks of track-driven vehicles or using platforms for machinery to sit on); and
-- (d) the mixing of construction materials, and the refuelling and maintenance of vehicles, machinery, and equipment, must be done outside a 10 m setback from any natural wetland.
+- (a) machinery, vehicles, and equipment used for the activity must be cleaned before entering any natural inland wetland (to avoid introducing pests, unwanted organisms, or exotic plants); and
+- (b) machinery that is used for the activity must sit outside a natural inland wetland, unless it is necessary for the machinery to enter the natural inland wetland to achieve the purpose of the activity; and
+- (c) if machinery or vehicles enter any natural inland wetland, they must be modified or supported to prevent them from damaging the natural inland wetland (for example, by widening the tracks of track-driven vehicles or using platforms for machinery to sit on); and
+- (d) the mixing of construction materials, and the refuelling and maintenance of vehicles, machinery, and equipment, must be done outside a 10 m setback from any natural inland wetland.
 
 **General conditions: miscellaneous**
 
@@ -1578,10 +2199,33 @@ The following activities are non-complying activities if they do not have anothe
 
 - (a) the activity must be undertaken only to the extent necessary to achieve its purpose; and
 - (b) the activity must not involve the use of fire or explosives; and
-- (c) if there is existing public access to a natural wetland, the activity must not prevent the public from continuing to access the natural wetland (unless that is required to protect the health and safety of the public or the persons undertaking the activity); and
+- (c) if there is existing public access to a natural inland wetland, the activity must not prevent the public from continuing to access the natural inland wetland (unless that is required to protect the health and safety of the public or the persons undertaking the activity); and
 - (d) no later than 5 days after the activity ends,—
   - (i) debris, materials, and equipment relating to the activity must be removed from the site; and
   - (ii) the site must be free from litter.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55 heading: amended, on 5 January 2023, by [regulation 31(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(3)(a): amended, on 5 January 2023, by [regulation 31(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(3)(c): amended, on 5 January 2023, by [regulation 31(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(3)(d): amended, on 5 January 2023, by [regulation 31(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(3)(e): replaced, on 5 January 2023, by [regulation 31(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(5)(c): amended, on 5 January 2023, by [regulation 31(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(5)(d): amended, on 5 January 2023, by [regulation 31(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(7)(b): amended, on 5 January 2023, by [regulation 31(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(7)(c): amended, on 5 January 2023, by [regulation 31(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(7)(d): amended, on 5 January 2023, by [regulation 31(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(7)(e): amended, on 5 January 2023, by [regulation 31(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(8)(a): amended, on 5 January 2023, by [regulation 31(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(9)(a): amended, on 5 January 2023, by [regulation 31(7)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(12)(a): amended, on 5 January 2023, by [regulation 31(8)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(12)(b): amended, on 5 January 2023, by [regulation 31(8)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(12)(c): amended, on 5 January 2023, by [regulation 31(8)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(12)(d): amended, on 5 January 2023, by [regulation 31(8)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 55(13)(c): amended, on 5 January 2023, by [regulation 31(9)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786485) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364286"></a>
 
@@ -1590,26 +2234,62 @@ The following activities are non-complying activities if they do not have anothe
 The discretion of a consent authority is restricted to the following matters if an activity is a restricted discretionary activity under this subpart:
 
 - (a) the extent to which the nature, scale, timing, intensity, and location of the activity may have adverse effects on—
-  - (i) the existing and potential values of the natural wetland, its catchment, and the coastal environment; and
-  - (ii) the extent of the natural wetland; and
-  - (iii) the seasonal and annual hydrological regime of the natural wetland; and
-  - (iv) the passage of fish in the natural wetland or another water body:
+  - (i) the existing and potential values of the natural inland wetland, its catchment, and the coastal environment; and
+  - (ii) the extent of the natural inland wetland; and
+  - (iii) the seasonal and annual hydrological regime of the natural inland wetland; and
+  - (iv) the passage of fish in the natural inland wetland or another water body:
 - (b) whether there are practicable alternatives to undertaking the activity that would avoid those adverse effects:
-- (c) the extent to which those adverse effects will be managed to avoid the loss of the extent of the natural wetland and its values:
+- (c) the extent to which those adverse effects will be managed to avoid the loss of the extent of the natural inland wetland and its values:
 - (d) other measures to minimise or remedy those adverse effects:
 - (e) how any of those adverse effects that are more than minor may be offset or compensated for if they cannot be avoided, minimised, or remedied:
-- (f) the risk of flooding upstream or downstream of the natural wetland, and the measures to avoid, minimise, or remedy that risk:
+- (ea) the extent to which the effects of the activity will be managed through applying the effects management hierarchy:
+- (f) the risk of flooding upstream or downstream of the natural inland wetland, and the measures to avoid, minimise, or remedy that risk:
 - (g) the social, economic, environmental, and cultural benefits (if any) that are likely to result from the proposed activity (including the extent to which the activity may protect, maintain, or enhance ecosystems).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56(a)(i): amended, on 5 January 2023, by [regulation 32(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786486) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 56(a)(ii): amended, on 5 January 2023, by [regulation 32(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786486) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 56(a)(iii): amended, on 5 January 2023, by [regulation 32(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786486) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 56(a)(iv): amended, on 5 January 2023, by [regulation 32(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786486) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 56(c): amended, on 5 January 2023, by [regulation 32(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786486) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 56(ea): inserted, on 5 January 2023, by [regulation 32(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786486) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 56(f): amended, on 5 January 2023, by [regulation 32(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786486) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364289"></a>
 
 ### Subpart 2 Reclamation of rivers
 
+<a id="LMS810782"></a>
+
+#### 56A Meaning in this subpart of applying effects management hierarchy
+
+In this subpart, a requirement to **apply the effects management hierarchy** includes a requirement to apply clause 3.24(3) of the National Policy Statement for Freshwater Management as if a reference in that clause to a regional council were a reference to the consent authority.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56A: inserted, on 5 January 2023, by [regulation 33](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS791735) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
 <a id="LMS364288"></a>
 
 #### 57 Discretionary activities
 
-Reclamation of the bed of any river is a discretionary activity.
+(1) Reclamation of the bed of any river is a discretionary activity.
+
+(2) A resource consent for a discretionary activity under this regulation must not be granted unless the consent authority has first—
+
+- (a) satisfied itself that there is a functional need for the reclamation of the river bed in that location; and
+- (b) applied the effects management hierarchy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57(2): inserted, on 5 January 2023, by [regulation 34](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS791738) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364316"></a>
 
@@ -1994,9 +2674,17 @@ The purpose of the regulations in this subpart that require information is to en
 
 <a id="LMS364318"></a>
 
-#### 75 Local authorities may charge for monitoring permitted activities
+#### 75 What local authorities may and must not charge for
 
-A local authority may charge for monitoring activities that are permitted activities under these regulations, if the authority is responsible for monitoring those activities.
+(1) A local authority may charge for monitoring activities that are permitted activities under these regulations if the authority is responsible for monitoring those activities.
+
+(2) However, a local authority must not charge to receive or review notifications of intended permitted activity work (including restoration plans, where required) for wetland restoration, wetland maintenance, or biosecurity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75: replaced, on 5 January 2023, by [regulation 35](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786488) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS364323"></a>
 
@@ -2012,13 +2700,19 @@ There are no transitional, savings, or related provisions relating to these regu
 
 <a id="LMS364330"></a>
 
-## Schedule 2 Restoration plans for natural wetlands
+## Schedule 2 Restoration plans for natural inland wetlands
 
 [r 39](#LMS364258)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 5 January 2023, by [regulation 36(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
 <a id="LMS365147"></a>
 
-#### 1 Details of activity site and natural wetland
+#### 1 Details of activity site and natural inland wetland
 
 The following information:
 
@@ -2026,50 +2720,88 @@ The following information:
 - (b) the names of the owners of the site:
 - (c) the contact details for the owners:
 - (d) the legal description of the site, including the estate or interest held by the owners and any legal status or designation that applies to the site:
-- (e) a map showing the location and boundaries of the natural wetland:
-- (f) the details of the legal status of the natural wetland under any enactment or plan:
-- (g) the details of any management partners or key stakeholders involved in the restoration plan.
+- (e) a map showing the location and boundaries of the natural inland wetland:
+- (f) the details of the legal status of the natural inland wetland under any enactment or plan:
+- (g) the details of any management partners, including tangata whenua or key stakeholders, involved in the restoration plan.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1 heading: amended, on 5 January 2023, by [regulation 36(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 1(e): amended, on 5 January 2023, by [regulation 36(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 1(f): amended, on 5 January 2023, by [regulation 36(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 1(g): replaced, on 5 January 2023, by [regulation 36(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS365148"></a>
 
-#### 2 Features and values of natural wetland
+#### 2 Features and values of natural inland wetland
 
-A description of the features and values of the natural wetland that are relevant to a restoration plan, including the following information:
+A description of the features and values of the natural inland wetland that are relevant to a restoration plan, including the following information:
 
-- (a) the type of natural wetland:
-- (b) the vegetation in the natural wetland, including the dominant types of vegetation and any species of note (for example, rare species, invasive weeds, or unusual plant communities):
-- (c) the hydrology of the natural wetland, including—
+- (a) the type of natural inland wetland:
+- (b) the vegetation in the natural inland wetland, including the dominant types of vegetation and any species of note (for example, rare species, invasive weeds, or unusual plant communities):
+- (c) the hydrology of the natural inland wetland, including—
   - (i) its water sources and flows (for example, streams, rivers, seeps, or solely rain):
   - (ii) its water levels (for example, permanent open water of more than 1 m depth, shallow water of 5 cm to 1 m depth, or conditions of being saturated with water of -5 to +5 cm depth, seasonally saturated, generally dry, or dry):
   - (iii) any modifications (for example, drains, weirs, culverts, canals, or stop banks):
-- (d) the types of soil in the natural wetland:
-- (e) any artificial features in the natural wetland (for example, roads, electricity lines, buildings, and access points):
-- (f) any fauna known to use the natural wetland or its surrounding area:
-- (g) any special features of the natural wetland (for example, sites of cultural significance such as archaeological features, areas of cultural harvest, historic sites, or recreational areas).
+- (d) the types of soil in the natural inland wetland:
+- (e) any artificial features in the natural inland wetland (for example, roads, electricity lines, buildings, and access points):
+- (f) any fauna known to use the natural inland wetland or its surrounding area:
+- (g) any special features of the natural inland wetland (for example, sites of cultural significance such as archaeological features, areas of cultural harvest, historic sites, or recreational areas).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2 heading: amended, on 5 January 2023, by [regulation 36(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 2: amended, on 5 January 2023, by [regulation 36(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 2(a): amended, on 5 January 2023, by [regulation 36(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 2(b): amended, on 5 January 2023, by [regulation 36(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 2(c): amended, on 5 January 2023, by [regulation 36(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 2(d): amended, on 5 January 2023, by [regulation 36(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 2(e): amended, on 5 January 2023, by [regulation 36(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 2(f): amended, on 5 January 2023, by [regulation 36(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 2(g): amended, on 5 January 2023, by [regulation 36(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS365149"></a>
 
-#### 3 Issues with natural wetland
+#### 3 Issues with natural inland wetland
 
 The following information:
 
-- (a) a description of the current state or condition of the features and values of the natural wetland:
-- (b) a discussion of the threats to the natural wetland and the opportunities for restoring its features and values.
+- (a) a description of the current state or condition of the features and values of the natural inland wetland:
+- (b) a discussion of the threats to the natural inland wetland and the opportunities for restoring its features and values.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3 heading: amended, on 5 January 2023, by [regulation 36(7)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 3(a): amended, on 5 January 2023, by [regulation 36(8)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 3(b): amended, on 5 January 2023, by [regulation 36(8)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS365150"></a>
 
-#### 4 Management objectives for natural wetland
+#### 4 Management objectives for natural inland wetland
 
-The specific objectives for managing the natural wetland based on its features, values, and issues, and taking into account—
+The specific objectives for managing the natural inland wetland based on its features, values, and issues, and taking into account—
 
 - (a) its legal status under any enactment or plan; and
 - (b) any existing or required resource consents or agreements with landowners or other relevant persons.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4 heading: amended, on 5 January 2023, by [regulation 36(9)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 4: amended, on 5 January 2023, by [regulation 36(10)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS365151"></a>
 
 #### 5 Operational details for achieving management objectives
 
-An outline of the activities that will be carried out to achieve the objectives for managing the natural wetland, including the following:
+An outline of the activities that will be carried out to achieve the objectives for managing the natural inland wetland, including the following:
 
 - (a) the timelines for the activities and the persons responsible for resourcing and delivering them:
 - (b) scale plans showing the operational areas:
@@ -2084,7 +2816,7 @@ An outline of the activities that will be carried out to achieve the objectives 
 - (f) a description of the approach to water management, including—
   - (i) any changes to water levels or movement of water during and after the restoration works:
   - (ii) if water will be dammed or diverted,—
-    - (A) how that will restore or enhance the natural wetland:
+    - (A) how that will restore or enhance the natural inland wetland:
     - (B) any structures that will be installed:
     - (C) the time of year when the works will be carried out:
     - (D) the methods to be used to minimise effects on flora and fauna:
@@ -2094,6 +2826,13 @@ An outline of the activities that will be carried out to achieve the objectives 
   - (ii) how often, and for how many years, the animal pest control will be carried out:
   - (iii) the method by which the animal pest control will be carried out:
 - (i) a description of the actions to be taken to minimise any adverse effects on fauna or to enhance values for fauna.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: amended, on 5 January 2023, by [regulation 36(11)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 2 clause 5(f)(ii)(A): amended, on 5 January 2023, by [regulation 36(11)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786489) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS365152"></a>
 
@@ -2112,7 +2851,7 @@ A description of the approach for assessing progress against the restoration pla
 
 <a id="LMS365153"></a>
 
-#### 1 Property and natural wetland details
+#### 1 Property and natural inland wetland details
 
 The following information:
 
@@ -2122,9 +2861,17 @@ The following information:
 - (d) the name of the harvest operator:
 - (e) the contact details for the harvest operator:
 - (f) the legal description of the site, including the estate or interest held by the owners and any legal status or designation that applies to the site:
-- (g) a map showing the location and boundaries of the natural wetland that is to be harvested:
+- (g) a map showing the location and boundaries of the natural inland wetland that is to be harvested:
 - (h) photographs of the area to be harvested:
-- (i) the details of the legal status of the natural wetland under any enactment or plan.
+- (i) the details of the legal status of the natural inland wetland under any enactment or plan.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1 heading: amended, on 5 January 2023, by [regulation 37(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786490) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 3 clause 1(g): amended, on 5 January 2023, by [regulation 37(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786490) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 3 clause 1(i): amended, on 5 January 2023, by [regulation 37(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786490) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 <a id="LMS365154"></a>
 
@@ -2134,13 +2881,19 @@ An outline of the activities to occur in undertaking the sphagnum harvesting (in
 
 <a id="LMS364339"></a>
 
-## Schedule 4 Form for assessing natural wetlands after harvest of sphagnum moss
+## Schedule 4 Form for assessing natural inland wetlands after harvest of sphagnum moss
 
 [rr 48](#LMS364276), [49](#LMS364277)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 5 January 2023, by [regulation 38(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786491) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
+
 <a id="LMS378387"></a>
 
-### Assessment of natural wetland after harvest of sphagnum moss
+### Assessment of natural inland wetland after harvest of sphagnum moss
 
 <a id="LMS364334"></a>
 
@@ -2149,7 +2902,7 @@ An outline of the activities to occur in undertaking the sphagnum harvesting (in
 - (1) Today’s date:
 - (2) Name of harvesting organisation/company:
 - (3) Name of harvest operator:
-- (4) Name and identification number of natural wetland (if any):
+- (4) Name and identification number of natural inland wetland (if any):
 - (5) Address/location of harvesting site:
 - (6) Legal description of area that includes site:
 - (7) Map reference for site:
@@ -2167,13 +2920,13 @@ An outline of the activities to occur in undertaking the sphagnum harvesting (in
 |  | (b) | the hydrological regime of the area has not been altered in any way | □ |
 |  | (c) | only existing formed accessways were used to access the harvested area \[*attach map showing accessways*\] | □ |
 |  | (d) | drains and weirs were not used to manipulate water levels | □ |
-| 2 | Machinery or vehicles that entered the natural wetland were modified or supported to prevent them from damaging the natural wetland (for example, by widening the tracks of a track-driven vehicle or using platforms for the machinery to sit on) |  | □ |
-| 3 | Vegetation was crushed only for the purpose of maintaining sphagnum dominance and only during harvesting, as a component of the harvesting, or after harvesting to rehabilitate the sphagnum moss in the natural wetland area |  | □ |
+| 2 | Machinery or vehicles that entered the natural inland wetland were modified or supported to prevent them from damaging the natural inland wetland (for example, by widening the tracks of a track-driven vehicle or using platforms for the machinery to sit on) |  | □ |
+| 3 | Vegetation was crushed only for the purpose of maintaining sphagnum dominance and only during harvesting, as a component of the harvesting, or after harvesting to rehabilitate the sphagnum moss in the natural inland wetland area |  | □ |
 | 4 | Only the living portion (acrotelm) of the moss was removed |  | □ |
-| 5 | All machinery, vehicles, and equipment were cleaned before entering the natural wetland (to avoid introducing pests, unwanted organisms, or exotic plants) |  | □ |
+| 5 | All machinery, vehicles, and equipment were cleaned before entering the natural inland wetland (to avoid introducing pests, unwanted organisms, or exotic plants) |  | □ |
 | 6 | No moss or plant was removed from the margins of a water body |  | □ |
-| 7 | Only containers of 20 litres or less were used to refuel machinery, vehicles, and equipment outside a 10 m setback from the natural wetland |  | □ |
-| 8 | Fertiliser was not dispersed in the natural wetland |  | □ |
+| 7 | Only containers of 20 litres or less were used to refuel machinery, vehicles, and equipment within a natural inland wetland |  | □ |
+| 8 | Fertiliser was not dispersed in the natural inland wetland |  | □ |
 | 9 | No breeding, roosting, or nesting site of an indigenous, a rare, or a threatened bird species was disturbed |  | □ |
 | 10 | Debris, materials, and equipment relating to the harvesting were removed from the site, and the site was free from litter, after the harvesting was finished |  | □ |
 | 11 | The harvested area and its accessways were disturbed only to the extent necessary to carry out harvesting |  | □ |
@@ -2183,7 +2936,7 @@ An outline of the activities to occur in undertaking the sphagnum harvesting (in
 ###### Detailed information on particular conditions
 
 - (1) Describe how the harvesting was undertaken:
-- (2) Describe how any vehicle or machinery used for harvesting was modified or supported to prevent it from damaging the natural wetland: \[*attach photos of vehicles or machinery*\]
+- (2) Describe how any vehicle or machinery used for harvesting was modified or supported to prevent it from damaging the natural inland wetland: \[*attach photos of vehicles or machinery*\]
 - (3) Provide any other information that you think is relevant:
 - (4) Attach dated photos showing the site before, during, and after the harvesting.
 
@@ -2192,6 +2945,18 @@ An outline of the activities to occur in undertaking the sphagnum harvesting (in
 ###### Note about site visit
 
 After compliance staff receive this form, they will organise a visit to the site to assess the information contained in the form.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form heading: amended, on 5 January 2023, by [regulation 38(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786491) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 4 form: amended, on 5 January 2023, by [regulation 38(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786491) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 4 form: amended, on 5 January 2023, by [regulation 38(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786491) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 4 form: amended, on 5 January 2023, by [regulation 38(5)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786491) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 4 form: amended, on 5 January 2023, by [regulation 38(6)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786491) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 4 form: amended, on 5 January 2023, by [regulation 38(7)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786491) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Schedule 4 form: amended, on 5 January 2023, by [regulation 38(8)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786491) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -2216,6 +2981,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786419) (SL 2022/320)
 
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674158) (SL 2022/119)
 
