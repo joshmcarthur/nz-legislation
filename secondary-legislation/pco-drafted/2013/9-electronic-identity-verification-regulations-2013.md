@@ -10,9 +10,9 @@ gazetted: "2013-02-21"
 
 # Electronic Identity Verification Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2023-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 5 January 2023
 
 Jerry Mateparae, Governor-General
 
@@ -52,6 +52,18 @@ These regulations come into force on 2 April 2013.
 #### 3 Interpretation
 
 In these regulations, unless the context otherwise requires, **Act** means the [Electronic Identity Verification Act 2012](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777800).
+
+<a id="LMS809711"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS809777) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 5 January 2023, by [regulation 4](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785540) of the Electronic Identity Verification Amendment Regulations 2022 (SL 2022/321).
+
+</details>
 
 <a id="DLM5025524"></a>
 
@@ -135,15 +147,24 @@ The following are declared to be agencies for the purposes of [Schedule 1](../..
 
 #### 6 Duration of electronic identity credential
 
-(1) An electronic identity credential is effective for 5 years from the date on which it is issued.
+(1) An electronic identity credential is effective for 10 years from the date on which it is issued.
 
-(2) If an electronic identity credential is renewed on a date that is 90 days or more before its expiry date, the electronic identity credential is effective for 5 years and 90 days from the date of renewal.
+(2) If an electronic identity credential is renewed on a date that is 90 days or more before its expiry date, the electronic identity credential is effective for 10 years and 90 days from the date of renewal.
 
-(3) If an electronic identity credential is renewed on a date that is less than 90 days before its expiry date, the electronic identity credential is effective from the date of renewal to the date that is 5 years from the expiry date.
+(3) If an electronic identity credential is renewed on a date that is less than 90 days before its expiry date, the electronic identity credential is effective from the date of renewal to the date that is 10 years from the expiry date.
 
-(4) If an electronic identity credential is renewed on or after its expiry date, the electronic identity credential is effective for 5 years from the date of renewal.
+(4) If an electronic identity credential is renewed on or after its expiry date, the electronic identity credential is effective for 10 years from the date of renewal.
 
 (5) In this regulation, **expiry date** means the date on which an electronic identity credential that has not been cancelled or revoked would, but for the renewal in question, cease to be effective in accordance with this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 5 January 2023, by [regulation 5](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785541) of the Electronic Identity Verification Amendment Regulations 2022 (SL 2022/321).
+- Regulation 6(2): amended, on 5 January 2023, by [regulation 5](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785541) of the Electronic Identity Verification Amendment Regulations 2022 (SL 2022/321).
+- Regulation 6(3): amended, on 5 January 2023, by [regulation 5](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785541) of the Electronic Identity Verification Amendment Regulations 2022 (SL 2022/321).
+- Regulation 6(4): amended, on 5 January 2023, by [regulation 5](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785541) of the Electronic Identity Verification Amendment Regulations 2022 (SL 2022/321).
+
+</details>
 
 <a id="DLM5025515"></a>
 
@@ -156,6 +177,47 @@ The following are declared to be agencies for the purposes of [Schedule 1](../..
 <details><summary>Amendment history</summary>
 
 - Regulation 7(2): amended, on 28 March 2014, by [regulation 5](../2014/62-electronic-identity-verification-amendment-regulations-2014.md#DLM5932908) of the Electronic Identity Verification Amendment Regulations 2014 (LI 2014/62).
+
+</details>
+
+<a id="LMS809777"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS809711)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 5 January 2023, by [regulation 6](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785542) of the Electronic Identity Verification Amendment Regulations 2022 (SL 2022/321).
+
+</details>
+
+<a id="LMS809776"></a>
+
+## Part 1 Provisions relating to Electronic Identity Verification Amendment Regulations 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 5 January 2023, by [regulation 6](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785542) of the Electronic Identity Verification Amendment Regulations 2022 (SL 2022/321).
+
+</details>
+
+<a id="LMS809775"></a>
+
+#### 1 Expiry of electronic identity credentials issued or renewed before 5 January 2023
+
+(1) This clause applies to an electronic identity credential that—
+
+- (a) was issued before 5 January 2023 and has not been renewed; or
+- (b) was most recently renewed before 5 January 2023.
+
+(2) An electronic identity credential to which this clause applies continues to be effective until the date calculated in accordance with regulation 6 as it read immediately before amendment by the [Electronic Identity Verification Amendment Regulations 2022](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785533).
+
+(3) To avoid doubt, after 5 January 2023 an electronic identity credential to which this clause applies may be renewed for a period calculated in accordance with regulation 6 as amended.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 5 January 2023, by [regulation 6](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785542) of the Electronic Identity Verification Amendment Regulations 2022 (SL 2022/321).
 
 </details>
 
@@ -197,6 +259,8 @@ Employrite Co Limited
 Enigma Solutions Limited
 
 European Financial Services Limited
+
+Ezsy Limited
 
 First Credit Union
 
@@ -246,6 +310,8 @@ Real Estate Institute of New Zealand Incorporated
 
 Real Finance Limited
 
+Remitly NZ Limited
+
 Royal New Zealand Foundation of the Blind Incorporated
 
 SafeKiwi (New Zealand) Limited
@@ -262,16 +328,21 @@ TAB NZ
 
 Talentwire Limited
 
+The Independent Mortgage Company Limited
+
 The Tenancy Practice Service Limited
 
 Trade Me Limited
 
 Trustworks New Zealand Limited
 
+Web 3 Limited
+
 Youchooze IT Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 5 January 2023, by [regulation 7](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785543) of the Electronic Identity Verification Amendment Regulations 2022 (SL 2022/321).
 - Schedule 1: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Schedule 1: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
 - Schedule 1: amended, on 26 October 2018, by [regulation 5](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104946) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
@@ -326,6 +397,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Electronic Identity Verification Amendment Regulations 2022](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785533) (SL 2022/321)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
