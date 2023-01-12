@@ -10,9 +10,9 @@ gazetted: "2010-07-29"
 
 # Climate Change (Emissions Rulings: Fees and Charges) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/213/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/213/en/2023-01-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 January 2023
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+These regulations are administered by the Ministry for the Environment.
 
 Pursuant to [section 167](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662744) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -58,19 +58,29 @@ In these regulations,—
 
 <a id="DLM3087518"></a>
 
-#### 4 Fee and charge on and after 1 October 2010
+#### 4 Fee and charge for application
 
-(1) This regulation applies to an application received on or after 1 October 2010.
+(1) The fee payable for an application is $495.00.
 
-(2) The fee payable for the application is $470.00.
+(2) The charge payable for the application is $165.00 for each hour or part of an hour spent in processing the application after the first 4 hours.
 
-(3) The charge payable for the application is $117.50 for each hour or part of an hour spent in processing the application after the first 4 hours.
+<details><summary>Amendment history</summary>
+
+- Regulation 4: replaced, on 12 January 2023, by [regulation 4](../2022/337-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2022.md#LMS791777) of the Climate Change (Emissions Rulings: Fees and Charges) Amendment Regulations 2022 (SL 2022/337).
+
+</details>
 
 <a id="DLM3087519"></a>
 
 #### 5 Goods and services tax
 
-Fees and charges are inclusive of goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034), if any.
+Fees and charges are exclusive of goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034), if any.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 12 January 2023, by [regulation 5](../2022/337-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2022.md#LMS791778) of the Climate Change (Emissions Rulings: Fees and Charges) Amendment Regulations 2022 (SL 2022/337).
+
+</details>
 
 <a id="DLM3087520"></a>
 
@@ -179,11 +189,13 @@ The EPA must take all practicable steps to minimise the amount of charges.
 
 #### 11 Fee and charge before 1 October 2010
 
-(1) This regulation applies to an application received before 1 October 2010.
+<details><summary>Amendment history</summary>
 
-(2) The fee payable for the application is $460.00.
+- Regulation 11: revoked, on 12 January 2023, by [regulation 6](../2022/337-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2022.md#LMS791779) of the Climate Change (Emissions Rulings: Fees and Charges) Amendment Regulations 2022 (SL 2022/337).
 
-(3) The charge payable for the application is $115.00 for each hour or part of an hour spent in processing the application after the first 4 hours.
+</details>
+
+*\[Revoked\]*
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -208,6 +220,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Emissions Rulings: Fees and Charges) Amendment Regulations 2022](../2022/337-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2022.md#LMS791770) (SL 2022/337)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 72](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS506581)
 
