@@ -10,7 +10,9 @@ gazetted: "2022-09-29"
 
 # Climate Change (Forestry) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2022-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2023-01-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 January 2023
 
 Cindy Kiro, Governor-General
 
@@ -20,10 +22,16 @@ At Wellington this 27th day of September 2022
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740), [167](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662744), [168](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662745), 180G, 181W, 190F, 191I, 192U, 193R, 194B, and 197A of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for the Environment.
+
+These regulations are made under [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740), [167](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662744), [168](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662745), [180G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807748), [181W](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808338), [190F](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809578), [191I](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809706), [192U](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811396), [193R](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811742), [194B](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS371219), and [197A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS371240) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister of Climate Change made after complying with [sections 3A](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM2636665), [3B](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS362413), [163(5)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740), and 190F(2) of that Act.
+- (b) on the recommendation of the Minister of Climate Change made after complying with [sections 3A](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM2636665), [3B](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS362413), [163(5)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740), and [190F(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809578) of that Act.
 
 **Regulations**
 
@@ -94,7 +102,7 @@ In these regulations, unless the context otherwise requires,—
 - (b) [regulation 52(c)](#LMS709713), if the forest land is—
   - (i) post-1989 forest land; or
   - (ii) any area 2 land under [subpart 3](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS370251) (P90 offsetting) of Part 5 of the Act; or
-  - (iii) any P89 offsetting (approved) land under subpart 6 (P89 offsetting) of Part 5 of the Act
+  - (iii) any P89 offsetting (approved) land under [subpart 6](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809785) (P89 offsetting) of Part 5 of the Act
 
 **MERP** means a mandatory emissions return period, as defined by [section 4(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158592) of the Act
 
@@ -252,8 +260,8 @@ The end of the emissions return period (31 December 2040) is after the settled N
 
 (8) Subclause (9) defines **sub-area** for—
 
-- (a) area 1 or area 2, for the purposes of [regulation 38](#LMS709688) (for whether the criterion in section 181B(2)(g) of the Act is satisfied on the P90 offset application date, which depends on whether the P90 offset release criteria are likely to be met on the P90 offset date):
-- (b) the following (for whether the P90 offset release criterion in section 181F(1)(b) of the Act is met on the P90 offset date):
+- (a) area 1 or area 2, for the purposes of [regulation 38](#LMS709688) (for whether the criterion in [section 181B(2)(g)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807803) of the Act is satisfied on the P90 offset application date, which depends on whether the P90 offset release criteria are likely to be met on the P90 offset date):
+- (b) the following (for whether the P90 offset release criterion in [section 181F(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807896) of the Act is met on the P90 offset date):
   - (i) area 1 (offset) land, for the purposes of calculating baseline carbon stock under [regulation 42](#LMS709692):
   - (ii) area 2 (forested) land or area 2 (damaged) land, for the purposes of calculating expected carbon stock under [regulation 43](#LMS709695).
 
@@ -271,11 +279,11 @@ The end of the emissions return period (31 December 2040) is after the settled N
 (11) Subclause (12) defines **sub-area** for—
 
 - (a) P89 offsetting (forested) land in a single forested CAA4, for the purposes of calculating expected carbon stock under [regulation 100](#LMS709837), which affects—
-  - (i) whether the criterion in section 192B(2)(g) of the Act is satisfied on the P89 offset application date (which depends on whether the P89 offset release criteria are likely to be met on the P89 offset date):
-  - (ii) whether the P89 offset release criterion in section 192I(1)(b) of the Act is met on the P89 offset date:
+  - (i) whether the criterion in [section 192B(2)(g)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809820) of the Act is satisfied on the P89 offset application date (which depends on whether the P89 offset release criteria are likely to be met on the P89 offset date):
+  - (ii) whether the P89 offset release criterion in [section 192I(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809901) of the Act is met on the P89 offset date:
   - (iii) for a substitution,—
-    - (A) whether the criterion in section 192R(2)(c)(i) of the Act is satisfied (which depends on whether the P89 offset release criteria are likely to be met on the P89 offset date); or
-    - (B) whether the criterion in section 192R(2)(c)(ii) of the Act is met on the substitution date:
+    - (A) whether the criterion in [section 192R(2)(c)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811359) of the Act is satisfied (which depends on whether the P89 offset release criteria are likely to be met on the P89 offset date); or
+    - (B) whether the criterion in [section 192R(2)(c)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811359) of the Act is met on the substitution date:
 - (b) P89 offsetting (approved) land, including P89 offsetting (forested) land, in a single CAA2 for the purposes of determining its prior clearing age and NACS under [regulation 101](#LMS709838).
 
 (12) Under this subclause, **sub-area** means any relevant area—
@@ -392,17 +400,17 @@ Any emissions or removals calculated under [regulation 87](#LMS709823) (for a ca
 
 **Calculating units to be surrendered (for changes in activity)**
 
-(1) Subclauses (2) to (4) set out the only rounding done if the number of units to be surrendered is calculated under section 189E, 189F, or 189G of the Act.
+(1) Subclauses (2) to (4) set out the only rounding done if the number of units to be surrendered is calculated under [section 189E](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809438), [189F](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809506), or [189G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809508) of the Act.
 
 (2) The area that is variable a must be rounded before the calculation is done.
 
-(3) [Regulation 9(3)](#LMS736993) applies to the calculation, under [regulations 91(2)](#LMS709827) and [92(2)](#LMS709828), of the determined carbon stock and nominal average carbon stock that are variables d and n in section 189E(2), 189F(2), or 189G(2).
+(3) [Regulation 9(3)](#LMS736993) applies to the calculation, under [regulations 91(2)](#LMS709827) and [92(2)](#LMS709828), of the determined carbon stock and nominal average carbon stock that are variables d and n in [section 189E(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809438), [189F(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809506), or [189G(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809508).
 
 (4) The number of units to be surrendered must be rounded after it is calculated.
 
 **Calculating units to be surrendered (for P89 offsetting)**
 
-(5) Subclauses (6) and (7) set out the only rounding done if the number of units to be surrendered (s<sub>a</sub>) is calculated under section 192K(4) of the Act.
+(5) Subclauses (6) and (7) set out the only rounding done if the number of units to be surrendered (s<sub>a</sub>) is calculated under [section 192K(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811278) of the Act.
 
 (6) The areas that are variables c and d in the calculation must be rounded before the number of units to be surrendered is calculated.
 
@@ -414,19 +422,19 @@ Any emissions or removals calculated under [regulation 87](#LMS709823) (for a ca
 
 **Calculating deemed value of forest on clear-felled land**
 
-(1) Subclause (2) sets out the only rounding done if the deemed value is calculated under [regulation 77](#LMS709799), for the purposes of section 190E(4)(a) of the Act.
+(1) Subclause (2) sets out the only rounding done if the deemed value is calculated under [regulation 77](#LMS709799), for the purposes of [section 190E(4)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809521) of the Act.
 
 (2) [Regulation 9(3)](#LMS736993) applies to the calculation of the carbon stock that is variable s in [regulation 77](#LMS709799).
 
 **Calculating reduced area and reduced reference carbon stock (for P89 offsetting)**
 
-(3) Subclauses (4) to (7) set out the only rounding done if a reduced area or reduced reference carbon stock is calculated under section 192I(4) or (5) of the Act.
+(3) Subclauses (4) to (7) set out the only rounding done if a reduced area or reduced reference carbon stock is calculated under [section 192I(4) or (5)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809901) of the Act.
 
 (4) The areas that are variables a, j, and k must be rounded before each calculation is done.
 
 (5) The reduced area must be rounded after it is calculated.
 
-(6) [Regulation 9](#LMS736993) applies to the calculation of the reference carbon stock that is variable c in section 192I(5), before the reduced reference carbon stock is calculated.
+(6) [Regulation 9](#LMS736993) applies to the calculation of the reference carbon stock that is variable c in [section 192I(5)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809901), before the reduced reference carbon stock is calculated.
 
 (7) The reduced reference carbon stock must be rounded after it is calculated.
 
@@ -435,7 +443,7 @@ Any emissions or removals calculated under [regulation 87](#LMS709823) (for a ca
 (8) Subclauses (9) and (10) set out the only rounding done if—
 
 - (a) the pre-event carbon stock rate is calculated under [regulation 106](#LMS709850) (and [section 193](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662795) of the Act); or
-- (b) the carbon stock for carbon recovery is calculated under [regulation 110](#LMS709852) (and section 193M of the Act).
+- (b) the carbon stock for carbon recovery is calculated under [regulation 110](#LMS709852) (and [section 193M](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811568) of the Act).
 
 (9) [Regulation 9](#LMS736993) applies to the calculation of the total carbon stock (from all sub-areas) that is variable c in [regulation 106(2)](#LMS709850) or [110(2)](#LMS709852), before c is divided by the area.
 
@@ -497,12 +505,18 @@ SR 2008/355 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) The fee or charge is payable to the EPA—
 
-- (a) when a person is making the application, giving the notice, or submitting the emissions return to which it relates; or
+- (a) when a person is making the application or request, giving the notice, or submitting the emissions return to which it relates; or
 - (b) in any other case, by the deadline specified in an invoice issued by or on behalf of the EPA.
 
 (4) However, the EPA may approve other arrangements for paying the fee or charge.
 
 SR 2008/355 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(3)(a): amended, on 12 January 2023, by [regulation 4](336-climate-change-forestry-amendment-regulations-2022.md#LMS792055) of the Climate Change (Forestry) Amendment Regulations 2022 (SL 2022/336).
+
+</details>
 
 <a id="LMS709664"></a>
 
@@ -637,7 +651,7 @@ The [Climate Change (Forestry Sector) Regulations 2008](https://github.com/joshm
 (3) However, if a person becomes a pre-1990 forest land participant in a year due to the operation of—
 
 - (a) [section 179](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662763) of the Act, the information that must be collected by the participant under subclause (1) must relate to the trees cleared from the land 4 years, 10 years, or 20 years earlier (as relevant), whether or not those trees were cleared by the participant; and
-- (b) section 180A(4) of the Act, the information that must be collected under subclause (1) must relate to the trees cleared from the land before the land was transferred to the participant, or control of the land reverted to the participant after the end of the forestry right, Crown forest licence, lease, or other agreement that related to the land.
+- (b) [section 180A(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807553) of the Act, the information that must be collected under subclause (1) must relate to the trees cleared from the land before the land was transferred to the participant, or control of the land reverted to the participant after the end of the forestry right, Crown forest licence, lease, or other agreement that related to the land.
 
 SR 2008/355 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md)
 
@@ -658,7 +672,7 @@ where—
 (2) Application of the P90 table is subject to—
 
 - (a) the rules in [regulation 24](#LMS709684); and
-- (b) section 180H of the Act, which provides special rules where the trees cleared from pre-1990 forest land are 8 years old or younger.
+- (b) [section 180H](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807788) of the Act, which provides special rules where the trees cleared from pre-1990 forest land are 8 years old or younger.
 
 (3) An emissions return submitted by a pre-1990 forest land participant must record the participant's total emissions from deforestation for the emissions return period determined by adding together the emissions from each sub-area, as calculated under subclause (1).
 
@@ -730,7 +744,7 @@ SR 2008/355 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 26 Applications for exemptions for certain land of less than 50 hectares
 
-An application for a declaration that pre-1990 forest land is exempt land under section 180B or 180D of the Act must be accompanied by geospatial mapping information about the area of land in respect of which the exemption is sought.
+An application for a declaration that pre-1990 forest land is exempt land under [section 180B](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807721) or [180D](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807736) of the Act must be accompanied by geospatial mapping information about the area of land in respect of which the exemption is sought.
 
 ### Exemptions for land with tree weeds
 
@@ -738,7 +752,7 @@ An application for a declaration that pre-1990 forest land is exempt land under 
 
 #### 27 Application may be made for any type of tree weed
 
-An application may be made under section 180E of the Act in respect of any type of tree weed.
+An application may be made under [section 180E](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807739) of the Act in respect of any type of tree weed.
 
 SR 2008/355 [r 23A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md)
 
@@ -746,7 +760,7 @@ SR 2008/355 [r 23A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 28 Applications for declarations of exempt land
 
-An application under section 180E of the Act for a declaration that pre-1990 forest land specified in the application is exempt land must be accompanied by the following information:
+An application under [section 180E](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807739) of the Act for a declaration that pre-1990 forest land specified in the application is exempt land must be accompanied by the following information:
 
 - (a) the name and contact details of the applicant; and
 - (b) documentation to establish the legal interest of the applicant in the pre-1990 forest land, including,—
@@ -755,7 +769,7 @@ An application under section 180E of the Act for a declaration that pre-1990 for
     - (B) if there is no record of title for the pre-1990 forest land, documentation that gives evidence of the applicant's interest in that land, such as the relevant Māori Land Court records; or
   - (ii) if the applicant is a third party for the purpose of [section 180](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662766) of the Act, further documentation to verify the applicant's status as an eligible third party; and
 - (c) the name and contact details of a person who is able to grant access to the pre-1990 forest land for the purpose of determining any matter relevant to the application; and
-- (d) a declaration that, in relation to the pre-1990 forest land, the applicant has not applied for, or been granted, a declaration that the pre-1990 forest land is exempt land under section 180B or 180D of the Act; and
+- (d) a declaration that, in relation to the pre-1990 forest land, the applicant has not applied for, or been granted, a declaration that the pre-1990 forest land is exempt land under [section 180B](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807721) or [180D](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807736) of the Act; and
 - (e) a declaration that all the information provided with the application is true and accurate to the best of the applicant's knowledge and belief.
 
 SR 2008/355 [r 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md)
@@ -764,7 +778,7 @@ SR 2008/355 [r 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 29 Further information required in relation to application
 
-(1) An application made under section 180E of the Act must, in relation to the pre-1990 forest land specified in the application, include the following information:
+(1) An application made under [section 180E](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807739) of the Act must, in relation to the pre-1990 forest land specified in the application, include the following information:
 
 - (a) the tree weed species to which the application relates:
 - (b) the legal description of the land:
@@ -824,7 +838,7 @@ SR 2008/355 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 33 Criteria when EPA considers applications
 
-(1) The EPA must consider an application made under section 180E of the Act against the criteria in this regulation, in relation to the pre-1990 forest land specified in the application.
+(1) The EPA must consider an application made under [section 180E](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807739) of the Act against the criteria in this regulation, in relation to the pre-1990 forest land specified in the application.
 
 (2) The criteria are—
 
@@ -843,7 +857,7 @@ SR 2008/355 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 34 Priorities when EPA considers applications
 
-The EPA must consider giving priority to an application made under section 180E of the Act that—
+The EPA must consider giving priority to an application made under [section 180E](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807739) of the Act that—
 
 - (a) is for pre-1990 forest land covered by—
   - (i) a relevant pest management plan; or
@@ -859,9 +873,9 @@ SR 2008/355 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 35 Requirements or conditions that EPA may impose
 
-(1) This regulation applies, for the purposes of section 180E(3)(b)(ii) of the Act, if the EPA declares a person’s land to be exempt land under section 180E of the Act.
+(1) This regulation applies, for the purposes of [section 180E(3)(b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807739) of the Act, if the EPA declares a person’s land to be exempt land under section 180E of the Act.
 
-(2) The EPA may impose a condition that, if the relevant tree weeds are not cleared from the exempt land by a specified date no later than the fifth anniversary of the declaration, the EPA may declare that the exemption ceases under section 180E(4) of the Act.
+(2) The EPA may impose a condition that, if the relevant tree weeds are not cleared from the exempt land by a specified date no later than the fifth anniversary of the declaration, the EPA may declare that the exemption ceases under [section 180E(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807739) of the Act.
 
 <a id="LMS725474"></a>
 
@@ -871,7 +885,7 @@ SR 2008/355 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 36 Interpretation
 
-(1) In this subpart, **area 1** and **area 2** have the meanings given by section 181A(2) of the Act.
+(1) In this subpart, **area 1** and **area 2** have the meanings given by [section 181A(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807801) of the Act.
 
 (2) Any other term used but not defined in this subpart has the meaning given by [section 181](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662767) of the Act.
 
@@ -908,8 +922,8 @@ SR 2008/355 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A P90 offset application must include the information required by this regulation, for the purposes of—
 
-- (a) section 181A(2)(c) and (4)(b)(iii) of the Act; and
-- (b) providing evidence to establish that the criteria in section 181B(2) of the Act are met on the P90 offset application date.
+- (a) [section 181A(2)(c) and (4)(b)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807801) of the Act; and
+- (b) providing evidence to establish that the criteria in [section 181B(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807803) of the Act are met on the P90 offset application date.
 
 (2) The information is as follows:
 
@@ -933,7 +947,7 @@ SR 2008/355 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) may be included in area 2 for a P90 offset application; and
 - (b) derives from an earlier P90 offset application or P89 offset application.
 
-(2) For the purposes of section 181B(2)(b)(iii) or (iv) of the Act, the re-use period for the excess land expires—
+(2) For the purposes of [section 181B(2)(b)(iii) or (iv)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807803) of the Act, the re-use period for the excess land expires—
 
 - (a) at the end of the second anniversary of—
   - (i) the P90 offset date under the P90 offset application that related to the area 2 (excess) land; or
@@ -946,7 +960,7 @@ SR 2008/355 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 40 Giving P90 release criteria notice
 
-A P90 release criteria notice must, for the purposes of section 181G(3)(d) and (5)(d)(iii) of the Act, include the following further information:
+A P90 release criteria notice must, for the purposes of [section 181G(3)(d) and (5)(d)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807898) of the Act, include the following further information:
 
 - (a) the information described by [regulation 37](#LMS737830) to define each sub-area of—
   - (i) the area 1 (offset) land as at the baseline date; and
@@ -970,10 +984,10 @@ A P90 release criteria notice must, for the purposes of section 181G(3)(d) and (
 
 #### 41 Making applications for additional land
 
-(1) An application under section 181H of the Act (for adding area 2 (approved) land) must include the information required by this regulation, for the purposes of—
+(1) An application under [section 181H](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808020) of the Act (for adding area 2 (approved) land) must include the information required by this regulation, for the purposes of—
 
-- (a) section 181H(2)(c)(iii); and
-- (b) providing evidence to establish that the criteria in section 181I(2) of the Act are met.
+- (a) [section 181H(2)(c)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808020); and
+- (b) providing evidence to establish that the criteria in [section 181I(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808022) of the Act are met.
 
 (2) The information is as follows:
 
@@ -984,7 +998,7 @@ A P90 release criteria notice must, for the purposes of section 181G(3)(d) and (
 
 #### 42 Determining baseline carbon stock
 
-(1) The baseline carbon stock of area 1 (offset) land is determined in accordance with this regulation, for the purposes of section 181F(2) of the Act.
+(1) The baseline carbon stock of area 1 (offset) land is determined in accordance with this regulation, for the purposes of [section 181F(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807896) of the Act.
 
 (2) The baseline carbon stock is determined by—
 
@@ -1012,7 +1026,7 @@ If the baseline date is when the trees are 24 years old, and all of the land in 
 
 #### 43 Determining expected carbon stock
 
-(1) The expected carbon stock of area 2 (forested) land or of area 2 (damaged) land (the **relevant land**) is determined in accordance with this regulation, for the purposes of section 181F(4) of the Act.
+(1) The expected carbon stock of area 2 (forested) land or of area 2 (damaged) land (the **relevant land**) is determined in accordance with this regulation, for the purposes of [section 181F(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807896) of the Act.
 
 (2) The expected carbon stock of the relevant land is determined by—
 
@@ -1035,7 +1049,7 @@ where—
 
 **Example**
 
-In the example in [regulation 42](#LMS709692), the area 2 (forested) land ends up with an area of 100 hectares in a single sub-area. This satisfies the P90 offset release criterion about relative areas in section 181F(1)(a) of the Act.
+In the example in [regulation 42](#LMS709692), the area 2 (forested) land ends up with an area of 100 hectares in a single sub-area. This satisfies the P90 offset release criterion about relative areas in [section 181F(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807896) of the Act.
 
 The expected carbon stock of that relevant land is—
 
@@ -1043,13 +1057,13 @@ The expected carbon stock of that relevant land is—
 - × 709 tonnes/hectare (the value from table 1 in [Schedule 3](#LMS709938) for *Pinus radiata* trees in the Bay of Plenty aged 28 years, which is their age on the required equivalence date after the usual rotation period for the *Pinus radiata* trees in Auckland):
 - = 70,900 tonnes.
 
-This satisfies the P90 offset release criterion in section 181F(1)(b) of the Act because 70,900 tonnes, the expected carbon stock of the area 2 (forested) land (even without any area 2 (damaged) land), is greater than 69,600 tonnes, the baseline carbon stock of the area 1 (offset) land.
+This satisfies the P90 offset release criterion in [section 181F(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807896) of the Act because 70,900 tonnes, the expected carbon stock of the area 2 (forested) land (even without any area 2 (damaged) land), is greater than 69,600 tonnes, the baseline carbon stock of the area 1 (offset) land.
 
 <a id="LMS709697"></a>
 
 #### 44 Usual rotation period for forest species
 
-(1) This regulation specifies the usual rotation period for the forest species that were on area 1 (approved) land on the baseline date, for the purposes of section 181F(6)(b) of the Act.
+(1) This regulation specifies the usual rotation period for the forest species that were on area 1 (approved) land on the baseline date, for the purposes of [section 181F(6)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807896) of the Act.
 
 (2) If all of the land’s sub-areas had the same forest type, the usual rotation period is the period specified in the second column of the table in subclause (4) for that forest type.
 
@@ -1074,10 +1088,10 @@ SR 2008/355 [r 15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) This regulation applies to an emissions return relating to P90 offsetting land (for deforesting), whether the emissions return is required by—
 
-- (a) section 181R(1)(b)(ii) of the Act for a clearing that is deemed deforestation; or
-- (b) section 181S(1)(b)(i) of the Act for deforestation.
+- (a) [section 181R(1)(b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808170) of the Act for a clearing that is deemed deforestation; or
+- (b) [section 181S(1)(b)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808206) of the Act for deforestation.
 
-(2) The emissions return must be accompanied by the following information in respect of each area of affected land (as defined by section 181Q(1)(c) of the Act) that it covers:
+(2) The emissions return must be accompanied by the following information in respect of each area of affected land (as defined by [section 181Q(1)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808166) of the Act) that it covers:
 
 - (a) its legal description; and
 - (b) if relevant, the record of title reference or references or Māori Land Court records that pertain to the area; and
@@ -1097,13 +1111,13 @@ SR 2008/355 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 46 Application to add carbon accounting areas
 
-(1) This regulation applies to an application under section 182C(3) of the Act (to add any carbon accounting area to the post-1989 forest land in respect of which a person is recorded as a participant).
+(1) This regulation applies to an application under [section 182C(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of the Act (to add any carbon accounting area to the post-1989 forest land in respect of which a person is recorded as a participant).
 
-(2) The application must be accompanied by the following information, for the purposes of section 182C(4)(b):
+(2) The application must be accompanied by the following information, for the purposes of [section 182C(4)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355):
 
 - (a) definitions of the carbon accounting area or areas:
-- (b) a declaration, in the prescribed form, as to the matters set out in section 182C(1)(c) (which relate to compliance with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and any pest management plan under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)):
-- (c) if section 182A(1)(a)(ii) or (b)(ii) of the Act applies (because of section 182C(5)(a)), the written agreement described in that subparagraph:
+- (b) a declaration, in the prescribed form, as to the matters set out in [section 182C(1)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) (which relate to compliance with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and any pest management plan under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)):
+- (c) if [section 182A(1)(a)(ii) or (b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808350) of the Act applies (because of [section 182C(5)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355)), the written agreement described in that subparagraph:
 - (d) evidence—
   - (i) of whether the forest species on the land is predominantly naturally regenerated tree weeds; and
   - (ii) if it is, that the risk of tree weed spread from the land is low.
@@ -1116,7 +1130,7 @@ SR 2008/355 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 **Requirements for land affected by natural event that permanently prevents re-establishing forest**
 
-(1) A notice under section 182G(1)(a) of the Act must include the following information, for the purposes of section 182G(2)(a) and (c)(iii):
+(1) A notice under [section 182G(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808446) of the Act must include the following information, for the purposes of section 182G(2)(a) and (c)(iii):
 
 - (a) details of the relevant natural event, including—
   - (i) a description of the event; and
@@ -1125,9 +1139,9 @@ SR 2008/355 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 **Requirements for land cleared for best-practice forest management that may not be treated as deforested**
 
-(2) A notice under section 182G(1)(b) of the Act must include certain information, for the purposes of—
+(2) A notice under [section 182G(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808446) of the Act must include certain information, for the purposes of—
 
-- (a) section 182G(2)(a) and (c)(iii); and
+- (a) [section 182G(2)(a) and (c)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808446); and
 - (b) providing evidence to establish that the relevant land is cleared land to which [section 179A(1)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973148) of the Act applies.
 
 (3) The information is as follows:
@@ -1414,7 +1428,7 @@ In this subpart,—
 (2) A plot is inactive while it is centred on land in a carbon accounting area (averaging) during a MERP if all of the land in the carbon accounting area had reached its settled NACS day before—
 
 - (a) the start of the MERP; or
-- (b) the constitution date of the carbon accounting area, but only if the carbon accounting area was not constituted by registration under section 182C of the Act.
+- (b) the constitution date of the carbon accounting area, but only if the carbon accounting area was not constituted by registration under [section 182C](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of the Act.
 
 **P89 offsetting (approved) land**
 
@@ -1782,7 +1796,8 @@ SR 2008/355 [r 22B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) include a declaration that—
   - (i) the information is true and correct; and
   - (ii) the information was collected from the plots identified in the information; and
-  - (iii) the management and silvicultural regime of the participant’s P89 land within each plot is consistent with the management and silvicultural regime of their P89 land of the same forest type and age in the locality of the plot.
+  - (iii) the management and silvicultural regime of the participant’s P89 land within each plot is consistent with the management and silvicultural regime of their P89 land of the same forest type and age in the locality of the plot; and
+- (c) be accompanied by the prescribed fee (if any).
 
 **Collecting information**
 
@@ -1796,6 +1811,12 @@ SR 2008/355 [r 22B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (4) To avoid doubt, if information was collected for a plot earlier in the MERP and submitted under this regulation or [regulation 66](#LMS709776), it can be resubmitted under subclause (2).
 
 SR 2008/355 [r 22B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68(2)(c): inserted, on 12 January 2023, by [regulation 5](336-climate-change-forestry-amendment-regulations-2022.md#LMS792056) of the Climate Change (Forestry) Amendment Regulations 2022 (SL 2022/336).
+
+</details>
 
 <a id="LMS709778"></a>
 
@@ -2052,7 +2073,7 @@ SR 2008/355 [r 22M](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 77 Deemed value of forest on clear-felled land
 
-(1) The deemed value referred to in section 190E(4)(a) of the Act is determined in accordance with this regulation, in relation to clear-felled land (as defined by section 190D(2) of the Act).
+(1) The deemed value referred to in [section 190E(4)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809521) of the Act is determined in accordance with this regulation, in relation to clear-felled land (as defined by [section 190D(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809519) of the Act).
 
 (2) The first step is to determine the spatial extent of the following in accordance with the mapping standard:
 
@@ -2089,7 +2110,7 @@ where—
 | Exotic hardwoods |  | 5 |
 | Indigenous forest |  | 15 |
 
-(5) The final step is to determine the deemed value referred to in section 190E(4)(a) of the Act by adding together the results of the calculation of d from each clear-felled area.
+(5) The final step is to determine the deemed value referred to in [section 190E(4)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809521) of the Act by adding together the results of the calculation of d from each clear-felled area.
 
 (6) In this regulation,—
 
@@ -2111,7 +2132,7 @@ where—
 
 **Basics of methodology**
 
-(1) The averaging accounting methodology is covered by sections 191 to 191H of the Act. It applies to emissions and removals from an activity of standard forestry in a carbon accounting area (averaging). All land newly registered in standard forestry becomes carbon accounting areas (averaging).
+(1) The averaging accounting methodology is covered by [sections 191 to 191H](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662790) of the Act. It applies to emissions and removals from an activity of standard forestry in a carbon accounting area (averaging). All land newly registered in standard forestry becomes carbon accounting areas (averaging).
 
 (2) The methodology accounts for emissions and removals from forest land based on the land’s expected long-term average carbon stock over multiple forest rotations, instead of short-term changes in its actual carbon stock. These regulations set out more details of the methodology.
 
@@ -2119,7 +2140,7 @@ where—
 
 (3) From the start of the land’s first rotation,—
 
-- (a) changes in actual carbon stock (determined carbon stock, or DCS, under section 191D of the Act) are accounted for; and
+- (a) changes in actual carbon stock (determined carbon stock, or DCS, under [section 191D](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809659) of the Act) are accounted for; and
 - (b) the participant in the activity is entitled to, or liable for, units based on those changes.
 
 (4) This ends when the land is considered to have reached its long-term average carbon stock (its **settled NACS**, which is the settled nominal average carbon stock). That point is generally reached when—
@@ -2142,14 +2163,14 @@ where—
 
 #### 79 Determining NACS during first rotation
 
-(1) The NACS (or nominal average carbon stock, as expected long-term over multiple forest rotations) for land at any time during its first rotation is determined in accordance with this regulation, for the purposes of section 191D(3)(a) of the Act.
+(1) The NACS (or nominal average carbon stock, as expected long-term over multiple forest rotations) for land at any time during its first rotation is determined in accordance with this regulation, for the purposes of [section 191D(3)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809659) of the Act.
 
 (2) The age of the trees of the land’s forest type must be calculated in accordance with [regulation 52](#LMS709713).
 
 (3) For a forest type specified in the first column of the table in subclause (5), with trees whose age falls within an age band specified in the second column,—
 
 - (a) the current age of the forest species on the land is treated as being the age specified in the third column (the **nominal clearing age**); and
-- (b) to avoid doubt, the length of each forest rotation is assumed to be equal to that nominal clearing age (because of section 191D(3)(a) of the Act).
+- (b) to avoid doubt, the length of each forest rotation is assumed to be equal to that nominal clearing age (because of [section 191D(3)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809659) of the Act).
 
 (4) The NACS for the land is the carbon stock from the forest calculated (as f)—
 
@@ -2196,12 +2217,12 @@ At the end of the emissions return period, on 31 December 2041,—
 
 #### 80 Determining TACS during first rotation
 
-(1) The TACS (or typical average carbon stock, as expected long-term over multiple forest rotations) for land during its first rotation is determined in accordance with this regulation, for the purposes of section 191D(4)(a) of the Act.
+(1) The TACS (or typical average carbon stock, as expected long-term over multiple forest rotations) for land during its first rotation is determined in accordance with this regulation, for the purposes of [section 191D(4)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809659) of the Act.
 
 (2) For a forest type specified in the first column of the table in subclause (4),—
 
 - (a) the average expected rotation length for land of that kind is specified in the second column (the **typical clearing age**); and
-- (b) to avoid doubt, the average length of each forest rotation is assumed to be equal to that typical clearing age (because of section 191D(4)(a) of the Act).
+- (b) to avoid doubt, the average length of each forest rotation is assumed to be equal to that typical clearing age (because of [section 191D(4)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809659) of the Act).
 
 (3) The TACS for the land is the carbon stock from the forest calculated (as f)—
 
@@ -2288,7 +2309,7 @@ If the land had not been cleared beforehand, the settled NACS day would be 31 De
 
 (1) This regulation applies to land during any subsequent rotation.
 
-(2) The **prior clearing age** is determined in accordance with subclauses (5) and (6), for the purposes of section 191D(5) of the Act.
+(2) The **prior clearing age** is determined in accordance with subclauses (5) and (6), for the purposes of [section 191D(5)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809659) of the Act.
 
 (3) The **prior average age** is determined in accordance with subclause (7).
 
@@ -2328,7 +2349,7 @@ In the example in [regulation 80](#LMS709809),—
 
 #### 85 Determining NACS during subsequent rotation
 
-(1) The NACS for land during a subsequent rotation is determined in accordance with this regulation, for the purposes of section 191D(3)(b) of the Act.
+(1) The NACS for land during a subsequent rotation is determined in accordance with this regulation, for the purposes of [section 191D(3)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809659) of the Act.
 
 (2) To avoid doubt, the length of each forest rotation is assumed to be equal to the prior clearing age.
 
@@ -2352,7 +2373,7 @@ In the example in [regulation 79](#LMS709805), after the trees are cleared and t
 
 #### 86 Determining TACS during subsequent rotation
 
-(1) The TACS for land during a subsequent rotation is determined in accordance with this regulation, for the purposes of section 191D(4)(b) of the Act.
+(1) The TACS for land during a subsequent rotation is determined in accordance with this regulation, for the purposes of [section 191D(4)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809659) of the Act.
 
 (2) To avoid doubt, the average length of each forest rotation is assumed to be equal to the prior clearing age.
 
@@ -2408,15 +2429,15 @@ where—
 
 #### 88 Stand-down period for deforested land before first rotation forest
 
-The stand-down period is until the end of the 15th year after the year of deforestation, for the purposes of section 191C(3)(b)(ii) of the Act (the period for which land must remain deforested before it can be first rotation forest).
+The stand-down period is until the end of the 15th year after the year of deforestation, for the purposes of [section 191C(3)(b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809649) of the Act (the period for which land must remain deforested before it can be first rotation forest).
 
 <a id="LMS709825"></a>
 
 #### 89 Land declared to have first rotation forest
 
-(1) Land in a carbon accounting area (averaging) has a first rotation forest, for the purposes of section 191C(3)(d) of the Act, if it is forest land that is cleared and that, immediately before it is cleared,—
+(1) Land in a carbon accounting area (averaging) has a first rotation forest, for the purposes of [section 191C(3)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809649) of the Act, if it is forest land that is cleared and that, immediately before it is cleared,—
 
-- (a) is first rotation forest to which section 191C(3)(b) and (c) of the Act does not apply; and
+- (a) is first rotation forest to which [section 191C(3)(b) and (c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809649) of the Act does not apply; and
 - (b) has only forest species that were established by natural regeneration; and
 - (c) has not already reached its settled NACS day.
 
@@ -2426,7 +2447,7 @@ The stand-down period is until the end of the 15th year after the year of defore
 
 #### 90 Separating area A under section 189E, 189F, or 189G of Act
 
-(1) This regulation sets requirements for area A of a CAA2 under section 189E or 189F of the Act, or of a CAA1 under section 189G of the Act, so that an area may need to be treated as 2 or more separate areas A, for the purposes of section 189E(3), 189F(3), or 189G(3).
+(1) This regulation sets requirements for area A of a CAA2 under [section 189E](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809438) or [189F](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809506) of the Act, or of a CAA1 under [section 189G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809508) of the Act, so that an area may need to be treated as 2 or more separate areas A, for the purposes of section 189E(3), 189F(3), or 189G(3).
 
 (2) Each area A must be a relevant area (as defined by [regulation 4(2)](#LMS709656)) of land that, on the date for which the calculation is done under the relevant section,—
 
@@ -2441,8 +2462,8 @@ The stand-down period is until the end of the 15th year after the year of defore
 
 (1) This regulation applies for the purposes of calculating the value of the determined carbon stock (DCS or variable d, but calculated per hectare) of an area A of—
 
-- (a) a CAA2 under section 189E or 189F of the Act; or
-- (b) a CAA1 under section 189G of the Act.
+- (a) a CAA2 under [section 189E](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809438) or [189F](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809506) of the Act; or
+- (b) a CAA1 under [section 189G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809508) of the Act.
 
 (2) The value is determined by calculating the carbon stock of area A in accordance with [regulation 51](#LMS709712) and dividing it by the number of hectares in area A, as if area A were a sub-area.
 
@@ -2454,8 +2475,8 @@ The stand-down period is until the end of the 15th year after the year of defore
 
 (1) This regulation applies for the purposes of calculating the value of the nominal average carbon stock (NACS or variable n, but calculated per hectare) for an area A of—
 
-- (a) a CAA2 under section 189E or 189F of the Act; or
-- (b) a CAA1 under section 189G of the Act.
+- (a) a CAA2 under [section 189E](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809438) or [189F](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809506) of the Act; or
+- (b) a CAA1 under [section 189G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809508) of the Act.
 
 (2) The value is the settled NACS for area A divided by the number of hectares in area A.
 
@@ -2467,7 +2488,7 @@ The stand-down period is until the end of the 15th year after the year of defore
 
 #### 93 Interpretation
 
-A term used but not defined in this subpart has the meaning given by [section 181](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662767), [192](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662791), 192Q, or 192R of the Act.
+A term used but not defined in this subpart has the meaning given by [section 181](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662767), [192](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662791), [192Q](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811357), or [192R](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811359) of the Act.
 
 <a id="LMS737836"></a>
 
@@ -2476,7 +2497,7 @@ A term used but not defined in this subpart has the meaning given by [section 18
 (1) The participants in relation to the following land must collect certain information about the land:
 
 - (a) P89 offsetting (forested) land, for the purposes of [regulation 100](#LMS709837):
-- (b) land to which section 192F of the Act applies (under which P89 offsetting (approved) land, including P89 offsetting (forested) land, is treated as having a subsequent rotation forest), for the purposes of [regulation 101](#LMS709838).
+- (b) land to which [section 192F](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809874) of the Act applies (under which P89 offsetting (approved) land, including P89 offsetting (forested) land, is treated as having a subsequent rotation forest), for the purposes of [regulation 101](#LMS709838).
 
 (2) The information is the area (in hectares) of each forest type on the land and, in relation to each hectare of that forest type,—
 
@@ -2495,12 +2516,12 @@ A term used but not defined in this subpart has the meaning given by [section 18
 
 (1) A P89 offset application must include the information required by this regulation, for the purposes of—
 
-- (a) section 192A(2)(e)(iii) and (4)(b)(iii) of the Act; and
-- (b) providing evidence to establish that the criteria in section 192B(2) of the Act are met on the P89 offset application date.
+- (a) [section 192A(2)(e)(iii) and (4)(b)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of the Act; and
+- (b) providing evidence to establish that the criteria in [section 192B(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809820) of the Act are met on the P89 offset application date.
 
 (2) The information is as follows:
 
-- (a) for each CAA2, the same information as that required by [regulation 46](#LMS741922) for an application under section 182C(3) of the Act (to add any carbon accounting area to the post-1989 forest land in respect of which a person is recorded as a participant):
+- (a) for each CAA2, the same information as that required by [regulation 46](#LMS741922) for an application under [section 182C(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of the Act (to add any carbon accounting area to the post-1989 forest land in respect of which a person is recorded as a participant):
 - (b) the information described by [regulation 4](#LMS709656) to define each sub-area of the CAA2s (as if they were P89 offsetting (forested) land) as expected at the end of the period prescribed in [regulation 100(1)(a)](#LMS709837), based on the best information available on the P89 offset application date, such as information about—
   - (i) the forest type and age of existing trees that are expected to be retained; and
   - (ii) the forest type and age of new trees that are expected to be planted; and
@@ -2516,8 +2537,8 @@ A term used but not defined in this subpart has the meaning given by [section 18
 
 (3) *See also*—
 
-- (a) section 192A(2)(a) of the Act, which requires the application to specify the CAA1s (which are already defined):
-- (b) section 192A(2)(d) of the Act, which requires the application to include a new unit balance report that, under section 185(1)(a) of the Act, defines the CAA2s.
+- (a) [section 192A(2)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of the Act, which requires the application to specify the CAA1s (which are already defined):
+- (b) [section 192A(2)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of the Act, which requires the application to include a new unit balance report that, under [section 185(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662777) of the Act, defines the CAA2s.
 
 <a id="LMS709844"></a>
 
@@ -2528,7 +2549,7 @@ A term used but not defined in this subpart has the meaning given by [section 18
 - (a) may be included in a CAA2 for a P89 offset application; and
 - (b) derives from an earlier P90 offset application or P89 offset application.
 
-(2) For the purposes of section 192B(2)(c)(iii) or (iv) of the Act, the re-use period for the excess land expires—
+(2) For the purposes of [section 192B(2)(c)(iii) or (iv)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809820) of the Act, the re-use period for the excess land expires—
 
 - (a) at the end of the second anniversary of—
   - (i) the P90 offset date under the P90 offset application that related to the area 2 (excess) land; or
@@ -2539,7 +2560,7 @@ A term used but not defined in this subpart has the meaning given by [section 18
 
 #### 97 Giving P89 release criteria notice
 
-A P89 release criteria notice must, for the purposes of section 192J(2)(d) and (4)(d)(iii) of the Act, include the following further information:
+A P89 release criteria notice must, for the purposes of [section 192J(2)(d) and (4)(d)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811276) of the Act, include the following further information:
 
 - (a) the information described by [regulation 94](#LMS737836) to define each sub-area of—
   - (i) the P89 offsetting (forested) land for each CAA1 as expected at the end of the period prescribed in [regulation 100(1)(a)](#LMS709837), based on the best information available on the P89 offset date, such as information about—
@@ -2551,22 +2572,22 @@ A P89 release criteria notice must, for the purposes of section 192J(2)(d) and (
   - (i) the P89 offsetting (forested) land:
   - (ii) the P89 offsetting (approved) land, including the P89 offsetting (forested) land:
 - (c) the calculation of the expected carbon stock of the P89 offsetting (forested) land for each CAA1, as determined in accordance with [regulation 100](#LMS709837):
-- (d) if section 192I(3) of the Act applies (where any land ceases to be P89 offsetting (approved) land because of certain events),—
-  - (i) the calculation, in accordance with section 192I(4) of the Act, of the area by which the CAA1 is to be treated as reduced:
-  - (ii) the calculation, in accordance with section 192I(5) of the Act, of the amount by which the reference carbon stock for the CAA1 is to be treated as reduced.
+- (d) if [section 192I(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809901) of the Act applies (where any land ceases to be P89 offsetting (approved) land because of certain events),—
+  - (i) the calculation, in accordance with [section 192I(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809901) of the Act, of the area by which the CAA1 is to be treated as reduced:
+  - (ii) the calculation, in accordance with [section 192I(5)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809901) of the Act, of the amount by which the reference carbon stock for the CAA1 is to be treated as reduced.
 
 <a id="LMS709835"></a>
 
 #### 98 Making applications to substitute land for non-compliant land
 
-(1) An application under section 192Q of the Act must include the information required by this regulation, for the purposes of—
+(1) An application under [section 192Q](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811357) of the Act must include the information required by this regulation, for the purposes of—
 
-- (a) section 192Q(3)(f) and (4)(c)(iii); and
-- (b) providing evidence to establish that the criteria in section 192R(2) of the Act are met.
+- (a) [section 192Q(3)(f) and (4)(c)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811357); and
+- (b) providing evidence to establish that the criteria in [section 192R(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811359) of the Act are met.
 
 (2) The information is as follows:
 
-- (a) for the substitute land, the same information as that required by [regulation 46](#LMS741922) for an application under section 182C(3) of the Act (to add any carbon accounting area to the post-1989 forest land in respect of which a person is recorded as a participant):
+- (a) for the substitute land, the same information as that required by [regulation 46](#LMS741922) for an application under [section 182C(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of the Act (to add any carbon accounting area to the post-1989 forest land in respect of which a person is recorded as a participant):
 - (b) the information described by [regulation 94](#LMS737836) to define each sub-area of the P89 offsetting (forested) land for each CAA1 as expected at the end of the period prescribed in [regulation 100(1)(a)](#LMS709837), based on the best information available on the substitution date, such as information about—
   - (i) the forest type and age of existing trees that are expected to be retained; and
   - (ii) the forest type and age of new trees that are expected to be planted; and
@@ -2581,14 +2602,14 @@ A P89 release criteria notice must, for the purposes of section 192J(2)(d) and (
 
 (3) *See also*—
 
-- (a) section 192Q(3)(a) of the Act, which requires the application to specify the CAA5s (which are already defined):
-- (b) section 192Q(3)(e) of the Act, which requires the application to include a new unit balance report that, under section 185(1)(a) of the Act, defines the CAA6s.
+- (a) [section 192Q(3)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811357) of the Act, which requires the application to specify the CAA5s (which are already defined):
+- (b) [section 192Q(3)(e)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811357) of the Act, which requires the application to include a new unit balance report that, under [section 185(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662777) of the Act, defines the CAA6s.
 
 <a id="LMS709836"></a>
 
 #### 99 Determining reference carbon stock
 
-(1) The reference carbon stock of a CAA1 is determined in accordance with this regulation, for the purposes of section 192A(2)(e)(i) of the Act.
+(1) The reference carbon stock of a CAA1 is determined in accordance with this regulation, for the purposes of [section 192A(2)(e)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of the Act.
 
 (2) The reference carbon stock of the CAA1 is determined by adding together the carbon stock of each sub-area of the CAA1.
 
@@ -2601,7 +2622,7 @@ A P89 release criteria notice must, for the purposes of section 192J(2)(d) and (
 
 #### 100 Determining expected carbon stock
 
-(1) The expected carbon stock of P89 offsetting (forested) land is determined, for the purposes of section 192I(2) of the Act,—
+(1) The expected carbon stock of P89 offsetting (forested) land is determined, for the purposes of [section 192I(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809901) of the Act,—
 
 - (a) as the carbon stock that its sub-areas are expected to have achieved at the end of the period when their trees have reached their typical average age referred to in [regulation 80](#LMS709809); and
 - (b) in accordance with this regulation.
@@ -2614,13 +2635,13 @@ A P89 release criteria notice must, for the purposes of section 192J(2)(d) and (
 - (b) using the default tables, even for an FMA participant; and
 - (c) specifically, using the same default tables that were used to calculate the reference carbon stock of the related CAA1 under [regulation 99](#LMS709836), even if the default tables have been amended since then.
 
-(4) If section 192R(2)(c)(ii) of the Act applies, the information and calculations required by this regulation must be as at the substitution date (instead of the P89 offset date).
+(4) If [section 192R(2)(c)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811359) of the Act applies, the information and calculations required by this regulation must be as at the substitution date (instead of the P89 offset date).
 
 <a id="LMS709838"></a>
 
 #### 101 Prior clearing age and settled NACS for P89 offsetting (approved) land
 
-(1) This regulation applies to land while section 192F of the Act applies to it (that section treats P89 offsetting (approved) land, including P89 offsetting (forested) land, as having a subsequent rotation forest).
+(1) This regulation applies to land while [section 192F](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809874) of the Act applies to it (that section treats P89 offsetting (approved) land, including P89 offsetting (forested) land, as having a subsequent rotation forest).
 
 (2) Despite [regulation 84](#LMS709819), the prior clearing age of a sub-area is treated as being the typical clearing age for land of that kind under [regulation 80(2)](#LMS709809).
 
@@ -2642,7 +2663,7 @@ A P89 release criteria notice must, for the purposes of section 192J(2)(d) and (
 
 (1) A natural or an accidental event (the **adverse event**) may result in land ceasing to meet a threshold of tree crown cover from forest species (part of the definition of forest land). An application can be made for a temporary adverse event suspension if that affected land, including any land on which mortally affected trees were intentionally cleared, is at least 1 hectare of contiguous land. Beyond that 1-hectare minimum, the affected land may also include land on which certain additional clearing is done as a result of the event.
 
-(2) The main criteria for the application to be accepted are that the EPA is satisfied that the affected land is likely to achieve re-establishment under section 193J, and carbon recovery under section 193M, of the Act.
+(2) The main criteria for the application to be accepted are that the EPA is satisfied that the affected land is likely to achieve re-establishment under [section 193J](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811538), and carbon recovery under [section 193M](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811568), of the Act.
 
 (3) If the application is accepted, the affected land becomes temporary adverse event land. This starts on the day before the event date. The event date is generally the first day on which the natural or accidental event occurs, but can be later if—
 
@@ -2659,7 +2680,7 @@ A P89 release criteria notice must, for the purposes of section 192J(2)(d) and (
 
 #### 103 Adverse events
 
-(1) This regulation prescribes the kinds of events that are adverse events, for the purposes of section 193A(1)(b) of the Act.
+(1) This regulation prescribes the kinds of events that are adverse events, for the purposes of [section 193A(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of the Act.
 
 **Natural events**
 
@@ -2697,11 +2718,11 @@ A P89 release criteria notice must, for the purposes of section 192J(2)(d) and (
 
 #### 104 Minimum area of affected land
 
-(1) This regulation prescribes the minimum area of land in a CAA1 that is affected by an adverse event, for the purposes of section 193A(1)(d) of the Act.
+(1) This regulation prescribes the minimum area of land in a CAA1 that is affected by an adverse event, for the purposes of [section 193A(1)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of the Act.
 
 (2) The minimum area is 1 hectare of contiguous land, excluding any area of additional clearing.
 
-(3) To avoid doubt, if an adverse event occurs over 2 or more days (is **ongoing**), and an application under section 193A of the Act relates to additional affected land from the same adverse event for which another application has already been accepted (an **additional application**), the minimum area applies to each additional application.
+(3) To avoid doubt, if an adverse event occurs over 2 or more days (is **ongoing**), and an application under [section 193A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of the Act relates to additional affected land from the same adverse event for which another application has already been accepted (an **additional application**), the minimum area applies to each additional application.
 
 <a id="LMS709848"></a>
 
@@ -2726,7 +2747,7 @@ A P89 release criteria notice must, for the purposes of section 192J(2)(d) and (
 
 - (a) the adverse event is ongoing; and
 - (b) an additional application is made for additional affected land in relation to the adverse event; and
-- (c) an emissions return was submitted (other than under section 193A(3)(b) of the Act), for any CAA1 that contains any of that additional affected land, for an emissions return period with a relevant date (meaning end date) that is—
+- (c) an emissions return was submitted (other than under [section 193A(3)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of the Act), for any CAA1 that contains any of that additional affected land, for an emissions return period with a relevant date (meaning end date) that is—
   - (i) on or after what would be the event date (if not for this subclause); and
   - (ii) before the additional application is made.
 
@@ -2752,7 +2773,7 @@ where—
 
 *a* is the area of the affected land in the CAA1 (in hectares).
 
-(3) To avoid doubt, the sub-areas of the affected land in the CAA1 must be based on the sub-areas of the affected CAA2s formed from the affected land (*see* section 193A(3)(c)(i) of the Act).
+(3) To avoid doubt, the sub-areas of the affected land in the CAA1 must be based on the sub-areas of the affected CAA2s formed from the affected land (*see* [section 193A(3)(c)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of the Act).
 
 **Carbon stock of sub-areas**
 
@@ -2775,10 +2796,10 @@ where—
 
 #### 107 Other information required in application
 
-(1) An application under section 193A of the Act must include the information required by this regulation, for the purposes of—
+(1) An application under [section 193A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of the Act must include the information required by this regulation, for the purposes of—
 
-- (a) section 193A(3)(d)(ii) and (4)(c)(iii); and
-- (b) providing evidence to establish that the criteria in section 193B(2) of the Act are met.
+- (a) [section 193A(3)(d)(ii) and (4)(c)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407); and
+- (b) providing evidence to establish that the criteria in [section 193B(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811409) of the Act are met.
 
 (2) The information is as follows:
 
@@ -2793,7 +2814,7 @@ where—
 
 #### 108 Deadline for submitting application
 
-(1) This regulation prescribes the deadline for submitting an application, for the purposes of section 193A(4)(b) of the Act.
+(1) This regulation prescribes the deadline for submitting an application, for the purposes of [section 193A(4)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of the Act.
 
 (2) The application must be submitted before an emissions return is submitted for any CAA1 that contains affected land.
 
@@ -2805,13 +2826,13 @@ where—
 
 #### 109 Notification of occurrence of adverse event
 
-The requirement to notify the EPA of the occurrence of an adverse event, for the purposes of section 193B(2)(b) of the Act, is satisfied by making an application about the adverse event in accordance with section 193A of the Act.
+The requirement to notify the EPA of the occurrence of an adverse event, for the purposes of [section 193B(2)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811409) of the Act, is satisfied by making an application about the adverse event in accordance with [section 193A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of the Act.
 
 <a id="LMS709852"></a>
 
 #### 110 Carbon stock for carbon recovery of temporary adverse event land
 
-(1) This regulation prescribes the methodology for determining the carbon stock for a carbon accounting area of temporary adverse event land, for the purposes of determining carbon recovery under section 193M of the Act.
+(1) This regulation prescribes the methodology for determining the carbon stock for a carbon accounting area of temporary adverse event land, for the purposes of determining carbon recovery under [section 193M](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811568) of the Act.
 
 (2) The carbon stock (**s**, in tonnes/hectare) is calculated as follows:
 
@@ -2830,18 +2851,18 @@ where—
 - (a) in accordance with [regulation 106(4) to (6)](#LMS709850); and
 - (b) using the same default tables that were used to calculate the pre-event carbon stock rate of the same land under that regulation, even if the default tables have been amended since then.
 
-(5) If a carbon accounting area has achieved carbon recovery for the purposes of section 193M of the Act but ceases to exist because it is reconfigured,—
+(5) If a carbon accounting area has achieved carbon recovery for the purposes of [section 193M](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811568) of the Act but ceases to exist because it is reconfigured,—
 
-- (a) the carbon recovery and any related notice given under section 193N of the Act cease to have effect; and
+- (a) the carbon recovery and any related notice given under [section 193N](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811570) of the Act cease to have effect; and
 - (b) this regulation must be applied afresh to the reconfigured carbon accounting area or areas.
 
-(6) To avoid doubt, if the carbon stock calculation means that any carbon accounting area achieves carbon recovery, and the next emissions return that covers the area is for a period ending on the 31 December for which the calculation is done, the notice required by section 193N of the Act is given when that emissions return is submitted.
+(6) To avoid doubt, if the carbon stock calculation means that any carbon accounting area achieves carbon recovery, and the next emissions return that covers the area is for a period ending on the 31 December for which the calculation is done, the notice required by [section 193N](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811570) of the Act is given when that emissions return is submitted.
 
 <a id="LMS709853"></a>
 
 #### 111 Other criteria for approval of application
 
-(1) This regulation prescribes other criteria for approval of an application submitted under section 193A of the Act, for the purposes of section 193B(2)(d) of the Act.
+(1) This regulation prescribes other criteria for approval of an application submitted under [section 193A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of the Act, for the purposes of [section 193B(2)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811409) of the Act.
 
 (2) There must have been no emissions return submitted for any CAA1 during the period—
 
@@ -2856,9 +2877,9 @@ where—
 
 #### 112 Limited requirement to calculate emissions and removals and submit emissions returns
 
-(1) If section 193N(4) of the Act applies, a participant for temporary adverse event land is not required to—
+(1) If [section 193N(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811570) of the Act applies, a participant for temporary adverse event land is not required to—
 
-- (a) calculate emissions and removals for which they are not liable to surrender, or entitled to receive, units under section 193F of the Act; or
+- (a) calculate emissions and removals for which they are not liable to surrender, or entitled to receive, units under [section 193F](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811501) of the Act; or
 - (b) submit emissions returns covering a carbon accounting area in relation to which they are not liable to surrender, or entitled to receive, units under that section.
 
 (2) If carbon recovery was achieved, so that a carbon accounting area ceased to be temporary adverse event land, during an emissions return period, the exemption under subclause (1)(a) has effect as set out in the rest of this regulation.
@@ -2876,14 +2897,14 @@ where—
 An input return may be submitted for an emissions return for any of the following forestry activities, for the purposes of [section 194(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662797) of the Act:
 
 - (a) in relation to pre-1990 forest land, an activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662842) of Schedule 3 of the Act (deforesting):
-- (b) in relation to P90 offsetting land, an activity listed in [Part 1A](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974255) of Schedule 3 of the Act (deforesting, including when deemed under section 181R of the Act):
+- (b) in relation to P90 offsetting land, an activity listed in [Part 1A](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974255) of Schedule 3 of the Act (deforesting, including when deemed under [section 181R](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808170) of the Act):
 - (c) in relation to post-1989 forest land, an activity of standard forestry or permanent forestry.
 
 <a id="LMS709857"></a>
 
 #### 114 Deadline for submitting input return
 
-(1) The deadline for submitting an input return, for the purposes of section 194(3)(a) of the Act, is 7 days before the deadline for submitting the emissions return.
+(1) The deadline for submitting an input return, for the purposes of [section 194(3)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662797) of the Act, is 7 days before the deadline for submitting the emissions return.
 
 (2) However, the EPA may extend the deadline for submitting an input return—
 
@@ -2900,7 +2921,7 @@ An input return may be submitted for an emissions return for any of the followin
 
 (3) The input return must set out the following information for each area cleared:
 
-- (a) the following information collected in accordance with [regulation 22](#LMS709681), as modified by section 180H(2)(a) of the Act (if the trees cleared are 8 years old or younger):
+- (a) the following information collected in accordance with [regulation 22](#LMS709681), as modified by [section 180H(2)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807788) of the Act (if the trees cleared are 8 years old or younger):
   - (i) the area (in hectares) of the cleared land:
   - (ii) for each hectare of cleared land,—
     - (A) the forest type cleared:
@@ -2918,19 +2939,19 @@ An input return may be submitted for an emissions return for any of the followin
 
 (1) This regulation applies to an input return for an emissions return relating to P90 offsetting land (for deforesting), whether the emissions return is required by—
 
-- (a) section 181R(1)(b)(ii) of the Act for a clearing that is deemed deforestation; or
-- (b) section 181S(1)(b)(i) of the Act for deforestation.
+- (a) [section 181R(1)(b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808170) of the Act for a clearing that is deemed deforestation; or
+- (b) [section 181S(1)(b)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808206) of the Act for deforestation.
 
-(2) The input return must specify each area of affected land (as defined by section 181Q(1)(c) of the Act) that the emissions return covers.
+(2) The input return must specify each area of affected land (as defined by [section 181Q(1)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808166) of the Act) that the emissions return covers.
 
 (3) The input return must set out the following information:
 
 - (a) the area (in hectares) of each area of affected land:
-- (b) the total area (in hectares) of all of the area 2 (approved) land referred to in section 181Q(1)(b) of the Act:
-- (c) the baseline carbon stock (in tonnes) of the area 1 (offset) land, as recorded under section 181U(2)(d) of the Act:
+- (b) the total area (in hectares) of all of the area 2 (approved) land referred to in [section 181Q(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808166) of the Act:
+- (c) the baseline carbon stock (in tonnes) of the area 1 (offset) land, as recorded under [section 181U(2)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808325) of the Act:
 - (d) geospatial mapping information, or other information required by subclause (4), that is sufficiently detailed to enable the EPA to determine the area of the following (in hectares):
   - (i) each area of affected land:
-  - (ii) all of the area 2 (approved) land referred to in section 181Q(1)(b) of the Act.
+  - (ii) all of the area 2 (approved) land referred to in [section 181Q(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808166) of the Act.
 
 (4) The input return must set out information that fully defines the spatial extent of any land, instead of its geospatial mapping information, if the EPA prescribes the form or format of that information under [section 90](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662655) of the Act.
 
@@ -2987,7 +3008,7 @@ An input return may be submitted for an emissions return for any of the followin
   - (i) the clearing ended the first rotation (even if the land was cleared before the start of the emissions return period); and
   - (ii) the land has not reached its settled NACS day before the start of the emissions return period; or
 - (b) land cleared where—
-  - (i) the clearing did not end the first rotation because of [regulation 89](#LMS709825) (land declared to have first rotation forest) or section 193G of the Act (for temporary adverse event land); and
+  - (i) the clearing did not end the first rotation because of [regulation 89](#LMS709825) (land declared to have first rotation forest) or [section 193G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811505) of the Act (for temporary adverse event land); and
   - (ii) the clearing occurred 10 years or less before the start of the emissions return period.
 
 (5) The input return must set out information that fully defines the spatial extent of any land, instead of its geospatial mapping information, if the EPA prescribes the form or format of that information under [section 90](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662655) of the Act.
@@ -3244,7 +3265,7 @@ If an extension was granted under [regulation 22LA](https://github.com/joshmcart
 
 #### 8 Change from PFSI activity to standard or permanent forestry in 2023–2025 MERP
 
-(1) This clause applies to a person who, in the 2023–2025 MERP, becomes a participant in standard forestry or permanent forestry on any post-1989 forest land under section 189B of the Act, after changing from PFSI activity on the land.
+(1) This clause applies to a person who, in the 2023–2025 MERP, becomes a participant in standard forestry or permanent forestry on any post-1989 forest land under [section 189B](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809284) of the Act, after changing from PFSI activity on the land.
 
 (2) If the forest sink covenant that was registered against the person’s forest land required them to comply with the requirements for an FMA participant,—
 
@@ -3265,7 +3286,7 @@ If an extension was granted under [regulation 22LA](https://github.com/joshmcart
 - (a) an application has been made under [section 184](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act (as it was then); but
 - (b) the EPA has not made a decision on the application.
 
-(2) The EPA must consider, and make a decision on, the application in accordance with section 180E of the Act (as amended by the amendment Act) and these regulations.
+(2) The EPA must consider, and make a decision on, the application in accordance with [section 180E](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807739) of the Act (as amended by the amendment Act) and these regulations.
 
 <a id="LMS741218"></a>
 
@@ -3929,15 +3950,34 @@ Willow species (*Salix* spp):
 
 [r 15](#LMS709663)
 
-| **Matter for which fee or charge is payable** | **Fee or charge payable** | **Fee or charge payable by** |
-| --- | --- | --- |
-| - (1) Application for registration as participant under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of Act for activity of standard forestry | $488.89 plus $115.55 per hour in excess of 4.25 hours for checking and processing application | Applicant |
-| - (2) Submitting for activity of standard forestry a—<br>- (a) provisional forestry emissions return under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of Act (in any year); or<br>- (b) MERP-end emissions return; or<br>- (c) final forestry emissions return under [section 186B](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973187) of Act (ceasing participation for part carbon accounting areas); or<br>- (d) final forestry emissions return under [section 187](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780) of Act (transmission of interest in post-1989 forest land). | $88.89 plus $115.55 per hour in excess of 45 minutes for processing emissions return | Participant |
-| - (3) Travel for purpose of checking that land is post-1989 forest land | $115.55 per hour plus disbursements at actual cost | Applicant or participant |
-| - (4) Application under section 182C(3) of Act to add 1 or more carbon accounting areas for activity of standard forestry | $88.89 plus $115.55 per hour in excess of 45 minutes for processing application | Participant |
-| - (5) Application under section 182F(4)(a)(i) of Act to remove 1 or more carbon accounting areas for activity of standard forestry | No charge | – |
-| - (6) Notice of transmission of interest under [section 187](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780) of Act for activity of standard forestry | $88.89 plus $115.55 per hour in excess of 45 minutes for processing notice | Transferor |
-| - (7) Application under [section 188](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662781) of Act to reconfigure any or all carbon accounting areas for activity of standard forestry, including final forestry emissions return for those carbon accounting areas. | $488.89 plus $115.55 per hour in excess of 4.25 hours for processing application and emissions return | Participant |
+| **Matter for which fee or charge is payable** |  |  | **Fee or charge payable** | **Fee or charge payable by** |
+| --- | --- | --- | --- | --- |
+| - (1) Application for registration as participant under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of Act for activity of standard forestry in relation to post-1989 forest land, where the land is the following size: |  | \<10 ha | $488.89 | Applicant |
+| ≥10 ha and \<50 ha | $1,815.00 |  |  |  |
+| ≥50 ha and \<100 ha | $1,980.00 |  |  |  |
+| ≥100 ha and \<500 ha | $2,640.00 |  |  |  |
+| ≥500 ha | $4,125.00 |  |  |  |
+| - (2) Submitting for activity of standard forestry a—<br>- (a) provisional forestry emissions return under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of Act (in any year); or<br>- (b) MERP-end emissions return; or<br>- (c) final forestry emissions return under [section 186B](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973187) of Act (ceasing participation for part carbon accounting areas); or<br>- (d) final forestry emissions return under [section 187](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780) of Act (transmission of interest in post-1989 forest land) |  |  | $165.00 | Participant |
+| - (3) Travel for purpose of checking that land is post-1989 forest land |  |  | $165.00 per hour plus disbursements at actual cost | Applicant or participant |
+| - (4) Application under [section 182C(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of Act to add 1 or more carbon accounting areas for activity of standard forestry, where the total size of the carbon accounting areas being added is the following: |  | \<10 ha | $88.89 | Participant |
+| ≥10 ha and \<50 ha | $1,815.00 |  |  |  |
+| ≥50 ha and \<100 ha | $1,980.00 |  |  |  |
+| ≥100 ha and \<500 ha | $2,640.00 |  |  |  |
+| ≥500 ha | $4,125.00 |  |  |  |
+| - (5) Application under [section 182F(4)(a)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act to remove 1 or more carbon accounting areas for activity of standard forestry |  |  | $495.00 | Participant |
+| - (6) Application under [section 182F(4)(a)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act to remove post-1989 forest land from 1 or more carbon accounting areas for activity of standard forestry |  |  | $1,072.50 | Participant |
+| - (7) Notice under [section 182F(4)(b)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act that person has ceased to carry out activity of standard forestry in respect of 1 or more carbon accounting areas |  |  | $495.00 | Participant |
+| - (8) Notice under [section 182F(4)(b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act that person has ceased to carry out activity of standard forestry in respect of land in 1 or more carbon accounting areas |  |  | $1,072.50 | Participant |
+| - (9) Notice under [section 182G(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808446) of Act that post-1989 forest land used for activity of standard forestry is affected by natural event or is cleared land, where the following applies: |  | affected or cleared land comprises 1 or more whole carbon accounting areas | $495.00 | Participant |
+| any other case | $1,072.50 |  |  |  |
+| - (10) Notice of transmission of interest under [section 187](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780) of Act for activity of standard forestry |  |  | $990.00 | Transferor |
+| - (11) Request under [regulation 68](#LMS709775) for participant-specific tables |  |  | $1,980.00 | Participant |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 table: replaced, on 12 January 2023, by [regulation 6](336-climate-change-forestry-amendment-regulations-2022.md#LMS792058) of the Climate Change (Forestry) Amendment Regulations 2022 (SL 2022/336).
+
+</details>
 
 <a id="LMS709940"></a>
 
@@ -3947,187 +3987,45 @@ Willow species (*Salix* spp):
 
 | **Document** | **Areas for which geospatial mapping information required** |
 | --- | --- |
-| Application under [sections 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) and 182C(1) of the Act to be registered as a participant in an activity of standard forestry or permanent forestry | Each carbon accounting area in respect of which the applicant applies to be recorded as a participant |
-| Application under section 182C(3) of the Act to add any carbon accounting area for an activity of standard forestry or permanent forestry | Each carbon accounting area the participant is applying to add |
-| Application under section 182F(4)(a)(ii) of the Act to remove land from any carbon accounting area for an activity of standard forestry or permanent forestry | The remaining carbon accounting area |
-| Notice under section 182F(4)(b)(ii) of the Act about ceasing to carry out an activity of standard forestry or permanent forestry on part of a carbon accounting area | The part of the carbon accounting area in respect of which the person has ceased to carry out the activity<br>The remainder of the carbon accounting area |
-| Notice under section 182G of the Act that land on which an activity of standard forestry or permanent forestry is carried out—<br>- (a) is affected by a natural event that permanently prevents re-establishing a forest on that land; or<br>- (b) is cleared land to which [section 179A(1)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973148) of the Act applies,—<br>if the affected or cleared land is part of a carbon accounting area | The part of the carbon accounting area that is the affected or cleared land<br>The remainder of the carbon accounting area |
+| Application under [sections 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) and [182C(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of the Act to be registered as a participant in an activity of standard forestry or permanent forestry | Each carbon accounting area in respect of which the applicant applies to be recorded as a participant |
+| Application under [section 182C(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of the Act to add any carbon accounting area for an activity of standard forestry or permanent forestry | Each carbon accounting area the participant is applying to add |
+| Application under [section 182F(4)(a)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of the Act to remove land from any carbon accounting area for an activity of standard forestry or permanent forestry | The remaining carbon accounting area |
+| Notice under [section 182F(4)(b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of the Act about ceasing to carry out an activity of standard forestry or permanent forestry on part of a carbon accounting area | The part of the carbon accounting area in respect of which the person has ceased to carry out the activity<br>The remainder of the carbon accounting area |
+| Notice under [section 182G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808446) of the Act that land on which an activity of standard forestry or permanent forestry is carried out—<br>- (a) is affected by a natural event that permanently prevents re-establishing a forest on that land; or<br>- (b) is cleared land to which [section 179A(1)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973148) of the Act applies,—<br>if the affected or cleared land is part of a carbon accounting area | The part of the carbon accounting area that is the affected or cleared land<br>The remainder of the carbon accounting area |
 | Notice under [section 187(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780) of the Act of—<br>- (a) transfer of post-1989 forest land, or a registered forestry right, registered lease, or Crown conservation contract in relation to post-1989 forest land, if the transfer relates to part of a carbon accounting area; or<br>- (b) grant of a registered forestry right or registered lease over post-1989 forest land, or entry into a Crown conservation contract in relation to post-1989 forest land, if the forestry right, lease, or Crown conservation contract relates to part of a carbon accounting area | The part of the carbon accounting area transferred or covered by the registered forestry right, registered lease, or Crown conservation contract that is transferred, granted, or entered into<br>The remainder of the carbon accounting area |
 | Notice under [section 187(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780) of the Act of expiry or termination of a registered forestry right, registered lease, or Crown conservation contract that relates to part of a carbon accounting area | The part of the carbon accounting area in respect of which the registered forestry right, registered lease, or Crown conservation contract expired or was terminated<br>The remainder of the carbon accounting area |
 | Application under [section 188](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662781) of the Act to reconfigure any carbon accounting areas (or CAA1s) for an activity of standard forestry or permanent forestry | Each CAA2 under [section 188(2)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662781) of the Act |
 | Application under [section 189(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act to change from an initial activity of standard forestry or permanent forestry on post-1989 forest land | Each CAA2 under [section 189(3)(d)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act, if any (where the clear-fell exception applies) |
 | Application under [section 189(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act to change from an initial activity of PFSI activity on post-1989 forest land | Each CAA2 under [section 189(4)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act |
-| Notice under section 190D(2)(a) of the Act of clear-felling of any land on which a participant carries out permanent forestry | The clear-felled land, as determined under [regulation 77(2)](#LMS709799)<br>Each clear-felled area, as defined by [regulation 77(6)](#LMS709799) and determined under [regulation 77(2)](#LMS709799) |
-| Application under section 192A of the Act to offset other land for carbon accounting areas (averaging) in standard forestry (for P89 offsetting) | Each CAA2 under section 192A(2)(d) of the Act |
-| P89 release criteria notice under section 192J of the Act (for P89 offsetting) | Each CAA4 under section 192J(2)(c) of the Act |
-| Application under section 192Q of the Act to substitute other land for non-compliant land (for P89 offsetting) | Each CAA6 under section 192Q(3)(e) of the Act |
-| Application under section 193A of the Act for a temporary adverse event suspension | Each CAA2 under section 193A(3)(c) of the Act |
-| Notice under section 193K of the Act of the extent of the re-establishment of temporary adverse event land | Each CAA4 under section 193K(2)(c) of the Act |
+| Notice under [section 190D(2)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809519) of the Act of clear-felling of any land on which a participant carries out permanent forestry | The clear-felled land, as determined under [regulation 77(2)](#LMS709799)<br>Each clear-felled area, as defined by [regulation 77(6)](#LMS709799) and determined under [regulation 77(2)](#LMS709799) |
+| Application under [section 192A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of the Act to offset other land for carbon accounting areas (averaging) in standard forestry (for P89 offsetting) | Each CAA2 under [section 192A(2)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of the Act |
+| P89 release criteria notice under [section 192J](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811276) of the Act (for P89 offsetting) | Each CAA4 under [section 192J(2)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811276) of the Act |
+| Application under [section 192Q](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811357) of the Act to substitute other land for non-compliant land (for P89 offsetting) | Each CAA6 under [section 192Q(3)(e)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811357) of the Act |
+| Application under [section 193A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of the Act for a temporary adverse event suspension | Each CAA2 under [section 193A(3)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of the Act |
+| Notice under [section 193K](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811540) of the Act of the extent of the re-establishment of temporary adverse event land | Each CAA4 under [section 193K(2)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811540) of the Act |
 
 Rachel Hayward,<br>Acting Clerk of the Executive Council.
-
-<a id="LMS709978"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations (the **new regulations**) revoke and replace the [Climate Change (Forestry Sector) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) (the **2008 regulations**). The new regulations come into force on 1 January 2023, at the same time as related amendments to the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583) (the **Act**). The new regulations include some provisions from the 2008 regulations, but updated to fit with the Act (as amended). This note describes the new provisions in the new regulations, and the main changes as compared with the 2008 regulations.
-
-### Sub-areas
-
-When calculating the carbon stock of land, the land is divided into sub-areas. A sub-area is an area of land that shares certain features. *See* *[regulation 4](#LMS709656)*.
-
-For post-1989 forest land (**P89 land**), sub-areas are still defined for a carbon accounting area (stock change). They are now also defined for a carbon accounting area (averaging). That definition depends on whether the land has reached its **settled NACS day** (when its long-term average carbon stock is reached) before the carbon stock is calculated.
-
-Sub-areas are still defined for land in relation to P90 offsetting. They are now also defined for land in relation to P89 offsetting.
-
-Any sub-area must now be composed of areas of land that are a contiguous hectare or more. But *[regulation 5](#LMS709658)* sets out exceptions for smaller areas.
-
-### Transitional, savings, and related provisions
-
-*[Regulation 7](#LMS709659)* applies the transitional and other provisions set out in *[Schedule 1](#LMS709906)*.
-
-### Rounding rules
-
-*[Regulations 8 to 12](#LMS709660)* set out rules for rounding figures during calculations. The rules now apply to more situations involving areas, carbon stocks, emissions, removals, or units.
-
-### Fees, charges, and costs
-
-*[Regulations 15 to 17](#LMS709663)* cover fees, charges, and costs under the Act and the regulations. The fees and charges set out in *[Schedule 6](#LMS709918)* are for matters that are similar to those in the 2008 regulations but are updated.
-
-### Emissions rulings
-
-*[Regulation 18](#LMS709668)* prescribes 2 additional matters for which a person may apply to the Environmental Protection Authority (the **EPA**) for an emissions ruling, for the purposes of [section 107(1)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662674) of the Act.
-
-### Notification of status of forest land
-
-*[Regulation 19](#LMS709671)* updates the regulation about notifying the status of forest land to match the amended [section 195](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662799) of the Act, including the types of land to which that section now applies. The note made on the record for the land may mention that the land’s status has implications under the Act.
-
-### Deforestation of P90 land
-
-*[Regulation 24](#LMS709684)* sets out rules that apply when using tables to calculate emissions for deforestation of pre-1990 forest land (**P90 land**). The rules determine the age of trees. If the trees of the predominant forest species on a hectare of land are of mixed ages, they are now all treated as being the oldest tree’s age (instead of using a weighted average age). The exception for regenerating indigenous forest species is retained.
-
-### Exemptions for land with tree weeds
-
-*[Regulation 35](#LMS709890)* sets out a condition that the EPA may impose if it declares a person’s P90 land to be exempt land (in relation to deforestation of land with tree weeds).
-
-### P90 offsetting
-
-*[Regulations 36 to 45](#LMS709687)* cover P90 offsetting, which is where an owner uses other land to offset P90 land. There are major changes from the equivalent provisions ([regulations 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) and [15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md)) in the 2008 regulations to fit with the Act, as amended.
-
-*[Regulation 38](#LMS709688)* sets out information that must be included in an application to offset land for P90 land.
-
-*[Regulation 39](#LMS709703)* specifies the re-use period in which certain excess land from an earlier application for P90 offsetting or P89 offsetting may be re-used in an application for P90 offsetting.
-
-*[Regulation 40](#LMS709689)* sets out the further information that must be included in a P90 release criteria notice (identifying the status of land on the P90 offset date and certain carbon stocks of land).
-
-*[Regulation 41](#LMS709691)* sets out information that must be included in an application to add additional land to offset P90 land.
-
-*[Regulation 42](#LMS709692)* sets out how to determine the baseline carbon stock of certain P90 land that is to be offset.
-
-*[Regulation 43](#LMS709695)* sets out how to determine the expected carbon stock of certain land that is or was to offset P90 land.
-
-*[Regulation 44](#LMS709697)* specifies the usual rotation period for the predominant forest species that was on certain P90 land that is to be offset. The period affects the required equivalence date, which is the date for which the expected carbon stock is determined (for land that is or was to offset the P90 land).
-
-### Applications and notices about registration as participant in standard or permanent forestry
-
-*[Regulation 46](#LMS741922)* sets out information that must be included in an application to add any carbon accounting area.
-
-*[Regulation 47](#LMS726107)* sets out information that must be included in a notice about—
-
-- land affected by a natural event that permanently prevents re-establishing a forest; or
-- land cleared for best-practice forest management that may not be treated as deforested.
-
-### Collecting and submitting information about P89 land
-
-*[Regulation 48](#LMS709705)* still requires geospatial mapping information for certain documents specified in *[Schedule 7](#LMS709940)*, but that schedule has been updated and expanded.
-
-*[Regulation 49](#LMS709706)* now requires the collection of information for permanent forestry (not only standard forestry).
-
-### Carbon stock change accounting for certain standard forestry and all permanent forestry
-
-*[Regulation 50](#LMS709709)*, which requires the calculation of carbon stock changes, is now expressly limited to carbon accounting areas (stock change).
-
-*[Regulation 51](#LMS709712)* is about the calculation of a sub-area’s carbon stock, and *[regulation 52](#LMS709713)* sets out rules that apply when using tables to calculate that carbon stock. Both now deal better with calculations done at the end of a year.
-
-### Field measurement approach to carbon accounting (for FMA participants)
-
-*[Regulations 53 to 76](#LMS709717)* cover the field measurement approach to carbon accounting (for FMA participants). *[Regulation 53](#LMS709717)* gives an overview of the approach.
-
-### Permanent forestry: deemed value for purposes of pecuniary penalty for clear-felling
-
-*[Regulation 77](#LMS709799)* sets out how to determine the deemed value of forest on clear-felled land.
-
-### Averaging carbon accounting methodology
-
-*[Regulations 78 to 92](#LMS709801)* cover the averaging carbon accounting methodology, which applies to carbon accounting areas (averaging). *[Regulation 78](#LMS709801)* gives an overview of the methodology.
-
-### P89 offsetting
-
-*[Regulations 93 to 101](#LMS709832)* cover P89 offsetting, which is where a participant in an activity of standard forestry on carbon accounting areas (averaging) uses other land to offset that existing land (to transfer the unit balance from the existing land to the other land).
-
-*[Regulation 93](#LMS709832)* defines terms used in the provisions by reference to definitions in the Act.
-
-*[Regulation 94](#LMS737836)* requires a participant to collect certain information about land.
-
-*[Regulation 95](#LMS709833)* sets out information that must be included in a P89 offset application.
-
-*[Regulation 96](#LMS709844)* specifies the re-use period in which certain excess land from an earlier application for P90 offsetting or P89 offsetting may be re-used in a P89 offset application.
-
-*[Regulation 97](#LMS709834)* sets out the further information that must be included in a P89 release criteria notice, which gives notice of the extent of compliance with the P89 offset release criteria (by identifying the status of land on the P89 offset date and certain carbon stocks of land).
-
-*[Regulation 98](#LMS709835)* sets out information that must be included in an application to substitute other land for non-compliant land.
-
-*[Regulation 99](#LMS709836)* sets out how to determine the reference carbon stock of a CAA1 (that is to be offset).
-
-*[Regulation 100](#LMS709837)* sets out how to determine the expected carbon stock of P89 offsetting (forested) land (that is to offset P89 land).
-
-*[Regulation 101](#LMS709838)* deals with the prior clearing age and settled NACS for P89 offsetting (approved) land while it is treated as having a subsequent rotation forest.
-
-### Temporary adverse events
-
-*[Regulations 102 to 112](#LMS718018)* cover temporary adverse events, for which a temporary adverse event suspension may be obtained (which removes liability to surrender units for emissions resulting from the adverse event, among other things). *[Regulation 102](#LMS718018)* gives an overview of the provisions.
-
-### Input returns
-
-*[Regulations 113 to 119](#LMS709856)* cover input returns, which may be submitted for emissions returns so that the EPA can calculate figures and provide information that may be used in the emissions return.
-
-*[Regulation 113](#LMS709856)* specifies the forestry activities (covered by an emissions return) for which an input return may be submitted.
-
-*[Regulation 114](#LMS709857)* specifies the deadline for submitting an input return.
-
-*[Regulations 115](#LMS709859), [116](#LMS709860), and [117](#LMS709861)* set out the information that must be included in an input return (for an emissions return) relating to, respectively,—
-
-- pre-1990 forest land (for deforesting):
-- P90 offsetting land (for deforesting):
-- post-1989 forest land (for standard forestry or permanent forestry).
-
-*[Regulations 118](#LMS741220) and [119](#LMS741219)* modify the information that must be included in an input return (for a certain emissions return) relating to post-1989 forest land and temporary adverse event land or grant-funded forest.
-
-### Grant-funded forests
-
-*[Regulations 120 to 123](#LMS709867)* cover grant-funded forests, which are forests for which a grant has been received from the Crown under certain schemes.
-
-*[Regulation 120](#LMS709867)* defines terms used in the provisions.
-
-*[Regulation 121](#LMS709868)* prescribes the type of schemes that qualify.
-
-*[Regulation 122](#LMS709869)* specifies the stand-down period (during which a participant is not entitled to receive New Zealand units for removals that are attributable to a grant-funded forest).
-
-*[Regulation 123](#LMS709875)* sets out the methodology to determine removals that are attributable to a grant-funded forest and occur during the stand-down period.
-
-**Regulatory impact statement**
-
-Te Uru Rākau—New Zealand Forest Service, a business unit within the Ministry for Primary Industries, produced a regulatory impact statement on 7 October 2021 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mpi.govt.nz/dmsdocument/48367-Coversheet-Amendments-to-the-Climate-Change-Forestry-Sector-Regulations-2008
-- https://treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 September 2022.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Climate Change (Forestry) Regulations 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Forestry) Amendment Regulations 2022](336-climate-change-forestry-amendment-regulations-2022.md#LMS792049) (SL 2022/336)
