@@ -9,11 +9,19 @@ assent: "2022-06-14"
 
 # Pae Ora (Healthy Futures) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2022-06-14B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2023-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 January 2023
 
 **Assent:** 14 June 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3791,9 +3799,580 @@ In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student
 
 [s 31](#LMS659231)
 
-| **Iwi-Māori partnership board** | **Area covered by the board** |
+<a id="LMS811895"></a>
+
+### Part 1 Recognition of iwi-Māori partnership boards
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+| **Iwi-Māori partnership board** | **Area covered by board** |
 | --- | --- |
-|  |  |
+| Te Taumata Hauora o Te Kahu o Taonui | Tai Tokerau–Tāmaki |
+| Te Moana a Toi | Mataatua |
+| Tairāwhiti Toitū Te Ora | Tairāwhiti |
+| Te Taura Ora o Waiariki | Te Arawa |
+| Tūwharetoa | Tūwharetoa |
+| Te Punanga Ora | Taranaki |
+| Te Mātuku | Whanganui |
+| Tihei Tākitimu | Tākitimu Hawke's Bay |
+| Te Pae Oranga o Ruahine o Tararua | Manawatū |
+| Te Karu o te Ika Poari Hauora | Wairarapa |
+| Ātiawa Toa | Te Upoko o te Ika Greater Wellington/Hutt |
+
+<a id="LMS813354"></a>
+
+### Part 2 Descriptions of areas
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813365"></a>
+
+#### 1 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**district** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**local board area** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813366"></a>
+
+#### Te Taumata Hauora o Te Kahu o Taonui
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813367"></a>
+
+#### 2 Description of Tai Tokerau–Tāmaki area
+
+The Tai Tokerau–Tāmaki area consists of—
+
+- (a) the districts of the following territorial authorities:
+  - (i) Far North District Council:
+  - (ii) Kaipara District Council:
+  - (iii) Whangarei District Council; and
+- (b) the local board areas of the following:
+  - (i) Albert–Eden Local Board:
+  - (ii) Aotea–Great Barrier Local Board:
+  - (iii) Devonport–Takapuna Local Board:
+  - (iv) Henderson–Massey Local Board:
+  - (v) Hibiscus and Bays Local Board:
+  - (vi) Kaipātiki Local Board:
+  - (vii) Maungakiekie–Tāmaki Local Board:
+  - (viii) Ōrākei Local Board:
+  - (ix) Puketāpapa Local Board:
+  - (x) Rodney Local Board:
+  - (xi) Upper Harbour Local Board:
+  - (xii) Waiheke Local Board:
+  - (xiii) Waitākere Ranges Local Board:
+  - (xiv) Waitematā Local Board:
+  - (xv) Whau Local Board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813368"></a>
+
+##### Map of Tai Tokerau–Tāmaki area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 2](#LMS813367), the description in clause 2 prevails.
+
+![Map of Tai Tokerau–Tāmaki area](30-pae-ora-healthy-futures-act-2022/taitokerausch4g1v1.jpg)
+
+<a id="LMS813369"></a>
+
+#### Te Moana a Toi
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813370"></a>
+
+#### 3 Description of Mataatua area
+
+The Mataatua area consists of—
+
+- (a) the districts of the following territorial authorities:
+  - (i) Kawerau District Council:
+  - (ii) Ōpōtiki District Council:
+  - (iii) Tauranga City Council:
+  - (iv) Western Bay of Plenty District Council; and
+- (b) the following statistical area 2 geographic areas (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Statistical Area 2 2018 dataset):
+  - (i) Coastlands:
+  - (ii) Edgecumbe:
+  - (iii) Manawahe:
+  - (iv) Matata–Otakiri:
+  - (v) Onepu Spring:
+  - (vi) Te Teko Lakes:
+  - (vii) Thornton–Awakeri:
+  - (viii) Inlet Ohiwa Harbour West:
+  - (ix) Allandale:
+  - (x) Ohope:
+  - (xi) Trident:
+  - (xii) Whakatane Central:
+  - (xiii) Whakatane West.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813371"></a>
+
+##### Map of Mataatua area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 3](#LMS813370), the description in clause 3 prevails.
+
+![Map of Mataatua area](30-pae-ora-healthy-futures-act-2022/mataatuasch4g2v1.jpg)
+
+<a id="LMS813372"></a>
+
+#### Tairāwhiti Toitū Te Ora
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813373"></a>
+
+#### 4 Description of Tairāwhiti area
+
+The Tairāwhiti area consists of—
+
+- (a) the district of Gisborne District Council; and
+- (b) the following statistical area 1 geographic areas (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Statistical Area 1 2018 dataset):
+  - (i) 7015774:
+  - (ii) 7015775:
+  - (iii) 7015776:
+  - (iv) 7015777; and
+- (c) the following meshblocks (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Meshblock 2018 dataset):
+  - (i) 1400000:
+  - (ii) 1400100:
+  - (iii) 4004469:
+  - (iv) 4011088\.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 4: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813374"></a>
+
+##### Map of Tairāwhiti area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 4](#LMS813373), the description in clause 4 prevails.
+
+![Map of Tairāwhiti area](30-pae-ora-healthy-futures-act-2022/tairawhitisch4g3v1.jpg)
+
+<a id="LMS813383"></a>
+
+#### Te Taura Ora o Waiariki
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813384"></a>
+
+#### 5 Description of Te Arawa area
+
+The Te Arawa area consists of the district of Rotorua District Council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 5: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813385"></a>
+
+##### Map of Te Arawa area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 5](#LMS813384), the description in clause 5 prevails.
+
+![Map of Te Arawa area](30-pae-ora-healthy-futures-act-2022/tearawasch4g4v1.jpg)
+
+<a id="LMS813386"></a>
+
+#### Tūwharetoa
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813387"></a>
+
+#### 6 Description of Tūwharetoa area
+
+The Tūwharetoa area consists of the district of Taupo District Council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813388"></a>
+
+##### Map of Tūwharetoa area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 6](#LMS813387), the description in clause 6 prevails.
+
+![Map of Tūwharetoa area](30-pae-ora-healthy-futures-act-2022/tuwharetoasch4g5v1.jpg)
+
+<a id="LMS813389"></a>
+
+#### Te Punanga Ora
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813390"></a>
+
+#### 7 Description of Taranaki area
+
+The Taranaki area consists of the districts of the following territorial authorities:
+
+- (a) New Plymouth District Council:
+- (b) South Taranaki District Council:
+- (c) Stratford District Council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 7: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813391"></a>
+
+##### Map of Taranaki area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 7](#LMS813390), the description in clause 7 prevails.
+
+![Map of Taranaki area](30-pae-ora-healthy-futures-act-2022/taranakisch4g6v1.jpg)
+
+<a id="LMS813392"></a>
+
+#### Te Mātuku
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813393"></a>
+
+#### 8 Description of Whanganui area
+
+The Whanganui area consists of—
+
+- (a) the districts of the following territorial authorities:
+  - (i) Rangitikei District Council:
+  - (ii) Whanganui District Council; and
+- (b) the following statistical area 2 geographic areas (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Statistical Area 2 2018 dataset):
+  - (i) Ohakune:
+  - (ii) Raetihi:
+  - (iii) Tangiwai:
+  - (iv) Waiouru.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 8: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813394"></a>
+
+##### Map of Whanganui area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 8](#LMS813393), the description in clause 8 prevails.
+
+![Map of Whanganui area](30-pae-ora-healthy-futures-act-2022/whanganuisch4g7v1.jpg)
+
+<a id="LMS813396"></a>
+
+#### Tihei Tākitimu
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813397"></a>
+
+#### 9 Description of Tākitimu Hawke's Bay area
+
+The Tākitimu Hawke's Bay area consists of—
+
+- (a) the districts of the following territorial authorities:
+  - (i) Central Hawke's Bay District Council:
+  - (ii) Hastings District Council:
+  - (iii) Napier City Council; and
+- (b) the following statistical area 2 geographic areas (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Statistical Area 2 2018 dataset):
+  - (i) Maungataniwha–Raupunga:
+  - (ii) Frasertown–Ruakituri:
+  - (iii) Wairoa:
+  - (iv) Whakaki; and
+- (c) the following statistical area 1 geographic areas (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Statistical Area 1 2018 dataset):
+  - (i) 7015769:
+  - (ii) 7015770:
+  - (iii) 7015771; and
+- (d) the following meshblocks (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Meshblock 2018 dataset):
+  - (i) 4011087:
+  - (ii) 4011089:
+  - (iii) 4011090\.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 9: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813398"></a>
+
+##### Map of Tākitimu Hawke's Bay area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 9](#LMS813397), the description in clause 9 prevails.
+
+![Map of Tākitimu Hawke's Bay area](30-pae-ora-healthy-futures-act-2022/takitimusch4g8v3.jpg)
+
+<a id="LMS813400"></a>
+
+#### Te Pae Oranga o Ruahine o Tararua
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813402"></a>
+
+#### 10 Description of Manawatū area
+
+The Manawatū area consists of—
+
+- (a) the districts of the following territorial authorities:
+  - (i) Horowhenua District Council:
+  - (ii) Manawatu District Council:
+  - (iii) Palmerston North City Council:
+  - (iv) Tararua District Council; and
+- (b) the following statistical area 2 geographic areas (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Statistical Area 2 2018 dataset):
+  - (i) Forest Lakes (Kapiti Coast District):
+  - (ii) Otaki:
+  - (iii) Otaki Beach:
+  - (iv) Waitohu.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 10: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813403"></a>
+
+##### Map of Manawatū area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 10](#LMS813402), the description in clause 10 prevails.
+
+![Map of Manawatū area](30-pae-ora-healthy-futures-act-2022/manawatusch4g9v1.jpg)
+
+<a id="LMS813404"></a>
+
+#### Te Karu o te Ika Poari Hauora
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813405"></a>
+
+#### 11 Description of Wairarapa area
+
+The Wairarapa area consists of the districts of the following territorial authorities:
+
+- (a) Carterton District Council:
+- (b) Masterton District Council:
+- (c) South Wairarapa District Council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 11: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813409"></a>
+
+##### Map of Wairarapa area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 11](#LMS813405), the description in clause 11 prevails.
+
+![Map of Wairarapa area](30-pae-ora-healthy-futures-act-2022/wairarapasch4g10v1.jpg)
+
+<a id="LMS813410"></a>
+
+#### Ātiawa Toa
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813411"></a>
+
+#### 12 Description of Te Upoko o te Ika Greater Wellington/Hutt area
+
+The Te Upoko o te Ika Greater Wellington/Hutt area consists of—
+
+- (a) the districts of the following territorial authorities:
+  - (i) Hutt City Council:
+  - (ii) Porirua City Council:
+  - (iii) Upper Hutt City Council:
+  - (iv) Wellington City Council; and
+- (b) the following statistical area 2 geographic areas (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Statistical Area 2 2018 dataset):
+  - (i) Kapiti Island:
+  - (ii) Maungakotukutuku:
+  - (iii) Otaihanga:
+  - (iv) Ōtaki Forks:
+  - (v) Paekākāriki:
+  - (vi) Paraparaumu Beach East:
+  - (vii) Paraparaumu Beach North:
+  - (viii) Paraparaumu Beach West:
+  - (ix) Paraparaumu Central:
+  - (x) Paraparaumu East:
+  - (xi) Paraparaumu North:
+  - (xii) Peka Peka:
+  - (xiii) Raumati Beach East:
+  - (xiv) Raumati Beach West:
+  - (xv) Raumati South:
+  - (xvi) Tararua Forest Park:
+  - (xvii) Te Horo:
+  - (xviii) Waikanae Beach:
+  - (xix) Waikanae East:
+  - (xx) Waikanae Park:
+  - (xxi) Waikanae West.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 12: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+<a id="LMS813412"></a>
+
+##### Map of Te Upoko o te Ika Greater Wellington/Hutt area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 12](#LMS813411), the description in clause 12 prevails.
+
+![Map of Te Upoko o te Ika Greater Wellington/Hutt area](30-pae-ora-healthy-futures-act-2022/teupokosch4g11v1.jpg)
 
 <a id="LMS575993"></a>
 
@@ -4079,20 +4658,22 @@ The powers and authorities of the Customs under the [Customs and Excise Act 2018
 
 For a given financial year, the variable rate for a class is the average alcohol content by volume of all the alcohol of that class that was imported into or manufactured in New Zealand in the preceding statistical year.
 
-**Legislative history**
+**Notes**
 
-2021-10-20 Introduction (Bill 85–1)
+### 1 General
 
-2021-10-27 First reading and referral to Pae Ora Legislation Committee
+This is a consolidation of the Pae Ora (Healthy Futures) Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-04-14 Reported from Pae Ora Legislation Committee (Bill 85–2)
+### 2 Legal status
 
-2022-05-05 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-06-02 Committee of the whole House (Bill 85–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2022-06-07 Third reading
+### 3 Editorial and format changes
 
-2022-06-14 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Health.
+### 4 Amendments incorporated in this consolidation
+
+[Pae Ora (Iwi-Māori Partnership Boards) Order 2022](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792370) (SL 2022/334)
