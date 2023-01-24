@@ -9,9 +9,9 @@ assent: "1987-02-21"
 
 # Plant Variety Rights Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/5/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/5/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 January 2023
 
 **Assent:** 21 February 1987
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Plant Variety Rights Act 1987: repealed, on 24 January 2023, by [section 158(1)](../2022/61-plant-variety-rights-act-2022.md#LMS352273) of the Plant Variety Rights Act 2022 (2022 No 61).
+
+</details>
 
 An Act to consolidate and amend the law relating to the granting of proprietary rights in respect of plant varieties
 
@@ -1035,6 +1041,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Plant Variety Rights Act 2022 (2022 No 61): [section 158(1)](../2022/61-plant-variety-rights-act-2022.md#LMS352273)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
