@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 24 January 2023
 
 **Assent:** 1 November 2007
 
@@ -9309,7 +9309,7 @@ amount, income, income year, trustee
 
 An amount derived by a person is income of the person if it is—
 
-- (a) beneficiary income to which [sections HC 6](#DLM1517263) (Beneficiary income) and HC 17 (Amounts derived as beneficiary income) apply; or
+- (a) beneficiary income to which [sections HC 6](#DLM1517263) (Beneficiary income) and [HC 17](#DLM1517300) (Amounts derived as beneficiary income) apply; or
 - (b) a settlement on trust of property of the kind described in [section HC 7(3)](#DLM1517266) (Trustee income); or
 - (c) a taxable distribution from a foreign trust to which [section HC 18](#DLM1517302) (Taxable distributions from foreign trusts) applies.
 
@@ -31288,7 +31288,7 @@ rate × ((starting adjusted tax value + ending adjusted tax value) ÷ 2)<br>× m
 
 (6) **Ending adjusted tax value** is the pool's adjusted tax value at the end of the income year before the deduction of an amount of depreciation loss for the pool for the income year. The value is, as applicable,—
 
-- (a) increased by the amounts referred to in [section EE 22(1)](#DLM1514571) and (2)(a):
+- (a) increased by the amounts referred to in [section EE 22(1) and (2)(a)](#DLM1514571):
 - (b) decreased by the amount referred to in [section EE 22(3)](#DLM1514571).
 
 **Months**
@@ -44930,7 +44930,7 @@ attributed CFC income, Commissioner, control interest, foreign company, income i
 
 **Stapled rights held by company**
 
-(2) When each of subparts CQ (Attributed income from foreign equity) and DN (Attributed losses from foreign equity) and this subpart is applied, the stapled rights are held by the other company and not by the person.
+(2) When each of [subparts CQ](#DLM1512874) (Attributed income from foreign equity) and [DN](#DLM1513892) (Attributed losses from foreign equity) and this subpart is applied, the stapled rights are held by the other company and not by the person.
 
 CFC, company, control interest, foreign company, income interest, New Zealand resident
 
@@ -111470,7 +111470,7 @@ In this Act, unless the context requires otherwise,—
 
 **foreign source income** is defined in [section EG 1(10)](#DLM1514791) (Election to use balance date used in foreign country) for the purposes of that section
 
-**foreign-sourced amount** means an amount of income that is not treated as having a source in New Zealand under [sections YD 4](#DLM1523142) (Classes of income treated as having New Zealand source) and YZ 1 (Source rule for interest)
+**foreign-sourced amount** means an amount of income that is not treated as having a source in New Zealand under [sections YD 4](#DLM1523142) (Classes of income treated as having New Zealand source) and [YZ 1](#DLM1523170) (Source rule for interest)
 
 **foreign superannuation scheme** means a superannuation scheme constituted outside New Zealand
 
@@ -121280,7 +121280,7 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
   - (a) the 1996–97 tax year, if the consent relates to [sections 12 to 15](../1991/69-resource-management-act-1991.md#DLM231949) of that Act; or
   - (b) the 2014–15 income year, if the consent relates to [sections 15A](../1991/69-resource-management-act-1991.md#DLM231983) and [15B](../1991/69-resource-management-act-1991.md#DLM231985) of that Act
 - (11) the copyright in a sound recording, if the copyright was produced or acquired by the taxpayer on or after 1 July 1997, and copies of the recording have been sold or offered for sale to the public
-- (12) plant variety rights granted under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) or similar rights given similar protection under the laws of a country or territory other than New Zealand
+- (12) plant variety rights granted under the [Plant Variety Rights Act 2022](../2022/61-plant-variety-rights-act-2022.md#LMS352237) or similar rights given similar protection under the laws of a country or territory other than New Zealand
 - (13) a right to use plant variety rights granted under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) or a similar right under the laws of a country or territory other than New Zealand
 - (14) a design registration
 - (15) a design registration application
@@ -121290,6 +121290,7 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 
 - Schedule 14 item 10: replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 147(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736220) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Schedule 14 item 11: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Schedule 14 item 12: amended, on 24 January 2023, by [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274) of the Plant Variety Rights Act 2022 (2022 No 61).
 - Schedule 14 item 14: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 238(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391961) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 14 item 15: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 238(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391961) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 14 item 16: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 238(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391961) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -122238,7 +122239,7 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 
 ## Schedule 31 Annualised equivalent amount for Part M
 
-[ss MF 3](#DLM1518582),[MF 7](#DLM1518597)
+[ss MF 3](#DLM1518582), [MF 7](#DLM1518597)
 
 | *Column 1*<br>**Annual amount, calculated in accordance with** <br>**[section MF 3(2)(a)](#DLM1518582)** | *Column 2*<br>**Annualised equivalent amount for section MF 3(2)(b)**<br>$ |
 | --- | --- |
@@ -122741,8 +122742,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Te Tuao Tawahi: Volunteer Service Abroad Incorporated**: inserted, on 21 December 2010, by [section 139(1)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123556) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 32 **Tender Trust**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **The Band Aid Box**: repealed, on 30 March 2022, by [section 178(5)(g)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544198) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Schedule 32 **The Bouganville Library Trust**: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by [section 139(1)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123556) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Schedule 32 **The Branch Foundation**: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by [section 139(1)(c)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123556) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Schedule 32 **The Bouganville Library Trust**: inserted, on 1 April 2011 (applying for the 2011–12 to 2018–19 tax years), by [section 139(1)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123556) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Schedule 32 **The Branch Foundation**: inserted, on 1 April 2011, by [section 139(1)(c)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123556) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 32 **The Cambodia Charitable Trust**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(f)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **The Destitute Children’s Home, Pokhara, Charitable Trust**: repealed (with effect on 1 April 2013), on 30 March 2017, by [section 297(2)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **The Hunger Project New Zealand**: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 105(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166097) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -139498,6 +139499,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Plant Variety Rights Act 2022 (2022 No 61): [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
