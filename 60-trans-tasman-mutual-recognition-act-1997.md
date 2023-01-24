@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 24 January 2023
 
 **Assent:** 20 August 1997
 
@@ -1858,7 +1858,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000)
 
-[Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md)
+[Plant Variety Rights Act 2022](../2022/61-plant-variety-rights-act-2022.md#LMS352237)
 
 [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239)
 
@@ -1899,6 +1899,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 24 January 2023, by [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274) of the Plant Variety Rights Act 2022 (2022 No 61).
 - Schedule 1: amended, on 1 July 2020, by [section 17(2)](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344543) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 - Schedule 1: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 1: amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
@@ -1906,7 +1907,6 @@ The laws specified or described below are excluded from the operation of this Ac
 - Schedule 1: amended, on 12 November 2014, by [section 31](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587491) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Schedule 1: amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Schedule 1: amended, on 16 September 2011, by [section 29(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290135) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Schedule 1: amended, on 7 July 2010, by [section 4](../2010/91-trans-tasman-mutual-recognition-amendment-act-2010.md#DLM3044905) of the Trans-Tasman Mutual Recognition Amendment Act 2010 (2010 No 91).
 
 </details>
 
@@ -2016,6 +2016,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Plant Variety Rights Act 2022 (2022 No 61): [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274)
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -2041,8 +2043,6 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Trade Marks Amendment Act 2011 (2011 No 71): [section 29](../2011/71-trade-marks-amendment-act-2011.md#DLM2290135)
-
-[Trans-Tasman Mutual Recognition Amendment Act 2010](../2010/91-trans-tasman-mutual-recognition-amendment-act-2010.md#DLM3044900) (2010 No 91)
 
 [Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/85-trans-tasman-mutual-recognition-changes-to-permanent-and-special-exemptions.md#DLM2840985) (SR 2010/85)
 
