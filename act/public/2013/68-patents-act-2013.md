@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Patents Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 January 2023
 
 **Assent:** 13 September 2013
 
@@ -558,7 +558,13 @@ Patents Act 1977 s 1(3), (4) (UK)
 
 (4) A plant variety is not a patentable invention.
 
-(5) For the purposes of subsection (4), **plant variety** has the same meaning as that given to the term **variety** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) of the Plant Variety Rights Act 1987.
+(5) For the purposes of subsection (4), **plant variety** has the same meaning as in [section 7](../2022/61-plant-variety-rights-act-2022.md#LMS352422) of the Plant Variety Rights Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(5): amended, on 24 January 2023, by [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274) of the Plant Variety Rights Act 2022 (2022 No 61).
+
+</details>
 
 <a id="DLM1419233"></a>
 
@@ -5746,6 +5752,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Plant Variety Rights Act 2022 (2022 No 61): [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
