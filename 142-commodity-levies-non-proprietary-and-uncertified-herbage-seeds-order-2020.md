@@ -10,9 +10,9 @@ gazetted: "2020-06-30"
 
 # Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/142/en/2020-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/142/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2020
+**Version as at:** 24 January 2023
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 29th day of June 2020
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry for Primary Industries.
 
@@ -101,7 +101,13 @@ In this order, unless the context otherwise requires,—
 **uncertified seed**—
 
 - (a) means seed that, on being tested by a collection agent, is categorised by the collection agent as uncertified seed; but
-- (b) does not include seed described on testing as a variety or cultivar protected by a grant of plant variety rights under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md).
+- (b) does not include seed described on testing as a variety or cultivar protected by a grant of plant variety rights under the [Plant Variety Rights Act 2022](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS352237).
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **uncertified seed** paragraph (b): amended, on 24 January 2023, by [section 159](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS352274) of the Plant Variety Rights Act 2022 (2022 No 61).
+
+</details>
 
 <a id="LMS357875"></a>
 
@@ -444,38 +450,28 @@ The [Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2014
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS357918"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 8 December 2020, imposes a levy on certain AgResearch Grasslands non-proprietary cultivar seed, and certain uncertified seed, that is tested by a collection agent. A different levy rate may be set for each line of leviable seed.
-
-Growers of leviable seed are primarily responsible for paying the levy. However, collection agents who test any leviable seed must pay the levy and may recover it from the growers who submit the seed for testing. The levy is payable to Federated Farmers.
-
-Prior to this order, a levy was imposed on leviable seed by the [Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/389-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2014.md). That order expires at the close of 7 December 2020 and is replaced by this order.
-
-The order is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. It is revoked at the close of 30 June 2021, unless earlier confirmed by an Act of Parliament. That stated time is the applicable deadline under [section 47C(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. If this order is confirmed, it will be revoked on 7 December 2026 (the day before the sixth anniversary of the date on which it came into force), unless it is extended under [section 13(2)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 June 2020.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Plant Variety Rights Act 2022 (2022 No 61): [section 159](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS352274)
 
 Subordinate Legislation Confirmation Act 2020 (2020 No 66): [section 9(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/66-subordinate-legislation-confirmation-act-2020.md)
