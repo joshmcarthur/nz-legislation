@@ -2,6 +2,7 @@
 title: "Plant Variety Rights Amendment Regulations 1999"
 work: "secondary-legislation/pco-drafted/1999/160"
 number: "SR 1999/160"
+made: "1999-05-31"
 gazetted: "1999-06-03"
 ---
 
@@ -9,11 +10,21 @@ gazetted: "1999-06-03"
 
 # Plant Variety Rights Amendment Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/160-plant-variety-rights-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/160-plant-variety-rights-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/160-plant-variety-rights-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/160/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/160-plant-variety-rights-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/160-plant-variety-rights-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/160-plant-variety-rights-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/160/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Commerce.
+**Version as at:** 24 January 2023
 
-PURSUANT to section [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) of the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Plant Variety Rights Amendment Regulations 1999: revoked, on 24 January 2023, pursuant to [section 158(2)(a)](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS352273) of the Plant Variety Rights Act 2022 (2022 No 61).
+
+</details>
+
+PURSUANT to [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) of the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 <a id="DLM286174"></a>
 
@@ -27,7 +38,7 @@ PURSUANT to section [38](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 #### 2 Quantities of seed to be provided with applications
 
-Regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/101-plant-variety-rights-regulations-1988.md) of the principal regulations is amended by revoking subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/101-plant-variety-rights-regulations-1988.md), and substituting the following subclause:
+Regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/101-plant-variety-rights-regulations-1988.md) of the principal regulations is amended by revoking subclause (1), and substituting the following subclause:
 
 > (1) An application for a variety of a kind described in column 1 of the First Schedule of these regulations must be accompanied by—
 >
@@ -53,7 +64,7 @@ The following regulations are revoked:
 
 <a id="DLM286181"></a>
 
-## Schedule New Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/101-plant-variety-rights-regulations-1988.md) of principal regulations
+## Schedule New Schedule 1 of principal regulations
 
 Reg [3](#DLM286177)
 
@@ -103,6 +114,20 @@ These regulations which come into force on 1 July 1999,—
 - (a) Modify the quantities of seed required to be supplied with applications for grants of plant variety rights in respect of plants of certain varieties; and
 - (b) Add a requirement that applicants supply as well 100 ears of seed with applications for varieties of barley, oats, and wheat.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 3 June 1999.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Plant Variety Rights Amendment Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Plant Variety Rights Act 2022 (2022 No 61): [section 158(2)(a)](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS352273)
