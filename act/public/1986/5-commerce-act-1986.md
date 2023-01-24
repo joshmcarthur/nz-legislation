@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2022-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2022
+**Version as at:** 24 January 2023
 
 **Assent:** 28 April 1986
 
@@ -1749,7 +1749,7 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 - (b) the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070); or
 - (c) the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239); or
 - (d) the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633); or
-- (e) the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md); or
+- (e) the [Plant Variety Rights Act 2022](../2022/61-plant-variety-rights-act-2022.md#LMS352237); or
 - (f) the [Layout Designs Act 1994](../1994/116-layout-designs-act-1994.md#DLM341480).
 
 (3) For the purposes of subsection (2),—
@@ -1765,6 +1765,7 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 - Section 45(2)(a): replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 45(2)(c): substituted, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 45(2)(d): substituted, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
+- Section 45(2)(e): amended, on 24 January 2023, by [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274) of the Plant Variety Rights Act 2022 (2022 No 61).
 - Section 45(3)(a): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 45(3)(c): amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 
@@ -9926,6 +9927,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Plant Variety Rights Act 2022 (2022 No 61): [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274)
 
 Electricity Industry Amendment Act 2022 (2022 No 46): [section 52](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483)
 
