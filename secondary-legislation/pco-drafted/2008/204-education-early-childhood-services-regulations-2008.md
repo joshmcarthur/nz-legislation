@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2023-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2022
+**Version as at:** 1 February 2023
 
 Anand Satyanand, Governor-General
 
@@ -56,6 +56,11 @@ In these regulations, unless the context otherwise requires,—
 
 **all-day licence** means a licence to operate a service that allows a child attending the service to attend for more than 4 hours (in total) on each day the service operates
 
+**applicant**, in relation to an application for a licence to operate a licensed early childhood service, means,—
+
+- (a) if an individual has been granted approval under [section 17](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274559) of the Act to apply for a licence to operate the service, that individual:
+- (b) if an entity has been granted approval under [section 17](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274559) of the Act to apply for a licence to operate the service, an individual who is involved in the governance of the entity
+
 **centre** means an early childhood education and care centre within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **children**, in relation to an early childhood service, means the children attending or participating in the service; and **child** has a corresponding meaning
@@ -72,6 +77,8 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) provides education and care and comfort directly to children in his or her care; and
 - (b) attends to the health and safety of those children
+
+**excluded early childhood service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **home-based service qualification** means, for the purposes of [regulation 44(1)(a)(i)](#DLM1412611) and [Schedule 1A](#LMS700530),—
 
@@ -138,8 +145,10 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **applicant**: inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Regulation 3 **centre**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **early childhood service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **excluded early childhood service**: inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Regulation 3 **existing service**: revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **home-based service qualification**: inserted, on 1 June 2022, by [regulation 4(1)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS524893) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
 - Regulation 3 **licensed early childhood service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -183,10 +192,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Applications for licences and application fees
 
-(1) Every application for a licence must be made, on a form provided by the Secretary for the purpose,—
-
-- (a) by the service provider, where the service provider is 1 individual person; and
-- (b) by 1 individual person on behalf of the service provider, where the service provider is a body corporate or body of persons.
+(1) Every application for a licence must be made by the applicant on a form provided by the Secretary for the purpose.
 
 (2) The application must be accompanied by an application fee of $2,817.50.
 
@@ -195,6 +201,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 5 heading: amended, on 30 July 2021, by [regulation 4(1)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510064) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 5(1): replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Regulation 5(2): inserted, on 30 July 2021, by [regulation 4(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510064) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 5(3): inserted, on 30 July 2021, by [regulation 4(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510064) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 
@@ -214,33 +221,47 @@ In these regulations, unless the context otherwise requires,—
 
 (3) Every application for a licence must be accompanied by evidence satisfactory to the Secretary that—
 
+- (aaa) as applicable,—
+  - (i) the early childhood service is an excluded early childhood service; or
+  - (ii) the individual or entity that intends to operate the early childhood service has been granted approval under [section 17](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274559) of the Act to apply for a licence to operate the service and—
+    - (A) that approval has not expired or been revoked; and
+    - (B) the application is consistent with that approval; and
+    - (C) any conditions imposed on that approval under [section 17A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS729721) of the Act have been satisfied; and
 - (a) the service is likely to comply with the relevant provisions of [Part 2](#DLM1412603); and
-- (b) the individual who is the applicant and every other person described in [regulation 5(1)(b)](#DLM1412558) (ie, every other person who comes within the definition of service provider) is a fit and proper person to be involved in the management of the service.
+- (b) each individual who is an applicant or who is involved in the governance of the proposed service is a fit and proper person to be involved in the governance of the service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(3)(aaa): inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 6(3)(b): replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
 
 <a id="DLM1412561"></a>
 
 #### 7 Applicant must make statutory declaration
 
-Every application must be accompanied by a declaration made by the applicant setting out, in the manner provided in the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), in relation to the applicant and every other person described in [regulation 5(1)(b)](#DLM1412558),—
+Every application must be accompanied by a declaration made by the applicant setting out, in the manner provided in the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), in relation to the applicant and each individual who is involved in the governance of the proposed service,—
 
-- (a) any previous conviction for any offence involving harm to children, violence, or fraud:
-- (b) any history of health problems that may affect the service provider’s ability to comply with—
-  - (i) any conditions of a licence that is issued; or
-  - (ii) any obligations under these regulations:
-- (c) any sum of money (other than a student loan, as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011) owed, or previously owed, to the Crown by—
-  - (i) each of those persons, in connection with the provision or receipt of educational services; or
-  - (ii) any body corporate in which any of those persons were involved in the management, in connection with the provision or receipt of educational services:
-- (d) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298):
-- (e) any prohibition issued under any enactment on acting as a company director:
-- (f) any previous involvement in the provision of education and care services in respect of which—
-  - (i) an application for a licence under these regulations or any of the regulations referred to in [section 319N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (as it read immediately before its repeal) has been refused; or
-  - (ii) a licence issued under any of those regulations has been suspended or cancelled:
-- (g) any other matter the Secretary considers relevant and in respect of which the Secretary requires a declaration.
+- (a) any previous conviction for any offence:
+- (b) any involvement in, or association with, an organisation that has been convicted of an offence:
+- (c) any history of health conditions that may affect the individual’s ability to comply with the Act, these regulations, and any regulations made under [section 636](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171321) of the Act:
+- (d) any property order or personal order under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) to which the person is, or has been, subject:
+- (e) any sum of money owed, or previously owed, to the Crown, including in respect of bodies that the individual has been involved in managing:
+- (f) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298) or the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md):
+- (g) any prohibition on being a director or promoter of, or being concerned or taking part in the management of,—
+  - (i) a company under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or
+  - (ii) any other body corporate:
+- (h) any current or previous role as a governing member of an entity or organisation that became insolvent, including being placed in liquidation, receivership, or voluntary administration:
+- (i) any prohibition against acting as an employer or an officer of an employer under the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) to which the individual is, or has been, subject:
+- (j) any previous involvement in an early childhood service in respect of which—
+  - (i) an application for a licence was refused; or
+  - (ii) a licence was suspended or cancelled:
+- (k) any other matter the Secretary considers relevant and in respect of which the Secretary requires a declaration.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(c): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Regulation 7(f)(i): amended, on 30 July 2021, by [regulation 5](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510065) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 7: replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 
 </details>
 
@@ -248,26 +269,28 @@ Every application must be accompanied by a declaration made by the applicant set
 
 #### 8 Fit and proper persons
 
-For the purpose of determining whether the individual who is the applicant and every other person described in [regulation 5(1)(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service provider, the Secretary may have regard, in relation to all those persons, to all or any of the following matters:
+For the purpose of determining whether the individual who is the applicant and each individual who is involved in the governance of the proposed service is a fit and proper person to be involved in the governance of the proposed service, the Secretary may have regard, in relation to all those individuals, to the following matters:
 
-- (a) any previous conviction for any offence involving harm to children, violence, or fraud:
-- (b) any history of health problems that may affect the service provider’s ability to comply with—
-  - (i) any conditions of a licence that is issued; or
-  - (ii) any obligations under these regulations:
-- (c) any sum of money (other than a student loan, as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011) owed, or previously owed, to the Crown by—
-  - (i) each of those persons, in connection with the provision or receipt of educational services; or
-  - (ii) any body corporate in which any of those persons were involved in the management, in connection with the provision or receipt of educational services:
-- (d) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298):
-- (e) any prohibition issued under any enactment on acting as a company director:
-- (f) any previous involvement in the provision of education and care services in respect of which—
-  - (i) an application for a licence under these regulations or any of the regulations referred to in [section 319N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (as it read immediately before its repeal) has been refused; or
-  - (ii) a licence issued under any of these regulations has been suspended or cancelled:
-- (g) any other matter that the Secretary considers relevant.
+- (a) whether the individual has had a satisfactory Police vet for the purposes of the application:
+- (b) any previous conviction for any offence that the Secretary considers is relevant to providing an early childhood service (for example, an offence involving harm to children, violence, or fraud):
+- (c) any involvement in or association with an organisation that has been convicted of an offence that the Secretary considers is relevant to providing an early childhood service:
+- (d) any history of health conditions that may affect the individual’s ability to comply with the Act, these regulations, and any regulations made under [section 636](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171321) of the Act:
+- (e) any property order or personal order under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) to which the individual is, or has been, subject:
+- (f) any sum of money owed, or previously owed, to the Crown, including in respect of bodies that the individual has been involved in managing:
+- (g) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298) or the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md):
+- (h) any prohibition on being a director or promoter of, or being concerned or taking part in the management of,—
+  - (i) a company under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or
+  - (ii) any other body corporate:
+- (i) any current or previous role as a governing member of an entity or organisation that became insolvent, including being placed in liquidation, receivership, or voluntary administration:
+- (j) any prohibition against acting as an employer or an officer of an employer under the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) to which the individual is, or has been, subject:
+- (k) any previous involvement in an early childhood service in respect of which—
+  - (i) an application for a licence was refused; or
+  - (ii) a licence was suspended or cancelled:
+- (l) any other matter that the Secretary considers relevant.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(c): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Regulation 8(f)(i): amended, on 30 July 2021, by [regulation 6](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510066) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 8: replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 
 </details>
 
@@ -332,7 +355,7 @@ Every application for a licence to operate a home-based education and care servi
 
 - (a) the service complies with the qualifications, ratios, and service-size standard set out in [regulation 44](#DLM1412611) and the premises and facilities standard set out in [regulation 45](#DLM1412618), and if the service is a centre, that the premises and facilities to be used are suitable for use as a centre; and
 - (b) having regard to the information provided by the applicant and any other information the Secretary considers relevant, the service is likely to comply with the curriculum standard set out in [regulation 43](#DLM1412610), the health and safety practices standard set out in [regulation 46](#DLM1412619), and the governance, management, and administration standard set out in [regulation 47](#DLM1412620); and
-- (c) the applicant and every other person described in [regulation 5(1)(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service provider; and
+- (c) the applicant and each individual who is involved in the governance of the proposed service is a fit and proper person to be involved in the governance of the proposed service; and
 - (d) if [regulation 9](#DLM1412564) or [10](#DLM1412565) applies, the application complies with it.
 
 (2) If satisfied that the information contained in the application is complete, the Secretary must take all reasonably practicable steps to ensure that the decision to grant or refuse to grant a probationary licence in respect of the early childhood service is made within 30 working days.
@@ -346,6 +369,7 @@ Every application for a licence to operate a home-based education and care servi
 - Regulation 11(1)(a): amended, on 1 February 2009, by [regulation 6(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808309) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 11(1)(b): amended, on 1 February 2022, by [regulation 7](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510067) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 11(1)(b): amended, on 1 February 2009, by [regulation 6(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808309) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 11(1)(c): replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 
 </details>
 
@@ -370,12 +394,13 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 - (b) the premises and facilities provided by the service provider—
   - (i) comply with the premises and facilities standard set out in [regulation 45](#DLM1412618); and
   - (ii) are suitable for use; and
-- (c) the applicant and every other person described in [regulation 5(1)(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service.
+- (c) the applicant and each individual who is involved in the governance of the service provider is a fit and proper person.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13(a): amended, on 1 February 2009, by [regulation 7(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808310) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 13(b)(i): amended, on 1 February 2009, by [regulation 7(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808310) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 13(c): replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 
 </details>
 
@@ -592,7 +617,10 @@ Every licence must be—
 - (a) that are designed to ensure that the service provider complies with any relevant requirements or conditions imposed by or under any other enactment:
 - (b) limiting the numbers of children, or of children of particular ages, that may attend or participate in the service during all or any specified times:
 - (c) imposing additional requirements about the supervision to be provided to children attending or participating in the service:
-- (d) limiting the use of a defined activity space to a specified number of children while maintaining the minimum space requirements set out in [Schedule 4](#DLM1412645) for each child.
+- (d) limiting the use of a defined activity space to a specified number of children while maintaining the minimum space requirements set out in [Schedule 4](#DLM1412645) for each child:
+- (e) that are consistent with the approval to apply for a licence granted under [section 17](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274559) of the Act:
+- (f) that are a continuation of any conditions on the approval to apply for a licence imposed under [section 17A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS729721) of the Act:
+- (g) in the case of an excluded early childhood service, that relate to the type of excluded early childhood service.
 
 <details><summary>Amendment history</summary>
 
@@ -600,6 +628,9 @@ Every licence must be—
 - Regulation 22(2)(d): revoked, on 1 February 2009, by [regulation 11(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808314) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 22(3): amended, on 1 February 2009, by [regulation 11(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808314) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 22(5)(d): added, on 1 July 2011, by [regulation 8](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773538) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 22(5)(e): inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 22(5)(f): inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 22(5)(g): inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 
 </details>
 
@@ -1774,6 +1805,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
+
 [Education (Early Childhood Services) Amendment Regulations (No 2) 2021](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS524882) (SL 2021/420)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 100](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473430)
@@ -1791,8 +1824,6 @@ Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act
 Education (Update) Amendment Act 2017 (2017 No 20): [section 160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Student Loan Scheme Act 2011 (2011 No 62): [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447)
 
 [Education (Early Childhood Services) Amendment Regulations 2011](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773545) (SR 2011/198)
 
