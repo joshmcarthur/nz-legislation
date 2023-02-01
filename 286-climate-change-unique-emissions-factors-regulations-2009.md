@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Unique Emissions Factors) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2023-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 1 February 2023
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -497,7 +497,7 @@ where—
 
 - (f) calculate the unique emissions factor for the category of coal in accordance with the following formula:
 
-  UEF = EF<sub>P</sub> + (25 × mr<sub>CH4</sub> × t ÷ A)
+  UEF = EF<sub>P</sub> + (28 × mr<sub>CH4</sub> × t ÷ A)
 
   where—
 
@@ -520,7 +520,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(1)(f) formula: amended, on 1 January 2014, by [regulation 5(a)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575310) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Regulation 12(1)(f) formula: amended, on 1 February 2023, by [regulation 19](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759145) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 - Regulation 12(1)(f) formula item EF<sub>P</sub>: amended, on 1 January 2014, by [regulation 5(b)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575310) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
 
 </details>
@@ -609,7 +609,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 - (c) measure the tonnes of steam produced per hour at, or downstream of, each separation point, or if the system has multiple steam transmission lines, then at each mix point; and
 - (d) calculate the emissions factor for each steam separation point or mix point in accordance with the following formula:
 
-  EF<sub>S</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 25)
+  EF<sub>S</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 28)
 
   where—
 
@@ -647,7 +647,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 - (b) have the tests referred to in subclause (1)(b) carried out on each of the samples of the steam condensate by a person or laboratory that is accredited as complying with that subclause; and
 - (c) calculate an emissions factor for the reinjected condensate in accordance with the following formula:
 
-  EF<sub>R</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 25)
+  EF<sub>R</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 28)
 
   where—
 
@@ -667,8 +667,8 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16(1)(d) formula: amended, on 1 January 2014, by [regulation 6(1)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575311) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
-- Regulation 16(2)(c) formula: amended, on 1 January 2014, by [regulation 6(2)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575311) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Regulation 16(1)(d) formula: amended, on 1 February 2023, by [regulation 20(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759146) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Regulation 16(2)(c) formula: amended, on 1 February 2023, by [regulation 20(2)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759146) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 - Regulation 16(3)(a): amended, on 1 January 2018, by [regulation 4](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400518) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
 
 </details>
@@ -687,7 +687,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
   - (ii) standard chemistry titration analysis methods (to determine CO<sub>2</sub> content); and
 - (c) calculate the emissions factor for the 2-phase fluid in accordance with the following formula:
 
-  EF<sub>fluid</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 25)
+  EF<sub>fluid</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 28)
 
   where—
 
@@ -723,7 +723,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 - (b) have the tests referred to in subclause (1)(b) carried out on each of the samples of the single-phase geothermal fluid by a person or laboratory that is accredited as complying with that subclause; and
 - (c) calculate an emissions factor for the reinjected single-phase geothermal fluid in accordance with the following formula:
 
-  EF<sub>T</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 25)
+  EF<sub>T</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 28)
 
   where—
 
@@ -735,8 +735,8 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(1)(c) formula: amended, on 1 January 2014, by [regulation 7(1)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575312) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
-- Regulation 17(2)(c) formula: amended, on 1 January 2014, by [regulation 7(2)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575312) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Regulation 17(1)(c) formula: amended, on 1 February 2023, by [regulation 21(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759147) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Regulation 17(2)(c) formula: amended, on 1 February 2023, by [regulation 21(2)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759147) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
@@ -915,7 +915,7 @@ A waste combustion participant who wishes to apply for approval to use a unique 
 - (b) using the results of the calculations referred to in paragraph (a), estimate representative values of mr<sub>N2O</sub> and mr<sub>CH4</sub> (and if relevant, mr<sub>CO2</sub>) for the measurement period; and
 - (c) calculate the unique emissions factor for the class of fuel, in accordance with the following formula:
 
-  UEF = \[(mr<sub>CO2</sub> × m<sub>NB</sub> × t) + (mr<sub>CH4</sub> × 25 × t) + (mr<sub>N2O</sub> × 298 × t)\] ÷ H
+  UEF = \[(mr<sub>CO2</sub> × m<sub>NB</sub> × t) + (mr<sub>CH4</sub> × 28 × t) + (mr<sub>N2O</sub> × 265 × t)\] ÷ H
 
   where—
 
@@ -944,8 +944,8 @@ A waste combustion participant who wishes to apply for approval to use a unique 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 23(1)(c) formula: amended, on 1 January 2014, by [regulation 8(a)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575313) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
-- Regulation 23(1)(c) formula: amended, on 1 January 2014, by [regulation 8(b)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575313) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Regulation 23(1)(c) formula: amended, on 1 February 2023, by [regulation 22(a)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759148) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Regulation 23(1)(c) formula: amended, on 1 February 2023, by [regulation 22(b)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759148) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
@@ -1009,7 +1009,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
   - (viii) other waste (including plastics, ferrous metals, non-ferrous metals, glass, rubber, rubble, concrete, and potentially hazardous waste); and
 - (c) calculate a unique emissions factor for the class of waste in accordance with the following formula:
 
-  UEF = (1.50 × GW) + (1.80 × NSW) + (1.125 × OPW) + (3.00 × PW) + (0.375 × SSW) + (3.225 × TMW) + (1.80 × TXW)
+  UEF = (1.68 × GW) + (2.016 × NSW) + (1.26 × OPW) + (3.36 × PW) + (0.42 × SSW) + (3.612 × TMW) + (2.016 × TXW)
 
   where—
 
@@ -1038,7 +1038,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 <details><summary>Amendment history</summary>
 
 - Regulation 23B: inserted, on 1 January 2011, by [regulation 8](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252822) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
-- Regulation 23B(c) formula: replaced, on 1 January 2014, by [regulation 9](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575314) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Regulation 23B(c) formula: amended, on 1 February 2023, by [regulation 23](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759150) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
@@ -1448,13 +1448,13 @@ The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue 
 
 | **Types of obligation fuel** | **Emissions factor for CH<sub>4</sub> in tCO<sub>2</sub>e/kl** | **Emissions factor for N<sub>2</sub>O in tCO<sub>2</sub>e/kl** |
 | --- | --- | --- |
-| Regular petrol, as defined in [regulation 4(1)(a)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.017 | 0.014 |
-| Premium petrol, as defined in [regulation 4(1)(b)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632)of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.017 | 0.015 |
-| Automotive diesel and marine diesel, as defined in [regulation 4(1)(c) and (d)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.004 | 0.042 |
-| Aviation spirit, as defined in [regulation 4(1)(e)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.001 | 0.019 |
-| Jet fuel, as defined in [regulation 4(1)(f)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.001 | 0.021 |
-| Light fuel oil, as defined in [regulation 4(1)(g)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.006 | 0.023 |
-| Heavy fuel oil, as defined in [regulation 4(1)(h)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.007 | 0.023 |
+| Regular petrol, as defined in [regulation 4(1)(a)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.018 | 0.013 |
+| Premium petrol, as defined in [regulation 4(1)(b)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.018 | 0.013 |
+| Automotive diesel and marine diesel, as defined in [regulation 4(1)(c) and (d)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.004 | 0.037 |
+| Aviation spirit, as defined in [regulation 4(1)(e)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.002 | 0.017 |
+| Jet fuel, as defined in [regulation 4(1)(f)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.002 | 0.019 |
+| Light fuel oil, as defined in [regulation 4(1)(g)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.008 | 0.020 |
+| Heavy fuel oil, as defined in [regulation 4(1)(h)](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635632) of the Climate Change (Liquid Fossil Fuels) Regulations 2008 | 0.008 | 0.021 |
 
 <a id="DLM2378523"></a>
 
@@ -1483,15 +1483,15 @@ The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue 
 
 | **Fuel type** | **Methane** <br>**(CO<sub>2</sub>e)** | **Nitrous oxide**<br>**(CO<sub>2</sub>e)** | **Aggregate**<br>**(M+N)** | **Unit** |
 | --- | --- | --- | --- | --- |
-| Coal | 0.01663 | 0.4011 | 0.4177 | tCO<sub>2</sub>e/TJ |
-| Natural gas | 0.0316 | 0.0268 | 0.0584 | tCO<sub>2</sub>e/TJ |
-| Waste | 0.789 | 1.255 | 2.044 | tCO<sub>2</sub>e/TJ |
+| Coal | 0.0186 | 0.3567 | 0.3753 | tCO<sub>2</sub>e/TJ |
+| Natural gas | 0.0354 | 0.0238 | 0.0592 | tCO<sub>2</sub>e/TJ |
+| Waste | 0.8837 | 1.1160 | 1.9997 | tCO<sub>2</sub>e/TJ |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 table 1: replaced, on 1 January 2014, by [regulation 12(1)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575318) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Schedule 1 table 1: replaced, on 1 February 2023, by [regulation 24(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759155) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 - Schedule 1 table 2: replaced, on 1 January 2014, by [regulation 12(2)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575318) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
-- Schedule 1 table 4: replaced, on 1 January 2014, by [regulation 12(3)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575318) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Schedule 1 table 4: replaced, on 1 February 2023, by [regulation 24(2)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759155) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
 
