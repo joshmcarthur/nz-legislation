@@ -10,9 +10,9 @@ gazetted: "2013-02-28"
 
 # Commodity Levies (Paua) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/26/en/2018-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/26/en/2023-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2018
+**Version as at:** 1 February 2023
 
 Jerry Mateparae, Governor-General
 
@@ -22,16 +22,16 @@ At Wellington this 25th day of February 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990 (as applied by [section 305](../../../act/public/1996/88-fisheries-act-1996.md#DLM399938) of the Fisheries Act 1996), His Excellency the Governor-General makes the following order, acting—
+Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673) (as applied by [section 305](../../../act/public/1996/88-fisheries-act-1996.md#DLM399938) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister for Primary Industries given in accordance with [sections 5](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227327) and [6](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227329) of the Commodity Levies Act 1990 (as modified by [section 305](../../../act/public/1996/88-fisheries-act-1996.md#DLM399938) of the Fisheries Act 1996).
+- (b) on the recommendation of the Minister for Primary Industries given in accordance with [sections 5](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227327) and [6](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227329) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673)(as modified by [section 305](../../../act/public/1996/88-fisheries-act-1996.md#DLM399938) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)).
 
 **Order**
 
@@ -63,7 +63,7 @@ See Explanatory Note for date of expiry if not already expired or revoked
 
 #### 2A Extension and revocation
 
-This order is extended until the close of 24 February 2024 and, unless further extended or sooner revoked, is revoked on that date.
+This order is extended until the close of 24 February 2029 and, unless further extended or sooner revoked, is revoked at the close of that date.
 
 2024-02-25
 
@@ -71,9 +71,15 @@ This order is extended until the close of 24 February 2024 and, unless further e
 
 Period in force extended under s 13(2) of Commodity Levies Act 1990, so original (cl 2) amends note closed off.
 
+2029-02-25
+
+[Commodity Levies (Paua) Order 2013](#DLM5028521)
+
+Period in force extended by cl 4 of the Commodity Levies (Paua) Amendment Order 2022, earlier ED entry closed off
+
 <details><summary>Amendment history</summary>
 
-- Clause 2A: inserted, on 1 February 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/296-commodity-levies-paua-amendment-order-2017.md) of the Commodity Levies (Paua) Amendment Order 2017 (LI 2017/296).
+- Clause 2A: replaced, on 1 February 2023, by [clause 4](../2022/305-commodity-levies-paua-amendment-order-2022.md#LMS782582) of the Commodity Levies (Paua) Amendment Order 2022 (SL 2022/305).
 
 </details>
 
@@ -94,7 +100,7 @@ In this order, unless the context otherwise requires,—
 **levy year** means,—
 
 - (a) for the first levy year, the period starting on 1 April 2013 and ending on 30 September 2013:
-- (b) for the last levy year, the period starting on 1 October 2023 and ending on 24 February 2024:
+- (b) for the last levy year, the period starting on 1 October 2028 and ending on 24 February 2029:
 - (c) in every other case, a 1-year period starting on 1 October and ending on 30 September
 
 **mediator** means—
@@ -116,7 +122,7 @@ In this order, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Clause 3 **levy year** paragraph (b): amended, on 1 February 2018, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/296-commodity-levies-paua-amendment-order-2017.md) of the Commodity Levies (Paua) Amendment Order 2017 (LI 2017/296).
+- Clause 3 **levy year** paragraph (b): amended, on 1 February 2023, by [clause 5](../2022/305-commodity-levies-paua-amendment-order-2022.md#LMS782584) of the Commodity Levies (Paua) Amendment Order 2022 (SL 2022/305).
 
 </details>
 
@@ -318,10 +324,11 @@ PIC must—
 
 #### 20 Remuneration of persons conducting compliance audit
 
-A person appointed as an auditor under [section 15](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227341) of the Act must be remunerated by PIC at a rate determined by the Minister of Fisheries after consultation with PIC.
+A person appointed as an auditor under [section 15](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227341) of the Act must be remunerated by PIC at a rate determined by the Minister for Oceans and Fisheries after consultation with PIC.
 
 <details><summary>Amendment history</summary>
 
+- Clause 20: amended, on 1 February 2023, by [clause 6](../2022/305-commodity-levies-paua-amendment-order-2022.md#LMS782585) of the Commodity Levies (Paua) Amendment Order 2022 (SL 2022/305).
 - Clause 20: amended, on 1 February 2018, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/296-commodity-levies-paua-amendment-order-2017.md) of the Commodity Levies (Paua) Amendment Order 2017 (LI 2017/296).
 
 </details>
@@ -453,25 +460,29 @@ Each party must pay its own costs in relation to the mediation.
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 28 February 2013.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Paua) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the Commodity Levies (Paua) Order 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Commodity Levies (Paua) Amendment Order 2022](../2022/305-commodity-levies-paua-amendment-order-2022.md#LMS782575) (SL 2022/305)
 
 [Commodity Levies (Paua) Amendment Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/296-commodity-levies-paua-amendment-order-2017.md) (LI 2017/296)
 
