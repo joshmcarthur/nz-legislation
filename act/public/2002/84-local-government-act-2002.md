@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2023-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 1 February 2023
 
 **Assent:** 24 December 2002
 
@@ -4131,14 +4131,9 @@ If a local authority carries out consultation in relation to an amendment to a l
 
 (6) A local authority must, within 1 month after the adoption of its annual report, make the report and the summary prepared under subsection (4)(b) publicly available.
 
-**Extension of time limits for 2020/21 and 2021/22 reports**
+(7) *\[Repealed\]*
 
-(7) Despite the time limit in subsection (3),—
-
-- (a) in relation to the financial year ending with 30 June 2021, the report referred to in that subsection must be completed and adopted no later than the close of 31 December 2021; and
-- (b) in relation to the financial year ending with 30 June 2022, the report referred to in that subsection must be completed and adopted no later than the close of 31 December 2022.
-
-(8) Subsection (7), the heading above it, and this subsection are repealed at the close of 31 January 2023.
+(8) *\[Repealed\]*
 
 1974 No 66 [s 223E(1), (2), (14), (15)(c)](../1974/66-local-government-act-1974.md#DLM419610)
 
@@ -4152,9 +4147,9 @@ See section 98(8) (inserted on 13 July 2021).
 
 - Section 98(2)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 98(6): replaced, on 21 March 2019, by [section 20](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49065) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
-- Section 98(7) heading: inserted, on 13 July 2021, by [section 7](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517873) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
-- Section 98(7): inserted, on 13 July 2021, by [section 7](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517873) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
-- Section 98(8): inserted, on 13 July 2021, by [section 7](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517873) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
+- Section 98(7) heading: repealed, on the close of 31 January 2023, by [section 98(8)](#DLM172354).
+- Section 98(7): repealed, on the close of 31 January 2023, by [section 98(8)](#DLM172354).
+- Section 98(8): repealed, on the close of 31 January 2023, by [section 98(8)](#DLM172354).
 
 </details>
 
@@ -22032,8 +22027,6 @@ Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matari
 
 Water Services Act 2021 (2021 No 36): [Part 5](../2021/36-water-services-act-2021.md#LMS374988)
 
-Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29): [Part 2](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517874)
-
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 77](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290598), [78](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464705)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -22148,6 +22141,6 @@ Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 48(1)(b)](
 
 Local Government (Tauranga City Council) Order 2003 (SR 2003/275): [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811)
 
-Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203),[67(6)](#DLM171897), [67A(2)](#LMS400392), [83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253), [98A(2)](#LMS402327), [160B(3)](#LMS350266), Schedule 1AA [clause 24](#LMS350281), Schedule 7 [clause 25B(7)](#LMS328875)
+Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203),[67(6)](#DLM171897), [67A(2)](#LMS400392), [83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253), [98(8)](#DLM172354), [98A(2)](#LMS402327), [160B(3)](#LMS350266), Schedule 1AA [clause 24](#LMS350281), Schedule 7 [clause 25B(7)](#LMS328875)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
