@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2022-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2023-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2022
+**Version as at:** 13 February 2023
 
 Silvia Cartwright, Governor-General
 
@@ -1914,6 +1914,73 @@ A consumer credit contract is exempt from the application of [section 26B(2)(a)]
 
 </details>
 
+<a id="LMS816621"></a>
+
+#### 18I Exemptions from affordability assessment requirements for emergency relief
+
+(1) This regulation applies to a contract if—
+
+**Emergency**
+
+- (a) the borrower has experienced, is experiencing, or reasonably expects to experience negative effects from the flooding or other weather-related damage that occurred or occurs in the upper North Island in January and February 2023; and
+
+**Relief**
+
+- (b) the borrower is an existing customer of the lender and the purpose of the credit to be provided under the contract is to address those negative effects; and
+- (c) the contract is an overdraft or home loan—
+  - (i) that is entered into before the close of 31 March 2023 with a total credit limit of no more than $10,000; or
+  - (ii) in respect of which a material change is made before the close of 31 March 2023 to increase a credit limit by no more than $10,000; and
+
+**Period over which credit is provided**
+
+- (d) the maximum term of the contract, or the period specified in the contract within which the additional credit provided under the contract in reliance on this exemption must be repaid, is—
+  - (i) 12 months in the case of a revolving credit contract; or
+  - (ii) a period that is reasonable in any other case; and
+
+**Miscellaneous**
+
+- (e) the lender has not previously relied on the exemption in this regulation in respect of the borrower for the purpose of addressing the negative effects of the emergency referred to in this subclause; and
+- (f) the lender has made reasonable inquiries and is satisfied that no other lender has previously relied on the exemption in this regulation in respect of the borrower for that purpose.
+
+**Exemption**
+
+(2) A lender is exempt from the application of [section 9C(3)(a)(ii) and (4)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act in respect of a consumer credit contract to which this regulation applies.
+
+**Conditions of exemption**
+
+(3) The exemption in subclause (2) is subject to the conditions that—
+
+- (a) the lender must at all times comply with the provisions of the Responsible Lending Code that relate to the lender responsibilities in [section 9C(2)(a)(iii), (3)(c), (3)(d), and (4)(c)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act, as if that Code were binding; and
+- (b) before, or as soon as reasonably practicable after, the contract is entered into or materially changed, the lender must provide information to the borrower that hardship assistance is available if the borrower is experiencing, or reasonably expects to experience, any repayment difficulties or is at risk of hardship; and
+- (c) if, after the contract is entered into or materially changed, the lender becomes aware that the borrower is experiencing, or reasonably expects to experience, any repayment difficulties or is at risk of hardship, the lender must provide information, as soon as practicable, to the borrower that hardship assistance is available; and
+- (d) if the borrower at any time requests hardship assistance in respect of the obligations that arise under the contract,—
+  - (i) the lender must make reasonable inquiries into whether it is likely that the borrower is able to comply with their obligations under the contract at the time the assistance is requested without suffering substantial hardship; and
+  - (ii) if it is not, the lender must provide relief that is sufficient to avoid the borrower suffering substantial hardship as a result of making the payments under the contract, for example, by refinancing the credit contract on affordable terms, granting interest relief, or reducing the debt owing; and
+  - (iii) the lender must provide that relief in compliance with the lender responsibility principles (*see* [section 9C](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act); and
+  - (iv) the lender must provide that relief irrespective of whether the borrower’s request is, or may be treated as, also an application for relief under [section 55](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213108) of the Act; and
+- (e) the information required by paragraphs (b) and (c) must summarise the effects of all of the conditions required by this subclause in a clear, concise, and intelligible manner.
+
+(4) In this regulation,—
+
+**borrower** has the meaning in [section 9B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501304) of the Act and includes any debtor as that term is defined in the Act
+
+**existing customer** means a person that is already a party to, or guarantor of, a consumer credit contract with the lender, or a person that has a transactional account with the lender, before the lender relies on this exemption for the purpose of addressing the negative effects of the emergency referred to in subclause (1)
+
+**material change** has the same meaning as in [section 9C(8)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act
+
+**upper North Island** means a place, or places, in all or any of the following regions:
+
+- (a) Auckland:
+- (b) Bay of Plenty:
+- (c) Northland:
+- (d) Waikato.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18I: inserted, on 13 February 2023, by [regulation 4](../2023/7-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS816480) of the Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations 2023 (SL 2023/7).
+
+</details>
+
 ### Other circumstances in which section 26A of Act (disclosure of transfer of rights of creditor) not to apply
 
 <details><summary>Amendment history</summary>
@@ -2496,6 +2563,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations 2023](../2023/7-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS816465) (SL 2023/7)
 
 [Credit Contracts and Consumer Finance Amendment Regulations 2022](../2022/177-credit-contracts-and-consumer-finance-amendment-regulations-2022.md#LMS697206) (SL 2022/177)
 
