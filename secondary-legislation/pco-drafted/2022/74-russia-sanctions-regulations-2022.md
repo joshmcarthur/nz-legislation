@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2023-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2022
+**Version as at:** 17 February 2023
 
 Cindy Kiro, Governor-General
 
@@ -913,6 +913,7 @@ Part 5 subpart 1
 | Internet Research Agency | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Irkut Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Irkutsk Aviation Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Islamic Revolutionary Guard Corps Research and Self-Sufficiency Jihad Organization | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Izhevsk Unmanned Systems Research and Production Associated Limited Liability Company | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint Stock Company All-Russian Research Institute Signal | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint-Stock Company Almaz-Antey Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -978,12 +979,14 @@ Part 5 subpart 1
 | Oboronnye Initsiativy | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oboronprom | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | ODK-UMPO Engine Building Enterprise | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Oje Parvaz Mado Nafar Company | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | OKB TSP Scientific Production Limited Liability Company (OKB TSP) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Open Joint Stock Company KB Radar-Managing Company Holding Radar System | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Open Joint Stock Company Khabarovsk Radio Engineering Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Open Joint Stock Company Moscow Machine Building Plant Avangard | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Open Joint Stock Company Start Scientific and Production Enterprise Named After A. Yaskin | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oplot Battalion | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Paravar Pars Company | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Peleng JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | PJSC Beriev Aircraft Company | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | POLYUS Research Institute of M.F. Stelmakh Joint Stock Company (Shvabe) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1030,6 +1033,7 @@ Part 5 subpart 1
 | Sukhoi Civil Aircraft | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Tactical Missiles Corporation Joint Stock Company | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Task Force Rusich | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| The entity known as “Design and Manufacturing of Aircraft Engines” | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | The entity known as “Luhansk Guard” | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Transneft | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Tupolev JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1047,6 +1051,7 @@ Part 5 subpart 1
 | *Part 2: Individuals* |  |
 | Vladimir Vladimirovich Putin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 |  |  |
+| Abdollah Mehrabi | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aelita Leonidovna Mamokova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Airat Mintimerovich Shaimiev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alan Valerievich Lushnikov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1213,6 +1218,7 @@ Part 5 subpart 1
 | German Borisovich Khan | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | God Semenovich Nisanov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Halina Rodionovna Lukashenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Hamid Vahedi | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Herman Oskarovich Gref | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Albertovich Kesaev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Alexandrovich Putin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1369,6 +1375,7 @@ Part 5 subpart 1
 | Sergey Vladimirovich Yeliseyev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergey Yurevich Kuzovlev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergey Yurievich Kozyakov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Seyed Hojjatollah Qureishi | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Stanislav Sergeyevich Chemezov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Svetlana Anatolievna Malakhova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Svetlana Georgiyevna Zamlelova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1450,6 +1457,7 @@ Part 5 subpart 1
 | Yevgeniya Vitalyevna Nezhdanova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Yevgeny Viktorovich Prigozhin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Yevheniy Vitalyevich Balitsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Yousef Aboutalebi | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Yunus-Bek Bamatgireyevich Eukurov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Yuri Alekseievich Solovyov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Yuri Borisovich Slyusar | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1487,6 +1495,8 @@ Part 5 subpart 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 17 February 2023, by [regulation 4](../2023/8-russia-sanctions-amendment-regulations-2023.md#LMS814190) of the Russia Sanctions Amendment Regulations 2023 (SL 2023/8).
+- Schedule 2: amended, on 17 February 2023, by [regulation 5](../2023/8-russia-sanctions-amendment-regulations-2023.md#LMS814191) of the Russia Sanctions Amendment Regulations 2023 (SL 2023/8).
 - Schedule 2: amended, on 14 December 2022, by [regulation 4](327-russia-sanctions-amendment-regulations-no-15-2022.md#LMS796741) of the Russia Sanctions Amendment Regulations (No 15) 2022 (SL 2022/327).
 - Schedule 2: amended, on 14 December 2022, by [regulation 5](327-russia-sanctions-amendment-regulations-no-15-2022.md#LMS796742) of the Russia Sanctions Amendment Regulations (No 15) 2022 (SL 2022/327).
 - Schedule 2: amended, on 13 December 2022, by [regulation 8](326-russia-sanctions-amendment-regulations-no-14-2022.md#LMS795897) of the Russia Sanctions Amendment Regulations (No 14) 2022 (SL 2022/326).
@@ -2456,6 +2466,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Russia Sanctions Amendment Regulations 2023](../2023/8-russia-sanctions-amendment-regulations-2023.md#LMS814184) (SL 2023/8)
 
 [Russia Sanctions Amendment Regulations (No 15) 2022](327-russia-sanctions-amendment-regulations-no-15-2022.md#LMS796735) (SL 2022/327)
 
