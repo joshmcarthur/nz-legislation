@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-02-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 20 February 2023
 
 **Assent:** 20 December 1994
 
@@ -5062,10 +5062,6 @@ and shall retain all such records for a period of at least 7 years after the end
 
 (4) The Commissioner must notify an individual affected when an assessment is treated as having been made under subsection (2) or (3).
 
-**Flowchart 2: Process for writing off amounts of tax to pay**
-
-![Flowchart 2 Process for writing off amounts of tax to pay](166-tax-administration-act-1994/taasec22igraph1.jpg)
-
 <details><summary>Amendment history</summary>
 
 - Section 22I: inserted, on 1 April 2019, by [section 16(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) (and see [section 16(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -5100,6 +5096,10 @@ and shall retain all such records for a period of at least 7 years after the end
 **Consultation**
 
 (4) Before the Minister makes a recommendation under subsection (3), a consultative process must be undertaken that includes the distribution of the proposed amendments to [schedule 8](#LMS198013) to persons or representatives of persons that it is considered reasonable to consult for the purposes of this section.
+
+**Flowchart 2: Process for writing off amounts of tax to pay**
+
+![Flowchart 2 Process for writing off amounts of tax to pay](166-tax-administration-act-1994/taasec22jgraph1.jpg)
 
 **Example**
 
@@ -7744,6 +7744,7 @@ A person who is entitled to a research and development tax credit must file a re
 <details><summary>Amendment history</summary>
 
 - Section 33E: inserted, on 1 April 2019, by [section 27](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110341) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 33E: deadline to file supplementary return extended to 31 March 2023, on 20 February 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817321) (and see [clauses 4(1)](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817321) and [5](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817322) for application) of the Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023 (SL 2023/11).
 
 </details>
 
@@ -9975,6 +9976,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 <details><summary>Amendment history</summary>
 
 - Section 68CB: replaced, on 1 April 2020, by [section 45](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110369) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CB: deadline to submit application for approval, or variation of approval, extended to 31 March 2023, on 20 February 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817321) (and see [clauses 4(1)](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817321) and [5](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817322) for application) of the Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023 (SL 2023/11).
 - Section 68CB(1)(d): deadline to submit a notice extended to 30 April 2023, on 1 September 2022, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2022/244-tax-administration-extension-of-notification-deadline-for-research-and.md#LMS738825) (and see [clause 3(1)](../../../secondary-legislation/pco-drafted/2022/244-tax-administration-extension-of-notification-deadline-for-research-and.md#LMS738825) for application) of the Tax Administration (Extension of Notification Deadline for Research and Development Tax Credits) Order 2022 (SL 2022/244).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by [section 195(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by [section 195(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -10026,6 +10028,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 <details><summary>Amendment history</summary>
 
 - Section 68CC: replaced, on 1 April 2020, by [section 45](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110369) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CC: deadline to submit application for approval, or variation of approval, extended to 31 March 2023, on 20 February 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817321) (and see [clauses 4(1)](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817321) and [5](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817322) for application) of the Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023 (SL 2023/11).
 - Section 68CC(2)(a): repealed, on 1 April 2020, by [section 207(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260316) (and see [section 207(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260316) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 68CC(2)(b)(iv): amended (with effect on 1 April 2020), on 30 March 2021, by [section 164(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) (and see [section 164(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 68CC(3): amended (with effect on 1 April 2020), on 30 March 2022, by [section 196(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS627597) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -17347,33 +17350,6 @@ Except where a tax law provides otherwise, interest payable by a taxpayer to the
 
 (2) In this section, a reference to an instalment classified by the alphanumeric designations A to F1 is a reference to an instalment date in the table in [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249), Part A of the Income Tax Act 2007 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
 
-**Example**
-
-**Example**
-
-**Section 120KD**
-
-Mr Yellow, who has a March balance date, decides to change to a May balance date. The transitional year is 14 months long. He starts business on 31 July, estimating provisional tax at $15,000 for the income year. At the end of the year, Mr Yellow's residual income tax is $20,000. He is not subject to GST.
-
-![Figure illustrating example above](166-tax-administration-act-1994/taxs120kc.jpg)
-
-Instalments in transitional year: 28th day of 5th, 9th, and 13th months after balance date, and final instalment on 28th day of month following final month in transitional year (s MB 20(2) and Schedule 13, Part B Income Tax Act 2004). But first business day falls within 30 days of the date that would be the first instalment, 28 August (s MB 20(4)(a) of that Act), so no instalment is due. The April instalment only is due on 7 May.
-
-Amounts payable on the instalment dates are calculated under s MB 22 of that Act.
-
-- First instalment due 15 January: $15,000 × 4/14 = $4,285
-- Second instalment due 7 May: $15,000 × 8/14 − $4,285 = $4,286
-- Final instalment due 28 June: $15,000 − $8,571 = $6,429.
-
-Three interest start dates apply: 16 January, 8 May, and 29 June (s 120KD(2)).
-
-- First instalment 15 January on RIT: $20,000 × 4/14 = $5,714
-  - interest payable from 16 January on: ($5,714 − $4,285) = $1,429
-- Second instalment 7 May on RIT: $20,000 × 4/14 = $5,714
-  - interest payable from 8 May on: ($5,714 − $4,286) = $1,428
-- Final instalment 28 June on RIT: $20,000 − ($5,714 + $5,714) = $8,572
-  - interest payable from 29 June on RIT: ($8,572 − $6,429) = $2,143.
-
 <details><summary>Amendment history</summary>
 
 - Section 120KC: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 243(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370418) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -17415,28 +17391,28 @@ residual income tax × instalment period ÷ months in transitional year.
 
 **Example**
 
-**Section 120KE**
+**Section 120KD**
 
-Dr Beige starts the income year (March balance date) using a GST ratio to determine the amount of provisional tax payable. He makes payments in June and August. On 10 September 2007, Dr Beige decides to change his determination method. He must then estimate his residual income tax for the income year (s MB 17(5) Income Tax Act 2004), and pay 2 instalments under the estimation method on instalment dates D and F (s MB 6(5) of that Act). Dr Beige provides a return for the income year that shows residual income tax of $30,000.
+Mr Yellow, who has a March balance date, decides to change to a May balance date. The transitional year is 14 months long. He starts business on 31 July, estimating provisional tax at $15,000 for the income year. At the end of the year, Mr Yellow's residual income tax is $20,000. He is not subject to GST.
 
-Four interest start dates apply:
+![Figure illustrating example above](166-tax-administration-act-1994/taxs120kd.jpg)
 
-- for credit interest, the interest start date is 11 September 2007 (s 120KE(6)):
-- for debit interest, the interest start dates are:
-  - 11 September for unpaid instalments under the GST ratio method (s 120KE(7))
-  - 16 January 2008 for unpaid instalments under estimation method (s 120C(1)(a)(i)(A))
-  - 8 May 2008 for unpaid instalments under estimation method (s 120C(1)(a)(i)(A)).
+Instalments in transitional year: 28th day of 5th, 9th, and 13th months after balance date, and final instalment on 28th day of month following final month in transitional year (s MB 20(2) and Schedule 13, Part B Income Tax Act 2004). But first business day falls within 30 days of the date that would be the first instalment, 28 August (s MB 20(4)(a) of that Act), so no instalment is due. The April instalment only is due on 7 May.
 
-![Figure illustrating example above](166-tax-administration-act-1994/taxs120kdg2.jpg)
+Amounts payable on the instalment dates are calculated under s MB 22 of that Act.
 
-Files return for year and RIT is $30,000
+- First instalment due 15 January: $15,000 × 4/14 = $4,285
+- Second instalment due 7 May: $15,000 × 8/14 − $4,285 = $4,286
+- Final instalment due 28 June: $15,000 − $8,571 = $6,429.
 
-Balance is $25,500 ($30,000 − $4,500)
+Three interest start dates apply: 16 January, 8 May, and 29 June (s 120KD(2)).
 
-Estimation instalments: interest calculated on unpaid tax of:
-
-- on 16 Jan 2008 on $9,750 ($12,750 − $3,000) (s 120C(2)(b))
-- on 8 May 2008 on $9,750 ($12,750 − $3,000) (s 120C(2)(b)).
+- First instalment 15 January on RIT: $20,000 × 4/14 = $5,714
+  - interest payable from 16 January on: ($5,714 − $4,285) = $1,429
+- Second instalment 7 May on RIT: $20,000 × 4/14 = $5,714
+  - interest payable from 8 May on: ($5,714 − $4,286) = $1,428
+- Final instalment 28 June on RIT: $20,000 − ($5,714 + $5,714) = $8,572
+  - interest payable from 29 June on RIT: ($8,572 − $6,429) = $2,143.
 
 <details><summary>Amendment history</summary>
 
@@ -17495,6 +17471,33 @@ Estimation instalments: interest calculated on unpaid tax of:
 - (b) for the period of the tax year in which they estimate their provisional tax, from whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date.
 
 (8) In this section, a reference to an instalment classified by the alphanumeric designations A to F1 is a reference to a date in the table in [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249), Part A of the Income Tax Act 2007 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
+
+**Example**
+
+**Example**
+
+**Section 120KE**
+
+Dr Beige starts the income year (March balance date) using a GST ratio to determine the amount of provisional tax payable. He makes payments in June and August. On 10 September 2007, Dr Beige decides to change his determination method. He must then estimate his residual income tax for the income year (s MB 17(5) Income Tax Act 2004), and pay 2 instalments under the estimation method on instalment dates D and F (s MB 6(5) of that Act). Dr Beige provides a return for the income year that shows residual income tax of $30,000.
+
+Four interest start dates apply:
+
+- for credit interest, the interest start date is 11 September 2007 (s 120KE(6)):
+- for debit interest, the interest start dates are:
+  - 11 September for unpaid instalments under the GST ratio method (s 120KE(7))
+  - 16 January 2008 for unpaid instalments under estimation method (s 120C(1)(a)(i)(A))
+  - 8 May 2008 for unpaid instalments under estimation method (s 120C(1)(a)(i)(A)).
+
+![Figure illustrating example above](166-tax-administration-act-1994/taxs120ke.jpg)
+
+Files return for year and RIT is $30,000
+
+Balance is $25,500 ($30,000 − $4,500)
+
+Estimation instalments: interest calculated on unpaid tax of:
+
+- on 16 Jan 2008 on $9,750 ($12,750 − $3,000) (s 120C(2)(b))
+- on 8 May 2008 on $9,750 ($12,750 − $3,000) (s 120C(2)(b)).
 
 <details><summary>Amendment history</summary>
 
@@ -29769,6 +29772,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817314) (SL 2023/11)
 
 Tax Administration (COVID-19 Response Variations) Order 2022 (SL 2022/245): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/245-tax-administration-covid-19-response-variations-order-2022.md)
 
