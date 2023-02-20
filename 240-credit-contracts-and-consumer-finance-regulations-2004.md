@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2023-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2023-02-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2023
+**Version as at:** 20 February 2023
 
 Silvia Cartwright, Governor-General
 
@@ -1922,7 +1922,7 @@ A consumer credit contract is exempt from the application of [section 26B(2)(a)]
 
 **Emergency**
 
-- (a) the borrower has experienced, is experiencing, or reasonably expects to experience negative effects from the flooding or other weather-related damage that occurred or occurs in the upper North Island in January and February 2023; and
+- (a) the borrower has experienced, is experiencing, or reasonably expects to experience negative effects from the flooding or other weather-related damage that occurred or occurs in specified areas of the North Island in January and February 2023; and
 
 **Relief**
 
@@ -1968,16 +1968,22 @@ A consumer credit contract is exempt from the application of [section 26B(2)(a)]
 
 **material change** has the same meaning as in [section 9C(8)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act
 
-**upper North Island** means a place, or places, in all or any of the following regions:
+**specified areas of the North Island** means a place, or places, in all or any of the following regions or districts:
 
 - (a) Auckland:
 - (b) Bay of Plenty:
-- (c) Northland:
-- (d) Waikato.
+- (c) Gisborne:
+- (d) Hawke’s Bay:
+- (e) Northland:
+- (f) Tararua:
+- (g) Waikato region.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 18I: inserted, on 13 February 2023, by [regulation 4](../2023/7-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS816480) of the Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations 2023 (SL 2023/7).
+- Regulation 18I(1)(a): amended, on 20 February 2023, by [regulation 4(1)](../2023/9-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS817426) of the Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations (No 2) 2023 (SL 2023/9).
+- Regulation 18I(4) **specified areas of the North Island**: inserted, on 20 February 2023, by [regulation 4(3)](../2023/9-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS817426) of the Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations (No 2) 2023 (SL 2023/9).
+- Regulation 18I(4) **upper North Island**: revoked, on 20 February 2023, by [regulation 4(2)](../2023/9-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS817426) of the Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations (No 2) 2023 (SL 2023/9).
 
 </details>
 
@@ -2563,6 +2569,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations (No 2) 2023](../2023/9-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS817417) (SL 2023/9)
 
 [Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations 2023](../2023/7-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS816465) (SL 2023/7)
 
