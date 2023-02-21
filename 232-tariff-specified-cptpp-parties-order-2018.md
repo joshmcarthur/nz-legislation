@@ -10,9 +10,9 @@ gazetted: "2018-11-15"
 
 # Tariff (Specified CPTPP Parties) Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/232/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/232/en/2023-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2022
+**Version as at:** 21 February 2023
 
 Patsy Reddy, Governor-General
 
@@ -52,6 +52,7 @@ The following countries that are parties to the Comprehensive and Progressive Ag
 
 - (a) Australia:
 - (b) Canada:
+- (ba) Chile:
 - (c) Japan:
 - (ca) Malaysia:
 - (d) Mexico:
@@ -61,6 +62,7 @@ The following countries that are parties to the Comprehensive and Progressive Ag
 
 <details><summary>Amendment history</summary>
 
+- Clause 3(ba): inserted, on 21 February 2023, by [clause 4](../2023/5-tariff-specified-cptpp-partieschile-amendment-order-2023.md#LMS812936) of the Tariff (Specified CPTPP Parties—Chile) Amendment Order 2023 (SL 2023/5).
 - Clause 3(ca): inserted, on 29 November 2022, by [clause 4](../2022/283-tariff-specified-cptpp-partiesmalaysia-amendment-order-2022.md#LMS772220) of the Tariff (Specified CPTPP Parties—Malaysia) Amendment Order 2022 (SL 2022/283).
 - Clause 3(da): inserted, on 19 September 2021, by [clause 4](../2021/212-tariff-specified-cptpp-partiesperu-amendment-order-2021.md#LMS533155) of the Tariff (Specified CPTPP Parties—Peru) Amendment Order 2021 (LI 2021/212).
 - Clause 3(f): inserted, on 14 January 2019, by [clause 4](264-tariff-specified-cptpp-partiesviet-nam-amendment-order-2018.md#LMS140859) of the Tariff (Specified CPTPP Parties—Viet Nam) Amendment Order 2018 (LI 2018/264).
@@ -90,6 +92,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Tariff (Specified CPTPP Parties—Chile) Amendment Order 2023](../2023/5-tariff-specified-cptpp-partieschile-amendment-order-2023.md#LMS812930) (SL 2023/5)
 
 [Tariff (Specified CPTPP Parties—Malaysia) Amendment Order 2022](../2022/283-tariff-specified-cptpp-partiesmalaysia-amendment-order-2022.md#LMS772214) (SL 2022/283)
 
