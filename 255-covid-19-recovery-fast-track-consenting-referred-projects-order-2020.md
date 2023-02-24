@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 February 2023
+**Version as at:** 24 February 2023
 
 Patsy Reddy, Governor-General
 
@@ -12486,6 +12486,213 @@ The Minister has accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes; and
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS819372"></a>
+
+## Schedule 65 Glen Innes to Tāmaki Drive Shared Path
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 65: inserted, on 24 February 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023 (SL 2023/15).
+
+</details>
+
+<a id="LMS819357"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 February 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023 (SL 2023/15).
+
+</details>
+
+<a id="LMS819359"></a>
+
+#### 1 Name of project
+
+The name of the project is the Glen Innes to Tāmaki Drive Shared Path project (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 65 clause 1: inserted, on 24 February 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023 (SL 2023/15).
+
+</details>
+
+<a id="LMS819360"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Auckland Transport.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 65 clause 2: inserted, on 24 February 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023 (SL 2023/15).
+
+</details>
+
+<a id="LMS819361"></a>
+
+#### 3 Description of project
+
+The scope of the project is to do the following on land at Ōrākei, Auckland:
+
+- (a) construct a shared pedestrian and cycle path (to form part of the Glen Innes to Tāmaki Drive shared path) that—
+  - (i) starts at Ngāpipi Road (in the vicinity of Whakatakataka Reserve); and
+  - (ii) runs through Whakatakataka Reserve; and
+  - (iii) runs above the foreshore and water of Hobson Bay; and
+  - (iv) continues over Pourewa Creek; and
+  - (v) ends at the southern end of Pourewa Creek Bridge (Ōrākei Road):
+- (b) construct or install structures associated with the shared pedestrian and cycle path and its construction.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 65 clause 3: inserted, on 24 February 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023 (SL 2023/15).
+
+</details>
+
+<a id="LMS819362"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) carrying out earthworks (including earthworks that disturb potentially contaminated soils) on—
+  - (i) land outside the coastal marine area; and
+  - (ii) land in the coastal marine area (including a natural wetland):
+- (b) discharging contaminants into water, onto or into land, or into the air:
+- (c) removing mangroves and other vegetation, including in the coastal marine area:
+- (d) carrying out underwater blasting, impact and vibratory piling, and marine seismic surveys in the coastal marine area:
+- (e) occupying the common marine and coastal area:
+- (f) constructing a shared pedestrian and cycle path that includes the following structures on or in, or above the water of, the coastal marine area:
+  - (i) a boardwalk (including viewing platforms and a bridge):
+  - (ii) supporting piles:
+- (g) constructing temporary structures to facilitate construction, including—
+  - (i) a temporary causeway in the coastal marine area; and
+  - (ii) ramps:
+- (h) constructing or installing other structures, including signage, cultural interpretation structures, outdoor seating, lighting, and other public amenities:
+- (i) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (h); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS819361) of this schedule.
+
+**Example**
+
+**Guidance note**
+
+It is possible that the following overlays under the Auckland Unitary Plan (the **AUP**) will apply to the activities referred to in this clause:
+
+- Significant Ecological Areas Overlay (*see* D9 in Chapter D of the AUP):
+- Outstanding Natural Features Overlay (*see* D10 in Chapter D of the AUP):
+- Sites and Places of Significance to Mana Whenua Overlay (*see* D21 in Chapter D of the AUP).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 65 clause 4: inserted, on 24 February 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023 (SL 2023/15).
+
+</details>
+
+<a id="LMS819365"></a>
+
+#### 5 Approximate geographical location
+
+(1) The project will occur on land (the **project site**) at Ōrākei, Auckland at Ngāpipi Road, at Whakatakataka Reserve, above the foreshore and water of Hobson Bay, above Pourewa Creek, at Ōrākei Road (in the vicinity of Pourewa Creek Bridge), and at Ōrākei Station park and ride facility.
+
+(2) The project site is generally shown marked as a thick grey line at Attachment 3 of the section 17 report.
+
+(3) The project site includes land within the coastal marine area.
+
+(4) In this clause, **section 17 report** means the report, on the application for referral of the project, that was obtained under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 65 clause 5: inserted, on 24 February 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023 (SL 2023/15).
+
+</details>
+
+<a id="LMS819366"></a>
+
+#### 6 Further information to be submitted
+
+The following information must be submitted to the panel with any consent application or notice of requirement relating to the project (in addition to the information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) an assessment of—
+  - (i) the effects of the activities involved in the project, and of the shared path, on ecology in or in the vicinity of the project site (including effects on the ecology of significant ecological areas referred to in D9 of Chapter D of the Auckland Unitary Plan); and
+  - (ii) the biosecurity risks arising from those activities:
+- (b) a landscape and visual assessment:
+- (c) the following information:
+  - (i) an assessment that identifies the archaeological values at, or in the vicinity of, the project site and any adverse effects of the activities involved in the project on those values:
+  - (ii) proposed measures to avoid, remedy, or mitigate those effects:
+- (d) an assessment of the effects of the activities involved in the project, and of the shared path, on coastal processes:
+- (e) an assessment of the effects of the activities involved in the project on geological values (including effects on outstanding natural feature values referred to in D10 of Chapter D of the Auckland Unitary Plan).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 65 clause 6: inserted, on 24 February 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023 (SL 2023/15).
+
+</details>
+
+<a id="LMS819367"></a>
+
+#### 7 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application or notice of requirement relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Ngāti Koheriki Claims Committee:
+- (b) the trustees, acting in their capacity as trustees, of Ngā Maunga Whakahii o Kaipara Development Trust:
+- (c) the trustees, acting in their capacity as trustees, of Makaurau Marae Māori Trust:
+- (d) the Hauraki Māori Trust Board:
+- (e) the Auckland Harbourmaster.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 65 clause 7: inserted, on 24 February 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023 (SL 2023/15).
+
+</details>
+
+<a id="LMS819368"></a>
+
+#### 8 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 65 clause 8: inserted, on 24 February 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023 (SL 2023/15).
+
+</details>
+
+<a id="LMS819369"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 February 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023 (SL 2023/15).
+
+</details>
+
+<a id="LMS819370"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment and the Minister of Conservation (the **Ministers**) have jointly accepted this application for referral. The Ministers considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- Auckland Council:
+- Ngāi Tai ki Tāmaki:
+- Ngāti Whātua Ōrākei:
+- Te Ākitai Waiohua.
+
+The Ministers have accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 45 full-time equivalent jobs over a 15- to 24-month construction period; and
+  - it has the potential to have positive effects on social well-being by maintaining and enhancing public access to the coastal marine area, including for recreational use; and
+  - it has the potential to provide infrastructure that may assist in reducing traffic congestion and improving mobility options; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -12509,6 +12716,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) (SL 2023/15)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (Great South Homes Park and Waikanae North) 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/2-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-great.md) (SL 2023/2)
 
