@@ -10,9 +10,9 @@ gazetted: "2022-03-14"
 
 # Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/64/en/2023-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/64/en/2023-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2023
+**Version as at:** 24 February 2023
 
 Cindy Kiro, Governor-General
 
@@ -42,17 +42,17 @@ These regulations are the Land Transport Management (Apportionment and Refund of
 
 #### 2 Commencement
 
-(1) These regulations, except for [regulations 4A](#LMS813428) and [5](#LMS659514), come into force on 15 March 2022.
+(1) These regulations, except for [regulation 5](#LMS659514), come into force on 15 March 2022.
 
-(1A) [Regulation 4A](#LMS813428) comes into force on 28 February 2023.
+(1A) *\[Revoked\]*
 
-(2) [Regulation 5](#LMS659514) comes into force on 31 March 2023.
+(2) [Regulation 5](#LMS659514) comes into force on 1 July 2023.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2(1): amended, on 30 January 2023, by [regulation 4(1)](343-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS801936) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations (No 3) 2022 (SL 2022/343).
-- Regulation 2(1A): inserted, on 30 January 2023, by [regulation 4(2)](343-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS801936) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations (No 3) 2022 (SL 2022/343).
-- Regulation 2(2): amended, on 30 January 2023, by [regulation 4(3)](343-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS801936) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations (No 3) 2022 (SL 2022/343).
+- Regulation 2(1): amended, on 24 February 2023, by [regulation 4(1)](../2023/12-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS816990) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations 2023 (SL 2023/12).
+- Regulation 2(1A): revoked, on 24 February 2023, by [regulation 4(2)](../2023/12-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS816990) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations 2023 (SL 2023/12).
+- Regulation 2(2): amended, on 24 February 2023, by [regulation 4(3)](../2023/12-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS816990) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations 2023 (SL 2023/12).
 
 </details>
 
@@ -72,9 +72,9 @@ Except regulation 5
 
 [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771)
 
-regulation 4A
+regulation 4A (This Editorial Diary entry has been closed off. TJ 2/23)
 
-2023-03-31
+2023-07-01
 
 [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771)
 
@@ -92,15 +92,13 @@ Replace [regulation 6(a)](../2004/238-land-transport-management-apportionment-an
 
 #### 4A Regulation 6 amended (Rates of refunds)
 
-Replace [regulation 6(a)](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM277705) with:
-
-> - (a) in respect of motor spirits, at the rate of 66.1526 per litre:
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4A: inserted, on 30 January 2023, by [regulation 5](343-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS801938) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations (No 3) 2022 (SL 2022/343).
+- Regulation 4A: revoked, on 24 February 2023, by [regulation 5](../2023/12-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS816991) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations 2023 (SL 2023/12).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS659514"></a>
 
@@ -134,4 +132,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations (No 3) 2022](343-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS801930) (SL 2022/343)
+[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations 2023](../2023/12-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS816984) (SL 2023/12)
