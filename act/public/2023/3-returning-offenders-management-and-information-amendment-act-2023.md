@@ -9,7 +9,7 @@ assent: "2023-02-27"
 
 # Returning Offenders (Management and Information) Amendment Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/3-returning-offenders-management-and-information-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/3-returning-offenders-management-and-information-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/3-returning-offenders-management-and-information-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/3/en/2023-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/3-returning-offenders-management-and-information-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/3-returning-offenders-management-and-information-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/3-returning-offenders-management-and-information-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/3/en/2023-02-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 27 February 2023
 
@@ -203,7 +203,7 @@ In [Schedule 1](../2015/112-returning-offenders-management-and-information-act-2
 > (3) Examples of conduct that may be validated by subclause (1) are—
 >
 > - (a) making, amending, revoking, or revoking and replacing, a determination or other decision:
-> - (b) requesting a person to provide identifying particulars and taking them if the person provides them in response to a request, detaining the person (using reasonable force if necessary) if the person refuses, taking the identifying particulars of a person who been detained for the purpose of taking them, giving a direction related to exercising those powers, or entering, recording, and storing on a Police information recording system the identifying particulars of a person that are provided in response to a request or otherwise taken:
+> - (b) requesting a person to provide identifying particulars and taking them if the person provides them in response to a request, detaining the person (using reasonable force if necessary) if the person refuses, taking the identifying particulars of a person who has been detained for the purpose of taking them, giving a direction related to exercising those powers, or entering, recording, and storing on a Police information recording system the identifying particulars of a person that are provided in response to a request or otherwise taken:
 > - (c) issuing, amending, revoking, revoking and replacing, or serving a notice (for example, a databank compulsion notice under section 14, or a determination notice):
 > - (d) applying for, issuing, or executing a warrant for entry to any premises to serve a determination notice:
 > - (e) applying for, imposing, varying, discharging, or revoking a standard release condition or a special condition (which, in this clause, includes, without limitation, a condition imposed under section 33(1) and to which sections 26 to 31 apply under section 34):
