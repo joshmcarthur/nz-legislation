@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2023-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 March 2023
 
 **Assent:** 20 February 2012
 
@@ -467,7 +467,7 @@ The Agency must—
 (2) A RUC vehicle to which this section applies must—
 
 - (a) have a distance licence (as required by [section 9](#DLM3394956)) specifically for RUC vehicle type H; or
-- (b) have an additional licence as well as the distance licence required by section 9.
+- (b) have an additional licence as well as the distance licence required by [section 9](#DLM3394956).
 
 (3) However, subsection (2) does not apply if there is evidence that the RUC vehicle is registered under an appropriate alternative payment scheme.
 
@@ -1160,7 +1160,7 @@ If an exemption is granted in respect of a light RUC vehicle under [section 40](
 
 <a id="LMS679519"></a>
 
-#### 42A Meaning of temporary reduction period
+#### 42A Meaning of temporary reduction period and second temporary reduction period
 
 (1) In [sections 42B to 42G](#LMS679533), unless the context otherwise requires, **temporary reduction period** means the period—
 
@@ -1171,7 +1171,16 @@ If an exemption is granted in respect of a light RUC vehicle under [section 40](
 
 (2) The Governor-General may, by Order in Council, shorten or extend the temporary reduction period to a date specified in the order.
 
-(3) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+(2A) In [sections 42B to 42G](#LMS679533), unless the context otherwise requires, **second temporary reduction period** means the period—
+
+- (a) beginning on 1 March 2023; and
+- (b) ending on one of the following dates:
+  - (i) the date specified by an Order in Council made under subsection (2B); or
+  - (ii) if no Order in Council has been made under subsection (2B), 30 June 2023.
+
+(2B) The Governor-General may, by Order in Council made before the second temporary reduction period ends, shorten or extend the second temporary reduction period to a date specified in the order.
+
+(3) An order under subsection (2) or (2B) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -1186,7 +1195,11 @@ If an exemption is granted in respect of a light RUC vehicle under [section 40](
 <details><summary>Amendment history</summary>
 
 - Section 42A: inserted, on 12 April 2022, by [section 4](../2022/13-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2022.md#LMS673289) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2022 (2022 No 13).
+- Section 42A heading: amended, on 1 March 2023, by [section 4(1)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817587) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
 - Section 42A(1)(b)(i): the temporary reduction period ends on 31 January 2023, as specified by [clause 3](../../../secondary-legislation/pco-drafted/2022/188-road-user-charges-temporary-ruc-reduction-scheme-extension-order-2022.md#LMS703482) of the Road User Charges (Temporary RUC Reduction Scheme Extension) Order 2022 (SL 2022/188).
+- Section 42A(2A): inserted, on 1 March 2023, by [section 4(2)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817587) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
+- Section 42A(2B): inserted, on 1 March 2023, by [section 4(2)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817587) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
+- Section 42A(3): amended, on 1 March 2023, by [section 4(3)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817587) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
 
 </details>
 
@@ -1194,7 +1207,7 @@ If an exemption is granted in respect of a light RUC vehicle under [section 40](
 
 #### 42B Temporary reduction in rate of road user charges
 
-(1) Subsection (2) applies to the purchase of a RUC licence in relation to applications received by the RUC collector during the temporary reduction period.
+(1) Subsection (2) applies to the purchase of a RUC licence in relation to applications received by the RUC collector during the temporary reduction period or second temporary reduction period.
 
 (2) The RUC collector must apply the discounted rate.
 
@@ -1205,11 +1218,15 @@ If an exemption is granted in respect of a light RUC vehicle under [section 40](
 - (a) a 36% discount applied to the normal rate; or
 - (b) a lower discount, as set by Order in Council under subsection (6), applied to the normal rate.
 
-**normal rate** means the GST-inclusive rate—
+**normal rate** means,—
 
-- (a) applying immediately before the commencement of the temporary reduction period; and
-- (b) specified for the RUC licence—
-  - (i) in the [Road User Charges (Rates) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md#DLM6465720); or
+- (a) for the temporary reduction period, the GST-inclusive rate—
+  - (i) applying immediately before the commencement of the temporary reduction period; and
+  - (ii) specified for the RUC licence—
+    - (A) in the [Road User Charges (Rates) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md#DLM6465720); or
+    - (B) by notice given under [section 90A(2)](#DLM6094540); and
+- (b) for the second temporary reduction period, the GST-inclusive rate specified for the RUC licence—
+  - (i) from time to time in regulations made under [section 85](#DLM3395071); or
   - (ii) by notice given under [section 90A(2)](#DLM6094540).
 
 (4) For the purpose of applying the discount to the normal rate, the amount calculated must be rounded up or down to the nearest dollar or cent as follows:
@@ -1223,7 +1240,7 @@ If an exemption is granted in respect of a light RUC vehicle under [section 40](
 
 (5) The discounted rate must be treated as being calculated in accordance with regulations made under [section 85](#DLM3395071).
 
-(6) If the temporary reduction period is extended by an Order in Council under [section 42A(2)](#LMS679519), the Governor-General may, by Order in Council, reduce the discount specified in paragraph (a) of the definition of discounted rate set out in subsection (3).
+(6) If the temporary reduction period is extended by an Order in Council under [section 42A(2)](#LMS679519) or the second temporary reduction period is extended by an Order in Council under [section 42A(2B)](#LMS679519), the Governor-General may, by Order in Council, reduce the discount specified in paragraph (a) of the definition of discounted rate set out in subsection (3).
 
 (7) An order under subsection (6) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -1240,18 +1257,23 @@ If an exemption is granted in respect of a light RUC vehicle under [section 40](
 <details><summary>Amendment history</summary>
 
 - Section 42B: inserted, on 12 April 2022, by [section 4](../2022/13-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2022.md#LMS673289) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2022 (2022 No 13).
+- Section 42B(1): amended, on 1 March 2023, by [section 5(1)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817591) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
+- Section 42B(3) **normal rate**: replaced, on 1 March 2023, by [section 5(2)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817591) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
+- Section 42B(6): amended, on 1 March 2023, by [section 5(3)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817591) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
 
 </details>
 
 <a id="LMS679702"></a>
 
-#### 42C Road user charges that apply after end of temporary reduction period
+#### 42C Road user charges that apply after end of temporary reduction period or second temporary reduction period
 
-The normal rate of road user charges applies to the purchase of a RUC licence in relation to applications received after the last day of the temporary reduction period.
+The normal rate of road user charges applies to the purchase of a RUC licence in relation to applications received after the last day of the temporary reduction period or second temporary reduction period.
 
 <details><summary>Amendment history</summary>
 
 - Section 42C: inserted, on 12 April 2022, by [section 4](../2022/13-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2022.md#LMS673289) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2022 (2022 No 13).
+- Section 42C heading: amended, on 1 March 2023, by [section 7(1)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817594) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
+- Section 42C: amended, on 1 March 2023, by [section 7(2)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817594) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
 
 </details>
 
@@ -1269,24 +1291,28 @@ The normal rate of road user charges applies to the purchase of a RUC licence in
 
 (1) The RUC collector may issue an assessment for unpaid road user charges to the owner or operator of a RUC vehicle.
 
-(2) Subsection (1) applies if the collector forms the opinion that the owner or operator has, during the temporary reduction period, purchased RUC for that vehicle for distances that are excessive or unreasonable or are an abuse of the temporary reduction scheme.
+(2) Subsection (1) applies if the collector forms the opinion that the owner or operator has, during the temporary reduction period or second temporary reduction period, purchased RUC for that vehicle for distances that are excessive or unreasonable or are an abuse of the temporary reduction scheme.
 
 (3) In forming an opinion under subsection (2), the RUC collector may consider matters such as the following:
 
-- (a) the objective of the temporary reduction scheme, which is to provide a discount to the owner or operator of a RUC vehicle that is approximately equivalent to the discount on the excise and excise-equivalent duty on motor spirits provided for the owners and operators of vehicles that are not RUC vehicles under the Excise and Excise-equivalent Duties Table (Temporary Reduction of Motor Spirits Duty) Amendment Order 2022:
-- (b) whether, during the temporary reduction period, the owner or operator of a RUC vehicle has purchased RUC licences consistent with the guidance issued by the RUC collector as to what is considered to be reasonable, having regard to the type and use of the RUC vehicle and any other relevant circumstances:
+- (a) the objective of the temporary reduction scheme, which is to provide a discount to the owner or operator of a RUC vehicle that is approximately equivalent to the discount on the excise and excise-equivalent duty on motor spirits provided for the owners and operators of vehicles that are not RUC vehicles under the Excise and Excise-equivalent Duties Table (Temporary Reduction of Motor Spirits Duty) Amendment Order 2022 or any subsequent orders made from time to time under [clause 20](../2018/4-customs-and-excise-act-2018.md#DLM7040039) of Schedule 3 of the Customs and Excise Act 2018:
+- (b) whether, during the temporary reduction period or second temporary reduction period, the owner or operator of a RUC vehicle has purchased RUC licences consistent with the guidance issued by the RUC collector as to what is considered to be reasonable, having regard to the type and use of the RUC vehicle and any other relevant circumstances:
 - (c) any other matter that the RUC collector considers relevant in the circumstances.
 
 (4) [Part 3](#DLM3395012) (other than [sections 53(4)](#DLM3395014) and [55(6)](#DLM3395018)) applies, as far as it is relevant, to the assessment and collection of unpaid road user charges by the RUC collector under this section.
 
 (5) In this section, **temporary reduction scheme** means the scheme for discounting road user charges—
 
-- (a) for the period specified in [section 42A(1)](#LMS679519); and
+- (a) for the period specified in [section 42A(1)](#LMS679519)and (2A); and
 - (b) in accordance with the discounted rate prescribed in accordance with [section 42B](#LMS679533).
 
 <details><summary>Amendment history</summary>
 
 - Section 42D: inserted, on 12 April 2022, by [section 4](../2022/13-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2022.md#LMS673289) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2022 (2022 No 13).
+- Section 42D(2): amended, on 1 March 2023, by [section 8(1)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817595) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
+- Section 42D(3)(a): amended, on 1 March 2023, by [section 8(2)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817595) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
+- Section 42D(3)(b): amended, on 1 March 2023, by [section 8(3)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817595) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
+- Section 42D(5)(a): amended, on 1 March 2023, by [section 8(4)](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817595) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
 
 </details>
 
@@ -1302,7 +1328,7 @@ where—
 
 *a* is the distance covered by RUC licences purchased at the discounted rate
 
-*b* is the distance covered by RUC licences that the RUC collector considers would have been reasonable to purchase for the RUC vehicle during the temporary reduction period
+*b* is the distance covered by RUC licences that the RUC collector considers would have been reasonable to purchase for the RUC vehicle during the temporary reduction period or second temporary reduction period
 
 *c* is the normal rate
 
@@ -1313,6 +1339,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 42E: inserted, on 12 April 2022, by [section 4](../2022/13-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2022.md#LMS673289) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2022 (2022 No 13).
+- Section 42E formula item b: amended, on 1 March 2023, by [section 9](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817596) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
 
 </details>
 
@@ -1332,21 +1359,22 @@ In the case of a RUC licence issued at the discounted rate for a heavy RUC vehic
 
 #### 42G Repeal
 
-(1) [Sections 42A to 42F](#LMS679519), the cross-headings above [sections 42A](#LMS679519) and [42D](#LMS679706), and this section are repealed on the date that is 12 months after the end of the temporary reduction period.
+(1) [Sections 42A to 42F](#LMS679519), the cross-headings above [sections 42A](#LMS679519) and [42D](#LMS679706), and this section are repealed on the date that is 5 years after the second temporary reduction period ends.
 
 (2) Those repeals do not affect the completion of anything done or yet to be done under [sections 42A to 42E](#LMS679519).
 
 (3) Subsection (2) does not limit [section 33](../2019/58-legislation-act-2019.md#DLM7298283) of the Legislation Act 2019.
 
-2024-01-31
+2028-06-30
 
 [Road User Charges Act 2012](#DLM3394800)
 
-Temporary reduction period ends on 31 Jan 2023 (see history note under s 42A(1)(b)(ii)).
+See section 42A(2A) for end of second temporary reduction period (either by OIC made under s 42A(2B) or 30 June 2023)
 
 <details><summary>Amendment history</summary>
 
 - Section 42G: inserted, on 12 April 2022, by [section 4](../2022/13-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2022.md#LMS673289) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2022 (2022 No 13).
+- Section 42G(1): amended, on 1 March 2023, by [section 6](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817592) of the Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023 (2023 No 2).
 
 </details>
 
@@ -2156,7 +2184,7 @@ In this subpart,—
 
 (1) The infringement fee payable for an infringement offence is the fee prescribed for the offence by regulations made under [section 89](#DLM3758337).
 
-(2) To avoid doubt, in the case of an infringement offence against [section 10(2)](#DLM3394957), the person must pay the fee prescribed by the regulations made under section 89.
+(2) To avoid doubt, in the case of an infringement offence against [section 10(2)](#DLM3394957), the person must pay the fee prescribed by the regulations made under [section 89](#DLM3758337).
 
 (3) All infringement fees received under this Act or recovered under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) must be paid into a Crown bank account.
 
@@ -2435,7 +2463,7 @@ The Governor-General may, by Order in Council, appoint the Agency as the RUC col
 
 - (a) a vehicle is a RUC vehicle or combination vehicle; and
 - (b) the vehicle or combination vehicle requires a licence; and
-- (c) in the rates of road user charges specified in regulations under section 85, there is no rate that applies to the vehicle or combination vehicle.
+- (c) in the rates of road user charges specified in regulations under [section 85](#DLM3395071), there is no rate that applies to the vehicle or combination vehicle.
 
 (2) The RUC collector may, by notice, specify a RUC vehicle type and rate of road user charge payable in respect of the class of RUC vehicle that includes that vehicle.
 
@@ -2465,9 +2493,9 @@ The Governor-General may, by Order in Council, appoint the Agency as the RUC col
 
 #### 90B RUC collector to issue assessment for vehicles in respect of which rate specified under section 90A
 
-(1) After specifying a rate of road user charge under section 90A, the RUC collector must issue to the owner or operator of the vehicle or combination vehicle concerned an assessment of the amount of road user charges payable (including GST payable in respect of those charges).
+(1) After specifying a rate of road user charge under [section 90A](#DLM6094540), the RUC collector must issue to the owner or operator of the vehicle or combination vehicle concerned an assessment of the amount of road user charges payable (including GST payable in respect of those charges).
 
-(2) The provisions of this Act apply, with any necessary modifications, to an assessment issued under this section as if it were an assessment issued under section 53(1).
+(2) The provisions of this Act apply, with any necessary modifications, to an assessment issued under this section as if it were an assessment issued under [section 53(1)](#DLM3395014).
 
 <details><summary>Amendment history</summary>
 
@@ -2891,6 +2919,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817580) (2023 No 2)
 
 [Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2022](../2022/13-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2022.md#LMS673263) (2022 No 13)
 
