@@ -10,9 +10,9 @@ gazetted: "2021-07-08"
 
 # Whitebait Fishing Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/180/en/2021-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/180/en/2023-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2021
+**Version as at:** 1 March 2023
 
 Patsy Reddy, Governor-General
 
@@ -214,7 +214,7 @@ SR 1994/65 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 - (a) exceeds more than one-quarter of the width of any river, stream, estuary, or channel at that place at that time; or
 - (b) in conjunction with any fishing gear already set or in use by any other person, will exceed more than one-quarter of the width of the river, stream, estuary, or channel at that place at that time; or
-- (c) in any waters or places in New Zealand except the West Coast, exceeds 6 m in total length.
+- (c) exceeds 6 m in total length.
 
 (2) A person must not set, in any river, stream, estuary, or channel, any fixed fishing gear that is located less than 20 m from any other fixed fishing gear that is already set in the river, stream, estuary, or channel.
 
@@ -226,6 +226,12 @@ SR 1994/65 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 (4) Subclause (3) does not prevent the prosecution of, and conviction for, a contravention of this regulation.
 
 SR 1994/65 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md); SR 1994/66 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(c): amended, on 1 March 2023, by Schedule 1 [clause 3](#LMS513967).
+
+</details>
 
 <a id="LMS513948"></a>
 
@@ -599,4 +605,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Whitebait Fishing Regulations 2021 (LI 2021/280): Schedule 1 [clause 2](#LMS513966)
+Whitebait Fishing Regulations 2021 (LI 2021/280): Schedule 1 [clauses 2](#LMS513966), [3](#LMS513967)
