@@ -10,9 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/188/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/188/en/2023-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 March 2023
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 30th day of June 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -73,7 +73,9 @@ These regulations come into force on 1 August 2008.
 **required subjects**, for a lawyer intending to practise on his or her own account in a particular way, means the subjects that (in the Law Society's view) he or she must know about to be able to do so in accordance with the requirements of—
 
 - (a) the Act (including, without limitation, [section 30](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739)); and
-- (b) all regulations, and all practice rules, made under the Act (including, without limitation, practice rules made under [section 94(i)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) (either alone or with [section 108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136)), and regulations made under [section 115(g)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366145)).
+- (b) all regulations, and all practice rules, made under the Act (including, without limitation, practice rules made under [section 94(i)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) (either alone or with [section 108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136)), and regulations made under [section 115(g)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366145))
+
+**work address** includes a post office box address.
 
 (2) Any term that is defined in the Act and used, but not defined, in these regulations has the meaning given in the Act.
 
@@ -83,6 +85,7 @@ These regulations come into force on 1 August 2008.
 - Regulation 3(1) **legal experience** paragraph (c): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Regulation 3(1) **required minimum amount of recent legal experience**: inserted, on 1 October 2012, by [regulation 4](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537108) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
 - Regulation 3(1) **required subjects**: inserted, on 1 October 2012, by [regulation 4](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537108) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
+- Regulation 3(1) **work address**: inserted, on 1 March 2023, by [regulation 4](../2022/328-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2022.md#LMS791917) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2022 (SL 2022/328).
 
 </details>
 
@@ -132,7 +135,7 @@ These regulations come into force on 1 August 2008.
 - (a) the appropriate practising fee set by the Council of the Law Society under [section 73](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365796) of the Act:
 - (b) if the applicant is subject to [Part 10](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367367) of the Act, the contributions to the Lawyers' Fidelity Fund prescribed by the Council of the Law Society under [section 312](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367389) of the Act:
 - (c) any levy imposed by the Council of the Law Society under any of [sections 74(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365797), [277](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367339), or [314](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367391) of the Act and payable by the applicant:
-- (d) any outstanding fees and costs for which the applicant is liable under the Lawyers and Conveyancers Act (Trust Account) Regulations 2008.
+- (d) any outstanding fees and costs for which the applicant is liable under the [Lawyers and Conveyancers Act (Trust Account) Regulations 2008](183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md#DLM1387281).
 
 (5) Despite subclause (4), the Law Society may, with respect to any person, waive or modify the requirement to pay all or any of the fees and other charges set out in paragraphs (a) to (d) of that subclause.
 
@@ -188,27 +191,123 @@ Every lawyer must disclose to the Law Society, as soon as practicable, informati
 
 #### 10 Register of lawyers
 
-(1) The Law Society must establish and maintain a register of lawyers and, as far as practicable, must keep the register accurate and up to date.
+The Law Society must—
 
-(2) The Law Society must ensure that, as far as practicable, the register is available for inspection by the public on an Internet site at all times.
+- (a) establish and maintain a register of lawyers; and
+- (b) keep the register, as far as practicable, accurate and up to date.
 
-(3) With respect to every lawyer, the register must show the following:
+<details><summary>Amendment history</summary>
 
-- (a) the lawyer's full name:
-- (b) the lawyer's contact details, which—
-  - (i) must include the lawyer's work address, telephone number, and fax number (if any); and
-  - (ii) may include any of the following that the lawyer agrees to make available on the register: home address, home or other contact phone number, and work email address:
-- (c) the kind of practising certificate currently held by the lawyer, and when it was issued:
-- (d) when and where the lawyer was admitted:
-- (e) if the lawyer is in practice on his or her own account, whether the lawyer is in sole practice, or is in practice as a partner in a partnership, a shareholder of an incorporated law firm, a director of an incorporated law firm, or an employee:
-- (f) whether the lawyer is an in-house lawyer (as described in the Schedule of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008):
-- (g) whether the lawyer is providing or intends to provide real estate services (as described in the Schedule of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008):
-- (h) whether the lawyer's practising certificate is currently suspended and, if so, when the suspension took effect and when (if known) it will be lifted.
+- Regulation 10: replaced, on 1 March 2023, by [regulation 5](../2022/328-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2022.md#LMS791925) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2022 (SL 2022/328).
 
-(4) The register may also contain any other information about individual lawyers if—
+</details>
 
-- (a) the Law Society wishes to place the information on the register; and
-- (b) the individual lawyer concerned agrees, in writing, to that information being placed on the register.
+<a id="LMS820208"></a>
+
+#### 10A Purpose of register
+
+The purpose of the register is—
+
+- (a) to provide a public record of lawyers and enable a member of the public to—
+  - (i) determine whether a person is a lawyer; or
+  - (ii) contact a suitable lawyer to carry out legal work; and
+- (b) to assist any person—
+  - (i) in the exercise of the person’s powers under these regulations, the Act, or any other secondary legislation made under the Act; or
+  - (ii) in the performance of the person’s functions under these regulations, the Act, or any other secondary legislation made under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 March 2023, by [regulation 5](../2022/328-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2022.md#LMS791925) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2022 (SL 2022/328).
+
+</details>
+
+<a id="LMS820216"></a>
+
+#### 10B Contents of register
+
+(1) The register must contain the following information about each lawyer (to the extent that the information is relevant):
+
+- (a) the lawyer’s full name:
+- (b) the lawyer’s work address:
+- (c) the lawyer’s phone number for work purposes:
+- (d) the kind of practising certificate currently held by the lawyer, and when it was issued:
+- (e) when and where the lawyer was admitted:
+- (f) if the lawyer is in practice on their own account, whether the lawyer is—
+  - (i) in sole practice; or
+  - (ii) in practice as a partner in a partnership; or
+  - (iii) a shareholder of an incorporated law firm; or
+  - (iv) a director of an incorporated law firm; or
+  - (v) an employee:
+- (g) whether the lawyer is an in-house lawyer (as described in the [Schedule](214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md#DLM1437811) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008):
+- (h) whether the lawyer is providing or intends to provide real estate services (as described in the [Schedule](214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md#DLM1437811) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008):
+- (i) whether the lawyer’s practising certificate is currently suspended and, if so,—
+  - (i) when the suspension took effect; and
+  - (ii) when it will be lifted (if known).
+
+(2) The register may also contain the following information about each lawyer:
+
+- (a) any of the following information that the lawyer agrees to include on the register:
+  - (i) the lawyer’s work email address:
+  - (ii) the lawyer’s home address:
+  - (iii) the lawyer’s home or other contact phone number:
+  - (iv) the lawyer’s fax number (if any):
+- (b) any other information about an individual lawyer that—
+  - (i) the Law Society wishes to place on the register; and
+  - (ii) the individual lawyer agrees, in writing, to include on the register.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10B: inserted, on 1 March 2023, by [regulation 5](../2022/328-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2022.md#LMS791925) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2022 (SL 2022/328).
+
+</details>
+
+<a id="LMS820218"></a>
+
+#### 10C Public access to register
+
+(1) This regulation applies despite anything in [regulation 10B](#LMS820216).
+
+(2) The Law Society must make the register publicly available on an Internet site maintained by, or on behalf of, the Law Society.
+
+(3) However, the Law Society may prevent or restrict public access to specified information about a lawyer in order to protect the lawyer’s privacy or personal safety if—
+
+- (a) the lawyer requests that the Law Society do so; and
+- (b) permitting public access to the specified information is likely to result in physical or mental harm to—
+  - (i) the lawyer; or
+  - (ii) a person with whom the lawyer resides.
+
+(4) If the Law Society agrees to the lawyer’s request, it must specify a period, of no more than 3 years after the date on which it so agrees, during which access is prevented or restricted.
+
+(5) Prior to the expiry of the period specified in subclause (4), the lawyer may make a further request under subclause (3) about the specified information.
+
+(6) In this regulation, **specified information** means information that is specified in [regulation 10B(1)(b) and (c)](#LMS820216).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10C: inserted, on 1 March 2023, by [regulation 5](../2022/328-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2022.md#LMS791925) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2022 (SL 2022/328).
+
+</details>
+
+<a id="LMS820220"></a>
+
+#### 10D Search of register
+
+(1) The register may be searched by the following persons:
+
+- (a) a lawyer, or a person with the consent of the lawyer, for the purpose of searching for personal information about that lawyer in accordance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
+- (b) any person, including (without limitation) a lawyer, for a purpose specified in [regulation 10A](#LMS820208).
+
+(2) A person who searches the register for personal information in breach of this regulation must be treated, for the purposes of [Parts 5](../../../act/public/2020/31-privacy-act-2020.md#LMS23492) and [6](../../../act/public/2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020, as having breached an information privacy principle under [section 69(2)(a)(i)](../../../act/public/2020/31-privacy-act-2020.md#LMS23442) of that Act.
+
+(3) Nothing in this regulation limits the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193).
+
+(4) In this regulation, **personal information** has the meaning given in [section 7(1)](../../../act/public/2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10D: inserted, on 1 March 2023, by [regulation 5](../2022/328-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2022.md#LMS791925) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2022 (SL 2022/328).
+
+</details>
 
 <a id="DLM1385762"></a>
 
@@ -373,7 +472,7 @@ The Council of the Law Society may, when seeking any amendment to, or replacemen
 
 For the purposes of the definition of direct supervision in [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Act, a lawyer provides **direct supervision** to a person who is providing regulated services if the lawyer—
 
-- (a) regularly reviews the regulated services provided by the person on behalf of the lawyer or the lawyer's practice (as described in the Schedule of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008); and
+- (a) regularly reviews the regulated services provided by the person on behalf of the lawyer or the lawyer's practice (as described in the [Schedule](214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md#DLM1437811) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008); and
 - (b) takes appropriate steps to ensure that those regulated services are provided—
   - (i) in accordance with the Act and all regulations and rules made under it; and
   - (ii) competently; and
@@ -410,7 +509,7 @@ For the purposes of the definition of direct supervision in [section 6](../../..
 
 (5) The practising fee set for a practising certificate that is issued before 1 July 2009, but is not a new practising certificate, must reflect the fact that the certificate may not entitle the holder to practise for a full 12-month period.
 
-(6) Nothing in this regulation affects the operation or effect of any transitional provisions in the Act, or any regulations or rules made under it, that relate to practising certificates issued under the Law Practitioners Act 1982.
+(6) Nothing in this regulation affects the operation or effect of any transitional provisions in the Act, or any regulations or rules made under it, that relate to practising certificates issued under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
 
 <a id="DLM1385734"></a>
 
@@ -431,25 +530,29 @@ Before the changeover date,—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 3 July 2008.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2022](../2022/328-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2022.md#LMS791909) (SL 2022/238)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
