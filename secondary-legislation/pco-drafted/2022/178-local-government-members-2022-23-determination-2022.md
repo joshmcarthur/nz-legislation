@@ -10,9 +10,9 @@ gazetted: "2022-06-09"
 
 # Local Government Members (2022/23) Determination 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/178/en/2022-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/178/en/2023-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2022
+**Version as at:** 2 March 2023
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -2711,6 +2711,9 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Chairperson | 152,522 | 15 October 2022 |
+| Regional Council Deputy Chairperson | 80,004 | 25 November 2022 |
+| Committee Chairs (6) | 70,000 | 25 November 2022 |
+| Councillor with no additional responsibilities | 61,525 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 54,525 | 15 October 2022 |
 
 <a id="LMS702930"></a>
@@ -2720,6 +2723,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Chairperson | 180,000 | 15 October 2022 |
+| Regional Council Deputy Chairperson | 120,000 | 15 December 2022 |
+| Councillor with no additional responsibilities | 71,463 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 64,460 | 15 October 2022 |
 
 <a id="LMS702932"></a>
@@ -2762,6 +2767,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Chairperson | 133,892 | 15 October 2022 |
+| Regional Council Deputy Chairperson | 81,368 | 23 November 2022 |
+| Councillor with no additional responsibilities | 71,369 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 53,710 | 15 October 2022 |
 
 <a id="LMS702938"></a>
@@ -2797,6 +2804,15 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Chairperson | 112,227 | 15 October 2022 |
+| Regional Council Deputy Chairperson | 54,526 | 14 December 2022 |
+| Chairperson of Policy and Planning Committee | 54,526 | 14 December 2022 |
+| Chairperson of Operations and Regulatory Committee | 54,526 | 14 December 2022 |
+| Chairperson of Executive, Audit and Risk Committee | 54,526 | 14 December 2022 |
+| Chairperson of Regional Transport Committee | 44,140 | 14 December 2022 |
+| Chairperson of Taranaki Solid Waste Management Committee | 44,140 | 14 December 2022 |
+| Chairperson of Yarrow Stadium Joint Committee | 44,140 | 14 December 2022 |
+| Taranaki Regional Council Agriculture Portfolio Holder | 44,140 | 14 December 2022 |
+| Councillor with no additional responsibilities | 39,466 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 37,493 | 15 October 2022 |
 
 <a id="LMS702944"></a>
@@ -2806,6 +2822,12 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Chairperson | 163,254 | 16 October 2022 |
+| Regional Council Deputy Chairperson | 83,600 | 16 December 2022 |
+| Committee Chairperson A (Strategy & Policy Committee & Integrated Catchment Management Committee) (2) | 77,169 | 16 December 2022 |
+| Committee Chairperson B (Regional Transport Committee, Finance & Services, Environmental Performance Committee, Climate Action Committee) (4) | 73,954 | 16 December 2022 |
+| Deputy Chairperson of Integrated Catchment Management Committee | 70,738 | 16 December 2022 |
+| Deputy Chairperson of Committees (Finance & Services Committee, Strategy & Policy Committee, Environmental Performance Committee, Climate Action Committee) (4) | 66,237 | 16 December 2022 |
+| Councillor with no additional responsibilities | 64,308 | 16 October 2022 |
 | Councillor (minimum allowable remuneration) | 58,640 | 16 October 2022 |
 
 <a id="LMS702946"></a>
@@ -2815,6 +2837,14 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Chairperson | 176,609 | 15 October 2022 |
+| Regional Council Deputy Chairperson, with committee chairperson responsibilities | 96,301 | 25 November 2022 |
+| Chair, Environment Committee and Climate Committee | 86,125 | 25 November 2022 |
+| Chair, Te Tiriti o Waitangi Committee | 86,125 | 25 November 2022 |
+| Chair, Transport Committee | 86,125 | 25 November 2022 |
+| Chair, Chief Executive Employment Review Committee | 82,680 | 25 November 2022 |
+| Chair, Hutt Valley Flood Management Subcommittee | 82,680 | 25 November 2022 |
+| Co-Chair, Te Upoko Taiao–Natural Resources Plan Committee | 82,680 | 25 November 2022 |
+| Councillor with no additional responsibilities | 68,900 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 63,237 | 15 October 2022 |
 
 <a id="LMS702948"></a>
@@ -2828,6 +2858,17 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | Chair of Risk and Assurance Committee, Chair of Remuneration and Employment Committee, and Chair of Infrastructure Governance Committee | 56,547 | 26 October 2022 |
 | Councillor with no additional responsibilities | 52,656 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 37,112 | 15 October 2022 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 1: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 1: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 1: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 1: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 1: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+
+</details>
 
 <a id="LMS703348"></a>
 
@@ -3199,6 +3240,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 200,000 | 15 October 2022 |
+| Deputy Mayor | 135,294 | 26 January 2023 |
+| Councillor with no additional responsibilities | 117,647 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 100,278 | 15 October 2022 |
 
 <a id="LMS703019"></a>
@@ -3262,6 +3305,10 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 124,638 | 15 October 2022 |
+| Deputy Mayor | 34,594 | 25 November 2022 |
+| Committee Chairperson (3) | 32,945 | 25 November 2022 |
+| Executive Committee Member (3) | 28,004 | 25 November 2022 |
+| Councillor with no additional responsibilities | 24,709 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 21,789 | 15 October 2022 |
 
 <a id="LMS703033"></a>
@@ -3289,6 +3336,10 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 172,378 | 15 October 2022 |
+| Deputy Mayor | 110,475 | 27 October 2022 |
+| Chair (6) | 90,979 | 27 October 2022 |
+| Deputy Chair (5) | 77,982 | 27 October 2022 |
+| Councillor with no additional responsibilities | 72,783 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 64,181 | 15 October 2022 |
 
 <a id="LMS703039"></a>
@@ -3352,6 +3403,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 162,879 | 15 October 2022 |
+| Deputy Mayor | 125,022 | 28 October 2022 |
+| Councillor with no additional responsibilities | 85,015 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 64,660 | 15 October 2022 |
 
 <a id="LMS703053"></a>
@@ -3388,6 +3441,13 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 158,068 | 15 October 2022 |
+| Deputy Mayor | 69,751 | 16 December 2022 |
+| Chairperson Operations—Infrastructure | 59,786 | 16 December 2022 |
+| Chairperson Operations—Environment & Communities | 59,786 | 16 December 2022 |
+| Chairperson Regional Transport | 54,804 | 16 December 2022 |
+| Chairperson Wastewater Management | 52,313 | 16 December 2022 |
+| Chairperson Bylaw Submissions Hearing Panel | 54,804 | 16 December 2022 |
+| Councillor with no additional responsibilities | 49,822 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 41,610 | 15 October 2022 |
 
 <a id="LMS703065"></a>
@@ -3397,6 +3457,11 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 112,010 | 14 October 2022 |
+| Deputy Mayor and Chairperson, Policy and Planning Committee | 35,638 | 25 January 2023 |
+| Chairperson, Audit and Risk Committee | 31,000 | 25 January 2023 |
+| Chairperson, Assets and Infrastructure Committee | 31,000 | 25 January 2023 |
+| Chairperson, Community Wellbeing Committee | 31,000 | 25 January 2023 |
+| Councillor with no additional responsibilities | 24,000 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 19,136 | 14 October 2022 |
 
 <a id="LMS703063"></a>
@@ -3415,6 +3480,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 116,626 | 14 October 2022 |
+| Deputy Mayor | 46,651 | 6 December 2022 |
+| Councillor with no additional responsibilities | 35,265 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 26,208 | 14 October 2022 |
 
 <a id="LMS703069"></a>
@@ -3439,6 +3506,12 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 160,955 | 14 October 2022 |
+| Deputy Mayor | 80,585 | 9 December 2022 |
+| Chair of Committee of the Whole Council (2) | 66,422 | 9 December 2022 |
+| Committee Chairs (2) | 58,607 | 9 December 2022 |
+| Working Group/Subcommittee Chairs (3) | 57,142 | 9 December 2022 |
+| Deputy Chairs (3) | 52,747 | 9 December 2022 |
+| Lead Councillors (4) | 52,747 | 9 December 2022 |
 | Councillor (minimum allowable remuneration) | 47,747 | 14 October 2022 |
 
 <a id="LMS703071"></a>
@@ -3589,6 +3662,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 133,501 | 15 October 2022 |
+| Deputy Mayor | 60,000 | 1 December 2022 |
+| Councillor with no additional responsibilities | 44,134 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 34,531 | 15 October 2022 |
 
 <a id="LMS703111"></a>
@@ -3598,6 +3673,11 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 145,588 | 15 October 2022 |
+| Deputy Mayor | 66,293 | 25 November 2022 |
+| Chair of Strategy, Operations and Finance | 59,964 | 25 November 2022 |
+| Deputy Chair of Strategy, Operations and Finance and Chairs of Mayor Subcommittees (3) | 56,964 | 25 November 2022 |
+| Chair of Grants Allocation Subcommittee | 52,964 | 25 November 2022 |
+| Councillor with additional responsibilities for community boards, panels and advisory groups (4) | 48,964 | 25 November 2022 |
 | Councillor (minimum allowable remuneration) | 38,964 | 15 October 2022 |
 
 <a id="LMS703101"></a>
@@ -3664,6 +3744,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 88,714 | 14 October 2022 |
+| Deputy Mayor | 35,838 | 14 December 2022 |
+| Councillor with no additional responsibilities | 28,527 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 21,933 | 14 October 2022 |
 
 <a id="LMS703115"></a>
@@ -3752,6 +3834,12 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 153,888 | 14 October 2022 |
+| Deputy Mayor; Chair Standing Committee | 91,034 | 16 November 2022 |
+| Senior Chair; Chair Standing Committee | 71,000 | 16 November 2022 |
+| Chair Standing Committee (2) | 71,000 | 16 November 2022 |
+| Deputy Chair Standing Committee (4) | 64,000 | 16 November 2022 |
+| Deputy Chair Hearing Committee | 62,000 | 16 November 2022 |
+| Portfolio holder (3) | 60,000 | 16 November 2022 |
 | Councillor (minimum allowable remuneration) | 49,073 | 14 October 2022 |
 
 <a id="LMS703133"></a>
@@ -3772,6 +3860,14 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 160,757 | 15 October 2022 |
+| Deputy Mayor | 89,541 | 21 December 2022 |
+| Chairpersons Strategy and Operations Committee, Te Huinga Taumatua and Finance, Audit and Risk Committee (3) | 65,121 | 21 December 2022 |
+| Deputy Chairperson Strategy and Operations Committee | 59,694 | 21 December 2022 |
+| Chairpersons CCOs Committee, Strategic Projects Committee and Community Development Committee (3) | 62,407 | 21 December 2022 |
+| Deputy Chairperson CCOs Committee and Community Development Committee (2) | 57,523 | 21 December 2022 |
+| Age and Accessibility Working Party Chairperson | 56,980 | 21 December 2022 |
+| Clifton Community Board appointee (October 2022–30 April 2024)/Waitara Community Board appointee (1 May 2024–October 2025) | 56,980 | 21 December 2022 |
+| Councillor with no additional responsibilities | 54,267 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 48,531 | 15 October 2022 |
 
 <a id="LMS703135"></a>
@@ -3849,6 +3945,13 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 107,465 | 14 October 2022 |
+| Deputy Mayor | 37,613 | 23 November 2022 |
+| Council Representative on Ōtorohanga Community Board and Risk and Assurance Member | 31,026 | 23 November 2022 |
+| Council Representative on Ōtorohanga Community Board and Grants and Awards Chair | 31,026 | 23 November 2022 |
+| Council Representative on Grants and Awards Committee (3) | 26,721 | 23 November 2022 |
+| Council Representative on Kawhia Community Board and Risk and Assurance Deputy Chair | 30,858 | 23 November 2022 |
+| Council Representative on Risk and Assurance Committee | 27,343 | 23 November 2022 |
+| Councillor with no additional responsibilities | 24,857 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 24,693 | 14 October 2022 |
 
 <a id="LMS703151"></a>
@@ -3905,6 +4008,9 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 143,734 | 14 October 2022 |
+| Deputy Mayor | 56,308 | 10 February 2023 |
+| Chair of Committee (3) | 52,675 | 10 February 2023 |
+| Councillor with no additional responsibilities | 45,410 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 40,710 | 14 October 2022 |
 
 <a id="LMS703161"></a>
@@ -3955,6 +4061,10 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 159,679 | 14 October 2022 |
+| Deputy Mayor, Deputy Chair of Council, and Committee Chair | 143,787 | 9 February 2023 |
+| Deputy Co-chair of the Community and District Development Committee (2) | 97,500 | 9 February 2023 |
+| Deputy Co-chair of the Infrastructure and Environment Committee (2) | 97,500 | 9 February 2023 |
+| Councillor with no additional responsibilities | 65,000 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 59,442 | 14 October 2022 |
 
 <a id="LMS703171"></a>
@@ -3982,6 +4092,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 120,497 | 14 October 2022 |
+| Deputy Mayor | 50,000 | 17 December 2022 |
+| Councillor with no additional responsibilities | 38,707 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 23,948 | 14 October 2022 |
 
 <a id="LMS703177"></a>
@@ -4086,6 +4198,11 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 133,621 | 14 October 2022 |
+| Deputy Mayor | 48,773 | 14 December 2022 |
+| Committee Chair A Local Services Committee | 48,274 | 14 December 2022 |
+| Committee Chair B Growth and Infrastructure Committee | 48,274 | 14 December 2022 |
+| Committee Chair C Grants Committee | 45,245 | 14 December 2022 |
+| Councillor with no additional responsibilities | 40,107 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 30,725 | 14 October 2022 |
 
 <a id="LMS703199"></a>
@@ -4104,6 +4221,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 105,157 | 14 October 2022 |
+| Deputy Mayor | 35,926 | 15 December 2022 |
+| Councillor with no additional responsibilities | 26,259 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 18,855 | 14 October 2022 |
 
 <a id="LMS703203"></a>
@@ -4140,6 +4259,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 134,914 | 14 October 2022 |
+| Deputy Mayor | 49,327 | 22 December 2022 |
+| Councillor with no additional responsibilities | 37,944 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 30,472 | 14 October 2022 |
 
 <a id="LMS703211"></a>
@@ -4320,6 +4441,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 141,188 | 17 October 2022 |
+| Deputy Mayor | 78,895 | 14 December 2022 |
+| Councillor with no additional responsibilities | 54,300 | 17 October 2022 |
 | Councillor (minimum allowable remuneration) | 42,327 | 17 October 2022 |
 
 <a id="LMS703249"></a>
@@ -4434,7 +4557,7 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | Performance & Strategy Committee Chair | 80,345 | 10 November 2022 |
 | Sustainability & Wellbeing Committee Chair | 80,345 | 10 November 2022 |
 | Tai Runga Takiwaa Maaori Ward Councillor | 61,598 | 10 November 2022 |
-| Tai Raro Takiwaa Maaori Ward | 61,598 | 10 November 2022 |
+| Tai Raro Takiwaa Maaori Ward Councillor | 61,598 | 10 November 2022 |
 | Councillor with no additional responsibilities | 53,564 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 47,967 | 15 October 2022 |
 
@@ -4499,6 +4622,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 146,838 | 14 October 2022 |
+| Deputy Mayor | 69,373 | 9 November 2022 |
+| Councillor with additional portfolio and chairing responsibilities (9) | 53,986 | 9 November 2022 |
 | Councillor (minimum allowable remuneration) | 42,143 | 14 October 2022 |
 
 <a id="LMS703285"></a>
@@ -4591,6 +4716,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 116,979 | 15 October 2022 |
+| Deputy Mayor | 63,590 | 27 January 2023 |
+| Councillor with no additional responsibilities | 42,394 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 29,533 | 15 October 2022 |
 
 <a id="LMS703309"></a>
@@ -4630,6 +4757,8 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 115,856 | 14 October 2022 |
+| Deputy Mayor | 66,647 | 30 November 2022 |
+| Councillor with no additional responsibilities | 44,431 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 32,333 | 14 October 2022 |
 
 <a id="LMS703317"></a>
@@ -4670,6 +4799,9 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 145,667 | 15 October 2022 |
+| Deputy Mayor | 70,020 | 9 December 2022 |
+| Committee Chairperson (3) | 53,094 | 9 December 2022 |
+| Councillor with no additional responsibilities | 45,322 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 37,589 | 15 October 2022 |
 
 <a id="LMS703319"></a>
@@ -4735,6 +4867,10 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 142,977 | 15 October 2022 |
+| Deputy Mayor | 71,953 | 16 December 2022 |
+| Committee Chairs (5) | 55,300 | 16 December 2022 |
+| Deputy Chair | 46,125 | 16 December 2022 |
+| Councillor with no additional responsibilities | 44,000 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 37,575 | 15 October 2022 |
 
 <a id="LMS703333"></a>
@@ -4780,6 +4916,16 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 149,641 | 14 October 2022 |
+| Deputy Mayor and Town Centre Rejuvenation Advisory Group Chair | 60,132 | 21 December 2022 |
+| Strategy & Policy Committee Chair, Risk & Assurance Deputy Chair and Safer Whanganui Advisory Group Chair | 56,724 | 21 December 2022 |
+| Council Controlled Organisations Committee Deputy Chair, Aspirations & Projects Chair and Sustainability & Waste Advisory Group Chair | 56,724 | 21 December 2022 |
+| Operations & Performance Committee Chair and CEO Performance Review Committee Chair | 56,724 | 21 December 2022 |
+| Strategy & Policy Committee Deputy Co-Chair | 42,092 | 21 December 2022 |
+| Council Controlled Organisation Committee Chair | 50,110 | 21 December 2022 |
+| Operations & Performance Committee Deputy Chair | 42,092 | 21 December 2022 |
+| Sport, Recreation & Wellbeing Advisory Group Chair and Community Funding Grants Advisory Group Chair | 49,107 | 21 December 2022 |
+| Strategy & Policy Committee Deputy Co-Chair and Youth Council | 42,092 | 21 December 2022 |
+| Councillor with no additional responsibilities | 40,088 | 14 October 2022 |
 | Councillor (minimum allowable remuneration) | 36,734 | 14 October 2022 |
 
 <a id="LMS703343"></a>
@@ -4798,7 +4944,46 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 163,689 | 15 October 2022 |
+| Deputy Mayor | 91,235 | 16 December 2022 |
+| Standing Committee Chair (5) | 74,129 | 16 December 2022 |
+| Standing Committee Deputy Chair (3) | 68,426 | 16 December 2022 |
+| Chair Civic Honours Committee | 59,873 | 16 December 2022 |
+| Councillor with no additional responsibilities | 57,022 | 15 October 2022 |
 | Councillor (minimum allowable remuneration) | 53,850 | 15 October 2022 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(25)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(27)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(28)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(29)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(30)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(31)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(32)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(33)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(34)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+- Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(35)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
+
+</details>
 
 Dated at Wellington this 7th day of June 2022.
 
@@ -4814,6 +4999,7 @@ Dallas Welch,<br>Member.
 
 **Note: the following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Members (2022/23) Amendment Determination 2023**
 - **Local Government Members (2022/23) Amendment Determination (No 3) 2022**
 - **Local Government Members (2022/23) Amendment Determination (No 2) 2022**
 - **Local Government Members (2022/23) Amendment Determination 2022**
@@ -5054,6 +5240,7 @@ However, if a council has delegated significant powers and functions to a commun
 
 **Note: the preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Members (2022/23) Amendment Determination 2023**
 - **Local Government Members (2022/23) Amendment Determination (No 3) 2022**
 - **Local Government Members (2022/23) Amendment Determination (No 2) 2022**
 - **Local Government Members (2022/23) Amendment Determination 2022**
@@ -5079,6 +5266,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government Members (2022/23) Amendment Determination 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) (SL 2023/19)
 
 [Local Government Members (2022/23) Amendment Determination (No 3) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/347-local-government-members-2022-23-amendment-determination-no-3-2022.md) (SL 2022/347)
 
