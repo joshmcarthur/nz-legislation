@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2022-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2023-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2022
+**Version as at:** 11 March 2023
 
 **Assent:** 5 May 2002
 
@@ -6470,7 +6470,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (1) This section applies if,—
 
-- (a) on or after 26 July 1996, a person commits an offence (the **first offence**) against any of [sections 32(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434641), [35(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)](../1998/110-land-transport-act-1998.md#DLM434651), [36AA](../1998/110-land-transport-act-1998.md#DLM3820293), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(6)](../1998/110-land-transport-act-1998.md#DLM434682), [52A(1)](../1998/110-land-transport-act-1998.md#DLM7413508), [56(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434692), [57A(1)](../1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../1998/110-land-transport-act-1998.md#DLM434802), [61(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434807), or [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) of the Land Transport Act 1998 (which relate to driving offences) or [section 171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961 (but only where the manslaughter involved the use of a motor vehicle); and
+- (a) on or after 26 July 1996, a person commits an offence (the **first offence**) against any of [sections 32(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434641), [35(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)](../1998/110-land-transport-act-1998.md#DLM434651), [36AA](../1998/110-land-transport-act-1998.md#DLM3820293), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(6)](../1998/110-land-transport-act-1998.md#DLM434682), [52A(1)](../1998/110-land-transport-act-1998.md#DLM7413508), [56(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434692), [57A(1)](../1998/110-land-transport-act-1998.md#DLM2507342), [57B(1)](../1998/110-land-transport-act-1998.md#LMS822214), [57C(1)](../1998/110-land-transport-act-1998.md#LMS822216), [58(1)](../1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../1998/110-land-transport-act-1998.md#DLM434802), [61(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434807), or [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) of the Land Transport Act 1998 (which relate to driving offences) or [section 171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961 (but only where the manslaughter involved the use of a motor vehicle); and
 - (b) within 4 years after the date of the commission of that offence, the person commits a subsequent offence against any of those provisions of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
 (2) For the purpose of subsection (1), it does not matter whether or not the subsequent offence is of the same kind as the first offence, but it must be an offence that arises from a different incident from the one that gave rise to the first offence.
@@ -6489,9 +6489,9 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 <details><summary>Amendment history</summary>
 
 - Section 129 heading: amended, on 11 August 2017, by [section 105(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960914) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 129(1)(a): amended, on 11 March 2023, by [section 43(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378951) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 129(1)(a): amended, on 11 August 2017, by [section 105(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960914) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 129(1)(a): amended, on 10 September 2012, by [section 100(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 129(1)(a): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 129(1)(a): amended, on 7 July 2004, by [section 17(a)](../2004/68-sentencing-amendment-act-2004.md#DLM304599) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 129(1)(a): amended, on 7 July 2004, by [section 17(b)](../2004/68-sentencing-amendment-act-2004.md#DLM304599) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 129(1)(a): amended, on 7 July 2004, by [section 17(c)](../2004/68-sentencing-amendment-act-2004.md#DLM304599) of the Sentencing Amendment Act 2004 (2004 No 68).
@@ -9060,6 +9060,8 @@ Three Strikes Legislation Repeal Act 2022 (2022 No 40): [Part 1](../2022/40-thre
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
+Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5): [section 43](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378951)
+
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -9137,8 +9139,6 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/
 [Sentencing (Offender Levy) Amendment Act 2009](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826700) (2009 No 42)
 
 [Sentencing (Vehicle Confiscation) Amendment Act 2009](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2095700) (2009 No 37)
-
-Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Sentencing Amendment Act 2009](../2009/10-sentencing-amendment-act-2009.md#DLM1936302) (2009 No 10)
 
