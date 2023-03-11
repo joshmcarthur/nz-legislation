@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # Land Transport (Infringement and Reminder Notices) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/111/en/2018-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/111/en/2023-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 June 2018
+**Version as at:** 11 March 2023
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 5th day of June 2012
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Transport.
 
@@ -187,6 +187,14 @@ Locality:
 | 2 |  |  |
 | 3 |  |  |
 
+<a id="LMS822752"></a>
+
+###### Details of drug offence (if applicable)
+
+Alleged qualifying drug 1: \[*specify*\]
+
+Alleged qualifying drug 2: \[*specify*\]
+
 ###### Details of speeding offence (if applicable)
 
 Speed limit: \[*specify*\] km/h
@@ -218,10 +226,11 @@ If there is anything in these notes you do not understand, you should consult a 
 
 - (1) If you pay the infringement fee(s) (including any towage fees) within 28 days after the service of this notice, no further enforcement action will be taken against you.
 
-###### Defence
+###### Defences
 
 - (2) You will have a complete defence against proceedings relating to an alleged offence if the infringement fee (including any towage fees) is paid to the enforcement authority and received at the address shown on this notice within 28 days after the service of this notice.
 - (3) Late payment, or payment made to any other address, will not constitute a defence to proceedings in respect of the alleged offence.
+- (3A) If the offence alleged against you is a drug driving offence (involving a blood test) against [section 57A(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [57B(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214), or [57C(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) of the Land Transport Act 1998, you may have a defence if you have consumed the relevant qualifying drug(s) in accordance with a valid medical prescription (*see* [section 64(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434814) of that Act). If the offence alleged against you is a drug driving offence (involving an oral fluid test) against section 57A(3), 57B(3), or 57C(3) or (4) of the Land Transport Act 1998, you may have a defence if you have a valid medical prescription for the relevant qualifying drug(s) (*see* section 64(1AB) of that Act).
 
 **Note**: Demerit points apply to a range of traffic offences. If the offence alleged against you is an offence to which demerit points apply, they will be recorded against you upon payment of the infringement fee (or upon conviction for the offence). However, demerit points take effect from the date the offence was committed. If 2 or more offences arising out of the same set of circumstances are committed, demerit points will be recorded in respect of the offence carrying the highest number.
 
@@ -246,11 +255,22 @@ If there is anything in these notes you do not understand, you should consult a 
 
   If it is not clear which alleged offence any payment relates to, your payment may be treated as relating to the alleged offences in the order in which they are set out on this notice.
 
+  **Note**: If you wish to raise a defence to an alleged drug driving offence against [section 57A(2) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [57B(2) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214), or [57C(2), (3), or (4)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) of the Land Transport Act 1998, you can find more information by visiting the Infringement Services page on the New Zealand Police Internet site or by contacting the Police Infringement Bureau.
+
 ###### Next steps
 
 If you do not request a hearing and you do not pay the infringement fee (including any towage fees) within the 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
 **Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 11 March 2023, by [regulation 4(1)](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814329) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023 (SL 2023/20).
+- Schedule 1: amended, on 11 March 2023, by [regulation 4(2)](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814329) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023 (SL 2023/20).
+- Schedule 1: amended, on 11 March 2023, by [regulation 4(3)](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814329) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023 (SL 2023/20).
+- Schedule 1: amended, on 11 March 2023, by [regulation 4(4)](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814329) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023 (SL 2023/20).
+
+</details>
 
 <a id="LMS52924"></a>
 
@@ -955,6 +975,12 @@ If there is anything in these notes you do not understand, you should consult a 
 
 - (13) You have a defence if you made reasonable attempts to pay the fare and there were no available means of paying.
 
+<a id="LMS822758"></a>
+
+###### Defences relating to drug driving offences
+
+- (14) If the offence alleged against you is a drug driving offence (involving a blood test) against [section 57A(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [57B(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214), or [57C(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) of the Land Transport Act 1998, you may have a defence if you have consumed the relevant qualifying drug(s) in accordance with a valid medical prescription (*see* [section 64(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434814) of that Act). If the offence alleged against you is a drug driving offence (involving an oral fluid test) against section 57A(3), 57B(3), or 57C(3) or (4) of the Land Transport Act 1998, you may have a defence if you have a valid medical prescription for the relevant qualifying drug(s) (*see* section 64(1AB) of that Act).
+
 ###### Next steps
 
 If you do not request a hearing and you do not pay the infringement fee or the amount of the infringement fee remaining unpaid (including any towage fees) within 28 days after the service of this notice, you will become liable to pay a fine and court costs.
@@ -963,6 +989,7 @@ If you do not request a hearing and you do not pay the infringement fee or the a
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 11 March 2023, by [regulation 5](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814331) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023 (SL 2023/20).
 - Schedule 5: amended, on 18 June 2018, by [regulation 9(1)](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38371) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
 - Schedule 5: amended, on 18 June 2018, by [regulation 9(2)](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38371) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
 - Schedule 5: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
@@ -1355,25 +1382,29 @@ If you do not request a hearing and you do not pay the infringement fee (includi
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 June 2012.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport (Infringement and Reminder Notices) Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Land Transport (Infringement and Reminder Notices) Regulations 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814322) (SL 2023/20)
 
 [Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38356) (LI 2018/70)
 
