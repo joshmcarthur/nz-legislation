@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2023-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 11 March 2023
 
 **Assent:** 28 October 2019
 
@@ -3706,6 +3706,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Gambling Act 2003 | [319(1)](../2003/51-gambling-act-2003.md#DLM210257) |  |
 | KiwiSaver Act 2006 | [65(1)](../2006/40-kiwisaver-act-2006.md#DLM379039) |  |
 | Land Transport Act 1998 | [167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) | Only if the regulations prescribe fees or charges that are identified as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
+| Land Transport Act 1998 | [167A(1)](../1998/110-land-transport-act-1998.md#LMS648522) |  |
 | Land Transport Act 1998 | [269](../1998/110-land-transport-act-1998.md#DLM2214275) or [269A](../1998/110-land-transport-act-1998.md#DLM6087601) | Only if the regulations prescribe fees or charges that are identified, or are to be treated, as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
 | Land Transport Management Act 2003 | [65ZJ(1)](../2003/118-land-transport-management-act-2003.md#LMS56402) |  |
 | Maritime Security Act 2004 | [78(4)(b)](../2004/16-maritime-security-act-2004.md#DLM241880) |  |
@@ -3737,6 +3738,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 - Schedule 4 Part 1 Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 4 Part 1 Forests Act 1949: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 4 Part 1 Industry Training and Apprenticeships Act 1992: repealed, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Schedule 4 Part 1 Land Transport Act 1998: amended, on 11 March 2023, by [section 42(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS495530) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Schedule 4 Part 1 Land Transport Act 1998: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 4 Part 1 New Zealand Horticulture Export Authority Act 1987: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -3778,6 +3780,8 @@ Statutes Amendment Act 2022 (2022 No 75): [Part 22](../2022/75-statutes-amendmen
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+
+Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5): [section 42](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS495530)
 
 [Legislation Act 2019 Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/249-legislation-act-2019-commencement-order-2021.md#LMS539249) (LI 2021/249)
 
