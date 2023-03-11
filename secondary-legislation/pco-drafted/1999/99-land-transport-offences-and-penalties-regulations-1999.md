@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2021-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2023-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2021
+**Version as at:** 11 March 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 31st day of March 1999
 
 Present:<br>The Right Hon W F Birch presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Transport.
 
@@ -356,6 +356,13 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [56(2B)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692) | Driving or attempting to drive with blood-alcohol concentration exceeding 50 milligrams but not exceeding 80 milligrams of alcohol per 100 millilitres of blood, and failing or refusing to undergo evidential breath test when required | — | — | 700 | — |
 | [57(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her breath contains alcohol but the proportion of alcohol does not exceed 150 micrograms of alcohol per litre of breath | — | — | 200 | — |
 | [57(2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her blood contains alcohol but the proportion of alcohol does not exceed 30 milligrams of alcohol per 100 millilitres of blood | — | — | 200 | — |
+| [57A(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342) | Driving or attempting to drive with blood containing evidence of use of 1 qualifying drug | 500 | — | 200 | — |
+| [57A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342) | Driving or attempting to drive with 2 oral fluid test results indicating use of 1 qualifying drug | 500 | — | 200 | — |
+| [57B(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214) | Driving or attempting to drive with blood containing evidence of use of 2 or more qualifying drugs | 1,000 | — | 400 | — |
+| [57B(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214) | Driving or attempting to drive with oral fluid test results indicating use of 2 or more qualifying drugs | 1,000 | — | 400 | — |
+| [57C(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) | Driving or attempting to drive with blood containing alcohol and evidence of use of 1 qualifying drug | 1,000 | — | 400 | — |
+| [57C(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) | Driving or attempting to drive with blood containing alcohol below specified blood-alcohol limits and with oral fluid indicating use of 1 qualifying drug | 1,000 | — | 400 | — |
+| [57C(4)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) | Driving or attempting to drive with breath containing alcohol below specified alcohol limits and oral fluid test results indicating use of 1 qualifying drug | 1,000 | — | 400 | — |
 | [79M(1) or (2)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failing to pay passenger service fare or public transport service fare | — | — | 150 | — |
 | [79M(2)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failing to provide evidence of having paid public transport service fare (in response to enforcement officer’s direction made in accordance with [section 128F(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM7417194)) | — | — | 150 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 1 to 5 omissions | — | — | 150 | — |
@@ -904,6 +911,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 11 March 2023, by [section 44(2)](../../../act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378955) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Schedule 1: amended, on 30 April 2021, by [regulation 4](../2021/57-land-transport-offences-and-penalties-amendment-regulations-2021.md#LMS458264) of the Land Transport (Offences and Penalties) Amendment Regulations 2021 (LI 2021/57).
 - Schedule 1: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Schedule 1: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -919,10 +927,6 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 - Schedule 1: amended, on 11 August 2017, by [section 110(5)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Schedule 1: amended, on 1 February 2017, by [regulation 6](../2016/277-land-transport-offences-and-penalties-amendment-regulations-no-2-2016.md#DLM7037312) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2016 (LI 2016/277).
 - Schedule 1: amended, on 1 October 2016, by [regulation 4](../2016/197-land-transport-offences-and-penalties-amendment-regulations-2016.md#DLM6917713) of the Land Transport (Offences and Penalties) Amendment Regulations 2016 (LI 2016/197).
-- Schedule 1: amended, on 8 July 2015, by [regulation 7(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
-- Schedule 1: amended, on 8 July 2015, by [regulation 7(2)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
-- Schedule 1: amended, on 8 July 2015, by [regulation 7(3)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
-- Schedule 1: amended, on 8 July 2015, by [regulation 7(4)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
 - Schedule 1: amended, on 1 December 2014, by [section 16](../../../act/public/2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735726) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Schedule 1: amended, on 1 November 2013, by [regulation 4](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635124) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
 - Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -955,7 +959,6 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 - Schedule 1: amended, on 26 June 2008, by [regulation 4(4)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 1: amended, on 26 June 2008, by [regulation 4(5)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 1: amended, on 3 January 2008, by [regulation 4](../2007/376-land-transport-offences-and-penalties-amendment-regulations-no-3-2007.md#DLM1061379) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2007 (SR 2007/376).
-- Schedule 1: amended, on 1 October 2007, by [regulation 7(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 1: amended, on 1 October 2007, by [regulation 7(2)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 1: amended, on 1 October 2007, by [regulation 7(3)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 1: amended, on 1 October 2007, by [regulation 7(5)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
@@ -1381,6 +1384,13 @@ The axle mass measured (or, in the case of an offence referred to in table 2, th
 |  |  | [56(2B)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692) |  | Driving or attempting to drive with blood-alcohol concentration exceeding 50 milligrams but not exceeding 80 milligrams of alcohol per 100 millilitres of blood, and failing or refusing to undergo evidential breath test when required | 50 |
 |  |  | [57(1), (1A), (2), or (2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) |  | Person younger than 20 driving or attempting to drive with excessive breath alcohol or blood alcohol concentration | 50 |
 |  |  | [57AA(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738719) |  | Holder of alcohol interlock licence or zero alcohol licence contravenes specified breath or blood alcohol limit | 50 |
+|  |  | [57A(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342) |  | Driving or attempting to drive with blood containing evidence of use of 1 qualifying drug | 50 |
+|  |  | [57A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342) |  | Driving or attempting to drive with 2 oral fluid test results indicating use of 1 qualifying drug | 50 |
+|  |  | [57B(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214) |  | Driving or attempting to drive with blood containing evidence of use of 2 or more qualifying drugs | 75 |
+|  |  | [57B(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214) |  | Driving or attempting to drive with oral fluid test results indicating use of 2 or more qualifying drugs | 75 |
+|  |  | [57C(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) |  | Driving or attempting to drive with blood containing alcohol and evidence of use of 1 qualifying drug | 75 |
+|  |  | [57C(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) |  | Driving or attempting to drive with blood containing alcohol below specified blood-alcohol limits and with oral fluid test results indicating use of 1 qualifying drug | 75 |
+|  |  | [57C(4)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) |  | Driving or attempting to drive with breath containing alcohol below specified alcohol limits and oral fluid test results indicating use of 1 qualifying drug | 75 |
 |  |  | [59(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434801) |  | Failure or refusal— |  |
 |  |  |  |  | - (a) to wait for the result of a breath screening test or an evidential breath test | 50 |
 |  |  |  |  | - (b) to accompany an enforcement officer when so required | 50 |
@@ -1440,13 +1450,13 @@ The axle mass measured (or, in the case of an offence referred to in table 2, th
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 item 1: amended, on 11 March 2023, by [section 44(3)](../../../act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378955) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Schedule 2 Part 1 item 1: amended, on 11 August 2017, by [section 110(6)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Schedule 2 Part 1 item 1: amended, on 1 December 2014, by [section 16](../../../act/public/2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735726) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Schedule 2 Part 1 item 1: amended, on 1 October 2012, by [regulation 5(2)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678908) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 2 Part 1 item 1: amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 2 Part 1 item 1: amended, on 7 August 2011, by [section 100(1)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 2 Part 1 item 1: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Schedule 2 Part 1 item 1: amended, on 1 May 2011, by [regulation 98](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938458) of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79).
 - Schedule 2 Part 1 item 1: amended, on 1 October 2007, by [regulation 8(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 2 Part 1 item 1A: replaced, on 2 November 2012, by [regulation 4](../2012/327-land-transport-offences-and-penalties-amendment-regulations-no-2-2012.md#DLM4816252) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2012 (SR 2012/327).
 - Schedule 2 Part 1 item 1B: revoked, on 1 October 2012, by [regulation 5(4)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678908) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
@@ -2284,25 +2294,29 @@ Every notice appealed against continues in force pending the determination of th
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 April 1999.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Land Transport (Offences and Penalties) Regulations 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5): [section 44](../../../act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378955)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2021](../2021/57-land-transport-offences-and-penalties-amendment-regulations-2021.md#LMS458257) (LI 2021/57)
 
@@ -2345,8 +2359,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011
 [Land Transport (Offences and Penalties) Amendment Regulations 2011](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825817) (SR 2011/233)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(1), (2), (3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
-
-Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79): [regulation 98](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938458)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2010](../2010/40-land-transport-offences-and-penalties-amendment-regulations-2010.md#DLM2756910) (SR 2010/40)
 
