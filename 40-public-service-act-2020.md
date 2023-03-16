@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2022-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2023-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2022
+**Version as at:** 16 March 2023
 
 **Assent:** 6 August 2020
 
@@ -3338,8 +3338,14 @@ A request to the Commissioner under [clause 17](#LMS231164) must contain suffici
 |  |  |
 | --- | --- |
 | **Functional chief executive** | **Host department** |
+| Chief Executive, Cyclone Recovery | Department of the Prime Minister and Cabinet |
 
-No functional chief executive roles have been established as at the date of enactment.
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 16 March 2023, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821774) of the Public Service (Chief Executive, Cyclone Recovery) Order 2023 (SL 2023/25).
+- Schedule 5: amended, on 16 March 2023, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821774) of the Public Service (Chief Executive, Cyclone Recovery) Order 2023 (SL 2023/25).
+
+</details>
 
 <a id="LMS175222"></a>
 
@@ -4119,6 +4125,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Service (Chief Executive, Cyclone Recovery) Order 2023](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821766) (SL 2023/25)
 
 [Public Service (Digital Executive Board) Order 2022](../../../secondary-legislation/pco-drafted/2022/227-public-service-digital-executive-board-order-2022.md#LMS726954) (SL 2022/227)
 
