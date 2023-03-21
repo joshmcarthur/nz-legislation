@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2023-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2022
+**Version as at:** 21 March 2023
 
 **Assent:** 22 July 1991
 
@@ -22627,6 +22627,39 @@ as far as they can be ascertained, as soon as practicable after its issue.
 
 ### Emergency works
 
+<a id="LMS824357"></a>
+
+#### 329A Interpretation
+
+(1) In [sections 330AAA](#LMS824360), [330AA](#LMS824365), and [330C](#LMS824372),—
+
+**affected area** means an area affected by 1 or more severe weather events
+
+**area** means any of the following regions or districts:
+
+- (a) the regions of Northland, Auckland, Waikato, Bay of Plenty, Gisborne, and Hawke’s Bay:
+- (b) the districts of Tararua, Masterton, Carterton, and South Wairarapa
+
+**severe weather event** means any of the following weather events:
+
+- (a) Cyclone Hale, which crossed the North Island during the period commencing on 8 January 2023 and ending on 12 January 2023:
+- (b) heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
+- (c) Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023.
+
+(2) This section is repealed on the close of 1 October 2024.
+
+2024-10-02
+
+[Resource Management Act 1991](#DLM230264)
+
+see section 329A(2): This section is repealed on the close of 1 October 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 329A: inserted, on 21 March 2023, by [section 17](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822483) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+
+</details>
+
 <a id="DLM239003"></a>
 
 #### 330 Emergency works and power to take preventive or remedial action
@@ -22679,6 +22712,31 @@ which is, in the reasonable opinion of that local authority or consent authority
 
 </details>
 
+<a id="LMS824360"></a>
+
+#### 330AAA Modification of requirements in section 330(3) for authorities in affected areas
+
+(1) This section applies if, because of or in connection with the impacts of a severe weather event, a local authority or consent authority acting under [section 330(2)](#DLM239003) enters a place on land within an affected area when the occupier cannot be found there.
+
+(2) [Section 330(3)](#DLM239003) is satisfied, and the local authority or consent authority is not required to take further action to contact the occupier, if—
+
+- (a) there is displayed in a prominent place on the land a notice that gives the date of entry, the reasons for entry, and the contact details of a person who can provide further information; and
+- (b) as soon as practicable after entering the land, the local authority or consent authority serves written notice (containing the same information as in paragraph (a)) on the person who is the ratepayer for the land for the purposes of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393).
+
+(3) This section is repealed on the close of 1 October 2024.
+
+2024-10-02
+
+[Resource Management Act 1991](#DLM230264)
+
+see section 330AAA(3): This section is repealed on the close of 1 October 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 330AAA: inserted, on 21 March 2023, by [section 18](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822485) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+
+</details>
+
 <a id="DLM239008"></a>
 
 #### 330A Resource consents for emergency works
@@ -22698,6 +22756,34 @@ which is, in the reasonable opinion of that local authority or consent authority
 - Section 330A(2): amended, on 4 September 2013, by [section 57](../2013/63-resource-management-amendment-act-2013.md#DLM5463567) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 330A(2): amended, on 10 August 2005, by [section 121(2)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM360615) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 330A(2): amended, on 10 August 2005, by [section 121(2)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM360615) of the Resource Management Amendment Act 2005 (2005 No 87).
+
+</details>
+
+<a id="LMS824365"></a>
+
+#### 330AA Modification of requirements in section 330A for activities undertaken in affected areas
+
+(1) This section applies if, because of or in connection with the impacts of a severe weather event, a person, local authority, consent authority, network utility operator, or lifeline utility (or a person acting on their behalf) undertakes an activity in an affected area under [section 330](#DLM239003).
+
+(2) The time within which advice of the activity must be given under [section 330A(1)](#DLM239008) is extended to 100 working days.
+
+(3) The time within which any application for a resource consent must be lodged under [section 330A(2)](#DLM239008) is extended to 160 working days.
+
+(4) [Section 330A(3)](#DLM239008) applies subject to the time periods as modified by subsections (2) and (3).
+
+(5) In this section, **lifeline utility** has the same meaning as in [section 330(5)](#DLM239003).
+
+(6) This section is repealed on the close of 1 October 2024.
+
+2024-10-02
+
+[Resource Management Act 1991](#DLM230264)
+
+see section 330AA(6). This section is repealed on the close of 1 October 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 330AA: inserted, on 21 March 2023, by [section 19](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822488) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
 
 </details>
 
@@ -22723,6 +22809,32 @@ which is, in the reasonable opinion of that local authority or consent authority
 
 </details>
 
+<a id="LMS824372"></a>
+
+#### 330C Modification of requirements in section 330B for activities undertaken in affected areas
+
+(1) This section applies if, because of or in connection with the impacts of a severe weather event, a person (or a person acting on their behalf) undertakes an activity to which [section 330B](#DLM239014) applies in a part of an affected area to which a state of emergency or transition period under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) is in force.
+
+(2) The time within which advice of the activity must be given under [section 330B(2)](#DLM239014) is extended to 100 working days.
+
+(3) The time within which any application for a resource consent must be lodged under [section 330B(3)](#DLM239014) is extended to 160 working days.
+
+(4) [Section 330B(4) and (5)](#DLM239014) applies subject to the time periods as modified by subsections (2) and (3).
+
+(5) This section is repealed on the close of 1 October 2024.
+
+2024-10-02
+
+[Resource Management Act 1991](#DLM230264)
+
+see section 330C(5): this section is repealed on the close of 1 October 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 330C: inserted, on 21 March 2023, by [section 20](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822490) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+
+</details>
+
 <a id="DLM239016"></a>
 
 #### 331 Reimbursement or compensation for emergency works
@@ -22745,6 +22857,161 @@ shall be entitled to compensation from the authority in respect of any damage wh
 - Section 331(1): amended, on 7 July 1993, by [section 152(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303580) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 331(1): amended, on 7 July 1993, by [section 152(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303580) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 331(1A): inserted, on 7 July 1993, by [section 152(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303580) of the Resource Management Amendment Act 1993 (1993 No 65).
+
+</details>
+
+### Emergency activities undertaken by certain rural landowners and occupiers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 March 2023, by [section 21](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822501) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+
+</details>
+
+<a id="LMS824401"></a>
+
+#### 331A Application of sections 331B to 331E
+
+(1) [Sections 331B to 331E](#LMS824411) apply to activities undertaken on rural land in an affected area.
+
+(2) In this section and [sections 331B](#LMS824411), [331C](#LMS824412), and [331E](#LMS824414), **rural land** means land in an affected area that—
+
+- (a) has a general rural, rural production, or Māori purpose zoning status (or the nearest equivalent zone) in the relevant district or combined plan; or
+- (b) has located on it any marae, papakāinga, or urupā; or
+- (c) is used for the primary purpose of livestock or horticultural farming.
+
+(3) In this section, **affected area** has the same meaning as in [section 329A](#LMS824357).
+
+<details><summary>Amendment history</summary>
+
+- Section 331A: inserted, on 21 March 2023, by [section 21](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822501) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+
+</details>
+
+<a id="LMS824411"></a>
+
+#### 331B Owner or occupier of rural land may take emergency preventive or remedial measures
+
+(1) Subsection (2) applies if,—
+
+- (a) because of or in connection with the impacts of a severe weather event, a sudden event or an adverse effect on the environment has caused, is causing, or is likely to cause loss of life or injury to humans, loss of life or serious detriment to the health or well-being of animals, or serious damage to land or property; and
+- (b) the owner or occupier of rural land—
+  - (i) considers, on reasonable grounds, that preventive or remedial measures are required to avoid, remedy, or mitigate the loss, injury, detriment, or damage; and
+  - (ii) considers that, in the circumstances, the measures are proportionate to the loss, injury, detriment, or damage or the risk of the loss, injury, detriment, or damage; and
+  - (iii) undertakes 1 or more activities to implement the measures in a manner that,—
+    - (A) so far as is reasonably practicable, avoids, remedies, or mitigates the adverse environmental effects; and
+    - (B) will not cause significant adverse effects beyond the boundaries of the owner’s or occupier’s rural land.
+
+(2) An activity undertaken under subsection (1)(b)(iii) is deemed to be a permitted activity for the purposes of any or all of the following:
+
+- (a) any relevant plan or proposed plan:
+- (b) any applicable regulations:
+- (c) any applicable national environmental standards.
+
+(3) However, an activity is not deemed a permitted activity under subsection (2) if it—
+
+- (a) is classified as a prohibited activity in any of the following:
+  - (i) any relevant plan or proposed plan:
+  - (ii) any applicable regulations:
+  - (iii) any applicable national environmental standard; or
+- (b) is an activity referred to in [section 12](#DLM231949); or
+- (c) is undertaken on culturally significant land, or will impact on culturally significant land, without the written permission of the relevant iwi or hapū given following notice to the relevant iwi or hapū by the owner or occupier of the rural land in accordance with subsection (4).
+
+(4) The notice referred to in subsection (3)(c) must be given to the relevant iwi or hapū at least 20 working days before the activity is undertaken and must include—
+
+- (a) details of the proposed activity to be undertaken; and
+- (b) the proximity of the proposed activity to the wāhi tapu, site of cultural significance, or area subject to a statutory acknowledgement; and
+- (c) the anticipated effect of the proposed activity on the wāhi tapu, site of cultural significance, or area subject to a statutory acknowledgement and proposals to avoid, remedy, or mitigate the effect; and
+- (d) a request for permission from the relevant iwi or hapū to undertake the proposed activity; and
+- (e) a request for protocols or management plans in relation to the wāhi tapu, site of cultural significance, or area subject to a statutory acknowledgement.
+
+(5) If an activity undertaken under subsection (1)(b)(iii) is not deemed a permitted activity, the relevant provisions of any relevant plan or proposed plan, any applicable regulations, and any applicable national environmental standards apply.
+
+(6) Subsection (2) applies whether or not the sudden event or adverse effect was foreseeable.
+
+(7) In this section,—
+
+**culturally significant land** is land that—
+
+- (a) is on, or adjoins, a wāhi tapu or a site of cultural significance; or
+- (b) is on, near, or adjoins land that has an area that is subject to a statutory acknowledgement
+
+**severe weather event** has the same meaning as in [section 329A](#LMS824357)
+
+**statutory acknowledgement** means redress of that name included in certain Treaty settlement Acts
+
+**wāhi tapu** or **site of cultural significance** includes those identified in any of the following:
+
+- (a) a relevant plan or proposed plan:
+- (b) the New Zealand Archaeological Association’s site recording scheme:
+- (c) a list maintained under [section 65](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034912) or [81](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034940) of the Heritage New Zealand Pouhere Taonga Act 2014:
+- (d) the records of the Maori Land Court as a site set apart as a Maori reservation under [Part 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of Te Ture Whenua Maori Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 331B: inserted, on 21 March 2023, by [section 21](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822501) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+
+</details>
+
+<a id="LMS824412"></a>
+
+#### 331C Requirement for owner or occupier to give notice to relevant consent authority
+
+(1) An owner or occupier of rural land who has acted under [section 331B](#LMS824411) must give written notice to the relevant consent authority that the activity has been undertaken.
+
+(2) Notice must be given within 60 working days after the activity begins, or such extended period that the consent authority may allow by written notice.
+
+(3) If the owner or occupier fails to comply with the specified or extended notice period in subsection (2), the permitted activity status of the activity is revoked as from the date on which the notice period in that subsection ends.
+
+<details><summary>Amendment history</summary>
+
+- Section 331C: inserted, on 21 March 2023, by [section 21](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822501) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+
+</details>
+
+<a id="LMS824413"></a>
+
+#### 331D Duty to gather information, monitor, and keep records
+
+Nothing in [section 331B](#LMS824411) or [331C](#LMS824412) limits or affects a local authority’s duties under [section 35](#DLM233009).
+
+<details><summary>Amendment history</summary>
+
+- Section 331D: inserted, on 21 March 2023, by [section 21](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822501) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+
+</details>
+
+<a id="LMS824414"></a>
+
+#### 331E Enforcement proceedings
+
+For the purposes of activities undertaken under [section 331B](#LMS824411), any person authorised to do so by [Part 12](#DLM238504) may take enforcement proceedings (including declaratory proceedings) under that Part, including in any case where it is alleged that the owner or occupier of rural land has breached [section 16](#DLM231995) or [17](#DLM232500).
+
+<details><summary>Amendment history</summary>
+
+- Section 331E: inserted, on 21 March 2023, by [section 21](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822501) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+
+</details>
+
+<a id="LMS824415"></a>
+
+#### 331F Repeal of this section and sections 331A to 331E
+
+(1) This section and [sections 331A to 331E](#LMS824401) and the cross-heading above section 331A are repealed on the close of 1 April 2024.
+
+(2) The repeal of [section 331B](#LMS824411) does not affect a permitted activity status conferred on an activity under section 331B(2).
+
+(3) However, subsection (2) does not limit or affect the operation of this Act (including the ability to change the status of the permitted activity in a district or regional plan) after the repeal of [section 331B](#LMS824411).
+
+2024-04-02
+
+[Resource Management Act 1991](#DLM230264)
+
+see section 331F(1): This section and sections 331A to 331E and the cross-heading above section 331A are repealed on the close of 1 April 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 331F: inserted, on 21 March 2023, by [section 21](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822501) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
 
 </details>
 
@@ -33546,6 +33813,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Severe Weather Emergency Legislation Act 2023 (2023 No 4): [Part 4](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822502)
 
 Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78): [section 39](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15158)
 
