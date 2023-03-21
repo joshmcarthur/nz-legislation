@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2023-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2023-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2023
+**Version as at:** 21 March 2023
 
 **Assent:** 24 December 2002
 
@@ -11663,10 +11663,10 @@ Each local authority must, before 1 January 2024,—
 
 #### 27 Long-term planning to exclude water services during establishment period
 
-(1) This clause applies to the following long-term planning:
+(1) This clause applies to the following long-term planning for plans that take effect in any period on or after 1 July 2024:
 
-- (a) a draft or final long-term plan or an amendment to a long-term plan (under [section 93](#DLM172344) and [Part 1](#DLM3419209) of Schedule 10), or associated material or documentation:
-- (b) a consultation document related to a long-term plan, and information relied on by the content of that document (under [sections 93A to 93G](#DLM6236838)):
+- (a) a draft or final long-term plan (under [section 93](#DLM172344) and [Part 1](#DLM3419209) of Schedule 10), or associated material or documentation:
+- (b) a consultation document related to a long-term plan (other than a consultation document related to the amendment of a long-term plan), and information relied on by the content of that document:
 - (c) a financial strategy (under [section 101A](#DLM3414327)):
 - (d) an infrastructure strategy (under [section 101B](#DLM6236897)).
 
@@ -11687,6 +11687,9 @@ Each local authority must, before 1 January 2024,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 27: inserted, on 15 December 2022, by [section 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Schedule 1AA clause 27(1): amended, on 21 March 2023, by [section 14(1)](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822471) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 1AA clause 27(1)(a): amended, on 21 March 2023, by [section 14(2)](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822471) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 1AA clause 27(1)(b): replaced, on 21 March 2023, by [section 14(3)](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822471) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
 
 </details>
 
@@ -15189,6 +15192,43 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 25A: inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="LMS824472"></a>
+
+#### 25B Modifications to clause 25A during period 12 February 2023 to 1 April 2024
+
+(1) Subclauses (2) to (4) apply instead of [clause 25A(1)](#DLM6242063) during the period—
+
+- (a) commencing on 12 February 2023; and
+- (b) ending on the close of 30 September 2024.
+
+(2) A member of a local authority, or of a committee of a local authority, has, unless lawfully excluded, the right to attend any meeting of the local authority or committee by means of audio link or audiovisual link.
+
+(3) To that end, a member may attend a meeting by means of audio link or audiovisual link despite—
+
+- (a) [clause 27(5)(a)](#DLM175695); and
+- (b) any limitation or condition on the use of an audio link or audiovisual link that is contained in the local authority’s standing orders; and
+- (c) anything else to the contrary in the local authority’s standing orders.
+
+(4) For a Civil Defence Emergency Management Group, the reference in subclause (3) to a local authority’s standing orders includes any standing orders that apply to the Group under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+
+(5) Subclause (6) applies instead of [clause 25A(4)](#DLM6242063).
+
+(6) A member of the local authority or committee who attends a meeting by means of audio link or audiovisual link, in accordance with this clause, is to be counted as present for the purposes of [clause 23](#DLM175683).
+
+(7) This clause is repealed on the close of 1 October 2024.
+
+2024-10-02
+
+[Local Government Act 2002](#DLM170872)
+
+Schedule 7 Clause 25B repealed on the close of 1 October 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 25B: inserted, on 21 March 2023, by [section 15](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822473) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
 
 </details>
 
@@ -22016,6 +22056,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Severe Weather Emergency Legislation Act 2023 (2023 No 4): [Part 3](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822474)
 
 Water Services Entities Act 2022 (2022 No 77): [section 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md)
 
