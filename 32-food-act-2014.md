@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2022-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2023-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2022
+**Version as at:** 21 March 2023
 
 **Assent:** 6 June 2014
 
@@ -12145,6 +12145,63 @@ In this schedule, unless the context otherwise requires,—
 
 (2) On payment of the prescribed fee, the proper authority may renew the registration for a further period determined by the proper authority unless the proper authority is satisfied that any 1 or more of the criteria specified in [section 56](#DLM2996153) or [86(b)](#DLM5416745) or, as the case may be, [section 116](#DLM2996227) are no longer being met.
 
+<a id="LMS824516"></a>
+
+#### 3A Renewal of affected registrations that expire during, or within specified period after, severe weather event
+
+(1) In this clause,—
+
+**affected food business** means a food business located wholly or partly in any of the following regions or districts impacted by a severe weather event:
+
+- (a) the regions of Northland, Auckland, Waikato, Bay of Plenty, Gisborne, and Hawke’s Bay:
+- (b) the districts of Tararua, Masterton, Carterton, and South Wairarapa
+
+**affected registration** means a registration—
+
+- (a) of—
+  - (i) a food control plan that applies to 1 or more affected food businesses; or
+  - (ii) an affected food business that is subject to a national programme; and
+- (b) that expires at any time during the specified period
+
+**severe weather event** means any of the following weather events:
+
+- (a) Cyclone Hale, which crossed the North Island during the period commencing on 8 January 2023 and ending on 12 January 2023:
+- (b) heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
+- (c) Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023
+
+**specified period** means the period—
+
+- (a) commencing on 8 January 2023; and
+- (b) ending on the close of 16 May 2023.
+
+(2) Despite [clause 3](#DLM2996833), an affected registration may be renewed under this clause—
+
+- (a) after the expiry of the period during which the affected registration is effective; and
+- (b) whether the expiry occurs before, on, or after the date on which this clause comes into force.
+
+(3) An affected registration may be renewed by paying the prescribed fee to the proper authority at any time during the specified period.
+
+(4) On payment of the prescribed fee, the proper authority may renew the affected registration for a further period determined by the proper authority, if the proper authority is satisfied that all of the criteria specified in [section 56](#DLM2996153) or [86(b)](#DLM5416745), as the case may be, are continuing to be met.
+
+(5) A person may operate an affected food business without the renewal of an affected registration—
+
+- (a) during the specified period; and
+- (b) after the expiry of the specified period until the date on which the person is notified whether the registration has been renewed, if the prescribed fee for the renewal was paid before the expiry of that period.
+
+(6) This clause is repealed at the close of 30 June 2023.
+
+2023-07-01
+
+[Food Act 2014](#DLM2995802)
+
+See subclause 6 above.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3A: inserted, on 21 March 2023, by [section 10](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822456) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+
+</details>
+
 <a id="LMS350553"></a>
 
 #### 3A Renewal of registrations that expire during, or in 4 weeks after, COVID-19 lockdown period
@@ -13370,6 +13427,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Severe Weather Emergency Legislation Act 2023 (2023 No 4): Part 2 [subpart 1](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822457)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 18](../2022/75-statutes-amendment-act-2022.md#LMS600140)
 
