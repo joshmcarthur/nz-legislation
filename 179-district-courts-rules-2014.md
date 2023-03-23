@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2022-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2023-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2022
+**Version as at:** 23 March 2023
 
 **Former title:** District Courts Rules 2014
 
@@ -116,7 +116,7 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 
 **enforce**, in relation to a judgment, means enforce or execute the judgment under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act
 
-to **file**, in relation to a document, means to lodge the document in the form required by these rules in, or to send it by post or electronically in accordance with these rules to, the proper registry (as determined under [rule 5.1](#DLM4891442)), together with the filing fee (if any) that is payable
+to **file**, in relation to any document, means to file the document under [rule 5.1A](#LMS824784) in the proper registry of the court
 
 **full trial** means a full trial held under [Part 10](#DLM6115720) of these Rules
 
@@ -195,6 +195,7 @@ to **file**, in relation to a document, means to lodge the document in the form 
 <details><summary>Amendment history</summary>
 
 - Rule 1.4(1) **application without notice**: inserted, on 1 September 2017, by [rule 4](../2017/187-district-court-amendment-rules-2017.md#DLM7373108) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Rule 1.4(1) to **file**: replaced, on 23 March 2023, by [rule 4](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814618) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
 - Rule 1.4(1) **HCF**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.4(1) **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.4(1) **working day** paragraph (a): replaced, on 23 June 2022, by [rule 10](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690261) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
@@ -658,9 +659,46 @@ SR 2009/257 [r 1.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 [HCR 3.1](../2016/225-high-court-rules-2016.md#DLM6951244); SR 2009/257 [r 1.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
+<a id="LMS824652"></a>
+
+#### 2.4A Emergencies
+
+(1) For the purposes of these rules, an **emergency** exists in relation to a place if,—
+
+- (a) in relation to that place,—
+  - (i) a state of emergency is declared, or a transition period is notified, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+  - (ii) an emergency is declared under other legislation; or
+  - (iii) an epidemic notice is in force under [section 5](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006; or
+- (b) the Chief District Court Judge, being satisfied of the following, gives notice that an emergency exists in relation to that place for the purposes of these rules:
+  - (i) that a situation exists that is the result of any happening, whether natural or otherwise, including, without limitation, any explosion, earthquake, eruption, tsunami, land movement, flood, storm, tornado, cyclone, serious fire, leakage or spillage of any dangerous gas or substance, technological failure, infestation, plague, epidemic, failure of or disruption to an emergency service or a lifeline utility, or actual or imminent attack or warlike act; and
+  - (ii) that the situation affects, or may affect, the operation of the court or any registry of the court.
+
+(2) A notice is given for the purposes of subclause (1)(b) when it is published in the manner the Chief District Court Judge directs.
+
+(3) The Chief District Court Judge must—
+
+- (a) keep a notice given for the purposes of subclause (1)(b) under review; and
+- (b) revoke the notice when satisfied that the emergency has ended.
+
+(4) Subclause (3)(b) does not limit the Chief District Court Judge’s powers to revoke a notice sooner.
+
+(5) For the purposes of subclause (1), **place** includes the whole of New Zealand.
+
+(6) If an emergency exists, *see* [rules 2.5](#DLM4889621), [5.1A(5)](#LMS824784), and [5.1B(2)(d)](#LMS824788).
+
+(7) *See also* [sections 24](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404606) and [24A](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#LMS595086) of the Epidemic Preparedness Act 2006 if an epidemic notice is in force.
+
+[HCR 3.3B](../2016/225-high-court-rules-2016.md#LMS678099)
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.4A: inserted, on 23 March 2023, by [rule 5](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814622) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+
+</details>
+
 <a id="DLM4889621"></a>
 
-#### 2.5 Epidemics and emergencies
+#### 2.5 Closure of court and registries if epidemic or emergency exists
 
 (1) Despite [rule 2.4](#DLM4891429), a Judge may order that the court and its registries be closed for a period specified in the order (not exceeding 1 week) if an epidemic or emergency exists in the place where the court is located.
 
@@ -668,21 +706,31 @@ SR 2009/257 [r 1.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 [HCR 3.4](../2016/225-high-court-rules-2016.md#DLM6951249)
 
+<details><summary>Amendment history</summary>
+
+- Rule 2.5 heading: replaced, on 23 March 2023, by [rule 6](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814623) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+
+</details>
+
 ### Postal provision
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 23 March 2023, by [rule 7](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814624) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+
+</details>
 
 <a id="DLM4891431"></a>
 
 #### 2.6 Filing by post
 
-(1) Documents to be filed may be posted together with the applicable fee to the Registrar at the proper registry of the court.
+<details><summary>Amendment history</summary>
 
-(2) A posted document is filed when the Registrar receives it with the applicable fee.
+- Rule 2.6: revoked, on 23 March 2023, by [rule 7](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814624) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
 
-(3) The Registrar must notify the applicant of the hearing date (if any) allocated for the application.
+</details>
 
-(4) If the application is made without notice and does not require an appearance, the Registrar must notify the applicant of the result of the application.
-
-SR 2009/257 [r 1.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+*\[Revoked\]*
 
 <a id="DLM4900600"></a>
 
@@ -1898,7 +1946,13 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 <a id="DLM4874197"></a>
 
-### Subpart 1 Proper registry of the court, transfer to High Court, transfer to District Court
+### Subpart 1 Proper registry of the court, filing documents, transfer to High Court, transfer to District Court
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: amended, on 23 March 2023, by [rule 8](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814625) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+
+</details>
 
 <a id="DLM4891442"></a>
 
@@ -1918,6 +1972,94 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 (3) If it appears to a Judge or Registrar, on application by either of the parties, that a different registry would be more convenient to the parties, he or she may direct that the statement of claim or all documents be transferred to that registry, and that registry becomes the proper registry.
 
 [HCR 5.1](../2016/225-high-court-rules-2016.md#DLM6951394); SR 2009/257 [r 3.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+### Filing documents
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 March 2023, by [rule 9](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814633) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+
+</details>
+
+<a id="LMS824784"></a>
+
+#### 5.1A Filing generally
+
+(1) In these rules,—
+
+**electronic address** means any method by which a document communicated in electronic form may be directed to the attention of a particular user of an electronic communications or information management, retrieval, or storage system, and includes, without limitation,—
+
+- (a) email addresses; and
+- (b) fax numbers; and
+- (c) remotely accessible locations in file directories located on computer hard drives, servers, or Internet-based servers
+
+**published** means having been made available at all reasonable times on an Internet site maintained by or on behalf of a Registrar.
+
+(2) Subject to subclauses (3) to (7), any document required by these rules to be filed may be filed in the proper registry of the court by—
+
+- (a) delivering it to that registry by hand during registry hours; or
+- (b) sending it by mail to a postal address for that registry published by a Registrar; or
+- (c) sending a copy of that document in electronic form to an electronic address—
+  - (i) to which the person filing the document has been directed by the court or a Registrar to send any documents that are to be filed electronically in a particular proceeding or interlocutory application; or
+  - (ii) where no such direction has been made in respect of the particular proceeding or interlocutory application to which the document relates, to an electronic address published by a Registrar for the purpose of allowing the electronic filing of documents in the proper registry of the court.
+
+(3) Subclause (4) applies if any copy of any document filed by means of an electronic communication under these rules contains a signature or other mark or writing that the person responsible for the inclusion of that signature or other mark or writing in the document intends to convey their authorisation, certification, endorsement, or authentication of any matter contained within the document copied.
+
+(4) In respect of a copy of a document to which this subclause applies, despite any provision in these rules, or in any enactment, regulation, or rule of law to the contrary, that copy of a document, and any matter contained within it, is deemed to have been sufficiently authorised, certified, authenticated, signed, or otherwise endorsed for the purposes of these rules as if the original document had been filed.
+
+(5) A Judge may, if satisfied that an emergency in the place at which the registry of the court in question is situated means that the filing of documents other than electronically would cause, or risk causing, disruption to the orderly and safe dispatch of the court’s business, require that any document required or intended to be filed in the registry of the court be filed in accordance with subclause (2)(b) or (c).
+
+(6) In the event of any inconsistency between any provision of this rule and any other provision of these rules or any other enactment, this rule prevails.
+
+(7) Subject to subclause (8), in the event of any inconsistency between any provision of this rule and any other provision of these rules or any other enactment, this rule prevails.
+
+(8) This rule is subject to [rule 5.1B](#LMS824788).
+
+HCR [5.1A](../2016/225-high-court-rules-2016.md#LMS336489)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.1A: inserted, on 23 March 2023, by [rule 9](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814633) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+
+</details>
+
+<a id="LMS824788"></a>
+
+#### 5.1B When documents filed
+
+(1) Subject to subclause (2), and despite any other provision of these rules or any other enactment to the contrary, a document—
+
+- (a) delivered by hand to a registry of the court under [rule 5.1A(2)(a)](#LMS824784) is filed on the day on which it is accepted for filing by the registry and at the time at which the registry receives it:
+- (b) sent by mail to a postal address in accordance with [rule 5.1A(2)(b)](#LMS824784) is filed when the registry receives it:
+- (c) filed by sending it to an electronic address in accordance with [rule 5.1A(2)(c)](#LMS824784)—
+  - (i) is filed when it is received by the relevant electronic communications or information management, retrieval, or storage system, provided the document is received by that system during registry hours; or
+  - (ii) is filed at 9 am on the first day on which the relevant registry of the court is open after the document is received by the relevant electronic communications or information management, retrieval, or storage system.
+
+(2) If a fee is payable for the filing of a document, the document is not filed until the earliest of the time that—
+
+- (a) any fee prescribed for the filing of that document has been paid; or
+- (b) the person responsible for the filing of the document has, in a manner directed by a Registrar,—
+  - (i) provided a Registrar with a credit card payment authority for a sum equal to the fee payable for the filing of that document; or
+  - (ii) where the court is able to facilitate it, paid a sum equal to the fee payable for the filing of that document by means of electronic bank transfer into an account identified by the Registrar for that purpose; or
+- (c) in any case where the Registrar accepts that it is impracticable for the person presenting the document to effect payment of the fee by any other means, and—
+  - (i) there is a solicitor on the record for the party seeking to file the document, the solicitor provides together with the document filed an unconditional undertaking to the court to make the payment of the fee for the filing of that document within 3 working days from the day on which the document has been filed; or
+  - (ii) where the party seeking to file a document is represented by a barrister sole permitted to represent that party without the intervention of an instructing lawyer pursuant to rules 14.4 to 14.12 of the [Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008](../2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md#DLM1437805), the barrister sole provides together with the document filed an unconditional undertaking to the court to make payment of the fee for the filing of that document within 3 working days from the day on which the document has been filed; or
+- (d) the Registrar has determined that the document is to be treated as having been filed despite non-payment of the fee in any case where the Registrar is satisfied that doing so is necessary in the interests of justice, having regard to—
+  - (i) the circumstances of the proceeding or interlocutory application in question; and
+  - (ii) the existence of an emergency in the place at which the registry of the court in question is situated.
+
+(3) If an undertaking given under subclause (2)(c) has not been fulfilled within the time provided for payment, the court may order that until payment is received—
+
+- (a) no reliance can be placed on the document filed; or
+- (b) the document filed not be used in proceedings until the payment is received.
+
+HCR [5.1B](../2016/225-high-court-rules-2016.md#LMS336491)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.1B: inserted, on 23 March 2023, by [rule 9](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814633) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+
+</details>
 
 ### Transfer from District Court to High Court
 
@@ -3502,14 +3644,14 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (6) Memoranda filed under subclause (4) or (5) may also address matters that fall within subclause (3)(e).
 
-(7) Any memorandum under this subpart may be filed by fax or email transmission.
+(7) *\[Revoked\]*
 
 [HCR 7.3](../2016/225-high-court-rules-2016.md#DLM6951589)
 
 <details><summary>Amendment history</summary>
 
 - Rule 7.2(1): replaced, on 1 January 2015, by [rule 6](347-district-courts-amendment-rules-2014.md#DLM6312388) of the District Courts Amendment Rules 2014 (LI 2014/347).
-- Rule 7.2(7): inserted, on 1 July 2015, by [rule 5](../2015/103-district-courts-amendment-rules-2015.md#DLM6464453) of the District Courts Amendment Rules 2015 (LI 2015/103).
+- Rule 7.2(7): revoked, on 23 March 2023, by [rule 10](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814634) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
 
 </details>
 
@@ -3688,15 +3830,13 @@ Any affidavit in support of the application must be filed at the same time as th
 
 #### 7.14 Filing by post
 
-(1) An applicant may post an application and related documents together with the applicable fee to the Registrar at the proper registry.
+<details><summary>Amendment history</summary>
 
-(2) A posted application is filed when that Registrar receives it with the applicable fee.
+- Rule 7.14: revoked, on 23 March 2023, by [rule 11](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814635) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
 
-(3) The Registrar must acknowledge the receipt of all documents sent by post and notify the applicant of the hearing date (if any) allocated for the application.
+</details>
 
-(4) If the application is made without notice and does not require any attendance by or on behalf of the applicant, the Registrar must notify the applicant of the result of the application.
-
-[HCR 7.21](../2016/225-high-court-rules-2016.md#DLM6951630)
+*\[Revoked\]*
 
 <a id="DLM4980717"></a>
 
@@ -6080,10 +6220,7 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 - (a) a person who is entitled to file documents under these rules; or
 - (b) a person who is entitled to practise as a solicitor of a Supreme Court of a State or territory of Australia.
 
-(2) The application—
-
-- (a) may state (for the purposes of [rule 9.55(1)](#DLM6121758)) that a hearing is required to determine the application; and
-- (b) may be filed by sending it by fax or email to the registry of the relevant court in which leave to serve the subpoena was given.
+(2) The application may state (for the purposes of [rule 9.55(1)](#DLM6121758)) that a hearing is required to determine the application.
 
 (3) Every application must be made by way of interlocutory application.
 
@@ -6094,12 +6231,16 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 - (a) must state an address in New Zealand or Australia that is the applicant's address for service:
 - (b) may state a fax number in New Zealand or Australia to which documents relating to the application may be sent to the applicant.
 
-(6) If the application is filed by fax or email, the Registrar—
-
-- (a) must send by fax or email to the applicant or the applicant's solicitor, as the case may be, an acknowledgement that the application has been received:
-- (b) may, if the application is not clear or legible, require the applicant or the applicant's solicitor, as the case may be, to transmit the application by fax or email again.
+(6) *\[Revoked\]*
 
 [HCR 9.62](../2016/225-high-court-rules-2016.md#DLM6951929)
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.53(2): replaced, on 23 March 2023, by [rule 12(1)](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814636) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+- Rule 9.53(6): revoked, on 23 March 2023, by [rule 12(2)](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814636) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+
+</details>
 
 <a id="DLM6129586"></a>
 
@@ -11043,7 +11184,7 @@ SR 2009/257 [r 6.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - (a) [rule 7.12](#DLM4980714) (contents, form, and filing of interlocutory application):
 - (b) [rule 7.13](#DLM4980715) (affidavit to be filed with application):
-- (c) [rule 7.14](#DLM4980716) (filing by post):
+- (c) *\[Revoked\]*
 - (d) [rule 7.15](#DLM4980717) (service of application and supporting affidavit):
 - (e) [rule 7.16](#DLM4980718) (application without notice):
 - (f) [rule 7.17](#DLM4980720) (notice of opposition to application):
@@ -11062,6 +11203,12 @@ SR 2009/257 [r 6.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (3) Despite subclause (1), [rule 7.38](#DLM4980742), in its application to a proceeding commenced by originating application, is subject to the Act under which the originating application is made.
 
 [HCR 19.10](../2016/225-high-court-rules-2016.md#DLM6952420)
+
+<details><summary>Amendment history</summary>
+
+- Rule 20.17(1)(c): revoked, on 23 March 2023, by [rule 13](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814637) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+
+</details>
 
 <a id="DLM4909104"></a>
 
@@ -13953,11 +14100,17 @@ Postal address of registry:
 
 Telephone:
 
-Fax:
+Electronic address:
 
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 28: amended, on 23 March 2023, by [rule 14(1)](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814638) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+
+</details>
 
 <a id="DLM6121751"></a>
 
@@ -13991,11 +14144,17 @@ Postal address of registry:
 
 Telephone:
 
-Fax:
+Electronic address:
 
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 29: amended, on 23 March 2023, by [rule 14(2)](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814638) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+
+</details>
 
 <a id="DLM6121913"></a>
 
@@ -19243,6 +19402,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[District Court (Electronic Filing) Amendment Rules 2023](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814609) (SL 2023/14)
 
 Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154): [Part 4](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690265)
 
