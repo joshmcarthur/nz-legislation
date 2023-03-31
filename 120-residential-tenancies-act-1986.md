@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2022
+**Version as at:** 31 March 2023
 
 **Assent:** 17 December 1986
 
@@ -109,7 +109,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - (i) recreational areas:
 - (j) lawns, gardens, and outhouses
 
-**fixed-term tenancy** means a tenancy for a fixed term; but, except as provided in  [section 58(1)](#DLM95526), does not include such a tenancy that is terminable by notice
+**fixed-term tenancy** means a tenancy for a fixed term; but, except as provided in  [section 58(1)](#DLM95526) or [58A](#LMS832231), does not include such a tenancy that is terminable by notice
 
 **the Fund** means the Residential Tenancies Fund established by [section 127](#DLM95986)
 
@@ -294,8 +294,8 @@ If A commits an infringement offence in relation to one of A’s tenancies, A is
 - Section 2(1) **dispute**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **ethnic or national origins**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **facilities**: amended, on 1 October 2010, by [section 4(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **fixed-term tenancy**: amended (with effect on 1 October 2021), on 31 March 2023, by [section 225](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS807481) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) **fixed-term tenancy**: amended, on 11 February 2021, by [section 4(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Section 2(1) **fixed-term tenancy**: amended, on 1 October 2010, by [section 4(7)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **guarantor**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **healthy homes standards**: inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 2(1) **income-related rent tenancy**: repealed, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
@@ -2560,7 +2560,7 @@ In [sections 49A to 49D](#LMS245568), unless the context otherwise requires, **p
 
 (1) Subject in the case of a subtenancy to [section 57](#DLM95524), no tenancy to which this Act applies shall terminate or be terminated otherwise than as follows:
 
-- (a) in the case of a fixed-term tenancy, on the expiry of the term of the tenancy or, if any of [sections 55AA](#LMS533527), [56A(1)](#LMS245603), [58(1)(d)](#DLM95526), (da), [59](#DLM95528), [59A](#DLM3292150), or [59B](#LMS447155) apply, by giving notice in accordance with the applicable section:
+- (a) in the case of a fixed-term tenancy, on the expiry of the term of the tenancy or, if any of [sections 55AA](#LMS533527), [56A(1)](#LMS245603), [58(1)(d), (da)](#DLM95526), [58A](#LMS832231), [59](#DLM95528), [59A](#DLM3292150), or [59B](#LMS447155) apply, by giving notice in accordance with the applicable section:
 - (ab) on the death of a sole tenant under a tenancy agreement or a sole tenant under a boarding house tenancy agreement, in accordance with [section 50A](#DLM3280824) or [66W](#DLM3283927), as the case requires:
 - (ac) by the sole tenant under a fixed-term tenancy or periodic tenancy giving notice of withdrawal under [section 56B](#LMS533544):
 - (b) in the case of a periodic tenancy to which a right of termination under any of [sections 51 to 53B](#DLM95514), [55AA](#LMS533527), [56A(1)](#LMS245603), [58(1)(c)](#DLM95526), and [59 to 59B](#DLM95528) applies, by giving notice in accordance with the applicable section:
@@ -2577,6 +2577,7 @@ Residential Tenancies Act 1978–1981 s 61(1) (SA)
 <details><summary>Amendment history</summary>
 
 - Section 50(1)(a): replaced, on 1 October 2010, by [section 31](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991318) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 50(1)(a): amended (with effect on 1 October 2021), on 31 March 2023, by [section 226](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS807482) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 50(1)(a): amended, on 11 August 2021, by [section 31(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 50(1)(a): amended, on 30 January 2021, by [section 31](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231185) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 50(1)(a): amended, on 27 August 2019, by [section 9](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247540) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
@@ -3176,6 +3177,28 @@ Residential Tenancies Act 1978–1981 s 61(1)(c)–(2)(c) (SA)
 - Section 58(1)(b): amended, on 1 May 1996, by [section 10(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373657) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 58(1)(da): inserted, on 1 October 2010, by [section 39](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991293) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 58(2): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
+
+<a id="LMS832231"></a>
+
+#### 58A Termination of tenancies in respect of build-to-rent land
+
+(1) This section applies if a tenant has accepted an offer—
+
+- (a) for a fixed-term tenancy of at least 10 years in respect of build-to-rent land; or
+- (b) for an extension or renewal of such a tenancy, provided that the extension or renewal is for at least 10 years.
+
+(2) The tenant may terminate the tenancy by giving at least 56 days’ notice to the landlord.
+
+(3) In this section, **build-to-rent land** means—
+
+- (a) land as described in paragraph (a) of the definition of **build-to-rent land** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and
+- (b) includes land that, at any time after it first meets the description referred to in paragraph (a), fails to meet that description.
+
+<details><summary>Amendment history</summary>
+
+- Section 58A: inserted (with effect on 1 October 2021), on 31 March 2023, by [section 227](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS807483) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -9375,6 +9398,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [sections 225–227](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS807481)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 34](../2022/75-statutes-amendment-act-2022.md#LMS600230)
 
