@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 31 March 2023
 
 **Assent:** 17 August 1993
 
@@ -102,6 +102,8 @@ This Act may be cited as the Electoral Act 1993.
 
 **costs** includes charges and expenses
 
+**counting day** has the meaning given in [section 79(2)](#DLM308838)
+
 **Crown** means Her Majesty in respect of the Government of New Zealand
 
 **current financial member**, in relation to a political party, means a member of the party—
@@ -161,12 +163,16 @@ This Act may be cited as the Electoral Act 1993.
 
 **Maori electoral district** means an electoral district constituted under [section 45](#DLM308513)
 
-**Maori electoral population** means a figure representing both the persons registered as electors of the Maori electoral districts and a proportion of the persons of New Zealand Maori descent who are not registered as electors of any electoral district and a proportion of the persons of New Zealand Maori descent under the age of 18 years, which figure shall be fixed—
+**Māori electoral population** means a figure representing both the persons registered as electors of the Māori electoral districts and a proportion of Māori persons who are not registered as electors of any electoral district and a proportion of Māori persons under the age of 18 years, which figure must be fixed—
 
 - (a) by ascertaining a proportion determined by dividing—
-  - (i) the total number of persons registered as at the close of the last day of the period specified in the last notice published under [section 77(2)](#DLM308830) as electors of Maori electoral districts, and persons on the dormant rolls for Maori electoral districts; by
-  - (ii) the total number of persons of New Zealand Maori descent registered as at the close of the day referred to in subparagraph (i) as electors of either General electoral districts or Maori electoral districts, and persons on the dormant rolls for Maori electoral districts and General electoral districts; and
-- (b) by applying the proportion ascertained under paragraph (a) to the total number of ordinarily resident persons of New Zealand Maori descent as determined by the last periodical census
+  - (i) the total number of persons, on counting day, either—
+    - (A) registered as electors of Māori electoral districts; or
+    - (B) named on the dormant rolls for Māori electoral districts; by
+  - (ii) the total number of Māori persons, on counting day, either—
+    - (A) registered as electors of Māori electoral districts or General electoral districts; or
+    - (B) named on the dormant rolls for Māori electoral districts or General electoral districts; and
+- (b) by applying the proportion ascertained under paragraph (a) to the total number of ordinarily resident Māori persons on census day
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -179,6 +185,8 @@ This Act may be cited as the Electoral Act 1993.
 **Minister** means the Minister of Justice
 
 **nomination day**, in relation to any election, means the day appointed in the writ for that election as the latest day for the nomination of candidates
+
+**on census day** has the meaning given in [section 79(2)](#DLM308838)
 
 **party**, in [Parts 6AA](#DLM3486945), [6A](#DLM1867438), and [6B](#DLM6013329),—
 
@@ -308,6 +316,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **component party**: inserted, on 6 December 1995, by [section 2(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370809) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 3(1) **corrupt practice**: substituted, on 20 December 2007, by [section 4(2)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 3(1) **corrupt practice**: amended, on 1 March 2009, by [section 4(3)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 3(1) **counting day**: inserted, on 31 March 2023, by [section 4(2)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704168) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 3(1) **current financial member**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **Deputy Returning Officer**: repealed, on 28 February 2002, by [section 3(1)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **election advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -328,11 +337,12 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **list candidate**: inserted, on 1 March 2009, by [section 4(2)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 3(1) **list candidate**: amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **manager**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 3(1) **Maori electoral population** paragraph (a): substituted, on 28 February 2002, by [section 3(5)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) **Māori electoral population**: replaced, on 31 March 2023, by [section 4(1)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704168) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 3(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **mental impairment**: inserted, on 25 March 2014, by [section 4](../2014/8-electoral-amendment-act-2014.md#DLM5559714) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **mental institution**: repealed, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 3(1) **New Zealand Post** or **New Zealand Post Limited**: repealed, on 1 July 2012, by [section 49](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367675) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 3(1) **on census day**: inserted, on 31 March 2023, by [section 4(2)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704168) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 3(1) **party**: substituted, on 1 January 2011, by [section 4(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **party**: amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **party advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -1528,14 +1538,14 @@ Any political party to which a member of Parliament belongs and any independent 
 
 (4) As soon as possible after each periodical census, the Surveyor-General shall call a meeting of the members of the Commission who hold office under any of the provisions of paragraphs (a) to (e) of [section 28(2)](#DLM308185) for the purpose of nominating a Chairperson of the Commission.
 
-(5) As soon as possible after each periodical census and each period specified in a notice published under [section 77(2)](#DLM308830), the Electoral Commission shall supply the Government Statistician with the information that the Electoral Commission is required to supply to the Government Statistician under section 77(6).
+(5) The Electoral Commission must supply the Government Statistician with the information required to be supplied under [section 79(1)](#DLM308838) in accordance with that section.
 
 (6) When the Government Statistician—
 
 - (a) has the results of the census; and
-- (b) has been supplied by the Electoral Commission with the information that the Electoral Commission is required, under [section 77(6)](#DLM308830), to supply to the Government Statistician as soon as practicable after the last day of the period specified in the notice published under section 77(2),—
+- (b) has been supplied by the Electoral Commission with the information required to be supplied under [section 79(1)](#DLM308838),—
 
-the Government Statistician shall thereupon report the results of the census and his or her calculation of the Maori electoral population as at the close of the last day of that period to the Surveyor-General and to the other members of the Commission.
+the Government Statistician shall thereupon report the results of the census and his or her calculation of the Maori electoral population as on counting day to the Surveyor-General and to the other members of the Commission.
 
 (7) Upon receipt of the report of the Government Statistician, the Surveyor-General shall prepare maps showing the distribution of the population and provisional boundaries for the electoral districts, and shall then call a meeting of the Commission.
 
@@ -1545,10 +1555,9 @@ the Government Statistician shall thereupon report the results of the census and
 
 <details><summary>Amendment history</summary>
 
-- Section 35(5): amended, on 1 July 2012, by [section 52(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 35(5): amended, on 1 July 2012, by [section 52(17)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 35(6)(b): amended, on 1 July 2012, by [section 52(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 35(6)(b): amended, on 1 July 2012, by [section 52(17)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 35(5): replaced, on 31 March 2023, by [section 5(1)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704169) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+- Section 35(6): amended, on 31 March 2023, by [section 5(3)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704169) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+- Section 35(6)(b): replaced, on 31 March 2023, by [section 5(2)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704169) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 
 </details>
 
@@ -3040,134 +3049,197 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 
 <a id="DLM308829"></a>
 
-#### 76 Maori option
+#### 76 Māori option
 
-(1) Subject to this section and to [sections 77 to 79](#DLM308830), a Maori who possesses the qualifications prescribed in that behalf by this Act shall have the option of being registered either as an elector of a Maori electoral district or as an elector of a General electoral district.
+(1) A Māori who is eligible to be registered as an elector may choose to be registered as an elector of—
 
-(2) Every such option shall be exercised—
+- (a) a Māori electoral district; or
+- (b) a General electoral district.
 
-- (a) at the time the Maori first qualifies and applies to be registered as an elector of any electoral district; or
-- (b) in the case of a Maori who was not registered as an elector of any electoral district on the first day of the period last specified in a notice published under [section 77(2)](#DLM308830), on the first subsequent application for registration as an elector; or
-- (c) in any other case, in accordance with [section 77](#DLM308830) or [section 78](#DLM308834).
-
-1956 No 107 s 41; 1980 No 29 s 12(1); 1981 No 120 s 14(1)
-
-<a id="DLM308830"></a>
-
-#### 77 Periodic exercise of Maori option and determination of Maori population
-
-(1) Every elector who is a Maori may exercise periodically, in accordance with this section, the option given by [section 76(1)](#DLM308829).
-
-(2) The Minister shall, in accordance with this section, specify from time to time, by notice in the *Gazette*, a period of 4 months during which any Maori may exercise the option given by [section 76(1)](#DLM308829).
-
-(3) The Minister shall, as soon as practicable after the commencement of this section, and in accordance with [section 269(2)](#DLM310497), publish the first notice under subsection (2).
-
-(4) Subject to subsections (3) and (5) and to [section 269(2)](#DLM310497), the Minister shall, in every year that a quinquennial census of population is taken, but in no other year, publish a notice under subsection (2).
-
-(5) Notwithstanding subsection (4), where a Parliament is due to expire in a year in which a quinquennial census of population is to be taken, the Minister shall not, in that year, publish a notice under subsection (2), but shall instead, in the year following the year in which the quinquennial census of population is taken, publish such a notice.
-
-(6) For the purpose of enabling the Government Statistician to calculate the Maori electoral population, the Electoral Commission shall, as soon as practicable after the last day of each period specified in a notice published under subsection (2), supply to the Government Statistician—
-
-- (a) the total number of persons registered as electors of the Maori electoral districts as at the close of that last day; and
-- (b) the total number of persons registered as electors of the General electoral districts, who, as at the close of that last day, are recorded as having given written notice to the Electoral Commission that they are persons of New Zealand Maori descent; and
-- (c) the total number of persons whose names are shown on the dormant rolls maintained under [section 109](#DLM309145) for the Maori electoral districts; and
-- (d) the total number of persons whose names are shown on the dormant rolls maintained under [section 109](#DLM309145) for General electoral districts who are recorded as having given written notice that they are persons of New Zealand Maori descent.
-
-1956 No 107 s 41A; 1980 No 29 s 12(1); 1981 No 120 s 15; 1990 No 1 s 8
+(2) The option under subsection (1) (the **Māori option**) may be exercised by a person in accordance with [section 77](#DLM308830).
 
 <details><summary>Amendment history</summary>
 
-- Section 77(2): amended, on 2 September 1996, by section 2 of the Electoral Amendment Act (No 3) 1996 (1996 No 154).
-- Section 77(6): amended, on 1 July 2012, by [section 52(17)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 77(6)(b): amended, on 21 March 2017, by [section 19](../2017/9-electoral-amendment-act-2017.md#DLM6963378) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 77(6)(b): amended, on 18 March 2002, by [section 20](../2002/1-electoral-amendment-act-2002.md#DLM130228) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 77(6)(c): inserted, on 18 March 2002, by [section 20](../2002/1-electoral-amendment-act-2002.md#DLM130228) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 77(6)(d): added, on 18 March 2002, by [section 20](../2002/1-electoral-amendment-act-2002.md#DLM130228) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 76: replaced, on 31 March 2023, by [section 6](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704186) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+
+</details>
+
+<a id="DLM308830"></a>
+
+#### 77 Exercise of Māori option
+
+**Exercise of option by 17-year-olds**
+
+(1) A Māori who is 17 years old may exercise the Māori option at the time they apply for registration as an elector under [section 82(2)](#DLM308853).
+
+**Exercise of option when person applies for registration as elector**
+
+(2) A Māori may exercise the Māori option at the time they apply for registration as an elector under [section 83](#DLM308855).
+
+**Exercise of option by registered elector**
+
+(3) A Māori who is registered as an elector may, at any time, exercise the Māori option by advising the Electoral Commission,—
+
+- (a) in the case of a person registered as an elector of a Māori electoral district, that they wish to be registered as an elector of a General electoral district:
+- (b) in the case of a person registered as an elector of a General electoral district, that they wish to be registered as an elector of a Māori electoral district.
+
+<details><summary>Amendment history</summary>
+
+- Section 77: replaced, on 31 March 2023, by [section 6](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704186) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 
 </details>
 
 <a id="DLM308834"></a>
 
-#### 78 Exercise of Maori option
+#### 78 Process for and effect of exercise of Māori option
 
-(1) A Maori who is registered as an elector on the first day of an option period may exercise once in that period the Maori option.
+**How option is exercised**
 
-(2) The Electoral Commission must send on the first day of an option period a notice in a form that the Electoral Commission has approved to—
+(1) A person may exercise the Māori option by indicating their choice,—
 
-- (a) every person registered as an elector of a Maori electoral district; and
-- (b) every person registered as an elector of a General electoral district who has,—
-  - (i) in his or her application for registration as an elector, specified that he or she is a Maori; or
-  - (ii) in response to an inquiry under [section 89D](#DLM6011672), notified the Electoral Commission that he or she is a Maori.
+- (a) in writing, by completing and signing a form that the Electoral Commission has approved and returning it to the Electoral Commission:
+- (b) in an approved electronic medium, by providing the required information:
+- (c) in an application for registration as an elector.
 
-(3) Subsection (4) applies to every Maori—
+**Receipt of late or non-compliant form or application**
 
-- (a) who receives a notice sent under subsection (2); and
-- (b) who,—
-  - (i) being registered as an elector of a Maori electoral district, wishes to be registered as an elector of a General electoral district; or
-  - (ii) being registered as an elector of a General electoral district, wishes to be registered as an elector of a Maori electoral district.
+(2) If a form or an application described in subsection (1)(a) or (c) is received by the Electoral Commission by post after the start of any election period and it complies with the requirements in subsection (3), that form or application is to be treated as having been received before the start of the election period and the elector must, if the form or application is otherwise in order, be treated as having exercised the Māori option.
 
-(4) A Maori to whom this subsection applies may exercise the Maori option by advising whether he or she wishes to be registered as an elector of—
+(3) The requirements for a form or an application are the following:
 
-- (a) a General electoral district; or
-- (b) a Maori electoral district.
+- (a) it must be received no later than noon on the fourth day after the start of an election period; and
+- (b) it must be postmarked or date-stamped before the start of an election period.
 
-(5) A Maori who wishes to exercise the Maori option under subsection (4) must advise the Electoral Commission as to which option he or she has chosen by—
+(4) If a form or an application described in subsection (1)(a) or (c) is received by the Electoral Commission by post before the start of any election period but that form or application does not comply with the requirements for signing and dating, the Electoral Commission may treat the notice as being in accordance with those requirements if the non-compliance is remedied not later than 6 days after the start of the election period.
 
-- (a) indicating his or her choice on the notice received under subsection (2), adding his or her signature and the date, and then returning the notice to the Electoral Commission:
-- (b) indicating his or her choice using an approved electronic medium:
-- (c) completing an application for registration as an elector in accordance with [section 83](#DLM308855).
+**Representatives may act on behalf of some persons**
 
-(6) A Maori who is outside New Zealand, or who has a physical or mental impairment may exercise the Maori option through a representative, and [section 86](#DLM308875) applies with any necessary modifications.
+(5) A person who is outside New Zealand or who has a physical or mental impairment may exercise the Māori option through a representative and [section 86](#DLM308875) applies with any necessary modifications.
 
-(7) *\[Repealed\]*
+**Effect of exercise of option**
 
-(8) Advice received under subsection (5) is deemed to be an application for registration as an elector for the purposes of—
+(6) The exercise of the Māori option (if not made in an application under [section 83](#DLM308855)) is to be treated as an application for registration as an elector for the purposes of—
 
 - (a) the definition of electoral roll in [section 3(1)](#DLM307525); and
-- (b) [sections 89A](#DLM6011659), [98](#DLM309122), and [103](#DLM309138).
+- (b) [sections 89](#DLM308877), [89A](#DLM6011659), [98](#DLM309122), and [103](#DLM309138).
 
-(9) A Maori who receives a notice sent under subsection (2) but who does not exercise the option given by [section 76(1)](#DLM308829) in the option period continues to be registered on the roll as an elector of the electoral district in which he or she is currently registered.
+(7) In this section, **election period** means—
 
-(10) If a notice returned to the Electoral Commission under subsection (5)(a) is received by the Electoral Commission by post after the end of the option period but not later than noon on the day after the last day of that period, the notice is deemed to have been received in that option period, and the elector must, if the notice is otherwise in order, be deemed to have exercised the option given by [section 76(1)](#DLM308829) in that option period.
-
-(11) If a notice returned to the Electoral Commission under subsection (5)(a) is received by the Electoral Commission within the option period but that notice does not comply with the requirements for signing and dating, the Electoral Commission may treat the notice as being in accordance with those requirements before the end of that option period if the non-compliance is remedied within 6 days after the end of that option period.
-
-(12) For the purposes of this section,—
-
-**Maori option** means the option provided by [section 76(1)](#DLM308829)
-
-**option period** means the period specified in a notice published under [section 77(2)](#DLM308830)
-
-**person registered as an elector** includes a person of or over the age of 17 years who has had an application under [section 82(2)](#DLM308853) to register as an elector accepted by the Electoral Commission.
+- (a) a general election period (*see* [section 78A(4)](#LMS829452)); or
+- (b) a local government election period (*see* [section 78B(4)](#LMS829458)); or
+- (c) a by-election period (*see* [section 78C(6)](#LMS829463)).
 
 <details><summary>Amendment history</summary>
 
-- Section 78: replaced, on 25 March 2014, by [section 16](../2014/8-electoral-amendment-act-2014.md#DLM5559745) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 78(2): amended, on 21 March 2017, by [section 20(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 78(2): amended, on 21 March 2017, by [section 20(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 78(2): amended, on 21 March 2017, by [section 20(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 78(2)(b)(ii): amended, on 21 March 2017, by [section 20(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 78(5): amended, on 21 March 2017, by [section 20(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 78(5)(a): amended, on 21 March 2017, by [section 20(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 78(7): repealed, on 21 March 2017, by [section 20(4)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 78(10): amended, on 21 March 2017, by [section 20(5)(a)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 78(10): amended, on 21 March 2017, by [section 20(5)(b)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 78(11): amended, on 21 March 2017, by [section 20(6)(a)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 78(11): amended, on 21 March 2017, by [section 20(6)(b)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 78(12) **person registered as an elector**: amended, on 21 March 2017, by [section 20(7)](../2017/9-electoral-amendment-act-2017.md#DLM6963379) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 78: replaced, on 31 March 2023, by [section 6](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704186) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+
+</details>
+
+<a id="LMS829452"></a>
+
+#### 78A Māori option may not be exercised in general election period
+
+(1) The following persons may not exercise the Māori option during a general election period:
+
+- (a) a Māori who is registered as an elector of an electoral district:
+- (b) a Māori who is named on a dormant roll and applies for registration as an elector of an electoral district.
+
+(2) To avoid doubt, subsection (1) relates to changing the type of district in which the person is entitled to vote only and does not otherwise affect any other section in this Act relating to the registration of electors.
+
+(3) The Electoral Commission must not give effect to either of the following during a general election period:
+
+- (a) any advice received under [section 77(3)](#DLM308830) by a registered elector; or
+- (b) if processing an application under [section 83](#DLM308855) by a Māori person named on a dormant roll, the choice made by the person when exercising the Māori option in that application if it would register them as an elector for a different type of district from that for which they were previously registered.
+
+(4) In this section, **general election period** means any of the following periods:
+
+- (a) the period that is 3 months before polling day for a general election, if at least 3 months’ public notice is given of polling day (**polling day A**):
+- (b) the period commencing on the day after the day on which public notice of polling day is given and ending on polling day, if less than 3 months’ public notice is given of polling day (**polling day B**):
+- (c) if during a period specified in paragraph (a) or (b) public notice is given that polling day A or polling day B is changed to a later date (**polling day C**), such part of the period specified in paragraph (a) or (b) (as relevant) that has elapsed up until the end of the day on which the public notice is given, and a further period specified in paragraph (a) or (b) (as relevant) in relation to polling day C.
+
+<details><summary>Amendment history</summary>
+
+- Section 78A: inserted, on 31 March 2023, by [section 6](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704186) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+
+</details>
+
+<a id="LMS829458"></a>
+
+#### 78B Māori option may not be exercised in local government election period
+
+(1) The following persons may not exercise the Māori option during a local government election period:
+
+- (a) a Māori who is registered as an elector of an electoral district:
+- (b) a Māori who is named on a dormant roll and applies for registration as an elector of an electoral district.
+
+(2) To avoid doubt, subsection (1) relates to changing the type of district in which the person is entitled to vote only and does not otherwise affect any other section in this Act relating to the registration of electors.
+
+(3) The Electoral Commission must not give effect to either of the following during a local government election period:
+
+- (a) any advice received under [section 77(3)](#DLM308830) by a registered elector; or
+- (b) if processing an application under [section 83](#DLM308855) by a Māori person named on a dormant roll, the choice made by the person when exercising the Māori option in that application if it would register them as an elector for a different type of district from that for which they were previously registered.
+
+(4) In this section, **local government election period** means a period that is 3 months before polling day for an election held under [section 10(2)](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Section 78B: inserted, on 31 March 2023, by [section 6](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704186) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+
+</details>
+
+<a id="LMS829463"></a>
+
+#### 78C Māori option may not be exercised in by-election period
+
+(1) This section applies if the Speaker has published a notice of vacancy for an electoral district.
+
+(2) The following persons may not exercise the Māori option during a by-election period if doing so would result in the person being eligible to vote in the by-election:
+
+- (a) a Māori who is registered as an elector of an electoral district:
+- (b) a Māori who is named on a dormant roll and applies for registration as an elector of an electoral district.
+
+(3) To avoid doubt, subsection (2) relates to changing the type of district in which the person is entitled to vote only and does not otherwise affect any other section in this Act relating to the registration of electors.
+
+(4) The Electoral Commission must not give effect to either of the following during a by-election period:
+
+- (a) any advice received under [section 77(3)](#DLM308830) by a registered elector; or
+- (b) if processing an application under [section 83](#DLM308855) by a Māori person named on a dormant roll, the choice made by the person when exercising the Māori option in that application if it would register them as an elector for a different type of district from that for which they were previously registered.
+
+(5) However, subsections (2) and (4) do not apply if under [section 131](#DLM309461) no writ is issued.
+
+(6) In this section, **by-election period** means the period beginning on the date on which the notice of vacancy is published and ending on polling day for the by-election.
+
+<details><summary>Amendment history</summary>
+
+- Section 78C: inserted, on 31 March 2023, by [section 6](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704186) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 
 </details>
 
 <a id="DLM308838"></a>
 
-#### 79 Restriction on transfer between General and Maori electoral rolls
+#### 79 Determination of Māori electoral population
 
-Except as provided in [sections 76 to 78](#DLM308829),—
+(1) For the purpose of enabling the Government Statistician to calculate the Māori electoral population, the Electoral Commission must, as soon as practicable after counting day, supply to the Government Statistician the following information as on counting day:
 
-- (a) no Maori may transfer from a General electoral roll to a Maori electoral roll or vice versa:
-- (b) no Maori whose name has been removed from an electoral roll or who ceases to be qualified as an elector of an electoral district may be registered as an elector for a different type of electoral district.
+- (a) the total number of persons registered as electors of Māori electoral districts; and
+- (b) the total number of Māori persons registered as electors of General electoral districts; and
+- (c) the total number of persons whose names are on the dormant rolls maintained under [section 109](#DLM309145) for Māori electoral districts; and
+- (d) the total number of Māori persons whose names are on the dormant rolls maintained under [section 109](#DLM309145) for General electoral districts.
 
-1956 No 107 s 41C; 1981 No 120 s 17
+(2) In this Act,—
+
+**counting day**—
+
+- (a) means on census day; or
+- (b) if a periodic census and a general election take place in the same calendar year, means 1 April in the following year
+
+**on census day**, in relation to a number or information, means that number or information as determined by the last periodic census.
+
+<details><summary>Amendment history</summary>
+
+- Section 79: replaced, on 31 March 2023, by [section 6](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704186) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+
+</details>
 
 <a id="DLM308839"></a>
 
@@ -3175,8 +3247,8 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 (1) The following persons are disqualified for registration as electors:
 
-- (a) a New Zealand citizen who (subject to subsection (3)) is outside New Zealand and has not been in New Zealand within the last 3 years:
-- (b) a permanent resident of New Zealand (not being a New Zealand citizen) who (subject to subsection (3)) is outside New Zealand and has not been in New Zealand within the last 12 months:
+- (a) a New Zealand citizen who (subject to subsection (3)) is outside New Zealand and has not been in New Zealand within the last 6 years:
+- (b) a permanent resident of New Zealand (not being a New Zealand citizen) who (subject to subsection (3)) is outside New Zealand and has not been in New Zealand within the last 4 years:
 - (c) a person who is detained in a hospital under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or in a secure facility under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577), and to whom one of the following applies:
   - (i) the person has been found by a court or a Judge to be unfit to stand trial within the meaning of the Criminal Procedure (Mentally Impaired Persons) Act 2003, or has been acquitted on account of his or her insanity, and (in either case) is detained under an order or direction under [section 24](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [section 31](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223898) or [section 33](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224501) of that Act or under the corresponding provisions of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) and has been so detained for a period exceeding 3 years:
   - (ii) the person has been found by a court, on conviction of any offence, to be mentally impaired, and is detained under an order made under [section 34](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 or [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, and has been so detained for a period exceeding 3 years:
@@ -3209,6 +3281,8 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 <details><summary>Amendment history</summary>
 
+- Section 80(1)(a): amended, on 31 March 2023, by [section 21(1)](../2022/80-electoral-amendment-act-2022.md#LMS722441) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 80(1)(b): amended, on 31 March 2023, by [section 21(2)](../2022/80-electoral-amendment-act-2022.md#LMS722441) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 80(1)(c): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 80(1)(d): replaced, on 30 June 2020, by [section 5(1)](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314861) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
 - Section 80(1A): inserted, on 30 June 2020, by [section 5(2)](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314861) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
@@ -3463,7 +3537,7 @@ A person who has a physical or mental impairment may apply for registration as a
 (1) If a prisoner referred to in [section 86A](#LMS370163) or [86AB](#LMS377096) wants their enrolment details sent to the Electoral Commission to facilitate their registration as an elector, the prisoner must provide to the prison manager the following information for that purpose:
 
 - (a) the prisoner’s details specified in [section 83(2)(a), (b), (c), (d), (g), and (h)](#DLM308855); and
-- (b) if the prisoner is of Maori descent and at the time of providing their enrolment details is, in accordance with [section 76(2)](#DLM308829), eligible to exercise the option referred to in section 76(1), whether the prisoner’s preference is to be enrolled on the Maori electoral roll or General electoral roll.
+- (b) if the prisoner is Māori, whether their choice is to be registered in a Māori electoral district or a General electoral district.
 
 (2) The prison manager must collect the enrolment information provided by a prisoner and send that information to the Electoral Commission as soon as is reasonably practicable—
 
@@ -3483,6 +3557,7 @@ A person who has a physical or mental impairment may apply for registration as a
 
 - Section 86B: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
 - Section 86B(1): amended, on 2 July 2020, by [section 7(1)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363983) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
+- Section 86B(1)(b): replaced, on 31 March 2023, by [section 7](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704187) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 86B(2): replaced, on 2 July 2020, by [section 7(2)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363983) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
 - Section 86B(5): inserted, on 2 July 2020, by [section 7(3)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363983) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
 
@@ -3634,7 +3709,10 @@ When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS3770
 
 (1) If the Electoral Commission is satisfied that any applicant for registration as an elector (whether by transfer from another district, or otherwise) is qualified to be registered, the Electoral Commission must enter the name of the applicant on the roll.
 
-(2) If the Electoral Commission believes that a Māori applicant is prevented, by the manner in which the applicant last exercised the option given by [section 76](#DLM308829), from being registered as an elector of the district to which the application relates, the Electoral Commission must notify the applicant of its reasons for refusing the application.
+(2) If on receiving any application that includes the exercise of the Māori option the Electoral Commission believes that it is prevented, by any of [sections 78A to 78C](#LMS829452), from giving effect to the option, the Electoral Commission must—
+
+- (a) notify the applicant of the reason why the exercise of the Māori option cannot be given effect to until a later date and advise what that date is; and
+- (b) advise the applicant whether they are entitled to be registered as an elector in another type of district.
 
 (3) Where an application for registration as an elector has been received before the issue of a writ and it has not been possible for the Electoral Commission to ascertain, at the time of the issue of the writ, whether the applicant is currently registered as an elector of another electoral district, the Electoral Commission must, subject to subsection (4), include the name of the applicant on any main, supplementary, or composite roll printed as at writ day.
 
@@ -3651,7 +3729,7 @@ When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS3770
 - Former section 89: repealed, on 25 March 2014, by [section 21](../2014/8-electoral-amendment-act-2014.md#DLM5559762) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 89(1): amended, on 21 March 2017, by [section 27(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963388) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89(1): amended, on 21 March 2017, by [section 27(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963388) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 89(2): replaced, on 21 March 2017, by [section 27(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963388) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89(2): replaced, on 31 March 2023, by [section 8](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS785002) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 89(3): amended, on 21 March 2017, by [section 27(4)(a)](../2017/9-electoral-amendment-act-2017.md#DLM6963388) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89(3): amended, on 21 March 2017, by [section 27(4)(b)](../2017/9-electoral-amendment-act-2017.md#DLM6963388) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89(4): amended, on 21 March 2017, by [section 27(5)(a)](../2017/9-electoral-amendment-act-2017.md#DLM6963388) of the Electoral Amendment Act 2017 (2017 No 9).
@@ -3842,6 +3920,32 @@ The Electoral Commission must, not later than 14 days after the registration of 
 
 </details>
 
+<a id="LMS830026"></a>
+
+#### 89DA Updating Māori option details
+
+(1) The Electoral Commission must send to Māori electors information about the exercise of the Māori option, if practicable, not later than—
+
+- (a) 30 April 2023; and
+- (b) 31 March in any other year in which Parliament is due to expire.
+
+(2) The Electoral Commission must send to Māori electors information about the exercise of the Māori option not less than 3 months before the commencement of a local government election period under [section 78B](#LMS829458).
+
+(3) The information required to be sent to Māori electors under subsections (1) and (2) may be sent by any means that the Electoral Commission considers appropriate and—
+
+- (a) must inform the elector that they are currently registered in a Māori electoral district or a General electoral district (whichever applies); and
+- (b) must inform the elector that they are entitled to—
+  - (i) exercise the Māori option under [section 76](#DLM308829) at any time other than as provided in [sections 78A to 78C](#LMS829452); and
+  - (ii) change the type of district in which they are registered; and
+- (c) must include a form or information about an approved electronic medium to use to exercise the Māori option; and
+- (d) may give information about the differences between the 2 types of electoral districts that the Electoral Commission considers would be useful.
+
+<details><summary>Amendment history</summary>
+
+- Section 89DA: inserted, on 31 March 2023, by [section 9](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS785004) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+
+</details>
+
 <a id="DLM6011674"></a>
 
 #### 89E No inquiry required if application for registration as elector received
@@ -3868,16 +3972,16 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 - (a) must, in accordance with [section 98(1)(a)](#DLM309122), remove the elector’s name from the roll for the district in which the elector previously resided; and
 - (b) must, in accordance with [section 89](#DLM308877), register that elector on the roll for the district in which the elector resides.
 
-(2) If, following an inquiry under [section 89D](#DLM6011672), the Electoral Commission receives notice under section 89D(5)(c) of any change or correction to an elector's particulars, other than a change of place of residence referred to in subsection (1), the Electoral Commission must amend the elector's particulars on the roll in accordance with that notification.
+(2) If, following an inquiry under [section 89D](#DLM6011672), the Electoral Commission receives notice under section 89D(5)(b) of any change or correction to an elector's particulars, other than a change of place of residence referred to in subsection (1), the Electoral Commission must amend the elector's particulars on the roll in accordance with that notification.
 
 (3) An elector remains on the roll and his or her particulars on the roll remain unchanged if—
 
-- (a) the Electoral Commission does not receive from the elector a form or information under [section 89D(5)(c)](#DLM6011672); or
-- (b) the Electoral Commission receives from the elector a form or information under [section 89D(5)(c)](#DLM6011672) with no changes.
+- (a) the Electoral Commission does not receive from the elector a form or information under [section 89D(5)(b)](#DLM6011672); or
+- (b) the Electoral Commission receives from the elector a form or information under [section 89D(5)(b)](#DLM6011672) with no changes.
 
-(4) A form that a person intends to return, or returns, under [section 89D(5)(c)(i)](#DLM6011672) must be signed and may be rejected for incompleteness, in accordance with subsections (1)(a), (2), and (3) of [section 83](#DLM308855) (which apply with all necessary modifications), as if the form were an application in respect of registration as an elector.
+(4) A form that a person intends to return, or returns, under [section 89D(5)(b)(i)](#DLM6011672) must be signed and may be rejected for incompleteness, in accordance with subsections (1)(a), (2), and (3) of [section 83](#DLM308855) (which apply with all necessary modifications), as if the form were an application in respect of registration as an elector.
 
-(5) Information that an elector intends to supply, or supplies, electronically under [section 89D(5)(c)(ii)](#DLM6011672)—
+(5) Information that an elector intends to supply, or supplies, electronically under [section 89D(5)(b)(ii)](#DLM6011672)—
 
 - (a) is not an application in respect of registration as an elector required by [section 83(1)(a)](#DLM308855) to be signed; but
 - (b) may be rejected for incompleteness under [section 83(3)](#DLM308855) (which applies with all necessary modifications) if it does not include all the details specified in section 83(2)(a), (b), (c), and (h).
@@ -3886,9 +3990,14 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 
 - Section 89F: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 89F(1): replaced, on 21 March 2017, by [section 33(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963394) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89F(2): amended, on 31 March 2023, by [section 10(1)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704190) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 89F(2): amended, on 21 March 2017, by [section 33(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963394) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89F(3)(a): amended, on 31 March 2023, by [section 10(1)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704190) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 89F(3)(a): amended, on 21 March 2017, by [section 33(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963394) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89F(3)(b): amended, on 31 March 2023, by [section 10(1)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704190) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 89F(3)(b): amended, on 21 March 2017, by [section 33(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963394) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89F(4): amended, on 31 March 2023, by [section 10(2)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704190) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+- Section 89F(5): amended, on 31 March 2023, by [section 10(3)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704190) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 
 </details>
 
@@ -3898,7 +4007,7 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 
 (1) This section applies if—
 
-- (a) the Electoral Commission is notified that an inquiry made under [section 89D(1)](#DLM6011672) or a notice sent under [section 78(2)](#DLM308834) cannot be delivered to the elector to whom it is addressed because the whereabouts of the elector are not known; or
+- (a) the Electoral Commission is notified that an inquiry made under [section 89D(1)](#DLM6011672) cannot be delivered to the elector to whom it is addressed because the whereabouts of the elector are not known; or
 - (b) at any other time, the elector cannot be contacted at the elector’s address on the roll.
 
 (2) If this section applies, the Electoral Commission must—
@@ -3909,6 +4018,7 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 <details><summary>Amendment history</summary>
 
 - Section 89G: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 89G(1)(a): amended, on 31 March 2023, by [section 11](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704191) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 89G(1)(a): amended, on 21 March 2017, by [section 34(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963395) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89G(2): amended, on 21 March 2017, by [section 34(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963395) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89G(2)(a): amended, on 21 March 2017, by [section 34(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963395) of the Electoral Amendment Act 2017 (2017 No 9).
@@ -4305,9 +4415,7 @@ the Electoral Commission must refer the objection to the District Court, and mus
   - (i) is duly certified to the Electoral Commission; or
   - (ii) is notified to the Electoral Commission under [section 81](#DLM308846):
   - (ii) *\[Repealed\]*
-- (g) the name of every person who, being a Maori,—
-  - (i) has indicated his or her choice, pursuant to [section 78](#DLM308834), to be registered as an elector for a different type of electoral district; or
-  - (ii) is registered in contravention of [section 79](#DLM308838):
+- (g) the name of every Māori person who has exercised the Māori option under [section 76](#DLM308829) and chosen to be registered as an elector for a different type of electoral district:
 - (h) where the roll is for a Maori electoral district, the name of every person who is not a Maori:
 - (i) the name of every person who has been registered for the district—
   - (i) by mistake; or
@@ -4351,6 +4459,7 @@ may place the name of that person on the roll at any time or restore the name of
 - Section 98(1)(f)(i): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 98(1)(f)(ii): inserted, on 2 July 2020, by [section 10(2)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363987) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
 - Section 98(1)(f)(ii): repealed, on 30 June 2020, by [section 8](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS362304) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+- Section 98(1)(g): replaced, on 31 March 2023, by [section 12](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704192) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 98(2): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 98(3): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 98(4): replaced, on 21 March 2017, by [section 43(6)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
@@ -15083,6 +15192,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Electoral Amendment Act 2022](../2022/80-electoral-amendment-act-2022.md#LMS722393) (2022 No 80)
 
+Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62): [Part 1](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704193)
+
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 [Electoral (Expenditure Limit) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) (SL 2022/153)
@@ -15214,8 +15325,6 @@ Harassment Act 1997 (1997 No 92): [section 45](../1997/92-harassment-act-1997.md
 Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md)
 
 State Sector Amendment Act 1997 (1997 No 8): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md)
-
-Electoral Amendment Act (No 3) 1996 (1996 No 154)
 
 Survey Amendment Act 1996 (1996 No 55): section 5
 
