@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2022
+**Version as at:** 31 March 2023
 
 **Assent:** 3 December 1985
 
@@ -644,6 +644,7 @@ where—
   - (i) person A is associated with another person (the **relative**) under paragraph (c); and
   - (ii) the relative is associated with the trustee under paragraph (f):
 - (d) a partnership and a partner in the partnership:
+- (db) a joint venture and a member of the joint venture:
 - (e) *\[Repealed\]*
 - (f) a trustee of a trust and a person who has benefited or is eligible to benefit under the trust, except if, in relation to a supply of goods and services,—
   - (i) the trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes and the supply is made in carrying out these purposes; or
@@ -690,6 +691,7 @@ where—
 - Section 2A(1)(c): substituted, on 26 April 2005, by [section 3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(1)(c)(iv): repealed, on 18 December 2006, by [section 211(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2A(1)(cb): inserted, on 18 December 2006, by [section 211(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2A(1)(db): inserted (with effect on 30 August 2022), on 31 March 2023, by [section 122(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749831) (and see [section 122(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749831) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2A(1)(e): repealed, on 26 June 2019, by [section 6(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175648) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2A(1)(f): substituted, on 8 December 2009, by [section 145(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(1)(g): substituted, on 27 March 2001 (applying on and after 10 October 2000), by [section 61(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86462) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
@@ -851,8 +853,8 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 (3) The amount of input tax is—
 
 - (a) if the supplier and the recipient are associated persons, the lesser of—
-  - (i) for goods received by the supplier from a person who, at the time of the receipt, is not an associated person, the tax fraction of the purchase price for the supplier; and
-  - (ib) for goods received by the supplier from a person who, at the time of the receipt, is an associated person, the tax fraction of the purchase price for the most recent acquisition of the supply by a person who, at the time of the acquisition, is an associated person from a person who, at the time of the acquisition, is not an associated person; and
+  - (i) the tax fraction of the original purchase price of the goods when they were received by the supplier; and
+  - (ib) *\[Repealed\]*
   - (ii) the tax fraction of the purchase price; and
   - (iii) the tax fraction of the open market value of the supply; or
 - (b) if the supplier and the recipient are associated persons and the supplier is deemed to have made a supply of the goods under [section 5(3)](#DLM81877) that has been valued under [section 10(7A)](#DLM82442), the lesser of—
@@ -888,8 +890,8 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 - Section 3A(2)(b): replaced (with effect on 14 September 2011), on 2 November 2012, by [section 208(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986015) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 3A(2)(b)(i): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3A(2)(c): substituted, on 1 April 2011, by [section 5(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 3A(3)(a)(i): replaced, on 30 March 2022, by [section 7(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543992) (and see [section 7(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543992) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 3A(3)(a)(ib): inserted, on 30 March 2022, by [section 7(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543992) (and see [section 7(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543992) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 3A(3)(a)(i): replaced (with effect on 30 March 2022), on 31 March 2023, by [section 123(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS804766) (and see [section 123(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS804766) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 3A(3)(a)(ib): repealed (with effect on 30 March 2022), on 31 March 2023, by [section 123(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS804766) (and see [section 123(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS804766) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3A(3B): inserted, on 1 April 2011, by [section 5(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3C): inserted, on 1 April 2011, by [section 5(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3C): amended (with effect on 1 April 2011), on 2 November 2012, by [section 208(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986015) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -1100,9 +1102,9 @@ the money paid must be treated as payment for the supply of services by the hold
 (11G) Despite subsection (11F), the supplier of a token, stamp or voucher, with a face value may treat the supply of goods and services on the redemption of the token, stamp or voucher instead of the issue or sale, as a supply of goods and services by the redeemer of the token, stamp, or voucher—
 
 - (a) if the supply is a supply of remote services or of distantly taxable goods; or
-- (b) when a supply does not meet the requirements of paragraph (a), if—
-  - (i) it is not practical to treat the issue or sale as a supply of goods and services; and
-  - (ii) the supplier of the goods and services and the issuer or seller of the token, stamp, or voucher are, or could be, different persons, the issuer and the supplier, or the seller and the supplier, agree, or are parties to an agreement.
+- (b) when a supply does not meet the requirements of paragraph (a)—
+  - (i) if it is not practical to treat the issue or sale as a supply of goods and services; and
+  - (ii) if the supplier of the goods and services and the issuer or seller of the token, stamp, or voucher are, or could be, different persons, the issuer and the supplier, or the seller and the supplier, agree or are parties to an agreement.
 
 (11GA) For the purpose of subsection (11G)(a), a situation in which it may not be practical to treat the issue or sale as a supply of goods and services includes one in which the issuer or seller of a token, stamp or voucher and the supplier of the goods and services for which the token, stamp or voucher is redeemed may be different persons.
 
@@ -1149,7 +1151,8 @@ the amount recovered is deemed to be consideration received for a supply of serv
 (15) When either of the following supplies are included in a supply, they are deemed to be a separate supply from the supply of any other real property that is included in the supply:
 
 - (a) a supply of a principal place of residence:
-- (b) a supply referred to in [section 14(1)(d)](#DLM83078).
+- (b) a supply referred to in [section 14(1)(d)](#DLM83078):
+- (c) a supply that a person elects to apply [section 6(3)(e)](#DLM82290):
 
 (16) Where a registered person has claimed a deduction in accordance with [section 20(3)](#DLM83479) in respect of the supply of a dwelling, any subsequent supply by the registered person of—
 
@@ -1287,7 +1290,7 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(11G): amended, on 1 December 2019, by [section 8(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136884) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 5(11G): amended, on 24 October 2001 (applying on and after 10 October 2000), by [section 238(1)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116834) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 5(11G)(a): replaced, on 1 December 2019, by [section 8(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136884) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 5(11G)(b): replaced, on 1 December 2019, by [section 8(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136884) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 5(11G)(b): replaced (with effect on 1 December 2019), on 31 March 2023, by [section 124(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(11GA): inserted, on 27 March 2001 (applying on and after 10 October 2000), by [section 62(5)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 5(11GA): amended (with effect on 10 October 2000), on 24 February 2016, by [section 274(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392011) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 5(11H): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 86(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -1312,6 +1315,7 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(14): substituted, on 6 October 2009, by [section 705](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401706) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 5(14B): inserted, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by [section 285(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370722) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 5(15): substituted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 236(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819788) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 5(15)(c): inserted (with effect on 1 April 2011), on 31 March 2023, by [section 124(7)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) (and see [section 124(15)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16): added, on 12 December 1995, by [section 3(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371275) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
 - Section 5(17): repealed, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(18): repealed (with effect on 24 February 2020), on 30 March 2022, by [section 8(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543993) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -1374,7 +1378,12 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
   - (ii) as a Judge, Solicitor-General, Controller and Auditor-General, or Ombudsman:
   - (iia) pursuant to an appointment made by the Governor-General or the Governor-General in Council and evidenced by a warrant or by an Order in Council or by a notice published in the *Gazette* in accordance with [section 2(2)](../1919/18-official-appointments-and-documents-act-1919.md#DLM190788) of the Official Appointments and Documents Act 1919:
   - (iii) as a Chairman or member of any local authority or any board, council, committee, or other body, subject to subsection (4); or
-- (d) any activity to the extent to which the activity involves the making of exempt supplies.
+- (d) any activity to the extent to which the activity involves the making of exempt supplies; or
+- (e) an activity involving the supply of goods by way of sale that a registered person has elected is not a taxable activity, provided—
+  - (i) the person has not previously claimed a deduction under [section 20(3)](#DLM83479) for the supply of goods before the goods are sold; and
+  - (ii) the goods were not acquired for the principal purpose of making taxable supplies; and
+  - (iii) the goods were not used for the principal purpose of making taxable supplies; and
+  - (iv) the goods were not acquired as zero-rated supplies under [section 11(1)(m) or (mb)](#DLM82734).
 
 (4) Despite subsection (3)(b) and (c)(iii), if a director, member, or other person referred to in those paragraphs is paid a fee or another amount in relation to their engagement, occupation, or employment in circumstances in which they are required to account for the payment to their employer, the payment is treated as consideration for a supply of services by the employer to the person who made the payment to the director, member, or other person.
 
@@ -1394,6 +1403,7 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
 - Section 6(3)(c)(iia): inserted (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(3) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 6(3)(c)(iii): amended, on 30 March 2022, by [section 9](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543994) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 6(3)(c)(iii): amended, on 30 June 2014, by [section 187(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736296) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 6(3)(e): inserted (with effect on 1 April 2011), on 31 March 2023, by [section 125(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS796909) (and see [section 125(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS796909) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 6(4): inserted, on 30 June 2014, by [section 187(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736296) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 6(5): inserted, on 30 June 2014, by [section 187(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736296) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 6(5): amended, on 30 March 2017, by [section 348](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832907) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -3321,15 +3331,18 @@ shall be deemed to have been deducted, or accounted for, as the case may be, pur
 
 (1) In respect of each taxable period every registered person shall calculate the amount of tax payable by that registered person in accordance with the provisions of this section.
 
-(2) Notwithstanding any other provision in this Act, no deduction of input tax and no deduction calculated under [section 25(2)(b) or (5)](#DLM83995) shall be made in respect of a supply, unless—
+(2) A registered person, when including an amount for a supply of goods or services as a deduction in a calculation of an amount of tax payable by the registered person, must,—
 
-- (a) a tax invoice or debit note or credit note, in relation to that supply, has been provided in accordance with [sections 24](#DLM83975), [24BA](#DLM1198226), and [25](#DLM83995) and is held by the registered person making that deduction at the time that any return in respect of that supply is furnished; or
-- (b) a tax invoice is not required to be issued pursuant to [section 24(5)](#DLM83975) or section 24(6), or a debit note or credit note is not required to be issued pursuant to [section 25](#DLM83995); or
-- (c) sufficient records are maintained as required pursuant to [section 24(7)](#DLM83975) where the supply is a supply of secondhand goods to which that section relates; or
-- (d) the supply is a supply of goods or services that is treated by [section 5B](#DLM82288) as being made by the recipient and the recipient has accounted for the output tax charged in respect of the supply; or
-- (e) the supply is a supply of goods and services that is treated as made under [section 60B](#DLM3645112) to a nominated person and that person maintains sufficient records as required by [section 24(7B)](#DLM83975):
-
-provided that where a tax invoice or debit note or credit note in relation to that supply has been provided in accordance with this Act, the Commissioner may determine that no deduction for input tax in relation to that supply shall be made unless that tax invoice or debit note or credit note is retained in accordance with the provisions of [section 75](#DLM85281).
+- (a) for a supply, meet the requirements of [section 75](#DLM85281); and
+- (b) for a supply that a registered person intends to claim a deduction for under [section 20(3)](#DLM83479) because of an adjustment made under [section 25(2)(b)](#DLM83995) to correct an inaccuracy, have issued a credit note if required by section 25; and
+- (c) for a supply, other than a taxable supply, of secondhand goods, meet the requirements of [section 24(7)](#DLM83975); and
+- (d) for a supply that the registered person treats as being within [section 5B](#DLM82288), have a record of the supply showing that—
+  - (i) the supply meets the requirements for treatment under [section 5B](#DLM82288) as being made by the registered person; and
+  - (ii) the registered person accounts for the output tax charged for the supply; and
+- (e) for a supply that the registered person treats as being made to the registered person as a nominated person under [section 60B](#DLM3645112), have a record of the supply showing that—
+  - (i) the registered person is nominated to be the recipient of the supply by another person (the **nominator**) under a contract with the supplier to which the registered person is not a party; and
+  - (ii) the nominator and the registered person agree that the supply is to be treated as being made to the registered person and record the agreement; and
+  - (iii) the registered person pays to the supplier the full consideration for the supply.
 
 (3) Subject to this section, in calculating the amount of tax payable in respect of each taxable period, there shall be deducted from the amount of output tax of a registered person attributable to the taxable period—
 
@@ -3391,10 +3404,10 @@ provided that a registered person who is entitled to deduct an amount from the o
 
 (3B) *\[Repealed\]*
 
-(3C) For the purposes of subsection (3), and if subsections (3D) or (3L) do not apply,—
+(3C) For the purposes of subsection (3), and if subsections (3D), (3L), or (3LB) do not apply,—
 
-- (a) input tax as defined in [section 3A(1)(a) or (c)](#DLM81865) may be deducted to the extent to which the goods or services are used for, or are available for use in, making taxable supplies:
-- (b) input tax as defined in [section 3A(1)(b)](#DLM81865) may be deducted to the extent to which the goods are used for, or are available for use in, making taxable supplies other than—
+- (a) input tax as defined in [section 3A(1)(a) or (c)](#DLM81865) may be deducted to the extent to which the goods or services are used for, or are intended to be used in, making taxable supplies:
+- (b) input tax as defined in [section 3A(1)(b)](#DLM81865) may be deducted to the extent to which the goods are used for, or are intended to be used in, making taxable supplies other than—
   - (i) the delivery of the goods to a person in New Zealand:
   - (ii) arranging or making easier the delivery of the goods to a person in New Zealand.
 
@@ -3475,9 +3488,9 @@ full input tax deduction × percentage intended use.
   - (i) each amount, which may be estimated using a method acceptable to the Commissioner if adequate records are not available, that affects under subsection (3K) the calculation of the registered person’s input tax before the election date and is included in the cost of the asset; and
   - (ii) each amount arising from the asset, which may be estimated using a method acceptable to the Commissioner if adequate records are not available, that affects under subsection (3K) the calculation of the registered person’s input tax before the election date and is included in the operating costs of the asset in the period of 7 years before the election date.
 
-(3L) For the purposes of subsection (3), a registered person who is non-resident may deduct input tax as defined in [section 3A(1)(a) or (c)](#DLM81865) to the extent to which the registered person uses the goods or services for, or has the goods and services available for use in, making taxable supplies, treating all the supplies made by the person as if they were made and received in New Zealand.
+(3L) For the purposes of subsection (3), a registered person who is non-resident may deduct input tax as defined in [section 3A(1)(a) or (c)](#DLM81865) to the extent to which the registered person uses the goods and services for, or intends the goods or services for use in, making taxable supplies, treating all the supplies made by the person as if they are made and received in New Zealand.
 
-(3LB) For the purposes of subsection (3), a registered person who is non-resident may deduct input tax as defined in [section 3A(1)(b)](#DLM81865) if the deduction is not denied by subsection (3LC).
+(3LB) For the purposes of subsection (3), a registered person who is non-resident may deduct input tax as defined in [section 3(1)(b)](#DLM81823) to the extent to which the goods or services are used for, or intended to be used in, making taxable supplies, treating all supplies made by the person as if they were made and received in New Zealand.
 
 (3LC) A registered person who is non-resident may not deduct input tax as defined in [section 3A(1)(b)](#DLM81865) if the imported goods are—
 
@@ -3507,16 +3520,7 @@ full input tax deduction × percentage intended use.
 
 <details><summary>Amendment history</summary>
 
-- Section 20(2): amended, on 25 November 2003, by [section 154(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(2)(a): amended, on 19 December 2007, by [section 276](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172276) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 20(2)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(2)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(2)(c): added (with effect on 3 December 1985), on 8 August 1986, by section 17(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(2)(c): amended, on 1 January 2005, by [section 154(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(2)(d): added, on 1 January 2005, by [section 154(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(2)(d): amended, on 1 December 2019, by [section 21(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136900) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 20(2)(d): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(2)(e): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(2): replaced (with effect on 30 March 2022), on 31 March 2023, by [section 137(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3)(a): amended, on 25 November 2003, by [section 154(3)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)(a)(i): amended, on 25 November 2003, by [section 154(3)(b)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)(a)(i): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -3577,7 +3581,10 @@ full input tax deduction × percentage intended use.
 - Section 20(3AB): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 99(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(3B): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 99(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(3C): replaced (with effect on 1 April 2011), on 2 November 2012, by [section 214(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986020) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 20(3C): amended (with effect on 30 March 2022), on 31 March 2023, by [section 137(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3C): amended, on 1 April 2014, by [section 130(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166129) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 20(3C)(a): amended (with effect on 1 April 2011), on 31 March 2023, by [section 137(8)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(3C)(b): amended (with effect on 1 April 2011), on 31 March 2023, by [section 137(9)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3D): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3D): amended, on 30 March 2017, by [section 356(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832914) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3E): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -3600,7 +3607,9 @@ full input tax deduction × percentage intended use.
 - Section 20(3KB): inserted (with effect on 15 May 2018), on 18 March 2019, by [section 301(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145201) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(3KC): inserted (with effect on 15 May 2018), on 18 March 2019, by [section 301(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145201) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(3L): replaced, on 30 March 2022, by [section 21(8)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544025) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 20(3LB): replaced, on 30 March 2022, by [section 21(8)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544025) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 20(3L): amended (with effect on 1 April 2014), on 31 March 2023, by [section 137(19)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(3L): amended (with effect on 30 March 2022), on 31 March 2023, by [section 137(20)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(3LB): replaced (with effect on 30 March 2022), on 31 March 2023, by [section 137(21)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3LC): replaced, on 30 March 2022, by [section 21(8)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544025) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 20(3M): inserted, on 1 April 2014, by [section 130(6)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166129) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(4): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(8)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -3877,7 +3886,8 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 - (ac) the person has made an adjustment under [section 21FB](#DLM6183228) for a change in use of the goods or services and has not changed the use of the goods or services since that change:
 - (b) the value of the goods or services, excluding GST, is $5,000 or less:
 - (c) the difference between the percentage intended use on acquisition and the percentage actual use for the relevant adjustment period is less than 10 percentage points, but this paragraph does not apply if the adjustment amounts to more than $1,000:
-- (d) the difference between the previous actual use calculated for the most recent adjustment period in which an adjustment was made and the percentage actual use for the relevant adjustment period is less than 10 percentage points, but this paragraph does not apply if the adjustment amounts to more than $1,000.
+- (d) the difference between the previous actual use calculated for the most recent adjustment period in which an adjustment was made and the percentage actual use for the relevant adjustment period is less than 10 percentage points, but this paragraph does not apply if the adjustment amounts to more than $1,000:
+- (e) they intend to apply [section 6(3)(e)](#DLM82290) or 91 to the supply.
 
 (3) An adjustment arises on the last day of the relevant adjustment period.
 
@@ -3901,6 +3911,8 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 - Section 21(2): amended, on 18 March 2019, by [section 303](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55648) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 21(2)(ab): inserted, on 30 March 2017, by [section 358(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832915) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 21(2)(ac): inserted, on 30 March 2022, by [section 23(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544027) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 21(2)(d): amended (with effect on 1 April 2011), on 31 March 2023, by [section 139(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749848) (and see [section 139(7)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749848) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 21(2)(e): inserted (with effect on 1 April 2011), on 31 March 2023, by [section 139(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749848) (and see [section 139(7)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749848) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21(4B): inserted, on 30 March 2017, by [section 358(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832915) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 21(4B)(b)(i): replaced, on 30 March 2022, by [section 23(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544027) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 21(5): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 216](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986022) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -4133,13 +4145,14 @@ full input tax deduction − actual deduction.
 (3) In the formula,—
 
 - (a) **full input tax deduction** is the total amount of input tax on the supply, after taking into account any nominal GST component chargeable under [section 20(3J)(a)(i)](#DLM83479):
-- (b) **actual deduction** is the amount of deduction already claimed, taking into account adjustments made up to the end of the adjustment period referred to in subsection (1)(c)(ii).
+- (b) **actual deduction** is the amount of deduction already claimed, taking into account adjustments made up to the end of the adjustment period referred to in subsection (1)(c)(ii) and including any nominal GST component chargeable under [section 20(3J)(a)(i)](#DLM83479) which has not previously been returned as output tax under section 20(3J)(a)(iv).
 
 (4) If the use changes to total non-taxable use, the person's adjustment for the adjustment period referred to in subsection (1)(c)(ii) is an amount of output tax that is equal to the amount of the person's actual deduction as described in subsection (3)(b).
 
 <details><summary>Amendment history</summary>
 
 - Section 21FB: inserted, on 30 June 2014, by [section 191](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736303) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 21FB(3)(b): replaced (with effect on 30 June 2014), on 31 March 2023, by [section 143(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749858) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -4151,14 +4164,14 @@ full input tax deduction − actual deduction.
 
 - (a) **percentage actual use**, for a registered person and an adjustment period,—
   - (i) means the extent to which the goods or services are actually used by the person for making taxable supplies; and
-  - (ii) is calculated for the period that starts when the goods or services are acquired and finishes at the end of the relevant adjustment period; and
+  - (ii) is calculated for the period that starts when the goods or services are acquired, or if [section 21FB](#DLM6183228) has been applied to the goods or services, from the point of the calculation made under that section and finishes at the end of the relevant adjustment period; and
   - (iii) is expressed as a percentage of total use:
 - (b) **percentage intended use**, for a registered person, means the extent to which the goods or services are intended to be used by the person for making taxable supplies, estimated at the time of acquisition under [section 20(3G)](#DLM83479) and expressed as a percentage of total use:
 - (c) **percentage difference** means the difference between the percentage actual use determined under paragraph (a) and, as applicable,—
   - (i) the percentage intended use determined under paragraph (b); or
   - (ii) for a subsequent adjustment period following a period in which a person has made an adjustment, the previous actual use of the goods or services in the earlier period.
 
-(2) For the purposes of this section and [sections 20G](#DLM5499529), [21 to 21F](#DLM83898), and [21H](#DLM83952),—
+(2) For the purposes of this section and [sections 20G](#DLM5499529), [21 to 21F](#DLM83898), [21FB](#DLM6183228), and [21H](#DLM83952),—
 
 - (a) the first adjustment period is a period that—
   - (i) starts on the date of acquisition; and
@@ -4195,6 +4208,8 @@ full input tax deduction − actual deduction.
 - Section 21G: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 21G(1): amended, on 1 October 2016, by [section 61](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656286) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 21G(1): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 134(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166136) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 21G(1)(a)(ii): amended (with effect on 30 June 2014), on 31 March 2023, by [section 144(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749859) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 21G(2): amended (with effect on 30 June 2014), on 31 March 2023, by [section 144(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749859) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21G(2): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 134(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166136) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21G(4): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 134(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166136) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21G(7B): inserted, on 2 November 2012, by [section 220](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986026) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -6065,13 +6080,14 @@ the Commissioner may accept that the registered persons are a GST group, and sub
 - (c) if the terms of the agreement differ from normal commercial terms agreed earlier between the members of the supplier group, each member of the supplier group records the circumstances taken into account by the member in entering the agreement; and
 - (d) The Commissioner has not invalidated the agreement because the Commissioner considers that the members of the supplier group have failed to satisfy the requirements of the agreement and this section.
 
-(3) The issuing member of a supplier group is responsible for the obligations under this Act of a supplying member making a supply.
+(3) The issuing member of a supplier group is responsible for the GST record-keeping obligations under this Act of a supplying member making a supply that the issuing member has agreed to be responsible for under subsection (1).
 
 (4) When the members of a supplier group agree to have, or to change, the issuing member for the supplier group, the issuing member must notify the Commissioner of the member’s role and provide the Commissioner with an undertaking to meet the obligations of an issuing member for the supplier group.
 
 <details><summary>Amendment history</summary>
 
 - Section 55B: inserted, on 30 March 2022, by [section 38(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544043) (and see [section 38(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544043) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 55B(3): amended (with effect on 30 March 2022), on 31 March 2023, by [section 149(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS804603) (and see [section 149(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS804603) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -7584,6 +7600,18 @@ from disclosing to each other information obtained for revenue-gathering purpose
 
 *\[Repealed\]*
 
+<a id="LMS833927"></a>
+
+#### 81B Limitation on amending assessments for legislative charges
+
+Despite [section 25](#DLM83995) of this Act, and [sections 113](../1994/166-tax-administration-act-1994.md#DLM354948) and [113A](../1994/166-tax-administration-act-1994.md#DLM2669326) of the Tax Administration Act 1994, as applicable, a person or the Commissioner must not amend an assessment in a manner that is inconsistent with [section 5(6EC) to (6EE)](#DLM81877).
+
+<details><summary>Amendment history</summary>
+
+- Section 81B: inserted (with effect on 30 August 2022), on 31 March 2023, by [section 156](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749873) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
 <a id="DLM85549"></a>
 
 ## Part 12 Transitional provisions
@@ -8692,6 +8720,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [Part 3](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749881)
 
 Water Services Entities Act 2022 (2022 No 77): [section 218](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md)
 
