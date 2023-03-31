@@ -9,7 +9,7 @@ assent: "2023-03-31"
 
 # Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/5/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/5/en/2023-03-31B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 31 March 2023
 
@@ -97,13 +97,13 @@ This Act is the Taxation (Annual Rates for 2022–23, Platform Economy, and Reme
 
 (35) [Sections 32](#LMS822167), [33](#LMS822170), [34](#LMS822173), and [114(19)](#LMS749816) come into force on 8 January 2023.
 
-(36) [Sections 14](#LMS749665), [16](#LMS749667), [17](#LMS749671), [25](#LMS749677), [27](#LMS749683), [31](#LMS749687), [55](#LMS805663), [58](#LMS749715), [59](#LMS749716), [80](#LMS749741), [105](#LMS749772), [107](#LMS749775), [114(8)](#LMS749816), [116](#LMS801491), [119(5)](#LMS749820), [124(3), (8), (9), and (10)](#LMS749832), [125(2)](#LMS796909), [132(2)](#LMS749839), [113(2)](#LMS805674), [136(2)](#LMS749845), [137(2), (3), (7), (10), (13), (18), (22), (24), and (25)](#LMS749846), [139(1)](#LMS749848), [142(1) and (3)](#LMS749851), [143(2)](#LMS749858), [145](#LMS749860), [159](#LMS749879), [163](#LMS749897), [166](#LMS749899), [188(2)](#LMS749925), [192](#LMS749930), [193](#LMS749931), [195](#LMS749933), [198](#LMS749937), [205](#LMS749945), [208(2) and (4)](#LMS749948), [222](#LMS749976), and [223](#LMS749978) come into force on 1 April 2023.
+(36) [Sections 14(2) and (4)](#LMS749665), [16](#LMS749667), [17](#LMS749671), [25](#LMS749677), [27](#LMS749683), [31](#LMS749687), [55](#LMS805663), [58](#LMS749715), [59](#LMS749716), [80](#LMS749741), [105](#LMS749772), [107](#LMS749775), [114(8)](#LMS749816), [116](#LMS801491), [119(5)](#LMS749820), [124(3), (8), (9), and (10)](#LMS749832), [125(2)](#LMS796909), [132(2)](#LMS749839), [113(2)](#LMS805674), [136(2)](#LMS749845), [137(2), (3), (7), (10), (13), (18), (22), (24), and (25)](#LMS749846), [139(1)](#LMS749848), [142(1) and (3)](#LMS749851), [143(2)](#LMS749858), [145](#LMS749860), [159](#LMS749879), [163](#LMS749897), [166](#LMS749899), [188(2)](#LMS749925), [192](#LMS749930), [193](#LMS749931), [195](#LMS749933), [198](#LMS749937), [205](#LMS749945), [208(2) and (4)](#LMS749948), [222](#LMS749976), and [223](#LMS749978) come into force on 1 April 2023.
 
 (37) [Sections 121(8)](#LMS749830) and [124(4)](#LMS749832) come into force on 1 July 2023.
 
 (38) [Sections 162(4), (7), and (9)](#LMS749896), [165](#LMS749898), [188(1)](#LMS749925), [189](#LMS812384), [191](#LMS749928), [201](#LMS749943), [202(3)](#LMS749944), [210](#LMS749949), [211](#LMS749952), and [212](#LMS749954) come into force on 1 January 2024.
 
-(39) [Sections 18](#LMS749672), [24](#LMS804801), [28](#LMS749684), [36](#LMS804802), [100](#LMS749763), [103](#LMS749768), [104](#LMS749769), [106](#LMS813605), [114(18)](#LMS749816), [121(2), (3), (4), (5), (6), and (7)](#LMS749830), [124(5)](#LMS749832), [126(1)](#LMS749833), [130](#LMS749837), [131](#LMS749838), [132](#LMS749839), [134](#LMS804800), [135](#LMS749844), [136](#LMS749845), [137(4), (5), (14), (15), (16), (17), (23), (27), and (28)](#LMS749846), [138](#LMS749847), [140](#LMS749849), [141](#LMS749850), [144(1), (3), and (5)](#LMS749859), [146](#LMS749861), [147](#LMS749862), [151](#LMS749866), [152(1), (3), (4), and (5)](#LMS749867), [153](#LMS749869), [154](#LMS749870), [155](#LMS749871), [167](#LMS811269), [168](#LMS749903), [169](#LMS749905), [199](#LMS749939), [208(3)](#LMS749948), and [213(1)](#LMS749960) come into force on 1 April 2024.
+(39) [Sections 18](#LMS749672), [24](#LMS804801), [28](#LMS749684), [36](#LMS804802), [100](#LMS749763), [103](#LMS749768), [104](#LMS749769), [106](#LMS813605), [114(18)](#LMS749816), [121(2), (3), (4), (5), (6), and (7)](#LMS749830), [124(5)](#LMS749832), [126(1)](#LMS749833), [130](#LMS749837), [131](#LMS749838), [132(1), (4), and (5)](#LMS749839), [134](#LMS804800), [135](#LMS749844), [136](#LMS749845), [137(4), (5), (14), (15), (16), (17), (23), (27), and (28)](#LMS749846), [138](#LMS749847), [140](#LMS749849), [141](#LMS749850), [144(1), (3), and (5)](#LMS749859), [146](#LMS749861), [147](#LMS749862), [151](#LMS749866), [152(1), (3), (4), and (5)](#LMS749867), [153](#LMS749869), [154](#LMS749870), [155](#LMS749871), [167](#LMS811269), [168](#LMS749903), [169](#LMS749905), [199](#LMS749939), [208(3)](#LMS749948), and [213(1)](#LMS749960) come into force on 1 April 2024.
 
 (40) [Section 119(3)](#LMS749820) comes into force on 1 April 2026.
 
@@ -716,7 +716,7 @@ In [section CX 57B(1)](../2007/97-income-tax-act-2007.md#LMS32754),—
 > - (c) is received in the period of 8 weeks beginning on the first day of the relevant North Island flooding event; and
 > - (d) does not replace a PAYE income payment; and
 > - (e) does not depend on the seniority of the employee; and
-> - (f) is available to another employee, who is not an associated person of the employer and is or was immediately before the relevant North Island flood event in full-time employment with the employer, if the employee is an associated person of the employer; and
+> - (f) is available to another employee, who is not an associated person of the employer and is or was immediately before the relevant North Island flooding event in full-time employment with the employer, if the employee is an associated person of the employer; and
 > - (g) is treated by the employer as not being a fringe benefit.
 >
 > **Benefits with known value for employee**
@@ -2142,7 +2142,7 @@ In [schedule 21B](../2007/97-income-tax-act-2007.md#LMS199580), part B, item 21,
 
 #### 119 Schedule 32 amended (Recipients of charitable or other public benefit gifts)
 
-(1) In [schedule 32](../2007/97-income-tax-act-2007.md#DLM1523393), insert, in appropriate alphabetical order, “Cotton On Foundation Limited”, “Engineers Without Borders New Zealand Incorporated”, “Family for Every Child New Zealand Trust”, “Forest for People Limited”, “Joyya Trust”, and “Solomon Island Medical Mission Charitable Trust”.
+(1) In [schedule 32](../2007/97-income-tax-act-2007.md#DLM1523393), insert, in appropriate alphabetical order, “Cotton On Foundation Limited”, “Engineers Without Borders New Zealand Incorporated”, “Family for Every Child New Zealand Trust”, “Forests for People Limited”, “Joyya Trust”, and “Solomon Island Medical Mission Charitable Trust”.
 
 (2) In [schedule 32](../2007/97-income-tax-act-2007.md#DLM1523393), insert, in appropriate alphabetical order, “Heilala Vanilla Foundation”.
 
@@ -2366,7 +2366,7 @@ section 124(1) and (2) and 158(2) (s s2(41))
 >   - (iii) the goods were not used for the principal purpose of making taxable supplies; and
 >   - (iv) the goods were not acquired as zero-rated supplies under section 11(1)(m) or (mb).
 
-(2) In [section 6(e)(iv)](../1985/141-goods-and-services-tax-act-1985.md#DLM82290), after “(mb)”, insert “, unless the person has chosen to return the nominal GST component as output tax under section 20(3J)(a)(iv)”.
+(2) In [section 6(3)(e)(iv)](../1985/141-goods-and-services-tax-act-1985.md#DLM82290), after “(mb)”, insert “, unless the person has chosen to return the nominal GST component as output tax under section 20(3J)(a)(iv)”.
 
 (3) Subsection (1) applies to supplies made on or after 1 April 2011, but not to supplies for which an assessment has been made prior to 30 August 2022.
 
@@ -3699,7 +3699,7 @@ After [section 139AB](../1994/166-tax-administration-act-1994.md#LMS57676), inse
 
 After [section 141ED(1)](../1994/166-tax-administration-act-1994.md#DLM1191236), insert:
 
-> (1B) This section and sections 139A and 139B (which relate to late filing and late payment penalties) do not apply when a non-resident employer incorrectly concludes that they do not have to withhold and pay, or pay, an amount of tax for an amount of tax for a PAYE income payment to a cross-border employee to the Commissioner in an income year, if the employer—
+> (1B) This section and sections 139A and 139B (which relate to late filing and late payment penalties) do not apply when a non-resident employer incorrectly concludes that they do not have to withhold and pay, or pay, an amount of tax for a PAYE income payment to a cross-border employee to the Commissioner in an income year, if the employer—
 >
 > - (a) has either 2 or fewer employees present in New Zealand during the income year or pays $500,000 or less of employment-related taxes for the income year; and
 > - (b) has, within 60 days of a relevant failure to withhold and pay, or pay, taken reasonable measures to manage their employment-related tax obligations.
