@@ -9,11 +9,19 @@ assent: "2022-03-30"
 
 # Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/10/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/10/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 March 2023
 
 **Assent:** 30 March 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -219,7 +227,7 @@ See section 2(38): Excludes Sections 5(4), 12, 19, 21(1), (3), (4), and (9), 24,
   > **recipient details**, for a taxable supply of goods or services, means—
   >
   > - (a) the name of the recipient; and
-  > - (b) one or more of the following items of information that are peculiar to the recipient:
+  > - (b) one or more of the following items of information that are relevant to the recipient:
   >   - (i) an address of a physical location for the person such as a mailing or billing address:
   >   - (ii) a telephone number:
   >   - (iii) an email address:
@@ -236,7 +244,7 @@ See section 2(38): Excludes Sections 5(4), 12, 19, 21(1), (3), (4), and (9), 24,
   > **supply information**, for a supplier and a recipient of a supply of goods or services, means information for the supply that includes—
   >
   > - (a) the name and registration number of the supplier; and
-  > - (b) the date of the supply; and
+  > - (b) the date of the invoice or, where no invoice is issued, the time of supply; and
   > - (c) a description of the goods or services; and
   > - (d) the amount of the consideration for the supply
 - (f) insert, in appropriate alphabetical order:
@@ -244,6 +252,13 @@ See section 2(38): Excludes Sections 5(4), 12, 19, 21(1), (3), (4), and (9), 24,
   > **taxable supply information**, for a taxable supply of goods or services, is defined in section 19E
 
 (5) Subsection (4) applies for taxable periods starting on or after 1 April 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(4)(b): amended (with effect on 30 March 2022), on 31 March 2023, by [section 215(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749965) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(4)(e): amended (with effect on 30 March 2022), on 31 March 2023, by [section 215(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749965) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
 
 <a id="LMS644489"></a>
 
@@ -460,32 +475,35 @@ In [section 11A(1)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 > - (a) the name and the registration number of the supplier; and
 > - (b) information identifying the taxable supply information; and
 > - (c) the date of the supply correction information; and
-> - (d) the correction to the taxable supply information, with a correction to the amount of tax charged for the supply being expressed as—
->   - (i) the amount of consideration shown in the taxable supply information for the supply, the correct amount of consideration for the supply, the difference between those 2 amounts, and the correction to the amount of tax charged resulting from the amount of that difference; or
->   - (ii) if the amount of tax charged for the supply is the tax fraction of the amount of consideration, the amount of consideration shown in the taxable supply information for the supply, the correct amount of consideration for the supply, the difference between those 2 amounts, and a statement that the amount of that difference includes an amount of tax charged.
+> - (d) the correction to the taxable supply information, including, if relevant, a correction to the amount of tax charged for the supply.
 >
 > (2) **Taxable supply information**, for a taxable supply of goods or services, means,—
 >
-> - (a) for a supply that is not referred to in paragraphs (d) to (g) and has a value that exceeds $1,000,—
+> - (a) for a supply that is not referred to in paragraphs (d) to (g) and the consideration in money or money’s worth for the supply exceeds $1,000,—
 >   - (i) the name and registration number of the supplier; and
 >   - (ii) recipient details for the recipient; and
->   - (iii) the address of a physical location for the recipient, if the address is available to the person and not included in the recipient details referred to in subparagraph (ii); and
->   - (iv) the date of the supply; and
+>   - (iii) *\[Repealed\]*
+>   - (iv) the date of the invoice, or where no invoice is issued, the time of supply; and
 >   - (v) a description of the goods or services; and
 >   - (vi) if the amount of tax charged is the tax fraction of the consideration for the supply, the amount of the consideration for the supply and a statement that the amount includes a charge in respect of tax; and
 >   - (vii) if subparagraph (vi) does not apply, the total amount of tax charged for the supply, the consideration for the supply excluding the tax, and the consideration for the supply including the tax:
-> - (b) for a supply that is not referred to in paragraphs (d) to (g) and has a value that exceeds $200 and does not exceed $1,000,—
->   - (i) the supply information for the supply; and
->   - (ii) a statement that the amount of consideration includes tax charged for the supply or a statement of the amount of tax charged for the supply:
-> - (c) for a supply that is not referred to in paragraphs (d) to (g) and has a value that does not exceed $200, the supply information for the supply:
+> - (b) for a supply that is not referred to in paragraphs (d) to (g) and the consideration in money or money’s worth for the supply exceeds $200 and does not exceed $1,000,—
+>   - (i) the name and registration number of the supplier; and
+>   - (ii) the date of the invoice or, where no invoice is issued, the time of supply; and
+>   - (iii) a description of the goods or services; and
+>   - (iv) if the amount of tax charged is the tax fraction of the consideration for the supply, the amount of the consideration for the supply and a statement that the amount includes a charge in respect of tax; and
+>   - (v) if subparagraph (iv) does not apply, the total amount of tax charged for the supply, the consideration for the supply excluding the tax, and the consideration for the supply including the tax:
+> - (c) for a supply that is not referred to in paragraphs (d) to (g) and the consideration in money or money’s worth for the supply does not exceed $200, the supply information for the supply:
 > - (d) for a supply referred to in section 19G, which relates to imported supplies, the information given by section 19G(2):
 > - (e) for a supply referred to in section 19H, which relates to secondhand goods, the information given by section 19H(2):
-> - (f) for a supply referred to in section 19L, which relates to supplies by a member of a GST group or supplier group, the information given by section 19L(1):
+> - (f) for a supply referred to in section 19L, which relates to supplies by a member of a GST group or supplier group, the information given by section 19L(1) for a supply made by a member of a GST group, or the information given by section 19L(2) for a supply made by a member of a supplier group:
 > - (g) for a supply referred to in section 19M, which relates to supplies of distantly taxable goods, the information given by section 19M(2).
 >
-> #### 19F Records of taxable supplies
+> #### 19F Records of supplies
 >
-> A registered person who makes or receives a taxable supply of goods or services must have a record of the taxable supply information and supply correction information for the supply.
+> (1) A registered person who makes a supply of goods or services, or who receives a supply of goods or services for the purposes of carrying on a taxable activity, must have a record of the taxable supply information and supply correction information for the supply.
+>
+> (2) Despite subsection (1), a registered person is not required to keep a record of the GST registration number of the supplier if the amount of consideration for the supply is $200 or less.
 >
 > #### 19G Records of imported supplies received by registered person
 >
@@ -494,16 +512,19 @@ In [section 11A(1)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 > (2) The person must have a record of the supply showing—
 >
 > - (a) the name and address of the supplier:
-> - (b) the date on which, or the period during which, the supply was received:
+> - (b) the date of the invoice or, where no invoice is issued, the time of supply:
 > - (c) a description of the goods or services supplied:
 > - (d) the consideration for the supply:
-> - (e) the time by which payment of the consideration for the supply is required:
+> - (e) *\[Repealed\]*
 > - (f) the amount of the consideration for the supply that the registered person has treated as not affecting the value of the supply in reliance on section 10(15C)(a):
 > - (g) the amount of the consideration for the supply that the registered person has treated as not affecting the value of the supply in reliance on section 10(15C)(b).
 >
 > #### 19H Records of secondhand goods received by registered person
 >
-> (1) A registered person who receives a supply of secondhand goods that is not a taxable supply must meet the requirements of subsection (2) for a record of the supply if the consideration in money for the supply exceeds the threshold amount under subsection (3).
+> (1) This section applies when a registered person—
+>
+> - (a) purchases a supply of secondhand goods, that is not a taxable supply, for more than $200; and
+> - (b) claims an input tax deduction in respect of the supply.
 >
 > (2) The person must have a record of the supply showing—
 >
@@ -513,7 +534,7 @@ In [section 11A(1)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 > - (d) the quantity or volume of the secondhand goods; and
 > - (e) the consideration for the supply.
 >
-> (3) The threshold amount under this subsection is $200.
+> (3) *\[Repealed\]*
 >
 > #### 19I Records of supplies to nominated recipients
 >
@@ -536,7 +557,7 @@ In [section 11A(1)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 >
 > #### 19K Taxable supply information: supplies by registered person
 >
-> (1) A registered person who makes a taxable supply to another registered person must provide to the recipient taxable supply information for the supply by the date given by subsection (5).
+> (1) A registered person who makes a taxable supply to another registered person must provide the recipient with taxable supply information for the supply within 28 days of a request for the taxable supply information.
 >
 > (2) Subsection (1) is overridden by subsections (4), (7), and (10) and section 19L.
 >
@@ -545,12 +566,12 @@ In [section 11A(1)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 > (4) A registered person who has a taxable supply from another registered person must provide the supplier with taxable supply information for the supply if—
 >
 > - (a) the recipient and supplier agree that—
->   - (i) the supplier will not issue taxable supply information under subsection (1) for taxable supplies by the supplier to the recipient; and
->   - (ii) the recipient will issue taxable supply information, for each taxable supply by the supplier to the recipient; and
+>   - (i) the supplier will not issue taxable supply information under subsection (1) for taxable supplies by the supplier to the recipient to which the agreement relates; and
+>   - (ii) the recipient will issue taxable supply information, for each taxable supply by the supplier to the recipient to which the agreement relates; and
 > - (b) the recipient and supplier record the reasons for entering the agreement if the terms of the agreement are not part of the normal terms of business between the recipient and supplier; and
 > - (c) the Commissioner does not, before the supply, invalidate the agreement because the Commissioner considers that the recipient and the supplier have failed to comply with the agreement or with paragraph (b).
 >
-> (5) A registered person who provides taxable supply information under subsection (1) or (4) for a taxable supply must provide the taxable supply information within 28 days of the day of the supply, or by an alternative date agreed by the supplier and recipient.
+> (5) A registered person who provides taxable supply information under subsection (4) for a taxable supply must provide the supplier with taxable supply information for the supply within 28 days of the request for the taxable supply information, or by an alternative date agreed by the supplier and recipient.
 >
 > (6) If a supply of goods made under the exercise of a power is treated under section 5(2) as being a taxable supply of goods made by a person, the person who exercises the power must—
 >
@@ -576,15 +597,30 @@ In [section 11A(1)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 >   - (i) notifies the supplier that the recipient is a registered person:
 >   - (ii) provides the supplier with the registration number or New Zealand business number of the recipient.
 >
-> (10) If the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that tax supply information be provided under this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary, tax supply information is not required to be provided.
+> (10) Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that taxable supply information be provided under this section, the Commissioner may determine that, for a supplier or a class of suppliers, subject to any conditions that the Commissioner may consider necessary,—
+>
+> - (a) any 1 or more of the particulars specified in section 19E(2) shall not be contained in the taxable supply information; or
+> - (b) taxable supply information is not required to be provided.
 >
 > #### 19L Taxable supply information: supplies by member of GST group or supplier group
 >
-> (1) Taxable supply information for a member supply made by an active member of a GST group under section 55, or by a supplying member of a supplier group under section 55B, must, in addition to the information that would be required if the supplier were not a member of a GST group or supplier group, include the name and registration number of the representative member for the GST group or of the issuing member for the supplier group.
+> (1) Taxable supply information for a member supply made by an active member of a GST group under section 55 must include—
 >
-> (2) Taxable supply information for a member supply made by an active member of a GST group is treated as being provided by the issuing member for the GST group or by the representative member if the GST group does not have an issuing member.
+> - (a) either—
+>   - (i) the name and registration number of the supplier; or
+>   - (ii) the name and registration number of the representative member of the GST group; and
+> - (b) the other information that would be required if the supplier were not a member of a GST group.
 >
-> (3) Taxable supply information for a member supply made by a supplying member of a supplier group is treated as being provided by the issuing member for the supplier group.
+> (2) Taxable supply information for a member supply made by a supplying member of a supplier group under section 55B must include—
+>
+> - (a) either—
+>   - (i) the name and registration number of the supplier; or
+>   - (ii) the name and registration number of the issuing member for the supplier group; and
+> - (b) the other information that would be required if the supplier were not a member of a supplier group.
+>
+> (3) Taxable supply information for a member supply made by an active member of a GST group is treated as being provided by the issuing member for the GST group or by the representative member if the GST group does not have an issuing member.
+>
+> (4) Taxable supply information for a member supply made by a supplying member of a supplier group is treated as being provided by the issuing member for the supplier group.
 >
 > #### 19M Taxable supply information: goods included in supplies of distantly taxable goods
 >
@@ -605,10 +641,7 @@ In [section 11A(1)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 >
 > (1) This section applies where a registered person has previously issued taxable supply information that includes an inaccuracy.
 >
-> (2) Where a registered person has provided to a person (the **recipient**) taxable supply information that includes an inaccuracy in the amount of tax charged, or the registered person has taken a tax position for a supply to the recipient in accounting for an incorrect amount of output tax on the supply, and subsections (3), (4), and (7) do not apply, the registered person must provide to the person supply correction information for the supply by—
->
-> - (a) a date agreed between the registered person and the recipient; or
-> - (b) within 28 days of the date of the taxable supply information, if paragraph (a) does not apply.
+> (2) Where a registered person has provided to a person (the **recipient**) taxable supply information that includes an inaccuracy in the amount of tax charged, or the registered person has taken a tax position for a supply to the recipient in accounting for an incorrect amount of output tax on the supply, and subsections (3), (4), and (7) do not apply, the registered person must provide to the person supply correction information for the supply.
 >
 > (3) A registered person is not required to provide supply correction information under subsection (2) for a supply if—
 >
@@ -619,7 +652,13 @@ In [section 11A(1)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 >
 > (4) A registered person is not required to provide supply correction information under subsection (2) for a supply because part of the consideration shown in the taxable supply information for the supply has been rebated under a Pharmac agreement to Pharmac, whether Pharmac is acting on its own account or as an agent for a public authority.
 >
-> (5) A registered person who may issue taxable supply information under section 19K(4) for a supply of goods and services made to the registered person by a supplier may issue supply correction information under subsection (2) for taxable supply information issued by the registered person.
+> (5) A registered person who has received a taxable supply from another registered person (the **supplier**) may issue supply correction information under subsection (2) for taxable supply information for the supply if—
+>
+> - (a) the registered person and the supplier agree that—
+>   - (i) the supplier will not issue supply correction information under subsection (2) for taxable supplies by the supplier to the registered person to which the agreement relates; and
+>   - (ii) the registered person will issue supply correction information, for each taxable supply by the supplier to the registered person to which the agreement relates; and
+> - (b) the registered person and the supplier record the reasons for entering the agreement if the terms of the agreement are not part of the normal terms of business between the registered person and the supplier; and
+> - (c) the Commissioner does not, before the supply correction information is issued, invalidate the agreement because the Commissioner considers that the registered person and the supplier have failed to comply with the agreement or with paragraph (b).
 >
 > (6) A supplier may issue supply correction information under subsection (2) to a recipient if—
 >
@@ -633,6 +672,11 @@ In [section 11A(1)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 > - (c) if the supply was not zero-rated, because section 11(1)(mb) was incorrectly applied to the supply, the date that is 7 years from the date of settlement of the transaction relating to the supply.
 >
 > (8) If a person claims to have lost supply correction information, the registered person who issued the information may provide a copy to the person.
+>
+> (9) Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that supply correction information be provided under this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
+>
+> - (a) any 1 or more of the particulars specified in section 19E(1) shall not be contained in the supply correction information; or
+> - (b) supply correction information is not required to be provided.
 >
 > #### 19O Treatment of fractional amounts of cent in information
 >
@@ -677,8 +721,37 @@ In [section 11A(1)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 > (2) A reference in a document to a credit note is to be read as including a reference to supply correction information to the extent necessary to reflect sensibly the intent of the document.
 >
 > (3) A reference in a document to a debit note is to be read as including a reference to supply correction information to the extent necessary to reflect sensibly the intent of the document.
+>
+> (4) A reference in a document to a buyer-created tax invoice is to be read as including a reference to taxable supply information as described in section 19K(4), to the extent necessary to reflect sensibly the intent of the document.
 
 (2) Subsection (1) applies for taxable periods starting on or after 1 April 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(7)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(8)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(9)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(10)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(12)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(13)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(14)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(15)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(16)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(17)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(18)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(19)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(20)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(21)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 19(1): amended (with effect on 30 March 2022), on 31 March 2023, by [section 216(22)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749968) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
 
 <a id="LMS544024"></a>
 
@@ -692,19 +765,7 @@ Before [section 20](../1985/141-goods-and-services-tax-act-1985.md#DLM83479), in
 
 #### 21 Section 20 amended (Calculation of tax payable)
 
-(1) Replace [section 20(2)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) with:
-
-> (2) A registered person, when including an amount for a supply of goods or services as a deduction in a calculation of an amount of tax payable by the registered person, must—
->
-> - (a) for a taxable supply, meet the requirements of section 75; and
-> - (b) for a supply, other than a taxable supply, of secondhand goods, meet the requirements of section 24(7); and
-> - (c) for a supply that the registered person treats as being within section 5B, have a record of the supply showing that—
->   - (i) the supply meets the requirements for treatment under section 5B as being made by the registered person; and
->   - (ii) the registered person accounts for the output tax charged in respect of the supply; and
-> - (d) for a supply that the registered person treats as being made to the registered person as a nominated person under section 60B, have a record of the supply showing that—
->   - (i) the registered person is nominated to be the recipient of the supply by another person (the **nominator**) under a contract with the supplier to which the registered person is not a party; and
->   - (ii) the nominator and the registered person agree that the supply is to be treated as being made to the registered person and record the agreement; and
->   - (iii) the registered person pays to the supplier the full consideration for the supply.
+(1) *\[Repealed\]*
 
 (2) In [section 20(2)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479),—
 
@@ -750,6 +811,12 @@ Before [section 20](../1985/141-goods-and-services-tax-act-1985.md#DLM83479), in
 (10) Subsection (1) applies for taxable periods starting on or after the day on which this Act receives the Royal assent.
 
 (11) Subsections (2), (3), and (4) apply for taxable periods starting on or after 1 April 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): repealed (with effect on 30 March 2022), on 31 March 2023, by [section 217](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749969) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
 
 <a id="LMS544026"></a>
 
@@ -1232,7 +1299,18 @@ Before [section 20](../1985/141-goods-and-services-tax-act-1985.md#DLM83479), in
 
 (2) In [section 75(2)(a)](../1985/141-goods-and-services-tax-act-1985.md#DLM85281), replace “tax invoices, credit notes, and debit notes” with “taxable supply information and supply correction information”.
 
-(3) Subsections (1) and (2) apply for taxable periods starting on or after 1 April 2023.
+(3) After [section 75(4)](../1985/141-goods-and-services-tax-act-1985.md#DLM85281), insert:
+
+> (4B) A registered person is not required to keep a record of the GST registration number of the supplier if the amount of consideration for the supply is $200 or less.
+
+(4) Subsections (1), (2), and (3) apply for taxable periods starting on or after 1 April 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(3): replaced (with effect on 30 March 2022), on 31 March 2023, by [section 218](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749970) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 40(4): inserted (with effect on 30 March 2022), on 31 March 2023, by [section 218](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749970) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
 
 <a id="LMS544046"></a>
 
@@ -3815,7 +3893,13 @@ In [section RM 27](../2007/97-income-tax-act-2007.md#DLM1520477), replace “MAC
 
 > (1) A person (**person A**) may ask a person who maintains a tax pooling account to act as a tax pooling intermediary between person A and the Commissioner in using funds in the tax pooling account to satisfy a liability of person A to pay an amount referred to in section RP 17B(2).
 
-(2) Subsection (1) applies to the 2019–20 and later income years.
+(2) Subsection (1) applies to the 2017–18 and later income years.
+
+<details><summary>Amendment history</summary>
+
+- Section 168(2): amended (with effect on 30 March 2022), on 31 March 2023, by [section 219](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749971) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
 
 <a id="LMS544167"></a>
 
@@ -3882,7 +3966,13 @@ In [section RM 27](../2007/97-income-tax-act-2007.md#DLM1520477), replace “MAC
 
 > - (a) for a transfer under section RP 17B(4)(a) or (b), a date nominated that is no earlier than the first day of the relevant income year:
 
-(2) Subsection (1) applies to the 2019–20 and later income years.
+(2) Subsection (1) applies to the 2017–18 and later income years.
+
+<details><summary>Amendment history</summary>
+
+- Section 170(2): amended (with effect on 30 March 2022), on 31 March 2023, by [section 220](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749972) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
 
 <a id="LMS544192"></a>
 
@@ -5502,20 +5592,22 @@ Revoke the [Cooperative Pig Marketing Companies Income Tax Regulations 1964](htt
 >
 > The amendment to section 152B made by section 241 of the 2022 Act applies to all child support years, regardless of the period in which the liability to pay financial support arose or when an amount of financial support became due and payable.
 
-**Legislative history**
+**Notes**
 
-2021-09-08 Introduction (Bill 65–1)
+### 1 General
 
-2021-09-23 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-03-03 Reported from Finance and Expenditure Committee (Bill 65–2)
+### 2 Legal status
 
-2022-03-08 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-03-17 Committee of the whole House (Bill 65–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2022-03-29 Third reading
+### 3 Editorial and format changes
 
-2022-03-30 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Inland Revenue Department.
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [sections 215–220](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749965)
