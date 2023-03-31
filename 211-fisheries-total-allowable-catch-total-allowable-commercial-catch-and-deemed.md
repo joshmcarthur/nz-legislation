@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2022-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2022
+**Version as at:** 31 March 2023
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -280,7 +280,7 @@ See cl 9(2)
 | COC8 | 3 | 0 | 3.42 | 3.80 | Standard |
 | COC9 | 13 | 0 | 3.42 | 3.80 | Standard |
 | **Rock lobster—spiny (red)** |  |  |  |  |  |
-| CRA1 | 193 | 105 | 99.00 | 110.00 | Standard |
+| CRA1 | 172 | 89 | 99.00 | 110.00 | Standard |
 | CRA2 | 173 | 80 | 99.00 | 110.00 | Standard |
 | CRA3 | 302 | 195 | 99.00 | 110.00 | Standard |
 | CRA4 | 388 | 280 | 99.00 | 110.00 | Standard |
@@ -716,7 +716,7 @@ See cl 9(2)
 | **Scallop** |  |  |  |  |  |
 | SCA1 | 8.5 | 0 | 25.20 | 28.00 | Standard |
 | SCA1A | 8 | 1 | 6.30 | 7.00 | Standard |
-| SCACS | 19 | 5 | 33.30 | 37.00 | Standard |
+| SCACS | 11 | 0 | 33.30 | 37.00 | Standard |
 | SCA2A | 4 | 1 | 6.30 | 7.00 | Standard |
 | SCA3 | 4 | 1 | 6.30 | 7.00 | Standard |
 | SCA4 | 26 | 23 | \*25.20 | \*28.00 | Standard\* |
@@ -935,6 +935,12 @@ See cl 9(2)
 | YEM10 | 0 | 0 | 0.30 | 0.33 | None |
 | **Yellowfin tuna** |  |  |  |  |  |
 | YFN1 | 358 | 263 | 6.07 | 6.74 | Standard |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 31 March 2023, by [clause 5](../2023/46-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS824305) (and see [clause 3](../2023/46-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS824302) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2023 (SL 2023/46).
+
+</details>
 
 <a id="DLM6581961"></a>
 
@@ -1220,6 +1226,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2023](../2023/46-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS824297) (SL 2023/46)
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2022](../2022/264-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS757684) (SL 2022/264)
 
