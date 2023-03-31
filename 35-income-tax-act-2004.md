@@ -9,13 +9,13 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2020
+**Version as at:** 31 March 2023
 
 **Assent:** 7 May 2004
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered by the Inland Revenue Department.
 
@@ -27988,7 +27988,9 @@ equity instrument, financial arrangement, financial arrangements rules, financia
 
 (4) In this section, **impaired credit adjustment** means,—
 
-- (a) for a financial arrangement accounted for using the fair value method, the movement in fair value due to the decline in credit quality of the arrangement:
+- (a) for a financial arrangement accounted for under the fair value method, a movement in fair value—
+  - (i) through a decline in the credit quality of the arrangement; or
+  - (ii) through an improvement in the credit quality of the arrangement to the extent to which it offsets earlier movements in fair value described in subparagraph (i):
 - (b) for a financial arrangement not accounted for using the fair value method, credit impairment adjustments made under IFRSs.
 
 amount, Commissioner, derivative instrument, fair value method, financial arrangement, IFRS, impaired credit adjustment, income year, NZIAS 23
@@ -28001,6 +28003,7 @@ amount, Commissioner, derivative instrument, fair value method, financial arrang
 - Section EW 15C(2B)(b): substituted (with effect on 1 April 2007), on 29 August 2011, by [section 200(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819767) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 15C(3)(a): substituted (with effect on 1 April 2007), on 6 October 2009, by [section 781(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179014) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15C(3)(ab): inserted (with effect on 1 April 2007), on 6 October 2009, by [section 781(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179014) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15C(4)(a): replaced (with effect on 1 April 2007), on 31 March 2023, by [section 221(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749974) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section EW 15C list of defined terms **derivative instrument**: inserted (with effect on 1 April 2007), on 6 October 2009, by [section 781(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179014) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15C list of defined terms **NZIAS 23**: inserted (with effect on 1 April 2007), on 6 October 2009, by [section 781(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179014) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -33268,7 +33271,7 @@ accounting period, accounting profits method, amount, attributing interest, bran
 - (a) holds an attributing interest in a FIF; and
 - (b) either—
   - (i) the interest ceases to be an attributing interest in a FIF because 1 of the exemptions in [sections EX 32 to EX 37](#DLM258839) starts to apply; or
-  - (ii) the person ceases having FIF income or loss from the interest because they dispose of an attributing interest in a FIF and fall below the $50,000 threshold in [sections CQ 5(1)(d) or (db)](#DLM247675)(When FIF income arises) and [DN 6(1)(d) or (db)](#DLM252201) (When FIF loss arises).
+  - (ii) the person ceases having FIF income or loss from the interest because they dispose of an attributing interest in a FIF and fall below the $50,000 threshold in [sections CQ 5(1)(d) or (db)](#DLM247675) (When FIF income arises) and [DN 6(1)(d) or (db)](#DLM252201) (When FIF loss arises).
 
 **Market value for cost-based methods**
 
@@ -47512,7 +47515,7 @@ where—
 - Section KD 1A(1): amended (with effect from 1 April 2007), on 19 December 2007, by [section 131(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171975) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1) was amended, as from 26 April 2005, by [section 3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “spouse, civil union partner, or de facto partner” for “spouse”.
 - Section KD 1A(2): repealed (with effect from 1 April 2007), on 19 December 2007, by [section 131(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171975) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (2) was substituted, as from 1 April 2006, by [section 12(1)](52-taxation-working-for-families-act-2004.md#DLM299568) Income Tax Act 2004 (2004 No 52).
+- Subsection (2) was substituted, as from 1 April 2006, by [section 12(1)](52-taxation-working-for-families-act-2004.md#DLM299568) Taxation (Working for Families) Act 2004 (2004 No 52).
 
 </details>
 
@@ -54024,7 +54027,7 @@ and, to the extent so credited, the further income tax is not available to be cr
 
 <details><summary>Amendment history</summary>
 
-- Section ME 13(6)(e): amended, on 1 October 2007, by [section 149(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401251) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section ME 13(6)(e): amended, on 1 October 2007, by [section 149(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369944) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
 
@@ -80026,7 +80029,7 @@ Notes
 
 <details><summary>Amendment history</summary>
 
-- Schedule 23 Part C was variously amended, as from 1 April 2005, by [section 269(2)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327245) and [269(5)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327245) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Schedule 23 Part C was variously amended, as from 1 April 2005, by [section 269(2) and 269(5)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327245)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -83348,17 +83351,19 @@ Sections 385 to 394 amend the Income Tax Act 2004.
 
 (8) Subsections (5) and (6) apply for the 2005–06 and later income years, except in relation to a tax position taken by a person before 5 December 2014 that is inconsistent with the amendments made by subsections (5) and (6).
 
-**Reprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is a reprint of the Income Tax Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Income Tax Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this reprint
+### 2 About this consolidation
 
-This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this reprint
+### 3 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [section 221](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749974)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [sections 256–259](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217909)
 
