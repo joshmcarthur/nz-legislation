@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-02-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 February 2023
+**Version as at:** 31 March 2023
 
 **Assent:** 20 December 1994
 
@@ -339,6 +339,8 @@ under a tax law
 - (b) an item of information held in or on a thing referred to in paragraph (a):
 - (c) a device associated with a thing referred to in paragraph (a) and required for the expression, in any form, of an item of information held in or on the thing
 
+**DRCD deferral date** has the meaning given by [section RA 6(6)](../2007/97-income-tax-act-2007.md#DLM1519737) of the Income Tax Act 2007
+
 **due date** means the last day on which a taxpayer is able—
 
 - (a) to pay tax; or
@@ -488,7 +490,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 - (a) has a member resident in New Zealand or income with a source in New Zealand; and
 - (b) has a member resident in a country or territory other than New Zealand; and
-- (c) in the preceding income year or period, has annual consolidated group revenue equal to or exceeding the exemption threshold referred to in paragraph 5.53 of the OECD transfer pricing guidelines
+- (c) in the preceding income year or period, has annual consolidated group revenue equal to or exceeding the exemption threshold referred to in paragraph 5.52 of the OECD transfer pricing guidelines
 
 **late filing penalty** means a civil penalty imposed under [section 139A](#DLM356114) or [139AAA](#DLM1263084) for not providing on time a tax return described in section 139A(1) or 139AAA(1), as applicable
 
@@ -1130,6 +1132,7 @@ under the tax law
 - Section 3(1) **dividend**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(17)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **dividend treated as interest**: repealed, on 1 April 2020, by [section 261(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **document**: inserted, on 29 August 2011, by [section 142(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 3(1) **DRCD deferral date**: inserted (with effect on 30 August 2022), on 31 March 2023, by [section 162(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) **due date**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(18)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **duty of the Commissioner**: repealed, on 18 March 2019, by [section 5(16)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **earnings as a self-employed person**: inserted, on 18 March 2019, by [section 5(17)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1220,6 +1223,7 @@ under the tax law
 - Section 3(1) **issuing officer**: replaced, on 18 March 2019, by [section 5(31)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **judicial officer**: repealed, on 1 September 2013, by [section 302(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 3(1) **large multinational group**: inserted, on 18 March 2019, by [section 5(32)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **large multinational group** paragraph (c): amended (with effect on 20 January 2022), on 31 March 2023, by [section 162(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) **late filing penalty**: replaced (with effect on 1 April 2008), on 6 October 2009, by [section 596(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) **late payment penalty**: replaced, on 20 May 1999 (applying on and after 1 April 1997), by [section 62(1)(d)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **late payment penalty** paragraph (b): amended, on 27 March 2001 (applying on and after 1 April 2002), by [section 44(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
@@ -3663,7 +3667,7 @@ The purposes of this subpart are—
 
 **Certificates by other officers**
 
-(2) For the purposes of [section 18(2)](#DLM350412), a person, other than a revenue officer, who acquires, obtains, or has access to revenue information must complete a certificate of confidentiality as prescribed by the Commissioner. The certificate must be kept in a form acceptable to the Commissioner by the person, entity, or agency that employs, appoints, or contracts services from the person.
+(2) For the purposes of [section 18(2)](#DLM350412), a person, other than a revenue officer, who acquires, obtains, or has access to sensitive revenue information must complete a certificate of confidentiality as prescribed by the Commissioner. The certificate must be kept in a form acceptable to the Commissioner by the person, entity, or agency that employs, appoints, or contracts services from the person.
 
 **Making declarations**
 
@@ -3684,6 +3688,7 @@ The purposes of this subpart are—
 <details><summary>Amendment history</summary>
 
 - Section 18B: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 18B(2): amended (with effect on 18 March 2019), on 31 March 2023, by [section 164](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS775818) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -6302,7 +6307,7 @@ For the purposes of this subpart and [section 227E](#LMS195558), and [schedule 6
 - (f) a multi-rate PIE that attributes income to an investor or a proxy for an investor, *see* [section 25J](#LMS336633):
 - (g) *\[Repealed\]*
 - (h) a public unit trust that pays an amount that is treated as a taxable dividend on a withdrawal from the trust, *see* [section 25L](#LMS336635):
-- (i) an emigrating company that is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) of the Income Tax Act 2007 as paying a dividend to shareholders, *see* [section 25M](#LMS336636):
+- (i) an emigrating company that is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) or FL 3 of the Income Tax Act 2007 as paying a dividend to shareholders, *see* [section 25M](#LMS336636):
 - (ib) a custodial institution that pays on or transfers an amount of investment income to an end investor, *see* [section 25MB](#LMS337495):
 - (j) a person who would be liable to pay an amount referred to in paragraph (a) but for the circumstances described in subsection (2).
 
@@ -6324,6 +6329,7 @@ For the purposes of this subpart and [section 227E](#LMS195558), and [schedule 6
 - Section 25E(1) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 25E(1)(f): amended (with effect on 1 April 2020), on 30 March 2021, by [section 154(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352706) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 25E(1)(g): repealed (with effect on 1 April 2020), on 30 March 2021, by [section 154(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352706) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25E(1)(i): amended (with effect on 30 August 2022), on 31 March 2023, by [section 170](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749906) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 25E(1)(ib): inserted, on 1 April 2020, by [section 200(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263026) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 25E(2) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 25E(3): inserted, on 1 April 2020, by [section 200(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263026) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -6357,14 +6363,23 @@ For the purposes of this subpart and [section 227E](#LMS195558), and [schedule 6
 
 #### 25G Information on dividends
 
-A payer referred to in [section 25E(1)(c)](#LMS336628) must deliver the investment income information for the payment of the dividend as set out in [schedule 6](#LMS336832), table 1, rows 1 to 11, 14, and 16 to 22, as applicable, to the Commissioner—
+**Delivery of investment income information**
+
+(1) A payer referred to in [section 25E(1)(c)](#LMS336628) must deliver the investment income information for the payment of the dividend as set out in [schedule 6](#LMS336832), table 1, rows 1 to 11, 14, and 16 to 22, as applicable, to the Commissioner—
 
 - (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
 - (b) by the 20th of the month following the month in which the amount of investment income is paid to or derived by the payee.
 
+**Certain dividends derived by dual resident companies**
+
+(2) For the purposes of subsection (1) and a dividend described in [section CD 1(3)](../2007/97-income-tax-act-2007.md#DLM1512540) of the Income Tax Act 2007, the payer must treat the DRCD deferral date as the date on which the amount of investment income is paid to or derived by the payee.
+
 <details><summary>Amendment history</summary>
 
 - Section 25G: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25G(1) heading: inserted (with effect on 30 August 2022), on 31 March 2023, by [section 171(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749907) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 25G(2) heading: inserted (with effect on 30 August 2022), on 31 March 2023, by [section 171(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749907) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 25G(2): inserted (with effect on 30 August 2022), on 31 March 2023, by [section 171(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749907) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -6448,14 +6463,27 @@ A payer referred to in [section 25E(1)(h)](#LMS336628) must deliver the investme
 
 #### 25M Information from emigrating companies
 
-A payer referred to in [section 25E(1)(i)](#LMS336628) must deliver the investment income information set out in [schedule 6](#LMS336832), table 1, rows 1 to 11, 14, 16, 21, and 22, as applicable, for a tax year to the Commissioner—
+**Delivery of investment income information**
+
+(1) A payer referred to in [section 25E(1)(i)](#LMS336628) must deliver the investment income information set out in [schedule 6](#LMS336832), table 1, rows 1 to 11, 14, 16, 21, and 22, as applicable, for a tax year to the Commissioner—
 
 - (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
-- (b) within 3 months after the time of emigration.
+- (b) by the relevant date set out in subsection (2).
+
+**Due date**
+
+(2) The relevant date is,—
+
+- (a) for an emigrating company that is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) of the Income Tax Act 2007 as paying a dividend to shareholders, the date that is 3 months after the time of emigration:
+- (b) for an emigrating company that is treated under section FL 3 of the Income Tax Act 2007 as paying a dividend to shareholders, the date that is 3 months after the earliest of the events described in subsection (1)(a) to (c) of that section occurs.
 
 <details><summary>Amendment history</summary>
 
 - Section 25M: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25M(1) heading: inserted (with effect on 30 August 2022), on 31 March 2023, by [section 172(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS811271) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 25M(1)(b): replaced (with effect on 30 August 2022), on 31 March 2023, by [section 172(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS811271) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 25M(2) heading: inserted (with effect on 30 August 2022), on 31 March 2023, by [section 172(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS811271) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 25M(2): inserted (with effect on 30 August 2022), on 31 March 2023, by [section 172(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS811271) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -6958,13 +6986,16 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 
 (1C) The company must give the shareholder dividend statement to the shareholder—
 
-- (a) at the time of payment of the dividend, if paragraph (b) does not apply; or
-- (b) before the date that is 3 months after the time of emigration, if the company is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) of the Income Tax Act 2007 (which relates to an emigrating company) as paying the dividend.
+- (a) at the time of payment of the dividend, if neither of paragraphs (b) and (c) applies; or
+- (b) before the date that is 3 months after the time of emigration, if the company is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) of the Income Tax Act 2007 as paying the dividend; or
+- (c) before the date that is 3 months after the earliest of the events described in section FL 3(1)(a) to (c) of that Act occurs, if the company is treated under that section as paying the dividend.
 
 (2) For the purposes of this section, a shareholder dividend statement is treated as given to a shareholder if it is delivered in a way described in [section 14F(4)](#DLM6866174) to—
 
 - (a) the shareholder; or
 - (b) a person authorised to act on behalf of the shareholder.
+
+(3) For the purposes of this section, a company that pays to a shareholder a dividend described in [section CD 1(3)](../2007/97-income-tax-act-2007.md#DLM1512540) of the Income Tax Act 2007 is treated as paying the dividend on the DRCD deferral date.
 
 1976 No 65 s 394I
 
@@ -6985,9 +7016,9 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 - Section 29(1)(ie): amended, on 1 April 2008, by [section 193(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 29(1B): inserted (with effect on 1 April 2003), on 25 November 2003, by [section 106](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232673) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 29(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 29(1C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 213(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370279) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 29(1C)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 29(1C): replaced (with effect on 30 August 2022), on 31 March 2023, by [section 173(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749908) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 29(2): replaced, on 2 June 2016, by [section 98](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516146) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 29(3): inserted (with effect on 30 August 2022), on 31 March 2023, by [section 173(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749908) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -8570,51 +8601,64 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
 
 <a id="DLM6661704"></a>
 
-#### 43B Trustees of non-active trusts and administrators or executors of non-active estates may be excused from filing returns
+#### 43B Trustees, administrators, or executors of certain trusts or estates not required to file returns
 
 (1) A person who is a trustee of a trust or an administrator or executor of an estate is not required to make a return of income for a tax year for the trust or estate if—
 
 - (a) the trust or estate is non-active throughout the income year corresponding to the tax year; and
 - (b) for a person who is a trustee, the trust is a complying trust under [section HC 10](../2007/97-income-tax-act-2007.md#DLM1517274) of the Income Tax Act 2007; and
-- (c) the person has provided to the Commissioner, in a form approved by the Commissioner,—
+- (c) if the trust or estate has a tax file number, the person has provided to the Commissioner, in a form approved by the Commissioner,—
   - (i) a declaration that the trust or estate is non-active and that the person will notify the Commissioner if the trust or estate ceases to be non-active; and
   - (ii) a statement of the matters required by the Commissioner.
 
 (2) For the purposes of this section, a trust or estate is non-active for a tax year if, throughout the income year corresponding to the tax year, the trustee of the trust or the administrator or executor of the estate—
 
-- (a) has not derived any income; and
+- (a) has not derived any assessable income; and
 - (b) has no deductions; and
-- (c) has not been a party to, or perpetuated, or continued with, transactions with assets of the trust or estate which, during the corresponding income year,—
-  - (i) give rise to income in any person’s hands; or
-  - (ii) give rise to fringe benefits to an employee or to a former employee.
+- (c) has not been a party to, or perpetuated, or continued with, transactions with assets of the trust or estate with a person who is associated with the trustee of the trust or executor or administrator of the estate which, during the income year corresponding to the tax year,—
+  - (i) give rise to income in that person’s hands; or
+  - (ii) give rise to fringe benefits to that person in their capacity as an employee or former employee.
 
 (3) In determining whether a trust or estate complies with the requirements of subsection (2), no account shall be taken of any—
 
 - (a) reasonable fees paid to professional persons to administer the trust or estate; or
-- (b) bank charges or other minimal administration costs totalling not more than $200 in the tax year; or
-- (c) interest earned on trust or estate assets in any bank account during the tax year, to the extent to which the total interest does not exceed $200; or
-- (d) insurance, rates, and other expenditure incidental to the occupation of a dwelling owned by the trust or estate and incurred by the beneficiaries of the trust or estate.
+- (b) bank charges or other minimal administration costs totalling not more than $1,500 in the tax year; or
+- (c) income derived by the trustee of a trust or an administrator or executor of an estate during the tax year that would be reportable income, as defined in [section 22D](#LMS191588) of the Tax Administration Act 1994, if the trust or estate were an individual, to the extent to which the total amount of that income does not exceed $1,000; or
+- (d) insurance, rates, interest, and other expenditure incidental to the occupation of a dwelling owned by the trust or estate and incurred by the beneficiaries of the trust or estate.
 
-(4) Where at any time any paragraph of subsection (2) ceases to apply to a trust or estate for which a declaration under this section has been made, a trustee of the trust or administrator or executor of the estate must notify the Commissioner that the trust or estate has ceased to be non-active.
+(3B) If subsection (1) does not apply, a person who is a trustee of a trust is also not required to make a return of income for a tax year for the trust—
 
-(5) Despite subsection (1), a person who is a trustee of a non-active trust or an executor or administrator of a non-active estate must furnish a return of income if required by the Commissioner to do so.
+- (a) if the trust is a testamentary trust; and
+- (b) the trust is a complying trust under [section HC 10](../2007/97-income-tax-act-2007.md#DLM1517274) of the Income Tax Act 2007; and
+- (c) if the trust has a tax file number, the person has provided to the Commissioner, in a form approved by the Commissioner,—
+  - (i) a declaration that the trust meets the requirements of this subsection and that the person will notify the Commissioner if the trust ceases to meet those requirements; and
+  - (ii) a statement of the matters required by the Commissioner; and
+- (d) the trustee of the trust has derived no assessable income or has derived assessable income that would be reportable income, as defined in [section 22D](#LMS191588) of the Tax Administration Act 1994, if the trust were an individual, of a total amount not exceeding $5,000 for the income year corresponding with the tax year; and
+- (e) the trustee of the trust has derived an amount, that does not exceed $1,000 in total for the tax year, of assessable income that is not reportable income, as defined in [section 22D](#LMS191588) of the Tax Administration Act 1994, if the trust were an individual, and the trustee of the trust has incurred in the tax year a total amount of deductible expenditure that is not exceeded by the assessable income by more than $200 for the income year corresponding with the tax year.
+
+(4) If subsection (2) or (3B) cease to apply to a trust or estate, a trustee of the trust or administrator or executor of the estate must notify the Commissioner that the relevant subsection no longer applies.
+
+(5) Despite subsection (1) or (3B), a person referred to in subsection (1) or (3B) must furnish a return of income if required by the Commissioner to do so.
 
 <details><summary>Amendment history</summary>
 
 - Section 43B: inserted, on 16 November 2015, by [section 21](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567269) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section 43B heading: replaced, on 1 April 2022, by [section 192(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B heading: replaced (with effect on 1 April 2021), on 31 March 2023, by [section 174(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) (and see [section 174(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 43B(1): replaced, on 1 April 2022, by [section 192(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(1)(c): amended (with effect on 1 April 2021), on 31 March 2023, by [section 174(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) (and see [section 174(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 43B(2): replaced, on 1 April 2022, by [section 192(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(2)(a): amended (with effect on 1 April 2021), on 31 March 2023, by [section 174(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 43B(2)(c): replaced (with effect on 1 April 2021), on 31 March 2023, by [section 174(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 43B(3): amended, on 1 April 2022, by [section 192(3)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 43B(3)(a): amended, on 1 April 2022, by [section 192(3)(b)(i)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 43B(3)(a): amended, on 1 April 2022, by [section 192(3)(b)(ii)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 43B(3)(c): amended, on 1 April 2022, by [section 192(3)(c)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(3)(b): amended (with effect on 1 April 2021), on 31 March 2023, by [section 174(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) (and see [section 174(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 43B(3)(c): replaced (with effect on 1 April 2021), on 31 March 2023, by [section 174(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) (and see [section 174(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 43B(3)(d): amended (with effect on 1 April 2021), on 31 March 2023, by [section 174(7)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) (and see [section 174(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 43B(3)(d): amended, on 1 April 2022, by [section 192(3)(d)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 43B(4): amended, on 1 April 2022, by [section 192(4)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 43B(4): amended, on 1 April 2022, by [section 192(4)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 43B(4): amended, on 1 April 2022, by [section 192(4)(c)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 43B(4): amended, on 1 April 2022, by [section 192(4)(d)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 43B(5): amended, on 1 April 2022, by [section 192(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(3B): inserted (with effect on 1 April 2021), on 31 March 2023, by [section 174(8)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) (and see [section 174(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 43B(4): replaced (with effect on 1 April 2021), on 31 March 2023, by [section 174(9)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) (and see [section 174(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 43B(5): replaced (with effect on 1 April 2021), on 31 March 2023, by [section 174(10)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) (and see [section 174(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749909) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -9461,8 +9505,8 @@ that person shall disclose to the Commissioner in the prescribed form and within
 
 (3) A trustee of a trust who is required to file a return for a tax year under subsection (1) is not required to file a return in the form required by subsection (2) if—
 
-- (a) the trustee is excluded from the requirement to make a return by [section 43B](#DLM6661704) (which relates to non-active trusts):
-- (b) the trust is a foreign trust:
+- (a) the trustee is excluded from the requirement to make a return by [section 43B](#DLM6661704):
+- (b) the trust is a foreign exemption trust:
 - (c) the trustees of the trust are incorporated as a board under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795):
 - (d) the trust is a charitable trust registered under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
 - (e) the trustee is eligible under [section HF 2](../2007/97-income-tax-act-2007.md#DLM1517475) of the Income Tax Act 2007 to choose under [section HF 11](../2007/97-income-tax-act-2007.md#DLM1517497) of that Act to become a Maori authority:
@@ -9495,7 +9539,9 @@ that person shall disclose to the Commissioner in the prescribed form and within
 - Section 59BA(2)(d): replaced, on 31 March 2022, by [section 194(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) (and see [section 194(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59BA(2)(db): inserted, on 31 March 2022, by [section 194(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) (and see [section 194(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59BA(3): replaced, on 30 March 2021, by [section 162(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 59BA(3)(a): amended (with effect on 1 April 2021), on 31 March 2023, by [section 175(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749910) (and see [section 175(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749910) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 59BA(3)(b): replaced, on 31 March 2022, by [section 194(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) (and see [section 194(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 59BA(3)(b): amended (with effect on 1 April 2021), on 31 March 2023, by [section 175(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749910) (and see [section 175(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749910) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 59BA(5): inserted, on 30 March 2021, by [section 162(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 59BA(6): inserted, on 30 March 2021, by [section 162(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
@@ -9948,8 +9994,8 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 - (a) the person’s application for approval does not contain a material omission or misrepresentation; and
 - (b) the person complies with any conditions in the Commissioner’s approval; and
-- (c) there is no material change in the provisions in [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of that Act and any associated provisions; and
-- (d) if the Commissioner approves a person and their activities for more than 1 income year, the person has given the Commissioner, on or before the 7th day of the 2nd month after the end of the relevant income year, notice that there have been no material changes for their business for the relevant income year.
+- (c) there is no material change in the provisions in [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of that Act and any associated provisions.
+- (d) *\[Repealed\]*
 
 (2) The Commissioner may, in accordance with this section, approve a person’s research and development activities for an income year (the **first income year**), the income year immediately before (the **prior year**), and up to 2 income years immediately after, if the person makes an application in accordance with subsection (3) on or before the 7th day of the 2nd month after the end of the first income year. For a prior year, the Commissioner may only approve supporting research and development activities described in [section LY 5(1)(ab)(i)](../2007/97-income-tax-act-2007.md#LMS199242) of the Income Tax Act 2007.
 
@@ -9958,6 +10004,8 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - (a) the activities the person wants the Commissioner to approve; and
 - (b) the income years for which approval is sought; and
 - (c) any other information required by the Commissioner.
+
+(3B) If a person’s research and development activities materially change during the period of an approval, and they want the change to be covered by the approval, they must apply to the Commissioner for a variation of the approval by the deadline in subsection (7) or (7B), as applicable.
 
 (4) The Commissioner may only approve a person’s activities to the extent to which, in the opinion of the Commissioner, the relevant activity is a core research and development activity or a supporting research and development activity.
 
@@ -9977,9 +10025,11 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 - Section 68CB: replaced, on 1 April 2020, by [section 45](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110369) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 68CB: deadline to submit application for approval, or variation of approval, extended to 31 March 2023, on 20 February 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817321) (and see [clauses 4(1)](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817321) and [5](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817322) for application) of the Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023 (SL 2023/11).
-- Section 68CB(1)(d): deadline to submit a notice extended to 30 April 2023, on 1 September 2022, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2022/244-tax-administration-extension-of-notification-deadline-for-research-and.md#LMS738825) (and see [clause 3(1)](../../../secondary-legislation/pco-drafted/2022/244-tax-administration-extension-of-notification-deadline-for-research-and.md#LMS738825) for application) of the Tax Administration (Extension of Notification Deadline for Research and Development Tax Credits) Order 2022 (SL 2022/244).
+- Section 68CB(1)(c): amended (with effect on 1 April 2020), on 31 March 2023, by [section 183(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) (and see [section 183(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 68CB(1)(d): repealed (with effect on 1 April 2020), on 31 March 2023, by [section 183(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) (and see [section 183(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by [section 195(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by [section 195(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 68CB(3B): inserted (with effect on 1 April 2020), on 31 March 2023, by [section 183(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) (and see [section 183(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 68CB(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by [section 195(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(7C): inserted (with effect on 1 April 2020), on 30 March 2022, by [section 195(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(8): inserted, on 1 April 2020, by [section 206(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254814) (and see [section 206(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254814) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -10012,6 +10062,8 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - (b) the income years for which approval of a criterion or methodology is sought; and
 - (c) any other information required by the Commissioner.
 
+(4B) If a person’s criteria and methodologies materially change during the period of an approval, and they want the change to be covered by the approval, they must apply to the Commissioner for a variation of the approval by the deadline in subsection (8).
+
 (5) The Commissioner may approve—
 
 - (a) appropriate criteria and methodologies for determining whether an activity is a core research and development activity, a supporting research and development activity, or not a research and development activity at all:
@@ -10034,6 +10086,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - Section 68CC(3): amended (with effect on 1 April 2020), on 30 March 2022, by [section 196(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS627597) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CC(3): amended (with effect on 1 April 2020), on 30 March 2022, by [section 196(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS627597) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CC(3): amended, on 1 April 2021, by [section 164(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) (and see [section 164(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 68CC(4B): inserted (with effect on 1 April 2020), on 31 March 2023, by [section 184(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749923) (and see [section 184(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749923) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -10124,7 +10177,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 #### 69 Annual ICA return
 
-(1) An imputation credit account (ICA) company must provide to the Commissioner an annual ICA return in the prescribed form for a tax year, showing—
+(1) Subject to subsection (3), an imputation credit account (ICA) company must provide to the Commissioner an annual ICA return in the prescribed form for a tax year, showing—
 
 - (a) the opening balance and closing balance of the imputation credit account for the tax year:
 - (b) the amount and source of all credits and debits that have arisen during the tax year as described in [sections OA 5(2)](../2007/97-income-tax-act-2007.md#DLM1518642) and [OA 6(2)](../2007/97-income-tax-act-2007.md#DLM1518651) of the Income Tax Act 2007:
@@ -10143,12 +10196,16 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - (a) the last day of the July that follows the end of the tax year, if the ICA company is an Australian ICA company that is not required to file a return of income for the tax year:
 - (b) if paragraph (a) does not apply, the last day on which the ICA company is permitted under [section 37](#DLM351161) to file a return of income for the tax year.
 
+(3) Subsection (1) does not apply to an ICA company that is a member of a consolidated imputation group if the ICA for the company has a nil balance at all times during the relevant tax year.
+
 <details><summary>Amendment history</summary>
 
 - Section 69: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 69(1): amended (with effect on 1 April 2020), on 31 March 2023, by [section 185(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS775819) (and see [section 185(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS775819) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 69(1)(e): repealed, on 1 July 2012 (applying for returns relating to income years beginning on or after that date), by [section 145(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324221) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 69(1)(f): repealed (with effect on 1 July 2011 and applying for returns relating to income years beginning on or after that date), on 7 May 2012, by [section 145(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324221) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 69(1)(g): repealed, on 30 March 2017, by [section 316](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832875) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 69(3): inserted (with effect on 1 April 2020), on 31 March 2023, by [section 185(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS775819) (and see [section 185(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS775819) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -10249,16 +10306,15 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - (a) R&D loss tax credits under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) that they claim for a tax year:
 - (b) R&D repayment tax that they must pay for a tax year.
 
-(2) The statement described in subsection (1) must be filed with the Commissioner no later than the earliest of the following:
-
-- (a) the day on which the person files a return of income for the relevant tax year:
-- (b) the last day for filing a return of income for the relevant tax year under [section 37](#DLM351161).
+(2) The statement described in subsection (1) must be filed with the Commissioner no later than the day that is 30 days after the last day for filing a return of income for the relevant tax year under [section 37](#DLM351161).
 
 (3) R&D repayment tax is due on the terminal tax date for the relevant tax year.
 
 <details><summary>Amendment history</summary>
 
 - Section 70C: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 252](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391980) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 70C(2): replaced (with effect on 1 April 2022), on 31 March 2023, by [section 186(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS796678) (and see [section 186(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS796678) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 70C(2): replaced (with effect on 1 April 2015), on 31 March 2023, by [section 186(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS796678) (and see [section 186(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS796678) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -11815,28 +11871,25 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 
 (2) When the initiating notice is a notice of proposed adjustment, the response period is a 2-month period starting on the date of issue of the notice, unless [section 89AC](#DLM6758504) applies.
 
-(3) When the initiating notice is a notice of assessment issued by a taxpayer, the response period for a notice of proposed adjustment under [section 89DA](#DLM353169) is—
-
-- (a) a 4-month period starting on the date of issue of the initiating notice; or
-- (b) if the notice of proposed adjustment relates solely to the amount of a tax credit under [section LH 2](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) of the Income Tax Act 2007, a period starting on the date the initiating notice is received in an office of the department and ending 2 years after the latest date to provide a return of income for the relevant tax year.
+(3) When the initiating notice is a notice of assessment issued by a taxpayer, the response period for a notice of proposed adjustment under [section 89DA](#DLM353169) is a 4-month period starting on the date of issue of the initiating notice.
 
 (4) When the initiating notice is either a notice of disputable decision or a notice revoking or varying a disputable decision that is not an assessment, the response period for a notice is—
 
-- (a) a 2-month period starting on the date of issue of the initiating notice, unless paragraph (b) or (c) applies; or
-- (b) for a notice of proposed adjustment to which paragraph (c) does not apply, a 4-month period starting on the date of issue of the initiating notice; or
-- (c) for a notice of proposed adjustment relating solely to the amount of a tax credit under [section LH 2](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) of that Act, a period starting on the date the notice of proposed adjustment is received in an office of the department and ending on the later of—
-  - (i) 4 months after the date of the initiating notice:
-  - (ii) 2 years after the latest date to provide a return of income for the relevant tax year.
+- (a) a 2-month period starting on the date of issue of the initiating notice; or
+- (b) for a notice of proposed adjustment, a 4-month period starting on the date of issue of the initiating notice.
 
 (5) When the initiating notice is a disclosure notice, a notice issued by the Commissioner rejecting an adjustment proposed by a disputant, or a disputant's statement of position, the response period is a 2-month period starting on the date of issue of the initiating notice, unless [section 89AC](#DLM6758504) applies.
 
-(6) For the purposes of subsections (3)(b) and (4)(c)(ii), if the taxpayer is a member of an internal software development group to which [section 68E](#DLM1189157) applies, the latest date for providing a return means the latest date for any member of the group.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 89AB: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 642(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401644) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 89AB(2): amended, on 24 February 2016, by [section 257(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391986) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 89AB(3): replaced (with effect on 1 April 2009), on 31 March 2023, by [section 187(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749924) (and see [section 187(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749924) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 89AB(4): replaced (with effect on 1 April 2009), on 31 March 2023, by [section 187(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749924) (and see [section 187(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749924) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 89AB(5): amended, on 24 February 2016, by [section 257(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391986) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 89AB(6): repealed (with effect on 1 April 2009), on 31 March 2023, by [section 187(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749924) (and see [section 187(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749924) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -14050,11 +14103,7 @@ In this Part—
 - (c) prosecute any person; or
 - (d) recover any debt owing by any person.
 
-(4) Despite subsection (1), the Commissioner may not make a binding ruling on the following provisions and matters:
-
-- (a) whether a person meets the eligibility requirements in [section LH 3](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172673) of the Income Tax Act 2007:
-- (b) whether expenditure or depreciation loss meets the requirements of the definition of eligible expenditure in [section LH 4](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) of that Act:
-- (c) whether an activity meets the requirements of the definition of research and development activities in [section LH 7](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172685) of that Act.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -14080,7 +14129,7 @@ In this Part—
 - Section 91C(1B): replaced, on 1 April 2019, by [section 54(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55376) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91C(1B)(a): repealed, on 1 April 2020, by [section 54(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55376) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91C(1B)(h): repealed, on 1 April 2020, by [section 54(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55376) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 91C(4): inserted, on 19 December 2007 (applying for 2008–09 income year and later income years), by [section 230(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91C(4): repealed (with effect on 1 April 2009), on 31 March 2023, by [section 190(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749926) (and see [section 190(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749926) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -20482,7 +20531,7 @@ For the purposes of determining a person’s liability to pay a late payment pen
 
 #### 141 Tax shortfalls
 
-(1) Tax shortfalls are to be calculated by the Commissioner in accordance with this section.
+(1) Tax shortfalls are to be calculated by the Commissioner in accordance with this section unless otherwise specified in a provision of an Inland Revenue Act.
 
 (2) A tax shortfall calculation is required each time a taxpayer is liable to pay a shortfall penalty, subject to [sections 141AA(1)](#DLM356425) and [141EE(4)](#LMS676092).
 
@@ -20525,17 +20574,9 @@ the Commissioner may, for the purpose of imposing a penalty, treat an amount up 
 - (b) the taxpayer's return period affected by the adjustment referred to in subsection (7)(a) overlaps the associated person's return period affected by the adjustment referred to in subsection (7)(b); and
 - (c) the taxpayer's tax position is not an abusive tax position and does not involve evasion or a similar act.
 
-(7C) Subsection (7D) applies if—
+(7C) *\[Repealed\]*
 
-- (a) the Commissioner makes an adjustment to a taxpayer's tax position (**taxpayer A**) for a tax credit under [section LH 2](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) of the Income Tax Act 2007 relating to internal software development as that term is defined in [section LH 17](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172726) of that Act; and
-- (b) the adjustment described in paragraph (a) results in a tax shortfall; and
-- (c) the Commissioner makes an adjustment to another taxpayer's tax position (**taxpayer B**) for a tax credit under [section LH 2](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) of that Act relating to internal software development as defined in [section LH 17](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172726) of that Act; and
-- (d) the adjustment described in paragraph (c) is for the same tax year as the adjustment described in paragraph (a); and
-- (e) for taxpayer B, an entitlement to an amount of refund or increased refund of tax (the **refund amount**) results from the adjustment described in paragraph (c); and
-- (f) for the period to which the adjustments described in paragraphs (a) and (c) relate, taxpayer A and taxpayer B are members of the same internal software development group, as that term is defined in [section LH 17](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172726) of that Act; and
-- (g) the tax credits described in paragraphs (a) and (c) relate to expenditure or depreciation loss under [subpart LH](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) incurred while taxpayer A and taxpayer B are members of the same internal software development group, as that term is defined in [section LH 17](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172726) of that Act.
-
-(7D) If this subsection applies because of subsection (7C), then, for the purposes of imposing a penalty, the Commissioner may treat an amount that is less than or equal to taxpayer B's refund amount, described in subsection (7C)(e), as an amount of tax paid by taxpayer A. Treating the amount as tax paid by taxpayer A for the purposes of imposing a penalty reduces taxpayer A's shortfall.
+(7D) *\[Repealed\]*
 
 (8) The Commissioner may treat the companies in a wholly-owned group as if they were a single taxpayer for the purposes of determining a tax shortfall.
 
@@ -20573,6 +20614,7 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 <details><summary>Amendment history</summary>
 
 - Section 141: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 141(1): amended (with effect on 1 April 2009), on 31 March 2023, by [section 197(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749936) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 141(2): amended, on 30 March 2022, by [section 214](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS627361) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 141(2): amended, on 21 December 2004 (applying for withholding payments made on or after 1 April 2005), by [section 125(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326410) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 141(3): replaced (with effect on 1 April 1997), on 23 September 1997, by [section 92(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -20581,9 +20623,8 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 - Section 141(7)(b): amended, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 250(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7)(c): replaced, on 1 April 2010, by [section 679(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401680) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141(7B): inserted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 250(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141(7C): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 250(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141(7D): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 250(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141(7D): amended, on 1 April 2010, by [section 679(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401680) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141(7C): repealed (with effect on 1 April 2009), on 31 March 2023, by [section 197(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749936) (and see [section 197(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749936) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 141(7D): repealed (with effect on 1 April 2009), on 31 March 2023, by [section 197(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749936) (and see [section 197(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749936) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 141(9): amended (with effect on 1 April 1997), on 23 September 1997, by [section 92(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(11): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by [section 227(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116818) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 141(12A): inserted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 474(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -24155,13 +24196,14 @@ even if other GST liabilities of the person in respect of the GST return period 
 - (a) it was entered into on the basis of false or misleading information provided by the taxpayer; or
 - (b) the taxpayer is not meeting their obligations under the arrangement.
 
-(7) Despite [sections LA 6(2)](../2007/97-income-tax-act-2007.md#DLM1517903) and [LH 2(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) of the Income Tax Act 2007, a taxpayer with an instalment arrangement who is meeting their obligations under it may choose to have an amount of refundable tax credit remaining for a tax year paid to them rather than used under the ordering rules set out in those sections.
+(7) Despite [section LA 6(2)](../2007/97-income-tax-act-2007.md#DLM1517903) of the Income Tax Act 2007, a taxpayer with an instalment arrangement who is meeting their obligations under it may choose to have an amount of refundable tax credit remaining for a tax year paid to them rather than used under the ordering rules set out in those sections.
 
 <details><summary>Amendment history</summary>
 
 - Section 177B: inserted, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 177B(1): amended, on 30 June 2014, by [section 180](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736270) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 177B(7): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 693(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401689) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 177B(7): amended (with effect on 1 April 2009), on 31 March 2023, by [section 207(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749947) (and see [section 207(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749947) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -24199,7 +24241,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 (4) Despite subsection (2), the Commissioner may reinstate all or part of the outstanding tax written off if the Commissioner receives, by operation of law, additional funds in respect of a taxpayer after the taxpayer becomes bankrupt, is liquidated or if additional funds due to the taxpayer's estate are discovered after the taxpayer's estate has been distributed.
 
-(5) If the Commissioner writes off outstanding tax for a taxpayer who has a tax loss, the Commissioner must extinguish all or part of the taxpayer's tax loss, by—
+(5) If the Commissioner writes off outstanding tax for a taxpayer who has a tax loss, other than a write-off under [section 22J](#LMS191597) or [174AA](#DLM358323), the Commissioner must extinguish all or part of the taxpayer's tax loss, by—
 
 - (a) dividing the amount written off by 0.33 and reducing the tax loss by that amount, if the taxpayer is not a company; or
 - (b) dividing the amount written off by 0.28 and reducing the tax loss by that amount, if the taxpayer is a company.
@@ -24227,7 +24269,8 @@ even if other GST liabilities of the person in respect of the GST return period 
 - Section 177C(1B): inserted (with effect on 1 April 2008), on 15 December 2008, by [section 40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1C): inserted (with effect on 1 April 2008), on 15 December 2008, by [section 40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1D): inserted (with effect on 1 April 2010), on 20 May 2010, by [section 100](../2010/27-taxation-budget-measures-act-2010.md#DLM2981206) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 77C(5): replaced, on 2 November 2012, by [section 204](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986009) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 177C(5): replaced, on 2 November 2012, by [section 204](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986009) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 177C(5): amended (with effect on 1 April 2018), on 31 March 2023, by [section 208(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749948) (and see [section 208(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749948) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 177C(5B): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(5C): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(6): replaced, on 21 December 2004 (applying to tax that is written off on and after 21 December 2004), by [section 135(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326429) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -24647,7 +24690,7 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 - Section 183ABAC(1)(c)(ii): amended, on 30 March 2022, by [section 227(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS641755) (and see [section 227(8)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS641755) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183ABAC(1)(d): amended, on 30 March 2022, by [section 227(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS641755) (and see [section 227(8)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS641755) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183ABAC(2): amended, on 30 March 2022, by [section 227(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS641755) (and see [section 227(8)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS641755) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 183ABAC(3)(b): amended, on 30 March 2022, by [section 227(7)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS641755) (and see [section 227(8)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS641755) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 183ABAC(3)(b): amended (with effect on 7 August 2020), on 31 March 2023, by [section 209](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS788596) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 183ABAC(3)(b): amended, on 30 March 2022, by [section 227(7)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS641755) (and see [section 227(8)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS641755) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
@@ -27800,11 +27843,12 @@ This schedule contains the following parts:
 - (a) the officer is authorised by the Secretary (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of that Act) to receive; and
 - (b) the Commissioner considers is not undesirable to disclose and is essential to enable that officer to carry out any duty lawfully conferred on that officer relating to the preparation of taxation revenue forecasts.
 
-(2) [Section 18](#DLM350412) does not prevent the Commissioner communicating to any officer, being an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 21: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 21(2): repealed (with effect on 1 April 2009), on 31 March 2023, by [section 213(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749960) (and see [section 213(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749960) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -28259,6 +28303,20 @@ This schedule contains the following parts:
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 39B: inserted, on 16 June 2020, by [section 65](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342590) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+</details>
+
+<a id="LMS832779"></a>
+
+#### 39C Chief executive responsible for administration of the Residential Tenancies Act 1986
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner from disclosing sensitive revenue information to the chief executive (**CE**) responsible for the administration of the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) and to the CE’s delegatees responsible for the administration of the Residential Tenancies Act 1986, if the disclosure is necessary for the purpose of the CE forming or changing an opinion that land meets or does not meet the definition of **build-to-rent land** in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+
+(2) No information will be disclosed unless the Commissioner is satisfied that the information is readily available and that it is reasonable and practicable to communicate the information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 39C: inserted (with effect on 1 October 2021), on 31 March 2023, by [section 213(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749960) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -29773,15 +29831,15 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [Part 4](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749961)
+
 [Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817314) (SL 2023/11)
 
 Tax Administration (COVID-19 Response Variations) Order 2022 (SL 2022/245): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/245-tax-administration-covid-19-response-variations-order-2022.md)
 
-[Tax Administration (Extension of Notification Deadline for Research and Development Tax Credits) Order 2022](../../../secondary-legislation/pco-drafted/2022/244-tax-administration-extension-of-notification-deadline-for-research-and.md#LMS738819) (SL 2022/244)
-
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
-Income Insurance Scheme (Enabling Development) Act 2022 (SL 2022 No 26): [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/26-income-insurance-scheme-enabling-development-act-2022.md)
+Income Insurance Scheme (Enabling Development) Act 2022 (2022 No 26): [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/26-income-insurance-scheme-enabling-development-act-2022.md)
 
 Taxation (Cost of Living Payments) Act 2022 (2022 No 25): [Part 1](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695017)
 
