@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2022
+**Version as at:** 1 April 2023
 
 **Assent:** 28 September 1993
 
@@ -17321,6 +17321,7 @@ A liquidator of a company has power to—
 - (e) subject to [clause 3(1)](#DLM323554), any reimbursement or payment provided for, or ordered by, the Employment Relations Authority, the Employment Court, or the Court of Appeal under [section 123(1)(b)](../2000/24-employment-relations-act-2000.md#DLM60364) or [section 128](../2000/24-employment-relations-act-2000.md#DLM60371) of the Employment Relations Act 2000, to the extent that the reimbursement or payment does not relate to any matter set out in section 123(1)(c) of the Employment Relations Act 2000, in respect of wages or other money or remuneration lost during the 4 months before the commencement of the liquidation:
 - (f) amounts that are preferential claims under [section 263(2)](#DLM321926):
 - (g) all amounts payable to the Commissioner of Inland Revenue in accordance with [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994 as applied by [section 67](../2006/40-kiwisaver-act-2006.md#DLM379041) of the KiwiSaver Act 2006:
+- (ga) all employer contributions payable to the Commissioner of Inland Revenue under Part 3, [subpart 3](../2006/40-kiwisaver-act-2006.md#DLM379084) of the KiwiSaver Act 2006, including compulsory employer contributions unpaid and specified in a notice under [section 141(5)](../2006/40-kiwisaver-act-2006.md#DLM379160) of that Act:
 - (h) all sums that, by any other enactment, are required to be paid in accordance with the priority established by this subclause.
 
 (3) After paying the claims referred to in subclause (2), the liquidator must next pay all sums, for which a buyer is a creditor in the liquidation of the company under [section 36J](../1986/121-fair-trading-act-1986.md#DLM6156631) of the Fair Trading Act 1986,—
@@ -17343,6 +17344,7 @@ A liquidator of a company has power to—
 - Schedule 7 clause 1(2)(aa): inserted, on 6 January 2010, by [section 862](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179067) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 7 clause 1(2)(aa): amended, on 1 April 2019, by [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 7 clause 1(2)(d): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Schedule 7 clause 1(2)(ga): inserted, on 1 April 2023, by [section 222(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749976) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Schedule 7 clause 1(3) : amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Schedule 7 clause 1(3)(b) : amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Schedule 7 clause 1(5): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -18977,6 +18979,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [section 222](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749976)
 
 [Companies (Levies) Amendment Act 2022](../2022/70-companies-levies-amendment-act-2022.md#LMS696852) (2022 No 70)
 
