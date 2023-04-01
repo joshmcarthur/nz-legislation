@@ -10,9 +10,9 @@ gazetted: "2022-02-24"
 
 # Minimum Wage Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/44/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/44/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2022
+**Version as at:** 1 April 2023
 
 Cindy Kiro, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Minimum Wage Order 2022: revoked, on 1 April 2023, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/13-minimum-wage-order-2023.md) of the Minimum Wage Order 2023 (SL 2023/13).
+
+</details>
 
 This order is made under [sections 4](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74414), [4A](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM5174301), and [4B](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM5174309) of the [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74092)—
 
@@ -183,5 +189,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Minimum Wage Order 2023 (SL 2023/13): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/13-minimum-wage-order-2023.md)
 
 Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
