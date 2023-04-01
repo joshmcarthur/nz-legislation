@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 April 2023
 
 **Assent:** 6 September 2006
 
@@ -489,6 +489,18 @@ This Act is the KiwiSaver Act 2006.
 - Section 6(2)(b): amended, on 1 April 2008, by [section 29(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107214) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 6(2)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(2)(c): added, on 1 April 2008, by [section 29(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107214) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="LMS827606"></a>
+
+#### 6A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS827616) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 1 April 2023, by [section 45](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748180) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
 </details>
 
@@ -4155,13 +4167,17 @@ In considering whether a fee is unreasonable in relation to the provision of a K
 
 (1) Except as expressly provided in this Act, a member’s interest or any future benefits that will or may become payable to a member under the KiwiSaver scheme must not be assigned or charged or passed to any other person whether by way of security, operation of law, or any other means.
 
-(2) However, subsection (1) does not prevent a member’s interest or any future benefits that will or may become payable to a member under the KiwiSaver scheme from being released, assigned, or charged, or from passing to any other person if it is required by the provisions of any enactment, including a requirement by order of the court under any enactment (including an order made under [section 31](../1976/166-matrimonial-property-act-1976.md#DLM441644) of the Property (Relationships) Act 1976).
+(2) Subsection (1) does not prevent a member’s interest or any future benefits that will or may become payable to a member under the KiwiSaver scheme from being released, assigned, or charged, or from passing to any other person if it is required by the provisions of any enactment, including a requirement by order of the court under any enactment (including an order made under [section 31](../1976/166-matrimonial-property-act-1976.md#DLM441644) of the Property (Relationships) Act 1976).
+
+(3) Subsection (1) also does not prevent an amount up to the value of the member’s accumulation from being released to the Official Assignee of New Zealand on behalf of the Crown if that release is required because of a civil forfeiture order within the meaning of [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009.
 
 2006 No 40 s 196 as at October 2011
 
 <details><summary>Amendment history</summary>
 
 - Section 127: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 127(2): amended, on 1 April 2023, by [section 46(1)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748181) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 127(3): inserted, on 1 April 2023, by [section 46(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748181) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
 </details>
 
@@ -6557,6 +6573,53 @@ Non-compliance with an enactment related to securities is ignored if the non-com
 
 </details>
 
+<a id="LMS827616"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 6A](#LMS827606)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 April 2023, by [section 47](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748182) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827615"></a>
+
+## Part 1 Provisions relating to Criminal Proceeds (Recovery) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 April 2023, by [section 47](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748182) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827614"></a>
+
+#### 1 Application of amendments relating to civil forfeiture orders under Criminal Proceeds (Recovery) Act 2009
+
+(1) The relevant provisions extend to a civil forfeiture order made in respect of an interest held in a KiwiSaver scheme that is issued before the commencement of [subpart 1](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748184) of Part 2 of the amendment Act.
+
+(2) However, the relevant provisions apply only in relation to a civil forfeiture order made on or after that commencement.
+
+(3) In this clause,—
+
+**amendment Act** means the [Criminal Proceeds (Recovery) Amendment Act 2023](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748052)
+
+**civil forfeiture order** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
+
+**relevant provisions** means the following provisions (as inserted by the amendment Act):
+
+- (a) [section 127(3)](#DLM379139):
+- (b) [clause 7(3)(b)](#DLM379496) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 April 2023, by [section 47](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748182) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
 <a id="DLM379487"></a>
 
 ## Schedule 1 KiwiSaver scheme rules
@@ -6846,12 +6909,19 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 (1) The manager must comply with the provisions of any enactment that requires the manager to release funds from the KiwiSaver scheme in accordance with that enactment.
 
-(2) A requirement to release funds from the KiwiSaver scheme under any enactment includes a requirement by order of any court under any enactment (including an order made under [section 31](../1976/166-matrimonial-property-act-1976.md#DLM441644) of the Property (Relationships) Act 1976).
+(2) A requirement to release funds from the KiwiSaver scheme under any enactment includes a requirement to release funds from the KiwiSaver scheme by or because of an order of any court under any enactment.
+
+(3) Examples of an order of a court referred to in subsection (2) are—
+
+- (a) an order made under [section 31](../1976/166-matrimonial-property-act-1976.md#DLM441644) of the Property (Relationships) Act 1976; and
+- (b) a civil forfeiture order within the meaning of [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009 (*see* [section 84A](../2009/8-criminal-proceeds-recovery-act-2009.md#LMS827657) of that Act).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 7(1): amended, on 1 December 2014, by [section 108(6)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 7(1): amended, on 1 December 2014, by [section 108(7)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561495) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 7(2): replaced, on 1 April 2023, by [section 48](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748183) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Schedule 1 clause 7(3): inserted, on 1 April 2023, by [section 48](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748183) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
 </details>
 
@@ -7490,6 +7560,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6): Part 2 [subpart 1](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748184)
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [sections 246–263](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544279)
 
