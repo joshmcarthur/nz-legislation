@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 April 2023
 
 **Assent:** 21 April 2009
 
@@ -261,6 +261,26 @@ This Act comes into force on 1 December 2009.
 #### 7 Meaning of unlawfully benefited from significant criminal activity
 
 In this Act, unless the context otherwise requires, a person has **unlawfully benefited from significant criminal activity** if the person has knowingly, directly or indirectly, derived a benefit from significant criminal activity (whether or not that person undertook or was involved in the significant criminal activity).
+
+### Savings, transitional, and related provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2023, by [section 7](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789540) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827647"></a>
+
+#### 7A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS827708) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 1 April 2023, by [section 7](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789540) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 ### Application
 
@@ -1487,6 +1507,38 @@ If an appeal by any person against the making of an instrument forfeiture order 
 
 1991 No 120 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
+### Discharge of civil forfeiture order applying to interests in KiwiSaver scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2023, by [section 32](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789590) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827657"></a>
+
+#### 84A Discharge of civil forfeiture order applying to interests in KiwiSaver scheme
+
+(1) To the extent that the property specified in a civil forfeiture order is an interest held by a person as a member of a KiwiSaver scheme, the interest must be disposed of in accordance with this section.
+
+(2) At the time that the property is required to be disposed of under [section 82](#DLM1451229) or [83](#DLM1451231), the Official Assignee must notify the manager of the scheme.
+
+(3) As soon as practicable after the Official Assignee notifies the manager, the manager must arrange for an amount up to the member’s accumulation to be released into the custody and control of the Official Assignee.
+
+(4) In this section,—
+
+**KiwiSaver scheme** has the meaning given to it in [section 4(1)](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006
+
+**manager**, in relation to a KiwiSaver scheme, means the person who is the manager (as defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) of the scheme
+
+**member’s accumulation** has the meaning given to it in [section 4(1)](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 84A: inserted, on 1 April 2023, by [section 32](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789590) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
 ### Discharge of instrument forfeiture order by Official Assignee
 
 <a id="DLM1451234"></a>
@@ -2102,29 +2154,65 @@ If property is seized pursuant to a warrant issued under [section 110](#DLM14513
 
 <a id="DLM1451309"></a>
 
-#### 112 Return of seized property
+#### 112 Return of seized property that is not subject of forfeiture order
 
-(1) If any property is seized pursuant to a warrant issued under [section 110](#DLM1451307) or transferred to the Official Assignee under [section 103](#DLM1451293) the property must, unless it is the subject of a forfeiture order, be returned to the person,—
+(1) Any property that is transferred to the Official Assignee under [section 103](#DLM1451293), or seized under a warrant issued under [section 110](#DLM1451307), must be returned to the appropriate person in accordance with this section.
 
-- (a) if the property was subject to a restraining order when the relevant search warrant was issued, after the expiry of the restraining order to which the property relates:
-- (b) if the property is property referred to in [section 101(2)(b)](#DLM1451289) or [102(2)(a)](#DLM1451292) that was not the subject of a restraining order when the relevant search warrant was issued, after—
-  - (i) the expiry of 28 days from the date on which the property comes into the control or custody of the Official Assignee; or
-  - (ii) if a restraining order is obtained in respect of the property before the expiry of the period referred to in subparagraph (i), the expiry of the restraining order to which the property relates; or
-  - (iii) if a restraining order is not obtained in respect of the property before the expiry of the period referred to in subparagraph (i) but an application for a forfeiture order is made within that period, the determination of that application.
+(2) However, this section does not require the return of property if that property is the subject of a forfeiture order—
 
-(2) This section is subject to [section 113](#DLM1451310).
+- (a) when the property is transferred or seized as referred to in subsection (1); or
+- (b) when a requirement to return the property to the appropriate person as soon as practicable would otherwise apply under this section.
+
+(3) If the property was the subject of a restraining order when the relevant search warrant was issued, the property must be returned to the appropriate person as soon as practicable after the expiry of the restraining order.
+
+(4) If the property was not the subject of a restraining order when the relevant search warrant was issued, the property must be returned to the appropriate person as soon as practicable after the expiry of 28 days after the date on which the property comes into the custody or control of the Official Assignee (the **28-day period**).
+
+(5) However,—
+
+- (a) if a restraining order is obtained in relation to that property before the expiry of the 28-day period, the property must be returned to the appropriate person as soon as practicable after the order expires; or
+- (b) if a restraining order is not obtained in relation to that property before the expiry of the 28-day period but an application for a forfeiture order is made as soon as practicable and before that expiry, the property must be returned as soon as practicable after the application is determined; or
+- (c) if an application for a restraining order is made as soon as practicable and before the expiry of the 28-day period, but not determined before that expiry, the property must be returned as soon as practicable after—
+  - (i) the application is determined if the application is refused; or
+  - (ii) the expiry of the restraining order if the application is granted.
+
+(6) This section is subject to [section 113](#DLM1451310).
+
+(7) In this section, the **appropriate person** to whom property must be returned is the owner of the property or the person entitled to possession of it.
+
+<details><summary>Amendment history</summary>
+
+- Section 112: replaced, on 1 April 2023, by [section 34](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789602) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451310"></a>
 
-#### 113 Retention of seized property if forfeiture order made
+#### 113 Disputed ownership, etc, of seized property to which section 112 applies
 
-(1) Subsection (2) applies if—
+(1) The Official Assignee may apply to the District Court for an order under this section if there is a dispute, or the Official Assignee is uncertain (for any reason), about whom property must be returned to under [section 112](#DLM1451309).
 
-- (a) any property is seized pursuant to a warrant issued under [section 110](#DLM1451307) or is transferred to the Official Assignee under [section 103](#DLM1451293); and
-- (b) but for this subsection, the Official Assignee would be required, under [section 112](#DLM1451309), to arrange for any property to be returned to a person as soon as practicable after the expiry of a restraining order or the determination of an application for a forfeiture order; and
-- (c) at, or before, the end of that period, a forfeiture order is made in relation to the property.
+(2) On an application under this section, the District Court may—
 
-(2) If a forfeiture order is made in respect of any property that is in the possession of the Official Assignee under [section 111](#DLM1451308) or subsequently comes into the possession of the Official Assignee, the Official Assignee must deal with the property as required by the order.
+- (a) order that the property be destroyed; or
+- (b) order that the property be delivered to the person appearing to the court to be the owner of the property or entitled to possession of it; or
+- (c) if the owner or person entitled to possession cannot be found, make any order with respect to the property’s possession or sale that the court thinks fit.
+
+(3) If, after the District Court makes an order under this section in relation to any property, an action is commenced against the Crown for the recovery of the property or its value, the order and the delivery of the property in accordance with the order may be given and must be received in evidence in bar of the action.
+
+(4) However, the order or delivery does not affect the right of any persons entitled by law to possession of the property to recover the property from any person or body (other than the Crown).
+
+(5) In this section, **the Crown** includes—
+
+- (a) the Commissioner or any Police employee (within the meaning of [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008); and
+- (b) the Official Assignee or any delegate of the Official Assignee or any other member of staff of the Official Assignee.
+
+2012 No 24 [s 154](../2012/24-search-and-surveillance-act-2012.md#DLM2136866)
+
+<details><summary>Amendment history</summary>
+
+- Section 113: replaced, on 1 April 2023, by [section 34](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789602) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 ### General rules about search warrants
 
@@ -2934,16 +3022,53 @@ No person is excused from answering any question, supplying any information, pro
 
 <a id="DLM1451389"></a>
 
-#### 165 Admissibility of self-incriminating statements
+#### 165 Admissibility of self-incriminating statement made in response to production or examination order
 
-(1) A self-incriminating statement made orally by a person (whether or not the statement is recorded in writing) in the course of answering any question, or supplying any information, or producing any document, or providing any explanation, as required under [section 105](#DLM1451299) or [107](#DLM1451302), may be used in evidence against that person only in a prosecution for an offence under [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury) or under this Act in relation to any evidence given by the person that is inconsistent with the statement.
+**General**
 
-(2) Despite subsection (1), any statement made in relation to—
+(1) Any self-incriminating statement that a person makes orally, in the course of doing any of the following in response to a production or examination order, is not admissible against them in any civil or criminal proceedings:
 
-- (a) a refusal or failure to answer any question, supply any information, produce any document, provide any explanation, or comply with any other requirement may be used in evidence against that person in any prosecution for any offence under [section 152](#DLM1451363) arising from that refusal or failure:
-- (b) the answering of any question in a way that is false or misleading in a material particular, or the supply of any information, or the production of any document, or the providing of any explanation that is false or misleading in a material particular, may be used in evidence against that person in any prosecution for any offence under [section 152](#DLM1451363) arising from that act.
+- (a) answering any question:
+- (b) supplying any information:
+- (c) producing any document:
+- (d) providing any explanation.
 
-1990 No 51 [s 28](../1990/51-serious-fraud-office-act-1990.md#DLM211461)
+(2) Subsection (1) applies whether or not the statement is recorded in writing.
+
+(3) Subsections (4) to (8) set out exceptions to subsection (1).
+
+**Exception for civil proceedings**
+
+(4) Any statement that a person makes in response to a production or examination order may be used in evidence against them in any civil proceedings specified in [section 10(1)](#DLM1451116).
+
+**Exceptions for criminal proceedings**
+
+(5) Any self-incriminating statement referred to in subsection (1) that a person makes may be used in evidence against them in any prosecution for an offence against [section 109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961 (which relates to perjury), or an offence against this Act, relating to any evidence given by the person that is inconsistent with that statement.
+
+(6) Any statement that a person makes in relation to their failure to comply with a production or examination order may be used in evidence against them in any prosecution for an offence against [section 152](#DLM1451363) arising from that failure.
+
+(7) Any false or misleading statement that a person makes in response to a production or examination order may be used in evidence against them in any prosecution for an offence against [section 152](#DLM1451363) arising from making that statement.
+
+(8) Any false or misleading document that a person produces in response to a production or examination order may be used in evidence against them in any prosecution for an offence against [section 152](#DLM1451363) arising from producing that document.
+
+**Definitions**
+
+(9) In this section,—
+
+**false or misleading** means false or misleading in a material particular
+
+**production or examination order** means—
+
+- (a) a production order made under [section 105](#DLM1451299); or
+- (b) an examination order made under [section 107](#DLM1451302).
+
+(10) In this section, doing any thing **in response to a production or examination order** includes doing any thing in response to a requirement of the Commissioner under [section 105](#DLM1451299) or [107](#DLM1451302).
+
+<details><summary>Amendment history</summary>
+
+- Section 165: replaced, on 1 April 2023, by [section 38](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789608) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451390"></a>
 
@@ -2958,11 +3083,17 @@ No person is excused from answering any question, supplying any information, pro
 
 - (a) any self-incriminating statement or disclosure made by the person in response to the question or any self-incriminating statement furnished in response to the requirement is not admissible against that person in any civil or criminal proceedings, other than—
   - (i) a proceeding for giving false evidence in the course of the examination or, as the case may require, for making any false statement in any statement so furnished; or
-  - (ii) the prosecution of that person for an offence against [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury) or under this Act in relation to any evidence given by the person that is inconsistent with the statement or disclosure; or
+  - (ii) the prosecution of that person for an offence against section [109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961 (which relates to perjury), or under this Act, relating to any evidence given by the person that is inconsistent with the statement or disclosure; or
   - (iii) the proceedings in relation to which the statement was made or the document was given:
 - (b) any other evidence provided by the person is admissible in civil or criminal proceedings, subject to any enactment or rule of law to the contrary.
 
 1991 No 120 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 166(2)(a)(ii): amended, on 1 April 2023, by [section 40](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS791961) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 ### Arrangements to avoid operation of this Act or Sentencing Act 2002
 
@@ -3655,6 +3786,135 @@ The Long Title is amended by omitting “**Proceeds of Crime Act 1991**” and s
 
 [Section 81](../2002/34-terrorism-suppression-act-2002.md#DLM2456111) is repealed.
 
+<a id="LMS827708"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 7A](#LMS827647)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 April 2023, by [section 43](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789613) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827707"></a>
+
+## Part 1 Provisions relating to Criminal Proceeds (Recovery) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 1 April 2023, by [section 43](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789613) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827698"></a>
+
+#### 1 Definition
+
+In this Part, **amendment Act** means the [Criminal Proceeds (Recovery) Amendment Act 2023](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748052).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 1 April 2023, by [section 43](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789613) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827699"></a>
+
+#### 2 Restraining order under section 24A and type 2 assets forfeiture order
+
+(1) An order may be made under section 24A in respect of any specific property of a respondent whether the respondent acquired that property before, on, or after the commencement of that section.
+
+(2) A type 2 assets forfeiture order may be made in respect of any specific property of a respondent whether the respondent acquired that property before, on, or after the commencement of section 50C.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 April 2023, by [section 43](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789613) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827701"></a>
+
+#### 3 Variation of existing restraining order to extend to interest in KiwiSaver scheme
+
+(1) A court may make an order under [section 35](#DLM1451158) varying the restrained property to which an existing restraining order relates so that the restrained property is or includes an interest held by a person as a member of a KiwiSaver scheme.
+
+(2) Subsection (1) does not limit the generality of [section 34(1)](#DLM1451157) or [35(a)](#DLM1451158).
+
+(3) In this clause, **existing restraining order** means a restraining order made under [section 24](#DLM1451137) or [25](#DLM1451139) that is in force on the commencement of [section 84A](#LMS827657).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 1 April 2023, by [section 43](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789613) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827702"></a>
+
+#### 4 Discharge of civil forfeiture order applying to interest in KiwiSaver scheme
+
+[Section 84A](#LMS827657) applies only in relation to a civil forfeiture order made on or after the commencement of that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 1 April 2023, by [section 43](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789613) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827704"></a>
+
+#### 5 Disclosure of source orders
+
+(1) In section 109A,—
+
+- (a) a reference to a section 24 restraining order includes a reference to a section 24 restraining order that is in force on the commencement of section 109A; and
+- (b) a reference to an application for a type 1 assets forfeiture order includes a reference to an application for an assets forfeiture order made and yet to be determined immediately before that commencement.
+
+(2) In this clause, **section 24 restraining order** means an order made under [section 24](#DLM1451137).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 1 April 2023, by [section 43](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789613) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827705"></a>
+
+#### 6 Return of seized property that is not subject of forfeiture order
+
+(1) New sections 112 and 113 extend to property that was transferred to the Official Assignee under [section 103](#DLM1451293), or seized under a warrant issued under [section 110](#DLM1451307), before the commencement of those new sections if, immediately before that commencement, the property had not yet been returned under section 112 (as in force before its replacement by new section 112).
+
+(2) In this clause, a reference to a new section is a reference to the section as inserted by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 1 April 2023, by [section 43](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789613) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS827706"></a>
+
+#### 7 Admissibility of self-incriminating statements made in response to production or examination order
+
+(1) New section 165(1), (2), and (5) extends to any self-incriminating statement that a person makes or has made orally (before the commencement of those provisions) in the course of doing any of the things referred to in new section 165(1) in response to a production or examination order made before the commencement of those provisions.
+
+(2) New section 165(4) extends to any statement that a person makes or has made (before the commencement of that provision) in response to a production or examination order made before the commencement of that provision.
+
+(3) New section 165(6) and (7) extends to any statement referred to in those provisions that a person makes or has made (before the commencement of those provisions) in response to a production or examination order made before the commencement of those provisions.
+
+(4) New section 165(8) extends to any false or misleading document that a person produces or has produced (before the commencement of that provision) in response to a production or examination order made before the commencement of that provision.
+
+(5) In this clause, a reference to a new section is a reference to the section as inserted by the amendment Act.
+
+(6) Any term or expression that is used in this clause and defined in [section 165](#DLM1451389) has the same meaning as in that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 1 April 2023, by [section 43](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789613) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -3672,6 +3932,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6): [Part 1](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789614)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
