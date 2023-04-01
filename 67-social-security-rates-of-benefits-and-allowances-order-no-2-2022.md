@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Social Security (Rates of Benefits and Allowances) Order (No 2) 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/67-social-security-rates-of-benefits-and-allowances-order-no-2-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/67-social-security-rates-of-benefits-and-allowances-order-no-2-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/67-social-security-rates-of-benefits-and-allowances-order-no-2-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/67/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/67-social-security-rates-of-benefits-and-allowances-order-no-2-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/67-social-security-rates-of-benefits-and-allowances-order-no-2-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/67-social-security-rates-of-benefits-and-allowances-order-no-2-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/67/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2022
+**Version as at:** 1 April 2023
 
 Cindy Kiro, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Rates of Benefits and Allowances) Order (No 2) 2022: revoked, on 1 April 2023, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) of the Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38).
+
+</details>
 
 This order is made under [sections 452](../../../act/public/2018/32-social-security-act-2018.md#DLM6784026) and [452A](../../../act/public/2018/32-social-security-act-2018.md#LMS209600) of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) on the advice and with the consent of the Executive Council.
 
@@ -101,5 +107,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38): [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md)
 
 Secondary Legislation Confirmation Act 2022 (2022 No 82): [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md)
