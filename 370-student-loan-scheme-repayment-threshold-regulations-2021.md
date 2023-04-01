@@ -10,7 +10,9 @@ gazetted: "2021-11-18"
 
 # Student Loan Scheme (Repayment Threshold) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/370-student-loan-scheme-repayment-threshold-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/370-student-loan-scheme-repayment-threshold-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/370-student-loan-scheme-repayment-threshold-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/370/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/370-student-loan-scheme-repayment-threshold-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/370-student-loan-scheme-repayment-threshold-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/370-student-loan-scheme-repayment-threshold-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/370/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2023
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,18 @@ Cindy Kiro, Governor-General
 At Wellington this 15th day of November 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Student Loan Scheme (Repayment Threshold) Regulations 2021: revoked, on 1 April 2023, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/316-student-loan-scheme-repayment-threshold-for-202324-tax-year-and-subsequent-tax.md) of the Student Loan Scheme (Repayment Threshold for 2023–24 Tax Year and Subsequent Tax Years) Regulations 2022 (SL 2022/316).
+
+</details>
 
 These regulations are made under [section 215(a)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180437) of the [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179903) on the advice and with the consent of the Executive Council.
 
@@ -68,4 +82,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 18 November 2021.
 
-These regulations are administered by the Inland Revenue Department.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Student Loan Scheme (Repayment Threshold) Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Student Loan Scheme (Repayment Threshold for 2023–24 Tax Year and Subsequent Tax Years) Regulations 2022 (SL 2022/316): [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/316-student-loan-scheme-repayment-threshold-for-202324-tax-year-and-subsequent-tax.md)
