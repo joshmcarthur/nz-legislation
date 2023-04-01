@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2022
+**Version as at:** 1 April 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -569,7 +569,7 @@ SR 1991/295 r 15
 
 #### 5 Reassessment of parental income
 
-(1) The chief executive may reassess the annual parental income of any student exceeding the amount specified in [clause 3(3)](#LMS671987) of Schedule 2 multiplied by 52 if, in any year during that student's course of study, that income decreases by not less than 25%.
+(1) The chief executive may reassess the annual parental income of any student exceeding the amount specified in [clause 3(3)](#LMS827667) of Schedule 2 multiplied by 52 if, in any year during that student's course of study, that income decreases by not less than 25%.
 
 (2) A decrease in the parental income of any student may not be taken into account unless it is of a percentage to which subclause (1) applies.
 
@@ -684,7 +684,7 @@ SR 1991/295 r 20
 
 - (aa) students who are applicable persons in respect of social housing (as the terms applicable person and social housing are defined in [section 2](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992):
 - (a) students who live in a parental home if neither the student nor his or her spouse or partner (if any) have any supported children:
-- (b) married or partnered students living with a spouse or partner whose combined income before tax for the relevant week is more than the amount of combined income for the week specified in [clause 2(1)](#LMS671983) of Schedule 2.
+- (b) married or partnered students living with a spouse or partner whose combined income before tax for the relevant week is more than the amount of combined income for the week specified in [clause 2(1)](#LMS827662) of Schedule 2.
 
 (3) Where a student without supported children who receives an accommodation benefit begins living in a parental home or a married or partnered student begins living with a spouse or partner in circumstances where subclause 2(b) applies,—
 
@@ -954,9 +954,9 @@ SR 1991/295 r 24
 
 #### 18 Amount of allowances to be paid to students
 
-(1) Every student who is eligible for a basic grant or an independent circumstances grant, and has not lost that eligibility, must be paid the appropriate amount calculated under [Schedule 2](#DLM260819), unless that schedule provides that the grant is not payable to the student.
+(1) Every student who is eligible for a basic grant or an independent circumstances grant, and has not lost that eligibility, must be paid the appropriate amount calculated under [Schedule 2](#LMS827672), unless that schedule provides that the grant is not payable to the student.
 
-(1A) The rates in [Schedule 2](#DLM260819) (as amended by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) and the [Schedule](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184422) of the Student Allowances Amendment Regulations (No 2) 2010) must be used for any payment on or after 1 October 2010 of an allowance continued by [regulation 3](#DLM259987) (regardless of whether the allowance is one awarded in respect of a course of study commencing before, on, or after 1 October 2010).
+(1A) The rates in [Schedule 2](#LMS827672) (as amended by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) and the [Schedule](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184422) of the Student Allowances Amendment Regulations (No 2) 2010) must be used for any payment on or after 1 October 2010 of an allowance continued by [regulation 3](#DLM259987) (regardless of whether the allowance is one awarded in respect of a course of study commencing before, on, or after 1 October 2010).
 
 (2) *\[Revoked\]*
 
@@ -1801,7 +1801,7 @@ SR 1991/295 r 52
 
 #### 2 Amendments apply to courses of study commencing before, on, or after 1 January 2018
 
-(1) This clause applies to the rates in [Schedule 2](#DLM260819) as amended by [regulation 5(2)](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496002) of the Student Allowances (Increase for 2018) Amendment Regulations 2017.
+(1) This clause applies to the rates in [Schedule 2](#LMS827672) as amended by [regulation 5(2)](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496002) of the Student Allowances (Increase for 2018) Amendment Regulations 2017.
 
 (2) Those rates must be used for any payment on or after 1 January 2018 of an allowance—
 
@@ -1906,7 +1906,7 @@ SR 1991/295 r 52
 
 </details>
 
-<a id="DLM260819"></a>
+<a id="LMS827672"></a>
 
 ## Schedule 2 Amounts of certain grants
 
@@ -1914,159 +1914,165 @@ SR 1991/295 r 52
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
+- Schedule 2: replaced, on 1 April 2023, by [regulation 5](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821817) (and see [regulation 4](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821816) for application) of the Student Allowances Amendment Regulations 2023 (SL 2023/40).
 
 </details>
 
-<a id="LMS671989"></a>
+<a id="LMS827669"></a>
 
 ## Part 1 Basic grant
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 1: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
+- Schedule 2 Part 1: replaced, on 1 April 2023, by [regulation 5](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821817) (and see [regulation 4](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821816) for application) of the Student Allowances Amendment Regulations 2023 (SL 2023/40).
 
 </details>
 
-<a id="LMS671984"></a>
+<a id="LMS827663"></a>
 
 ### Subpart 1 Married and partnered students
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 subpart 1: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
+- Schedule 2 Subpart 1: replaced, on 1 April 2023, by [regulation 5](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821817) (and see [regulation 4](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821816) for application) of the Student Allowances Amendment Regulations 2023 (SL 2023/40).
 
 </details>
 
-<a id="LMS671981"></a>
+<a id="LMS827660"></a>
 
-#### 1 Combined income not more than $481.40 for week
+#### 1 Combined income not more than $516.16 for week
 
-(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is not more than $481.40.
+(1) The following table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is not more than $516.16:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Item** | **Circumstances** |  | **Value ($)** |
 | 1 | The student’s spouse or partner is not enrolled in more than half of a full-time course, and— |  |  |
-|  | (a) | the student is childless | 655.84 |
-|  | (b) | the student has 1 or more supported children | 690.26 |
+|  | (a) | the student is childless: | 704.83 |
+|  | (b) | the student has 1 or more supported children | 741.74 |
 | 2 | The student’s spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant, and— |  |  |
-|  | (a) | the student is childless | 364.72 |
-|  | (b) | the student has 1 or more supported children | 524.13 |
+|  | (a) | the student is childless: | 392.70 |
+|  | (b) | the student has 1 or more supported children | 563.62 |
 | 3 | The student’s spouse or partner is enrolled in more than half of a full-time course but does not receive, although is eligible for, a grant and— |  |  |
-|  | (a) | the student is childless | 316.51 |
-|  | (b) | the student has 1 or more supported children | 350.90 |
+|  | (a) | the student is childless: | 341.01 |
+|  | (b) | the student has 1 or more supported children | 377.88 |
 | 4 | The student’s spouse or partner is enrolled in more than half of a full-time course and receives a grant, and— |  |  |
-|  | (a) | the student is childless | 316.51 |
-|  | (b) | the student has 1 or more supported children | 333.71 |
+|  | (a) | the student is childless: | 341.01 |
+|  | (b) | the student has 1 or more supported children | 359.46 |
 
-(2) However, if the student’s personal income exceeds $240.70 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student’s personal income exceeds $258.08 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
+- Schedule 2 clause 1: replaced, on 1 April 2023, by [regulation 5](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821817) (and see [regulation 4](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821816) for application) of the Student Allowances Amendment Regulations 2023 (SL 2023/40).
 
 </details>
 
-<a id="LMS671983"></a>
+<a id="LMS827662"></a>
 
-#### 2 Combined income between $481.40 and $1,002.56 for week
+#### 2 Combined income between $516.16 and $1,074.94 for week
 
-(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is more than $481.40.
+(1) The following table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is more than $516.16:
 
 | **Item** | **Circumstances** |  |  | **Value ($)** |
 | --- | --- | --- | --- | --- |
 | 1 | The student is childless and— |  |  |  |
-|  | (a) | is living in the same home as their spouse or partner |  | 186.97 |
-|  | (b) | is not living in the same home as their spouse or partner |  | 234.11 |
+|  | (a) | is living in the same home as their spouse or partner: |  | 200.47 |
+|  | (b) | is not living in the same home as their spouse or partner |  | 251.02 |
 | 2 | The student has 1 or more supported children and is living in the same home as their spouse or partner, and— |  |  |  |
-|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course |  | 218.69 |
+|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course: |  | 234.48 |
 |  | (b) | the student’s spouse or partner is enrolled in more than half of a full-time course and— |  |  |
-|  |  | (i) | receives a grant | 202.85 |
-|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 218.69 |
+|  |  | (i) | receives a grant: | 217.50 |
+|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 234.48 |
 | 3 | The student has 1 or more supported children and is not living in the same home as their spouse or partner, and— |  |  |  |
-|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course |  | 265.84 |
+|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course: |  | 286.38 |
 |  | (b) | the student’s spouse or partner is enrolled in more than half of a full-time course and— |  |  |
-|  |  | (i) | receives a grant | 249.98 |
-|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 265.84 |
+|  |  | (i) | receives a grant: | 268.02 |
+|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 286.38 |
 
-(2) However, if the student’s personal income exceeds $240.70 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student’s personal income exceeds $258.08 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
-(3) Despite subclause (1), the basic grant is not payable for the week if the student’s combined income for the week is $1,002.56 or more.
+(3) Despite subclause (1), the basic grant is not payable for the week if the student’s combined income for the week is $1,074.94 or more.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 2: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
+- Schedule 2 clause 2: replaced, on 1 April 2023, by [regulation 5](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821817) (and see [regulation 4](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821816) for application) of the Student Allowances Amendment Regulations 2023 (SL 2023/40).
 
 </details>
 
-<a id="LMS671988"></a>
+<a id="LMS827668"></a>
 
 ### Subpart 2 Single students
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 subpart 2: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
+- Schedule 2 Subpart 2: replaced, on 1 April 2023, by [regulation 5](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821817) (and see [regulation 4](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821816) for application) of the Student Allowances Amendment Regulations 2023 (SL 2023/40).
 
 </details>
 
-<a id="LMS671987"></a>
+<a id="LMS827667"></a>
 
 #### 3 Basic grant for week for single students
 
-(1) The table sets out the value of a basic grant payable for a week to a single student.
+(1) The following table sets out the value of a basic grant payable for a week to a single student:
 
 | **Item** | **Circumstances** | **Value ($)** |
 | --- | --- | --- |
-| 1 | The student has 1 or more supported children | 524.13 |
-| 2 | The student is 24 or older, childless, and not living in a parental home | 364.72 |
-| 3 | The student is 24 or older, childless, and living in a parental home | 306.85 |
-| 4 | The student is under 24, childless, and not living in a parental home | 316.51 |
-| 5 | The student is under 24, childless, and living in a parental home | 268.37 |
+| 1 | The student has 1 or more supported children | 563.62 |
+| 2 | The student is 24 or older, childless, and not living in a parental home | 392.70 |
+| 3 | The student is 24 or older, childless, and living in a parental home | 330.66 |
+| 4 | The student is under 24, childless, and not living in a parental home | 341.01 |
+| 5 | The student is under 24, childless, and living in a parental home | 289.31 |
 
 (2) However, subclause (1) is subject to subclauses (3) to (6).
 
-(3) If the student is under 24, childless, not living in a parental home, and the average gross weekly income of the student’s parents or parent exceeds $1,172.48, the value of the basic grant payable for a week to the student specified in item 4 of the table in subclause (1) is reduced by the amount calculated in accordance with the following formula—
+(3) If the student is under 24, childless, not living in a parental home, and the average gross weekly income of the student’s parents or parent exceeds $1,257.13, the value of the basic grant payable for a week to the student specified in item 4 of the table in subclause (1) is reduced by the amount calculated in accordance with the following formula:
 
-(30.30303% × (the amount of item A up to a maximum of $156.02)) + (27.93296% × (any amount of item A exceeding $156.02))
+(30.30303% × (the amount of item A up to a maximum of $236.87)) + (27.93296% × (any amount of item A exceeding $236.87))
 
 where—
 
-*A* is the average gross weekly income of the student’s parents or parent less $1,172.48.
+*A* is the average gross weekly income of the student’s parents or parent less $1,257.13.
 
-(4) If the student is under 24, childless, living in a parental home, and the average gross weekly income of the student’s parents or parent exceeds $1,172.48, the value of the basic grant payable for a week to the student specified in item 5 of the table in subclause (1) is reduced by 27.93296% of that excess.
+(4) If the student is under 24, childless, living in a parental home, and the average gross weekly income of the student’s parents or parent exceeds $1,257.13, the value of the basic grant payable for a week to the student specified in item 5 of the table in subclause (1) is reduced by the amount calculated in accordance with the following formula:
 
-(5) If the student’s personal income exceeds $240.70 for the week, the value of the basic grant payable for a week to the student is reduced by an amount equalling the excess.
+(30.30303% × (the amount of item A up to a maximum of $66.26)) + (27.93296% × (any amount of item A exceeding $66.26))
+
+where—
+
+*A* is the average gross weekly income of the student’s parents or parent less $1,257.13.
+
+(5) If the student’s personal income exceeds $258.08 for the week, the value of the basic grant payable for a week to the student is reduced by an amount equalling the excess.
 
 (6) If both subclauses (3) and (5) apply, or both subclauses (4) and (5) apply, the reduction described in subclause (3) or (4) (as the case requires) occurs before the reduction described in subclause (5).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 3: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
+- Schedule 2 clause 3: replaced, on 1 April 2023, by [regulation 5](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821817) (and see [regulation 4](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821816) for application) of the Student Allowances Amendment Regulations 2023 (SL 2023/40).
 
 </details>
 
-<a id="LMS671991"></a>
+<a id="LMS827671"></a>
 
 ## Part 2 Independent circumstances grant
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 2: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
+- Schedule 2 Part 2: replaced, on 1 April 2023, by [regulation 5](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821817) (and see [regulation 4](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821816) for application) of the Student Allowances Amendment Regulations 2023 (SL 2023/40).
 
 </details>
 
-<a id="LMS671990"></a>
+<a id="LMS827670"></a>
 
 #### 4 Independent circumstances grant for week
 
-(1) The value of an independent circumstances grant payable for a week to a student is $316.51.
+(1) The value of an independent circumstances grant payable for a week to a student is $341.01.
 
-(2) However, if the student’s personal income exceeds $240.70 for the week, the value of the independent circumstances grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student’s personal income exceeds $258.08 for the week, the value of the independent circumstances grant for the week is reduced by an amount equalling the excess.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 4: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
+- Schedule 2 clause 4: replaced, on 1 April 2023, by [regulation 5](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821817) (and see [regulation 4](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821816) for application) of the Student Allowances Amendment Regulations 2023 (SL 2023/40).
 
 </details>
 
@@ -2280,6 +2286,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Student Allowances Amendment Regulations 2023](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821810) (SL 2023/40)
+
 Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
@@ -2287,8 +2295,6 @@ Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/publ
 [Student Allowances (Income Exemptions—Cost of Living Payment) Amendment Regulations 2022](../2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md#LMS699282) (SL 2022/184)
 
 [Student Allowances Amendment Regulations (No 2) 2022](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655587) (SL 2022/66)
-
-[Student Allowances Amendment Regulations 2022](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645191) (SL 2022/26)
 
 [Student Allowances Amendment Regulations (No 2) 2021](../2021/396-student-allowances-amendment-regulations-no-2-2021.md#LMS598818) (SL 2021/396)
 
