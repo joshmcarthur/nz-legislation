@@ -10,9 +10,9 @@ gazetted: "2008-08-14"
 
 # Gas Governance (Compliance) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2022-01-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 January 2022
+**Version as at:** 1 April 2023
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 43G](../../../act/public/1992/124-gas-act-1992.md#DLM285953), [43S](../../../act/public/1992/124-gas-act-1992.md#DLM285986), and [43T](../../../act/public/1992/124-gas-act-1992.md#DLM285989) of the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Energy made in accordance with [sections 43J](../../../act/public/1992/124-gas-act-1992.md#DLM285966) to [43O](../../../act/public/1992/124-gas-act-1992.md#DLM285976) of that Act, makes the following regulations.
+Pursuant to [sections 43G](../../../act/public/1992/124-gas-act-1992.md#DLM285953), [43S](../../../act/public/1992/124-gas-act-1992.md#DLM285986), and [43T](../../../act/public/1992/124-gas-act-1992.md#DLM285989) of the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Energy made in accordance with [sections 43J to 43O](../../../act/public/1992/124-gas-act-1992.md#DLM285966) of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -53,12 +53,14 @@ These regulations provide for the monitoring and enforcement of the following ga
 - (a) the Gas (Switching Arrangements) Rules 2008; and
 - (b) the Gas (Processing Facilities Information Disclosure) Rules 2008; and
 - (c) the Gas (Downstream Reconciliation) Rules 2008; and
-- (d) the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494).
+- (d) the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494); and
+- (e) the Gas (Facilities Outage Information Disclosure) Rules 2022.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3(c): amended, on 4 December 2008, by [regulation 4](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706407) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
 - Regulation 3(d): added, on 4 December 2008, by [regulation 4](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706407) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 3(e): inserted, on 1 April 2023, by [regulation 4](../2022/289-gas-governance-compliance-amendment-regulations-2022.md#LMS777139) of the Gas Governance (Compliance) Amendment Regulations 2022 (SL 2023/289).
 
 </details>
 
@@ -127,7 +129,8 @@ These regulations provide for the monitoring and enforcement of the following ga
 - (a) the Gas (Switching Arrangements) Rules 2008; and
 - (b) *\[Revoked\]*
 - (c) the Gas (Downstream Reconciliation) Rules 2008; and
-- (d) the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494)
+- (d) the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494); and
+- (e) the Gas (Facilities Outage Information Disclosure) Rules 2022
 
 **Rulings Panel** or **Panel** means the Panel established by [regulation 59](#DLM1453008).
 
@@ -144,6 +147,7 @@ These regulations provide for the monitoring and enforcement of the following ga
 - Regulation 4(1) **rules** paragraph (b): revoked, on 1 March 2014, by [regulation 4(3)](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795760) of the Gas Governance (Compliance) Amendment Regulations 2013 (SR 2013/495).
 - Regulation 4(1) **rules** paragraph (c): amended, on 4 December 2008, by [regulation 5(3)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706408) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
 - Regulation 4(1) **rules** paragraph (d): added, on 4 December 2008, by [regulation 5(3)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706408) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 4(1) **rules** paragraph (e): inserted, on 1 April 2023, by [regulation 5](../2022/289-gas-governance-compliance-amendment-regulations-2022.md#LMS777141) of the Gas Governance (Compliance) Amendment Regulations 2022 (SL 2023/289).
 
 </details>
 
@@ -1603,6 +1607,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Gas Governance (Compliance) Amendment Regulations 2022](../2022/289-gas-governance-compliance-amendment-regulations-2022.md#LMS777133) (SL 2022/289)
 
 Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30): Part 2 [subpart 1](../../../act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md#LMS281576)
 
