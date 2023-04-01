@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2023
+**Version as at:** 1 April 2023
 
 **Assent:** 20 December 1994
 
@@ -188,7 +188,7 @@ as the context requires
 - (b) a late payment penalty; or
 - (c) a shortfall penalty; or
 - (cb) a promoter penalty; or
-- (cc) a penalty under [section 142H](#DLM7328820) or [142I](#DLM7328821); or
+- (cc) a penalty under [section 142H](#DLM7328820), [142I](#DLM7328821), 142J, or 142K; or
 - (cd) a penalty under [section 141EE](#LMS676092); or
 - (d) a non-electronic filing penalty; or
 - (e) a civil penalty under [section 215](../2006/40-kiwisaver-act-2006.md#DLM379461) of the KiwiSaver Act 2006
@@ -408,6 +408,13 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
 **foreign account information-sharing agreement** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**foreign exemption trust**, for an income year or part of an income year (the **test period**), means a trust for which a trustee is resident in New Zealand in the test period, no election under [section HC 33](../2007/97-income-tax-act-2007.md#DLM1517356) of the Income Tax Act 2007 is effective for the trust and the test period, and either or both—
+
+- (a) no settlor is resident in New Zealand at any time in the period—
+  - (i) starting on the later of 17 December 1987 and the date on which a settlement was first made on the trust; and
+  - (ii) ending at the end of the test period:
+- (b) the trustee takes a tax position that an amount of income derived by the trustee in or before the test period is exempt income under [section HC 26](../2007/97-income-tax-act-2007.md#DLM1517324) of the Income Tax Act 2007
 
 **fringe benefit**, in [section 22](#DLM350462), has the meaning given by [section CX 2](../2007/97-income-tax-act-2007.md#DLM1513332) of the Income Tax Act 2007
 
@@ -659,7 +666,7 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 
 **proceedings** means proceedings commenced before a hearing authority under [Part 8](#DLM355624) or [Part 8A](#DLM355922); and includes a document that a tax law requires to be filed with a hearing authority, or to be served on a person, in connection with the proceedings
 
-**professional trustee**, in [section 43B](#DLM6661704), means a person whose profession, employment, or business is or includes acting as a trustee or investing money on behalf of others
+**professional trustee** means a person whose profession, employment, or business is or includes acting or investing money on behalf of others
 
 **promoter** is defined in [section 141EC](#DLM356481)
 
@@ -736,11 +743,6 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 **request**, for a mode of communication, has the meaning set out in [section 14B](#DLM350162)
 
 **research and development certificate** means a research and development certificate described in [section 124ZI](#LMS337356)
-
-**resident foreign trustee** means a person who,—
-
-- (a) either alone or jointly with another person, acts as a trustee of a foreign trust; and
-- (b) is resident in New Zealand within the meaning of [section YD 1](../2007/97-income-tax-act-2007.md#DLM1523134), [YD 2](../2007/97-income-tax-act-2007.md#DLM1523137), or [YD 3](../2007/97-income-tax-act-2007.md#DLM1523139) (excluding section YD 2(2)) of the Income Tax Act 2007
 
 **residual income tax**—
 
@@ -1055,6 +1057,7 @@ under the tax law
 - Section 3(1) **civil penalty** paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **civil penalty** paragraph (cb): inserted, on 26 March 2003, by [section 82(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **civil penalty** paragraph (cc): inserted, on 1 July 2017, by [section 9(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) **civil penalty** paragraph (cc): amended, on 1 April 2023, by [section 162(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) **civil penalty** paragraph (cd): inserted, on 30 March 2022, by [section 180(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544210) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) **civil penalty** paragraph (d): replaced, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) **civil penalty** paragraph (e): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
@@ -1170,6 +1173,7 @@ under the tax law
 - Section 3(1) **floating charge**: repealed, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 3(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 3(1) **foreign account information-sharing agreement**: inserted, on 1 July 2014, by [section 151(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 3(1) **foreign exemption trust**: inserted, on 1 April 2023, by [section 162(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) **foreign tax**: repealed, on 24 October 2001 (applying on first day of 2002–03 income years), by [section 189(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **fringe benefit**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **fringe benefit**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -1301,6 +1305,8 @@ under the tax law
 - Section 3(1) **private dwelling**: replaced, on 18 March 2019, by [section 5(45)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **proceedings**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(46)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **professional trustee**: inserted, on 16 November 2015, by [section 20](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6626808) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section 3(1) **professional trustee**: amended, on 1 April 2023, by [section 162(8)(a)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 3(1) **professional trustee**: amended, on 1 April 2023, by [section 162(8)(b)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) **promoter**: inserted, on 7 September 2010, by [section 126(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **property**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **property**: amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(e)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -1340,9 +1346,7 @@ under the tax law
 - Section 3(1) **representative**: inserted, on 18 March 2019, by [section 5(53)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **request**: inserted, on 2 June 2016, by [section 76(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **research and development certificate**: inserted, on 1 April 2020, by [section 43(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110364) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
-- Section 3(1) **resident foreign trustee**: inserted, on 1 October 2006, by [section 210(11)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(1) **resident foreign trustee** paragraph (a): amended, on 1 April 2019, by [section 5(54)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) **resident foreign trustee** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **resident foreign trustee**: repealed, on 1 April 2023, by [section 162(10)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) **residual income tax**: replaced, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(51)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **residual income tax** paragraph (a): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(12)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **residual income tax** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -1539,7 +1543,7 @@ For example, a reference to paragraph (f) is to be construed as a reference to p
 - (aa) deductions of levies under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or a regulation made under that Act; or
 - (b) deductions under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); or
 - (bb) deductions under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); or
-- (bc) amounts of [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) employer contributions paid or to be paid to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under [section 141(5)](../2006/40-kiwisaver-act-2006.md#DLM379160) of that Act; or
+- (bc) amounts of [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) employer contributions paid or to be paid to the Commissioner, including an amount of compulsory employer contributions unpaid and specified in a notice under [section 141(5)](../2006/40-kiwisaver-act-2006.md#DLM379160) of that Act; or
 - (c) salary or wage deductions under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903),—
 
 where the relevant liabilities arise or are to be performed at the same time as the tax liabilities under the PAYE rules.
@@ -1585,6 +1589,7 @@ the relevant provision is to be read as if it referred with respect to both obje
 - Section 4A(3)(aa): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4A(3)(bb): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 4A(3)(bc): replaced, on 1 April 2021, by [section 145](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352704) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 4A(3)(bc): amended, on 1 April 2023, by [section 163](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749897) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 4A(3)(c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 4A(4): replaced (with effect on 1 April 1997), on 23 September 1997, by [section 69(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412688) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 4A(4): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 597(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401572) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -5484,11 +5489,12 @@ and shall retain all such records for a period of at least 7 years after the end
 
 #### 23I Employment income information requirements for employees
 
-An employee who is required to provide employment income information relating to a PAYE income payment to the Commissioner under [section RD 21(1)(a)](../2007/97-income-tax-act-2007.md#DLM1519986) of the Income Tax Act 2007 must deliver the information in the prescribed format within 10 working days after the end of the month in which the payment is made.
+An employee who is required to provide employment income information relating to employment-related tax obligations as if an employer under section CE 1F(3) of the Income Tax Act 2007 must deliver the information in the prescribed format within 10 working days after the end of the month in which the payment is made.
 
 <details><summary>Amendment history</summary>
 
 - Section 23I: inserted, on 1 April 2019, by [section 275](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175666) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 23I: amended, on 1 April 2023, by [section 166](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749899) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -9585,17 +9591,26 @@ that person shall disclose to the Commissioner in the prescribed form and within
 
 <a id="DLM351802"></a>
 
-#### 59B Foreign trust with resident foreign trustee: registration and disclosure
+#### 59B Foreign exemption trust: registration and disclosure
 
-(1) The Commissioner may register a foreign trust if the foreign trust has a resident foreign trustee and a trustee pays the prescribed fee.
+(1) The Commissioner may register a foreign exemption trust if a trustee pays the prescribed fee.
 
-(2) Resident foreign trustees of a foreign trust must apply to the Commissioner for registration of the foreign trust and pay the prescribed fee.
+(1B) The Commissioner may treat the registration of a trust under subsection (1) as being in force from a date preceding the successful application for registration of the trust, if the Commissioner considers that the trustee made reasonable efforts to obtain registration at the earlier date.
 
-(3) A trustee applying for registration of a foreign trust (the **contact trustee**) is responsible for communicating with the Commissioner for the trust and must provide, with the application and fee,—
+(1C) A trust that is registered under this section as a foreign trust at the start of the day on which the [Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749642) receives the Royal assent is treated as being registered as a foreign exemption trust from that day.
+
+(2) A trustee of a foreign exemption trust must apply to the Commissioner for registration of the foreign exemption trust, provide the information required by subsection (3) and the declaration required by subsection (4), and pay the prescribed fee.
+
+(2B) The requirement under subsection (2) for a trustee to register a foreign exemption trust commences on the later of—
+
+- (a) the date (the **amendment assent date**) on which the [Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749642) receives the Royal assent:
+- (b) the due date for an income tax return of the trust relating to the first income year for which the trust meets the requirements to be a foreign exemption trust.
+
+(3) A trustee applying for registration of a foreign exemption trust (the **contact trustee**) is responsible for communicating with the Commissioner for the trust and must provide, with the application and fee,—
 
 - (a) the name of the trust:
 - (b) the date, amount, settlor, and nature of each settlement on the trust that is not a provision to the trustee at less than market value of minor services incidental to the activities of the trust and is made in the period of time ending with the application and beginning with—
-  - (i) the date on which the trust is formed, if a trustee is not a natural person or is in the business of providing trustee services; or
+  - (i) the date on which the trust is formed, if a trustee is not a natural person or is a professional trustee; or
   - (ii) the later of the date on which the trust is formed and 30 June 2013, if subparagraph (i) does not apply and a trustee becomes required to register the trust on the date on which the [Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912402) receives the Royal assent; or
   - (iii) the later of the date on which the trust is formed and the date that is 4 years before the earliest date on which a trustee becomes required to register the trust, if subparagraphs (i) and (ii) do not apply:
 - (c) the name, email address, physical residential or business address, jurisdiction of tax residence, taxpayer identification number, and connection with the trust of—
@@ -9604,11 +9619,13 @@ that person shall disclose to the Commissioner in the prescribed form and within
   - (iii) each person with a power to control the exercise of a power referred to in subparagraph (ii):
   - (iv) each person with a power to control a trustee in the administration of the trust:
   - (v) each trustee:
-  - (vi) for a fixed trust, each beneficiary that is not a minor and each nominee for a beneficiary:
-  - (vii) for a fixed trust and a beneficiary who is a minor, the parent or guardian of the beneficiary:
-- (d) for a fixed trust and a beneficiary who is a minor, the name, age, and taxpayer identification number of the beneficiary:
-- (e) for a discretionary trust, details of each beneficiary or class of beneficiary sufficient for the Commissioner to determine, when a distribution is made under the trust, whether a person is a beneficiary:
-- (f) a copy of the trust deed and of each document that amends or supplements the trust deed, and a copy of each document that is the functional equivalent of a trust deed or amending or supplementing document.
+  - (vi) each beneficiary that is not a minor and has a fixed interest in the trust:
+  - (vib) each nominee for a beneficiary that has a fixed interest in the trust:
+  - (vii) the parent or guardian of a beneficiary that is a minor and has a fixed interest in the trust:
+- (d) for each beneficiary that is a minor and has a fixed interest in the trust, the name, date of birth, and taxpayer identification number of the beneficiary:
+- (e) for each beneficiary or class of beneficiary that has a discretionary interest in the trust, details sufficient for the Commissioner to determine, when a distribution is made under the trust, whether a person is a beneficiary:
+- (eb) for each beneficiary or class of beneficiary that has a residual interest in the trust, details sufficient for the Commissioner to determine, when a distribution is made in the winding up of the trust, whether a person is a residual beneficiary:
+- (f) a copy of the trust deed, will, or other document that creates and governs the trust (the **creating document**), and of each document that amends or supplements the creating document.
 
 (4) The contact trustee must provide a signed declaration that each person referred to in subsection (3)(c)(i) to (vii)—
 
@@ -9621,17 +9638,37 @@ that person shall disclose to the Commissioner in the prescribed form and within
 
 (5) A contact trustee must provide to the Commissioner the details of an addition or alteration to a particular to which subsection (3) refers and any signed declaration under subsection (4) required as a consequence of the addition or alteration.
 
-(6) A contact trustee who anticipates ceasing to be the person communicating with the Commissioner for the trust must provide to the Commissioner the details of—
+(6) A contact trustee who anticipates ceasing to be the person communicating with the Commissioner for the trust must provide to the Commissioner, within 30 days of becoming aware of the anticipated date of the cessation, the details of—
 
 - (a) the anticipated date on which the trustee ceases to be the contact trustee for the foreign trust:
 - (b) the email address and physical residential address of the trustee after the anticipated date:
 - (c) the name, email address, and physical residential or business address of the replacement contact trustee for the foreign trust after the anticipated date.
 
-(7) If a foreign trust has more than 1 resident foreign trustee, each resident foreign trustee is responsible for the performance of the obligations imposed on a trustee relating to registration of the trust, disclosure of information, annual returns, financial statements, and payment of fees.
+(6B) A contact trustee who anticipates a change in the trustee’s e-mail address, physical residential address, or other contact details, must provide the Commissioner with details of the change within 30 days of becoming aware of the anticipated change.
+
+(7) Each trustee of a foreign exemption trust is responsible for the performance of the obligations imposed on a trustee relating to registration of the trust, disclosure of information, annual returns, financial statements, and payment of fees.
 
 <details><summary>Amendment history</summary>
 
 - Section 59B: replaced, on 21 February 2017, by [section 11](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912451) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 59B heading: amended, on 1 April 2023, by [section 176(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(1): replaced, on 1 April 2023, by [section 176(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(1B): inserted, on 1 April 2023, by [section 176(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(1C): inserted, on 1 April 2023, by [section 176(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(2): replaced, on 1 April 2023, by [section 176(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(2B): inserted, on 1 April 2023, by [section 176(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(3): amended, on 1 April 2023, by [section 176(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(3)(b)(i): amended, on 1 April 2023, by [section 176(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(3)(c)(vi): replaced, on 1 April 2023, by [section 176(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(3)(c)(vib): inserted, on 1 April 2023, by [section 176(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(3)(c)(vii): replaced, on 1 April 2023, by [section 176(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(3)(d): replaced, on 1 April 2023, by [section 176(7)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) (and see [section 176(13)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(3)(e): replaced, on 1 April 2023, by [section 176(7)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) (and see [section 176(13)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(3)(eb): inserted, on 1 April 2023, by [section 176(8)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) (and see [section 176(13)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(3)(f): replaced, on 1 April 2023, by [section 176(9)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(6): amended, on 1 April 2023, by [section 176(10)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(6B): inserted, on 1 April 2023, by [section 176(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59B(7): replaced, on 1 April 2023, by [section 176(12)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749911) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -9639,40 +9676,48 @@ that person shall disclose to the Commissioner in the prescribed form and within
 
 #### 59C Time limits for registration and disclosure of changes
 
-(1) A resident foreign trustee who becomes required to register the foreign trust under [section 59B](#DLM351802)—
+(1) A trustee who becomes required to register a foreign exemption trust under [section 59B(2B)](#DLM351802)—
 
-- (a) on the date (the **assent date**) on which the [Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912402) receives the Royal assent, is required to apply for the registration in the period beginning with the assent date and ending with 30 June 2017, except if subsection (3) applies:
-- (b) after the assent date, is required to apply for the registration in the period of 30 days beginning from the day on which the requirement commences, except if subsection (3) applies.
+- (a) on the date (the **amendment assent date**) on which the [Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749642) receives the Royal assent, is required to apply for the registration in the period beginning with the amendment assent date and ending with 30 April 2023, except if subsection (3) applies; or
+- (b) after the amendment assent date, is required to apply for the registration in the period of 30 days from which the requirement commences, except if subsection (3) applies.
 
-(2) A resident foreign trustee who is required by [section 59B(5)](#DLM351802) to provide information to the Commissioner after an application for the trust to be registered, must provide the information within 30 days after becoming aware of the addition or alteration.
+(2) A trustee who is required by [section 59B(5)](#DLM351802) to provide information to the Commissioner after an application for the trust to be registered, must provide the information before or with the income tax return that is next due after the trustee becomes aware of the addition or alteration.
 
 (3) A period for the meeting of a requirement that would otherwise be given by subsection (1) for a trustee is given by subsection (4) for the trustee if—
 
-- (a) each trustee of the foreign trust is a natural person; and
-- (b) for each resident foreign trustee of the foreign trust, the foreign trust is the first trust for which the trustee has been a resident foreign trustee; and
-- (c) each trustee of the foreign trust is not in the business of providing trustee services; and
-- (d) the end of the period of 4 years and 30 days beginning with the earliest date on which a trustee of the foreign trust becomes a resident foreign trustee (the **grace period**) occurs after the period that would otherwise be given by subsection (1).
+- (a) each trustee of the trust is a natural person; and
+- (b) for each trustee of the trust who is responsible for the performance of the obligations imposed by [section 59B](#DLM351802), the trust is the first trust for which the trustee has been a trustee; and
+- (c) each trustee of the trust is not a professional trustee; and
+- (d) the end of the period of 4 years and 30 days beginning with the earliest date on which the trust becomes a foreign exemption trust (the **grace period**) occurs after the period that would otherwise be given by subsection (1).
 
 (4) If subsection (3) applies for a requirement imposed on a trustee, the trustee must meet the requirement within the grace period.
 
 <details><summary>Amendment history</summary>
 
 - Section 59C: inserted, on 21 February 2017, by [section 11](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912451) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 59C(1): replaced, on 1 April 2023, by [section 177(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749912) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59C(2): replaced, on 1 April 2023, by [section 177(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749912) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59C(3)(a): amended, on 1 April 2023, by [section 177(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749912) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59C(3)(b): replaced, on 1 April 2023, by [section 177(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749912) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59C(3)(c): amended, on 1 April 2023, by [section 177(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749912) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59C(3)(d): replaced, on 1 April 2023, by [section 177(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749912) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
 <a id="DLM7127021"></a>
 
-#### 59D Annual return for foreign trust
+#### 59D Annual return for foreign exemption trust
 
-(1) A resident foreign trustee must provide to the Commissioner a return for the foreign trust, and the prescribed fee, for each year (the **return year**) that—
+(1) A trustee of a foreign exemption trust must provide to the Commissioner a return for the trust, the declaration required by subsection (2B), and the prescribed fee, for each year (the **return year**) that—
 
-- (a) includes a period during which the foreign trust is registered or [section 59B](#DLM351802) requires a resident foreign trustee to register the foreign trust; and
+- (a) includes a period in which—
+  - (i) a trustee of the trust derives income for which the trustees of the trust take a tax position that the income is exempt income under [section HC 26](../2007/97-income-tax-act-2007.md#DLM1517324) of the Income Tax Act 2007:
+  - (ii) the trust is registered as a foreign exemption trust or a trustee is required to register the trust; and
 - (b) ends with—
-  - (i) a date (the **balance date**) for which the resident foreign trustee prepares financial statements or is required to prepare financial statements; or
-  - (ii) 31 March if the resident foreign trustee does not prepare financial statements and is not required to prepare financial statements; and
-- (c) begins after 31 March 2017, if a resident foreign trustee becomes required to register the foreign trust on the date of enactment of this section; and
-- (d) if the resident foreign trustee has a grace period referred to in [section 59C(3)](#DLM7127020), ends after the grace period.
+  - (i) a date (the **balance date**) for which the trustee prepares financial statements or is required to prepare financial statements; or
+  - (ii) 31 March if the trustee does not prepare financial statements and is not required to prepare financial statements; and
+- (c) begins after 31 March 2023, if a trustee becomes required to register the trust on the date of enactment of this subsection; and
+- (d) if the trustee has a grace period referred to in [section 59C(3)](#DLM7127020), ends after the grace period.
 
 (2) A return must be in the form prescribed by the Commissioner and include—
 
@@ -9682,16 +9727,64 @@ that person shall disclose to the Commissioner in the prescribed form and within
   - (ii) is made on the trust in the return year:
 - (c) the name, email address, physical residential or business address, jurisdiction of tax residence, and taxpayer identification number of each settlor making the settlement:
 - (d) the date, amount, and nature of each distribution made by the trustee of the trust in the return year and the name of the beneficiary who receives the distribution:
-- (e) for each beneficiary to which a distribution is made, the email address, physical residential address, jurisdiction of tax residence, and taxpayer identification number of the beneficiary or, if the beneficiary is a minor, the age, jurisdiction of tax residence, and tax identification number of the beneficiary and the name, email address, physical residential address, jurisdiction of tax residence and taxpayer identification number of the parent or guardian of the beneficiary.
+- (e) for each beneficiary to which a distribution is made, the email address, physical residential address, jurisdiction of tax residence, and taxpayer identification number of the beneficiary or, if the beneficiary is a minor, the date of birth, jurisdiction of tax residence, and tax identification number of the beneficiary and the name, email address, physical residential address, jurisdiction of tax residence and taxpayer identification number of the parent or guardian of the beneficiary:
+- (f) details of each addition or alteration to a particular provided with an application for registration or in an earlier return, if the details have not been provided earlier.
 
-(3) A return and the prescribed fee for a foreign trust and a return year must be provided by a resident foreign trustee to the Commissioner by—
+(2B) The trustee must provide a signed declaration that each settlor referred to in subsection (2)(c)—
 
-- (a) the date that is 6 months after the balance date for the trust and the return year, if the trust has a balance date; or
-- (b) the 30 September following the end of the return year, if the trust does not have a balance date.
+- (a) is deceased; or
+- (b) despite the efforts of the trustee detailed in the declaration, cannot be located by the trustee; or
+- (c) has been informed of, and has agreed to provide the information necessary for compliance with the requirements relating to the provision of information relating to the settlement, the trust, and persons connected with the trust, imposed by all of—
+  - (i) the [Tax Administration Act 1994](#DLM348342):
+  - (ii) the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
+  - (iii) the regulations made under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+
+(3) A return and the prescribed fee for a foreign exemption trust and a return year must be provided by a trustee to the Commissioner by the later of—
+
+- (a) the date by which the trustee is required to apply for registration of the trust:
+- (b) the date that is—
+  - (i) 6 months after the balance date for the trust and the return year, if the trust has a balance date; or
+  - (ii) the 30 September following the end of the return year, if the trust does not have a balance date.
 
 <details><summary>Amendment history</summary>
 
 - Section 59D: inserted, on 21 February 2017, by [section 11](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912451) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 59D heading: amended, on 1 April 2023, by [section 178(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749913) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59D(1): replaced, on 1 April 2023, by [section 178(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749913) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59D(2)(e): amended, on 1 April 2023, by [section 178(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749913) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59D(2)(f): inserted, on 1 April 2023, by [section 178(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749913) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59D(2B): inserted, on 1 April 2023, by [section 178(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749913) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59D(3): replaced, on 1 April 2023, by [section 178(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749913) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
+<a id="LMS835582"></a>
+
+#### 59DB Deregistration of foreign exemption trusts
+
+(1) The Commissioner may deregister a trust that is registered as a foreign exemption trust if the Commissioner considers that the trust,—
+
+- (a) at the time of registration, did not meet the requirements for registration:
+- (b) after the time of registration, ceased to meet the requirements for registration.
+
+(2) A deregistration under subsection (1) may be effective from—
+
+- (a) the time of registration, if the Commissioner considers the trust did not meet the requirements for the registration; or
+- (b) a time after the registration at which the Commissioner considers the trust had ceased to meet the requirements for registration.
+
+(3) If the Commissioner proposes to deregister a trust, the Commissioner must give notice of the proposal to the contact trustee of the trust not less than 30 days before the deregistration is implemented.
+
+(4) The contact trustee for a trust must apply to the Commissioner for deregistration of the trust if the trustee becomes aware that the trust does not meet the requirements for registration.
+
+(5) A trustee making an application under subsection (4) must provide with the application—
+
+- (a) the reasons for the application; and
+- (b) a return for the trust for the income year, or part of the income year, for which the trust meets the requirements for registration and that includes the day before the day on which the trust ceases to meet the requirements for registration; and
+- (c) further information required by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 59DB: inserted, on 1 April 2023, by [section 179](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749915) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -9701,22 +9794,22 @@ that person shall disclose to the Commissioner in the prescribed form and within
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations prescribing—
 
-- (a) the fee for an application for the registration of a foreign trust:
-- (b) the fee for an annual return for a foreign trust.
+- (a) the fee for an application for the registration of a foreign exemption trust:
+- (b) the fee for an annual return for a foreign exemption trust.
 
 (2) A regulation made under subsection (1) may set out the period for which a fee prescribed by the regulations is to apply.
 
 (3) Until the commencement of the first regulation made under subsection (1),—
 
-- (a) the prescribed fee for an application for the registration of a foreign trust is $270 inclusive of goods and services tax:
-- (b) the prescribed fee for an annual return for a foreign trust and a return year is $50 inclusive of goods and services tax.
+- (a) the prescribed fee for an application for the registration of a foreign exemption trust is $270 inclusive of goods and services tax:
+- (b) the prescribed fee for an annual return for a foreign exemption trust and a return year is $50 inclusive of goods and services tax.
 
 (4) Subsection (3) and this subsection are repealed when that first regulation commences.
 
-(5) A resident foreign trustee for a foreign trust is not required to pay a fee referred to in subsection (1) if each resident foreign trustee for the foreign trust—
+(5) A trustee for a foreign exemption trust is not required to pay a fee referred to in subsection (1) if each trustee for the foreign exemption trust—
 
 - (a) is a natural person; and
-- (b) is not in the business of providing trustee services.
+- (b) is not a professional trustee.
 
 (6) Regulations under subsection (1) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -9733,6 +9826,13 @@ that person shall disclose to the Commissioner in the prescribed form and within
 <details><summary>Amendment history</summary>
 
 - Section 59E: inserted, on 21 February 2017, by [section 11](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912451) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 59E(1)(a): amended, on 1 April 2023, by [section 180(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749916) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59E(1)(b): amended, on 1 April 2023, by [section 180(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749916) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59E(3)(a): amended, on 1 April 2023, by [section 180(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749916) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59E(3)(b): amended, on 1 April 2023, by [section 180(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749916) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59E(5): amended, on 1 April 2023, by [section 180(3)(a)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749916) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59E(5): amended, on 1 April 2023, by [section 180(3)(b)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749916) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59E(5)(b): replaced, on 1 April 2023, by [section 180(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749916) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 59E(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -9760,7 +9860,7 @@ that person shall disclose to the Commissioner in the prescribed form and within
 
 provided that, unless the Commissioner requires, no person shall be required to disclose a control interest to the extent to which such control interest exists only by virtue of the application of [section EX 3(1)(b) or (d)](../2007/97-income-tax-act-2007.md#DLM1515414) of the Income Tax Act 2007.
 
-(1B) A resident foreign trustee of a foreign trust who makes the disclosure required by [section 59B](#DLM351802) is exempt from the requirements of subsection (1).
+(1B) A trustee of a foreign trust who makes the disclosure required by [section 59B](#DLM351802) is exempt from the requirements of subsection (1).
 
 (1C) A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under [section HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of the Income Tax Act 2007 must make a disclosure under subsection (1) in the prescribed form within the time allowed by [section 37](#DLM351161) for filing its return for the corresponding tax year under [section 25J](#LMS336633).
 
@@ -9778,8 +9878,32 @@ provided that, unless the Commissioner requires, no person shall be required to 
 - Section 61(1) proviso: amended (with effect on 1 April 2008), on 6 October 2009, by [section 628(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1) proviso: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 61(1B): inserted, on 1 October 2006, by [section 222](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370297) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 61(1B): amended, on 1 April 2023, by [section 181](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS792736) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 61(1C): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 628(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1C): amended (with effect on 1 April 2020), on 30 March 2021, by [section 163](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352711) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS835595"></a>
+
+#### 61B Disclosure requirements for high-value assets intended to be used in making taxable supplies
+
+(1) A registered person who acquires land, a ship, or an aircraft, with the intention of using it to make taxable supplies must disclose to the Commissioner, in the form and by the deadline prescribed by the Commissioner,—
+
+- (a) the existence and nature of the acquisition; and
+- (b) such other information as may be required by the Commissioner.
+
+(2) The Commissioner may exempt any person or class of persons from the requirements of subsection (1) where, in the opinion of the Commissioner, that person is at low risk of using the relevant asset for a use other than for making taxable supplies.
+
+(3) For the purposes of this section,—
+
+- (a) **aircraft** has the meaning set out in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
+- (b) **land** has the meaning set out in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985:
+- (c) **ship** has the meaning set out in [section 2](104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Section 61B: inserted, on 1 April 2023, by [section 182](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749921) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -11973,6 +12097,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - (lbaa) the Commissioner is making an amendment before finalising the account of a qualifying individual under [section 22H](#LMS191594); or
 - (lba) the assessment is of a penalty under [section 142H](#DLM7328820) or [142I](#DLM7328821); or
 - (lb) the assessment extinguishes all or part of a taxpayer's tax loss in accordance with [section 177C(5)](#DLM358357); or
+- (lbb) the assessment extinguishes all or part of a taxpayer’s excess amount under [section EL 4](../2007/97-income-tax-act-2007.md#LMS223669) of the Income Tax Act 2007 in accordance with [section 177C(5BA)](#DLM358357); or
 - (m) the assessment includes a calculation by the Commissioner of a tax credit under the family scheme.
 
 <details><summary>Amendment history</summary>
@@ -11993,6 +12118,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(lbaa): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 211](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275146) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 89C(lba): inserted, on 1 July 2017, by [section 13](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034410) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 89C(lb): inserted, on 29 August 2011, by [section 166](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389017) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89C(lbb): inserted, on 1 April 2023, by [section 188(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749925) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(m): amended, on 1 July 2018, by [section 39](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512389) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 89C(m): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -16409,6 +16535,28 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 
 </details>
 
+<a id="LMS835657"></a>
+
+#### 108AC Time bar for amending assessment of student loan deductions
+
+(1) The Commissioner may not amend an assessment when—
+
+- (a) a taxpayer provides employment income information that includes an amount of salary or wage deductions required to be made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) which, for the purposes of this section, is treated as the making of an assessment of the amount by the taxpayer; and
+- (b) 4 years have passed from the date on which the taxpayer provided the employment income information.
+
+(2) However, the Commissioner may amend the assessment at any time if the Commissioner is of the opinion that either or both of the following apply:
+
+- (a) employment income information provided by a taxpayer is fraudulent or wilfully misleading:
+- (b) there would be a significant adverse effect on a borrower, as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, if the assessment is not amended.
+
+(3) This section is subject to [section 64](../2011/62-student-loan-scheme-act-2011.md#DLM3180151) of the Student Loan Scheme Act 2011, but overrides every other provision of this Act, and any other rule or law, that limits the Commissioner’s right to amend assessments.
+
+<details><summary>Amendment history</summary>
+
+- Section 108AC: inserted, on 1 April 2023, by [section 192](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749930) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
 <a id="DLM354915"></a>
 
 #### 108B Extension of time bars
@@ -16938,6 +17086,9 @@ Nothing in this Part applies to—
 - (a) a person (other than an employer and the Commissioner) specified in [section 157A](#DLM357421) in relation to the person's obligations under a tax law specified in that section:
 - (b) a liable person in relation to child support (both as defined in the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)):
 - (bb) an employer in relation to amounts of compulsory employer contributions unpaid and specified in a notice under [section 141(5)](../2006/40-kiwisaver-act-2006.md#DLM379160) of the KiwiSaver Act 2006:
+- (bc) a non-resident employer who incorrectly concludes that they do not have to withhold and pay, or pay, an amount of tax for a PAYE income payment to a cross-border employee to the Commissioner in an income year, and the employer—
+  - (i) has either 2 or fewer employees present in New Zealand during the income year or pays $500,000 or less of employment-related taxes for the income year; and
+  - (ii) has, within 60 days of a relevant failure to withhold and pay, or pay, taken reasonable measures to manage their employment-related tax obligations:
 - (c) a borrower in relation to repayment obligation (both as defined in the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903)).
 
 <details><summary>Amendment history</summary>
@@ -16946,6 +17097,7 @@ Nothing in this Part applies to—
 - Section 120B(aa): repealed, on 1 April 2016, by [section 263](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391994) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 120B(aa): inserted, on 1 April 2016, by [section 200](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505225) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 120B(bb): replaced, on 1 April 2021, by [section 169](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352716) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 120B(bc): inserted, on 1 April 2023, by [section 193](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749931) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 120B(c): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
@@ -18260,7 +18412,7 @@ For the purposes of [section 124D(2)(b)](#LMS184697), examples of the activities
 (4) For the purposes of subsection (3)(a), the persons excluded are—
 
 - (a) a spouse, civil union partner, or de facto partner:
-- (b) a relative, that is, another person connected with the person within 2 degrees of a relationship, whether by blood relationship or by adoption.
+- (b) a relative, that is, another person connected with the person within 2 degrees of a relationship.
 
 **Notification of refusal to list**
 
@@ -18290,6 +18442,7 @@ For the purposes of [section 124D(2)(b)](#LMS184697), examples of the activities
 <details><summary>Amendment history</summary>
 
 - Section 124G: inserted, on 18 March 2019, by [section 84](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55426) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124G(4)(b): amended, on 1 April 2023, by [section 194](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749932) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 124G(6)(a): amended, on 23 March 2020, by [section 226(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258340) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 124G(6)(b): amended, on 23 March 2020, by [section 226(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258340) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 124G(7) heading: replaced, on 23 March 2020, by [section 226(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258340) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -20033,19 +20186,16 @@ The purposes of this Part are—
 - (a) send notice to a taxpayer that a late filing penalty may be imposed if a return specified in the notice is not filed; or
 - (b) publicly notify that a late filing penalty may be imposed on taxpayers who omit to file the required return.
 
-(6) Subsections (7) to (9) apply in relation to a late filing penalty when a taxpayer fails to provide employment income information to the Commissioner by a due date when, for the 12-month period before the due date, the taxpayer has delivered on time all the required income information.
+(6) Subsections (7) and (8) apply in relation to a late filing penalty when a taxpayer fails to provide employment income information to the Commissioner by a due date when, for the 12-month period before the due date, the taxpayer has delivered on time all the required income information.
 
-(7) Subject to subsection (9), the Commissioner must notify the taxpayer,—
+(7) The Commissioner must notify the taxpayer,—
 
 - (a) first, that a late filing penalty will be payable for a further failure to provide income information on time:
 - (b) secondly, that the penalty is payable when a further failure occurs after the notice referred to in paragraph (a) has been given.
 
 (8) For employment income information, the maximum penalty that may be imposed in relation to a month, regardless of the number of failures to provide employment income information, is $250.
 
-(9) Despite subsection (7), a taxpayer is not liable to pay a late filing penalty in relation to employment income information if the Commissioner considers that, in a particular case or class of cases, a penalty should not be imposed. However, the Commissioner’s discretion may be exercised only if—
-
-- (a) it is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue software platforms; and
-- (b) the taxpayer’s non-compliance is not serious or unreasonable.
+(9) *\[Repealed\]*
 
 (10) *\[Repealed\]*
 
@@ -20076,9 +20226,11 @@ The purposes of this Part are—
 - Section 139A(5): amended, on 1 April 2008 (applying for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by [section 241(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139A(5)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 139A(6): replaced, on 1 April 2019, by [section 352(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139A(6): amended, on 1 April 2023, by [section 195(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749933) (and see [section 195(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749933) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 139A(7): inserted, on 1 April 2019, by [section 352(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139A(7): amended, on 1 April 2023, by [section 195(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749933) (and see [section 195(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749933) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 139A(8): inserted, on 1 April 2019, by [section 352(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 139A(9): inserted, on 1 April 2019, by [section 352(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139A(9): repealed, on 1 April 2023, by [section 195(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749933) (and see [section 195(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749933) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 139A(10): repealed, on 1 April 2022, by [section 211(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544236) (and see [section 211(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544236) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
@@ -20174,6 +20326,27 @@ The purposes of this Part are—
 
 - Section 139AB: inserted, on 27 June 2018, by [section 59](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506033) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section 139AB(1)(a): amended (with effect on 18 March 2019), on 30 March 2021, by [section 172](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352718) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS835665"></a>
+
+#### 139AC Penalty for trustee’s failure to register, provide information for, foreign exemption trust
+
+(1) A trustee of a foreign exemption trust is liable to pay a penalty under this section if the trustee fails to comply with the requirements of [section 22](#DLM350462), [59B](#DLM351802), [59C](#DLM7127020), or [59D](#DLM7127021).
+
+(2) The penalty under this section is the amount specified by the Commissioner, which must not be more than $1,000.
+
+(3) A trustee is not liable to pay a penalty under this section for a failure to comply with requirements if the Commissioner is satisfied that the trustee makes reasonable efforts to comply with the requirements and to remedy the non-compliance with the requirements.
+
+(4) The due date for payment of a penalty imposed under this section is the later of—
+
+- (a) 30 days after the date on which the Commissioner issues the notice of assessment for the penalty:
+- (b) the date specified by the Commissioner in the notice of assessment as being the due date for payment of the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 139AC: inserted, on 1 April 2023, by [section 196](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749935) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -21000,6 +21173,11 @@ Despite [sections 141A to 141E](#DLM356427), a provisional taxpayer who uses a G
   - (iii) of actions that the taxpayer may take to avoid the imposition of further penalties; and
 - (c) subsection (3) does not apply to the taxpayer.
 
+(1B) This section and [sections 139A](#DLM356114) and [139B](#DLM356138) (which relate to late filing and late payment penalties) do not apply when a non-resident employer incorrectly concludes that they do not have to withhold and pay, or pay, an amount of tax for an amount of tax for a PAYE income payment to a cross-border employee to the Commissioner in an income year, if the employer—
+
+- (a) has either 2 or fewer employees present in New Zealand during the income year or pays $500,000 or less of employment-related taxes for the income year; and
+- (b) has, within 60 days of a relevant failure to withhold and pay, or pay, taken reasonable measures to manage their employment-related tax obligations.
+
 (2) Before giving to the taxpayer the first Commissioner's notice in relation to the required amount, the Commissioner must give to the taxpayer a notice that a penalty may be imposed under this section if the unpaid amount is not paid.
 
 (3) A taxpayer is not liable to pay an employers’ withholding payment penalty in relation to an unpaid amount if—
@@ -21044,6 +21222,7 @@ Despite [sections 141A to 141E](#DLM356427), a provisional taxpayer who uses a G
 - Section 141ED: inserted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 255(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172240) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141ED heading: replaced, on 1 April 2019, by [section 355(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175800) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 141ED(1): replaced, on 1 April 2019, by [section 355(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175800) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 141ED(1B): inserted, on 1 April 2023, by [section 198](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749937) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 141ED(2): amended, on 1 April 2019, by [section 355(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175800) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 141ED(3): amended, on 1 April 2019, by [section 355(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175800) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 141ED(3)(a)(i): replaced, on 1 April 2019, by [section 355(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175800) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -21683,7 +21862,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
   - (iii) which has a new due date set under [section 142A(5)](#DLM356659), on the collection date, described in section 142A(6), for the unpaid tax:
 - (b) in all other cases, on the date the Commissioner notifies the taxpayer to be the due date for payment of the penalty.
 
-(2) Subsection (1)(a) does not apply for a shortfall penalty assessed under [section 141A](#DLM356427) if section 141A(5) determines the time at which liability for the shortfall penalty is treated as arising.
+(2) *\[Repealed\]*
 
 (3) A shortfall penalty that is an electronic sales suppression penalty under [section 141EE](#LMS676092) is due and payable on the relevant date set out in subsection (1)(a), treating the electronic sales suppression penalty as if it were an amount of unpaid tax.
 
@@ -21692,7 +21871,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 - Section 142B: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 142B(1)(a)(ii): replaced (with effect on 5 February 2017), on 21 February 2017, by [section 124](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912666) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 142B(1)(a)(iii): inserted (with effect on 5 February 2017), on 21 February 2017, by [section 124](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912666) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 142B(2): inserted, on 3 April 2006 (applying for a tax position taken by a taxpayer after 1 April 2003), by [section 253(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370442) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 142B(2): repealed, on 1 April 2023, by [section 200](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749940) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 142B(3): inserted, on 30 March 2022, by [section 218](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS622836) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
@@ -21879,19 +22058,16 @@ The due date for payment, by a member of a large multinational group, of a penal
 - (a) does not keep the documents required to be kept by a tax law; or
 - (ab) fails to register with a foreign government agency as required by [Part 11B](#DLM6191600); or
 - (b) does not provide information (including tax returns and tax forms) to the Commissioner or any other person when required to do so by a tax law; or
-- (ba) does not provide a tax invoice as required by [section 24](../1985/141-goods-and-services-tax-act-1985.md#DLM83975) of the Goods and Services Tax Act 1985; or
+- (ba) does not provide taxable supply information as required by section 19K or 19L of the Goods and Services Tax Act 1985; or
 - (c) does not apply for registration as required under [section 51](../1985/141-goods-and-services-tax-act-1985.md#DLM84824) of the Goods and Services Tax Act 1985; or
 - (d) claims, under [section 20(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of the Goods and Services Tax Act 1985, more than 1 amount of input tax for a taxable supply to the person, resulting in a total amount of input tax claimed by the person for the taxable supply that exceeds the output tax charged to the person for the taxable supply.
 
-(1B) No person who is a resident foreign trustee may be convicted of an offence against subsection (1)(a) for not keeping documents required to be kept under [section 22](#DLM350462) if the person proves that—
+(1B) No person who is a trustee of a foreign trust may be convicted of an offence against subsection (1)(a) for not keeping documents required to be kept under [section 22](#DLM350462) if the person proves that—
 
 - (a) the person did not know of the requirements of [section 22](#DLM350462):
-- (b) another resident foreign trustee has been appointed under [section 22(2C)](#DLM350462) as agent of the resident foreign trustees for the purposes of section 22 and the Commissioner has been notified of the appointment.
+- (b) another trustee has been appointed under [section 22(2C)](#DLM350462) as agent of the resident foreign trustees for the purposes of section 22 and the Commissioner has been notified of the appointment.
 
-(1C) No person who is a resident foreign trustee may be convicted of an offence against subsection (1)(b) for not disclosing information required to be disclosed under [section 59B](#DLM351802) if the person proves that—
-
-- (a) the person did not know of the requirements of [section 59B](#DLM351802):
-- (b) another resident foreign trustee has been appointed under [section 59B(7)](#DLM351802) as agent of the resident foreign trustees for the purposes of section 59B and the Commissioner has been notified of the appointment.
+(1C) No person who is a trustee of a foreign exemption trust may be convicted of an offence against subsection (1)(b) for not disclosing information required to be disclosed under [section 59B](#DLM351802) or [59D](#DLM7127021) if the person proves that the person did not know of the requirements of the section.
 
 (2) No person may be convicted of an offence against subsection (1)(b) for not providing information (other than tax returns and tax forms) to the Commissioner if the person proves that, as and when the person was required by the Commissioner to provide the information—
 
@@ -21922,11 +22098,15 @@ The due date for payment, by a member of a large multinational group, of a penal
 - Section 143(1)(a): amended, on 29 August 2011, by [section 182(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389030) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143(1)(ab): inserted, on 1 July 2014, by [section 174(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736262) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143(1)(ba): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 75(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70840) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 143(1)(ba): amended, on 1 April 2023, by [section 219(2)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544244) (and see [section 219(7)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544244) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 143(1)(ba): amended, on 1 April 2023, by [section 219(2)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544244) (and see [section 219(7)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544244) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143(1)(c): amended, on 30 March 2022, by [section 219(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544244) (and see [section 219(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544244) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143(1)(d): inserted, on 30 March 2022, by [section 219(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544244) (and see [section 219(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544244) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143(1B): inserted, on 1 October 2006, by [section 254](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370443) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 143(1B): amended, on 1 April 2023, by [section 202(1)(a)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749944) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 143(1B): amended, on 29 August 2011, by [section 182(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389030) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 143(1C): inserted, on 1 October 2006, by [section 254](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370443) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 143(1B)(b): amended, on 1 April 2023, by [section 202(1)(b)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749944) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 143(1C): replaced, on 1 April 2023, by [section 202(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749944) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 143(2): replaced, on 25 November 2003, by [section 133](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232914) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143(2)(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 143(2B): inserted, on 1 July 2014, by [section 174(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736262) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -21951,8 +22131,8 @@ The due date for payment, by a member of a large multinational group, of a penal
 - (d) knowingly applies or permits the application of the amount of a deduction or withholding of tax made or deemed made under a tax law for any purpose other than in payment to the Commissioner; or
 - (e) knowingly does not make a deduction or withholding of tax required to be made by a tax law; or
 - (f) *\[Repealed\]*
-- (fb) knowingly does not issue a receipt relating to a supply of distantly taxable goods as required by [section 24BAB(3)](../1985/141-goods-and-services-tax-act-1985.md#LMS289896) of the Goods and Services Tax Act 1985; or
-- (fc) knowingly does not provide information relating to a supply of distantly taxable goods as required by [section 24BAC](../1985/141-goods-and-services-tax-act-1985.md#LMS289940) of the Goods and Services Tax Act 1985; or
+- (fb) knowingly does not issue a receipt relating to a supply of distantly taxable goods as required by section 19M(4) of the Goods and Services Tax Act 1985; or
+- (fc) knowingly does not provide information relating to a supply of distantly taxable goods as required by section 12C of the Goods and Services Tax Act 1985; or
 - (g) in relation to a recipient of a supply of distantly taxable goods or of remote services from a non-resident supplier, and for the purposes of avoiding the payment of goods and services tax, knowingly provides altered, false, or misleading information relating to their residence in New Zealand or their status as a registered person; or
 - (h) in relation to an underlying supplier, of a supply of distantly taxable goods or remote services by a marketplace, knowingly provides altered, false, or misleading information relating to the country or territory in which the underlying supplier is resident.
 
@@ -22008,7 +22188,9 @@ is liable on each occasion the person is convicted of that type of offence to—
 - Section 143A(1)(ac): inserted, on 1 July 2017, by [section 19(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912466) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143A(1)(f): repealed, on 30 March 2022, by [section 220(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544245) (and see [section 220(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544245) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143A(1)(fb): inserted, on 1 December 2019, by [section 102](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137018) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 143A(1)(fb): amended, on 1 April 2023, by [section 220(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544245) (and see [section 220(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544245) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143A(1)(fc): inserted, on 1 December 2019, by [section 102](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137018) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 143A(1)(fc): amended, on 1 April 2023, by [section 220(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544245) (and see [section 220(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544245) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 143A(1)(g): inserted, on 1 October 2016, by [section 83](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786618) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 143A(1)(g): amended, on 23 March 2020, by [section 234(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245335) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 143A(1)(g): amended, on 23 March 2020, by [section 234(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245335) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -22352,7 +22534,7 @@ A person who is convicted of an offence against this Act or any other Inland Rev
 
 (2) An employee, agent, or officer who does or carries out the act or omission, or has the knowledge or intent referred to in subsection (1), is liable on conviction for up to the same maximum fine or term of imprisonment, or both, that could apply to an individual, if an individual had committed the principal offence.
 
-(2B) A natural person is not liable under this section in relation to an offence by a resident foreign trustee that is a body corporate if [section 147B](#DLM356927) imposes liability for an offence relating to the offence of the resident foreign trustee.
+(2B) A natural person is not liable under this section in relation to an offence by a trustee of a foreign trust that is a body corporate if [section 147B](#DLM356927) imposes liability for an offence relating to the offence of the trustee.
 
 (3) An employee or officer of a body corporate includes a person who, by reason of the person's employment with, or position in relation to, the body corporate, is responsible by law, contract, or otherwise for undertaking an action on behalf of the body corporate.
 
@@ -22360,6 +22542,8 @@ A person who is convicted of an offence against this Act or any other Inland Rev
 
 - Section 147: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 147(2B): inserted, on 1 October 2006, by [section 255](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370444) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 147(2B): amended, on 1 April 2023, by [section 203(a)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS792751) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 147(2B): amended, on 1 April 2023, by [section 203(b)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS792751) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -22369,10 +22553,10 @@ A person who is convicted of an offence against this Act or any other Inland Rev
 
 A natural person who is resident in New Zealand commits an offence against this Act if—
 
-- (a) the natural person, in relation to a resident foreign trustee that is not a natural person, is—
-  - (i) a director of the resident foreign trust:
-  - (ii) in a position in the resident foreign trustee allowing significant influence over the management or administration of the resident foreign trustee; and
-- (b) the resident foreign trustee commits an offence against [section 143A](#DLM356691) (**principal offence**); and
+- (a) the natural person, in relation to a resident trustee of a foreign trust that is not a natural person, is—
+  - (i) a director of the resident trustee:
+  - (ii) in a position in the resident trustee allowing significant influence over the management or administration of the resident trustee; and
+- (b) the resident trustee commits an offence against [section 143A](#DLM356691) (**principal offence**); and
 - (c) the cause of the principal offence was—
   - (i) an act done or carried out by the person:
   - (ii) an omission of the person:
@@ -22381,6 +22565,10 @@ A natural person who is resident in New Zealand commits an offence against this 
 <details><summary>Amendment history</summary>
 
 - Section 147B: inserted, on 1 October 2006, by [section 256](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370445) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 147B(a): amended, on 1 April 2023, by [section 204(a)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS792753) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 147B(a)(i): amended, on 1 April 2023, by [section 204(b)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS792753) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 147B(a)(ii): amended, on 1 April 2023, by [section 204(c)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS792753) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 147B(b): amended, on 1 April 2023, by [section 204(d)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS792753) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -23172,7 +23360,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 (2) When an amount of tax or combined tax and earner-related payment has been withheld or deducted under the PAYE rules and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837) of the Accident Compensation Act 2001, and the employer has failed to deal with the amount of the tax or payment withheld or deducted (or any part of it) in the manner required by subsection (1) or the PAYE rules, the amount of the tax or payment for the time being unpaid to the Commissioner shall, in the application of the assets of the employer, rank as follows:
 
-- (a) where the employer is, or one of whom is, an individual, upon the employer's bankruptcy or upon the employer's making an assignment for the benefit of the employer's creditors, the amount of the tax or payment shall rank without limitation in amount, and notwithstanding anything in any other Act, in order of priority immediately after preferential claims for wages or other sums payable to or on account of any servant or worker or apprentice or articled clerk, and in priority to all other claims:
+- (a) where the employer is, or 1 of whom is, an individual, upon the employer’s bankruptcy or upon the employer making an assignment for the benefit of the employer’s creditors, the amount of the tax or payment shall have the ranking provided for in [section 274](../2006/55-insolvency-act-2006.md#DLM387286) of the Insolvency Act 2006:
 - (b) where the employer is a company, upon the liquidation of the company, the amount of the tax or payment shall have the ranking provided for in [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) of the Companies Act 1993 (whether or not the company has been incorporated or registered under that Act); and
 - (c) where the employer is a company, upon the appointment of a receiver on behalf of the holder of any debenture given by the company secured by a charge over any property of the company, or upon possession being taken on behalf of the debenture holder of the property, the amount of the tax or payment shall have the ranking provided for in [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) of the Companies Act 1993 (whether or not the company has been incorporated or registered under that Act), as if the receiver were a liquidator.
 
@@ -23205,7 +23393,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 - Section 167(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 167(2): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 167(2): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 167(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 167(2)(a): replaced, on 1 April 2023, by [section 205](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749945) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 167(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 167(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 167(2B): inserted (with effect on 26 March 2003), on 25 November 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 136(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232917) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -23744,13 +23932,13 @@ In this Part—
 - (b) an organisation or a trust whose income is exempt under [section CW 41](../2007/97-income-tax-act-2007.md#DLM1513269) or [CW 42](../2007/97-income-tax-act-2007.md#DLM1513271) of the Income Tax Act 2007; or
 - (c) a natural person that satisfies paragraph (a) and an organisation or a trust that satisfies paragraph (b)
 
-**relative** means, in relation to a person, another person connected with the person by blood relationship, marriage, civil union or de facto relationship, or adoption.
+**relative** means, in relation to a person, another person connected with the person by blood relationship, marriage, civil union or de facto relationship.
 
 (6) For the purpose of the **relative** definition—
 
 - (a) persons are connected by blood relationship if one is the child of the other:
 - (b) persons are connected by marriage, civil union or de facto relationship if one person is in a marriage, civil union or de facto relationship with the other:
-- (c) persons are connected by adoption if one has been adopted as the child of the other.
+- (c) *\[Repealed\]*
 
 (7) *\[Repealed\]*
 
@@ -23764,8 +23952,10 @@ In this Part—
 - Section 173M(4): amended (with effect on 5 February 2017), on 21 February 2017, by [section 126(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912668) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 173M(4)(ab): inserted, on 6 October 2009, by [section 692(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401688) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173M(5) **family trust** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 173M(5) **relative**: amended, on 1 April 2023, by [section 206(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749946) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 173M(5) **relative**: amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 173M(6)(b): replaced, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
+- Section 173M(6)(c): amended, on 1 April 2023, by [section 206(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749946) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 173M(7): repealed, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 
 </details>
@@ -24246,9 +24436,14 @@ even if other GST liabilities of the person in respect of the GST return period 
 - (a) dividing the amount written off by 0.33 and reducing the tax loss by that amount, if the taxpayer is not a company; or
 - (b) dividing the amount written off by 0.28 and reducing the tax loss by that amount, if the taxpayer is a company.
 
+(5BA) If the Commissioner writes off outstanding tax for a taxpayer who has an excess amount under [section EL 4](../2007/97-income-tax-act-2007.md#LMS223669) of the Income Tax Act 2007, the Commissioner must extinguish all or part of the taxpayer’s excess amount by—
+
+- (a) dividing the amount written off by 0.33 and reducing the excess amount by that amount, if the taxpayer is not a company; or
+- (b) dividing the amount written off by 0.28 and reducing the excess amount by that amount, if the taxpayer is a company.
+
 (5B) If the Commissioner writes off outstanding tax for a taxpayer who has a tax credit carried forward under [section LE 3](../2007/97-income-tax-act-2007.md#DLM1518034) of the Income Tax Act 2007, the Commissioner must extinguish an amount of the tax credit on a one-for-one basis.
 
-(5C) If a taxpayer has both a tax loss to which subsection (5) applies and a tax credit to which subsection (5B) applies, the Commissioner must extinguish the tax loss before extinguishing the tax credit.
+(5C) For a taxpayer for which the Commissioner writes off outstanding tax, subsection (5) applies before subsection (5BA), and subsection (5BA) applies before subsection (5B).
 
 (6) For the purpose of subsection (5), the tax loss that may be extinguished is the tax loss of the taxpayer at the time at which the outstanding tax is written off and the Commissioner may use a figure for that tax loss based on the most recent return of income furnished by the taxpayer.
 
@@ -24271,8 +24466,9 @@ even if other GST liabilities of the person in respect of the GST return period 
 - Section 177C(1D): inserted (with effect on 1 April 2010), on 20 May 2010, by [section 100](../2010/27-taxation-budget-measures-act-2010.md#DLM2981206) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 177C(5): replaced, on 2 November 2012, by [section 204](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986009) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 177C(5): amended (with effect on 1 April 2018), on 31 March 2023, by [section 208(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749948) (and see [section 208(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749948) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 177C(5BA) inserted, on 1 April 2023, by [section 208(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749948) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 177C(5B): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 177C(5C): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(5C) replaced, on 1 April 2023, by [section 208(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749948) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 177C(6): replaced, on 21 December 2004 (applying to tax that is written off on and after 21 December 2004), by [section 135(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326429) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 177C(6): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(7)(a): amended, on 30 June 2014, by [section 181(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736271) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
