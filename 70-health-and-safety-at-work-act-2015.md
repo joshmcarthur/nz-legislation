@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2023
 
 **Assent:** 4 September 2015
 
@@ -384,6 +384,8 @@ In this Act, unless the context otherwise requires,—
 
 **Armed Forces** has the same meaning as in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
+
 **authorised** has the meaning given in [section 203](#DLM6544166)
 
 **CAA** means the Civil Aviation Authority of New Zealand established by [section 72A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
@@ -397,6 +399,8 @@ In this Act, unless the context otherwise requires,—
 **constable** has the same meaning as in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
 **construct** includes assemble, erect, reconstruct, reassemble, and re-erect
+
+**coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
 
 **Crown organisation** has the same meaning as in [section 4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449) of the Crown Organisations (Criminal Liability) Act 2002
 
@@ -607,6 +611,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 16 **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 16 **coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 16 **importation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 16 **New Zealand Fire Service**: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 16 **personal information**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
@@ -7325,6 +7331,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
