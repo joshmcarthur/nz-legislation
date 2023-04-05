@@ -9,9 +9,9 @@ assent: "2021-12-15"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/57/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/57/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 5 April 2023
 
 **Assent:** 15 December 2021
 
@@ -933,7 +933,19 @@ A medical practitioner or nurse practitioner who gives a certificate of cause of
 
 (5) A coroner must not include in the information provided under subsections (2) to (4) any information that tends to incriminate any person of any offence.
 
+(6) For the purposes of this section,—
+
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
+
+**coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056).
+
 1995 No 16 [ss 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 42(6): inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
 
 <a id="DLM7273681"></a>
 
@@ -3699,7 +3711,7 @@ In [rule 7(1)(a)](../../../secondary-legislation/pco-drafted/2002/261-family-cou
 
 In [rule 28(2)(a)](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md#DLM144189), replace “section 15A(2), section 17(2), or section 18(5) of the Births, Deaths, Marriages, and Relationships Registration Act 1995” with “section 30 of the Births, Deaths, Marriages, and Relationships Registration Act 2021”.
 
-Replace [clause 38(a)](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md#DLM144704) with:
+Replace [rule 38(a)](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md#DLM144704) with:
 
 > - (a) Births, Deaths, Marriages, and Relationships Registration Act 2021 (*see*, for example, sections 30(2)(a) and 133(3)(a) of that Act):
 
@@ -3802,5 +3814,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
