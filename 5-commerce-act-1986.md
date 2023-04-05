@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2023
+**Version as at:** 5 April 2023
 
 **Assent:** 28 April 1986
 
@@ -111,7 +111,7 @@ The purpose of this Act is to promote competition in markets for the long-term b
 - (d) any book, map, plan, graph, or drawing:
 - (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
-**give effect to**, in relation to a provision of a contract, arrangement, or understanding, includes—
+**give effect to**, in relation to a provision of a contract, arrangement, understanding, or covenant, includes—
 
 - (a) do an act or thing in pursuance of or in accordance with that provision:
 - (b) enforce or purport to enforce that provision
@@ -157,7 +157,10 @@ The purpose of this Act is to promote competition in markets for the long-term b
 
 **price fixing** has the meaning given in [section 30A(2)](#DLM7416018)
 
-**provision**, in relation to an understanding or arrangement, means any matter forming part of or relating to the understanding or arrangement
+**provision**,—
+
+- (a) in relation to a covenant, means a term of the covenant; and
+- (b) in relation to an understanding or arrangement, means any matter forming part of or relating to the understanding or arrangement
 
 **public service agency** means any of the agencies listed in [section 10(a)](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020
 
@@ -189,6 +192,12 @@ but does not include rights or benefits in the form of the supply of goods or th
 - (c) a power to acquire or dispose of, or control the acquisition or disposition of, any such share:
 - (d) a perpetual debenture and perpetual debenture stock
 
+**substantial** means real or of substance, except in—
+
+- (a) [sections 36](#DLM88281) and [36A](#DLM88284) when referring to a degree of power in a market; and
+- (b) [section 47(3) and (4)](#DLM88421); and
+- (c) [Part 4](#DLM88433)
+
 **supply**,—
 
 - (a) in relation to goods, includes supply (or resupply) by way of gift, sale, exchange, lease, hire, or hire purchase; and
@@ -205,18 +214,18 @@ but does not include rights or benefits in the form of the supply of goods or th
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
-(1A) In this Act (except [sections 36](#DLM88281), [36A](#DLM88284), and [47(3) and (4)](#DLM88421)) **substantial** means real or of substance.
+(1A) *\[Repealed\]*
 
 (2) In this Act,—
 
 - (a) a reference to **engaging in conduct** shall be read as a reference to doing or refusing to do any act, including—
   - (i) the entering into, or the giving effect to a provision of, a contract or arrangement; or
   - (ii) the arriving at, or the giving effect to a provision of, an understanding; or
-  - (iii) the requiring of the giving of, or the giving of, a covenant:
+  - (iii) the requiring of the giving of, or the giving effect to a provision of, or the giving of, a covenant:
 - (b) a reference to **conduct**, when that expression is used as a noun otherwise than as mentioned in paragraph (a), shall be read as a reference to the doing of, or the refusing to do, any act, including—
   - (i) the entering into, or the giving effect to a provision of, a contract or arrangement; or
   - (ii) the arriving at, or the giving effect to a provision of, an understanding; or
-  - (iii) the requiring of the giving of, or the giving of, a covenant:
+  - (iii) the requiring of the giving of, or the giving of, or the giving effect to a provision of, a covenant:
 - (c) a reference to **refusing to do an act** includes a reference to—
   - (i) refraining (otherwise than inadvertently) from doing that act; or
   - (ii) making it known that that act will not be done:
@@ -250,7 +259,10 @@ but does not include rights or benefits in the form of the supply of goods or th
 
 - (a) a reference to a **contract** shall be construed as including a reference to a lease of, or a licence in respect of, any land or a building or part of a building, and shall be so construed notwithstanding any express reference in this Act to any such lease or licence:
 - (b) a reference to **making or entering into a contract**, in relation to such a lease or licence, shall be read as a reference to granting or taking the lease or licence:
-- (c) a reference to a party to a contract, in relation to such a lease or licence, shall be read as including a reference to any person bound by, or entitled to the benefit of, any provision contained in the lease or licence.
+- (c) a reference to a party to a contract, in relation to such a lease or licence, shall be read as including a reference to any person bound by, or entitled to the benefit of, any provision contained in the lease or licence:
+- (d) a reference to a party to a covenant means a person who—
+  - (i) is bound by, or entitled to the benefit of, the covenant; or
+  - (ii) would be bound by, or entitled to the benefit of, the covenant if not for [section 28(4)](#DLM88264) or [30C](#DLM7416028).
 
 (7) For the purposes of this Act, any 2 bodies corporate are to be treated as **interconnected** if—
 
@@ -265,13 +277,13 @@ and **interconnected bodies corporate** has a corresponding meaning.
 
 (8) For the purposes of this Act,—
 
-- (a) any contract or arrangement entered into, or understanding arrived at by an association or body of persons, shall be deemed to have been entered into or arrived at by all the persons who are members of the association or body:
+- (a) any contract or arrangement entered into, or understanding arrived at, or covenant given or required to be given, by an association or body of persons, shall be deemed to have been entered into, arrived at, given, or required to be given by all the persons who are members of the association or body:
 - (b) any recommendation made by an association or body of persons to its members or to any class of its members shall, notwithstanding anything to the contrary in the constitution or rules of the association or body of persons, be deemed to be an arrangement made between those members or the members of that class and between the association or body of persons and those members or the members of that class.
 
 (9) Nothing in subsection (8) applies to—
 
-- (a) any member of an association or body of persons who expressly notifies the association or body in writing that he disassociates himself from the contract, arrangement, or understanding or any provision thereof and who does so disassociate himself:
-- (b) to any member of an association or body of persons who establishes that he had no knowledge and could not reasonably have been expected to have had knowledge of the contract, arrangement, or understanding.
+- (a) any member of an association or body of persons who expressly notifies the association or body in writing that he disassociates himself from the contract, arrangement, understanding, or covenant or any provision thereof and who does so disassociate himself:
+- (b) to any member of an association or body of persons who establishes that he had no knowledge and could not reasonably have been expected to have had knowledge of the contract, arrangement, understanding, or covenant.
 
 1975 No 113 ss 2(1), 67A(3); 1976 No 67 ss 22, 23(3); 1979 No 140 s 2; 1983 No 144 s 26; Trade Practices Act 1974 ss 4, 4C, 4F, 4H (Aust)
 
@@ -295,6 +307,7 @@ and **interconnected bodies corporate** has a corresponding meaning.
 - Section 2(1) **deputy chairman**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **deputy chairperson**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **Electricity Commission**: repealed, on 1 November 2010, by [section 146(2)](../2010/116-electricity-industry-act-2010.md#DLM2634577) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 2(1) **give effect to**: amended, on 5 April 2023, by [section 4(5)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **goods**: substituted, on 8 July 2003, by [section 3(1)](../2003/32-commerce-amendment-act-2003.md#DLM198904) of the Commerce Amendment Act 2003 (2003 No 32).
 - Section 2(1) **international liner shipping service**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(1) **market allocating**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
@@ -305,23 +318,27 @@ and **interconnected bodies corporate** has a corresponding meaning.
 - Section 2(1) **place**: inserted, on 1 July 1990, by [section 2(2)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 2(1) **price**: amended, on 5 May 2022, by [section 4(6)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **price fixing**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 2(1) **provision**: replaced, on 5 April 2023, by [section 4(7)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **public service agency**: inserted, on 5 May 2022, by [section 4(1)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **publicly available**: inserted, on 26 October 2018, by [section 17(2)](../2018/42-commerce-amendment-act-2018.md#LMS25579) of the Commerce Amendment Act 2018 (2018 No 42).
 - Section 2(1) **restricting output**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016)of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(1) **services** paragraph (a)(iv): added, on 8 July 2003, by [section 3(2)](../2003/32-commerce-amendment-act-2003.md#DLM198904) of the Commerce Amendment Act 2003 (2003 No 32).
 - Section 2(1) **share**: inserted, on 1 January 1991, by [section 2(3)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 2(1) **share** paragraph (b): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) **substantial**: inserted, on 5 April 2023, by [section 4(2)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **substantial**: repealed, on 1 January 1991, by [section 2(4)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 2(1) **supply**: replaced, on 5 May 2022, by [section 4(8)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **trade**: amended, on 5 May 2022, by [section 4(9)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **turnover**: inserted, on 26 May 2001, by [section 5](../2001/32-commerce-amendment-act-2001.md#DLM92225) of the Commerce Amendment Act 2001 (2001 No 32).
 - Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
-- Section 2(1A): inserted, on 1 January 1991, by [section 2(5)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
-- Section 2(1A): amended, on 26 May 2001, by [section 9(2)](../2001/32-commerce-amendment-act-2001.md#DLM92240) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 2(1A): repealed, on 5 April 2023, by [section 4(10)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 2(2)(a)(iii): amended, on 5 April 2023, by [section 4(11)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 2(2)(b)(iii): amended, on 5 April 2023, by [section 4(12)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(4): amended, on 15 August 2017, by [section 32(2)(d)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(5): amended, on 15 August 2017, by [section 32(2)(d)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(6): amended, on 15 August 2017, by [section 32(2)(d)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 2(6)(d): inserted, on 5 April 2023, by [section 4(13)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(7): substituted, on 1 January 1991, by [section 2(6)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 2(7)(a): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(7)(b): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
@@ -329,6 +346,10 @@ and **interconnected bodies corporate** has a corresponding meaning.
 - Section 2(7)(c): amended, on 15 August 2017, by [section 32(2)(d)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(7A): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(8): amended, on 15 August 2017, by [section 32(2)(d)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 2(8)(a): amended, on 5 April 2023, by [section 4(14)(a)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 2(8)(a): amended, on 5 April 2023, by [section 4(14)(b)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 2(9)(a): amended, on 5 April 2023, by [section 4(15)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 2(9)(b): amended, on 5 April 2023, by [section 4(15)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -338,11 +359,11 @@ and **interconnected bodies corporate** has a corresponding meaning.
 
 (1) In this Act, **competition** means workable or effective competition.
 
-(1A) Every reference in this Act, except the reference in [section 36A(2)(b) and (c)](#DLM88284), to the term **market** is a reference to a market in New Zealand for goods or services as well as other goods or services that, as a matter of fact and commercial common sense, are substitutable for them.
+(1A) Every reference in this Act, except in [section 36A](#DLM88284), to the term **market** is a reference to a market in New Zealand for goods or services as well as other goods or services that, as a matter of fact and commercial common sense, are substitutable for them.
 
-(1B) The reference in [section 36A(2)(b)](#DLM88284) to the term **market**, in relation to a market in Australia, is a reference to a market in Australia for goods or services as well as other goods or services that, as a matter of fact and commercial common sense, are substitutable for them.
+(1B) *\[Repealed\]*
 
-(1C) The reference in [section 36A(2)(c)](#DLM88284) to the term **market** in relation to a market in New Zealand and Australia, is a reference to a market in New Zealand and Australia for goods or services as well as other goods or services that, as a matter of fact and commercial common sense, are substitutable for them.
+(1C) *\[Repealed\]*
 
 (2) In this Act, unless the context otherwise requires, references to the **lessening of competition** include references to the hindering or preventing of competition.
 
@@ -367,7 +388,7 @@ taken together, have or are likely to have the effect of substantially lessening
 
 taken together, have or are likely to have the effect of substantially lessening competition in that market.
 
-(7) For the purposes of [sections 27](#DLM88263) and [28](#DLM88264), the engaging in conduct shall be deemed to have or to be likely to have the effect of substantially lessening competition in a market if—
+(7) For the purposes of [sections 27](#DLM88263), [28](#DLM88264), [36](#DLM88281), and [36A](#DLM88284), the engaging in conduct shall be deemed to have or to be likely to have the effect of substantially lessening competition in a market if—
 
 - (a) the engaging in that conduct; and
 - (b) the engaging by that person in conduct of the same or a similar kind—
@@ -385,11 +406,10 @@ Trade Practices Act 1974 ss 4, 4E, 4G, 45(3), (4), 45B(4), 46 (Aust)
 - Section 3(1): substituted, on 1 July 1990, by [section 3(1)](../1990/41-commerce-amendment-act-1990.md#DLM210455) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 3(1): amended, on 15 August 2017, by [section 32(2)(d)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 3(1A): inserted, on 1 July 1990, by [section 3(1)](../1990/41-commerce-amendment-act-1990.md#DLM210455) of the Commerce Amendment Act 1990 (1990 No 41).
-- Section 3(1A): amended, on 26 May 2001, by [section 9(3)](../2001/32-commerce-amendment-act-2001.md#DLM92240) of the Commerce Amendment Act 2001 (2001 No 32).
-- Section 3(1B): inserted, on 1 July 1990, by [section 3(1)](../1990/41-commerce-amendment-act-1990.md#DLM210455) of the Commerce Amendment Act 1990 (1990 No 41).
-- Section 3(1B): amended, on 26 May 2001, by [section 9(3)](../2001/32-commerce-amendment-act-2001.md#DLM92240) of the Commerce Amendment Act 2001 (2001 No 32).
-- Section 3(1C): inserted, on 1 July 1990, by [section 3(1)](../1990/41-commerce-amendment-act-1990.md#DLM210455) of the Commerce Amendment Act 1990 (1990 No 41).
-- Section 3(1C): amended, on 26 May 2001, by [section 9(3)](../2001/32-commerce-amendment-act-2001.md#DLM92240) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 3(1A): amended, on 5 April 2023, by [section 5(1)](../2022/11-commerce-amendment-act-2022.md#LMS412135) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 3(1B): repealed, on 5 April 2023, by [section 5(2)](../2022/11-commerce-amendment-act-2022.md#LMS412135) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 3(1C): repealed, on 5 April 2023, by [section 5(2)](../2022/11-commerce-amendment-act-2022.md#LMS412135) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 3(7): amended, on 5 April 2023, by [section 5(3)](../2022/11-commerce-amendment-act-2022.md#LMS412135) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 3(8): repealed, on 26 May 2001, by [section 9(4)](../2001/32-commerce-amendment-act-2001.md#DLM92240) of the Commerce Amendment Act 2001 (2001 No 32).
 - Section 3(9): repealed, on 26 May 2001, by [section 11(3)](../2001/32-commerce-amendment-act-2001.md#DLM92246) of the Commerce Amendment Act 2001 (2001 No 32).
 
@@ -459,17 +479,28 @@ Where the Commission is required under this Act to determine whether or not, or 
 
 #### 6A Special provisions relating to application of Act to the Crown in right of Australia and to Australian Crown corporations
 
-[Section 36A](#DLM88284), and [Parts 6](#DLM89401) and [7](#DLM89916), in so far as they relate to a contravention of, or confer powers that may be exercised in relation to, that section, apply to—
+(1) The provisions referred to in subsection (2) apply to—
 
 - (a) the Crown in right of the Commonwealth of Australia, each of the States of the Commonwealth of Australia, and the Northern Territory and the Australian Capital Territory, in so far as the Crown engages in trade; and
 - (b) every body corporate that is an authority of the Commonwealth of Australia within the meaning of section 4 of the Competition and Consumer Act 2010 of the Parliament of the Commonwealth of Australia in so far as it engages in trade; and
 - (c) every body corporate established for a purpose of a State of the Commonwealth of Australia by or under a law of that State in so far as it engages in trade; and
 - (d) every body corporate in which a State of the Commonwealth of Australia or in which a body corporate referred to in paragraph (c) has a controlling interest in so far as it engages in trade.
 
+(2) For the purposes of subsection (1), the provisions are—
+
+- (a) [section 36A](#DLM88284); and
+- (b) [Part 5](#DLM89029), in so far as it relates to [section 36A](#DLM88284); and
+- (c) [Schedule 1AA](#DLM7417536), in so far as it relates to [section 36A](#DLM88284); and
+- (d) [Parts 6](#DLM89401) and [7](#DLM89916), in so far as they relate to a contravention of, or confer powers that may be exercised in relation to,—
+  - (i) [section 36A](#DLM88284); or
+  - (ii) [Part 5](#DLM89029) or [Schedule 1AA](#DLM7417536) (in so far as that Part or that schedule relates to [section 36A](#DLM88284)).
+
 <details><summary>Amendment history</summary>
 
 - Section 6A: inserted, on 1 July 1990, by [section 6](../1990/41-commerce-amendment-act-1990.md#DLM210458) of the Commerce Amendment Act 1990 (1990 No 41).
-- Section 6A(b): amended, on 15 August 2017, by [section 32(2)(c)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 6A(1): amended, on 5 April 2023, by [section 6(1)](../2022/11-commerce-amendment-act-2022.md#LMS528369) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 6A(1)(b): amended, on 15 August 2017, by [section 32(2)(c)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 6A(2): inserted, on 5 April 2023, by [section 6(2)](../2022/11-commerce-amendment-act-2022.md#LMS528369) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -513,15 +544,23 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 <a id="DLM87968"></a>
 
-#### 7 Law relating to restraint of trade and breaches of confidence not affected
+#### 7 Relationship with law on restraint of trade
 
 (1) Nothing in this Act limits or affects any rule of law relating to restraint of trade not inconsistent with any of the provisions of this Act.
 
-(2) Nothing in this Act limits or affects any rule of law relating to breaches of confidence.
+(2) *\[Repealed\]*
 
-(3) No rule of law referred to in subsection (1) or subsection (2) affects the interpretation of any of the provisions of this Act.
+(3) No rule of law referred to in subsection (1) affects the interpretation of any of the provisions of this Act.
 
 Trade Practices Act 1974 s 4M (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 7 heading: replaced, on 5 April 2023, by [section 7(1)](../2022/11-commerce-amendment-act-2022.md#LMS412169) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 7(2): repealed, on 5 April 2023, by [section 7(2)](../2022/11-commerce-amendment-act-2022.md#LMS412169) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 7(3): amended, on 5 April 2023, by [section 7(3)](../2022/11-commerce-amendment-act-2022.md#LMS412169) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
 
 <a id="DLM87969"></a>
 
@@ -967,7 +1006,13 @@ In addition to the functions conferred on the Commission by this Act, the Commis
 
 ## Part 2 Restrictive trade practices
 
-### Practices substantially lessening competition
+### Contracts, arrangements, understandings, or covenants substantially lessening competition
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 5 April 2023, by [section 10](../2022/11-commerce-amendment-act-2022.md#LMS526899) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
 
 <a id="DLM88263"></a>
 
@@ -1005,7 +1050,7 @@ that has the purpose, or has or is likely to have the effect, of substantially l
 - (a) threaten to engage in particular conduct if a person who, but for subsection (4), would be bound by a covenant, does not comply with the terms of the covenant; or
 - (b) engage in particular conduct because a person who, but for subsection (4), would be bound by a covenant, has failed to comply, or proposes or threatens to fail to comply, with the terms of the covenant.
 
-(6) Where a person—
+(6) For the purposes of this section, where a person—
 
 - (a) issues an invitation to another person to enter into a contract containing a covenant; or
 - (b) makes an offer to another person to enter into a contract containing a covenant; or
@@ -1019,6 +1064,12 @@ that person shall, by issuing that invitation, making that offer, or making that
 - (b) the persons are interconnected bodies corporate.
 
 Trade Practices Act 1974 s 45B(1)–(3), (7) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(6): amended, on 5 April 2023, by [section 11](../2022/11-commerce-amendment-act-2022.md#LMS537145) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
 
 <a id="LMS713157"></a>
 
@@ -1224,11 +1275,12 @@ This section repeals itself (see 28B(5))
 
 <a id="DLM88271"></a>
 
-#### 30 Prohibition on entering into or giving effect to cartel provision
+#### 30 Contracts, arrangements, understandings, or covenants containing cartel provisions prohibited
 
 (1) No person may—
 
 - (a) enter into a contract or arrangement, or arrive at an understanding, that contains a cartel provision; or
+- (ab) give, or require the giving of, a covenant that contains a cartel provision; or
 - (b) give effect to a cartel provision.
 
 (2) *See* [section 80](#DLM89442) for liability to a pecuniary penalty, and [section 82B](#LMS485452) for criminal liability, for contravention of this section.
@@ -1236,6 +1288,8 @@ This section repeals itself (see 28B(5))
 <details><summary>Amendment history</summary>
 
 - Section 30: replaced, on 15 August 2017, by [section 8](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090025) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 30 heading: replaced, on 5 April 2023, by [section 12(1)](../2022/11-commerce-amendment-act-2022.md#LMS437481) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 30(1)(ab): inserted, on 5 April 2023, by [section 12(2)](../2022/11-commerce-amendment-act-2022.md#LMS437481) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 30(2): inserted, on 8 April 2021, by [section 5](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11568) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
 
 </details>
@@ -1244,25 +1298,25 @@ This section repeals itself (see 28B(5))
 
 #### 30A Meaning of cartel provision and related terms
 
-(1) A **cartel provision** is a provision, contained in a contract, arrangement, or understanding, that has the purpose, effect, or likely effect of 1 or more of the following in relation to the supply or acquisition of goods or services in New Zealand:
+(1) A **cartel provision** is a provision, contained in a contract, arrangement, understanding, or covenant, that has the purpose, effect, or likely effect of 1 or more of the following in relation to the supply or acquisition of goods or services in New Zealand:
 
 - (a) price fixing:
 - (b) restricting output:
 - (c) market allocating.
 
-(2) In this Act, **price fixing** means, as between the parties to a contract, arrangement, or understanding, fixing, controlling, or maintaining, or providing for the fixing, controlling, or maintaining of,—
+(2) In this Act, **price fixing** means, as between the parties to a contract, arrangement, understanding, or covenant, fixing, controlling, or maintaining, or providing for the fixing, controlling, or maintaining of,—
 
-- (a) the price for goods or services that any 2 or more parties to the contract, arrangement, or understanding supply or acquire in competition with each other; or
-- (b) any discount, allowance, rebate, or credit in relation to goods or services that any 2 or more parties to the contract, arrangement, or understanding supply or acquire in competition with each other.
+- (a) the price for goods or services that any 2 or more parties to the contract, arrangement, understanding, or covenant supply or acquire in competition with each other; or
+- (b) any discount, allowance, rebate, or credit in relation to goods or services that any 2 or more parties to the contract, arrangement, understanding, or covenant supply or acquire in competition with each other.
 
 (3) In this Act, **restricting output** means preventing, restricting, or limiting, or providing for the prevention, restriction, or limitation of,—
 
-- (a) the production or likely production by any party to a contract, arrangement, or understanding of goods that any 2 or more of the parties to the contract, arrangement, or understanding supply or acquire in competition with each other; or
-- (b) the capacity or likely capacity of any party to a contract, arrangement, or understanding to supply services that any 2 or more parties to the contract, arrangement, or understanding supply or acquire in competition with each other; or
-- (c) the supply or likely supply of goods or services that any 2 or more parties to a contract, arrangement, or understanding supply in competition with each other; or
-- (d) the acquisition or likely acquisition of goods or services that any 2 or more parties to a contract, arrangement, or understanding acquire in competition with each other.
+- (a) the production or likely production by any party to a contract, arrangement, understanding, or covenant of goods that any 2 or more of the parties to the contract, arrangement, understanding, or covenant supply or acquire in competition with each other; or
+- (b) the capacity or likely capacity of any party to a contract, arrangement, understanding, or covenant to supply services that any 2 or more parties to the contract, arrangement, understanding, or covenant supply or acquire in competition with each other; or
+- (c) the supply or likely supply of goods or services that any 2 or more parties to a contract, arrangement, understanding, or covenant supply in competition with each other; or
+- (d) the acquisition or likely acquisition of goods or services that any 2 or more parties to a contract, arrangement, understanding, or covenant acquire in competition with each other.
 
-(4) In this Act, **market allocating** means allocating between any 2 or more parties to a contract, arrangement, or understanding, or providing for such an allocation of, either or both of the following:
+(4) In this Act, **market allocating** means allocating between any 2 or more parties to a contract, arrangement, understanding, or covenant, or providing for such an allocation of, either or both of the following:
 
 - (a) the persons or classes of persons to or from whom the parties supply or acquire goods or services in competition with each other:
 - (b) the geographic areas in which the parties supply or acquire goods or services in competition with each other.
@@ -1270,6 +1324,15 @@ This section repeals itself (see 28B(5))
 <details><summary>Amendment history</summary>
 
 - Section 30A: inserted, on 15 August 2017, by [section 8](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090025) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 30A(1): amended, on 5 April 2023, by [section 13](../2022/11-commerce-amendment-act-2022.md#LMS437497) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 30A(2): amended, on 5 April 2023, by [section 13](../2022/11-commerce-amendment-act-2022.md#LMS437497) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 30A(2)(a): amended, on 5 April 2023, by [section 13](../2022/11-commerce-amendment-act-2022.md#LMS437497) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 30A(2)(b): amended, on 5 April 2023, by [section 13](../2022/11-commerce-amendment-act-2022.md#LMS437497) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 30A(3)(a): amended, on 5 April 2023, by [section 13](../2022/11-commerce-amendment-act-2022.md#LMS437497) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 30A(3)(b): amended, on 5 April 2023, by [section 13](../2022/11-commerce-amendment-act-2022.md#LMS437497) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 30A(3)(c): amended, on 5 April 2023, by [section 13](../2022/11-commerce-amendment-act-2022.md#LMS437497) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 30A(3)(d): amended, on 5 April 2023, by [section 13](../2022/11-commerce-amendment-act-2022.md#LMS437497) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 30A(4): amended, on 5 April 2023, by [section 13](../2022/11-commerce-amendment-act-2022.md#LMS437497) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -1279,7 +1342,7 @@ This section repeals itself (see 28B(5))
 
 In this Act, in relation to a cartel provision,—
 
-- (a) if a person is a party to a contract, arrangement, or understanding, each of the person's interconnected bodies corporate is taken to be a party to the contract, arrangement, or understanding; and
+- (a) if a person is a party to a contract, arrangement, understanding, or covenant, each of the person's interconnected bodies corporate is taken to be a party to the contract, arrangement, understanding, or covenant; and
 - (b) if a person (**person A**) or any of person A's interconnected bodies corporate supplies or acquires goods or services in competition with another person (**person B**) or any of person B's interconnected bodies corporate, person A is taken to supply or acquire those goods or services in competition with person B; and
 - (c) a reference to persons in competition with each other for the supply or acquisition of goods or services includes a reference to—
   - (i) persons who are, or are likely to be, in competition with each other in relation to the supply or acquisition of those goods or services; and
@@ -1288,6 +1351,7 @@ In this Act, in relation to a cartel provision,—
 <details><summary>Amendment history</summary>
 
 - Section 30B: inserted, on 15 August 2017, by [section 8](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090025) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 30B(a): amended, on 5 April 2023, by [section 14](../2022/11-commerce-amendment-act-2022.md#LMS437499) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -1297,12 +1361,15 @@ In this Act, in relation to a cartel provision,—
 
 (1) No cartel provision is enforceable.
 
-(2) However, nothing in subsection (1) affects the enforceability of a cartel provision in any contract to which [section 31](#DLM88272), [32](#DLM88273), [33](#DLM88274), [44A(4) or (5)](#LMS239751), or [44B](#LMS239768) applies.
+(2) However, nothing in subsection (1) affects the enforceability of a cartel provision in—
+
+- (a) a contract or covenant to which [section 31](#DLM88272) applies; or
+- (b) a contract to which [section 32](#DLM88273), [33](#DLM88274), [44A(4) or (5)](#LMS239751), or [44B](#LMS239768) applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 30C: inserted, on 15 August 2017, by [section 8](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090025) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
-- Section 30C(2): amended, on 26 October 2018, by [section 18](../2018/42-commerce-amendment-act-2018.md#LMS25580) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 30C(2): replaced, on 5 April 2023, by [section 15](../2022/11-commerce-amendment-act-2022.md#LMS437800) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -1317,16 +1384,23 @@ In this Act, in relation to a cartel provision,—
 - (a) the person and 1 or more other parties to the contract, arrangement, or understanding are involved in a collaborative activity; and
 - (b) the cartel provision is reasonably necessary for the purpose of the collaborative activity.
 
+**Exception for giving, or requiring the giving of, covenant containing cartel provision**
+
+(1A) Nothing in [section 30(1)(ab)](#DLM88271) applies to a person in relation to a cartel provision if, at the time of giving, or requiring the giving of, a covenant that contains the provision,—
+
+- (a) the person and 1 or more other parties to the covenant are involved in a collaborative activity; and
+- (b) the cartel provision is reasonably necessary for the purpose of the collaborative activity.
+
 **Exceptions for giving effect to cartel provision**
 
 (2) Nothing in [section 30(1)(b)](#DLM88271) applies to a person in relation to a cartel provision if, at the time of giving effect to the cartel provision,—
 
-- (a) the person and 1 or more other parties to the contract, arrangement, or understanding that contains the provision are involved in a collaborative activity; and
+- (a) the person and 1 or more other parties to the contract, arrangement, understanding, or covenant that contains the provision are involved in a collaborative activity; and
 - (b) the cartel provision is reasonably necessary for the purpose of the collaborative activity.
 
 (3) Nothing in [section 30(1)(b)](#DLM88271) applies to a person in relation to a cartel provision that constitutes a restraint of trade if—
 
-- (a) the person and 1 or more other parties to the contract, arrangement, or understanding that contains the provision were involved in a collaborative activity that has ended; and
+- (a) the person and 1 or more other parties to the contract, arrangement, understanding, or covenant that contains the provision were involved in a collaborative activity that has ended; and
 - (b) the cartel provision was reasonably necessary for the purpose of the collaborative activity; and
 - (c) the collaborative activity did not end because the lessening of competition between any 2 or more parties became its dominant purpose.
 
@@ -1343,8 +1417,12 @@ In this Act, in relation to a cartel provision,—
 
 - Section 31: replaced, on 15 August 2017, by [section 8](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090025) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 31(1): amended, on 8 April 2021, by [section 6(1)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11569) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 31(1A) heading: inserted, on 5 April 2023, by [section 16(1)](../2022/11-commerce-amendment-act-2022.md#LMS438061) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 31(1A): inserted, on 5 April 2023, by [section 16(1)](../2022/11-commerce-amendment-act-2022.md#LMS438061) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 31(2): amended, on 8 April 2021, by [section 6(2)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11569) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 31(2)(a): amended, on 5 April 2023, by [section 16(2)](../2022/11-commerce-amendment-act-2022.md#LMS438061) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 31(3): amended, on 8 April 2021, by [section 6(3)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11569) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 31(3)(a): amended, on 5 April 2023, by [section 16(3)](../2022/11-commerce-amendment-act-2022.md#LMS438061) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 31(3)(a): amended, on 26 October 2018, by [section 19](../2018/42-commerce-amendment-act-2018.md#LMS72426) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
@@ -1417,64 +1495,73 @@ A provision in a contract, arrangement, or understanding does not have the purpo
 
 *\[Repealed\]*
 
-### Taking advantage of market power
+### Misuse of market power
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 26 May 2001, by [section 9(1)](../2001/32-commerce-amendment-act-2001.md#DLM92240) of the Commerce Amendment Act 2001 (2001 No 32).
+- Heading: replaced, on 5 April 2023, by [section 17](../2022/11-commerce-amendment-act-2022.md#LMS412144) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
 <a id="DLM88281"></a>
 
-#### 36 Taking advantage of market power
+#### 36 Misuse of market power
 
-(1) Nothing in this section applies to any practice or conduct to which this Part applies that has been authorised under [Part 5](#DLM89029).
+(1) A person that has a substantial degree of power in a market must not engage in conduct that has the purpose, or has or is likely to have the effect, of substantially lessening competition in—
 
-(2) A person that has a substantial degree of power in a market must not take advantage of that power for the purpose of—
+- (a) that market; or
+- (b) any other market in which the person, or an interconnected person,—
+  - (i) supplies or acquires, or is likely to supply or acquire, goods or services; or
+  - (ii) supplies or acquires, or is likely to supply or acquire, goods or services indirectly through 1 or more other persons.
 
-- (a) restricting the entry of a person into that or any other market; or
-- (b) preventing or deterring a person from engaging in competitive conduct in that or any other market; or
-- (c) eliminating a person from that or any other market.
+(2) In this section, a person has a **substantial degree of power in a market** if—
 
-(3) For the purposes of this section, a person does not take advantage of a substantial degree of power in a market by reason only that the person seeks to enforce a statutory intellectual property right, within the meaning of [section 45(2)](#DLM88410), in New Zealand.
+- (a) the person has a substantial degree of power in the market; or
+- (b) the person, together with 1 or more interconnected persons, has a substantial degree of power in the market; or
+- (c) 1 or more interconnected persons of the person have a substantial degree of power in the market; or
+- (d) 2 or more interconnected persons together have a substantial degree of power in the market.
 
-(4) For the purposes of this section, a reference to a person includes 2 or more persons that are interconnected.
+Competition and Consumer Act 2010 s 46 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 36: substituted, on 26 May 2001, by [section 9(1)](../2001/32-commerce-amendment-act-2001.md#DLM92240) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 36: replaced, on 5 April 2023, by [section 17](../2022/11-commerce-amendment-act-2022.md#LMS412144) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
 <a id="DLM88284"></a>
 
-#### 36A Taking advantage of market power in trans-Tasman markets
+#### 36A Misuse of market power in trans-Tasman markets
 
-(1) Nothing in this section applies to any practice or conduct to which this Part applies that has been authorised under [Part 5](#DLM89029).
+(1) Subsection (2) applies if 1 or more of the following applies to a person:
 
-(2) A person must not, for any of the purposes specified in subsection (3), take advantage of the person's substantial degree of power (if any)—
+- (a) the person has a substantial degree of power in a market in New Zealand:
+- (b) the person has a substantial degree of power in a market in Australia:
+- (c) the person has a substantial degree of power in a market in New Zealand and Australia.
 
-- (a) in a market; or
-- (b) in a market in Australia; or
-- (c) in a market in New Zealand and Australia.
+(2) The person must not engage in conduct that has the purpose, or has or is likely to have the effect, of substantially lessening competition in—
 
-(3) The purposes are as follows:
+- (a) a market in New Zealand in which the person has a substantial degree of power (if any) and that is not a market exclusively for services; or
+- (b) any other market in New Zealand, not being a market exclusively for services, in which the person, or an interconnected person,—
+  - (i) supplies or acquires, or is likely to supply or acquire, goods or services; or
+  - (ii) supplies or acquires, or is likely to supply or acquire, goods or services indirectly through 1 or more other persons.
 
-- (a) restricting the entry of a person into a market that is not a market exclusively for services:
-- (b) preventing or deterring a person from engaging in competitive conduct in a market that is not a market exclusively for services:
-- (c) eliminating a person from a market that is not a market exclusively for services.
+(3) In this section, a person has a **substantial degree of power in a market** if—
 
-(4) For the purposes of this section, a person does not take advantage of a substantial degree of power in a market by reason only that the person seeks to enforce—
+- (a) the person has a substantial degree of power in the market; or
+- (b) the person, together with 1 or more interconnected persons, has a substantial degree of power in the market; or
+- (c) 1 or more interconnected persons of the person have a substantial degree of power in the market; or
+- (d) 2 or more interconnected persons together have a substantial degree of power in the market.
 
-- (a) a statutory intellectual property right, within the meaning of [section 45(2)](#DLM88410), in New Zealand:
-- (b) a statutory intellectual property right in Australia.
+(4) In this section, **market** means a market for goods or services as well as other goods or services that, as a matter of fact and commercial common sense, are substitutable for them.
 
-(5) For the purposes of this section, a reference to a **person** includes 2 or more persons that are interconnected.
+(5) Section 36A does not limit [section 36](#DLM88281).
+
+Competition and Consumer Act 2010 s 46A (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 36A: substituted, on 26 May 2001, by [section 9(1)](../2001/32-commerce-amendment-act-2001.md#DLM92240) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 36A: replaced, on 5 April 2023, by [section 17](../2022/11-commerce-amendment-act-2022.md#LMS412144) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -1693,6 +1780,8 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 
 (8) In this section,—
 
+**cartel provision** means a cartel provision in a contract, arrangement, or understanding
+
 **specified activity** means any of the following:
 
 - (a) the co-ordination of schedules and the determination of port calls:
@@ -1706,6 +1795,7 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 - Section 44A: inserted, on 14 August 2019, by [section 10](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335530) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 44A(4): amended, on 8 April 2021, by [section 7(1)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11570) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
 - Section 44A(5): amended, on 8 April 2021, by [section 7(2)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11570) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 44A(8) **cartel provision**: inserted, on 5 April 2023, by [section 18](../2022/11-commerce-amendment-act-2022.md#LMS524211) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -1726,11 +1816,14 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 
 (4) For the purposes of subsection (3)(a), **parties to the contract, arrangement, or understanding** excludes persons who are parties only because [section 30B(a)](#DLM7416024) applies.
 
+(5) In this section, **cartel provision** means a cartel provision in a contract, arrangement, or understanding.
+
 <details><summary>Amendment history</summary>
 
 - Section 44B: inserted, on 14 August 2019, by [section 10](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335530) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 44B(1): amended, on 8 April 2021, by [section 8(1)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11571) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
 - Section 44B(2): amended, on 8 April 2021, by [section 8(2)](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11571) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 44B(5): inserted, on 5 April 2023, by [section 19](../2022/11-commerce-amendment-act-2022.md#LMS524237) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -1738,38 +1831,13 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 
 #### 45 Exceptions in relation to intellectual property rights
 
-(1) Nothing in this Part, except [sections 36](#DLM88281), [36A](#DLM88284), [37](#DLM88290), and [38](#DLM88295), applies—
-
-- (a) to the entering into of a contract or arrangement or arriving at an understanding in so far as it contains a provision authorising any act that would otherwise be prohibited by reason of the existence of a statutory intellectual property right; or
-- (b) to any act done to give effect to a provision of a contract, arrangement, or understanding referred to in paragraph (a).
-
-(2) For the purposes of subsection (1), a **statutory intellectual property right** means a right, privilege, or entitlement that is conferred, or acknowledged as valid, by or under—
-
-- (a) the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000); or
-- (b) the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070); or
-- (c) the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239); or
-- (d) the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633); or
-- (e) the [Plant Variety Rights Act 2022](../2022/61-plant-variety-rights-act-2022.md#LMS352237); or
-- (f) the [Layout Designs Act 1994](../1994/116-layout-designs-act-1994.md#DLM341480).
-
-(3) For the purposes of subsection (2),—
-
-- (a) a person who has applied for a patent in accordance with the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000) and filed the complete specification in relation to the application shall, until the application is determined, be deemed to have been granted the patent to which the application relates:
-- (b) a person who has made an application for the registration of a design in accordance with [section 7](../1953/65-designs-act-1953.md#DLM281718) of the Designs Act 1953 shall, until the application is determined, be deemed to be the registered proprietor of the design:
-- (c) a person who has made an application in accordance with [section 32](../2002/49-trade-marks-act-2002.md#DLM164490) of the Trade Marks Act 2002 for registration of a trade mark shall, until the application is determined, be deemed to be the registered proprietor of the trade mark:
-- (d) a person who has made an application in accordance with [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) of the Plant Variety Rights Act 1987 shall, until the application is determined, be deemed to have been granted the plant variety rights to which the application relates.
-
 <details><summary>Amendment history</summary>
 
-- Section 45: substituted, on 1 January 1995, by [section 42(1)](../1994/116-layout-designs-act-1994.md#DLM342184) of the Layout Designs Act 1994 (1994 No 116).
-- Section 45(2)(a): replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
-- Section 45(2)(c): substituted, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
-- Section 45(2)(d): substituted, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
-- Section 45(2)(e): amended, on 24 January 2023, by [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274) of the Plant Variety Rights Act 2022 (2022 No 61).
-- Section 45(3)(a): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
-- Section 45(3)(c): amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
+- Section 45: repealed, on 5 April 2023, by [section 20](../2022/11-commerce-amendment-act-2022.md#LMS412146) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM88416"></a>
 
@@ -1777,12 +1845,17 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 
 Nothing in this Part applies—
 
-- (a) to the entering into of a contract or arrangement or the arriving at of an understanding in so far as the contract, arrangement, or understanding contains a provision that provides for the acquisition or disposition of assets of a business or shares; or
-- (b) to any act done to give effect to a provision of a contract, arrangement, or understanding that provides for the acquisition or disposition of assets of a business or shares.
+- (a) to any of the following to the extent that the contract, arrangement, understanding, or covenant provides for the acquisition or disposition of assets of a business or shares:
+  - (i) entering into a contract or an arrangement:
+  - (ii) arriving at an understanding:
+  - (iii) giving, or requiring the giving of, a covenant; or
+- (b) to any act done to give effect to a provision of a contract, arrangement, understanding, or covenant that provides for the acquisition or disposition of assets of a business or shares.
 
 <details><summary>Amendment history</summary>
 
 - Section 46: substituted, on 2 September 1996, by section 3 of the Commerce Amendment Act 1996 (1996 No 113).
+- Section 46(a): replaced, on 5 April 2023, by [section 21(1)](../2022/11-commerce-amendment-act-2022.md#LMS440907) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 46(b): amended, on 5 April 2023, by [section 21(2)](../2022/11-commerce-amendment-act-2022.md#LMS440907) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -5940,6 +6013,14 @@ This subpart does not limit [subpart 2](#DLM1685439), which allows for regulatio
 
 (6) *\[Repealed\]*
 
+(6A) A person who wishes to engage in conduct to which that person considers [section 36](#DLM88281) or [36A](#DLM88284) would apply, or might apply, may apply to the Commission for an authorisation to do so, and the Commission may grant an authorisation for that person to engage in that conduct.
+
+(6B) A person who wishes to enter into a contract or an arrangement, or arrive at an understanding, that contains a provision that is, or might be, a cartel provision may apply to the Commission for an authorisation to do so, and the Commission may grant an authorisation for that person to enter into the contract or arrangement, or arrive at the understanding.
+
+(6C) A person who wishes to give, or require the giving of, a covenant that contains a provision that is, or might be, a cartel provision may apply to the Commission for an authorisation to do so, and the Commission may grant an authorisation for that person to give, or require the giving of, the covenant.
+
+(6D) A person who wishes to give effect to a provision of a contract, arrangement, understanding, or covenant that is, or might be, a cartel provision may apply to the Commission for an authorisation to do so, and the Commission may grant an authorisation for that person to give effect to that provision.
+
 (7) A person who wishes to engage in the practice of resale price maintenance to which that person considers [section 37](#DLM88290) would apply, or might apply, may apply to the Commission for an authorisation to do so, and the Commission may grant an authorisation for that person to engage in the practice.
 
 (8) A person who wishes to do an act to which that person considers [section 38](#DLM88295) would apply, or might apply, may apply to the Commission for an authorisation to do so, and the Commission may grant an authorisation for that person to do that act.
@@ -5947,6 +6028,10 @@ This subpart does not limit [subpart 2](#DLM1685439), which allows for regulatio
 <details><summary>Amendment history</summary>
 
 - Section 58: substituted, on 1 July 1990, by [section 19](../1990/41-commerce-amendment-act-1990.md#DLM210473) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 58(6A): inserted, on 5 April 2023, by [section 24](../2022/11-commerce-amendment-act-2022.md#LMS412147) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 58(6B): inserted, on 5 April 2023, by [section 24](../2022/11-commerce-amendment-act-2022.md#LMS412147) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 58(6C): inserted, on 5 April 2023, by [section 24](../2022/11-commerce-amendment-act-2022.md#LMS412147) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 58(6D): inserted, on 5 April 2023, by [section 24](../2022/11-commerce-amendment-act-2022.md#LMS412147) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 58(5): repealed, on 15 August 2017, by [section 32(2)(a)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 58(6): repealed, on 15 August 2017, by [section 32(2)(a)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 
@@ -5956,33 +6041,57 @@ This subpart does not limit [subpart 2](#DLM1685439), which allows for regulatio
 
 #### 58A Effect of authorisation
 
-(1) While an authorisation under [section 58(1)](#DLM89031) remains in force, nothing in [section 27](#DLM88263), [30](#DLM88271), or [30C](#DLM7416028) prevents an applicant from—
+(1) While an authorisation under [section 58(1)](#DLM89031) remains in force, nothing in [section 27](#DLM88263), [30](#DLM88271), [30C](#DLM7416028), [36](#DLM88281), or [36A](#DLM88284) prevents an applicant from—
 
 - (a) entering into, or in accordance with the authorisation, giving effect to or enforcing any provision of the contract to which the authorisation relates; or
 - (b) entering into, or in accordance with the authorisation, giving effect to the arrangement to which the authorisation relates; or
 - (c) arriving at, or in accordance with the authorisation, giving effect to the understanding to which the authorisation relates.
 
-(2) While an authorisation under [section 58(2)](#DLM89031) remains in force, nothing in [section 27](#DLM88263), [30](#DLM88271), or [30C](#DLM7416028) prevents an applicant from—
+(2) While an authorisation under [section 58(2)](#DLM89031) remains in force, nothing in [section 27](#DLM88263), [30](#DLM88271), [30C](#DLM7416028), [36](#DLM88281), or [36A](#DLM88284) prevents an applicant from—
 
 - (a) in accordance with the authorisation, giving effect to or enforcing the contract to which the authorisation relates; or
 - (b) in accordance with the authorisation, giving effect to the arrangement or understanding.
 
-(3) While an authorisation under subsection (3) of [section 58](#DLM89031) remains in force, nothing in [section 28](#DLM88264) shall prevent the applicant from—
+(3) While an authorisation under [section 58(3)](#DLM89031) remains in force, nothing in [section 28](#DLM88264), [30](#DLM88271), [30C](#DLM7416028), [36](#DLM88281), or [36A](#DLM88284) prevents the applicant from—
 
 - (a) requiring the giving of, or giving, the covenant to which the authorisation relates; or
 - (b) carrying out or enforcing the terms of the covenant to which the authorisation relates in accordance with the authorisation.
 
-(4) While an authorisation under subsection (4) of [section 58](#DLM89031) remains in force, nothing in [section 28](#DLM88264) shall prevent the applicant from carrying out or enforcing the terms of the covenant to which the authorisation relates in accordance with the authorisation.
+(4) While an authorisation under [section 58(4)](#DLM89031) remains in force, nothing in [section 28](#DLM88264), [30](#DLM88271), [30C](#DLM7416028), [36](#DLM88281), or [36A](#DLM88284) prevents the applicant from carrying out or enforcing the terms of the covenant to which the authorisation relates in accordance with the authorisation.
 
-(5) While an authorisation under subsection (7) of [section 58](#DLM89031) remains in force, nothing in [section 37](#DLM88290) shall prevent the applicant from engaging in the practice to which the authorisation relates in accordance with the authorisation.
+(4A) While an authorisation under [section 58(6A)](#DLM89031) remains in force, nothing in [section 27](#DLM88263), [28](#DLM88264), [30](#DLM88271), [30C](#DLM7416028), [36](#DLM88281), [36A](#DLM88284), [37](#DLM88290), or [38](#DLM88295) prevents an applicant from engaging in conduct to which the authorisation relates in accordance with the authorisation.
 
-(6) While an authorisation under subsection (8) of [section 58](#DLM89031) remains in force, nothing in [section 38](#DLM88295) shall prevent the applicant from doing the act to which the authorisation relates in accordance with the authorisation.
+(4B) While an authorisation under [section 58(6B)](#DLM89031) remains in force, nothing in [section 27](#DLM88263), [30](#DLM88271), [30C](#DLM7416028), [36](#DLM88281), or [36A](#DLM88284) prevents an applicant from—
+
+- (a) entering into the contract or arrangement, or arriving at the understanding, to which the authorisation relates; or
+- (b) in accordance with the authorisation, giving effect to any cartel provision in the contract, arrangement, or understanding to which the authorisation relates.
+
+(4C) While an authorisation under [section 58(6C)](#DLM89031) remains in force, nothing in [section 28](#DLM88264), [30](#DLM88271), [30C](#DLM7416028), [36](#DLM88281), or [36A](#DLM88284) prevents an applicant from—
+
+- (a) giving, or requiring the giving of, the covenant to which the authorisation relates; or
+- (b) giving effect to any cartel provision of the covenant to which the authorisation relates in accordance with the authorisation.
+
+(4D) While an authorisation under [section 58(6D)](#DLM89031) remains in force, nothing in [section 27](#DLM88263), [28](#DLM88264), [30](#DLM88271), [30C](#DLM7416028), [36](#DLM88281), or [36A](#DLM88284) prevents an applicant from giving effect to any cartel provision of the contract, arrangement, understanding, or covenant to which the authorisation relates in accordance with the authorisation.
+
+(5) While an authorisation under [section 58(7)](#DLM89031) remains in force, nothing in [section 36](#DLM88281), [36A](#DLM88284), or [37](#DLM88290) prevents the applicant from engaging in the practice to which the authorisation relates in accordance with the authorisation.
+
+(6) While an authorisation under [section 58(8)](#DLM89031) remains in force, nothing in [section 36](#DLM88281), [36A](#DLM88284), or [38](#DLM88295) prevents the applicant from doing the act to which the authorisation relates in accordance with the authorisation.
 
 <details><summary>Amendment history</summary>
 
 - Section 58A: inserted, on 1 July 1990, by [section 19](../1990/41-commerce-amendment-act-1990.md#DLM210473) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 58A(1): amended, on 5 April 2023, by [section 25(1)](../2022/11-commerce-amendment-act-2022.md#LMS412148) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 58A(1): amended, on 15 August 2017, by [section 12(1)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090057) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 58A(2): amended, on 5 April 2023, by [section 25(1)](../2022/11-commerce-amendment-act-2022.md#LMS412148) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 58A(2): amended, on 15 August 2017, by [section 12(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090057) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 58A(3): amended, on 5 April 2023, by [section 25(2)](../2022/11-commerce-amendment-act-2022.md#LMS412148) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 58A(4): amended, on 5 April 2023, by [section 25(3)](../2022/11-commerce-amendment-act-2022.md#LMS412148) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 58A(4A): inserted, on 5 April 2023, by [section 25(4)](../2022/11-commerce-amendment-act-2022.md#LMS412148) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 58A(4B): inserted, on 5 April 2023, by [section 25(4)](../2022/11-commerce-amendment-act-2022.md#LMS412148) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 58A(4C): inserted, on 5 April 2023, by [section 25(4)](../2022/11-commerce-amendment-act-2022.md#LMS412148) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 58A(4D): inserted, on 5 April 2023, by [section 25(4)](../2022/11-commerce-amendment-act-2022.md#LMS412148) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 58A(5): amended, on 5 April 2023, by [section 25(5)](../2022/11-commerce-amendment-act-2022.md#LMS412148) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 58A(6): amended, on 5 April 2023, by [section 25(6)](../2022/11-commerce-amendment-act-2022.md#LMS412148) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -5990,27 +6099,23 @@ This subpart does not limit [subpart 2](#DLM1685439), which allows for regulatio
 
 #### 58B Additional provisions relating to authorisations
 
-(1) Every authorisation granted by the Commission to a person under [section 58](#DLM89031) to—
+(1) An authorisation granted to a person under section 58 has effect as if it were also an authorisation in the same terms to every other person named or referred to in the application for the authorisation as—
 
-- (a) enter into a contract or arrangement or arrive at an understanding; or
-- (b) give effect to a provision of a contract, arrangement, or understanding; or
-- (c) require the giving of, or give, a covenant; or
-- (d) carry out or enforce the terms of a covenant; or
-- (e) engage in the practice of resale price maintenance; or
-- (f) do any act referred to in [section 38](#DLM88295),—
-
-shall have effect as if it were also an authorisation in the same terms to every other person named or referred to in the application for the authorisation as a party to the contract, arrangement, or understanding, or the practice or act, or as a person who is or would be bound by, or entitled to the benefit of, the covenant, as the case may be.
+- (a) a party to the contract, arrangement, understanding, conduct, practice, or act to which the application relates; or
+- (b) a person who is or would be bound by, or entitled to the benefit of, the covenant to which the application relates.
 
 (2) An authorisation granted to a person under [section 58](#DLM89031) may be expressed to apply to or in relation to another person who,—
 
 - (a) in the case of an authorisation to enter into a contract or arrangement or arrive at an understanding, becomes a party to the proposed contract or arrangement at a time after it is entered into or becomes a party to the proposed understanding at a time after it is arrived at:
-- (b) in the case of an authorisation to give effect to a provision of a contract, arrangement, or understanding, becomes a party to the contract, arrangement, or understanding at a time after the authorisation is granted:
+- (b) in the case of an authorisation to give effect to a provision of a contract, arrangement, understanding, or covenant, becomes a party to the contract, arrangement, understanding, or covenant at a time after the authorisation is granted:
 - (c) in the case of an authorisation to require the giving of, or to give, a covenant, becomes bound by, or entitled to the benefit of, the covenant at a time after the covenant is given:
 - (d) in the case of an authorisation to carry out or enforce the terms of a covenant, becomes bound by, or entitled to the benefit of, the covenant at a time after the authorisation is granted.
 
 <details><summary>Amendment history</summary>
 
 - Section 58B: inserted, on 1 July 1990, by [section 19](../1990/41-commerce-amendment-act-1990.md#DLM210473) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 58B(1): replaced, on 5 April 2023, by [section 26(1)](../2022/11-commerce-amendment-act-2022.md#LMS534918) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 58B(2)(b): amended, on 5 April 2023, by [section 26(2)](../2022/11-commerce-amendment-act-2022.md#LMS534918) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -6020,15 +6125,18 @@ shall have effect as if it were also an authorisation in the same terms to every
 
 (1) Despite anything in this Act, but subject to [section 59B](#DLM89042),—
 
-- (a) a contract to which [section 27](#DLM88263) applies may be entered into if the requirements of subsection (2) are complied with:
-- (b) a covenant to which [section 28](#DLM88264) applies may be required to be given, or may be given, if the requirements of subsection (2) are complied with.
+- (a) a contract to which [section 27](#DLM88263) or [30(1)(a)](#DLM88271) applies may be entered into if the requirements of subsection (2) are complied with:
+- (aa) a contract the entry into which is, or the giving effect to a provision of which would be, conduct to which [section 36](#DLM88281) or [36A](#DLM88284) applies may be entered into if the requirements of subsection (2) are complied with:
+- (b) a covenant to which [section 28](#DLM88264) or [30(1)(ab)](#DLM88271) applies may be required to be given, or may be given, if the requirements of subsection (2) are complied with:
+- (c) a covenant the requiring of the giving of which, or the giving of which, is conduct to which [section 36](#DLM88281) or [36A](#DLM88284) applies may be required to be given, or may be given, if the requirements of subsection (2) are complied with.
 
 (2) For the purposes of subsection (1), the requirements that must be met are,—
 
-- (a) in the case of a contract to which [section 27](#DLM88263) applies, that the contract is subject to a condition that the provision does not come into force unless and until authorisation is granted to give effect to it and that an application must be made for that authorisation within 15 working days after the contract is entered into:
-- (b) in the case of a covenant to which [section 28](#DLM88264) applies, that the covenant is subject to the condition that it does not have effect unless and until authorisation is granted to give effect to it and that application must be made for that authorisation within 15 working days after the covenant is made.
+- (a) in the case of a contract described in subsection (1)(a), that the contract is subject to a condition that the provision does not come into force unless and until authorisation is granted to give effect to it and that an application must be made for that authorisation within 15 working days after the contract is entered into:
+- (aa) in the case of a contract described in subsection (1)(aa), that the contract is subject to a condition that the contract does not come into force unless and until authorisation is granted to engage in the conduct to which [section 36](#DLM88281) or [36A](#DLM88284) applies and that an application must be made for that authorisation within 15 working days after the contract is entered into:
+- (b) in the case of a covenant described in subsection (1)(b) or (c), that the covenant is subject to the condition that it does not have effect unless and until authorisation is granted to give effect to it, or to engage in the conduct to which [section 36](#DLM88281) or [36A](#DLM88284) applies, as the case may be, and that application must be made for that authorisation within 15 working days after the covenant is made.
 
-(3) The condition referred to in subsection (2)(a) or (b) may provide for the provision to come into force, or the covenant to have effect, as the case may be, on the basis of an interim authorisation being granted under [section 65AAA](#LMS691459), but only if the condition also provides for the provision or covenant to cease to have effect immediately if—
+(3) The condition referred to in subsection (2)(a), (aa), or (b) may provide for the provision or the contract to come into force, or the covenant to have effect, as the case may be, on the basis of an interim authorisation being granted under [section 65AAA](#LMS691459), but only if the condition also provides for the provision, contract, or covenant to cease to have effect immediately if—
 
 - (a) the interim authorisation ceases to be in force; and
 - (b) the authorisation under [section 58](#DLM89031) has not been granted.
@@ -6036,9 +6144,17 @@ shall have effect as if it were also an authorisation in the same terms to every
 <details><summary>Amendment history</summary>
 
 - Section 59: substituted, on 26 May 2001, by [section 13](../2001/32-commerce-amendment-act-2001.md#DLM92261) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 59(1)(a): amended, on 5 April 2023, by [section 27(1)](../2022/11-commerce-amendment-act-2022.md#LMS412150) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 59(1)(a): amended, on 15 August 2017, by [section 32(2)(a)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 59(1)(aa): inserted, on 5 April 2023, by [section 27(2)](../2022/11-commerce-amendment-act-2022.md#LMS412150) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 59(1)(b): amended, on 5 April 2023, by [section 27(3)](../2022/11-commerce-amendment-act-2022.md#LMS412150) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 59(1)(c): inserted, on 5 April 2023, by [section 27(4)](../2022/11-commerce-amendment-act-2022.md#LMS412150) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 59(2)(a): replaced, on 15 August 2017, by [section 32(2)(a)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
-- Section 59(3): inserted, on 5 May 2022, by [section 27(8)](../2022/11-commerce-amendment-act-2022.md#LMS412150) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 59(2)(a): amended, on 5 April 2023, by [section 27(5)](../2022/11-commerce-amendment-act-2022.md#LMS412150) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 59(2)(aa): inserted, on 5 April 2023, by [section 27(6)](../2022/11-commerce-amendment-act-2022.md#LMS412150) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 59(2)(b): amended, on 5 April 2023, by [section 27(7)(a)](../2022/11-commerce-amendment-act-2022.md#LMS412150) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 59(2)(b): amended, on 5 April 2023, by [section 27(7)(b)](../2022/11-commerce-amendment-act-2022.md#LMS412150) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 59(3): replaced, on 5 April 2023, by [section 27(9)](../2022/11-commerce-amendment-act-2022.md#LMS412150) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -6049,7 +6165,7 @@ shall have effect as if it were also an authorisation in the same terms to every
 (1) The Commission may grant an authorisation to a person—
 
 - (a) to enter into a contract or arrangement, or to arrive at an understanding, even though the contract or arrangement has been entered into, or the understanding has been arrived at, before the Commission makes a determination in respect of the application for that authorisation; or
-- (b) to give effect to a provision of a contract or arrangement entered into, or an understanding arrived at, even though the applicant has already given, or is already giving, effect to the provision before the Commission makes a determination in respect of the application for that authorisation; or
+- (b) to give effect to a provision of a contract or arrangement entered into, or an understanding arrived at, or a covenant given, even though the applicant has already given, or is already giving, effect to the provision before the Commission makes a determination in respect of the application for that authorisation; or
 - (c) to require the giving of, or to give, a covenant even though the covenant has been given before the Commission makes a determination in respect of the application for that authorisation; or
 - (d) to do an act or engage in conduct referred to in [section 37](#DLM88290) or [section 38](#DLM88295) even though the applicant has already done the act or is already engaging in the conduct before the Commission makes a determination in respect of the application for that authorisation.
 
@@ -6060,6 +6176,7 @@ shall have effect as if it were also an authorisation in the same terms to every
 <details><summary>Amendment history</summary>
 
 - Section 59A: inserted, on 26 May 2001, by [section 13](../2001/32-commerce-amendment-act-2001.md#DLM92261) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 59A(1)(b): amended, on 5 April 2023, by [section 28](../2022/11-commerce-amendment-act-2022.md#LMS527767) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 59A(2): repealed, on 15 August 2017, by [section 13](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090058) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 59A(3): repealed, on 15 August 2017, by [section 13](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090058) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 
@@ -6120,7 +6237,7 @@ Nothing in [section 59](#DLM89037) or [section 59A](#DLM89040) prevents conduct 
 
 #### 61 Determination of applications for authorisation of restrictive trade practices
 
-(1) The Commission shall, in respect of an application for an authorisation under [section 58](#DLM89031), make a determination in writing—
+(1) The Commission must, in respect of an application for an authorisation under [section 58](#DLM89031), make a determination in writing—
 
 - (a) granting such authorisation as it considers appropriate:
 - (b) declining the application.
@@ -6129,18 +6246,19 @@ Nothing in [section 59](#DLM89037) or [section 59A](#DLM89040) prevents conduct 
 
 (2) Any authorisation granted pursuant to [section 58](#DLM89031) may be granted subject to such conditions not inconsistent with this Act and for such period as the Commission thinks fit.
 
-(3) The Commission shall take into account any submissions in relation to the application made to it by the applicant or by any other person.
+(3) The Commission must take into account any submissions in relation to the application made to it by the applicant or by any other person.
 
-(4) The Commission shall state in writing its reasons for a determination made by it.
+(4) The Commission must state in writing its reasons for a determination made by it.
 
-(5) Before making a determination in respect of an application for an authorisation, the Commission shall comply with the requirements of [section 62](#DLM89050).
+(5) Before making a determination in respect of an application for an authorisation, the Commission must comply with the requirements of [section 62](#DLM89050).
 
-(6) The Commission shall not make a determination granting an authorisation pursuant to an application under [section 58(1) to (4)](#DLM89031) unless it is satisfied that—
+(6) The Commission must not make a determination granting an authorisation relating to an application under [section 58(1) to (6A)](#DLM89031) unless it is satisfied that—
 
 - (a) the entering into of the contract or arrangement or the arriving at the understanding; or
 - (b) the giving effect to the provision of the contract, arrangement or understanding; or
 - (c) the giving or the requiring of the giving of the covenant; or
-- (d) the carrying out or enforcing of the terms of the covenant—
+- (d) the carrying out or enforcing of the terms of the covenant; or
+- (e) engaging in the conduct—
 
 as the case may be, to which the application relates, will in all the circumstances result, or be likely to result, in a benefit to the public which would outweigh the lessening in competition that would result, or would be likely to result therefrom.
 
@@ -6148,26 +6266,34 @@ as the case may be, to which the application relates, will in all the circumstan
 
 (7) *\[Repealed\]*
 
-(8) The Commission shall not make a determination granting an authorisation pursuant to an application under [section 58(7) or (8)](#DLM89031) unless it is satisfied that—
+(8) The Commission must not make a determination granting an authorisation relating to an application under [section 58(6B) to (8)](#DLM89031) unless it is satisfied that the following matter to which the application relates will in all the circumstances result, or be likely to result, in such a benefit to the public that the matter should be permitted:
 
-- (a) the engaging in the practice of resale price maintenance to which the application relates; or
-- (b) the act or conduct to which the application relates—
+- (a) entry into the contract or arrangement, or arriving at the understanding:
+- (b) giving, or requiring the giving of, the covenant:
+- (c) giving effect to the provision of the contract, arrangement, understanding, or covenant:
+- (d) engaging in the practice of resale price maintenance:
+- (e) the act or conduct.
 
-as the case may be, will in all the circumstances result, or be likely to result, in such a benefit to the public that—
-
-- (c) the engaging in the practice should be permitted; or
-- (d) the act or conduct should be permitted.
+(9) For the purposes of [section 58(6B) to (6D)](#DLM89031) and subsection (8)(a) to (c), it is not necessary for the Commission to determine whether a particular provision is in fact a cartel provision, providing there are reasonable grounds for believing that it might be.
 
 Trade Practices Act 1974 s 90(1), (2), (4), (5), (6), (7), (8) (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 61(1A): inserted, on 15 August 2017, by [section 15(1)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM5188704) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 61(1): amended, on 5 April 2023, by [section 29(1)](../2022/11-commerce-amendment-act-2022.md#LMS412152) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 61(3): amended, on 5 April 2023, by [section 29(1)](../2022/11-commerce-amendment-act-2022.md#LMS412152) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 61(4): amended, on 5 April 2023, by [section 29(1)](../2022/11-commerce-amendment-act-2022.md#LMS412152) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 61(5): amended, on 5 April 2023, by [section 29(1)](../2022/11-commerce-amendment-act-2022.md#LMS412152) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 61(6): amended, on 5 April 2023, by [section 29(1)](../2022/11-commerce-amendment-act-2022.md#LMS412152) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 61(6): amended, on 5 April 2023, by [section 29(2)](../2022/11-commerce-amendment-act-2022.md#LMS412152) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 61(6): amended, on 15 August 2017, by [section 15(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM5188704) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
-- Section 61(6): amended, on 1 July 1990, by [section 21(1)](../1990/41-commerce-amendment-act-1990.md#DLM210475) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 61(6)(d): amended, on 5 April 2023, by [section 29(3)](../2022/11-commerce-amendment-act-2022.md#LMS412152) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 61(6)(e): inserted, on 5 April 2023, by [section 29(4)](../2022/11-commerce-amendment-act-2022.md#LMS412152) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 61(6A): inserted, on 2 September 1996, by section 4 of the Commerce Amendment Act 1996 (1996 No 113).
 - Section 61(7): repealed, on 15 August 2017, by [section 32(2)(a)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
-- Section 61(8): added, on 1 July 1990, by [section 21(3)](../1990/41-commerce-amendment-act-1990.md#DLM210475) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 61(8): replaced, on 5 April 2023, by [section 29(5)](../2022/11-commerce-amendment-act-2022.md#LMS412152) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 61(9): inserted, on 5 April 2023, by [section 29(5)](../2022/11-commerce-amendment-act-2022.md#LMS412152) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -6427,13 +6553,21 @@ Sections 65AA to 65AE are repealed six months after the expiry or revocation of 
 
 #### 65A Commission may give clearances relating to cartel provisions
 
-(1) A person who proposes to enter into a contract or arrangement, or arrive at an understanding, that contains, or may contain, a cartel provision may apply to the Commission for a clearance under this section.
+(1) A person who proposes to do any of the following may apply to the Commission for a clearance under this section:
+
+- (a) enter into a contract or an arrangement that contains, or may contain, a cartel provision:
+- (b) arrive at an understanding that contains, or may contain, a cartel provision:
+- (c) give, or require the giving of, a covenant that contains, or may contain, a cartel provision.
 
 (2) The Commission must give a clearance under this section if it is satisfied that—
 
-- (a) the applicant and any other party to the proposed contract, arrangement, or understanding are or will be involved in a collaborative activity; and
-- (b) every cartel provision in the contract, arrangement, or understanding is reasonably necessary for the purpose of the collaborative activity; and
-- (c) entering into the contract or arrangement, or arriving at the understanding, or giving effect to any provision of the contract, arrangement, or understanding, will not have, or would not be likely to have, the effect of substantially lessening competition in a market.
+- (a) the applicant and any other party to the proposed contract, arrangement, understanding, or covenant are or will be involved in a collaborative activity; and
+- (b) every cartel provision in the contract, arrangement, understanding, or covenant is reasonably necessary for the purpose of the collaborative activity; and
+- (c) the following will not have, or would not be likely to have, the effect of substantially lessening competition in a market:
+  - (i) entering into the contract or arrangement:
+  - (ii) arriving at the understanding:
+  - (iii) giving, or requiring the giving of, the covenant:
+  - (iv) giving effect to any provision of the contract, arrangement, understanding, or covenant.
 
 (3) For the purpose of subsection (2), it is not necessary for the Commission to determine whether a particular provision is in fact a cartel provision, providing there are reasonable grounds for believing it might be.
 
@@ -6442,6 +6576,10 @@ Sections 65AA to 65AE are repealed six months after the expiry or revocation of 
 <details><summary>Amendment history</summary>
 
 - Section 65A: inserted, on 15 August 2017, by [section 17](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090061) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 65A(1): replaced, on 5 April 2023, by [section 33(1)](../2022/11-commerce-amendment-act-2022.md#LMS438213) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 65A(2)(a): amended, on 5 April 2023, by [section 33(2)](../2022/11-commerce-amendment-act-2022.md#LMS438213) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 65A(2)(b): amended, on 5 April 2023, by [section 33(2)](../2022/11-commerce-amendment-act-2022.md#LMS438213) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 65A(2)(c): replaced, on 5 April 2023, by [section 33(3)](../2022/11-commerce-amendment-act-2022.md#LMS438213) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -6451,13 +6589,19 @@ Sections 65AA to 65AE are repealed six months after the expiry or revocation of 
 
 The effect of a clearance given under [section 65A](#DLM7415570) is that—
 
-- (a) a party to the contract, arrangement, or understanding to which the clearance relates does not contravene [section 27](#DLM88263) or [30](#DLM88271) by entering into the contract or arrangement, or arriving at the understanding; and
-- (b) a person does not contravene [section 27](#DLM88263) or [30](#DLM88271) by giving effect to any cartel provision in the contract, arrangement, or understanding to which the clearance relates; and
-- (c) [section 30C(1)](#DLM7416028) does not apply to any cartel provision in the contract, arrangement, or understanding.
+- (a) a party to the contract, arrangement, understanding, or covenant to which the clearance relates does not contravene [section 27](#DLM88263), [28](#DLM88264), [30](#DLM88271), [36](#DLM88281), or [36A](#DLM88284) by entering into the contract or arrangement, or arriving at the understanding , or giving, or requiring the giving of, the covenant; and
+- (b) a person does not contravene [section 27](#DLM88263), [28](#DLM88264), [30](#DLM88271), [36](#DLM88281), or [36A](#DLM88284) by giving effect to any cartel provision in the contract, arrangement, understanding, or covenant to which the clearance relates; and
+- (c) [section 30C(1)](#DLM7416028) does not apply to any cartel provision in the contract, arrangement, understanding, or covenant.
 
 <details><summary>Amendment history</summary>
 
 - Section 65B: inserted, on 15 August 2017, by [section 17](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090061) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 65B(a): amended, on 5 April 2023, by [section 34(1)](../2022/11-commerce-amendment-act-2022.md#LMS440927) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 65B(a): amended, on 5 April 2023, by [section 34(2)](../2022/11-commerce-amendment-act-2022.md#LMS440927) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 65B(a): amended, on 5 April 2023, by [section 34(3)](../2022/11-commerce-amendment-act-2022.md#LMS440927) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 65B(b): amended, on 5 April 2023, by [section 34(1)](../2022/11-commerce-amendment-act-2022.md#LMS440927) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 65B(b): amended, on 5 April 2023, by [section 34(2)](../2022/11-commerce-amendment-act-2022.md#LMS440927) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 65B(c): amended, on 5 April 2023, by [section 34(1)](../2022/11-commerce-amendment-act-2022.md#LMS440927) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -6586,11 +6730,12 @@ The effect of a clearance given under [section 65A](#DLM7415570) is that—
 
 #### 69 Effect of clearance or authorisation
 
-Nothing in [section 27](#DLM88263), [47](#DLM88421), or [47A](#DLM7415526) applies to the acquisition of assets of a business or shares if the assets or shares are acquired in accordance with a clearance or an authorisation and while the clearance or authorisation is in force.
+Nothing in [section 27](#DLM88263), [36](#DLM88281), [36A](#DLM88284), [47](#DLM88421), or [47A](#DLM7415526) applies to the acquisition of assets of a business or shares if the assets or shares are acquired in accordance with a clearance or an authorisation and while the clearance or authorisation is in force.
 
 <details><summary>Amendment history</summary>
 
 - Section 69: substituted, on 1 January 1991, by [section 23](../1990/41-commerce-amendment-act-1990.md#DLM210477) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 69: amended, on 5 April 2023, by [section 35](../2022/11-commerce-amendment-act-2022.md#LMS412153) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 69: amended, on 15 August 2017, by [section 19](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335537) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 
 </details>
@@ -7242,7 +7387,8 @@ Trade Practices Act 1974 ss 76, 77 (Aust)
 The court may make an order that a person must not, without the leave of the court, be a director or promoter of, or in any way, either directly or indirectly, be concerned or take part in the management of, a body corporate for a period not exceeding 5 years as may be specified in the order, if the court is satisfied on the application of the Commission that the person has, in contravention of [section 30](#DLM88271),—
 
 - (a) entered into a contract or arrangement, or has arrived at an understanding, that contains a cartel provision; or
-- (b) given effect to a contract, arrangement, or understanding that contains a cartel provision.
+- (ab) given, or required the giving of, a covenant that contains a cartel provision; or
+- (b) given effect to a contract, arrangement, understanding, or covenant that contains a cartel provision.
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 
@@ -7251,7 +7397,9 @@ The court may make an order that a person must not, without the leave of the cou
 - Section 80C: inserted, on 26 May 2001, by [section 18](../2001/32-commerce-amendment-act-2001.md#DLM92288) of the Commerce Amendment Act 2001 (2001 No 32).
 - Section 80C: amended, on 15 August 2017, by [section 24(1)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090074) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 80C(a): replaced, on 15 August 2017, by [section 24(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090074) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 80C(ab): inserted, on 5 April 2023, by [section 36(1)](../2022/11-commerce-amendment-act-2022.md#LMS438226) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 80C(b): replaced, on 15 August 2017, by [section 24(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090074) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 80C(b): amended, on 5 April 2023, by [section 36(2)](../2022/11-commerce-amendment-act-2022.md#LMS438226) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 80C(c): repealed, on 15 August 2017, by [section 24(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090074) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 80C(d): repealed, on 15 August 2017, by [section 24(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090074) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 
@@ -7369,6 +7517,9 @@ Trade Practices Act 1974 s 82 (Aust)
 - (a) the person,—
   - (i) in contravention of [section 30(1)(a)](#DLM88271), enters into a contract or arrangement, or arrives at an understanding, that contains a cartel provision; and
   - (ii) intends, at that time, to engage in price fixing, restricting output, or market allocating; or
+- (ab) the person,—
+  - (i) in contravention of [section 30(1)(ab)](#DLM88271), gives, or requires the giving of, a covenant that contains a cartel provision; and
+  - (ii) intends, at the time the person gives or requires the giving of the covenant, to engage in price fixing, restricting output, or market allocating; or
 - (b) the person,—
   - (i) in contravention of [section 30(1)(b)](#DLM88271), gives effect to a cartel provision; and
   - (ii) intends, at the time the cartel provision is given effect to, to engage in price fixing, restricting output, or market allocating.
@@ -7382,11 +7533,13 @@ Trade Practices Act 1974 s 82 (Aust)
   - (i) if it can be readily ascertained and if the court is satisfied that the offence occurred in the course of producing a commercial gain, 3 times the value of any commercial gain resulting from the contravention; or
   - (ii) if the commercial gain cannot be readily ascertained, 10% of the turnover of the person and all its interconnected bodies corporate (if any) in each accounting period in which the contravention occurred.
 
-(4) *See* the exceptions set out in Part 2, which relate to conduct that would otherwise contravene [section 30(1)(a) or (b)](#DLM88271).
+(4) *See* the exceptions set out in Part 2, which relate to conduct that would otherwise contravene [section 30(1)(a), (ab), or (b)](#DLM88271).
 
 <details><summary>Amendment history</summary>
 
 - Section 82B: inserted, on 8 April 2021, by [section 4](../2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md#LMS11566) of the Commerce (Criminalisation of Cartels) Amendment Act 2019 (2019 No 9).
+- Section 82B(1)(ab): inserted, on 5 April 2023, by [section 37(1)](../2022/11-commerce-amendment-act-2022.md#LMS514895) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 82B(4): amended, on 5 April 2023, by [section 37(2)](../2022/11-commerce-amendment-act-2022.md#LMS514895) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -7929,10 +8082,10 @@ Trade Practices Act 1974 s 80(3), (4), (5) (Aust)
 - (b) cancelling the contract:
 - (c) requiring any person who is a party to the contract to make restitution or pay compensation to any other person who is a party to the contract.
 
-(3) Where a covenant is given in contravention of this Act, or as the case may be, the enforcement of the terms of a covenant would contravene this Act, the court may, in any proceedings under this Part, or on application made for the purpose by a person who, but for [section 28(4)](#DLM88264) would be bound by or entitled to the benefit of the covenant or any person claiming through or under any such person, make an order—
+(3) Where a covenant is given in contravention of this Act, or as the case may be, the enforcement of the terms of a covenant would contravene this Act, the court may, in any proceedings under this Part, or on application made for the purpose by a party to the covenant or any person claiming through or under any such person, make an order—
 
 - (a) varying the covenant, in such manner as it thinks fit, not being a manner inconsistent with the provisions of this Act:
-- (b) requiring any person who, but for [section 28(4)](#DLM88264) would be bound by or entitled to the benefit of the covenant to make restitution or pay compensation to any other person who, but for section 28(4) would be bound by or entitled to the benefit of the covenant.
+- (b) requiring any party to the covenant to make restitution or pay compensation to any other person who, but for section 28(4) would be bound by or entitled to the benefit of the covenant.
 
 (4) Nothing in subsection (2) or subsection (3) shall prevent any proceedings being instituted or commenced under this Part.
 
@@ -7946,6 +8099,8 @@ Trade Practices Act 1974 s 87(1)(a) (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 89(3): amended, on 5 April 2023, by [section 39](../2022/11-commerce-amendment-act-2022.md#LMS440908) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 89(3)(b): amended, on 5 April 2023, by [section 39](../2022/11-commerce-amendment-act-2022.md#LMS440908) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 89(5): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 89(7): added, on 14 October 2008, by [section 16](../2008/70-commerce-amendment-act-2008.md#DLM1432033) of the Commerce Amendment Act 2008 (2008 No 70).
 
@@ -8022,7 +8177,7 @@ The following persons may exercise the right of appeal pursuant to [section 91](
 - (b) in the case of an appeal against a determination of the Commission revoking or amending an authorisation pursuant to [section 65(1)](#DLM89056) or revoking an authorisation and substituting a further authorisation pursuant to that subsection, the person to whom the authorisation was granted:
 - (ba) in the case of an appeal against a determination of the Commission under [section 65A](#DLM7415570),—
   - (i) the person who applied for the clearance; and
-  - (ii) any other person who is a party to the contract, arrangement, or understanding to which the application for clearance relates:
+  - (ii) any other person who is a party to the contract, arrangement, understanding, or covenant to which the application for clearance relates:
 - (c) in the case of an appeal against a determination of the Commission under [section 66](#DLM89059) in relation to a notice seeking a clearance,—
   - (i) the person who sought the clearance; and
   - (ii) any person whose assets, or the shares in which, are proposed to be acquired pursuant to the clearance:
@@ -8035,6 +8190,7 @@ The following persons may exercise the right of appeal pursuant to [section 91](
 - Section 92: amended, on 15 August 2017, by [section 32(2)(d)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 92(a): replaced, on 15 August 2017, by [section 28(1)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090090) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 92(ba): inserted, on 15 August 2017, by [section 28(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090090) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 92(ba)(ii): amended, on 5 April 2023, by [section 40](../2022/11-commerce-amendment-act-2022.md#LMS440930) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 92(c): replaced, on 15 August 2017, by [section 28(3)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090090) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 92(d): substituted, on 14 October 2008, by [section 18](../2008/70-commerce-amendment-act-2008.md#DLM1432035) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 92(e): repealed, on 14 October 2008, by [section 18](../2008/70-commerce-amendment-act-2008.md#DLM1432035) of the Commerce Amendment Act 2008 (2008 No 70).
@@ -9356,14 +9512,17 @@ Former [sections 74A to 74C](#DLM89406) remain in force for the purposes of allo
 
 #### 12 Application of provisions after repeal
 
-For the purposes of an application that is made during the epidemic period, [sections 65AA to 65AD](#LMS348997) continue to apply as if they remained in force, despite their repeal by [section 65AE](#LMS349038), to the application including in relation to—
+(1) For the purposes of an application that is made during the epidemic period, [sections 65AA to 65AD](#LMS348997) continue to apply as if they remained in force, despite their repeal by [section 65AE](#LMS349038), to the application including in relation to—
 
 - (a) any authorisation or provisional authorisation granted on the application:
 - (b) any appeal in relation to a determination of the Commission on the application.
 
+(2) Subclause (1) applies on and after [section 65AE](#LMS349038) repeals [sections 65AA to 65AD](#LMS348997). If the epidemic period, as defined in [section 65AA(1)](#LMS348997), ends on the date on which [section 24](../2022/11-commerce-amendment-act-2022.md#LMS412147) of the Commerce Amendment Act 2022 comes into force, *see* [clause 20](#LMS832952).
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 12: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 1AA clause 12(2): inserted, on 5 April 2023, by [section 48(2)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -9478,6 +9637,154 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 17: inserted, on 5 October 2022, by [section 48(2)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS832922"></a>
+
+#### 18 Application of cartel prohibition to covenants in force before commencement date
+
+During the 1-year transitional period, nothing in [section 30(1)(b)](#DLM88271) applies in relation to a covenant that is given, or required to be given, before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 18: inserted, on 5 April 2023, by [section 48(3)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS832951"></a>
+
+#### 19 Application of sections 36 and 36A to contracts, arrangements, understandings, and covenants in force before commencement date
+
+[Sections 36](#DLM88281) and [36A](#DLM88284) apply to conduct that gives effect to a contract, arrangement, understanding, or covenant whether—
+
+- (a) the contract or arrangement was entered into before, on, or after the commencement date; or
+- (b) the understanding was arrived at before, on, or after the commencement date; or
+- (c) the covenant was given, or required to be given, before, on, or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 19: inserted, on 5 April 2023, by [section 48(3)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS832952"></a>
+
+#### 20 Conduct authorised before sections 36 and 36A replaced continues to be authorised
+
+(1) Nothing in [section 36](#DLM88281) or [36A](#DLM88284) applies to any conduct—
+
+- (a) to which former Part 2 applied; and
+- (b) that, before the commencement date, was authorised under the former Part 5.
+
+(2) Nothing in [section 36](#DLM88281) or [36A](#DLM88284) applies to any conduct—
+
+- (a) to which former Part 2 applied; and
+- (b) in respect of which an application for an authorisation under the former Part 5 was—
+  - (i) made before the commencement date; and
+  - (ii) approved on or after the commencement date.
+
+(3) *See* former sections 36(1) and 36A(1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 20: inserted, on 5 April 2023, by [section 48(3)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS832953"></a>
+
+#### 21 Application of former section 45 to existing statutory intellectual property rights
+
+Despite its repeal, former [section 45(1)(b)](#DLM88410) continues to apply during the 1-year transitional period in relation to a contract, arrangement, or understanding that was—
+
+- (a) described in former [section 45(1)(a)](#DLM88410); and
+- (b) entered into, or arrived at, before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 21: inserted, on 5 April 2023, by [section 48(3)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS832954"></a>
+
+#### 22 Sections 58A, 58B, and 59 apply to existing authorisations
+
+[Sections 58A,](#DLM89033) [58B](#DLM89035), and [59](#DLM89037) apply to an authorisation granted by the Commission under former section 58 before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 22: inserted, on 5 April 2023, by [section 48(3)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS832955"></a>
+
+#### 23 Savings provisions if epidemic period under sections 65AA to 65AD ended by Amendment Act
+
+(1) This clause applies if the epidemic period, as defined in [section 65AA(1)](#LMS348997), ends on the date on which [section 24](../2022/11-commerce-amendment-act-2022.md#LMS412147) of the Amendment Act comes into force (*see* [section 65AA(1)(b)(ii)](#LMS348997).
+
+(2) If this clause applies, it applies in relation to the following applications for an authorisation that are made on or after the date on which the epidemic period ends but before the close of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked:
+
+- (a) an application for an authorisation under [section 58(1), (2), or (6B)](#DLM89031):
+- (b) an application for an authorisation under [section 58(6D)](#DLM89031) that relates to giving effect to a provision of a contract, arrangement, or understanding that is, or may be, a cartel provision.
+
+(3) Despite [section 60(1)](#DLM89044), the Commission may, in its discretion, waive all or part of any fee payable for the application.
+
+(4) Despite [section 61(5)](#DLM89045), the Commission may, in its discretion, determine the application without complying with [section 62](#DLM89050).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 23: inserted, on 5 April 2023, by [section 48(3)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS832956"></a>
+
+#### 24 Section 65B applies to existing clearances
+
+[Section 65B](#DLM7415573) applies to a clearance given by the Commission under former section 65A before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 24: inserted, on 5 April 2023, by [section 48(3)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS832957"></a>
+
+#### 25 Section 69 applies to existing clearances and authorisations
+
+[Section 69](#DLM89070) applies in relation to a clearance or an authorisation whether the clearance was given, or the authorisation was granted, before, on, or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 25: inserted, on 5 April 2023, by [section 48(3)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS832958"></a>
+
+#### 26 Court may make order in relation to covenant only if given on or after commencement date
+
+[Section 80C](#DLM89460) applies to a covenant only if the covenant is given, or required to be given, on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 26: inserted, on 5 April 2023, by [section 48(3)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS832959"></a>
+
+#### 27 Offence under section 82B(1)(b) does not apply in relation to covenants given before commencement date
+
+[Section 82B(1)(b)](#LMS485452) does not apply to a person who gives effect to a cartel provision in a covenant given, or required to be given, before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 27: inserted, on 5 April 2023, by [section 48(3)](../2022/11-commerce-amendment-act-2022.md#LMS412156) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -9928,8 +10235,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Plant Variety Rights Act 2022 (2022 No 61): [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274)
-
 Electricity Industry Amendment Act 2022 (2022 No 46): [section 52](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
@@ -9970,8 +10275,6 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [se
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
-Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
-
 [Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2013](../../../secondary-legislation/pco-drafted/2013/145-commerce-part-4-regulationgas-pipeline-services-order-2013.md#DLM5141105) (SR 2013/145)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
@@ -10004,8 +10307,6 @@ Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcar
 
 [Commerce Amendment Act 2003](../2003/32-commerce-amendment-act-2003.md#DLM198398) (2003 No 32)
 
-Trade Marks Act 2002 (2002 No 49): [section 201](../2002/49-trade-marks-act-2002.md#DLM165256)
-
 Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
 
 [Commerce Amendment Act 2001](../2001/32-commerce-amendment-act-2001.md#DLM92214) (2001 No 32)
@@ -10013,10 +10314,6 @@ Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-r
 New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
 Commerce Amendment Act 1996 (1996 No 113)
-
-Copyright Act 1994 (1994 No 143): [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117)
-
-Layout Designs Act 1994 (1994 No 116): [section 42(1)](../1994/116-layout-designs-act-1994.md#DLM342184)
 
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
 
