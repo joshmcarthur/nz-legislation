@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2022
+**Version as at:** 5 April 2023
 
 **Assent:** 4 October 2021
 
@@ -123,6 +123,8 @@ In this Act, unless the context otherwise requires,—
 
 **approved form** means a form provided by Taumata Arowai
 
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
+
 **backflow** means the unplanned reversal of flow of water or mixtures of water and contaminants into the water supply system
 
 **backflow prevention device** means a device that prevents backflow
@@ -136,6 +138,8 @@ In this Act, unless the context otherwise requires,—
 **compliance rules** means compliance rules made under [section 49](#LMS374729)
 
 **consumer** means a person who consumes or uses drinking water supplied by a drinking water supplier
+
+**coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
 
 **council-controlled organisation** has the meaning given to it by [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002
 
@@ -261,6 +265,13 @@ In this Act, unless the context otherwise requires,—
 - (c) an organisation or individual involved in the operation of a wastewater network if the organisation or individual is authorised or included on a register in accordance with regulations made under [section 200](#LMS374944)
 
 **water carrier** means a drinking water supplier that transports drinking water (other than by reticulation) for the purpose of supplying it to consumers or another drinking water supplier.
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 **coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
 
 ### Key terms
 
@@ -4857,6 +4868,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Water Services Entities Act 2022 (2022 No 77): [sections 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md), [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md)
 
