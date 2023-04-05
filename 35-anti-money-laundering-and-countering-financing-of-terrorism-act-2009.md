@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 5 April 2023
 
 **Assent:** 16 October 2009
 
@@ -2248,6 +2248,35 @@ Publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#
 
 (5) If an application for a pecuniary penalty against a person has been made under this Act, a court must, in determining whether to impose a pecuniary penalty, have regard to any code of practice in force under [section 64(6)](#DLM2140928) at the time the person engaged in conduct that constituted the relevant civil liability act.
 
+<a id="LMS830135"></a>
+
+### Subpart 5A Cash transactions above applicable threshold value
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5A: inserted, on 5 April 2023, by [section 27](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754081) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+
+</details>
+
+<a id="LMS830134"></a>
+
+#### 67A Prohibition on certain cash transactions
+
+A person who is in trade must not buy or sell any of the following articles by way of a cash transaction or a series of related cash transactions, if the total value of that transaction or those transactions is equal to or above the applicable threshold value:
+
+- (a) jewellery:
+- (b) watches:
+- (c) gold, silver, or other precious metals:
+- (d) diamonds, sapphires, or other precious stones:
+- (e) motor vehicles (within the meaning of [section 6(1)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188116) of the Motor Vehicle Sales Act 2003):
+- (f) ships (within the meaning of [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994).
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: inserted, on 5 April 2023, by [section 27](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754081) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+
+</details>
+
 <a id="DLM2140932"></a>
 
 ### Subpart 6 Cross-border transportation of cash
@@ -2426,11 +2455,13 @@ In this Part, a **civil liability act** occurs when a reporting entity fails to 
 - (da) fails to report transactions in accordance with [subpart 2A](#DLM7325022) of Part 2:
 - (e) fails to keep records in accordance with the requirements of [subpart 3](#DLM2140903) of Part 2:
 - (f) fails to establish, implement, or maintain an AML/CFT programme:
-- (g) fails to ensure that its branches and subsidiaries comply with the relevant AML/CFT requirements.
+- (g) fails to ensure that its branches and subsidiaries comply with the relevant AML/CFT requirements:
+- (h) enters into cash transactions in relation to certain items in breach of [section 67A](#LMS830134).
 
 <details><summary>Amendment history</summary>
 
 - Section 78(da): inserted, on 1 July 2017, by [section 11](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602228) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 78(h): inserted, on 5 April 2023, by [section 28](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754082) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 
 </details>
 
@@ -2574,7 +2605,7 @@ The powers in [sections 85](#DLM2140962) to [89](#DLM2140966) are in addition to
 - (a) in the case of an individual, $100,000; and
 - (b) in the case of a body corporate or partnership, $1 million.
 
-(3) For a civil liability act specified in [section 78(a), (da), (e), or (f)](#DLM2140950), the maximum amount of a pecuniary penalty under this Act is,—
+(3) For a civil liability act specified in [section 78(a), (da), (e), (f), or (h)](#DLM2140950), the maximum amount of a pecuniary penalty under this Act is,—
 
 - (a) in the case of an individual, $200,000; and
 - (b) in the case of a body corporate or partnership, $2 million.
@@ -2589,6 +2620,7 @@ The powers in [sections 85](#DLM2140962) to [89](#DLM2140966) are in addition to
 <details><summary>Amendment history</summary>
 
 - Section 90(2)(b): amended, on 8 September 2018, by [section 7(1)](../2018/27-statutes-amendment-act-2018.md#LMS15913) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 90(3): amended, on 5 April 2023, by [section 29](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754083) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 - Section 90(3): amended, on 1 July 2017, by [section 12](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602229) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 90(3)(b): amended, on 8 September 2018, by [section 7(2)](../2018/27-statutes-amendment-act-2018.md#LMS15913) of the Statutes Amendment Act 2018 (2018 No 27).
 
@@ -2839,11 +2871,12 @@ A person commits an offence if, without reasonable excuse, the person provides i
 
 #### 104 Time limit for prosecution of offences relating to non-compliance with AML/CFT requirements
 
-Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence under any of [sections 101 to 103](#DLM2140983) of this Act ends on the date that is 3 years after the date on which the offence was committed.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence under [section 101](#DLM2140983), [102](#DLM2140984), [103](#DLM2140985), or [105A](#LMS830205) of this Act ends on the date that is 3 years after the date on which the offence was committed.
 
 <details><summary>Amendment history</summary>
 
 - Section 104: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 104: amended, on 5 April 2023, by [section 30](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754084) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 
 </details>
 
@@ -2869,6 +2902,33 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 - Section 105(1)(b): amended, on 8 September 2018, by [section 9(1)](../2018/27-statutes-amendment-act-2018.md#LMS15921) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 105(2)(b): amended, on 8 September 2018, by [section 9(2)](../2018/27-statutes-amendment-act-2018.md#LMS15921) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
+
+### Offence relating to cash transactions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 April 2023, by [section 31](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754087) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+
+</details>
+
+<a id="LMS830205"></a>
+
+#### 105A Contravention of section 67A
+
+(1) A person commits an offence who contravenes [section 67A](#LMS830134).
+
+(2) A person who commits an offence under subsection (1) is liable, on conviction, to,—
+
+- (a) in the case of an individual, either or both of the following:
+  - (i) a term of imprisonment of not more than 2 years:
+  - (ii) a fine of up to $300,000; and
+- (b) in the case of a body corporate or partnership, a fine of up to $5 million.
+
+<details><summary>Amendment history</summary>
+
+- Section 105A: inserted, on 5 April 2023, by [section 31](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754087) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 
 </details>
 
@@ -4575,6 +4635,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Criminal Activity Intervention Legislation Act 2023 (2023 No 7): [Part 4](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754088)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 4](../2022/75-statutes-amendment-act-2022.md#LMS600045)
 
