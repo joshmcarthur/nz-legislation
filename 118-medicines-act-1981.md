@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 5 April 2023
 
 **Assent:** 23 October 1981
 
@@ -94,6 +94,8 @@ but does not include any preparation, substance, or product which is used primar
 
 **approved laboratory** means a laboratory approved by the Minister by notice for the purposes of this Act
 
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
+
 **authorised prescriber** means—
 
 - (a) a nurse practitioner; or
@@ -122,6 +124,8 @@ and includes the normal accessories and equipment of the container, when importe
 **container**, in relation to a medicine or medical device, means the bottle, jar, box, packet, or other receptacle that contains or is to contain it, not being a capsule, cachet, or other article in which the medicine or device is or is to be administered; and where any such receptacle is or is to be contained in another such receptacle, includes the former but does not include the latter receptacle
 
 **controlled drug** has the same meaning as in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
+
+**Coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
 
 **cosmetic** means any substance or mixture of substances used or represented for use for the purpose of beautifying, improving, protecting, altering, or cleansing the hair, skin, or complexion of human beings; and includes—
 
@@ -317,8 +321,10 @@ and **sale** has a corresponding meaning
 - Section 2(1) **animal remedy**: substituted, on 2 July 2001, by [section 85](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415183) of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
 - Section 2(1) **approved laboratory**: inserted, on 1 July 1992, by [section 2(2)](../1992/50-medicines-amendment-act-1992.md#DLM266220) of the Medicines Amendment Act 1992 (1992 No 50).
 - Section 2(1) **approved laboratory**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) **authorised prescriber**: replaced, on 1 July 2014, by [section 4(1)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **controlled drug**: inserted, on 22 October 2003, by [section 3(1)](../2003/84-medicines-amendment-act-no-3-2003.md#DLM217675) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 2(1) **Coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) **Customs** or **the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **Customs** or **the Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **delegated prescriber**: inserted, on 1 July 2014, by [section 4(6)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
@@ -740,7 +746,7 @@ The Minister shall provide every committee appointed under [section 8](#DLM55016
 
 (4) There may be paid out of money appropriated by Parliament for the purpose to any person appointed under subsection (2) such remuneration as may be fixed by the Director-General.
 
-(5) No person appointed under subsection (2) shall be deemed by reason of that appointment to be employed in the service of Her Majesty the Queen for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(5) No person appointed under subsection (2) shall be deemed by reason of that appointment to be employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 1960 No 97 s 7; 1969 No 7 s 19; 1979 No 27 s 9
 
@@ -751,6 +757,7 @@ The Minister shall provide every committee appointed under [section 8](#DLM55016
 - Section 15(2): substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 15(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(4): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 15(5): editorial change made by the PCO, on 5 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 15(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -4680,6 +4687,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 [Medicines Amendment Act 2022](../2022/31-medicines-amendment-act-2022.md#LMS703425) (2022 No 31)
 
