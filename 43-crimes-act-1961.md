@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2021
+**Version as at:** 5 April 2023
 
 **Assent:** 1 November 1961
 
@@ -2346,7 +2346,7 @@ In this Part, unless the context otherwise requires,—
 
 **bribe** means any money, valuable consideration, office, or employment, or any benefit, whether direct or indirect
 
-**judicial officer** means a Judge of any court, or a District Court Judge, Coroner, Justice of the Peace, or Community Magistrate, or any other person holding any judicial office, or any person who is a member of any tribunal authorised by law to take evidence on oath
+**judicial officer** means a Judge of any court, or a District Court Judge, Coroner, associate coroner, Justice of the Peace, or Community Magistrate, or any other person holding any judicial office, or any person who is a member of any tribunal authorised by law to take evidence on oath
 
 **law enforcement officer** means any constable, or any person employed in the detection or prosecution or punishment of offenders
 
@@ -2356,6 +2356,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 99 **judicial officer**: amended, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 99 **judicial officer**: amended, on 30 June 1998, by [section 4](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428122) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
 - Section 99 **judicial officer**: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 99 **official**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -7496,14 +7497,35 @@ Every one is liable to imprisonment for a term not exceeding 10 years who contam
 
 <a id="DLM330792"></a>
 
-#### 308 Threatening acts
+#### 308 Threatening acts in relation to dwellinghouses and persons in dwellinghouses
 
 Every one is liable to imprisonment for a term not exceeding 3 years who, with intent to intimidate or annoy any person,—
 
 - (a) breaks or damages or threatens to break or damage any dwellinghouse; or
-- (b) by the discharge of firearms or otherwise, alarms or attempts to alarm any person in any dwellinghouse.
+- (b) by threatening behaviour, alarms or attempts to alarm any person in a dwellinghouse.
 
 1908 No 32 ss 344, 345
+
+<details><summary>Amendment history</summary>
+
+- Section 308 heading: replaced, on 5 April 2023, by [section 4(1)](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754015) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+- Section 308(b): replaced, on 5 April 2023, by [section 4(2)](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754015) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+
+</details>
+
+<a id="LMS834283"></a>
+
+#### 308A Discharging firearm to intimidate
+
+(1) A person commits an offence who discharges a firearm intending to intimidate 1 or more other persons.
+
+(2) A person who is convicted of an offence under subsection (1) is liable to a term of imprisonment not exceeding 5 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 308A: inserted, on 5 April 2023, by [section 5](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754017) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+
+</details>
 
 <a id="DLM330793"></a>
 
@@ -10601,6 +10623,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
+
+Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart 1](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754018)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
