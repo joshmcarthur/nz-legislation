@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2022-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2022
+**Version as at:** 5 April 2023
 
 **Assent:** 29 August 2006
 
@@ -171,6 +171,10 @@ In performing or exercising a function, power, or duty, a coroner must have rega
 
 In this Act, unless the context otherwise requires,—
 
+**approved form** means a form approved and issued under [section 140B](#LMS834000)
+
+**associate coroner** means a person appointed under [section 104A](#LMS833293)
+
 **bodily sample**, in relation to a body,—
 
 - (a) means a sample or specimen (whether of a body part, or of any other thing that is in or on the body, or of both) taken from the body by a pathologist after the death of the person concerned; and so
@@ -327,6 +331,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 9 **approved form**: inserted, on 5 April 2023, by [section 4](../2023/8-coroners-amendment-act-2023.md#LMS737277) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 9 **associate coroner**: inserted, on 5 April 2023, by [section 4](../2023/8-coroners-amendment-act-2023.md#LMS737277) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 9 **body** paragraph (b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 9 **chief coroner**: replaced, on 21 July 2016, by [section 7(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **death**: amended, on 21 July 2016, by [section 7(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
@@ -410,6 +416,18 @@ This Act is subject to [section 19](../2004/59-visiting-forces-act-2004.md#DLM30
 
 1988 No 111 [s 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
+<a id="LMS834007"></a>
+
+#### 11A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM378304) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 5 April 2023, by [section 32](../2023/8-coroners-amendment-act-2023.md#LMS737316) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
+
 <a id="DLM377529"></a>
 
 #### 12 Act binds the Crown
@@ -420,13 +438,13 @@ This Act binds the Crown.
 
 #### 12A Transitional and savings provisions relating to amendments to this Act
 
-[Schedule 1](#DLM378304) contains transitional and savings provisions relating to amendments made to this Act that affect this Act’s other provisions (*see* [section 143A](#DLM6907455)).
-
 <details><summary>Amendment history</summary>
 
-- Section 12A: inserted, on 21 July 2016, by [section 9](../2016/29-coroners-amendment-act-2016.md#DLM6549808) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 12A: repealed, on 5 April 2023, by [section 33](../2023/8-coroners-amendment-act-2023.md#LMS737317) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM377530"></a>
 
@@ -520,7 +538,7 @@ This Act binds the Crown.
 
 (1) The responsible coroner must perform every part of the coroner's role in relation to a death.
 
-(2) However, a duty coroner may from time to time perform or exercise a function, duty, or power on behalf of the responsible coroner.
+(2) However, a duty coroner may from time to time perform or exercise the functions, powers, and duties of the responsible coroner, including (without limitation) deciding not to open an inquiry into a death.
 
 (3) In this section, **duty coroner** means a coroner who is, for the time being, authorised by the chief coroner to perform or exercise any function, duty, or power that—
 
@@ -530,6 +548,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 16: replaced, on 21 July 2016, by [section 12](../2016/29-coroners-amendment-act-2016.md#DLM6223458) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 16(2): replaced, on 5 April 2023, by [section 5](../2023/8-coroners-amendment-act-2023.md#LMS737278) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -1187,7 +1206,7 @@ In [section 38](#DLM377561) and this section,—
 
 (3) The coroner's authorisation must be—
 
-- (a) given by written notice in the prescribed form; and
+- (a) given by written notice in an approved form; and
 - (b) signed by the coroner.
 
 (4) A body whose release a coroner has authorised under this section may be released accordingly.
@@ -1197,6 +1216,7 @@ In [section 38](#DLM377561) and this section,—
 <details><summary>Amendment history</summary>
 
 - Section 42(1): amended, on 21 July 2016, by [section 28](../2016/29-coroners-amendment-act-2016.md#DLM6223477) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 42(3)(a): amended, on 5 April 2023, by [section 6](../2023/8-coroners-amendment-act-2023.md#LMS737279) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -1362,7 +1382,13 @@ In ascertaining whether the family members or other people to whom the body is t
 
 (2) If the request is not expressly confined to 1 or more specified parts or samples, it must be treated as seeking the return of all parts and samples retained in relation to the body concerned.
 
-(3) The request need not describe specifically or technically the part or sample, but must be in writing and may, but need not, be in a form approved for the purpose by the chief coroner.
+(3) The request need not describe specifically or technically the part or sample, but must be in writing and may, but need not, be in an approved form.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(3): amended, on 5 April 2023, by [section 7](../2023/8-coroners-amendment-act-2023.md#LMS763439) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
 
 <a id="DLM377587"></a>
 
@@ -1677,11 +1703,21 @@ In deciding whether to open and conduct an inquiry, a coroner must have regard t
 
 #### 64 Duties of coroner who decides not to open inquiry
 
-(1) A coroner who decides not to open an inquiry into a death must notify the Secretary, in the prescribed form, of the decision.
+(1) A coroner who decides not to open an inquiry into a death must notify the Secretary, in an approved form, of the decision.
 
-(2) The prescribed form must contain or have attached to it (as the case requires) the prescribed information (which must include the coroner's reasons for the decision).
+(2) An approved form must contain or have attached to it (as the case requires)—
 
-(3) The prescribed form must also be accompanied by a written statement as to the identity of the person concerned and that—
+- (a) the coroner’s reasons for the decision not to open an inquiry; and
+- (b) the cause of death to the extent known.
+
+(2A) The coroner may record the cause of death in an approved form as presumed natural causes without investigation if the coroner is satisfied that—
+
+- (a) the evidence gathered to date raises a presumption that the death is from natural causes; and
+- (b) no further investigation is required to discharge the coroner’s role under this Act.
+
+(2B) The coroner is not required to provide information regarding the circumstances of the death if the coroner considers there is no public interest in doing so.
+
+(3) An approved form must also be accompanied by a written statement as to the identity of the person concerned and that—
 
 - (a) is signed by the person making it; and
 - (b) shows that the person's signature has been witnessed either by a constable or by a person (not being a constable) the coroner authorised to witness that signature.
@@ -1690,6 +1726,11 @@ In deciding whether to open and conduct an inquiry, a coroner must have regard t
 
 <details><summary>Amendment history</summary>
 
+- Section 64(1): amended, on 5 April 2023, by [section 8(1)](../2023/8-coroners-amendment-act-2023.md#LMS737280) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 64(2): replaced, on 5 April 2023, by [section 8(2)](../2023/8-coroners-amendment-act-2023.md#LMS737280) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 64(2A): inserted, on 5 April 2023, by [section 8(2)](../2023/8-coroners-amendment-act-2023.md#LMS737280) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 64(2B): inserted, on 5 April 2023, by [section 8(2)](../2023/8-coroners-amendment-act-2023.md#LMS737280) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 64(3): amended, on 5 April 2023, by [section 8(3)](../2023/8-coroners-amendment-act-2023.md#LMS737280) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 64(3)(b): amended, on 21 July 2016, by [section 42](../2016/29-coroners-amendment-act-2016.md#DLM6549835) of the Coroners Amendment Act 2016 (2016 No 29).
 
 </details>
@@ -1720,10 +1761,16 @@ In deciding whether to open and conduct an inquiry, a coroner must have regard t
 
 #### 67 Chief coroner and Secretary to be notified of inquiry
 
-A coroner who opens an inquiry under any of [sections 60](#DLM377596), [62](#DLM377598), and [65](#DLM377801), or in accordance with an order under any of [sections 95 to 97](#DLM377840), must notify the following, in the prescribed form, that the inquiry has been opened:
+A coroner who opens an inquiry under any of [sections 60](#DLM377596), [62](#DLM377598), and [65](#DLM377801), or in accordance with an order under any of [sections 95 to 97](#DLM377840), must notify the following, in an approved form, that the inquiry has been opened:
 
 - (a) the chief coroner; and
 - (b) the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Section 67: amended, on 5 April 2023, by [section 9](../2023/8-coroners-amendment-act-2023.md#LMS737281) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
 
 <a id="DLM377805"></a>
 
@@ -1966,23 +2013,53 @@ If satisfied that it is in the interests of justice, decency, public order, or p
 
 <a id="DLM377819"></a>
 
-#### 77 Hearings on papers and chambers findings
+#### 77 Coroner may hold hearing on papers and make chambers findings
 
 (1) A coroner may, instead of holding an inquest, hold a hearing on the papers and make chambers findings if the coroner—
 
-- (a) gives notice to the persons specified in subsection (2) of the coroner's proposal to hold a hearing on the papers and make chambers findings; and
-- (b) has not, at the end of the period stated in the notice (which must be a period that the coroner considers reasonable in the circumstances), received any notification of an intention to give evidence, or cross-examine witnesses, in person.
+- (a) notifies interested parties of the coroner’s intention to hold a hearing on the papers and make chambers findings instead of holding an inquest; and
+- (b) allows a reasonable period for interested parties to make their views known to the coroner on whether—
+  - (i) an inquest should be held; or
+  - (ii) a hearing should proceed on the papers; and
+- (c) considers those views, among other relevant factors and information; and
+- (d) is satisfied that an inquest is not required for the discharge of the coroner’s role under this Act.
 
-(2) The persons to whom the coroner must give notice under subsection (1)(a) are—
-
-- (a) those persons who, under [section 76](#DLM377818), are persons from whom evidence is generally to be heard for the purposes of an inquiry; and
-- (b) those persons who, under [section 89](#DLM377832), are entitled to cross-examine witnesses at an inquest.
-
-(3) A coroner who has given notice under subsection (1)(a) must hold an inquest instead of holding a hearing on the papers and making chambers findings if he or she receives a notification of the kind referred to in subsection (1)(b).
+(2) This section does not apply to an associate coroner.
 
 <details><summary>Amendment history</summary>
 
-- Section 77: replaced, on 21 July 2016, by [section 48](../2016/29-coroners-amendment-act-2016.md#DLM6223509) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 77: replaced, on 5 April 2023, by [section 10](../2023/8-coroners-amendment-act-2023.md#LMS737283) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
+
+<a id="LMS833253"></a>
+
+#### 77A Associate coroner holds hearing on papers or refers death to chief coroner
+
+(1) An associate coroner may hold a hearing on the papers and make chambers findings if—
+
+- (a) the associate coroner considers an inquest may not be required, having considered the matters in [section 80(2)](#DLM377823); and
+- (b) the associate coroner notifies interested parties of the associate coroner’s intention to hold a hearing on the papers and make chambers findings rather than refer the death to the chief coroner; and
+- (c) the associate coroner allows a reasonable period for interested parties to make their views known to the associate coroner on whether—
+  - (i) an inquest should be held; or
+  - (ii) a hearing should proceed on the papers; and
+- (d) no interested party expresses the view that an inquest should be held.
+
+(2) If an interested party expresses the view that an inquest should be held, or the associate coroner considers an inquest may be required,—
+
+- (a) the associate coroner must refer the death to the chief coroner; and
+- (b) the chief coroner must assign the death to a coroner (but not to an associate coroner).
+
+(3) The coroner who is assigned the death must decide whether to hold an inquest or a hearing on the papers.
+
+(4) If interested parties have been consulted, the coroner who is assigned the death—
+
+- (a) must consider the views (if any) expressed by the parties, among other relevant factors and information; and
+- (b) is not required to reconsult interested parties if the coroner decides to proceed by way of a hearing on the papers and make chambers findings.
+
+<details><summary>Amendment history</summary>
+
+- Section 77A: inserted, on 5 April 2023, by [section 11](../2023/8-coroners-amendment-act-2023.md#LMS737285) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -2183,9 +2260,9 @@ A person who gives evidence at an inquest—
 - (a) intends to hold, or is holding, an inquest; and
 - (b) is satisfied that it is necessary or desirable to have any evidence taken at a place other than the place where the inquest is to be, or is being, held.
 
-(2) A coroner to whom subsection (1) applies may, by written notice signed by the coroner, authorise some other coroner or, if no other coroner is available, a Justice to take the evidence.
+(2) A coroner to whom subsection (1) applies may, by written notice signed by the coroner, authorise some other coroner or, if no other coroner is available, an associate coroner or a Justice to take the evidence.
 
-(3) A coroner or Justice taking evidence under subsection (2) has the same powers in respect of taking it as the coroner holding the inquest concerned, and must give notice under [section 81](#DLM377824) (date, etc, and notice of inquest) of the taking of the evidence as if it were the inquest concerned.
+(3) A coroner, an associate coroner, or a Justice taking evidence under subsection (2) has the same powers in respect of taking it as the coroner holding the inquest concerned, and must give notice under [section 81](#DLM377824) (date, etc, and notice of inquest) of the taking of the evidence as if it were the inquest concerned.
 
 (4) The following sections apply to the taking of evidence under subsection (2) as if it were being taken at an inquest:
 
@@ -2195,9 +2272,27 @@ A person who gives evidence at an inquest—
 - (d) [section 89](#DLM377832) (others who may cross-examine at inquest):
 - (e) [section 90](#DLM377833) (evidence by written statement confirmed by witness).
 
-(5) Evidence given by a witness under subsection (2) and admitted by a coroner or Justice must be put into writing, read over to or by the witness, and signed by the witness and the coroner or Justice, who must send it to the coroner holding the inquest concerned; and that coroner must receive it and act upon it as if it had been given and admitted at the inquest concerned.
+(5) Evidence given by a witness under subsection (2) and admitted by a coroner, an associate coroner, or a Justice must be—
+
+- (a) put into writing; and
+- (b) read over to or by the witness; and
+- (c) signed by the witness and the coroner, associate coroner, or Justice.
+
+(6) The coroner, associate coroner, or Justice must then send the evidence to the coroner holding the inquest concerned.
+
+(7) The coroner holding the inquest must receive the evidence and act upon it as if it had been given and admitted at the inquest concerned.
 
 1988 No 111 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 91(2): amended, on 5 April 2023, by [section 12(1)](../2023/8-coroners-amendment-act-2023.md#LMS737286) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 91(3): amended, on 5 April 2023, by [section 12(2)](../2023/8-coroners-amendment-act-2023.md#LMS737286) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 91(5): replaced, on 5 April 2023, by [section 12(3)](../2023/8-coroners-amendment-act-2023.md#LMS737286) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 91(6): inserted, on 5 April 2023, by [section 12(3)](../2023/8-coroners-amendment-act-2023.md#LMS737286) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 91(7): inserted, on 5 April 2023, by [section 12(3)](../2023/8-coroners-amendment-act-2023.md#LMS737286) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
 
 ### Completion of inquiries
 
@@ -2229,9 +2324,18 @@ A person who gives evidence at an inquest—
 
 (1) Before concluding an inquiry, the coroner conducting it may, after considering all the evidence admitted to date for the purposes of the inquiry, and in the light of the purposes stated in [section 57](#DLM377593), complete and sign a certificate of interim findings in relation to the death concerned.
 
-(2) The certificate of interim findings must be in the prescribed form, which must require the coroner to state in writing the reasons for his or her interim findings.
+(1A) Another coroner may complete and sign the certificate if the coroner conducting the inquiry is not available.
+
+(2) The certificate of interim findings must be in an approved form, which must require the coroner to state in writing the reasons for his or her interim findings.
 
 (3) The coroner must send the completed and signed certificate of findings to the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Section 93(1A): inserted, on 5 April 2023, by [section 13(1)](../2023/8-coroners-amendment-act-2023.md#LMS737287) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 93(2): amended, on 5 April 2023, by [section 13(2)](../2023/8-coroners-amendment-act-2023.md#LMS737287) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
 
 <a id="DLM377838"></a>
 
@@ -2242,9 +2346,11 @@ A person who gives evidence at an inquest—
 - (a) consider all the evidence admitted for the purposes of the inquiry; and
 - (b) as soon as is reasonably practicable, and in light of the purposes stated in [section 57](#DLM377593), complete and sign a certificate of findings in relation to the death concerned.
 
-(2) The certificate of findings must be in the prescribed form, which must require the coroner to state in writing the reasons for his or her findings.
+(1A) Despite [section 57(2)(e)](#DLM377593), the coroner is not required to make findings in relation to the circumstances of the death concerned if the coroner considers there is no public interest in doing so.
 
-(3) The certificate of findings may differ from, and once issued supersedes, any certificate of interim findings issued by the coroner in relation to the death concerned.
+(2) The certificate of findings must be in an approved form, which must require the coroner to state in writing the reasons for his or her findings.
+
+(3) The certificate of findings may differ from, and once issued supersedes, any certificate of interim findings issued by a coroner in relation to the death concerned.
 
 (4) The coroner must send the completed and signed certificate of findings to the Secretary, together with—
 
@@ -2263,6 +2369,9 @@ A person who gives evidence at an inquest—
 <details><summary>Amendment history</summary>
 
 - Section 94(1): replaced, on 21 July 2016, by [section 53(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223517) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 94(1A): inserted, on 5 April 2023, by [section 14(1)](../2023/8-coroners-amendment-act-2023.md#LMS737288) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 94(2): amended, on 5 April 2023, by [section 14(2)](../2023/8-coroners-amendment-act-2023.md#LMS737288) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 94(3): amended, on 5 April 2023, by [section 14(3)](../2023/8-coroners-amendment-act-2023.md#LMS737288) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 94(4)(c): replaced, on 21 July 2016, by [section 53(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223517) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 94(4)(d): repealed, on 21 July 2016, by [section 53(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223517) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 94(5): inserted, on 21 July 2016, by [section 53(3)](../2016/29-coroners-amendment-act-2016.md#DLM6223517) of the Coroners Amendment Act 2016 (2016 No 29).
@@ -2473,6 +2582,51 @@ The coroner on whom an order is served in accordance with [section 100](#DLM3778
 
 </details>
 
+<a id="LMS833293"></a>
+
+#### 104A Associate coroners
+
+(1) The Governor-General may, by warrant, appoint fit and proper people to be associate coroners.
+
+(2) Each one of those people must have held a practising certificate as a barrister or solicitor for at least 5 years.
+
+(3) The appointment must be for a period not exceeding 5 years, but the person is eligible to be reappointed for 1 or more further terms.
+
+(4) The appointment must be made on the advice of the Attorney-General, given after consultation with the Minister.
+
+(5) An associate coroner vacates that office, if they have not earlier done so in another way, on attaining the age of 70 years.
+
+(6) However, a former associate coroner of or over the age of 70 years may be reappointed as an associate coroner for 1 term that—
+
+- (a) is specified in the warrant of reappointment; and
+- (b) does not exceed 2 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 104A: inserted, on 5 April 2023, by [section 15](../2023/8-coroners-amendment-act-2023.md#LMS737293) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
+
+<a id="LMS833493"></a>
+
+#### 104B Coroners, relief coroners, and associate coroners may continue in office to complete investigations
+
+(1) A coroner, a relief coroner, or an associate coroner who has retired or whose term of office has expired may continue in office for the purpose of completing any investigations already commenced before their retirement or the expiry of their term.
+
+(2) A coroner, a relief coroner, or an associate coroner must not continue in office under subsection (1) for longer than 3 months without the consent of the Attorney-General.
+
+(3) The fact that a coroner, a relief coroner, or an associate coroner continues in office does not affect the power to appoint another person to the office.
+
+(4) A coroner, a relief coroner, or an associate coroner who continues in office is entitled to be paid the appropriate rate for the days or half-days worked in completing the investigation.
+
+(5) The **appropriate rate** is the rate of the remuneration and allowances to which the coroner, the relief coroner, or the associate coroner would have been entitled for those days or half-days if the coroner, the relief coroner, or the associate coroner had not retired or their term of office had not expired.
+
+<details><summary>Amendment history</summary>
+
+- Section 104B: inserted, on 5 April 2023, by [section 15](../2023/8-coroners-amendment-act-2023.md#LMS737293) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
+
 <a id="DLM377856"></a>
 
 #### 105 Chief coroner
@@ -2521,14 +2675,19 @@ The Governor-General may appoint another coroner to act as chief coroner until t
 
 #### 106A Attorney-General to publish information concerning coronial appointment process
 
-The Attorney-General must publish information explaining his or her processes for—
+(1) The Attorney-General must publish information explaining his or her processes for—
 
-- (a) seeking expressions of interest for the appointment of coroners; and
-- (b) nominating people for appointment as a coroner.
+- (a) seeking expressions of interest for the appointment of coroners and associate coroners; and
+- (b) nominating people for appointment as a coroner or an associate coroner.
+
+(2) The processes under subsection (1) may be different for coroners and associate coroners.
 
 <details><summary>Amendment history</summary>
 
 - Section 106A: inserted, on 21 July 2016, by [section 59](../2016/29-coroners-amendment-act-2016.md#DLM6223527) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 106A(1)(a): amended, on 5 April 2023, by [section 16(1)](../2023/8-coroners-amendment-act-2023.md#LMS737294) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 106A(1)(b): amended, on 5 April 2023, by [section 16(2)](../2023/8-coroners-amendment-act-2023.md#LMS737294) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 106A(2): inserted, on 5 April 2023, by [section 16(3)](../2023/8-coroners-amendment-act-2023.md#LMS737294) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -2538,16 +2697,22 @@ The Attorney-General must publish information explaining his or her processes fo
 
 (1) The chief coroner must, after consulting the Attorney-General, develop and publish a protocol specifying—
 
-- (a) the employment, or types of employment, that the Attorney-General considers to be compatible with being a coroner; and
-- (b) the offices, or types of offices, that the Attorney-General considers to be compatible with being a coroner.
+- (a) the employment, or types of employment, that the Attorney-General considers to be compatible with being a coroner or an associate coroner; and
+- (b) the offices, or types of offices, that the Attorney-General considers to be compatible with being a coroner or an associate coroner.
 
-(2) The protocol may specify different employment or offices, or types of employment or types of offices, for relief coroners and other coroners.
+(2) The protocol may specify different employment or offices, or types of employment or types of offices, for relief coroners and other coroners and associate coroners.
 
 (3) A coroner may hold another judicial office but must not undertake any other paid employment or hold any non-judicial office (whether paid or not) unless that employment or office is of a type specified in the protocol as being compatible with being a coroner.
+
+(4) An associate coroner may hold another judicial office but must not undertake any other paid employment or hold any non-judicial office (whether paid or not) unless that employment or office is of a type specified in the protocol as being compatible with being an associate coroner.
 
 <details><summary>Amendment history</summary>
 
 - Section 107: replaced, on 21 July 2016, by [section 60](../2016/29-coroners-amendment-act-2016.md#DLM6223529) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 107(1)(a): amended, on 5 April 2023, by [section 17(1)](../2023/8-coroners-amendment-act-2023.md#LMS737295) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 107(1)(b): amended, on 5 April 2023, by [section 17(1)](../2023/8-coroners-amendment-act-2023.md#LMS737295) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 107(2): amended, on 5 April 2023, by [section 17(2)](../2023/8-coroners-amendment-act-2023.md#LMS737295) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 107(4): inserted, on 5 April 2023, by [section 17(3)](../2023/8-coroners-amendment-act-2023.md#LMS737295) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -2555,34 +2720,43 @@ The Attorney-General must publish information explaining his or her processes fo
 
 #### 107A Recusal
 
-The chief coroner must, after consulting the Attorney-General, develop and publish guidelines to assist coroners to decide if they should recuse themselves from an inquiry.
+The chief coroner must, after consulting the Attorney-General, develop and publish guidelines to assist coroners and associate coroners to decide if they should recuse themselves from an inquiry.
 
 <details><summary>Amendment history</summary>
 
 - Section 107A: inserted, on 21 July 2016, by [section 60](../2016/29-coroners-amendment-act-2016.md#DLM6223529) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 107A: amended, on 5 April 2023, by [section 18](../2023/8-coroners-amendment-act-2023.md#LMS737296) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
 <a id="DLM377860"></a>
 
-#### 108 Coroners act full-time unless authorised to act part-time
+#### 108 Coroners and associate coroners act full-time unless authorised to act part-time
 
 (1) A coroner acts as a coroner full-time unless he or she is authorised by the Attorney-General to act part-time.
 
-(2) The Attorney-General may, in accordance with subsection (4), authorise a coroner appointed under [section 103](#DLM377850) (coroners) or [section 104](#DLM377853) (relief coroners) to act part-time for any specified period.
+(1A) An associate coroner acts as an associate coroner full-time unless they are authorised by the Attorney-General to act part-time.
 
-(3) To avoid doubt, an authorisation under subsection (2) may take effect as from a coroner's appointment or at any other time, and may be given more than once in respect of the same coroner.
+(2) The Attorney-General may, in accordance with subsection (4), authorise the following people to act part-time for any specified period:
 
-(4) The Attorney-General may (after consultation with the Minister) authorise a coroner to act part-time only—
+- (a) a coroner appointed under [section 103](#DLM377850) (coroners) or [section 104](#DLM377853) (relief coroners):
+- (b) an associate coroner.
 
-- (a) at the request of the coroner; and
+(3) To avoid doubt, an authorisation under subsection (2) may—
+
+- (a) take effect as from the appointment of the coroner or the associate coroner or at any other time; and
+- (b) be given more than once in respect of the same coroner or associate coroner.
+
+(4) The Attorney-General may (after consultation with the Minister) authorise a coroner or an associate coroner to act part-time only—
+
+- (a) at the request of the coroner or the associate coroner; and
 - (b) with the concurrence of the chief coroner.
 
 (5) In considering whether to concur under subsection (4)(b), the chief coroner must have regard to the need for coronial investigations to be conducted in an orderly and expeditious way.
 
-(6) A coroner who is authorised to act part-time must resume acting full-time at the end of the authorised part-time period.
+(6) A coroner or an associate coroner who is authorised to act part-time must resume acting full-time at the end of the authorised part-time period.
 
-(7) The basis on which a coroner acts must not be altered during the term of the coroner's appointment without the coroner's consent, but consent under this subsection is not necessary if the alteration is required by subsection (6).
+(7) The basis on which a coroner or an associate coroner acts must not be altered during the term of their appointment without their consent, but consent under this subsection is not necessary if the alteration is required by subsection (6).
 
 (8) Nothing in this section applies to a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge.
 
@@ -2590,6 +2764,14 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 <details><summary>Amendment history</summary>
 
+- Section 108 heading: amended, on 5 April 2023, by [section 19(1)](../2023/8-coroners-amendment-act-2023.md#LMS737297) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 108(1A): inserted, on 5 April 2023, by [section 19(2)](../2023/8-coroners-amendment-act-2023.md#LMS737297) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 108(2): replaced, on 5 April 2023, by [section 19(3)](../2023/8-coroners-amendment-act-2023.md#LMS737297) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 108(3): replaced, on 5 April 2023, by [section 19(3)](../2023/8-coroners-amendment-act-2023.md#LMS737297) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 108(4): amended, on 5 April 2023, by [section 19(4)](../2023/8-coroners-amendment-act-2023.md#LMS737297) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 108(4)(a): amended, on 5 April 2023, by [section 19(5)](../2023/8-coroners-amendment-act-2023.md#LMS737297) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 108(6): amended, on 5 April 2023, by [section 19(6)](../2023/8-coroners-amendment-act-2023.md#LMS737297) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 108(7): replaced, on 5 April 2023, by [section 19(7)](../2023/8-coroners-amendment-act-2023.md#LMS737297) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 108(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -2622,15 +2804,15 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 #### 110 Salaries and allowances
 
-(1) There must be paid to coroners (including the chief coroner, the deputy chief coroner, and any relief coroners), out of public money, without further authority than this section,—
+(1) There must be paid to coroners (including the chief coroner, the deputy chief coroner, and any relief coroners) and associate coroners, out of public money, without further authority than this section,—
 
 - (a) salaries at the rates from time to time determined by the Remuneration Authority; and
 - (b) the allowances from time to time determined by the Remuneration Authority; and
 - (c) the additional allowances (if any), being travelling allowances or incidental or minor allowances, from time to time determined by the Governor-General.
 
-(2) A coroner's salary must not be diminished during the continuance of the coroner's appointment.
+(2) The salary of a coroner or an associate coroner must not be diminished during the continuance of their appointment.
 
-(3) The salary and allowances payable for a period during which a coroner acts on a part-time basis must be calculated and paid as a pro-rata proportion of the salary and allowances of a full-time equivalent position.
+(3) The salary and allowances payable for a period during which a coroner or an associate coroner acts on a part-time basis must be calculated and paid as a pro-rata proportion of the salary and allowances of a full-time equivalent position.
 
 (4) If the chief coroner ceases to hold that office but continues to hold office as a coroner, his or her salary and allowances may be reduced by the amount of any salary or allowances he or she received solely because of being the chief coroner.
 
@@ -2644,7 +2826,9 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 <details><summary>Amendment history</summary>
 
-- Section 110(1): amended, on 8 September 2018, by [section 28(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227083) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 110(1): amended, on 5 April 2023, by [section 20(1)](../2023/8-coroners-amendment-act-2023.md#LMS737298) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 110(2): replaced, on 5 April 2023, by [section 20(2)](../2023/8-coroners-amendment-act-2023.md#LMS737298) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 110(3): amended, on 5 April 2023, by [section 20(3)](../2023/8-coroners-amendment-act-2023.md#LMS737298) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 110(4A): inserted, on 8 September 2018, by [section 28(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227083) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 110(5): amended, on 8 September 2018, by [section 28(3)](../2018/27-statutes-amendment-act-2018.md#DLM7227083) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 110(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -2669,18 +2853,29 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 (2) A relief coroner may at any time resign the office by written notice to the Attorney-General.
 
+(3) An associate coroner may at any time resign the office by written notice to the Attorney-General.
+
 1908 No 89 [s 26E(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); 1988 No 111 [s 33(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 112(3): inserted, on 5 April 2023, by [section 21](../2023/8-coroners-amendment-act-2023.md#LMS737299) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
 
 <a id="DLM377865"></a>
 
-#### 113 Complaints about coroners
+#### 113 Complaints
 
-(1) Complaints about coroners' conduct may be made, received, and dealt with in accordance with the [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552) because coroners are Judges as defined in [section 5](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293561) of that Act.
+(1) Complaints about the conduct of coroners and associate coroners may be made, received, and dealt with in accordance with the [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552) because coroners and associate coroners are Judges as defined in [section 5](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293561) of that Act.
 
 (2) If a complaint is made about the conduct of the chief coroner and, under [section 17](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293598) of that Act, the Commissioner or the Deputy Commissioner must refer the complaint to the chief coroner, the Commissioner or the Deputy Commissioner may also refer the complaint to the Attorney-General.
 
 <details><summary>Amendment history</summary>
 
+- Section 113 heading: amended, on 5 April 2023, by [section 22(1)](../2023/8-coroners-amendment-act-2023.md#LMS763646) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 113(1): amended, on 5 April 2023, by [section 22(2)(a)](../2023/8-coroners-amendment-act-2023.md#LMS763646) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 113(1): amended, on 5 April 2023, by [section 22(2)(b)](../2023/8-coroners-amendment-act-2023.md#LMS763646) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 113(2): amended, on 23 March 2010, by [section 15(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216635) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 
 </details>
@@ -2689,12 +2884,12 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 #### 114 Removal
 
-(1) The Governor-General may, if he or she thinks fit, remove a coroner from office for inability or misbehaviour.
+(1) The Governor-General may, if he or she thinks fit, remove a coroner or an associate coroner from office for inability or misbehaviour.
 
 (2) Subsection (1) is subject to [sections 33(2)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293716) and [34](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293717) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004, which prevent removal unless—
 
-- (a) a Judicial Conduct Panel has reported to the Attorney-General that it is of the opinion that consideration of the removal of the coroner is justified; or
-- (b) the coroner has been convicted of a criminal offence punishable by imprisonment for 2 or more years and the Attorney-General takes steps independently of that Act to initiate the removal of the coroner.
+- (a) a Judicial Conduct Panel has reported to the Attorney-General that it is of the opinion that consideration of the removal of the coroner or the associate coroner is justified; or
+- (b) the coroner or the associate coroner has been convicted of a criminal offence punishable by imprisonment for 2 or more years and the Attorney-General takes steps independently of that Act to initiate the removal of the coroner or the associate coroner.
 
 (3) Nothing in this section applies to a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge.
 
@@ -2702,6 +2897,9 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 <details><summary>Amendment history</summary>
 
+- Section 114(1): amended, on 5 April 2023, by [section 23(1)](../2023/8-coroners-amendment-act-2023.md#LMS763647) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 114(2)(a): amended, on 5 April 2023, by [section 23(2)](../2023/8-coroners-amendment-act-2023.md#LMS763647) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 114(2)(b): amended, on 5 April 2023, by [section 23(3)](../2023/8-coroners-amendment-act-2023.md#LMS763647) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 114(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -2791,6 +2989,28 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 - Section 117(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 117(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 117(5A): inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
+
+<a id="LMS833917"></a>
+
+#### 117A Functions, powers, duties, and immunities of associate coroners
+
+(1) Except as set out in subsections (2) to (4), another provision of this Act, or in rules made under [section 140A](#LMS833999),—
+
+- (a) an associate coroner has the functions, powers, and duties of a coroner appointed under [section 103](#DLM377850); and
+- (b) an associate coroner has the immunities of a coroner under [section 117](#DLM377871); and
+- (c) references in this Act to a coroner, designated coroner, duty coroner, replacement coroner, or responsible coroner must be read, with the necessary modifications, as including an associate coroner.
+
+(2) An associate coroner does not have the functions, powers, or duties of a coroner to hold an inquest.
+
+(3) References in this Act or other legislation to a coroner holding an inquest do not include an associate coroner (*but see* [section 91(2) to (7)](#DLM377834) if an associate coroner is authorised by a coroner to take evidence at a distance).
+
+(4) Subsection (1)(c) does not apply to [sections 103 to 114](#DLM377850).
+
+<details><summary>Amendment history</summary>
+
+- Section 117A: inserted, on 5 April 2023, by [section 24](../2023/8-coroners-amendment-act-2023.md#LMS787569) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -3068,32 +3288,31 @@ A warrant under [section 128](#DLM377883) authorises a constable executing the w
 
 #### 132 Chief coroner may issue practice notes
 
-(1) To help to inform, and to achieve consistency in, coronial decision-making and other coronial conduct, the chief coroner may issue to coroners written practice notes (not inconsistent with this Act).
+(1) To help inform, and to achieve consistency in, coronial decision making and other coronial conduct, the chief coroner may issue to coroners and associate coroners written practice notes (not inconsistent with this Act).
 
-(2) [Section 6](#DLM377066) requires a coroner, in performing or exercising a function, power, or duty, to have regard to any practice note issued under this section that is relevant to the performance or exercise of the function, power, or duty.
+(2) Practice notes under this section may specify matters—
 
-(3) Practice notes under this section may specify matters to which coroners must have regard in—
+- (a) to which coroners and associate coroners must have regard when—
+  - (i) making recommendations or comments (*see* [section 57A](#DLM6906441)):
+  - (ii) calling for investigations or examinations, or commissioning reports (*see* [section 118(2)](#DLM377872)):
+  - (iii) determining the format of their written findings:
+  - (iv) co-ordinating with other investigating authorities, official bodies, and statutory officers who investigate deaths:
+- (b) to which coroners must have regard when—
+  - (i) recommending to the chief coroner that a specialist adviser be appointed to sit with and help the coroner at an inquest (*see* [section 83(2)](#DLM377826)):
+  - (ii) holding joint inquests (*see* [section 84(3)](#DLM377827)):
+  - (iii) managing the disclosure of evidence to witnesses appearing at a hearing:
+  - (iv) determining whether to hold a pre-hearing:
+  - (v) determining whether a person is appropriately regarded as an expert in a particular area.
 
-- (a) making recommendations or comments (*see* [section 57A](#DLM6906441)):
-- (b) recommending to the chief coroner that a specialist adviser be appointed to sit with and help the coroner at an inquest (*see* [section 83(2)](#DLM377826)):
-- (c) holding joint inquests (*see* [section 84(3)](#DLM377827)):
-- (d) calling for investigations or examinations, or commissioning reports (*see* [section 118(2)](#DLM377872)):
-- (e) managing the disclosure of evidence to witnesses appearing at a hearing:
-- (f) determining whether to hold a pre-hearing:
-- (g) determining whether a person is appropriately regarded as an expert in a particular area:
-- (h) determining the format of the coroner's written findings:
-- (i) co-ordinating with other investigating authorities, official bodies, and statutory officers who investigate deaths.
+(3) Subsection (2) does not limit subsection (1).
 
-(4) Subsection (3) does not limit subsection (1).
+(4) Before issuing a practice note (or an amendment, revocation, or replacement of a practice note) under this section, the chief coroner must take all reasonable steps to consult coroners and associate coroners about the terms and effect of that practice note (or of that amendment, revocation, or replacement of a practice note).
 
-(5) Before issuing a practice note (or an amendment, revocation, or replacement of a practice note) under this section, the chief coroner must take all reasonable steps to consult other coroners on the terms and effect of that practice note (or of that amendment, revocation, or replacement of a practice note).
-
-(6) The chief coroner must regularly review any practice notes issued under this section.
+(5) The chief coroner must regularly review any practice notes issued under this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 132(3): replaced, on 21 July 2016, by [section 69(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223535) of the Coroners Amendment Act 2016 (2016 No 29).
-- Section 132(6): inserted, on 21 July 2016, by [section 69(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223535) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 132: replaced, on 5 April 2023, by [section 25](../2023/8-coroners-amendment-act-2023.md#LMS737305) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -3143,14 +3362,16 @@ A warrant under [section 128](#DLM377883) authorises a constable executing the w
 
 <a id="DLM377890"></a>
 
-#### 134 Failure to supply information or documents or other things as required by coroner's notice under section 120
+#### 134 Failure to supply information or documents or other things as required by notice under section 120
 
-Every person commits an offence against this section, and is liable on conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails to comply with a notice under [section 120](#DLM377874) (coroner may by written notice require person to supply information or documents or other things) to the extent that the person is capable of complying with it.
+Every person commits an offence against this section, and is liable on conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails to comply with a notice under [section 120](#DLM377874)  to the extent that the person is capable of complying with it.
 
 1999 No 10 [s 8](../1999/10-nuclear-test-ban-act-1999.md#DLM20109)
 
 <details><summary>Amendment history</summary>
 
+- Section 134 heading: amended, on 5 April 2023, by [section 26(1)](../2023/8-coroners-amendment-act-2023.md#LMS737307) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 134: amended, on 5 April 2023, by [section 26(2)](../2023/8-coroners-amendment-act-2023.md#LMS737307) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 134: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3165,14 +3386,16 @@ Every person commits an offence against this section, and is liable on convictio
 
 - (a) a doctor's report required under [section 40](#DLM377573):
 - (b) a witness's evidence put into writing, read over to or by the witness, and signed by the witness, in accordance with [section 79(3)](#DLM377821):
-- (c) reports commissioned by a coroner under [section 118](#DLM377872):
-- (d) documents prepared under [section 120(1)(a)](#DLM377874) (coroner may by written notice require person to supply information or documents or other things).
+- (c) reports commissioned under [section 118](#DLM377872):
+- (d) documents prepared under [section 120(1)(a)](#DLM377874).
 
 1999 No 10 [s 9](../1999/10-nuclear-test-ban-act-1999.md#DLM20110)
 
 <details><summary>Amendment history</summary>
 
 - Section 135(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 135(2)(c): amended, on 5 April 2023, by [section 27(1)](../2023/8-coroners-amendment-act-2023.md#LMS737308) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 135(2)(d): amended, on 5 April 2023, by [section 27(2)](../2023/8-coroners-amendment-act-2023.md#LMS737308) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -3197,16 +3420,19 @@ Every person commits an offence against this section, and is liable on convictio
 
 #### 137 Failure or refusal to give report required
 
-Every pathologist or doctor commits an offence against this section, and is liable on conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails or refuses to give to a coroner a report required under—
+Every pathologist or doctor commits an offence against this section, and is liable on conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails or refuses to give a report required under—
 
-- (a) [section 31(6)](#DLM377553) (coroner may direct post-mortem); or
-- (b) [section 40](#DLM377573) (coroner may require person's doctor to report).
+- (a) [section 31(6)](#DLM377553); or
+- (b) [section 40](#DLM377573).
 
 1988 No 111 [s 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 137: amended, on 5 April 2023, by [section 28(1)](../2023/8-coroners-amendment-act-2023.md#LMS737309) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 137: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 137(a): amended, on 5 April 2023, by [section 28(2)](../2023/8-coroners-amendment-act-2023.md#LMS737309) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 137(b): amended, on 5 April 2023, by [section 28(3)](../2023/8-coroners-amendment-act-2023.md#LMS737309) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -3214,7 +3440,7 @@ Every pathologist or doctor commits an offence against this section, and is liab
 
 #### 138 False or misleading statement for purposes of section 64(3)
 
-Every person commits an offence against this section, and is liable on conviction to imprisonment for a term not exceeding 7 years, who makes a written statement as to the identity of a person for the purposes of [section 64(3)](#DLM377800) (duties of coroner who decides not to open inquiry)—
+Every person commits an offence against this section, and is liable on conviction to imprisonment for a term not exceeding 7 years, who makes a written statement as to the identity of a person for the purposes of [section 64(3)](#DLM377800)—
 
 - (a) knowing the statement to be false; and
 - (b) intending to mislead people who might rely upon it.
@@ -3223,6 +3449,7 @@ Every person commits an offence against this section, and is liable on convictio
 
 <details><summary>Amendment history</summary>
 
+- Section 138: amended, on 5 April 2023, by [section 29](../2023/8-coroners-amendment-act-2023.md#LMS737310) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 138: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3250,7 +3477,7 @@ Every person commits an offence against this section, and is liable on convictio
 
 #### 139A Publication of information in contravention of section 74
 
-(1) A person commits an offence if the person publishes or permits to be published any information in contravention of a prohibition under [section 74](#DLM377816) (which empowers the coroner to prohibit the making public of evidence given at any part of inquiry proceedings).
+(1) A person commits an offence if the person publishes or permits to be published any information in contravention of a prohibition under [section 74](#DLM377816).
 
 (2) A person who commits an offence against subsection (1) is liable on conviction,—
 
@@ -3262,6 +3489,7 @@ Every person commits an offence against this section, and is liable on convictio
 <details><summary>Amendment history</summary>
 
 - Section 139A: inserted, on 21 July 2016, by [section 71](../2016/29-coroners-amendment-act-2016.md#DLM6223539) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 139A(1): amended, on 5 April 2023, by [section 30](../2023/8-coroners-amendment-act-2023.md#LMS737311) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -3297,6 +3525,49 @@ Every person commits an offence against this section, and is liable on convictio
 
 </details>
 
+<a id="LMS833999"></a>
+
+#### 140A Rules
+
+(1) The Governor-General may, with the concurrence of the chief coroner, make rules that—
+
+- (a) provide for any conditions or limitations on the exercise or performance of a coroner’s functions, powers, and duties by associate coroners:
+- (b) contain provisions that may be necessary to enable the proper exercise or performance by associate coroners of their functions, powers, and duties.
+
+(2) Rules made under this section are subject to [section 117A(2) and (3)](#LMS833917).
+
+(3) Rules made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 cl 32(1)(a) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 140A: inserted, on 5 April 2023, by [section 31](../2023/8-coroners-amendment-act-2023.md#LMS737313) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
+
+<a id="LMS834000"></a>
+
+#### 140B Secretary may approve forms
+
+(1) The Secretary may approve and issue forms for the purposes of this Act.
+
+(2) The Secretary must have the agreement of the chief coroner before approving and issuing forms.
+
+<details><summary>Amendment history</summary>
+
+- Section 140B: inserted, on 5 April 2023, by [section 31](../2023/8-coroners-amendment-act-2023.md#LMS737313) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
+
 <a id="DLM377898"></a>
 
 #### 141 Transitional provisions: amendments to Coroners Act 1988 effective day after assent are in Schedule 1
@@ -3329,13 +3600,15 @@ The [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM6907455"></a>
 
-#### 143A Transitional and savings provisions: arrangements effective after commencement of Coroners Amendment Act 2016 are in Schedule 1
+#### 143A Transitional and savings provisions: arrangements effective after commencement of Coroners Amendment Act 2016 are in Part 1 of Schedule 1
 
-The transitional and savings provisions set out in [Schedule 1](#DLM378304) have effect after the commencement of the [Coroners Amendment Act 2016](../2016/29-coroners-amendment-act-2016.md#DLM6223402).
+The transitional and savings provisions set out in [Part 1](#LMS834027) of Schedule 1 have effect after the commencement of the [Coroners Amendment Act 2016](../2016/29-coroners-amendment-act-2016.md#DLM6223402).
 
 <details><summary>Amendment history</summary>
 
 - Section 143A: inserted, on 21 July 2016, by [section 73](../2016/29-coroners-amendment-act-2016.md#DLM6549845) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 143A heading: amended, on 5 April 2023, by [section 34(1)](../2023/8-coroners-amendment-act-2023.md#LMS737318) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 143A: amended, on 5 April 2023, by [section 34(2)](../2023/8-coroners-amendment-act-2023.md#LMS737318) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -3359,13 +3632,24 @@ The Acts listed in [Schedule 5](#DLM378333) are amended in the manner indicated 
 
 <a id="DLM378304"></a>
 
-## Schedule 1 Transitional and savings provisions effective after commencement of Coroners Amendment Act 2016
+## Schedule 1 Transitional, savings, and related provisions
 
-[s 143A](#DLM6907455)
+[ss 11A](#LMS834007), [143A](#DLM6907455)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1: replaced, on 21 July 2016, by [section 74](../2016/29-coroners-amendment-act-2016.md#DLM6549847) of the Coroners Amendment Act 2016 (2016 No 29).
+- Schedule 1 heading: replaced, on 5 April 2023, by [section 35(1)](../2023/8-coroners-amendment-act-2023.md#LMS737321) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
+
+<a id="LMS834027"></a>
+
+## Part 1 Transitional and savings provisions effective after commencement of Coroners Amendment Act 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: inserted, on 5 April 2023, by [section 35(2)](../2023/8-coroners-amendment-act-2023.md#LMS737321) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -3472,6 +3756,45 @@ A practice note issued by the chief coroner under [section 132](#DLM377887) befo
 (2) In respect of deaths where the date of death is earlier than the commencement date, the coroner remains the designated coroner (within the meaning of section 9 as it read before the commencement date).
 
 (3) In respect of deaths where the date of death is on or after the commencement date, the coroner must be treated as a designated coroner (within the meaning of section 9 as amended by the amendment Act).
+
+<a id="LMS834033"></a>
+
+## Part 2 Provisions relating to Coroners Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 5 April 2023, by [section 35(3)(a)](../2023/8-coroners-amendment-act-2023.md#LMS737321) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
+
+<a id="LMS834031"></a>
+
+#### 6 Interpretation for this Part
+
+In this Part, **commencement date** means the date on which this Part comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 5 April 2023, by [section 35(3)(a)](../2023/8-coroners-amendment-act-2023.md#LMS737321) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
+
+<a id="LMS834032"></a>
+
+#### 7 Continuation of section 77 if coroner has given notice before commencement date
+
+[Section 77](#DLM377819) (as it read before the commencement date) continues to apply as if the [Coroners Amendment Act 2023](../2023/8-coroners-amendment-act-2023.md#LMS737255) had not been enacted if—
+
+- (a) a coroner gives notice under [section 77(1)(a)](#DLM377819) before the commencement date; and
+- (b) the coroner receives a notification of the kind referred to in [section 77(1)(b)](#DLM377819)—
+  - (i) before, on, or after the commencement date; but
+  - (ii) within the notification period stated in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 5 April 2023, by [section 35(3)(a)](../2023/8-coroners-amendment-act-2023.md#LMS737321) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
 
 <a id="DLM378305"></a>
 
@@ -3871,6 +4194,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Coroners Amendment Act 2023](../2023/8-coroners-amendment-act-2023.md#LMS737255) (2023 No 8)
 
 [Coroners (Coronial Cap) Amendment Act 2022](../2022/29-coroners-coronial-cap-amendment-act-2022.md#LMS694259) (2022 No 29)
 
