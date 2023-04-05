@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2023
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -4687,7 +4687,8 @@ For the purpose of this clause, a **related offence** in [section 61](#DLM369802
 | Possession of offensive weapons or disabling substances | [section 202A](../1961/43-crimes-act-1961.md#DLM329710) |
 | Assault with weapon | [section 202C](../1961/43-crimes-act-1961.md#DLM329725) |
 | Receiving (if the value of the property does not exceed $1,000) | [section 246](../1961/43-crimes-act-1961.md#DLM330408) |
-| Threatening acts | [section 308](../1961/43-crimes-act-1961.md#DLM330792) |
+| Threatening acts in relation to dwellinghouses and persons in dwellinghouses | [section 308](../1961/43-crimes-act-1961.md#DLM330792) |
+| Discharging firearm to intimidate | [section 308A](../1961/43-crimes-act-1961.md#LMS834283) |
 |  | *Land Transport Act 1998* |
 | Contravention of [section 7](../1998/110-land-transport-act-1998.md#DLM434511) or [section 22](../1998/110-land-transport-act-1998.md#DLM434540) involving injury | [section 36](../1998/110-land-transport-act-1998.md#DLM434651) |
 | Contravention of [section 7](../1998/110-land-transport-act-1998.md#DLM434511) by causing death of another person | [section 36AA](../1998/110-land-transport-act-1998.md#DLM3820293) |
@@ -4697,6 +4698,7 @@ For the purpose of this clause, a **related offence** in [section 61](#DLM369802
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 3: amended, on 5 April 2023, by [section 14](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754031) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 - Schedule 1 Part 3: amended, on 25 June 2020, by [section 109](../2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Schedule 1 Part 3: amended, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Schedule 1 Part 3: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -4759,6 +4761,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart 5](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754032)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
