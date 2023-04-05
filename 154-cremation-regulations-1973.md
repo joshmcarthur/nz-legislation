@@ -10,9 +10,9 @@ gazetted: "1973-06-21"
 
 # Cremation Regulations 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 5 April 2023
 
 Denis Blundell, Governor-General
 
@@ -53,9 +53,14 @@ In these regulations, unless the context otherwise requires—
 - (a) erected in accordance with approval given under [section 38(2)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355499) of the Act or any corresponding former provision; and
 - (b) approved for use for the purpose of cremation under subclause (1) of [regulation 3](#DLM39801) and not for the time being subject to a closing notice under subclause (3) of that regulation or under [section 41(2)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355804) of the Act
 
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056)
+
 **biomechanical aid** means a cardiac pacemaker or any electronic device that is battery operated
 
-**coroner** includes the chief coroner, an acting chief coroner, a deputy chief coroner, or a relief coroner under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056)
+**coroner** includes—
+
+- (a) the chief coroner, an acting chief coroner, a deputy chief coroner, or a relief coroner under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056); or
+- (b) an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056)
 
 **crematorium authority** means any person or body of persons for the time being having the control and management of a crematorium
 
@@ -72,9 +77,9 @@ In these regulations, unless the context otherwise requires—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2 **associate coroner**: inserted, on 5 April 2023, by [section 36](../../../act/public/2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Regulation 2 **biomechanical aid**: inserted, on 1 November 1980, by regulation 2 of the Cremation Regulations 1973, Amendment No 1 (SR 1980/208).
-- Regulation 2 **coroner**: inserted, on 20 November 2008, by [regulation 4](../2008/410-cremation-amendment-regulations-2008.md#DLM1689116) of the Cremation Amendment Regulations 2008 (SR 2008/410).
-- Regulation 2 **coroner**: amended, on 21 July 2016, by [section 75](../../../act/public/2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
+- Regulation 2 **coroner**: replaced, on 5 April 2023, by [section 36](../../../act/public/2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Regulation 2 **Medical Officer of Health** and **health protection officer**: amended, on 26 July 1988, pursuant to [section 2(5)](../../../act/public/1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 - Regulation 2 **medical practitioner**: revoked, on 30 March 2018, by [regulation 4](../2018/47-cremation-amendment-regulations-2018.md#LMS14408) of the Cremation Amendment Regulations 2018 (LI 2018/47).
 - Regulation 2 **near relative**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -728,6 +733,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../../../act/public/2023/8-coroners-amendment-act-2023.md#LMS737324)
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
@@ -737,8 +744,6 @@ End of Life Choice Act 2019 (2019 No 67): [section 41](../../../act/public/2019/
 [Cremation Amendment Regulations 2018](../2018/47-cremation-amendment-regulations-2018.md#LMS14401) (LI 2018/47)
 
 Burial and Cremation Amendment Act 2016 (2016 No 74): [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832)
-
-Coroners Amendment Act 2016 (2016 No 29): [section 75](../../../act/public/2016/29-coroners-amendment-act-2016.md#DLM6223542)
 
 [Cremation Amendment Regulations 2008](../2008/410-cremation-amendment-regulations-2008.md#DLM1689109) (SR 2008/410)
 
