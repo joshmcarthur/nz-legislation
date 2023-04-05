@@ -9,17 +9,17 @@ assent: "1990-08-08"
 
 # Transport Accident Investigation Commission Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 5 April 2023
 
 **Assent:** 8 August 1990
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Transport.
 
@@ -522,7 +522,7 @@ and **disclosed** and **disclosure** have corresponding meanings
 - (a) proceedings before a court or tribunal, including—
   - (i) a court of inquiry under [section 200A](../1971/53-armed-forces-discipline-act-1971.md#DLM2105123) of the Armed Forces Discipline Act 1971; and
   - (ii) proceedings relating to an offence under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062); and
-- (b) proceedings before any coroner; and
+- (b) proceedings before any coroner or associate coroner; and
 - (c) an arbitration under the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276); and
 - (d) proceedings before a commission of inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) or a body, other than the Commission, having the powers or any of the powers of such a commission of inquiry; and
 - (e) an inquiry or investigation by any person, other than the Commission, having authority to conduct the inquiry or investigation under any Act; and
@@ -532,6 +532,7 @@ and **disclosed** and **disclosure** have corresponding meanings
 
 - Section 14A: inserted, on 10 September 1999, by [section 7](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43033) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 - Section 14A **proceedings** paragraph (a)(i): amended, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 14A **proceedings** paragraph (b): amended, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 14A **proceedings** paragraph (e): amended, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 14A **proceedings** paragraph (f): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 
@@ -798,12 +799,13 @@ The following actions do not constitute disclosure of a record referred to in [s
 
 No findings or recommendations published, or report made after an investigation by the Commission are admissible as evidence in any proceedings except—
 
-- (a) a coroner's inquiry; or
+- (a) a coroner’s inquiry or an associate coroner’s inquiry; or
 - (b) an application for review of a decision of the Commission.
 
 <details><summary>Amendment history</summary>
 
 - Section 14N: inserted, on 10 September 1999, by [section 7](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43033) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14N(a): amended, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 14N(a): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
@@ -1429,21 +1431,25 @@ Nothing in this Act applies to—
 - (a) an accident or incident that occurred before the date on which this Act comes into force; or
 - (b) any proceedings commenced before the date on which this Act comes into force.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Transport Accident Investigation Commission Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Transport Accident Investigation Commission Act 1990 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
