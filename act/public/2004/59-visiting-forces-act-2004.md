@@ -9,9 +9,9 @@ assent: "2004-07-01"
 
 # Visiting Forces Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/59-visiting-forces-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/59-visiting-forces-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/59-visiting-forces-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/59/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/59-visiting-forces-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/59-visiting-forces-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/59-visiting-forces-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/59/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2023
 
 **Assent:** 1 July 2004
 
@@ -61,11 +61,15 @@ The purpose of this Act is—
 
 **Armed Forces of New Zealand** has the same meaning as Armed Forces has in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
+
 **civilian component**, in relation to a visiting force, means the civilian personnel who are neither New Zealand citizens nor ordinarily resident in New Zealand, and who—
 
 - (a) are employed by or in the service of the visiting force; or
 - (b) are serving with an organisation that, with the approval of the Government of New Zealand, is accompanying the visiting force; or
 - (c) are attached to or accompanying the visiting force
+
+**coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
 
 **dependant**, in relation to a visiting force, means a person who—
 
@@ -111,6 +115,8 @@ The purpose of this Act is—
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 4(1) **coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 4(1) **Registrar**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -641,6 +647,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
