@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2022
+**Version as at:** 5 April 2023
 
 **Assent:** 10 October 1975
 
@@ -60,6 +60,8 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 **approved laboratory** means a laboratory for the time being approved under [section 5A](#DLM436218)
 
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
+
 **carrier** includes every person engaged in carrying goods (including mail) for hire or reward by any means, and whether by land, water, or air
 
 **CBD product** has the meaning given in [section 2A](#LMS148483)
@@ -78,6 +80,8 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - (b) any pharmacy-only medicine or prescription medicine or restricted medicine within the meaning of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); or
 - (c) an approved product within the meaning of the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900)
 - (d) a non-psychoactive THC analogue
+
+**coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
 
 **cultivate** includes sow or plant; and **cultivation** has a corresponding meaning
 
@@ -196,6 +200,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **approved laboratory**: inserted, on 1 July 1992, by [section 2](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266208) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
+- Section 2(1) **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) **carrier**: amended, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
 - Section 2(1) **CBD product**: inserted, on 18 December 2018, by [section 4(1)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518714) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) **Class A controlled drug**: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
@@ -208,6 +213,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **controlled drug analogue** paragraph (b): amended, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) **controlled drug analogue** paragraph (c): inserted, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) **controlled drug analogue** paragraph (d): inserted, on 18 December 2018, by [section 4(2)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518714) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Section 2(1) **coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) **dentist**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **designated prescriber**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) **drug and substance checking service provider** or **service provider**: inserted, on 7 December 2021, by [section 4](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493299) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
@@ -1129,8 +1135,8 @@ with the intention that the equipment, material, or substance is to be used in, 
 (2) Without limiting the circumstances under subsection (1) in which a person may have a reasonable excuse, a person has a reasonable excuse if—
 
 - (a) he or she imports a precursor substance into New Zealand in order that—
-  - (i) a medical practitioner, dentist, or veterinarian may, in the circumstances referred to in [section 8(2)(a)](#DLM436242), produce or manufacture a controlled drug from the precursor substance; or
-  - (ii) a pharmacist or any person with the authority and under the immediate supervision of a pharmacist may, in any of the circumstances referred to in [section 8(2)(b)](#DLM436242), produce or manufacture a controlled drug from the precursor substance; or
+  - (i) a medical practitioner, dentist, or veterinarian may, in the circumstances referred to in [section 8(1)(a)](#DLM436242), produce or manufacture a controlled drug from the precursor substance; or
+  - (ii) a pharmacist or any person with the authority and under the immediate supervision of a pharmacist may, in any of the circumstances referred to in [section 8(1)(b)](#DLM436242), produce or manufacture a controlled drug from the precursor substance; or
   - (iii) the precursor substance be used for a lawful purpose (including, without limitation, an agricultural, commercial, or industrial purpose); or
 - (b) the precursor substance that he or she is importing into, or exporting from, New Zealand has been lawfully supplied to that person for his or her own medical use; or
 - (c) he or she exports a precursor substance from New Zealand in order that the precursor substance be used for a purpose that is authorised or lawful under the law of the country to which it is being exported.
@@ -5953,6 +5959,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
