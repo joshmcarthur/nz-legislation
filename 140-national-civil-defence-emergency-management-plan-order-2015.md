@@ -10,9 +10,9 @@ gazetted: "2015-06-04"
 
 # National Civil Defence Emergency Management Plan Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 5 April 2023
 
 Jerry Mateparae, Governor-General
 
@@ -121,6 +121,8 @@ This plan—
 
 **agency** means a government or non-government organisation or entity (other than a CDEM Group) with responsibilities under this plan
 
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056)
+
 **building** has the same meaning as in [sections 8](../../../act/public/2004/72-building-act-2004.md#DLM306318) and [9](../../../act/public/2004/72-building-act-2004.md#DLM306321) of the Building Act 2004
 
 **CDEM** means civil defence emergency management
@@ -130,6 +132,8 @@ This plan—
 **CIMS** means New Zealand Coordinated Incident Management System
 
 **cluster** means a group of agencies that interact to achieve common CDEM outcomes
+
+**coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056)
 
 **DPMC** means the Department of the Prime Minister and Cabinet
 
@@ -185,6 +189,8 @@ This plan—
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 2(1) **associate coroner**: inserted, on 5 April 2023, by [section 36](../../../act/public/2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+- Schedule clause 2(1) **coroner**: inserted, on 5 April 2023, by [section 36](../../../act/public/2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Schedule clause 2(1) **DHB**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule clause 2(1) **fire services**: replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule clause 2(1) **group area**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
@@ -1732,7 +1738,7 @@ The principles applying to the delivery of welfare services are to—
 
 #### 70 Care and protection services for children and young people
 
-(1) At the national and CDEM Group levels, the Ministry of Social Development, through the Ministry for Vulnerable Children, Oranga Tamariki, is the agency responsible for planning the delivery and co-ordination of statutory care and protection services to those children and young people who have been identified (after registration) as being separated from their parents, legal guardians, or usual caregivers during an emergency.
+(1) At the national and CDEM Group levels, the Ministry of Social Development, through Oranga Tamariki—Ministry of Children, is the agency responsible for planning the delivery and co-ordination of statutory care and protection services to those children and young people who have been identified (after registration) as being separated from their parents, legal guardians, or usual caregivers during an emergency.
 
 (2) To provide these services, support from the following agencies at both the national and CDEM Group levels may be required:
 
@@ -3590,6 +3596,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../../../act/public/2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
