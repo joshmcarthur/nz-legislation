@@ -10,9 +10,9 @@ gazetted: "1976-08-12"
 
 # Traffic Regulations 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 5 April 2023
 
 Edward Denis Blundell, Governor-General<br>By his Deputy, Richard Wild
 
@@ -22,9 +22,9 @@ At the Government House at Wellington this 9th day of August 1976
 
 Present:<br>His Excellency the Governor-General by his Deputy in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Transport.
 
@@ -66,6 +66,8 @@ In these regulations, unless the context otherwise requires,—
 
 **articulated vehicle** means any motor vehicle with a trailer attached, so that part of the trailer is superimposed upon the motor vehicle and a substantial part of the weight of the trailer and of its load is borne by the motor vehicle. Such a trailer shall be called a semi-trailer
 
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056)
+
 **auxiliary headlamp** means a forward-facing lamp used under certain conditions to replace the headlamps; and includes a fog-lamp, being a vehicle-lamp providing illumination in conditions of fog, snow, cloud, or other atmospheric conditions which reduce visibility
 
 **breakdown vehicle** means any motor vehicle designed or adapted for the lifting and towing of motor vehicles that have met with mishap; but does not include a motor car
@@ -82,6 +84,8 @@ In these regulations, unless the context otherwise requires,—
 **controlled intersection** means any intersection where the traffic is for the time being controlled by a traffic officer or Police officer or by traffic control lights
 
 **controlling authority**, in relation to any road, means the authority, body, or person or persons having control of the road and includes any person acting under and within the terms of any delegation or authorisation given by a controlling authority
+
+**Coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056)
 
 **cycle** means a vehicle having at least 2 wheels and designed to be propelled solely by the muscular energy of the rider
 
@@ -196,7 +200,7 @@ provided also that at a roundabout or rotary junction the approaches to which ar
 
 - (a) a vehicle running on rails; or
 - (b) *\[Revoked\]*
-- (c) a trailer (not being a trailer designed solely for the carriage of goods) that is designed and used exclusively as part of the armament of any of Her Majesty's Forces; or
+- (c) a trailer (not being a trailer designed solely for the carriage of goods) that is designed and used exclusively as part of the armament of any of His Majesty's Forces; or
 - (d) a trailer running on 1 wheel and designed exclusively as a speed-measuring device or for testing the wear of vehicle tyres; or
 - (e) a vehicle designed for amusement purposes and used exclusively within a place of recreation, amusement, or entertainment to which the public does not have access with motor vehicles; or
 - (f) a pedestrian-controlled machine; or
@@ -354,15 +358,17 @@ SR 1956/217 rr 3, 33(3), 42(1), 80; SR 1962/86 r 14(2); SR 1964/119 r 2; SR 1964
 - Regulation 2 **approved**: replaced, on 1 September 1984, by regulation 3(1) of the Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
 - Regulation 2 **approved** paragraph (a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Regulation 2 **approved** paragraph (a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Regulation 2 **approved** paragraph (a): amended, on 1 April 2002, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
+- Regulation 2 **approved** paragraph (a): amended, on 1 April 2002, by [regulation 5](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113149) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
 - Regulation 2 **approved** paragraph (b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Regulation 2 **approved** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **associate coroner**: inserted, on 5 April 2023, by [section 36](../../../act/public/2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Regulation 2 **Authority**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 **auxiliary headlamp**: amended, on 1 August 1987, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
 - Regulation 2 **breakdown vehicle**: amended, on 20 March 1980, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
 - Regulation 2 **centre line**: replaced, on 1 September 1997, by [regulation 2(1)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) of the Traffic Amendment Regulations 1997 (SR 1997/143).
 - Regulation 2 **certificate of fitness or permit**: replaced, on 1 March 1999, by [regulation 2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) of the Traffic Amendment Regulations 1999 (SR 1999/29).
 - Regulation 2 **controlling authority**: amended, on 22 December 1983, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 9 (SR 1983/282).
+- Regulation 2 **Coroner**: inserted, on 5 April 2023, by [section 36](../../../act/public/2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Regulation 2 **Director**: inserted, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Regulation 2 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 **driver**: amended, on 1 March 1984, by regulation 2(3) of the Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
@@ -384,6 +390,7 @@ SR 1956/217 rr 3, 33(3), 42(1), 80; SR 1962/86 r 14(2); SR 1964/119 r 2; SR 1964
 - Regulation 2 **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 **moped**: inserted, on 1 March 1984, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
 - Regulation 2 **motor vehicle** paragraph (b): revoked, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Regulation 2 **motor vehicle** paragraph (c): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Regulation 2 **motor vehicle** paragraph (f): amended, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Regulation 2 **motor vehicle** paragraph (g): inserted, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Regulation 2 **motor vehicle** paragraph (g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -3147,7 +3154,7 @@ The following offences are stationary vehicle offences for the purposes of the d
 
 #### 136B Moving vehicle offences
 
-(1) An offence which is detected by approved vehicle surveillance equipment is a moving vehicle offence for the purposes of the definition of that term in section 2 of the Land Transport Act 1998, if it is one of the following:
+(1) An offence which is detected by approved vehicle surveillance equipment is a moving vehicle offence for the purposes of the definition of that term in [section 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998, if it is one of the following:
 
 - (a) an offence against [regulation 11](#DLM50853):
 - (b) an offence against any bylaw made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) providing for and regulating the use of priority lanes.
@@ -3500,25 +3507,29 @@ SR 1956/217 r 132; SR 1970/272 r 6
 
 P G Millen<br>Clerk of the Executive Council.
 
-Issued under the authority of the Legislation Act 2012.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 August 1976.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Traffic Regulations 1976 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Traffic Regulations 1976 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../../../act/public/2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
