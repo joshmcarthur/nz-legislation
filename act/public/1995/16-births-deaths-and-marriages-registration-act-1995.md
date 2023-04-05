@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 5 April 2023
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -87,6 +87,8 @@ In this Act, unless the context otherwise requires,—
 
 **approved information sharing agreement** and **information sharing agreement** have the meanings given to them by [section 138](../2020/31-privacy-act-2020.md#LMS23568) of the Privacy Act 2020
 
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
+
 **birth** includes a still-birth; but does not include a miscarriage
 
 **birth certificate** means a document—
@@ -123,6 +125,8 @@ and, in relation to any person, means a birth certificate containing registered 
 - (c) under the control of—
   - (i) the Registrar-General or a Registrar; or
   - (ii) a person (other than the Registrar-General or a Registrar) who has the function of managing, on behalf of the Registrar-General, information recorded under this Act or a former Act
+
+**coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
 
 **coroner's authorisation**, in relation to a body, means an authorisation by a coroner under [section 42](../2006/38-coroners-act-2006.md#DLM377576) of the Coroners Act 2006 for the release of the body
 
@@ -239,10 +243,12 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 - Section 2 **approved information sharing agreement** and **information sharing agreement**: inserted, on 22 August 2017, by [section 11](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887860) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2 **approved information sharing agreement** and **information sharing agreement**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 2 **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2 **celebrant**: substituted, on 26 April 2005, by [section 38(1)](../2004/102-civil-union-act-2004.md#DLM323459) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 **Chief Archivist**: amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
 - Section 2 **civil union certificate**: inserted, on 26 April 2005, by [section 38(2)](../2004/102-civil-union-act-2004.md#DLM323459) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 **civil union information**: inserted, on 26 April 2005, by [section 38(2)](../2004/102-civil-union-act-2004.md#DLM323459) of the Civil Union Act 2004 (2004 No 102).
+- Section 2 **coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2 **coroner's authorisation**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **coroner’s order**: repealed, on 24 January 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **delivery**: repealed, on 7 July 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
@@ -3596,6 +3602,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
