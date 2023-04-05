@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Foreign Affairs Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/159-external-relations-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/159-external-relations-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/159-external-relations-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/159/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/159-external-relations-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/159-external-relations-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/159-external-relations-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/159/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 5 April 2023
 
 **Former title:** External Relations Act 1988
 
@@ -19,9 +19,9 @@ assent: "1988-11-29"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Foreign Affairs and Trade.
 
@@ -78,6 +78,18 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Ministry**: substituted, on 1 July 1993, by [section 3(3)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302522) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 2 **Secretary**: substituted, on 1 July 1993, by [section 3(4)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302522) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 2 **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
+<a id="LMS833034"></a>
+
+#### 2AA Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS833038) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2AA: inserted, on 5 April 2023, by [section 4](../2023/9-foreign-affairs-consular-loans-amendment-act-2023.md#LMS697354) of the Foreign Affairs (Consular Loans) Amendment Act 2023 (2023 No 9).
 
 </details>
 
@@ -224,6 +236,41 @@ No person shall cease to be a serviceman (within the meaning of section 2 of the
 
 1983 No 128 s 19
 
+<a id="LMS833036"></a>
+
+#### 12A Consular loans
+
+(1) The Minister of Foreign Affairs, on behalf of the Crown, may lend money to—
+
+- (a) a New Zealand citizen who is outside New Zealand:
+- (b) a permanent resident who is outside New Zealand:
+- (c) an individual who is assisting a person referred to in paragraph (a) or (b) (an **assisting party**).
+
+(2) The Minister may lend money under subsection (1) if the Minister is satisfied that—
+
+- (a) a person referred to in subsection (1)(a) or (b) is in distress; and
+- (b) exceptional circumstances exist; and
+- (c) lending money would provide short-term assistance consistent with New Zealand’s consular functions.
+
+(3) The Minister may lend money under subsection (1) on any terms and conditions that the Minister sees fit.
+
+(4) If the Minister lends money under subsection (1), the amount payable by the borrower is recoverable in a court of competent jurisdiction as a debt due to the Crown.
+
+(5) In this section,—
+
+**borrower** means a person or an assisting party who—
+
+- (a) received a loan under subsection (1); and
+- (b) has not fully repaid the amount payable under the loan
+
+**permanent resident** has the same meaning as in [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 12A: inserted, on 5 April 2023, by [section 5](../2023/9-foreign-affairs-consular-loans-amendment-act-2023.md#LMS697361) of the Foreign Affairs (Consular Loans) Amendment Act 2023 (2023 No 9).
+
+</details>
+
 <a id="DLM138740"></a>
 
 #### 13 Prerogative of Crown not affected
@@ -236,7 +283,7 @@ Nothing in this Act extinguishes any power or authority that, if this Act had no
 
 #### 14 Consequential amendments, repeals, and savings
 
-(1) The enactments specified in the Schedule are hereby amended in the manner indicated in that schedule.
+(1) The enactments specified in [Schedule 2](#DLM138747) are hereby amended in the manner indicated in that schedule.
 
 (2) The following enactments are hereby repealed:
 
@@ -247,6 +294,12 @@ Nothing in this Act extinguishes any power or authority that, if this Act had no
 
 - (a) the repeal, by subsection (2), of the Foreign Affairs Act 1983 does not affect the amendments made by sections 30 and 32(1) of that Act or the effect of the declaration contained in section 25(2) of that Act or the validity of anything validated by section 32(6) of that Act:
 - (b) the repeal, by subsection (2), of the Foreign Affairs Amendment Act 1988 does not affect the amendments made by sections 10 to 12 of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 5 April 2023, by [section 7](../2023/9-foreign-affairs-consular-loans-amendment-act-2023.md#LMS697363) of the Foreign Affairs (Consular Loans) Amendment Act 2023 (2023 No 9).
+
+</details>
 
 <a id="DLM138742"></a>
 
@@ -273,11 +326,55 @@ Nothing in this Act extinguishes any power or authority that, if this Act had no
 
 </details>
 
+<a id="LMS833038"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2AA](#LMS833034)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 5 April 2023, by [section 6](../2023/9-foreign-affairs-consular-loans-amendment-act-2023.md#LMS697362) of the Foreign Affairs (Consular Loans) Amendment Act 2023 (2023 No 9).
+
+</details>
+
+<a id="LMS833046"></a>
+
+## Part 1 Provision relating to Foreign Affairs (Consular Loans) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 5 April 2023, by [section 6](../2023/9-foreign-affairs-consular-loans-amendment-act-2023.md#LMS697362) of the Foreign Affairs (Consular Loans) Amendment Act 2023 (2023 No 9).
+
+</details>
+
+<a id="LMS833045"></a>
+
+#### 1 Validation of consular loans
+
+(1) This clause applies to any lending of money by the Ministry in the period that started on 18 July 2013 and ended on 15 June 2020 for the purpose of providing consular assistance to a person outside New Zealand.
+
+(2) The lending is and always has been authorised for the purposes of [section 65K](../1989/44-public-finance-act-1989.md#DLM162926) of the Public Finance Act 1989.
+
+(3) In this clause, **lend money** has the meaning given in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 5 April 2023, by [section 6](../2023/9-foreign-affairs-consular-loans-amendment-act-2023.md#LMS697362) of the Foreign Affairs (Consular Loans) Amendment Act 2023 (2023 No 9).
+
+</details>
+
 <a id="DLM138747"></a>
 
-## Schedule Enactments amended
+## Schedule 2 Enactments amended
 
 [s 14(1)](#DLM138741)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 5 April 2023, by [section 8](../2023/9-foreign-affairs-consular-loans-amendment-act-2023.md#LMS697364) of the Foreign Affairs (Consular Loans) Amendment Act 2023 (2023 No 9).
+
+</details>
 
 <a id="DLM3801309"></a>
 
@@ -381,21 +478,25 @@ Nothing in this Act extinguishes any power or authority that, if this Act had no
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Foreign Affairs Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Foreign Affairs Act 1988 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Foreign Affairs (Consular Loans) Amendment Act 2023](../2023/9-foreign-affairs-consular-loans-amendment-act-2023.md#LMS697346) (2023 No 9)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
