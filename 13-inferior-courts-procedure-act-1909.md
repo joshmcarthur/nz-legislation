@@ -9,9 +9,9 @@ assent: "1909-12-23"
 
 # Inferior Courts Procedure Act 1909
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/public/1909/13/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/public/1909/13/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2023
 
 **Assent:** 24 December 1909
 
@@ -31,19 +31,26 @@ This Act may be cited as the Inferior Courts Procedure Act 1909, and shall come 
 
 #### 2 Interpretation
 
-In this Act the term **inferior Court** means—
+(1) In this Act the term **inferior Court** means—
 
 - (a) the District Court:
 - (b) the Disputes Tribunal constituted under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
 - (c) a District Court Judge, Justice of the Peace, Community Magistrate, Coroner, or Referee of the Disputes Tribunal in respect of the exercise of any judicial authority conferred upon him or her by any Act.
 
+(2) For the purposes of this section,—
+
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
+
+**Coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056).
+
 <details><summary>Amendment history</summary>
 
 - Section 2: substituted, on 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) of the Disputes Tribunals Act 1988 (1988 No 110).
-- Section 2(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 2(b): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 2(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 2(c): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 2(1)(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2(1)(b): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2(1)(c): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 2(2): inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -216,6 +223,8 @@ This is a consolidation of the Inferior Courts Procedure Act 1909 that incorpora
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
