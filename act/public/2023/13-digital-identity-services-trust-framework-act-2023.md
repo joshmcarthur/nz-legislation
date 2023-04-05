@@ -9,7 +9,7 @@ assent: "2023-04-05"
 
 # Digital Identity Services Trust Framework Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/13-digital-identity-services-trust-framework-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/13-digital-identity-services-trust-framework-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/13-digital-identity-services-trust-framework-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/13/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/13-digital-identity-services-trust-framework-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/13-digital-identity-services-trust-framework-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/13-digital-identity-services-trust-framework-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/13/en/2023-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 5 April 2023
 
@@ -1658,7 +1658,7 @@ A person who, without reasonable excuse, obstructs the TF authority when it is c
 - (b) an assessment of the viability of other models for carrying out the board’s functions; and
 - (c) an assessment of how other models might better—
   - (i) ensure the privacy and security of user information (including Crown-held data) and protect it from unauthorised use; and
-  - (ii) provide opportunities for Māori engagement in the trust framework.
+  - (ii) provide opportunities for Māori engagement in the trust framework; and
 - (d) consideration of whether, taking into account the matters in paragraphs (a) to (c) and any other relevant matters, the board should be established as a Crown entity.
 
 (4) The review may include other matters as the department considers appropriate.
