@@ -9,9 +9,9 @@ assent: "2016-04-29"
 
 # Te Ture mō Te Reo Māori 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/17/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/17/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2023
 
 **Other title:** Māori Language Act 2016
 
@@ -120,7 +120,7 @@ He reo whai mana ā-ture nō Niu Tireni te reo Māori.
 (1) Ka whakaū te Karauna i ngā pānga kino o āna kaupapa here o mua, o āna mahi hoki o mua, i roto i ngā whakatipuranga, kāore i āta whai kia tiakina, kia tokona ake hoki te reo Māori, kāore hoki i ākina kia whakapuakina te reo e ngā iwi me ngāi Māori, otirā ko ngā take—
 
 - (a) kua kapohia i roto i ngā taunakitanga ki Te Rōpū Whakamana i Te Tiriti o Waitangi;
-- (b) hoki kua whakaūngia e te Karauna i roto i ngā whakaaetanga whakataunga me ngā iwi hei whakatau i ā rātou kerēme i raro i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+- (b) hoki kua whakaūngia e te Karauna i roto i ngā whakaaetanga whakataunga me ngā iwi hei whakatau i ā rātou kerēme i raro i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013).
 
 (2) Ka whakapuaki te Karauna i tōna ū kia mahi tahi me ngā iwi me ngāi Māori ki te āta whai tonu kia tiakina, kia tokona ake hoki tēnei taonga, ko te reo Māori, mō ngā whakatipuranga e haere ake nei.
 
@@ -196,7 +196,7 @@ ko te **whakawhiti reo ā-waha** (*interpreting*), e pā ana ki te reo Māori, k
 
 **Te reo Māori me te Karauna**
 
-- (g) e tiakina ana te reo Māori hei taonga e te whiti tuarua o te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+- (g) e tiakina ana te reo Māori hei taonga e te whiti tuarua o te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013):
 - (h) e whakaū ana te Karauna i te hiranga o te reo Māori mō ngā tāngata o Niu Tireni:
 - (i) ka tokona ake te mōhiotanga me te whakamahinga o te reo Māori i roto i te mahi ngātahitanga a te Karauna me ngā iwi me ngāi Māori, mā Te Mātāwai:
 - (j) ka taea e te Karauna te kōkiri ake te whakarauoratanga o te reo Māori mā te toko ake i ngā whāinga rautaki i roto i te hapori whānui o Niu Tireni:
@@ -1008,7 +1008,7 @@ The Māori language is an official language of New Zealand.
 **legal proceedings** (*whakahaerenga ā-ture*) means—
 
 - (a) proceedings before a court or tribunal named in [Schedule 2](#DLM6174626):
-- (b) proceedings before a coroner:
+- (b) proceedings before a coroner or an associate coroner:
 - (c) proceedings to inquire into and report on any matter of particular interest to iwi and Māori before—
   - (i) an inquiry to which [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013 applies:
   - (ii) a tribunal or other body that has any of the powers of a commission of inquiry under any other enactment:
@@ -1018,6 +1018,12 @@ The Māori language is an official language of New Zealand.
 
 - (a) giving written expression in English of words written in Māori; and
 - (b) giving written expression in Māori of words written in English.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(7) **legal proceedings** paragraph (b): amended, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+
+</details>
 
 ### Principles and guidelines
 
@@ -4268,6 +4274,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
