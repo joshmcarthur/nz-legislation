@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 5 April 2023
 
 **Assent:** 26 August 1993
 
@@ -3835,7 +3835,7 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 - (g) any Inspector:
 - (h) any constable:
 - (i) any officer of the Customs:
-- (j) any Judge of the High Court, or District Court Judge, Coroner, Justice, or Community Magistrate:
+- (j) any Judge of the High Court, or District Court Judge, Coroner, associate coroner, Justice, or Community Magistrate:
 - (k) in relation to any publication delivered to the National Librarian pursuant to [Part 4](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192233) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003, the National Librarian, any other employee in the department responsible for the administration of that Act, or any person employed in the Parliamentary Library:
 - (l) any other person in the service of the Crown.
 
@@ -3866,6 +3866,7 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 - Section 131(2B): amended, on 1 February 2022, by [section 13](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS399404) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 131(2C): inserted, on 7 May 2015, by [section 5(3)](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219220) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 - Section 131(4)(h): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 131(4)(j): amended, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 131(4)(j): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 131(4)(k): amended, on 1 February 2011, by [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 - Section 131(4)(k): amended, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
@@ -5684,6 +5685,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
