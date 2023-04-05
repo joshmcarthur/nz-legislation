@@ -9,7 +9,7 @@ assent: "2023-04-05"
 
 # Civil Aviation Amendment Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/11-civil-aviation-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/11-civil-aviation-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/11-civil-aviation-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/11/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/11-civil-aviation-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/11-civil-aviation-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/11-civil-aviation-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/11/en/2023-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 5 April 2023
 
@@ -29,6 +29,13 @@ This Act is the Civil Aviation Amendment Act 2023.
 
 (1) This Act comes into force on a date or dates to be appointed by the Governor-General by Order in Council.
 
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| This Act | 23 July 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2026/191-civil-aviation-amendment-act-2023-commencement-order-2026.md#LMS1621569) of the Civil Aviation Amendment Act 2023 Commencement Order 2026 |
+| *This note is not part of the Act.* |  |  |
+
 (2) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
@@ -47,7 +54,7 @@ This Act is the Civil Aviation Amendment Act 2023.
 
 This Act amends the [Civil Aviation Act 2023](10-civil-aviation-act-2023.md#LMS49344).
 
-OIC
+OIC SL 2026/191 2026-07-23
 
 [Civil Aviation Act 2023](10-civil-aviation-act-2023.md#LMS49344)
 
@@ -112,7 +119,7 @@ After [section 162](10-civil-aviation-act-2023.md#LMS49711), insert:
 
 Amend the enactments specified in the [Schedule](#LMS826003) as set out in that schedule.
 
-OIC
+OIC SL 2026/191 2026-07-23
 
 [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) [Aviation Crimes Amendment Act 2007](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968760)
 
