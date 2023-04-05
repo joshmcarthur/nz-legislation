@@ -9,9 +9,9 @@ assent: "2001-11-30"
 
 # Health and Disability Services (Safety) Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 5 April 2023
 
 **Assent:** 30 November 2001
 
@@ -675,11 +675,14 @@ If required by [section 18](#DLM120550) or [section 19](#DLM120551) or [section 
 - (b) any investigation commenced by a constable into any aspect of the services, their provision, or any premises in which they were provided; and
 - (c) any death of a person to whom the person was providing the services, or occurring in any premises in which they were provided, that is required to be reported to a coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056).
 
+(6) For the purposes of subsection (5)(c), a coroner includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056).
+
 <details><summary>Amendment history</summary>
 
 - Section 31(4)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 31(5)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 31(5)(c): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 31(6): inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 
 </details>
 
@@ -1777,6 +1780,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
