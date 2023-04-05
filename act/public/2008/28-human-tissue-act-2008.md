@@ -9,9 +9,9 @@ assent: "2008-04-18"
 
 # Human Tissue Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/28-human-tissue-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/28-human-tissue-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/28-human-tissue-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/28/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/28-human-tissue-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/28-human-tissue-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/28-human-tissue-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/28/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2023
 
 **Assent:** 18 April 2008
 
@@ -118,6 +118,8 @@ In this Act, unless the context otherwise requires,—
 
 **anatomical examination** means examination of a body, or any part of a body, for the purpose of the study and practice of the science of anatomy
 
+**associate coroner** means a person who holds office as an associate coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
+
 **authorised person** means a person who is not the Director-General but is authorised in writing by the Director-General to enter and inspect premises for the purposes of this Act
 
 **body** means a dead human body
@@ -136,6 +138,8 @@ In this Act, unless the context otherwise requires,—
 **consumer** means a health consumer or a disability services consumer, as those terms are defined in [section 2(1)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333589) of the Health and Disability Commissioner Act 1994
 
 **controlled drug** means a controlled drug within the meaning of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)
+
+**coroner** includes an associate coroner to the extent that they have the jurisdiction of a coroner under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
 
 **dead foetus** means a foetus that does not breathe or show any other sign of life (such as beating of the heart, pulsation of the umbilical cord, or definite movement of the voluntary muscles), whether or not all or any of the following apply:
 
@@ -245,6 +249,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 6 **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 6 **coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 6 **Director-General**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 6 **exportation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6 **importation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -2307,6 +2313,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 77](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504291)
 
