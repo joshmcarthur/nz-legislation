@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2022
+**Version as at:** 5 April 2023
 
 **Assent:** 1 December 1982
 
@@ -1079,7 +1079,7 @@ Friendly Societies Act 1974 s 61 (UK)
 - (ab) of a certificate of cause of death (as defined in [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964) relating to the death of the member or other person; or
 - (b) of the grant of probate of the will of the member or other person or of letters of administration to his estate.
 
-(2) Subsection (1)(a) shall not apply to deaths at sea or out of New Zealand, nor to a death where the body cannot be found, nor to any death certified by a coroner to be the subject of a pending inquiry, nor to any case where the Registrar, on being satisfied of the fact of death, grants an exemption from this section.
+(2) Subsection (1)(a) shall not apply to deaths at sea or out of New Zealand, nor to a death where the body cannot be found, nor to any death certified by a coroner or an associate coroner to be the subject of a pending inquiry, nor to any case where the Registrar, on being satisfied of the fact of death, grants an exemption from this section.
 
 1909 No 12 s 56; Friendly Societies Act 1974 s 70 (UK)
 
@@ -1088,6 +1088,7 @@ Friendly Societies Act 1974 s 61 (UK)
 - Section 45(1)(a): substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 45(1)(ab): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 45(1)(ab): amended, on 31 January 2018, by [section 11](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 45(2): amended, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 45(2): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
@@ -5408,6 +5409,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 15](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694888)
 
