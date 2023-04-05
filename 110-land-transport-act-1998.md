@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2023-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 March 2023
+**Version as at:** 5 April 2023
 
 **Assent:** 8 December 1998
 
@@ -7741,6 +7741,8 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (a) the driver operated the vehicle in a manner that breached a qualifying bylaw; and
 - (b) the vehicle is subject to a warning notice attached under [section 22AF](#DLM2609710).
 
+(1AAB) An enforcement officer must, if practicable, seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that the driver has committed an offence against [section 35(1)(a) or (b)](#DLM434650) or [39(1)](#DLM434662).
+
 (1A) An enforcement officer must, if practicable, seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person—
 
 - (a) operated the vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of [section 22A(1)](#DLM434542); or
@@ -7840,6 +7842,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 96(1)(c): amended, on 16 January 2006, by [section 50(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(1)(d): replaced, on 11 March 2023, by [section 29](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378927) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 96(1AA): inserted, on 1 December 2009, by [section 22(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(1AAB): inserted, on 5 April 2023, by [section 16](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754035) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 - Section 96(1A): inserted, on 2 May 2003, by [section 8(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1A): amended, on 1 December 2009, by [section 22(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(1AB): inserted, on 1 December 2009, by [section 22(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -8448,8 +8451,8 @@ In this Part,—
 - (c) the owner did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
 - (d) the owner took all reasonable steps to prevent the driver from driving the vehicle; or
 - (e) the driver drove the vehicle in a serious medical emergency (which for the purpose of this paragraph includes carrying a person who is about to give birth); or
-- (f) if [section 96(1A), (1AA), or (1AB)](#DLM435033) applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), or [114](#DLM435105) (whichever applies); or
-- (g) if [section 96(1A), (1AA), or (1AB)](#DLM435033) applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), or [114](#DLM435105) (whichever applies); or
+- (f) if [section 96(1A), (1AA), (1AAB), or (1AB)](#DLM435033) applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), [35(1)(a) or (b)](#DLM434650), [39(1)](#DLM434662), or [114](#DLM435105) (whichever applies); or
+- (g) if [section 96(1A), (1AA), (1AAB), or (1AB)](#DLM435033) applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), [35(1)(a) or (b)](#DLM434650), [39(1)](#DLM434662), or [114](#DLM435105) (whichever applies); or
 - (ga) if [section 96(1AB)](#DLM435033) applies, the owner—
   - (i) was not the person driving the vehicle when the vehicle failed to stop (or remain stopped); and
   - (ii) either—
@@ -8480,10 +8483,8 @@ In this Part,—
 - Section 102(1)(b): amended, on 1 October 2007, by [section 56(2)(a)](../2005/77-land-transport-amendment-act-2005.md#DLM352941) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(1)(b): amended, on 1 October 2007, by [section 56(2)(b)](../2005/77-land-transport-amendment-act-2005.md#DLM352941) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(1)(e): amended, on 2 May 2003, by [section 9(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187887) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 102(1)(f): substituted, on 1 December 2009, by [section 27(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475708) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 102(1)(f): amended, on 11 August 2017, by [section 43(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960789) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 102(1)(g): substituted, on 1 December 2009, by [section 27(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475708) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 102(1)(g): amended, on 11 August 2017, by [section 43(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960789) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 102(1)(f): replaced, on 5 April 2023, by [section 17](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754036) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+- Section 102(1)(g): replaced, on 5 April 2023, by [section 17](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754036) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 - Section 102(1)(ga): inserted, on 11 August 2017, by [section 43(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960789) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 102(1)(h): added, on 1 October 2007, by [section 56(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352941) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(2): amended, on 1 December 2009, by [section 27(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475708) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -11507,6 +11508,12 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 (4) Regulations that identify fees or charges as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 1962 No 135 [ss 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [199](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); 1993 No 88 s 33
+
+2024-07-01
+
+[Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md)
+
+This order is deemed revoked on the close of 30 June 2024 unless confirmed prior to that date.
 
 **Example**
 
@@ -16883,6 +16890,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Criminal Activity Intervention Legislation Act 2023 (2023 No 7): [Part 2](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754037)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 21](../2022/75-statutes-amendment-act-2022.md#LMS600156)
 
