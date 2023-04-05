@@ -9,9 +9,9 @@ assent: "2006-04-10"
 
 # New Zealand Sign Language Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/18/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/18/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 5 April 2023
 
 **Assent:** 10 April 2006
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Social Development.
+This Act is administered by the Ministry of Disabled People.
 
 <a id="DLM372757"></a>
 
@@ -71,7 +71,7 @@ In this Act, unless the context otherwise requires,—
 **legal proceedings** means—
 
 - (a) proceedings before any court or tribunal named in the [Schedule](#DLM372793); and
-- (b) proceedings before any coroner; and
+- (b) proceedings before any coroner or associate coroner; and
 - (c) proceedings to inquire into and report on any matter of particular interest to the Deaf community before—
   - (i) a commission of inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); or
   - (ii) a tribunal or other body having any of the powers of a commission of inquiry under any other enactment; or
@@ -94,6 +94,7 @@ that is required to inquire into and report upon any matter of particular intere
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **legal proceedings** paragraph (b): amended, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 4 **legal proceedings** paragraph (c): replaced, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 
 </details>
@@ -287,6 +288,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
