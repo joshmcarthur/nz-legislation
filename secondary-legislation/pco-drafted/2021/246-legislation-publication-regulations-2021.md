@@ -10,9 +10,9 @@ gazetted: "2021-09-16"
 
 # Legislation (Publication) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2022-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2023-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2022
+**Version as at:** 6 April 2023
 
 Patsy Reddy, Governor-General
 
@@ -290,11 +290,15 @@ There are no provisions listed in Part 1 in these regulations as made.
 
 The publication requirements in [regulation 8](#LMS472251) do not apply to secondary legislation made under an empowering provision listed in this table if (or to the extent that) the qualifying grounds are met.
 
-| **Empowering legislation** | **Empowering provision(s)** | **Qualifying criteria**<br>**Publication requirements do not apply if ....** |
+| **Empowering legislation** | **Empowering provision(s)** | **Qualifying criteria** <br>**The minimum requirements do not apply if ....** |
 | --- | --- | --- |
-|  |  |  |
+| [Organic Products and Production Act 2023](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312644) | [Section 143](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS512871) (for the purposes of [section 63](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312796)) | The relevant chief executive considers that compliance with the requirements would result in 1 or more of the following:<br>- (a) disclosure of commercially sensitive information:<br>- (b) disclosure of a trade secret:<br>- (c) prejudice to New Zealand’s position in current or future negotiations for overseas market access:<br>- (d) prejudice to the international relations of New Zealand. |
 
-There are no provisions listed in Part 2 in these regulations as made.
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2 table: replaced, on 6 April 2023, by [section 164(2)](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS538136) of the Organic Products and Production Act 2023 (2023 No 14).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -319,6 +323,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Organic Products and Production Act 2023 (2023 No 14): [section 164](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS538136)
 
 COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16): [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839)
 
