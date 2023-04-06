@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2023-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 6 April 2023
 
 **Assent:** 11 May 2017
 
@@ -55,9 +55,9 @@ This Act is the Fire and Emergency New Zealand Act 2017.
 - (b) [section 200](#DLM7073053) (which repeals certain provisions of the Local Government Act 2002):
 - (c) [clause 39](#DLM7073068) of Schedule 1 (which relates to transitional provisions concerning the removal of fire hazards).
 
-(5) [Sections 80 to 140](#DLM6888261) (which relate to levies) come into force on a date, not earlier than 1 July 2018, appointed by the Governor-General by Order in Council.
+(5) [Sections 80 to 140](#DLM6888261) (which relate to levies) come into force on 1 July 2026 unless earlier brought into force on a date appointed by the Governor-General by Order in Council.
 
-(6) If [sections 80 to 140](#DLM6888261) are not previously brought into force under subsection (5), those sections come into force on 1 July 2024.
+(6) *\[Repealed\]*
 
 (7) The rest of this Act comes into force on 1 July 2017.
 
@@ -75,7 +75,8 @@ This Act is the Fire and Emergency New Zealand Act 2017.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(6): amended, on 8 May 2019, by [section 4](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116988) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 2(5): replaced, on 6 April 2023, by [section 4(1)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756113) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 2(6): repealed, on 6 April 2023, by [section 4(2)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756113) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 2(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -153,7 +154,7 @@ In this Act, unless the context otherwise requires,—
 - (a) that is approved by the Minister under [section 72](#DLM6678639); and
 - (b) that relates to firefighting water supplies, including standards of water supply and access to, and volume and pressure of, water supply
 
-**contract of fire insurance** means an agreement under which any property is insured against loss or damage from fire, whether the agreement includes other risks or not, but does not include any contract of marine insurance (as defined in [section 81(1)](#DLM6888262)) or any contract of reinsurance
+**contract of fire insurance** has the meaning given in [section 81(1)](#DLM6888262)
 
 **contractor**, in relation to FENZ,—
 
@@ -368,6 +369,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 6 **contract of fire insurance**: replaced, on 6 April 2023, by [section 5](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756117) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 6 **relevant fire safety legislation** paragraph (a) replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6 **relevant fire safety legislation** paragraph (b) amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6 **relevant fire safety legislation** paragraph (b)(vii) amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1740,33 +1742,24 @@ The purpose of this Part is to provide for a levy that is—
 
 **adjudicator** means an adjudicator appointed under [section 131](#DLM7073032)
 
-**amount insured** has the meaning given in [section 82](#DLM6888329)
-
 **carries on insurance business in New Zealand** has the same meaning as in [section 8](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478262) of the Insurance (Prudential Supervision) Act 2010
 
-**contract of insurance**—
+**contract of fire insurance**—
 
-- (a) means a contract of insurance (within the meaning of [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010)—
-  - (i) relating to a motor vehicle in New Zealand under which—
-    - (A) the motor vehicle is insured against physical loss or damage; or
-    - (B) any person is insured against third party liability; or
-  - (ii) relating to any property other than a motor vehicle under which the property is insured against physical loss or damage (whatever the cause of the loss or damage), including—
-    - (A) temporary or reparable loss or damage; and
-    - (B) any consequential loss or damage; but
-- (b) does not include—
-  - (i) a contract for reinsurance:
-  - (ii) a contract of marine insurance:
-  - (iii) a contract of insurance under which an aircraft that performs a scheduled international air service (within the meaning of [section 87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990) is insured
+- (a) means a contract of insurance, within the meaning of [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010, relating to property under which the property is insured against loss or damage by fire (whether or not the property is insured against other risks under the contract); but
+- (b) does not include a contract of reinsurance within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of that Act
 
-**contract of marine insurance** has the same meaning as in [section 3](../1908/112-marine-insurance-act-1908.md#DLM170797) of the Marine Insurance Act 1908, except that it does not include—
+**contract of insurance** means—
 
-- (a) a contract of insurance in respect of any cargo after any of the following has occurred:
-  - (i) the delivery of the cargo to the consignee’s or any other final warehouse or place of storage at the destination named in the contract of insurance:
-  - (ii) the delivery of the cargo to any other warehouse or place of storage, whether or not at the destination named in the contract of insurance, that the insured elects to use either for storage other than in the ordinary course of transit, or for allocation or distribution:
-  - (iii) the expiry of 60 days after completion of discharge overside of the cargo from an overseas vessel at the final port of discharge; or
-- (b) a contract of insurance in respect of any ship or vessel normally or customarily removed from the water and transported or stored on land when not in use
+- (a) a contract of fire insurance:
+- (b) a contract of motor vehicle insurance
 
-**declared value** means the value determined in accordance with [section 83](#DLM6888331)
+**contract of motor vehicle insurance**—
+
+- (a) means a contract of insurance, within the meaning of [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010, relating to a motor vehicle under which either or both of the following apply:
+  - (i) the motor vehicle is insured against physical loss or damage:
+  - (ii) any person is insured against third party liability in connection with the use of the vehicle; but
+- (b) does not include a contract of reinsurance within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of that Act
 
 **insurance intermediary** has the same meaning as in [section 2(1)](../1994/41-insurance-intermediaries-act-1994.md#DLM331834) of the Insurance Intermediaries Act 1994
 
@@ -1801,7 +1794,7 @@ The purpose of this Part is to provide for a levy that is—
 
 - (a) no levy is payable in respect of the property; or
 - (b) a levy payer is not required to file a return in respect of the property; or
-- (c) the property has a particular amount insured or declared value
+- (c) the property has a particular sum insured
 
 **levy shortfall** means, in relation to a levy position that results in too little levy being paid or payable by the levy payer, the difference in the amount of levy payable under—
 
@@ -1822,14 +1815,6 @@ The purpose of this Part is to provide for a levy that is—
 - (b) includes any person who is entitled to any indemnity or benefit under the contract of insurance
 
 **property** means any real or personal property in New Zealand
-
-**qualified person**, in relation to any property, means any of the following persons who has the qualifications and experience suitable for valuing the property:
-
-- (a) a chartered professional engineer (within the meaning of [section 6](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144826) of the Chartered Professional Engineers of New Zealand Act 2002):
-- (b) a plant and machinery valuer:
-- (c) a quantity surveyor:
-- (d) a registered architect (within the meaning of [section 6](../2005/38-registered-architects-act-2005.md#DLM343199) of the Registered Architects Act 2005):
-- (e) a registered valuer (within the meaning of [section 2](../1948/63-valuers-act-1948.md#DLM249947) of the Valuers Act 1948)
 
 **relevant court**, in relation to a dispute under [subpart 5](#DLM7073010), means—
 
@@ -1857,6 +1842,49 @@ The purpose of this Part is to provide for a levy that is—
 
 **specialised accommodation** means a building that is specified, in regulations made under [section 141](#DLM6888397), as specialised accommodation for the purposes of this Part
 
+**sum insured** means—
+
+- (a) the insured value of the property as stated in the schedule of the contract of fire insurance, this being the amount that will be paid out in the event of a total loss before taking into account the following:
+  - (i) any amounts to be deducted before payment is made to the policyholder:
+  - (ii) additional limits, sub-limits, clauses, or extensions to the contract of fire insurance that cannot be accurately identified as part of a total loss until the event has occurred; and
+- (b) if no insured value is stated in the schedule of the contract of fire insurance, the insured value of the property as calculated by the insurer, this being the amount that will be paid out in the event of a total loss before taking into account the following:
+  - (i) any amounts to be deducted before payment is made to the policyholder:
+  - (ii) additional limits, sub-limits, clauses, or extensions to the contract of fire insurance that cannot be accurately identified as part of a total loss until the event has occurred
+
+**Example**
+
+**Example 1**
+
+A single contract of fire insurance insures several different types of property, such as buildings, plant and contents, and stock. Each type of property has an individual insured value in the contract of fire insurance. There is no overall insured value specified under the contract of fire insurance. The individual insured values are—
+
+- buildings: $2,000,000
+- plant and contents: $500,000
+- stock: $800,000
+
+The sum insured is the amount paid out in the event of a total loss (before considering deductions or additional limits in paragraph (a)(i) and (ii)). In this example, the insurer will pay up to each individual insured value for each property type for loss or damage from any 1 event.
+
+The sum insured is $3,300,000 ($2,000,000 + $500,000 + $800,000).
+
+Note: If the contract of fire insurance specifies a total amount to be paid out in the event of a total loss, refer to example 2.
+
+**Example**
+
+**Example 2**
+
+A contract of fire insurance contains multiple properties. Adding the maximum insured values of each individual property comes to $2,000,000. However, the schedule of the contract of fire insurance specifies that the insurer will pay for loss or damage for any 1 event up to an amount of $700,000.
+
+The sum insured is $700,000.
+
+**Example**
+
+**Example 3**
+
+The schedule of a contract of fire insurance does not specify the insured value of the property under the contract. Under paragraph (b), the insurer calculates they would pay up to $800,000 in the event of a total loss of the property. However, the final amount that will be paid is dependent on several additional limits in the contract of fire insurance that cannot be accurately identified until the event causing the total loss has occurred, and a deductible amount.
+
+Calculations for the deductible and additional limits are not required under paragraph (b)(i) and (ii) respectively.
+
+The sum insured is $800,000.
+
 **third party liability** means a person’s liability to any other person arising from or in connection with a motor vehicle
 
 **working day** means a day of the week other than—
@@ -1869,6 +1897,15 @@ The purpose of this Part is to provide for a levy that is—
 
 <details><summary>Amendment history</summary>
 
+- Section 81(1) **amount insured**: repealed, on 6 April 2023, by [section 6(1)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) **contract of fire insurance**: inserted, on 6 April 2023, by [section 6(3)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) **contract of insurance**: replaced, on 6 April 2023, by [section 6(2)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) **contract of marine insurance**: repealed, on 6 April 2023, by [section 6(1)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) **contract of motor vehicle insurance**: inserted, on 6 April 2023, by [section 6(3)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) **declared value**: repealed, on 6 April 2023, by [section 6(4)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) **levy position** paragraph (c): amended, on 6 April 2023, by [section 6(5)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) **qualified person**: repealed, on 6 April 2023, by [section 6(6)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) **sum insured**: inserted, on 6 April 2023, by [section 6(3)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 81(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
@@ -1877,47 +1914,25 @@ The purpose of this Part is to provide for a levy that is—
 
 #### 82 Meaning of amount insured
 
-In this Part, **amount insured** means,—
+<details><summary>Amendment history</summary>
 
-- (a) in the case of property that is insured under a contract of insurance that contains an express maximum limit on the amount for which the property is, under the contract, insured against physical loss or damage over the term of the contract, that maximum limit (excluding any goods and services tax):
-- (b) in any other case, the declared value as determined under [section 83](#DLM6888331).
+- Section 82: repealed, on 6 April 2023, by [section 7](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756132) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 
-**Example**
+</details>
 
-*Example 1*
-
-A contract of insurance provides, in the case of physical loss or damage to property, that the insurer must pay to the policyholder an amount equal to the cost of replacing or reinstating the property up to a maximum of $800,000. The amount insured is $800,000.
-
-*Example 2*
-
-A contract of insurance provides, in the case of physical loss or damage to property, that the insurer must pay to the policyholder an amount equal to the cost of replacing or reinstating the property. The amount insured is the declared value.
+*\[Repealed\]*
 
 <a id="DLM6888331"></a>
 
 #### 83 Declared value
 
-(1) This section applies in the case of property described in [section 82(b)](#DLM6888329).
+<details><summary>Amendment history</summary>
 
-(2) The declared value is the maximum amount (excluding any goods and services tax) for which the property is, under the contract of insurance, insured against physical loss or damage over the term of the contract.
+- Section 83: repealed, on 6 April 2023, by [section 8](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756133) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 
-(3) The declared value must be set out in—
+</details>
 
-- (a) a statement made by or on behalf of the policyholder; or
-- (b) a valuation certificate given by a qualified person and obtained by or on behalf of the policyholder.
-
-(4) A levy payer must provide a statement or certificate to FENZ at the same time the levy payer provides the levy return in relation to the contract of insurance to which the property relates.
-
-(5) If FENZ considers that the amount set out in a statement provided in accordance with subsection (4) is not a fair and reasonable declared value,—
-
-- (a) FENZ may determine the declared value by obtaining a valuation certificate given by a qualified person; and
-- (b) the declared value is the amount set out in the certificate obtained by FENZ under paragraph (a).
-
-(6) However, if the policyholder considers that the declared value determined under subsection (5) is not a fair and reasonable declared value,—
-
-- (a) the policyholder (or a person acting on the policyholder’s behalf) may obtain a valuation certificate given by a qualified person that sets out the declared value; and
-- (b) the declared value is the amount set out in the certificate obtained under paragraph (a).
-
-(7) A statement or certificate under this section must contain a statement that the declared value in the statement or certificate is fair and reasonable.
+*\[Repealed\]*
 
 <a id="DLM6888332"></a>
 
@@ -1927,17 +1942,30 @@ A contract of insurance provides, in the case of physical loss or damage to prop
 
 #### 84 Levy payable on motor vehicles
 
-(1) A levy is payable in respect of a motor vehicle that is the subject of a contract of insurance.
+(1) A levy is payable in respect of a motor vehicle that is the subject of a contract of motor vehicle insurance.
 
 (2) The amount of levy that is payable is the annual amount prescribed in regulations made under [section 141](#DLM6888397) pro-rated in respect of the period of insurance.
+
+<details><summary>Amendment history</summary>
+
+- Section 84(1): amended, on 6 April 2023, by [section 9](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756134) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+
+</details>
 
 <a id="DLM6888334"></a>
 
 #### 85 Levy payable on other property
 
-(1) A levy is payable in respect of any property, other than a motor vehicle, that is insured under a contract of insurance.
+(1) A levy is payable in respect of any property, other than a motor vehicle, that is insured under a contract of fire insurance.
 
-(2) The amount of levy that is payable is an amount calculated on the basis of the amount insured and pro-rated in respect of the period of insurance in accordance with regulations made under [section 141](#DLM6888397).
+(2) The amount of levy that is payable is an amount calculated on the basis of the sum insured and pro-rated in respect of the period of insurance in accordance with regulations made under [section 141](#DLM6888397).
+
+<details><summary>Amendment history</summary>
+
+- Section 85(1): amended, on 6 April 2023, by [section 10(1)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756135) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 85(2): amended, on 6 April 2023, by [section 10(2)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756135) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+
+</details>
 
 <a id="DLM6888335"></a>
 
@@ -1984,9 +2012,15 @@ A levy payer that is liable to pay the levy in relation to a contract of insuran
 
 #### 89 Policyholder must pay amount of levy to insurer
 
-(1) On entering into a contract of insurance under which property is insured against physical loss or damage, the policyholder becomes liable to pay the amount of levy that is payable by the insurer under [section 86](#DLM6888335) to the insurer, in accordance with the contract of insurance.
+(1) On entering into a contract of insurance, the policyholder becomes liable to pay the amount of levy that is payable by the insurer under [section 86](#DLM6888335) to the insurer, in accordance with the contract of insurance.
 
 (2) The amount payable by the policyholder under subsection (1) is a debt due by the policyholder to the insurer and is recoverable by the insurer.
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1): amended, on 6 April 2023, by [section 11](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756136) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+
+</details>
 
 <a id="DLM6888340"></a>
 
@@ -2197,9 +2231,15 @@ FENZ must provide a notice of levy shortfall under [section 116](#DLM7073014)—
 
 (2) FENZ may determine a levy payer’s liability for the levy, in a way that FENZ considers appropriate, in order to counteract a levy advantage that a person obtains from or under a levy avoidance arrangement.
 
-(3) When applying subsection (2), FENZ may have regard to the amount insured that FENZ considers would have applied, would in all likelihood have applied, or might be expected to have applied had the arrangement not occurred.
+(3) When applying subsection (2), FENZ may have regard to the sum insured that FENZ considers would have applied, would in all likelihood have applied, or might be expected to have applied had the arrangement not occurred.
 
 2007 No 97 [s GA 1](../2007/97-income-tax-act-2007.md#DLM1516864)
+
+<details><summary>Amendment history</summary>
+
+- Section 102(3): amended, on 6 April 2023, by [section 12](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756137) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+
+</details>
 
 ### Shortfall penalties
 
@@ -2817,12 +2857,12 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 
 #### 141 Levy regulations
 
-(1) For the purpose of this Part, the Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with [sections 142](#DLM6888398) and [143](#DLM6888400), make regulations prescribing a levy in respect of property that is insured against physical loss or damage.
+(1) For the purpose of this Part, the Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with [sections 142](#DLM6888398) and [143](#DLM6888400), make regulations prescribing a levy in respect of property that is insured under a contract of insurance.
 
 (2) The regulations must,—
 
-- (a) for every motor vehicle that is insured against physical loss or damage, prescribe an annual rate of levy per vehicle:
-- (b) for all other property that is insured against physical loss or damage, prescribe an annual rate of levy as a proportion of the amount insured.
+- (a) in respect of every motor vehicle that is insured under a contract of motor vehicle insurance, prescribe an annual levy amount per vehicle:
+- (b) in respect of all other property that is insured under a contract of fire insurance, prescribe an annual rate of levy as a proportion of the sum insured.
 
 (3) The regulations may—
 
@@ -2877,7 +2917,9 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 
 <details><summary>Amendment history</summary>
 
+- Section 141(1): amended, on 6 April 2023, by [section 13(1)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756138) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 141(1): amended, on 8 May 2019, by [section 5(1)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116989) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 141(2): replaced, on 6 April 2023, by [section 13(2)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756138) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 141(4A): inserted, on 8 May 2019, by [section 5(2)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116989) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
 - Section 141(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -2899,7 +2941,7 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 (4) In making a determination, the Minister must take into account the following (in addition to the purpose of this Part):
 
 - (a) an estimate of the total number of motor vehicles in respect of which the levy is payable and the likelihood of any change in that number:
-- (b) an estimate of the total amount insured for insured properties and the likelihood of any change in that amount:
+- (b) an estimate of the total sum insured for property insured under contracts of fire insurance and the likelihood of any change in that amount:
 - (c) an estimate of the total amount of exemptions and waivers from the payment of the levy that are expected to apply in relation to the period:
 - (d) any amount by which actual levy income received in a preceding period exceeded FENZ’s actual net costs in a preceding period:
 - (e) any amount by which actual levy income received in a preceding period was less than FENZ’s actual net costs in a preceding period:
@@ -2918,6 +2960,7 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 
 - Section 142(1): amended, on 8 May 2019, by [section 6(1)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116990) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
 - Section 142(4): replaced, on 8 May 2019, by [section 6(2)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116990) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 142(4)(b): replaced, on 6 April 2023, by [section 14](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756139) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 142(5): replaced, on 8 May 2019, by [section 6(2)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116990) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
 
 </details>
@@ -4906,7 +4949,13 @@ Despite their repeal by [section 200](#DLM7073053), [sections 183](../2002/84-lo
 - (a) every bylaw to which this clause applies continues in force as if [section 146(c)](../2002/84-local-government-act-2002.md#DLM172979) had not been repealed; and
 - (b) whilst such a bylaw is in force, [section 153(1)(e)](../2002/84-local-government-act-2002.md#DLM172998) of the Local Government Act 2002 continues to apply to the bylaw as if section 153(1)(e) had not been repealed.
 
-### Levy relief in period ending with close of 30 June 2025
+### Levy relief in period ending with close of 30 June 2030
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 6 April 2023, by [section 15(1)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756140) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+
+</details>
 
 <a id="DLM6888542"></a>
 
@@ -4916,15 +4965,15 @@ In [clauses 42 to 44](#DLM7141307), words or expressions have the meanings given
 
 <a id="DLM7141307"></a>
 
-#### 42 Levy relief in period ending with close of 30 June 2025
+#### 42 Levy relief in period ending with close of 30 June 2030
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for exemptions from the levy in relation to the whole or part of the period that commences on the date on which [sections 80 to 140](#DLM6888261) commence (in accordance with [section 2](#DLM6712705)) and that ends with the close of 30 June 2025.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for exemptions from the levy in relation to the whole or part of the period that commences on the date on which [sections 80 to 140](#DLM6888261) commence (in accordance with [section 2](#DLM6712705)) and that ends with the close of 30 June 2030.
 
 (2) Regulations made under subclause (1) must specify—
 
 - (a) the policyholders or the classes of policyholder who may qualify for an exemption (in whole or in part) from the levy (**specified policyholders**):
 - (b) the circumstances in which a specified policyholder may qualify for an exemption (**qualifying circumstances**):
-- (c) the property to which an exemption may apply (for example, a type or types of property or the property of a specified policyholder that is under or over a certain threshold of amount insured) (**specified property**):
+- (c) the property to which an exemption may apply (for example, a type or types of property or the property of a specified policyholder that is under or over a certain threshold of sum insured) (**specified property**):
 - (d) how the amount of an exemption may be determined:
 - (e) any conditions that attach to an exemption.
 
@@ -4933,7 +4982,7 @@ In [clauses 42 to 44](#DLM7141307), words or expressions have the meanings given
 (4) The formula may include a variable or variables based on—
 
 - (a) the amount of levy the specified policyholder paid in the transitional period in relation to the policyholder’s specified property (or, if levy was not payable in respect of the property in that period, the amount that the policyholder would have paid in the transitional period had levy been payable in respect of the property); and
-- (b) the amount of levy that the specified policyholder would, in the absence of an exemption under regulations made under this clause, pay in levy in relation to the policyholder’s specified property in any period falling within the period commencing on the date on which [sections 80 to 140](#DLM6888261) commence and ending with the close of 30 June 2025.
+- (b) the amount of levy that the specified policyholder would, in the absence of an exemption under regulations made under this clause, pay in levy in relation to the policyholder’s specified property in any period falling within the period commencing on the date on which [sections 80 to 140](#DLM6888261) commence and ending with the close of 30 June 2030.
 
 (5) For the purposes of specifying how the amount of an exemption may be determined, the regulations must—
 
@@ -4961,6 +5010,10 @@ In [clauses 42 to 44](#DLM7141307), words or expressions have the meanings given
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 42 heading: amended, on 6 April 2023, by [section 15(2)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756140) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Schedule 1 clause 42(1): amended, on 6 April 2023, by [section 15(3)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756140) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Schedule 1 clause 42(2)(c): amended, on 6 April 2023, by [section 15(4)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756140) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Schedule 1 clause 42(4)(b): amended, on 6 April 2023, by [section 15(5)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756140) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Schedule 1 clause 42(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4969,7 +5022,7 @@ In [clauses 42 to 44](#DLM7141307), words or expressions have the meanings given
 
 #### 43 Minister’s recommendation under clause 42
 
-(1) The Minister may recommend the making of regulations under [clause 42](#DLM7141307) only if the Minister is satisfied that the regulations are necessary or desirable to ensure that the specified policyholders are not subject to an unreasonable burden because of any increase in the amount of levy payable by the policyholders as a consequence of the commencement of [Part 3](#DLM6678701) (and the calculation of the levy amount on the amount insured or the declared value of property rather than on the basis set out in [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975).
+(1) The Minister may recommend the making of regulations under [clause 42](#DLM7141307) only if the Minister is satisfied that the regulations are necessary or desirable to ensure that the specified policyholders are not subject to an unreasonable burden because of any increase in the amount of levy payable by the policyholders as a consequence of the commencement of [Part 3](#DLM6678701) (and the calculation of the levy amount on the sum insured rather than on the basis set out in [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975).
 
 (2) The Minister may recommend the making of regulations under [clause 42](#DLM7141307) only after having regard to—
 
@@ -4985,6 +5038,12 @@ In [clauses 42 to 44](#DLM7141307), words or expressions have the meanings given
 - (c) consider any comments received under paragraph (b).
 
 (5) Regulations made under [clause 42](#DLM7141307) are not invalid on the grounds that subclause (4) of this clause was not complied with before the Minister recommended the making of the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 43(1): amended, on 6 April 2023, by [section 15(6)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756140) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+
+</details>
 
 <a id="DLM7141312"></a>
 
@@ -5536,6 +5595,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fire and Emergency New Zealand (Levy) Amendment Act 2023](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756103) (2023 No 15)
 
 Statutes Amendment Act 2022 (2022 No 75): [sections 44–51](../2022/75-statutes-amendment-act-2022.md#LMS600105)
 
