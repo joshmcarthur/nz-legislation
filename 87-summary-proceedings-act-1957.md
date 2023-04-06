@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2023-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 6 April 2023
 
 **Assent:** 24 October 1957
 
@@ -132,6 +132,7 @@ Title
 - (jea) [section 126C](../1986/120-residential-tenancies-act-1986.md#LMS453494) of the Residential Tenancies Act 1986; or
 - (jf) [section 30Q](../2002/40-climate-change-response-act-2002.md#LMS365106) of the Climate Change Response Act 2002; or
 - (jg) section [20D](../1990/108-smoke-free-environments-act-1990.md#LMS629070) or [89](../1990/108-smoke-free-environments-act-1990.md#LMS428806) of the Smokefree Environments and Regulated Products Act 1990; or
+- (jga) [section 97](../2023/14-organic-products-and-production-act-2023.md#LMS312837) of the Organic Products and Production Act 2023; or
 - (jh) [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020; or
 - (ji) [section 70](../2022/39-data-and-statistics-act-2022.md#LMS450246) of the Data and Statistics Act 2022; or
 - (k) any provision of any other Act providing for the use of the infringement notice procedure under [section 21](#DLM311346)
@@ -197,6 +198,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (jf): inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 2(1) **infringement notice** paragraph (jg): inserted, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **infringement notice** paragraph (jg): amended, on 28 November 2021, by [section 11(2)](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211313) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
+- Section 2(1) **infringement notice** paragraph (jga): inserted, on 6 April 2023, by [section 166(2)](../2023/14-organic-products-and-production-act-2023.md#LMS456125) of the Organic Products and Production Act 2023 (2023 No 14).
 - Section 2(1) **infringement notice** paragraph (jh): inserted, on 20 November 2021, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 2(1) **infringement notice** paragraph (ji): inserted, on 1 September 2022, by [section 106](../2022/39-data-and-statistics-act-2022.md#LMS450254) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 2(1) **infringement notice** paragraph (k): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -7957,6 +7959,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Organic Products and Production Act 2023 (2023 No 14): [section 166](../2023/14-organic-products-and-production-act-2023.md#LMS456125)
 
 Data and Statistics Act 2022 (2022 No 39): [section 106](../2022/39-data-and-statistics-act-2022.md#LMS450254)
 
