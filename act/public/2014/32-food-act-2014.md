@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2023-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2023-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2023
+**Version as at:** 6 April 2023
 
 **Assent:** 6 June 2014
 
@@ -8142,6 +8142,7 @@ The chief executive must enter the outcome of each review of a decision describe
 - (v) the [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202); or
 - (w) the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302); or
 - (x) the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900); or
+- (xa) the [Organic Products and Production Act 2023](../2023/14-organic-products-and-production-act-2023.md#LMS312644); or
 - (y) any other Act enacted in substitution for any of the Acts specified in paragraphs (a) to (x); or
 - (z) any other Act that is declared by the Governor-General, by Order in Council made under [section 394](#DLM2996536), to be an Act for the purposes of this subsection.
 
@@ -8164,6 +8165,7 @@ The chief executive must enter the outcome of each review of a decision describe
 - Section 368(2)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 368(3)(g): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 368(3)(l): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 368(3)(xa): inserted, on 6 April 2023, by [section 162(2)](../2023/14-organic-products-and-production-act-2023.md#LMS522684) of the Organic Products and Production Act 2023 (2023 No 14).
 
 </details>
 
@@ -13427,6 +13429,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Organic Products and Production Act 2023 (2023 No 14): [section 162](../2023/14-organic-products-and-production-act-2023.md#LMS522684)
 
 Severe Weather Emergency Legislation Act 2023 (2023 No 4): Part 2 [subpart 1](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822457)
 
