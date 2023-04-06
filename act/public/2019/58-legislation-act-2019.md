@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2023-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2023-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 March 2023
+**Version as at:** 6 April 2023
 
 **Assent:** 28 October 2019
 
@@ -3593,7 +3593,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | [Section 52W](../1986/5-commerce-act-1986.md#DLM1685463) |  |  | Exemption applies |
 | [Section 53ZG](../1986/5-commerce-act-1986.md#DLM1685643) |  |  | Exemption applies |
 | **District Court Act 2016** |  |  |  |
-| [Section 60(1)(b), (2)](../2016/49-district-court-act-2016.md#DLM6942351) |  |  | Exemption applies |
+| [Section 60(1)(b)](../2016/49-district-court-act-2016.md#DLM6942351) |  |  | Exemption applies |
 | **Dog Control Act 1996** |  |  |  |
 | [Section 78A(1)](../1996/13-dog-control-act-1996.md#DLM375476) |  |  | Exemption applies |
 | **Financial Markets Conduct Act 2013** |  |  |  |
@@ -3619,6 +3619,8 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | [Section 4(1), (1B)](../1975/116-misuse-of-drugs-act-1975.md#DLM436192) |  |  | Exemption applies |
 | **Ombudsmen Act 1975** |  |  |  |
 | [Section 15](../1975/9-ombudsmen-act-1975.md#DLM431127) |  | Exemption applies | *See* [s 115(a)](#DLM7298431) |
+| **Organic Products and Production Act 2023** |  |  |  |
+| [Section 143](../2023/14-organic-products-and-production-act-2023.md#LMS512871) (for the purpose of [section 63](../2023/14-organic-products-and-production-act-2023.md#LMS312796)) | The relevant chief executive considers that compliance would result in 1 or more of the following:<br>- (a) disclosure of commercially sensitive information:<br>- (b) disclosure of a trade secret:<br>- (c) prejudice to New Zealand’s position in current or future negotiations for overseas market access:<br>- (d) prejudice to the international relations of New Zealand. | Exemption applies if exemption ground is met | Exemption applies |
 | **Parliamentary Service Act 2000** |  |  |  |
 | [Section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) |  | Exemption applies | *See* [s 115(a)](#DLM7298431) |
 | **Remuneration Authority Act 1977** |  |  |  |
@@ -3661,6 +3663,12 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Regulations or rules regulating eligibility and other matters delegated by Royal Warrant in relation to Royal Honours. |  | *See* [s 115(b)](#DLM7298431) |
 | Rules regulating the acceptance and wearing of Commonwealth, foreign, and international Honours by New Zealand citizens. |  | *See* [s 115(b)](#DLM7298431) |
 | Rules regulating the granting, use, and retention of the titles “The Right Honourable” and “The Honourable” in New Zealand. |  | *See* [s 115(b)](#DLM7298431) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Organic Products and Production Act 2023: inserted, on 6 April 2023, by [section 163(2)](../2023/14-organic-products-and-production-act-2023.md#LMS538135) of the Organic Products and Production Act 2023 (2023 No 14).
+
+</details>
 
 <a id="DLM7298608"></a>
 
@@ -3706,7 +3714,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Gambling Act 2003 | [319(1)](../2003/51-gambling-act-2003.md#DLM210257) |  |
 | KiwiSaver Act 2006 | [65(1)](../2006/40-kiwisaver-act-2006.md#DLM379039) |  |
 | Land Transport Act 1998 | [167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) | Only if the regulations prescribe fees or charges that are identified as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
-| Land Transport Act 1998 | [167A(1)](../1998/110-land-transport-act-1998.md#LMS648522) |  |
+| Land Transport Act 1998 | [167AAA(1)](../1998/110-land-transport-act-1998.md#LMS835463) |  |
 | Land Transport Act 1998 | [269](../1998/110-land-transport-act-1998.md#DLM2214275) or [269A](../1998/110-land-transport-act-1998.md#DLM6087601) | Only if the regulations prescribe fees or charges that are identified, or are to be treated, as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
 | Land Transport Management Act 2003 | [65ZJ(1)](../2003/118-land-transport-management-act-2003.md#LMS56402) |  |
 | Maritime Security Act 2004 | [78(4)(b)](../2004/16-maritime-security-act-2004.md#DLM241880) |  |
@@ -3774,6 +3782,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Organic Products and Production Act 2023 (2023 No 14): [section 163](../2023/14-organic-products-and-production-act-2023.md#LMS538135)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 22](../2022/75-statutes-amendment-act-2022.md#LMS600163)
 
