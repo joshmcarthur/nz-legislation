@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2023-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 13 April 2023
 
 **Assent:** 1 November 1961
 
@@ -3281,6 +3281,30 @@ There is no presumption of law that a person is incapable of sexual connection b
 
 - Section 131A: inserted, on 20 May 2005, by [section 7](../2005/41-crimes-amendment-act-2005.md#DLM346175) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 131A(2) **guardian** paragraph (a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS834883"></a>
+
+#### 131AB Grooming for sexual conduct with young person
+
+(1) A person aged 18 years or over is liable to imprisonment for a term not exceeding 3 years, if—
+
+- (a) they communicate by words or conduct with a person under the age of 16 years (the **young person**); and
+- (b) they do so intending to facilitate the young person engaging or being involved in conduct that would be an offence against this Part, or against any of paragraphs (a)(i), (d)(i), (e)(i), or (f)(i) of [section 98AA(1)](#DLM328588).
+
+(2) It is immaterial whether or not a response is made to the communication by the young person.
+
+(3) A reference in this section to a young person under the age of 16 years or the young person includes a reference to a constable who pretends to be a young person under the age of 16 years (the **fictitious young person**) if the offender, when taking any of the actions described in subsection (1), believed that the fictitious young person was a young person under the age of 16 years.
+
+(4) It is a defence to a charge under subsection (1) if the person charged proves that,—
+
+- (a) before the time they took the action concerned, they had taken reasonable steps to find out whether the young person was of or over the age of 16 years; and
+- (b) at the time they took the action concerned, they believed on reasonable grounds that the young person was of or over the age of 16 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 131AB: inserted, on 13 April 2023, by [section 4](../2023/16-crimes-child-exploitation-offences-amendment-act-2023.md#LMS743356) of the Crimes (Child Exploitation Offences) Amendment Act 2023 (2023 No 16).
 
 </details>
 
@@ -10623,6 +10647,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crimes (Child Exploitation Offences) Amendment Act 2023](../2023/16-crimes-child-exploitation-offences-amendment-act-2023.md#LMS531209) (2023 No 16)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
