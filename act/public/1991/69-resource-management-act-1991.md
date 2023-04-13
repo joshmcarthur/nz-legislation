@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2023-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2023-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2023
+**Version as at:** 13 April 2023
 
 **Assent:** 22 July 1991
 
@@ -22638,7 +22638,7 @@ as far as they can be ascertained, as soon as practicable after its issue.
 **area** means any of the following regions or districts:
 
 - (a) the regions of Northland, Auckland, Waikato, Bay of Plenty, Gisborne, and Hawke’s Bay:
-- (b) the districts of Tararua, Masterton, Carterton, and South Wairarapa
+- (b) the districts of Tararua, Manawatū, Rangitikei, Masterton, Carterton, and South Wairarapa
 
 **severe weather event** means any of the following weather events:
 
@@ -22657,6 +22657,7 @@ see section 329A(2): This section is repealed on the close of 1 October 2024.
 <details><summary>Amendment history</summary>
 
 - Section 329A: inserted, on 21 March 2023, by [section 17](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822483) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Section 329A(1) **area** paragraph (b): amended, on 13 April 2023, by [section 31(1)](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825690) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
 
 </details>
 
@@ -22920,10 +22921,10 @@ shall be entitled to compensation from the authority in respect of any damage wh
 (4) The notice referred to in subsection (3)(c) must be given to the relevant iwi or hapū at least 20 working days before the activity is undertaken and must include—
 
 - (a) details of the proposed activity to be undertaken; and
-- (b) the proximity of the proposed activity to the wāhi tapu, site of cultural significance, or area subject to a statutory acknowledgement; and
-- (c) the anticipated effect of the proposed activity on the wāhi tapu, site of cultural significance, or area subject to a statutory acknowledgement and proposals to avoid, remedy, or mitigate the effect; and
+- (b) the proximity of the proposed activity to the wāhi tapu, site of cultural significance, or area subject to a statutory acknowledgement or specified statutory overlay; and
+- (c) the anticipated effect of the proposed activity on the wāhi tapu, site of cultural significance, or area subject to a statutory acknowledgement or specified statutory overlay and proposals to avoid, remedy, or mitigate the effect; and
 - (d) a request for permission from the relevant iwi or hapū to undertake the proposed activity; and
-- (e) a request for protocols or management plans in relation to the wāhi tapu, site of cultural significance, or area subject to a statutory acknowledgement.
+- (e) a request for protocols or management plans in relation to the wāhi tapu, site of cultural significance, or area subject to a statutory acknowledgement or specified statutory overlay.
 
 (5) If an activity undertaken under subsection (1)(b)(iii) is not deemed a permitted activity, the relevant provisions of any relevant plan or proposed plan, any applicable regulations, and any applicable national environmental standards apply.
 
@@ -22934,9 +22935,12 @@ shall be entitled to compensation from the authority in respect of any damage wh
 **culturally significant land** is land that—
 
 - (a) is on, or adjoins, a wāhi tapu or a site of cultural significance; or
-- (b) is on, near, or adjoins land that has an area that is subject to a statutory acknowledgement
+- (b) is on or adjoins land that has an area that is subject to a statutory acknowledgement; or
+- (c) is within, is adjacent to, or directly affects the statutory overlay of ngā rohe moana and ngā rohe moana o ngā hapū o Ngāti Porou, as described in [section 11](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16774) and [Schedule 3](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS17026) of the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019
 
 **severe weather event** has the same meaning as in [section 329A](#LMS824357)
+
+**specified statutory overlay** means the statutory overlay of ngā rohe moana and ngā rohe moana o ngā hapū o Ngāti Porou in the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019, as described in [section 11](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16774) and [Schedule 3](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS17026) of that Act
 
 **statutory acknowledgement** means redress of that name included in certain Treaty settlement Acts
 
@@ -22945,11 +22949,19 @@ shall be entitled to compensation from the authority in respect of any damage wh
 - (a) a relevant plan or proposed plan:
 - (b) the New Zealand Archaeological Association’s site recording scheme:
 - (c) a list maintained under [section 65](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034912) or [81](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034940) of the Heritage New Zealand Pouhere Taonga Act 2014:
+- (ca) [section 11](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16774) and [Schedule 3](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS17026) of the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019:
 - (d) the records of the Maori Land Court as a site set apart as a Maori reservation under [Part 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of Te Ture Whenua Maori Act 1993.
 
 <details><summary>Amendment history</summary>
 
 - Section 331B: inserted, on 21 March 2023, by [section 21](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822501) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Section 331B(4)(b): amended, on 13 April 2023, by [section 32(1)](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825696) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+- Section 331B(4)(c): amended, on 13 April 2023, by [section 32(2)](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825696) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+- Section 331B(4)(e): amended, on 13 April 2023, by [section 32(3)](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825696) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+- Section 331B(7) **culturally significant land** paragraph (b): amended, on 13 April 2023, by [section 32(4)](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825696) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+- Section 331B(7) **culturally significant land** paragraph (c): inserted, on 13 April 2023, by [section 32(5)](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825696) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+- Section 331B(7) **specified statutory overlay**: inserted, on 13 April 2023, by [section 32(6)](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825696) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+- Section 331B(7) **wāhi tapu** paragraph (ca): inserted, on 13 April 2023, by [section 32(7)](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825696) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
 
 </details>
 
@@ -33813,6 +33825,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): Part 3 [subpart 3](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825697)
 
 Severe Weather Emergency Legislation Act 2023 (2023 No 4): [Part 4](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822502)
 
