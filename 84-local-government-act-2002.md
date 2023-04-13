@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2023-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2023-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2023
+**Version as at:** 13 April 2023
 
 **Assent:** 24 December 2002
 
@@ -3479,6 +3479,55 @@ A summary of the information contained in a statement of proposal must—
 
 </details>
 
+<a id="LMS834820"></a>
+
+#### 83B Interpretation
+
+(1) In [sections 83C](#LMS834823), [93DA](#LMS834827), [94A](#LMS834832), and [95AAA](#LMS834841) and Schedule 8,—
+
+**severe weather event** means any of the following weather events:
+
+- (a) Cyclone Hale, which crossed the North Island during the period commencing on 8 January 2023 and ending on 12 January 2023:
+- (b) heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
+- (c) Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023
+
+**severe weather events affected area** has the same meaning as in [section 4(1)](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825637) of the Severe Weather Emergency Recovery Legislation Act 2023.
+
+(2) This section is repealed on the close of 30 September 2023.
+
+2023-10-01
+
+[Local Government Act 2002](#DLM170872)
+
+sections 83B and 83C repealed close of 30 September 2023 (see ss 83B(2) and 83C(4))
+
+<details><summary>Amendment history</summary>
+
+- Section 83B: inserted, on 13 April 2023, by [section 23](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825673) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+
+</details>
+
+<a id="LMS834823"></a>
+
+#### 83C Use of special consultative procedure during recovery from severe weather events
+
+(1) A local authority that is required, by this Act or any other legislation, to use or adopt the special consultative procedure may take the modified approach to using the special consultative procedure that is set out in this section, in a severe weather events affected area.
+
+(2) When making decisions about the timing and manner of consultation steps in the course of using the special consultative procedure, the local authority may rely on 1 or more of the modifications set out in subsection (3).
+
+(3) The modifications to the special consultative procedure are as follows:
+
+- (a) the minimum period referred to in [section 83(1)(b)(iii)](#DLM172328) is 14 days:
+- (b) the matters set out in [section 83(1)(d) and (e)](#DLM172328) are highly desirable but not mandatory.
+
+(4) This section is repealed on the close of 30 September 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 83C: inserted, on 13 April 2023, by [section 23](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825673) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+
+</details>
+
 <a id="LMS350209"></a>
 
 #### 83B Use of special consultative procedure during outbreak of COVID-19
@@ -3832,6 +3881,28 @@ The purpose of the consultation document is to provide an effective basis for pu
 
 </details>
 
+<a id="LMS834827"></a>
+
+#### 93DA Amendments to long-term plan after severe weather events
+
+(1) This section applies to a local authority using the special consultative procedure in making an amendment to the authority’s current long-term plan that applies in severe weather events affected areas.
+
+(2) Despite [section 93D(4)](#DLM6236841), the local authority may adopt a consultation document that does not contain a report from the Auditor-General as required by that provision if the local authority is satisfied that obtaining and including the report will prevent the authority from amending the long-term plan.
+
+(3) This section is repealed on the close of 30 September 2023.
+
+2023-10-01
+
+[Local Government Act 2002](#DLM170872)
+
+see s 93DA(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 93DA: inserted, on 13 April 2023, by [section 24](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825676) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+
+</details>
+
 <a id="LMS350249"></a>
 
 #### 93DA Amendments to long-term plan during outbreak of COVID-19
@@ -3924,6 +3995,35 @@ Before adopting a consultation document under [section 93A](#DLM6236838), the lo
 
 </details>
 
+<a id="LMS834832"></a>
+
+#### 94A Long-term plan amended during recovery from severe weather events
+
+(1) This section applies to a long-term plan that is amended using a special consultative procedure in which the local authority adopts a consultation document of a kind authorised by [section 93DA(2)](#LMS834827) for use in a severe weather events affected area.
+
+(2) Despite [section 94(2)](#DLM172346), the amended long-term plan is not required to contain a report by the Auditor-General of the kind required by that provision.
+
+(3) However, the amended long-term plan must contain a statement—
+
+- (a) that the plan incorporates an amendment that has not been audited; and
+- (b) that includes the reasons why the amendment was not audited.
+
+(4) The local authority must include a statement under subsection (3) in the amended long-term plan immediately before the Auditor-General’s report under [section 94(1)](#DLM172346).
+
+(5) This section is repealed on the close of 30 September 2023.
+
+2023-10-01
+
+[Local Government Act 2002](#DLM170872)
+
+see s 94A(5)
+
+<details><summary>Amendment history</summary>
+
+- Section 94A: inserted, on 13 April 2023, by [section 25](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825678) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+
+</details>
+
 <a id="LMS350253"></a>
 
 #### 94A Long-term plan amended during outbreak of COVID-19
@@ -3989,6 +4089,28 @@ Section 94A repealed
 - Section 95(6)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 95(6A): inserted, on 8 August 2014, by [section 33(5)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707215) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 95(7): replaced, on 21 March 2019, by [section 18](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49063) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+
+</details>
+
+<a id="LMS834841"></a>
+
+#### 95AAA 2023/2024 annual plan due date
+
+(1) [Section 95(3)](#DLM172347) does not apply to a local authority in a severe weather events affected area.
+
+(2) An annual plan that applies to a severe weather events affected area and that relates to the 2023/2024 financial year must be adopted before 30 September 2023.
+
+(3) This section is repealed on the close of 30 September 2023.
+
+2023-10-01
+
+[Local Government Act 2002](#DLM170872)
+
+see s 95AAA(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 95AAA: inserted, on 13 April 2023, by [section 26](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825680) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
 
 </details>
 
@@ -15841,6 +15963,26 @@ The shareholders of a council-controlled organisation may, by written notice, ex
 
 </details>
 
+<a id="LMS834845"></a>
+
+#### 4A 2023/2024 statement of intent
+
+(1) [Clause 4](#DLM176029) does not apply to a local authority in a severe weather events affected area.
+
+(2) The shareholders of a council-controlled organisation in a severe weather events affected area may, by written notice, extend a deadline specified in [clause 1(2)](#DLM176026), [2](#DLM176027), or [3](#DLM176028) for a period or periods not exceeding in total 3 calendar months.
+
+(3) This clause is repealed on the close of 30 September 2023.
+
+2023-10-01
+
+[Local Government Act 2002](#DLM170872)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 4A: inserted, on 13 April 2023, by [section 27](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825682) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+
+</details>
+
 <a id="DLM176030"></a>
 
 #### 5 Modifications of statements of intent
@@ -22056,6 +22198,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): Part 3 [subpart 1](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825683)
 
 Severe Weather Emergency Legislation Act 2023 (2023 No 4): [Part 3](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822474)
 
