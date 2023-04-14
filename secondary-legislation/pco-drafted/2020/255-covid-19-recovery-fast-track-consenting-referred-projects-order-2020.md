@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2023
+**Version as at:** 14 April 2023
 
 Patsy Reddy, Governor-General
 
@@ -12693,6 +12693,729 @@ The Ministers have accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS834906"></a>
+
+## Schedule 66 Wooing Tree Stage 4
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 66: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834893"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834895"></a>
+
+#### 1 Name of project
+
+The name of the project is the Wooing Tree Stage 4 project (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 66 clause 1: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834896"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Wooing Tree Property Development LP.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 66 clause 2: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834897"></a>
+
+#### 3 Description of project
+
+The scope of the project is to subdivide approximately 4.7 hectares of land in Cromwell and do the following on that land:
+
+- (a) construct approximately 120 residential units on approximately 120 of the allotments created by the subdivision:
+- (b) develop land for public open space:
+- (c) construct or install structures and infrastructure that are associated with the subdivision and the residential units.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 66 clause 3: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834898"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) subdividing land:
+- (b) carrying out earthworks:
+- (c) constructing residential units:
+- (d) developing land for public open space, including by landscaping and planting:
+- (e) constructing or installing infrastructure or structures, including—
+  - (i) roads and other accessways for vehicles; and
+  - (ii) infrastructure for three waters services:
+- (f) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (e); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS834897) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 66 clause 4: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834900"></a>
+
+#### 5 Approximate geographical location
+
+(1) The project will occur on approximately 4.7 hectares of land at the intersection of State Highway 6 and State Highway 8B, Cromwell (the **project site**).
+
+(2) The project site is generally shown marked as Stage 4A and Stage 4B on the plan at Attachment 3 to the report on the application for referral of the project that was obtained under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act.
+
+(3) The land shown on that plan corresponds to land shown on the plan at page 3 of Attachment C to the application for referral of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 66 clause 5: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834901"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the New Zealand Transport Agency:
+- (b) Aukaha (1997) Limited:
+- (c) Te Ao Mārama Incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 66 clause 6: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834902"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 66 clause 7: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834903"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834904"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- Otago Regional Council:
+- Central Otago District Council:
+- the New Zealand Transport Agency.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 48 direct full-time equivalent jobs; and
+  - it has the potential to increase housing supply through the construction of approximately 120 residential units; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+<a id="LMS835002"></a>
+
+## Schedule 67 Wairatahi
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 67: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834989"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834991"></a>
+
+#### 1 Name of project
+
+The name of the project is the Wairatahi project (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 67 clause 1: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834992"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Heretaunga Tamatea Pou Tahua Limited Partnership.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 67 clause 2: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834993"></a>
+
+#### 3 Description of project
+
+The scope of the project is to subdivide approximately 28.2 hectares of land in Flaxmere, Hastings and do the following on that land:
+
+- (a) construct and operate a retirement village that contains—
+  - (i) a care home with approximately 20 beds; and
+  - (ii) a building for assisted living with approximately 24 beds; and
+  - (iii) approximately 140 residential units; and
+  - (iv) ancillary facilities, including a reception and administration area, community gardens, an outdoor bowling green, a pool house, a wellness centre, and a club house:
+- (b) construct a mix of apartments, terraced houses, duplex houses, and detached houses, resulting in—
+  - (i) approximately 310 to 383 residential units if the retirement village is constructed (in addition to the residential units in the retirement village); or
+  - (ii) approximately 425 to 475 residential units if the retirement village is not constructed:
+- (c) construct and operate commercial buildings:
+- (d) construct and operate visitor accommodation:
+- (e) construct and operate a community hall:
+- (f) construct or install structures and infrastructure that are associated with the subdivision, the retirement village, the residential units not within the retirement village, the commercial buildings, the visitor accommodation, and the community hall:
+- (g) develop land for public open space.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 67 clause 3: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834994"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) subdividing land:
+- (b) demolishing buildings:
+- (c) carrying out earthworks (including earthworks that disturb potentially contaminated soils and earthworks to realign an artificial watercourse):
+- (d) trimming and removing vegetation:
+- (e) diverting and discharging stormwater (which may contain contaminants) onto land and into water:
+- (f) installing structures in an artificial watercourse:
+- (g) installing bores:
+- (h) taking and diverting groundwater:
+- (i) constructing and operating a retirement village (including its ancillary facilities):
+- (j) constructing residential units:
+- (k) constructing and operating commercial buildings, visitor accommodation, and a community hall:
+- (l) developing land for public open space, including by—
+  - (i) landscaping; and
+  - (ii) planting the riparian margins of the Irongate Stream; and
+  - (iii) planting land other than those margins:
+- (m) constructing or installing infrastructure or structures, including—
+  - (i) roads and other accessways for vehicles; and
+  - (ii) pedestrian and cycle accessways; and
+  - (iii) infrastructure for three waters services:
+- (n) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (m); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS834993) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 67 clause 4: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834995"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur at 238 Stock Road and 49A Dundee Drive, Flaxmere, Hastings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 67 clause 5: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834996"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application relating to the project from the New Zealand Transport Agency (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 67 clause 6: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834997"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 67 clause 7: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834998"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023 (SL 2023/53).
+
+</details>
+
+<a id="LMS834999"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Associate Minister for the Environment who has been delegated responsibility for administration of the National Policy Statement on Urban Development 2020 and urban policy matters:
+- the New Zealand Transport Agency:
+- Hawke’s Bay Regional Council:
+- Hastings District Council.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 1,395 direct full-time equivalent jobs (**FTE jobs**) and 1,405 indirect FTE jobs over a 5-year design and construction period; and
+  - it has the potential to increase housing supply through the construction of approximately 450 to 523 residential units, or approximately 425 to 475 residential units if a retirement village is not constructed; and
+  - it has the potential to have positive effects on social well-being by improving public access to the lrongate Stream (if the realignment of the existing Wellwood stormwater drain occurs); and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+<a id="LMS835103"></a>
+
+## Schedule 68 Rangiriri Solar Farm
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 68: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835089"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835091"></a>
+
+#### 1 Name of project
+
+The name of the project is the Rangiriri Solar Farm (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 68 clause 1: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835092"></a>
+
+#### 2 Authorised person
+
+The authorised persons for the project are Rangiriri Solar Farm Limited and Transpower New Zealand Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 68 clause 2: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835093"></a>
+
+#### 3 Description of project
+
+(1) The scope of the project is to develop approximately 275 hectares of land in Rangiriri West, Waikato by—
+
+- (a) constructing and operating a solar farm on approximately 58 hectares of the land (with an output of approximately 130 megawatts peak) for the purpose of supplying electricity to the national grid; and
+- (b) constructing or installing associated buildings, infrastructure, and structures, including—
+  - (i) a 220-kilovolt substation and a transmission line for the purpose of supplying electricity to the national grid; and
+  - (ii) an energy storage facility; and
+  - (iii) underground and overhead electricity cables; and
+  - (iv) culverts; and
+- (c) upgrading roads; and
+- (d) carrying out landscaping and planting (including for boundary screening and for enhancing streams and natural wetlands).
+
+(2) The solar farm is proposed to include—
+
+- (a) approximately 200,000 photovoltaic panels; and
+- (b) inverter cabinets, arrays, and mounting structures.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 68 clause 3: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835094"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) carrying out earthworks (including earthworks that disturb potentially contaminated soil and earthworks within 10 metres of natural wetlands):
+- (b) removing vegetation (including within 10 metres of natural wetlands):
+- (c) taking, using, and diverting groundwater:
+- (d) discharging stormwater, groundwater, and contaminants onto land or into water:
+- (e) constructing or installing buildings, infrastructure, and other structures, including—
+  - (i) approximately 200,000 photovoltaic panels; and
+  - (ii) inverter cabinets, arrays, and mounting structures; and
+  - (iii) a substation and a transmission line for the purpose of supplying electricity to the national grid; and
+  - (iv) an energy storage facility; and
+  - (v) underground and overhead electricity cables; and
+  - (vi) private accessways for vehicles; and
+  - (vii) parking areas; and
+  - (viii) culverts; and
+  - (ix) fencing; and
+  - (x) poles on which CCTV monitors are mounted:
+- (f) upgrading roads:
+- (g) operating a solar farm:
+- (h) landscaping and planting (including for boundary screening and for enhancing streams and natural wetlands):
+- (i) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (h); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS835093) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 68 clause 4: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835096"></a>
+
+#### 5 Approximate geographical location
+
+(1) The project will occur on approximately 275 hectares of land (the **project site**) at Glen Murray Road, Rangiriri West, Waikato.
+
+(2) The legal description of the project site is as follows:
+
+- (a) Lot 1 Deposited Plan South Auckland 32155 (SA29A/28):
+- (b) Lot 1 Deposited Plan South Auckland 85511 and Lots 1 to 3 Deposited Plan South Auckland 83549 (SA67C/102):
+- (c) Section 1 Block VII Rangiriri Survey District and Lot 12 Deposited Plan 12275 (684754):
+- (d) Allotments 364 and 365 Parish of Whangape (SA49D/644).
+
+(3) The project site is generally shown in Attachment 3 of the report on the application for referral of the project that was obtained under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 68 clause 5: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835097"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application or notice of requirement relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Minister of Energy and Resources:
+- (b) the Minister of Agriculture:
+- (c) Te Kupenga o Ngāti Hako:
+- (d) the Ngāti Koheriki Claims Committee:
+- (e) the trustees, acting in their capacity as trustees, of Ngāti Maru Rūnanga Trust:
+- (f) Marutūāhu Rōpū Limited Partnership:
+- (g) Taonga o Marutūāhu Trustee Limited:
+- (h) the trustees, acting in their capacity as trustees, of Ngā Muka Development Trust.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 68 clause 6: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835098"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 68 clause 7: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835099"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835100"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister of Energy and Resources:
+- Waikato District Council:
+- Waikato Regional Council.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 100 to 120 direct full-time equivalent jobs (**FTE jobs**), over a 15- to 18-month construction period and approximately 7 to 9 ongoing FTE jobs; and
+  - it has the potential to provide infrastructure that will contribute to improving economic and employment outcomes; and
+  - it has the potential to contribute to New Zealand’s efforts to mitigate climate change and transition more quickly to a low-emissions economy by generating renewable energy; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+<a id="LMS835173"></a>
+
+## Schedule 69 Waerenga Solar Farm
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 69: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835159"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835161"></a>
+
+#### 1 Name of project
+
+The name of the project is the Waerenga Solar Farm (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 69 clause 1: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835162"></a>
+
+#### 2 Authorised person
+
+The authorised persons for the project are Waerenga Solar Farm Limited and Transpower New Zealand Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 69 clause 2: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835163"></a>
+
+#### 3 Description of project
+
+(1) The scope of the project is to develop approximately 385 hectares of land in Waerenga, Waikato by—
+
+- (a) constructing and operating a solar farm on approximately 81 hectares of the land (with an output of approximately 180 megawatts peak) for the purpose of supplying electricity to the national grid; and
+- (b) constructing or installing associated buildings, infrastructure, and structures, including—
+  - (i) a 220-kilovolt substation and a transmission line for the purpose of supplying electricity to the national grid; and
+  - (ii) an energy storage facility; and
+  - (iii) underground and overhead electricity cables; and
+  - (iv) culverts; and
+- (c) upgrading roads; and
+- (d) carrying out landscaping and planting (including for boundary screening and for enhancing streams and waterways).
+
+(2) The solar farm is proposed to include—
+
+- (a) approximately 290,000 photovoltaic panels; and
+- (b) inverter cabinets, arrays, and mounting structures.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 69 clause 3: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835164"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) carrying out earthworks (including earthworks that disturb potentially contaminated soil and earthworks within 10 metres of natural wetlands):
+- (b) removing vegetation (including within 10 metres of natural wetlands):
+- (c) taking, using, and diverting groundwater:
+- (d) discharging stormwater, groundwater, and contaminants onto land or into water:
+- (e) constructing or installing buildings, infrastructure, or structures for the purposes of the solar farm, including—
+  - (i) approximately 290,000 photovoltaic panels; and
+  - (ii) inverter cabinets, arrays, and mounting structures; and
+  - (iii) a substation and a transmission line for the purpose of supplying electricity to the national grid; and
+  - (iv) an energy storage facility; and
+  - (v) underground and overhead electricity cables; and
+  - (vi) private accessways for vehicles; and
+  - (vii) parking areas; and
+  - (viii) culverts; and
+  - (ix) fencing; and
+  - (x) poles on which CCTV monitors are mounted:
+- (f) upgrading roads:
+- (g) operating a solar farm:
+- (h) landscaping and planting (including to restore natural wetlands and streams):
+- (i) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (h); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS835163) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 69 clause 4: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835166"></a>
+
+#### 5 Approximate geographical location
+
+(1) The project will occur on approximately 385 hectares of land at Waerenga Road, Keith Road, and Awariki Road in Waerenga, Waikato (the **project site**).
+
+(2) The legal description of the project site is—
+
+- (a) Lot 1 Deposited Plan South Auckland 3501 (SA3A/1296):
+- (b) Part Allotment 352 and 353 and Part Allotment 355 Parish of Whangamarino and Lot 12 Deposited Plan 33199 (SA20B/562):
+- (c) Lot 1 Deposited Plan South Auckland 1097 (SA1053/289):
+- (d) Allotment 173 Parish of Whangamarino and Part Allotment 331 Parish of Whangamarino (SA22/199):
+- (e) Section 374 Parish of Whangamarino (SA43/152):
+- (f) Allotment 626 Parish of Whangamarino (SA44D/512):
+- (g) Allotment 625 Parish of Whangamarino (SA44D/511):
+- (h) Lot 2 and 3 Deposited Plan South Auckland 13167 (SA11B/453):
+- (i) Lot 3 Deposited Plan South Auckland 90795 (SA71D/538):
+- (j) Lot 2 Deposited Plan 381162 (325250):
+- (k) Lot 2 Deposited Plan South Auckland 88867 (SA70B/256):
+- (l) Lot 4 Deposited Plan South Auckland 88867 (SA70B/257):
+- (m) Lot 5 Deposited Plan South Auckland 88867 (SA70B/258):
+- (n) Lot 1 Deposited Plan South Auckland 90795 (SA71D/536):
+- (o) Lot 2 Deposited Plan South Auckland 90795 (SA71D/537):
+- (p) Lot 173A Parish of Whangamarino (SA23/236):
+- (q) Part Deposited Plan 2338 (SA221/253):
+- (r) Lot 1 Deposited Plan South Auckland 83558 (SA66B/76).
+
+(3) The project site is generally shown in Attachment 1 of the report on the application for referral of the project that was obtained under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 69 clause 5: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835167"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Minister of Energy and Resources:
+- (b) the Minister of Agriculture:
+- (c) the Ngāti Koheriki Claims Committee:
+- (d) the Hauraki Māori Trust Board:
+- (e) the trustees, acting in their capacity as trustees, of Ngā Muka Development Trust.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 69 clause 6: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835168"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 69 clause 7: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835169"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023 (SL 2023/52).
+
+</details>
+
+<a id="LMS835170"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister of Energy and Resources:
+- Waikato District Council:
+- Waikato Regional Council.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 130 to 160 direct full-time equivalent jobs (**FTE jobs**), over a 15- to 18-month construction period, and approximately 13 to 17 ongoing FTE jobs; and
+  - it has the potential to provide infrastructure that will contribute to improving economic and employment outcomes; and
+  - it has the potential to contribute to New Zealand’s efforts to mitigate climate change and transition more quickly to a low-emissions economy by generating renewable energy; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -12716,6 +13439,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) (SL 2023/53)
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rangiriri Solar Farm and Waerenga Solar Farm) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/52-covid-19-recovery-fast-track-consenting-referred-projects-rangiriri-solar-farm.md) (SL 2023/52)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Glen Innes to Tāmaki Drive Shared Path) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/15-covid-19-recovery-fast-track-consenting-referred-projects-glen-innes-to-tamaki.md) (SL 2023/15)
 
