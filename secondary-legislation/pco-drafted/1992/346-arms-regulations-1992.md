@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2023-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2022
+**Version as at:** 14 April 2023
 
 Catherine A Tizard, Governor-General
 
@@ -3665,6 +3665,108 @@ see r 28ZD(9)
 
 *\[Revoked\]*
 
+### Extension of licences and endorsements because of states of emergency declared in January, February, and March 2023 under Civil Defence Emergency Management Act 2002
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 April 2023, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) of the Arms (Extension of Licences and Endorsements) Amendment Regulations 2023 (SL 2023/55).
+
+</details>
+
+<a id="LMS834918"></a>
+
+#### 28ZDA Interpretation
+
+In [regulations 28ZDB](#LMS834921) and [28ZDC](#LMS834924),—
+
+**address**,—
+
+- (a) in relation to the holder of a dealer’s licence, means the address of the holder’s place of business recorded in respect of the licence by the Police as at 11 January 2023; and
+- (b) in relation to the holder of a firearms licence, means the residential address of the holder recorded in respect of the licence by the Police as at 11 January 2023
+
+**affected areas** means the following regions and districts over which states of emergency were declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) for periods during 10 January 2023 to 14 March 2023:
+
+- (a) the regions of Northland, Auckland, Waikato, Bay of Plenty, Gisborne, and Hawke’s Bay; and
+- (b) the districts of Hauraki and Tararua
+
+**specified period** means the period—
+
+- (a) starting on 11 January 2023; and
+- (b) ending at 5 pm on 31 August 2023.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28ZDA: inserted, on 14 April 2023, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) of the Arms (Extension of Licences and Endorsements) Amendment Regulations 2023 (SL 2023/55).
+
+</details>
+
+<a id="LMS834921"></a>
+
+#### 28ZDB Extension of licences
+
+(1) This regulation applies despite [sections 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+(2) Subclause (3) applies if—
+
+- (a) a licence (an **original licence**) expired, or expires, on a date during the specified period; and
+- (b) the holder of the original licence had not applied before the start of the specified period—
+  - (i) to renew the original licence, if the original licence was a dealer’s licence; or
+  - (ii) for a new firearms licence to replace the original licence, if the original licence was a firearms licence; and
+- (c) the address of the holder of the original licence is in an affected area and has a postcode specified in [Schedule 3](#LMS835088).
+
+(3) If this subclause applies, the original licence, unless it is sooner surrendered or revoked, does not expire on its expiry date but must be treated as continuing in force until,—
+
+- (a) if an application for a new firearms licence to replace the original licence, or for the renewal of a dealer’s original licence, is made before the end of the specified period by the licence holder, the date on which the licence holder is notified of the determination made on that application; or
+- (b) if an application for a new firearms licence to replace the original licence, or for the renewal of a dealer’s original licence, is not made before the end of the specified period by the licence holder, the end of the specified period.
+
+(4) While an original licence is treated as continuing in force under subclause (3),—
+
+- (a) any endorsement on the original licence continues to apply unless sooner surrendered or revoked; and
+- (b) any condition to which an endorsement is subject continues to apply unless sooner revoked; and
+- (c) any condition to which the original licence is subject continues to apply.
+
+(5) In this regulation, unless the context otherwise requires, **licence** means—
+
+- (a) a dealer’s licence; or
+- (b) a firearms licence (other than a licence referred to in [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act granted to a visitor to New Zealand).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28ZDB: inserted, on 14 April 2023, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) of the Arms (Extension of Licences and Endorsements) Amendment Regulations 2023 (SL 2023/55).
+
+</details>
+
+<a id="LMS834924"></a>
+
+#### 28ZDC Extension of endorsements made under section 30B of Act on licences held by specified exempt persons for purposes of wild animal and pest control
+
+(1) This regulation applies despite [section 33C(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+(2) Subclause (3) applies if—
+
+- (a) an endorsement made under [section 30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act at any time after 12 April 2019 on a firearms licence held by a specified exempt person (an **original endorsement**)—
+  - (i) permits the specified exempt person to possess a prohibited firearm or prohibited magazine in their capacity as a specified exempt person; and
+  - (ii) expired, or expires, on a date during the specified period other than because the specified exempt person’s licence expires; and
+- (b) the specified exempt person had not applied before the commencement of the specified period for a new endorsement to replace the original endorsement; and
+- (c) the address of the specified exempt person is in an affected area and has a postcode specified in [Schedule 3](#LMS835088).
+
+(3) If this subclause applies, the original endorsement, unless it is sooner surrendered or revoked, does not expire on its expiry date but must be treated as continuing in force until,—
+
+- (a) if an application for a new endorsement is made to replace the original endorsement before the end of the specified period by the specified exempt person, the date on which the specified exempt person is notified of the determination made on that application; or
+- (b) if an application for a new endorsement is not made to replace the original endorsement before the end of the specified period by the specified exempt person, the end of the specified period.
+
+(4) While an original endorsement is treated as continuing in force under subclause (3), any condition to which the original endorsement is subject continues to apply.
+
+(5) A new endorsement issued on an application referred to in subclause (3)(a) comes into force on the date it is made.
+
+(6) In this regulation, **specified exempt person** means a person described in [section 4A(1)(f), (g), (h), (i), or (j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28ZDC: inserted, on 14 April 2023, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) of the Arms (Extension of Licences and Endorsements) Amendment Regulations 2023 (SL 2023/55).
+
+</details>
+
 ### Authorisations for Commissioner to prescribe forms, etc, and give directions
 
 <details><summary>Amendment history</summary>
@@ -4747,6 +4849,144 @@ A licensed dealer or manufacturer is not entitled to receive compensation under 
 
 </details>
 
+<a id="LMS835088"></a>
+
+## Schedule 3 Postcodes in affected areas
+
+[rr 28ZDB(2)(c)](#LMS834921), [28ZDC(2)(c)](#LMS834924)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 14 April 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) of the Arms (Extension of Licences and Endorsements) Amendment Regulations 2023 (SL 2023/55).
+
+</details>
+
+| **Northland region** | **Auckland region** | **Waikato region** | **Bay of Plenty region** | **Gisborne region** | **Hawke’s Bay region** | **Hauraki district** | **Tararua district** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 0110 | 0573 | 3500 | 3010 | 4010 | 4102 | 2473 | 4171 |
+| 0112 | 0600 | 3506 | 3015 | 4022 | 4104 | 3503 | 4282 |
+| 0114 | 0602 | 3508 | 3020 | 4032 | 4108 | 3574 | 4287 |
+| 0116 | 0604 | 3510 | 3025 | 4071 | 4110 | 3576 | 4293 |
+| 0118 | 0610 | 3574 | 3073 | 4073 | 4112 | 3597 | 4471 |
+| 0170 | 0612 | 3575 | 3074 | 4077 | 4120 | 3600 | 4900 |
+| 0171 | 0614 | 3577 | 3076 | 4081 | 4122 | 3610 | 4910 |
+| 0172 | 0616 | 3578 | 3096 | 4082 | 4130 | 3671 | 4920 |
+| 0173 | 0618 | 3579 | 3097 | 4086 | 4172 | 3672 | 4930 |
+| 0174 | 0620 | 3581 | 3110 | 4087 | 4174 | 3673 | 4970 |
+| 0175 | 0622 | 3582 | 3112 | 4091 | 4175 | 3674 | 4971 |
+| 0176 | 0624 | 3583 | 3114 | 4092 | 4178 | 3681 | 4972 |
+| 0178 | 0626 | 3584 | 3116 | 4093 | 4180 | 3682 | 4973 |
+| 0179 | 0627 | 3591 | 3118 |  | 4181 |  | 4974 |
+| 0181 | 0629 | 3592 | 3119 |  | 4182 |  | 4975 |
+| 0182 | 0630 | 3620 | 3120 |  | 4183 |  | 4976 |
+| 0184 | 0632 | 3674 | 3121 |  | 4186 |  | 4977 |
+| 0185 | 0772 | 3691 | 3122 |  | 4188 |  | 4978 |
+| 0192 | 0781 | 3886 | 3123 |  | 4189 |  | 4979 |
+| 0193 | 0782 | 3910 | 3127 |  | 4191 |  | 4981 |
+| 0200 | 0792 | 3912 | 3129 |  | 4193 |  | 4982 |
+| 0202 | 0793 | 3970 | 3172 |  | 4197 |  | 4983 |
+| 0204 | 0794 | 3971 | 3173 |  | 4200 |  | 4984 |
+| 0210 | 0800 | 3975 | 3174 |  | 4202 |  | 4985 |
+| 0211 | 0810 | 3977 | 3175 |  | 4203 |  | 4986 |
+| 0230 | 0812 | 3978 | 3176 |  | 4210 |  | 4987 |
+| 0272 | 0814 | 3979 | 3177 |  | 4271 |  | 4988 |
+| 0281 | 0816 | 3981 | 3179 |  | 4272 |  | 4989 |
+| 0282 | 0820 | 3982 | 3180 |  | 4273 |  | 4990 |
+| 0283 | 0830 | 3983 | 3181 |  | 4274 |  | 4991 |
+| 0293 | 0871 | 3985 | 3182 |  | 4275 |  | 4992 |
+| 0294 | 0873 | 3986 | 3183 |  | 4276 |  | 4993 |
+| 0295 | 0874 | 3987 | 3186 |  | 4277 |  | 4994 |
+| 0310 | 0875 | 3988 | 3187 |  | 4278 |  | 4995 |
+| 0370 | 0881 | 3997 | 3188 |  | 4279 |  | 4996 |
+| 0371 | 0882 | 4376 | 3189 |  | 4281 |  | 4997 |
+| 0372 | 0883 |  | 3191 |  | 4283 |  | 4998 |
+| 0373 | 0891 |  | 3192 |  | 4284 |  | 4999 |
+| 0374 | 0892 |  | 3193 |  | 4285 |  | 5583 |
+| 0376 | 0900 |  | 3194 |  | 4286 |  | 5881 |
+| 0377 | 0910 |  | 3196 |  | 4288 |  | 5882 |
+| 0379 | 0920 |  | 3198 |  | 4291 |  | 5894 |
+| 0381 | 0930 |  | 3611 |  | 4292 |  |  |
+| 0391 | 0931 |  |  |  | 4294 |  |  |
+| 0405 | 0932 |  |  |  | 4295 |  |  |
+| 0410 | 0972 |  |  |  |  |  |  |
+| 0420 | 0973 |  |  |  |  |  |  |
+| 0472 | 0974 |  |  |  |  |  |  |
+| 0473 | 0975 |  |  |  |  |  |  |
+| 0474 | 0977 |  |  |  |  |  |  |
+| 0475 | 0981 |  |  |  |  |  |  |
+| 0476 | 0982 |  |  |  |  |  |  |
+| 0478 | 0983 |  |  |  |  |  |  |
+| 0479 | 0984 |  |  |  |  |  |  |
+| 0481 | 0985 |  |  |  |  |  |  |
+| 0482 | 0986 |  |  |  |  |  |  |
+| 0483 | 0991 |  |  |  |  |  |  |
+| 0484 | 0992 |  |  |  |  |  |  |
+| 0486 | 0993 |  |  |  |  |  |  |
+| 0491 | 0994 |  |  |  |  |  |  |
+| 0492 | 1010 |  |  |  |  |  |  |
+| 0494 | 1011 |  |  |  |  |  |  |
+| 0496 | 1021 |  |  |  |  |  |  |
+| 0505 | 1022 |  |  |  |  |  |  |
+| 0510 | 1023 |  |  |  |  |  |  |
+| 0520 | 1024 |  |  |  |  |  |  |
+| 0530 | 1025 |  |  |  |  |  |  |
+| 0571 | 1026 |  |  |  |  |  |  |
+| 0582 | 1041 |  |  |  |  |  |  |
+| 0583 | 1042 |  |  |  |  |  |  |
+| 0587 | 1050 |  |  |  |  |  |  |
+| 0588 | 1051 |  |  |  |  |  |  |
+| 0589 | 1052 |  |  |  |  |  |  |
+| 0591 | 1060 |  |  |  |  |  |  |
+| 0592 | 1061 |  |  |  |  |  |  |
+| 0593 | 1062 |  |  |  |  |  |  |
+| 0594 | 1071 |  |  |  |  |  |  |
+|  | 1072 |  |  |  |  |  |  |
+|  | 1081 |  |  |  |  |  |  |
+|  | 1971 |  |  |  |  |  |  |
+|  | 2010 |  |  |  |  |  |  |
+|  | 2012 |  |  |  |  |  |  |
+|  | 2013 |  |  |  |  |  |  |
+|  | 2014 |  |  |  |  |  |  |
+|  | 2016 |  |  |  |  |  |  |
+|  | 2018 |  |  |  |  |  |  |
+|  | 2019 |  |  |  |  |  |  |
+|  | 2022 |  |  |  |  |  |  |
+|  | 2023 |  |  |  |  |  |  |
+|  | 2024 |  |  |  |  |  |  |
+|  | 2025 |  |  |  |  |  |  |
+|  | 2102 |  |  |  |  |  |  |
+|  | 2103 |  |  |  |  |  |  |
+|  | 2104 |  |  |  |  |  |  |
+|  | 2105 |  |  |  |  |  |  |
+|  | 2110 |  |  |  |  |  |  |
+|  | 2112 |  |  |  |  |  |  |
+|  | 2113 |  |  |  |  |  |  |
+|  | 2120 |  |  |  |  |  |  |
+|  | 2122 |  |  |  |  |  |  |
+|  | 2123 |  |  |  |  |  |  |
+|  | 2124 |  |  |  |  |  |  |
+|  | 2471 |  |  |  |  |  |  |
+|  | 2472 |  |  |  |  |  |  |
+|  | 2571 |  |  |  |  |  |  |
+|  | 2576 |  |  |  |  |  |  |
+|  | 2577 |  |  |  |  |  |  |
+|  | 2578 |  |  |  |  |  |  |
+|  | 2579 |  |  |  |  |  |  |
+|  | 2580 |  |  |  |  |  |  |
+|  | 2582 |  |  |  |  |  |  |
+|  | 2583 |  |  |  |  |  |  |
+|  | 2584 |  |  |  |  |  |  |
+|  | 2585 |  |  |  |  |  |  |
+|  | 2675 |  |  |  |  |  |  |
+|  | 2676 |  |  |  |  |  |  |
+|  | 2677 |  |  |  |  |  |  |
+|  | 2678 |  |  |  |  |  |  |
+|  | 2679 |  |  |  |  |  |  |
+|  | 2681 |  |  |  |  |  |  |
+|  | 2682 |  |  |  |  |  |  |
+|  | 2683 |  |  |  |  |  |  |
+|  | 2684 |  |  |  |  |  |  |
+
 Bob MacFarlane,<br>Acting for Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -4770,6 +5010,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Arms (Extension of Licences and Endorsements) Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) (SL 2023/55)
 
 [Arms Amendment Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) (SL 2022/291)
 
