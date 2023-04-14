@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2023-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2023
+**Version as at:** 14 April 2023
 
 Cindy Kiro, Governor-General
 
@@ -102,7 +102,7 @@ The purpose of these regulations is to give effect to the [Russia Sanctions Act 
 
 *See* the Customs Service’s Internet site (https://www.customs.govt.nz/business/tariffs/working-tariff-document/) for the Working Tariff Document.
 
-**luxury good** means an asset that is in a class of assets the Harmonised System code for which is listed in [Schedule 1A](#LMS778083)
+**luxury good** means an asset that is in a class of assets the Harmonised System code for which is listed in [Part 1](#LMS833142) or [Part 2](#LMS833144) of Schedule 1A
 
 **New Zealand person** means—
 
@@ -168,6 +168,7 @@ The purpose of these regulations is to give effect to the [Russia Sanctions Act 
 - Regulation 5(1) **Harmonised System code**: inserted, on 4 November 2022, by [regulation 10](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763842) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Regulation 5(1) **Harmonised System code** guidance note: inserted, on 4 November 2022, by [regulation 10](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763842) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Regulation 5(1) **luxury good**: inserted, on 4 November 2022, by [regulation 10](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763842) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
+- Regulation 5(1) **luxury good**: amended, on 14 April 2023, by [regulation 4](../2023/54-russia-sanctions-amendment-regulations-no-4-2023.md#LMS829177) of the Russia Sanctions Amendment Regulations (No 4) 2023 (SL 2023/54).
 - Regulation 5(1) **relative**: inserted, on 11 May 2022, by [regulation 4](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689658) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
 - Regulation 5(1) **subsidiary**: inserted, on 12 October 2022, by [regulation 4](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS765673) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Regulation 5(3)(b)(i): amended, on 20 April 2022, by [regulation 5](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676245) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
@@ -536,18 +537,30 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 
 (2) A New Zealand person must not import, directly or indirectly, luxury goods of Russian origin into New Zealand.
 
+(2A) However, subclause (2) does not apply to any item that—
+
+- (a) is in a class of assets the Harmonised System code for which is listed in [Part 2](#LMS833144) of Schedule 1A; and
+- (b) has a Customs value that does not exceed $1,000.
+
 (3) A New Zealand person must not import, directly or indirectly, a coal, oil, or gas product of Russian origin into New Zealand.
 
 (4) In this regulation,—
 
 **coal, oil, or gas product** means an asset that is in a class of assets the Harmonised System code for which is listed in [Schedule 5](#LMS778099)
 
+**Customs value** has the meaning given in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
+
 **gold** means an asset that is in a class of assets the Harmonised System code for which is one of the following:
 
 - (a) 71.08:
 - (b) 7114.19.09:
 - (c) 7118.90.00.01K:
-- (d) 7118.90.00.09E.
+- (d) 7118.90.00.09E
+
+**item**, in relation to a type of luxury goods, means,—
+
+- (a) if the luxury goods are usually sold at retail, a unit of the luxury goods as the goods are usually packaged for retail sale (whether that is a singular good or a number of goods packaged together); and
+- (b) in any other case, a singular luxury good.
 
 (5) This regulation is subject to [regulation 14B](#LMS796931).
 
@@ -562,8 +575,11 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 - Regulation 14A: inserted, on 25 July 2022, by [regulation 6](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714332) of the Russia Sanctions Amendment Regulations (No 7) 2022(SL 2022/210)
 - Regulation 14A heading: replaced, on 4 November 2022, by [regulation 13(1)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763850) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Regulation 14A(2): replaced, on 4 November 2022, by [regulation 13(2)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763850) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
+- Regulation 14A(2A): inserted, on 14 April 2023, by [regulation 5(1)](../2023/54-russia-sanctions-amendment-regulations-no-4-2023.md#LMS829182) of the Russia Sanctions Amendment Regulations (No 4) 2023 (SL 2023/54).
 - Regulation 14A(3): inserted, on 4 November 2022, by [regulation 13(2)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763850) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Regulation 14A(4): inserted, on 4 November 2022, by [regulation 13(2)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763850) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
+- Regulation 14A(4) **Customs value**: inserted, on 14 April 2023, by [regulation 5(2)](../2023/54-russia-sanctions-amendment-regulations-no-4-2023.md#LMS829182) of the Russia Sanctions Amendment Regulations (No 4) 2023 (SL 2023/54).
+- Regulation 14A(4) **item**: inserted, on 14 April 2023, by [regulation 5(2)](../2023/54-russia-sanctions-amendment-regulations-no-4-2023.md#LMS829182) of the Russia Sanctions Amendment Regulations (No 4) 2023 (SL 2023/54).
 - Regulation 14A(5): inserted, on 13 December 2022, by [regulation 6](326-russia-sanctions-amendment-regulations-no-14-2022.md#LMS795894) of the Russia Sanctions Amendment Regulations (No 14) 2022 (SL 2022/326).
 - Regulation 14A guidance note: inserted, on 4 November 2022, by [regulation 13(2)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763850) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 
@@ -767,21 +783,24 @@ Part 5 subpart 1
 
 ## Schedule 1A Luxury goods
 
-[r 5](#LMS659627)
+[rr 5](#LMS659627), [14A(2A)](#LMS726147)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: replaced, on 22 November 2022, by [regulation 4](301-russia-sanctions-amendment-regulations-no-13-2022.md#LMS786503) of the Russia Sanctions Amendment Regulations (No 13) 2022 (SL 2022/301).
+- Schedule 1A: replaced, on 14 April 2023, by [regulation 6](../2023/54-russia-sanctions-amendment-regulations-no-4-2023.md#LMS829183) of the Russia Sanctions Amendment Regulations (No 4) 2023 (SL 2023/54).
 
 </details>
 
+<a id="LMS833142"></a>
+
+### Part 1
+
 | **Harmonised System (HS) code** |
 | --- |
-| 0101.21 |
 | 03.06 |
 | 03.07 |
-| 0709.59.00 |
-| 0711.90.00 |
+| 0709.56.00 |
+| 0711.59.00 |
 | 0712.39.11 |
 | 1604.31.00 |
 | 1604.32.00 |
@@ -790,12 +809,35 @@ Part 5 subpart 1
 | 22.05 |
 | 22.06 |
 | 22.08 |
-| 24.01 |
-| 24.02 |
-| 24.03 |
-| 24.04 |
+| 2402.10.00 |
 | 3303.00.01 |
 | 3303.00.09 |
+| 43.03 |
+| 4907.00 |
+| 58.05 |
+| 7013.22.00 |
+| 7013.33.00 |
+| 7013.41.00 |
+| 7013.91.00 |
+| 71.01–71.11 |
+| 71.13–71.16 |
+| 71.18 |
+| 8215.10.00 |
+| 8215.91 |
+| 9307.00.00 |
+
+<a id="LMS833144"></a>
+
+### Part 2
+
+| **Harmonised System (HS) code** |
+| --- |
+| 0101.21 |
+| 24.01 |
+| 2402.20 |
+| 2402.90 |
+| 24.03 |
+| 24.04 |
 | 33.04 |
 | 33.07 |
 | 4015.19 |
@@ -806,10 +848,7 @@ Part 5 subpart 1
 | 4205.00.01 |
 | 43.01 |
 | 43.02 |
-| 43.03 |
-| 4907.00 |
 | 57.01–57.05 |
-| 58.05 |
 | 59.05 |
 | 61.01–61.17 |
 | 62.01–62.17 |
@@ -822,18 +861,9 @@ Part 5 subpart 1
 | 69.11–69.14 |
 | 70.09 |
 | 70.10 |
-| 7013.22.00 |
-| 7013.33.00 |
-| 7013.41.00 |
-| 7013.91.00 |
 | 70.18 |
 | 7020.00.09 |
-| 71.01–71.11 |
-| 71.13–71.16 |
-| 71.18 |
-| 8215.10.00 |
 | 8215.20.00 |
-| 8215.91 |
 | 8215.99 |
 | 85.24 |
 | 8528.72.00 |
@@ -853,7 +883,6 @@ Part 5 subpart 1
 | 91.08–91.14 |
 | 92.01–92.02 |
 | 92.05–92.07 |
-| 9307.00.00 |
 | 95.04 |
 | 95.06–95.07 |
 | 9608.30 |
@@ -2588,6 +2617,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Russia Sanctions Amendment Regulations (No 4) 2023](../2023/54-russia-sanctions-amendment-regulations-no-4-2023.md#LMS829170) (SL 2023/54)
 
 [Russia Sanctions Amendment Regulations (No 3) 2023](../2023/45-russia-sanctions-amendment-regulations-no-3-2023.md#LMS824702) (SL 2023/45)
 
