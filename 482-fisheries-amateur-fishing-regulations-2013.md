@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2022-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2023-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2022
+**Version as at:** 15 April 2023
 
 Jerry Mateparae, Governor-General
 
@@ -209,9 +209,17 @@ An instrument made by the Minister under [regulation 5A](#LMS790995) applies to 
 
 (4) [Schedule 16](#DLM5790225) contains further area definitions for the purposes of [Part 5](#DLM5790015) (Challenger FMA).
 
+(4A) [Schedule 16A](#LMS836210) contains further area definitions for the purposes of [Part 5A](#LMS836203) (Marfells Beach to Conway River area).
+
 (5) [Schedule 17](#DLM5790236) contains further area definitions for the purposes of [Part 6](#DLM5790050) (South-East FMA).
 
 (6) [Schedule 18](#DLM5790250) contains further area definitions for the purposes of [Part 7](#DLM5790082) (Southland and Sub-Antarctic FMA).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(4A): inserted, on 15 April 2023, by [regulation 4](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820026) of the Fisheries (Amateur Fishing) Amendment Regulations 2023 (SL 2023/26).
+
+</details>
 
 <a id="LMS372568"></a>
 
@@ -2996,6 +3004,139 @@ SR 1986/224 [r 4AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/224 [r 4AAC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+
+<a id="LMS836203"></a>
+
+## Part 5A Marfells Beach to Conway River area
+
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 15 April 2023, by [regulation 5](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820039) of the Fisheries (Amateur Fishing) Amendment Regulations 2023 (SL 2023/26).
+
+</details>
+
+<a id="LMS836204"></a>
+
+### Subpart 1 Daily limits
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 15 April 2023, by [regulation 5](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820039) of the Fisheries (Amateur Fishing) Amendment Regulations 2023 (SL 2023/26).
+
+</details>
+
+<a id="LMS836207"></a>
+
+#### 116A Daily limit for paua in Marfells Beach to Conway River area
+
+(1) A person must not, on any day,—
+
+- (a) take from the Marfells Beach to Conway River area more than the daily limit for paua specified in an instrument made by the Minister (the **daily limit for paua**); or
+- (b) possess more than the daily limit for paua in the Marfells Beach to Conway River area; or
+- (c) possess more than the daily limit for paua taken from within the Marfells Beach to Conway River area.
+
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for paua from or in the Marfells Beach to Conway River area, but not more than 3 times that daily limit.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for paua from or in the Marfells Beach to Conway River area.
+
+(4) A person who contravenes—
+
+- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+(5) In this regulation, **paua** means—
+
+- (a) yellowfoot paua; and
+- (b) ordinary paua.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 116A: inserted, on 15 April 2023, by [regulation 5](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820039) of the Fisheries (Amateur Fishing) Amendment Regulations 2023 (SL 2023/26).
+
+</details>
+
+<a id="LMS836217"></a>
+
+#### 116B Daily limit for paua in Oaro-Haumuri Taiāpure
+
+(1) The daily limit for paua that is set by this regulation applies in the Oaro-Haumuri Taiāpure instead of the daily limit for paua that is set by [regulation 116A](#LMS836207).
+
+(2) A person must not, on any day,—
+
+- (a) take from the Oaro-Haumuri Taiāpure more than the daily limit for paua specified in an instrument made by the Minister (the **daily limit for paua**); or
+- (b) possess more than the daily limit for paua in the Oaro-Haumuri Taiāpure; or
+- (c) possess more than the daily limit for paua taken from within the Oaro-Haumuri Taiāpure.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for paua from or in the Oaro-Haumuri Taiāpure, but not more than 3 times that daily limit.
+
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for paua from or in the Oaro-Haumuri Taiāpure.
+
+(5) A person who contravenes—
+
+- (a) subclause (3) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (4) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+(6) In this regulation, **paua** means—
+
+- (a) yellowfoot paua; and
+- (b) ordinary paua.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 116B: inserted, on 15 April 2023, by [regulation 5](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820039) of the Fisheries (Amateur Fishing) Amendment Regulations 2023 (SL 2023/26).
+
+</details>
+
+<a id="LMS837142"></a>
+
+### Subpart 2 Minimum species length
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 15 April 2023, by [regulation 5](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820039) of the Fisheries (Amateur Fishing) Amendment Regulations 2023 (SL 2023/26).
+
+</details>
+
+<a id="LMS836226"></a>
+
+#### 116C Minimum length for paua in Marfells Beach to Conway River area
+
+(1) A person must not—
+
+- (a) take from the Marfells Beach to Conway River area any paua that is less than the minimum length specified in an instrument made by the Minister; or
+- (b) possess any paua that is less than that minimum length and is taken from within the Marfells Beach to Conway River area.
+
+(2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+(3) In this regulation, **paua** means—
+
+- (a) yellowfoot paua; and
+- (b) ordinary paua.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 116C: inserted, on 15 April 2023, by [regulation 5](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820039) of the Fisheries (Amateur Fishing) Amendment Regulations 2023 (SL 2023/26).
+
+</details>
+
+<a id="LMS836228"></a>
+
+#### 116D Minimum length for ordinary paua in Oaro-Haumuri Taiāpure
+
+(1) The minimum length for ordinary paua that is set by this regulation applies in the Oaro-Haumuri Taiāpure instead of the minimum length for ordinary paua that is set by [regulation 116C](#LMS836226).
+
+(2) A person must not—
+
+- (a) take from the Oaro-Haumuri Taiāpure any ordinary paua that is less than the minimum length specified in an instrument made by the Minister; or
+- (b) possess any ordinary paua that is less than that minimum length and is taken from within the Oaro-Haumuri Taiāpure.
+
+(3) A person who contravenes subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 116D: inserted, on 15 April 2023, by [regulation 5](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820039) of the Fisheries (Amateur Fishing) Amendment Regulations 2023 (SL 2023/26).
+
+</details>
 
 <a id="DLM5790050"></a>
 
@@ -6086,6 +6227,40 @@ SR 1986/224 [r 4AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 </details>
 
+<a id="LMS836210"></a>
+
+## Schedule 16A Defined areas: Marfells Beach to Conway River area
+
+[r 7(4A)](#DLM5789919)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 16A: inserted, on 15 April 2023, by [regulation 6](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820040) of the Fisheries (Amateur Fishing) Amendment Regulations 2023 (SL 2023/26).
+
+</details>
+
+<a id="LMS836240"></a>
+
+#### 1 Defined areas
+
+In Part 5A, unless the context otherwise requires,—
+
+**Marfells Beach to Conway River area** means waters within the following lines:
+
+- (a) from the starting point on Marfells Beach at 41°43.655′S and 174°12.645′E; then
+- (b) by a straight line for approximately 4 nautical miles in a generally north-north-easterly direction to a seaward point at 41°39.474′S and 174°14.876′E; then
+- (c) proceeding in a generally easterly then southerly direction by a line, each point of which is 4 nautical miles from the mean high-water mark of the South Island, to a seaward point at 42°38.153′S and 173°33.378′E; then
+- (d) by a straight line in a generally west-north-westerly direction to a point at 42°36.885′S and 173°28.113′E (a point on land at the Conway River); then
+- (e) by a line in a generally north-easterly direction along the mean high-water mark to the starting point
+
+**Oaro-Haumuri Taiāpure** means the area described in [clause 5](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851277) of Schedule 4 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 16A clause 1: inserted, on 15 April 2023, by [regulation 6](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820040) of the Fisheries (Amateur Fishing) Amendment Regulations 2023 (SL 2023/26).
+
+</details>
+
 <a id="DLM5790236"></a>
 
 ## Schedule 17 Defined areas: South-East FMA
@@ -6731,6 +6906,25 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS836242"></a>
+
+### Part 4A Marfells Beach to Conway River area
+
+<details><summary>Amendment history</summary>
+
+- Schedule 19 Part 4A: inserted, on 15 April 2023, by [regulation 7](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820041) of the Fisheries (Amateur Fishing) Amendment Regulations 2023 (SL 2023/26).
+
+</details>
+
+| **Provision** | **Description of offence** | **Fee ($)** |
+| --- | --- | --- |
+| [r 116A(2)](#LMS836207) | Taking or possessing more than the daily limit for paua from or in the Marfells Beach to Conway River area, but not more than 2 times that daily limit | 250 |
+| [r 116A(2)](#LMS836207) | Taking or possessing more than 2 times the daily limit for paua from or in the Marfells Beach to Conway River area, but not more than 3 times that daily limit | 500 |
+| [r 116B(3)](#LMS836217) | Taking or possessing more than the daily limit for paua from or in the Oaro-Haumuri Taiāpure, but not more than 2 times that daily limit | 250 |
+| [r 116B(3)](#LMS836217) | Taking or possessing more than 2 times the daily limit for paua from or in the Oaro-Haumuri Taiāpure, but not more than 3 times that daily limit | 500 |
+| [r 116C(1)](#LMS836226) | Taking or possessing undersize paua from the Marfells Beach to Conway River area | 250 |
+| [r 116D(2)](#LMS836228) | Taking or possessing undersize ordinary paua from the Oaro-Haumuri Taiāpure | 250 |
+
 <a id="DLM5790277"></a>
 
 ### Part 5 South-East FMA
@@ -7177,6 +7371,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2023](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820020) (SL 2023/26)
 
 Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314): [Part 1](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785805)
 
