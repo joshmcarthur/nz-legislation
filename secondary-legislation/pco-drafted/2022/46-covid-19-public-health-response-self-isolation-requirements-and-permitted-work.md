@@ -10,9 +10,9 @@ gazetted: "2022-02-24"
 
 # COVID-19 Public Health Response (Self-isolation Requirements) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2022-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2023-04-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2022
+**Version as at:** 28 April 2023
 
 **Former title:** COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022
 
@@ -113,8 +113,6 @@ The purpose of this order is to limit the spread of COVID-19 by requiring COVID-
 - (p) a person assisting with the provisioning or welfare of a ship’s crew, including (without limitation) a chaplain or a seafarer welfare advocate:
 - (q) a health protection officer (as defined in [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956)
 
-**authorised rapid antigen test** means a point-of-care test permitted to be used under the [COVID-19 Public Health Response (Point-of-care Tests) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/66-covid-19-public-health-response-point-of-care-tests-order-2021.md)
-
 **COVID-19 case** has the meaning given by [clause 7](#LMS647721)
 
 **COVID-19 symptoms** means 1 of more of the following:
@@ -189,9 +187,9 @@ The purpose of this order is to limit the spread of COVID-19 by requiring COVID-
 **positive COVID-19 result** means—
 
 - (a) definitive laboratory evidence that a person has COVID-19; or
-- (b) a positive result from an authorised rapid antigen test
+- (b) a positive result from a rapid antigen test
 
-**ship** has the meaning given by [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
+**ship** has the meaning given by [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
 
 (2) *\[Revoked\]*
 
@@ -202,6 +200,7 @@ The purpose of this order is to limit the spread of COVID-19 by requiring COVID-
 - Clause 5(1) **authorisation letter**: revoked, at 11.59 pm on 12 September 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 5(1) **authorised person**: inserted, at 11.59 pm on 2 May 2022, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 5(1) **authorised person** paragraph (q): inserted, at 11.59 pm on 31 July 2022, by [clause 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
+- Clause 5(1) **authorised rapid antigen test**: revoked, on 28 April 2023, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/57-covid-19-public-health-response-point-of-care-tests-order-revocation-order-2023.md) of the COVID-19 Public Health Response (Point-of-care Tests) Order Revocation Order 2023 (SL 2023/57).
 - Clause 5(1) **chief executive**: revoked, at 11.59 pm on 12 September 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 5(1) **COVID-19 case**: amended, at 11.59 pm on 12 September 2022, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 5(1) **crew**: replaced, at 11.59 pm on 12 September 2022, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
@@ -235,6 +234,7 @@ The purpose of this order is to limit the spread of COVID-19 by requiring COVID-
 - Clause 5(1) **place of self-isolation**: replaced, at 11.59 pm on 31 July 2022, by [clause 21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022 (SL 2022/213).
 - Clause 5(1) **place of self-isolation**: amended, at 11.59 pm on 12 September 2022, by [clause 7(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 5(1) **positive COVID-19 result**: inserted, at 11.59 pm on 12 September 2022, by [clause 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
+- Clause 5(1) **positive COVID-19 result** paragraph (b): amended, on 28 April 2023, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/57-covid-19-public-health-response-point-of-care-tests-order-revocation-order-2023.md) of the COVID-19 Public Health Response (Point-of-care Tests) Order Revocation Order 2023 (SL 2023/57).
 - Clause 5(1) **registered business or service**: revoked, at 11.59 pm on 12 September 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 5(1) **relevant person**: revoked, at 11.59 pm on 12 September 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
 - Clause 5(1) **self-isolation schedule**: revoked, at 11.59 pm on 12 September 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) of the COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022 (SL 2022/257).
@@ -1532,6 +1532,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Point-of-care Tests) Order Revocation Order 2023 (SL 2023/57): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/57-covid-19-public-health-response-point-of-care-tests-order-revocation-order-2023.md)
 
 [COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/339-covid-19-public-health-response-self-isolation-requirements-amendment-order-no.md) (SL 2022/339)
 
