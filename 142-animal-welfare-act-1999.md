@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2023-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 30 April 2023
 
 **Assent:** 14 October 1999
 
@@ -1293,7 +1293,7 @@ The provisions of this Part do not limit the other provisions of this Act.
 - (a) is exempted from the requirements of that subsection by a notice published under [section 48(1)](#DLM50459); or
 - (b) is being effected under the authority of a permit, certificate, or other authorisation issued under the Conservation Act 1987 or any Act listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act.
 
-(2A) However, the exception in subsection (2) does not apply to the exportation of cattle, deer, goats, or sheep by ship if the animals would leave New Zealand on or after 30 April 2023.
+(2A) However, the exception in subsection (2) does not apply to the exportation of cattle, deer, goats, or sheep by ship.
 
 (3) A person who commits an offence against subsection (1) is liable on conviction,—
 
@@ -1304,6 +1304,7 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 - Section 40 heading: replaced, on 1 October 2022, by [section 5(1)](../2022/53-animal-welfare-amendment-act-2022.md#LMS540092) of the Animal Welfare Amendment Act 2022 (2022 No 53).
 - Section 40(2A): inserted, on 1 October 2022, by [section 5(2)](../2022/53-animal-welfare-amendment-act-2022.md#LMS540092) of the Animal Welfare Amendment Act 2022 (2022 No 53).
+- Section 40(2A): amended, on 30 April 2023, by [section 6](../2022/53-animal-welfare-amendment-act-2022.md#LMS541965) of the Animal Welfare Amendment Act 2022 (2022 No 53).
 - Section 40(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1314,11 +1315,12 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 (1) A person must not apply for, and the Director-General must not issue, an animal welfare export certificate for the export of cattle, deer, goats, or sheep by ship.
 
-(2) However, subsection (1) applies only if the intended date for the cattle, deer, goats, or sheep to leave New Zealand is on or after 30 April 2023.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 41: inserted, on 1 October 2022, by [section 7](../2022/53-animal-welfare-amendment-act-2022.md#LMS531238) of the Animal Welfare Amendment Act 2022 (2022 No 53).
+- Section 41(2): repealed, on 30 April 2023, by [section 8](../2022/53-animal-welfare-amendment-act-2022.md#LMS539799) of the Animal Welfare Amendment Act 2022 (2022 No 53).
 
 </details>
 
@@ -1487,7 +1489,7 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 if he or she is satisfied that the risk to the welfare of the animals is minimal.
 
-(1A) However, the Director-General must not exempt the export of cattle, deer, goats, or sheep by ship if the animals would leave New Zealand on or after 30 April 2023.
+(1A) However, the Director-General must not exempt the export of cattle, deer, goats, or sheep by ship.
 
 (2) A notice under subsection (1) may—
 
@@ -1518,6 +1520,7 @@ if he or she is satisfied that the risk to the welfare of the animals is minimal
 
 - Section 48(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48(1A): inserted, on 1 October 2022, by [section 10](../2022/53-animal-welfare-amendment-act-2022.md#LMS541953) of the Animal Welfare Amendment Act 2022 (2022 No 53).
+- Section 48(1A): amended, on 30 April 2023, by [section 11](../2022/53-animal-welfare-amendment-act-2022.md#LMS541966) of the Animal Welfare Amendment Act 2022 (2022 No 53).
 - Section 48(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 48(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
