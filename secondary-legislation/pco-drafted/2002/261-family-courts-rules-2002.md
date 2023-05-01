@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2022-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2022
+**Version as at:** 1 May 2023
 
 **Former title:** Family Courts Rules 2002
 
@@ -1252,15 +1252,21 @@ The following rules apply in respect of affidavits:
 
 (3) The witness summons must be served on the witness concerned by personal service at a reasonable time before any date fixed for the hearing of the application.
 
-(4) At the time of the service of the summons, there must be paid or tendered to the witness concerned the sum estimated to be payable to him or her for allowances and travelling expenses, but not fees, under the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
+(4) At the time of the service of the summons, there must be paid or tendered to the witness concerned the sum estimated to be payable to him or her for allowances and travelling expenses, but not fees, under the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356).
 
 (5) Nothing in subclause (4) limits [rule 51](#DLM144728).
+
+<details><summary>Amendment history</summary>
+
+- Rule 50(4): amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
+
+</details>
 
 <a id="DLM144728"></a>
 
 #### 51 Witness entitled to expenses
 
-(1) A witness attending the court on a witness summons or any other person giving evidence in the proceedings is entitled to receive, from the party calling him or her, a sum for fees, allowances, and travelling expenses in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
+(1) A witness attending the court on a witness summons or any other person giving evidence in the proceedings is entitled to receive, from the party calling him or her, a sum for fees, allowances, and travelling expenses in accordance with the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356).
 
 (2) The court may, on an interlocutory application for the purpose,—
 
@@ -1275,6 +1281,7 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Rule 51(1): amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
 - Rule 51(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 51(3): replaced, on 1 July 2019, by [rule 15](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193984) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 51(4): replaced, on 1 July 2019, by [rule 15](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193984) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -9238,7 +9245,7 @@ If party A is the applicant in the proceedings, and he or she fails to file an a
 
 (2) A person summoned in that way may be required to produce a book, paper, or document relating to party A's affairs or property.
 
-(3) A person who is required by a summons issued under subclause (1) to travel more than 20 kilometres to attend the examination is not bound to attend unless expenses in accordance with the scale prescribed by the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) are tendered to that person.
+(3) A person who is required by a summons issued under subclause (1) to travel more than 20 kilometres to attend the examination is not bound to attend unless expenses in accordance with the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356) are tendered to that person.
 
 (4) On the failure of a person to appear before the court in answer to a summons under subclause (1), a Judge may issue a warrant in [form P(R) 6](#DLM2512664) to arrest the person and bring the person before the court as soon as possible.
 
@@ -9251,7 +9258,7 @@ SR 2001/380 r 18
 - Rule 402(1)(a): amended, on 31 March 2014, by [rule 39(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884270) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 402(1)(b): amended, on 31 March 2014, by [rule 39(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884270) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 402(2): amended, on 31 March 2014, by [rule 39(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884270) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-- Rule 402(3): amended, on 1 July 2013, by [rule 6](../2013/181-family-courts-amendment-rules-2013.md#DLM5185524) of the Family Courts Amendment Rules 2013 (SR 2013/181).
+- Rule 402(3): amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
 
 </details>
 
@@ -10692,7 +10699,7 @@ In [rules 427 to 430](#DLM150144),—
   - (iii) a lay advocate appointed to appear in support of a child or young person who is the subject of the proceedings:
   - (iv) a care and protection co-ordinator:
   - (v) a youth justice co-ordinator:
-  - (vi) the Children's Commissioner, or a person authorised by the Children's Commissioner to act on behalf of that Commissioner:
+  - (vi) *\[Revoked\]*
 - (d) a person who has been permitted access to a document or court file on an application made under [rule 429](#DLM150147).
 
 (3) Despite subclause (1), a person referred to in subclause (2)(a) to (c) may not have access to a document or court file if—
@@ -10708,6 +10715,7 @@ In [rules 427 to 430](#DLM150144),—
 - Rule 427(2)(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 427(2)(c)(i): revoked, on 1 August 2014, by [rule 17(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 427(2)(c)(ii): revoked, on 1 August 2014, by [rule 17(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 427(2)(c)(vi): revoked, on 1 May 2023, by [section 80](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS687671) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Rule 427(3): amended, on 1 July 2014, by [rule 32](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095359) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 427(3)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
@@ -22889,7 +22897,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
+
 [Family Court Amendment Rules 2022](../2022/344-family-court-amendment-rules-2022.md#LMS795626) (SL 2022/344)
+
+Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [section 80](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS687671)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
