@@ -10,9 +10,9 @@ gazetted: "1989-02-23"
 
 # Disputes Tribunal Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 May 2023
 
 **Former title:** Disputes Tribunals Rules 1989
 
@@ -318,7 +318,7 @@ Where, pursuant to [section 25(1)(a) or (b)](../../../act/public/1988/110-disput
 
 #### 17 Witnesses' expenses
 
-(1) Every person who attends before the Tribunal or an Investigator, for the purpose of giving evidence in any proceedings, is entitled to receive such fees, allowances, and travelling expenses as the Tribunal directs, in accordance with the scale set out in the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) of the Witnesses and Interpreters Fees Regulations 1974 (SR 1974/124).
+(1) Every person who attends before the Tribunal or an Investigator, for the purpose of giving evidence in any proceedings, is entitled to receive such fees, allowances, and travelling expenses as the Tribunal directs, in accordance with the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356).
 
 (2) The fees, allowances, and travelling expenses referred to in subclause (1) are payable—
 
@@ -327,6 +327,7 @@ Where, pursuant to [section 25(1)(a) or (b)](../../../act/public/1988/110-disput
 
 <details><summary>Amendment history</summary>
 
+- Rule 17(1): amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
 - Rule 17(1): amended, on 14 September 2018, by [rule 18](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71556) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
 
 </details>
@@ -1056,6 +1057,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
