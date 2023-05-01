@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2022-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2022
+**Version as at:** 1 May 2023
 
 **Assent:** 26 June 1975
 
@@ -331,9 +331,9 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 
 #### 15 House of Representatives may make rules for guidance of Ombudsmen
 
-(1) The House of Representatives may from time to time, if it thinks fit, make general rules for the guidance of the Ombudsmen in the exercise of their functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281), and may at any time in like manner revoke or vary any such rules.
+(1) The House of Representatives may from time to time, if it thinks fit, make general rules for the guidance of the Ombudsmen in the exercise of their functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281) or under the [Oversight of Oranga Tamariki System Act 2022](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591351), and may at any time in like manner revoke or vary any such rules.
 
-(2) Any such rules may authorise an Ombudsman from time to time, in the public interest or in the interests of any person or public service agency or organisation, to publish reports relating generally to the exercise of his functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281) or to any particular case or cases investigated by him, whether or not the matters to be dealt with in any such report have been the subject of a report to the House of Representatives under this Act.
+(2) Any such rules may authorise an Ombudsman from time to time, in the public interest or in the interests of any person or public service agency or organisation, to publish reports relating generally to the exercise of his functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281) or under the [Oversight of Oranga Tamariki System Act 2022](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591351) or to any particular case or cases investigated by him, whether or not the matters to be dealt with in any such report have been the subject of a report to the House of Representatives under this Act.
 
 (3) Rules under this section—
 
@@ -356,9 +356,11 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1): amended, on 1 May 2023, by [section 62(1)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591542) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 15(1): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 15(1): amended, on 22 October 2003, by [section 3](../2003/91-ombudsmen-amendment-act-2003.md#DLM218158) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 - Section 15(1): amended, on 1 July 1983, by section 2(1) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
+- Section 15(2): amended, on 1 May 2023, by [section 62(2)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591542) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 15(2): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 15(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(2): amended, on 22 October 2003, by [section 3](../2003/91-ombudsmen-amendment-act-2003.md#DLM218158) of the Ombudsmen Amendment Act 2003 (2003 No 91).
@@ -1258,6 +1260,7 @@ Treasury
 
 | **Departmental agency** | **Host department** |
 | --- | --- |
+| Aroturuki Tamariki—Independent Children’s Monitor | Education Review Office |
 | Cancer Control Agency | Ministry of Health |
 | Ministry for Disabled People | Ministry of Social Development |
 | Ministry for Ethnic Communities | Department of Internal Affairs |
@@ -1267,6 +1270,7 @@ Treasury
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1A Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/33-ombudsmen-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) of the Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/33).
 - Schedule 1 Part 1A Health New Zealand: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 1A Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 1A Ministry for Disabled People: inserted, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/140-ombudsmen-ministry-for-disabled-people-order-2022.md#LMS683260) of the Ombudsmen (Ministry for Disabled People) Order 2022 (SL 2022/140).
@@ -1355,6 +1359,8 @@ Broadcasting Standards Authority
 Building Practitioners Board
 
 Callaghan Innovation
+
+Care or custody providers within the meaning of [section 8(1)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591449) of the Oversight of Oranga Tamariki System Act 2022
 
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
 
@@ -1652,6 +1658,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Business Development Boards established pursuant to the Business Development Boards Act 1991: repealed, on 22 October 2003, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/64-business-development-boards-act-repeal-act-2003.md) of the Business Development Boards Act Repeal Act 2003 (2003 No 64).
 - Schedule 1 Part 2 Callaghan Innovation: inserted, on 1 February 2013, by [section 21](../2012/94-callaghan-innovation-act-2012.md#DLM4732765) of the Callaghan Innovation Act 2012 (2012 No 94).
 - Schedule 1 Part 2 Canteen Fund Board: repealed, on 1 October 1987, by [section 5(3)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Schedule 1 Part 2 Care or custody providers within the meaning of section 8(1) of the Oversight of Oranga Tamariki System Act 2022: inserted, on 1 May 2023, by [section 63](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591543) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Schedule 1 Part 2 Career Development and Transition Education Service: repealed, on 25 June 1993, by [section 21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Schedule 1 Part 2 Career Services: repealed, on 30 August 2011, by [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Schedule 1 Part 2 Careers New Zealand: repealed, on 1 July 2017, by [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
@@ -2253,9 +2260,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/33-ombudsmen-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) (SL 2023/33)
+
 [Ombudsmen (Auckland Light Rail Limited) Order 2022](../../../secondary-legislation/pco-drafted/2022/272-ombudsmen-auckland-light-rail-limited-order-2022.md#LMS758097) (SL 2022/272)
 
 Electricity Industry Amendment Act 2022 (2022 No 46): [section 55](../2022/46-electricity-industry-amendment-act-2022.md#LMS543488)
+
+Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [sections 62](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591542), [63](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591543)
 
 [Ombudsmen (Digital Executive Board) Order 2022](../../../secondary-legislation/pco-drafted/2022/229-ombudsmen-digital-executive-board-order-2022.md#LMS726932) (SL 2022/229)
 
