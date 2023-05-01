@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 May 2023
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 19th day of October 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -494,7 +494,7 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 |  |  | 16A | Filing a new address for service where service is by an authorised process server, or where execution of a warrant pursuant to [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 is by a bailiff or constable (provided that a maximum of 1 fee only may be added to the judgment debt) |  | 50 |
 |  |  | 17 | For expenses of execution of any warrant of committal or writ of arrest<br>**Note:** For the purposes of this item, **actual expenses** means the actual expenses incurred by the bailiff or constable, including the costs of conveyance and lodging in prison of the person arrested |  | actual expenses |
 |  |  | 18 | For storage, cartage, and removal of goods, advertising goods for sale, or auctioning or otherwise disposing of goods |  | actual and reasonable disbursements |
-|  |  | 19 | For each person left in possession of any premises<br>**Note:** For the purposes of this item, **fees, allowances, and expenses** means fees, allowances, and expenses as allowed to a witness in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) |  | fees, allowances, and expenses |
+|  |  | 19 | For each person left in possession of any premises<br>**Note:** For the purposes of this item, **fees, allowances, and expenses** means fees, allowances, and expenses as allowed to a witness in accordance with the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356) |  | fees, allowances, and expenses |
 |  |  |  |  |  |  |
 | *Applications under Trans-Tasman Proceedings Act 2010* |  | 19A | Filing an application under [section 56](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576389) of the Trans-Tasman Proceedings Act 2010 to register in the court under [subpart 5](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of that Act a registrable Australian judgment |  | 100 |
 |  | 19B |  | Filing either of the following applications: |  | 250 |
@@ -545,6 +545,7 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 - Schedule 1 item 13J: inserted, on 14 April 2014, by [regulation 11(6)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
 - Schedule 1 item 14: amended, on 1 July 2014, by [regulation 9(5)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
 - Schedule 1 item 16A: inserted, on 14 April 2014, by [regulation 11(7)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 19: amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
 - Schedule 1 item 19A: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
 - Schedule 1 item 19B: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
 - Schedule 1 item 23(b): amended, on 1 August 2014, by [regulation 4](../2014/221-district-courts-fees-amendment-regulations-no-2-2014.md#DLM6150913) of the District Courts Fees Amendment Regulations (No 2) 2014 (LI 2014/221).
@@ -576,25 +577,29 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 October 2009.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the District Courts Fees Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the District Courts Fees Regulations 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
