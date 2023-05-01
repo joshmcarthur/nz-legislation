@@ -10,7 +10,9 @@ gazetted: "2008-08-07"
 
 # Court Martial Appeals (Fees and Allowances) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/239-court-martial-appeals-fees-and-allowances-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/239-court-martial-appeals-fees-and-allowances-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/239-court-martial-appeals-fees-and-allowances-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/239/en/2008-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/239-court-martial-appeals-fees-and-allowances-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/239-court-martial-appeals-fees-and-allowances-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/239-court-martial-appeals-fees-and-allowances-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/239/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2023
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 4th day of August 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 26A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283413) of the Court Martial Appeals Act 1953, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the New Zealand Defence Force.
+
+Pursuant to [section 26A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283413) of the [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM282966), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -42,7 +50,7 @@ These regulations come into force on 1 July 2009.
 
 In these regulations, unless the context otherwise requires,—
 
-**Act**  means the Court Martial Appeals Act 1953
+**Act** means the [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM282966)
 
 **assessor** means an assessor to the Court appointed under [section 11(f)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283273) of the Act
 
@@ -54,7 +62,7 @@ In these regulations, unless the context otherwise requires,—
 
 **examiner** means a person appointed by the Court to conduct the examination of a witness under [section 11(c)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283273) of the Act
 
-**presiding Judge** means the Judge who presides at any sitting of the Court under rule 43 of the Court Martial Appeal Court Rules 2008
+**presiding Judge** means the Judge who presides at any sitting of the Court under [rule 43](238-court-martial-appeal-court-rules-2008.md#DLM1454704) of the Court Martial Appeal Court Rules 2008
 
 **special commissioner** means a special commissioner appointed by the Court to inquire into, and report on, a question arising on an appeal under [section 11(e)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283273) of the Act
 
@@ -126,15 +134,29 @@ For the purposes of these regulations, the base hourly rate of remuneration for 
 
 #### 9 Remuneration of special commissioners
 
-The Court must fix the remuneration of a special commissioner as if that special commissioner were an expert witness, within the range set out in clause 1(1) of the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) of the Witnesses and Interpreters Fees Regulations 1974.
+(1) The Court must fix the remuneration of a special commissioner as if that special commissioner were an expert witness entitled to be paid fees under [regulation 6](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814365) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023.
+
+(2) The hourly fee payable to a special commissioner under subclause (1) must be within the range specified in [regulation 6(3)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814365) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
+
+</details>
 
 <a id="DLM1452261"></a>
 
 #### 10 Payment of witnesses
 
-(1) A witness for a person to whom legal aid has been granted may be paid fees, allowances, and expenses in accordance with the Witnesses and Interpreters Fees Regulations 1974.
+(1) A witness for a person to whom legal aid has been granted may be paid fees, allowances, and expenses in accordance with the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356).
 
 (2) Subclause (1) is subject to any direction of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
+
+</details>
 
 <a id="DLM1452214"></a>
 
@@ -242,31 +264,26 @@ A person who claims fees, expenses, and allowances under these regulations must,
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM1452267"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come force on 1 July 2009, replace the Courts Martial Appeals (Fees and Allowances) Regulations 1997.
-
-The regulations provide for the payment of fees, allowances, and expenses to—
-
-- an assessor, examiner, or a special commissioner appointed by the Court Martial Appeals Court (the **Court**) for work done on or after 1 July 2009 in connection with an appeal, or any proceedings preliminary or incidental to an appeal, under the Court Martial Appeals Act 1953 (the **Act**):
-- witnesses attending on the order of the Court or examined in proceedings incidental to an appeal under the Act.
-
-*Regulation 6* provides for the establishment of a scale of fees, travelling expenses, and allowances payable in respect of work to which the regulations apply. In the case of fees payable to an examiner or assessor under *[regulation 8](#DLM1452212)*, the scale is established relative to the fees payable under the Crown Solicitors Regulations 1994. Those regulations require the Crown Solicitor, in each year, to determine what is called the senior hourly rate of remuneration. Under *[regulation 5](#DLM1452203)* of these regulations, this figure is the base hourly rate of remuneration for work to which the regulations apply and the fees payable to examiners and assessors are expressed as a percentage of this rate. For examiners, this depends on the person's classification under *[regulation 7](#DLM1452231)* as senior, intermediate, or junior.
-
-*Regulation 9* requires the Court to fix the fees payable to a special commissioner as if he or she were an expert witness, within the range in set out in clause 1(1) of the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) of the Witnesses and Interpreters Fees Regulations 1974.
-
-*Regulation 10* provides for the payment of fees, allowances, and expenses, in accordance with the Witnesses and Interpreters Fees Regulations 1974, to a witness for a person to whom legal aid has been granted.
-
-*Regulations 11 to 13* provide for the payment of various allowances and expenses, including for transport, travelling time, and subsistence costs, in connection with work to which the regulations apply.
-
-*Regulations 14 to 18* set out the procedure to be followed in relation to a claim for fees, expenses, and allowances under the regulations, including certification and payment of the claim.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 August 2008.
 
-These regulations are administered by the New Zealand Defence Force.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Court Martial Appeals (Fees and Allowances) Regulations 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
