@@ -10,9 +10,9 @@ gazetted: "2011-10-13"
 
 # Māori Land Court Rules 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/374/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/374/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 May 2023
 
 Jerry Mateparae, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 10th day of October 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by Te Puni Kōkiri.
 
-Pursuant to [section 95](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996) of Te Ture Whenua Maori Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief Judge of the Māori Land Court and at least 2 of the other members of the Rules Committee, makes the following rules.
+Pursuant to [section 95](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996) of [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief Judge of the Māori Land Court and at least 2 of the other members of the Rules Committee, makes the following rules.
 
 **Rules**
 
@@ -89,9 +89,9 @@ These rules set out—
 - (b) that person need not give notice of the application; and
 - (c) a Judge or the Registrar may give directions.
 
-(2) A Judge may also give directions on his or her own initiative in a proceeding or on a review under [rule 2.3(4)](#DLM4072728).
+(2) A Judge may also give directions on his or her own initiative in a proceeding or on a review under rule 2.3(4).
 
-(3) Directions given under this rule must be consistent with the other rules and with the [Act](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881).
+(3) Directions given under this rule must be consistent with the other rules and with the Act.
 
 (4) If a person has obtained directions from the Registrar and is dissatisfied with them, that person may require that the directions be reviewed by a Judge.
 
@@ -146,7 +146,7 @@ SR 1994/35 [r 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 **electronic communication** means a transmission by electronic means; and includes a fax or email but excludes a text message
 
-**form** means a form contained in the Schedule
+**form** means a form contained in the [Schedule](#DLM4073147)
 
 **information system** means a system for producing, sending, receiving, storing, or displaying data or processing electronic communications; and includes any electronic system supporting the operation of the Court and its registry
 
@@ -183,16 +183,16 @@ SR 1994/35 [r 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 **survey** means a survey that—
 
 - (a) complies with [Part 5](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142497) of the Cadastral Survey Act 2002; or
-- (b) has been approved under rules or regulations in force before the commencement of that [Act](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM141994)
+- (b) has been approved under rules or regulations in force before the commencement of that Act
 
 **survey plan** means a cadastral survey dataset, as defined in [section 4](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002, that—
 
 - (a) complies with [Part 5](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142497) of the Cadastral Survey Act 2002; or
-- (b) has been approved under rules or regulations in force before the commencement of that [Act](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM141994)
+- (b) has been approved under rules or regulations in force before the commencement of that Act
 
 **working day** has the same meaning as in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
 
-(2) Any term or expression that is defined in the [Act](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) and used, but not defined, in these rules or the forms in the [Schedule](#DLM4073147) has the same meaning as in the Act.
+(2) Any term or expression that is defined in the Act and used, but not defined, in these rules or the forms in the [Schedule](#DLM4073147) has the same meaning as in the Act.
 
 (3) A reference in these rules to a numbered form is a reference to the corresponding numbered form in the [Schedule](#DLM4073147).
 
@@ -388,7 +388,7 @@ SR 1994/35 [r 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (f) details of any special Panui in accordance with [rules 3.16(5)](#DLM4072903) and [3.17(3)](#DLM4072904):
 - (g) any other notices relating to the work of the Court that the Chief Judge directs must be published in the Panui.
 
-(2) An application referred to in [rule 3.15(1)(a)](#DLM4072902) (other than an application to the Chief Judge) that has been notified in a Panui is not required to be notified again in a Panui unless—
+(2) An application referred to in rule 3.15(1)(a) (other than an application to the Chief Judge) that has been notified in a Panui is not required to be notified again in a Panui unless—
 
 - (a) a hearing has been set; or
 - (b) a Judge so directs.
@@ -410,7 +410,7 @@ SR 1994/35 [r 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (4) Subject to the directions of a Judge, the Registrar must distribute the special Panui to all persons interested in, or who may be materially affected by, the matter or matters to be heard at the special sitting.
 
-(5) Details of the special Panui, including the information specified in [rule 3.16(3)](#DLM4072903), must be included in the first available monthly Panui after the special Panui is issued.
+(5) Details of the special Panui, including the information specified in rule 3.16(3), must be included in the first available monthly Panui after the special Panui is issued.
 
 SR 1994/35 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
@@ -477,7 +477,7 @@ SR 1994/35 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 4.1 How proceedings begin
 
-(1) Except for the proceedings listed in [rule 4.1(2)](#DLM4072909) and unless some other procedure is prescribed, every proceeding in the Court must begin with the filing of an application in accordance with these rules at any office of the Court.
+(1) Except for the proceedings listed in rule 4.1(2) and unless some other procedure is prescribed, every proceeding in the Court must begin with the filing of an application in accordance with these rules at any office of the Court.
 
 (2) The following proceedings must be filed in the office of the Chief Registrar:
 
@@ -485,7 +485,7 @@ SR 1994/35 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) an application for the determination under [section 26C](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290589) of the Act of a dispute under [section 182](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313069) or [187](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313075) of the Maori Fisheries Act 2004 (*see* [rule 15.7](#DLM4072710)):
 - (c) an application under [section 26C](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290589) of the Act by Te Ohu Kai Moana Trustee Limited to deny or suspend recognition of a mandated iwi organisation in accordance with [section 185](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313073) of the Maori Fisheries Act 2004 (*see* [rule 15.8](#DLM4072713)):
 - (d) a request under [section 26P](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290724) of the Act for advice or a non-binding ruling in relation to an aquaculture dispute in accordance with [section 54(2)](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324566) of the Maori Commercial Aquaculture Claims Settlement Act 2004 (*see* [rule 15.4](#DLM4072704)):
-- (e) an application for the determination under [section 26Q](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290726) of the Act of a dispute under the Maori [Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348) (*see* [rule 15.5](#DLM4072706)):
+- (e) an application for the determination under [section 26Q](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290726) of the Act of a dispute under the [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348) (*see* [rule 15.5](#DLM4072706)):
 - (f) a request under [section 30(1)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290757) of the Act for advice on the representation of a class or group of Māori (*see* [rule 9.11](#DLM4072158)):
 - (g) an application under [section 30(1)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290757) of the Act for determination of the representation of a class or group of Māori (*see* [rule 9.11](#DLM4072158)):
 - (h) an application under [section 45](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290914) of the Act to the Chief Judge for the correction of a mistake or an omission (*see* [rule 8.2](#DLM4072146)):
@@ -509,7 +509,7 @@ SR 1994/35 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (5) The application or other proceeding must—
 
-- (a) comply with the specific requirements of the [Act](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) and these rules relating to the type of application or other proceeding in question; and
+- (a) comply with the specific requirements of the Act and these rules relating to the type of application or other proceeding in question; and
 - (b) be accompanied by the documents or information that are required by these rules.
 
 <a id="DLM4072910"></a>
@@ -538,7 +538,7 @@ Unless the Court orders otherwise for reasons of confidentiality, the applicant 
 - (a) a proceeding in which the claim before the Court or the jurisdiction of the Court to decide the proceeding is founded on relationship through whakapapa:
 - (b) a proceeding in which the Court is required to determine whether any specified person is a Māori or the descendant of a Māori:
 - (c) a proceeding in which the Court is required to determine whether any person is a member of any of the preferred classes of alienees specified in [section 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of the Act:
-- (d) a proceeding for determining questions of succession under [Part 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291209)of the Act:
+- (d) a proceeding for determining questions of succession under [Part 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291209) of the Act:
 - (e) an application under [section 151](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291541) of the Act for confirmation of an alienation of an interest in Māori freehold land where an alienee claims to be a member of the preferred classes of alienees:
 - (f) an application for a vesting order under [section 164](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291580) of the Act:
 - (g) an application for an exchange order under [section 310](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292802) of the Act.
@@ -571,14 +571,14 @@ Unless the Court orders otherwise for reasons of confidentiality, the applicant 
 
 (1) An application or other document must be filed in hard-copy form, by delivery, post, or fax to an office of the Court.
 
-(2) The Court may, with the approval of the Chief Judge and the Chief Registrar, introduce as an alternative to filing under [rule 4.7(1)](#DLM4072914) filing by any of the following methods:
+(2) The Court may, with the approval of the Chief Judge and the Chief Registrar, introduce as an alternative to filing under rule 4.7(1) filing by any of the following methods:
 
 - (a) in electronic form, by means of an electronic communication or otherwise, to the official electronic or fax address of an office of the Court:
 - (b) online to the Court's official Internet site or to an Internet site specially established by the Court for online filing.
 
-(3) The Court may impose such terms and conditions as are appropriate for the proper management and administration of documents filed under [rule 4.7(2)](#DLM4072914).
+(3) The Court may impose such terms and conditions as are appropriate for the proper management and administration of documents filed under rule 4.7(2).
 
-(4) A Judge may direct that the original of any document filed under [rule 4.7(2)](#DLM4072914) must be filed in or produced in Court.
+(4) A Judge may direct that the original of any document filed under rule 4.7(2) must be filed in or produced in Court.
 
 (5) The Court may without notice dismiss any proceeding that is not filed in accordance with this rule.
 
@@ -636,16 +636,16 @@ If an application fee is payable, the application must be accompanied by the fee
 (5) A next friend who brings a proceeding on behalf of a minor must complete and file—
 
 - (a) the proceeding in the name of the minor; and
-- (b) an undertaking in form 2 to pay any costs ordered against the minor that the minor fails to pay.
+- (b) an undertaking in [form 2](#DLM4073149) to pay any costs ordered against the minor that the minor fails to pay.
 
 (6) On the minor attaining the age of 18 years, the former minor may elect to continue the proceeding by—
 
 - (a) filing a written notice of election to continue the proceeding; and
 - (b) serving a copy of the notice on each of the other parties to the proceeding and on the next friend.
 
-(7) An election by a person under [rule 4.11(6)](#DLM4072126) frees the next friend from any liability for costs in the proceeding incurred after the election is made.
+(7) An election by a person under rule 4.11(6) frees the next friend from any liability for costs in the proceeding incurred after the election is made.
 
-(8) If the minor does not make an election when entitled under [rule 4.11(6)](#DLM4072126), the next friend may seek the leave of the Court to discontinue the proceeding.
+(8) If the minor does not make an election when entitled under rule 4.11(6), the next friend may seek the leave of the Court to discontinue the proceeding.
 
 ### Notice and service
 
@@ -657,7 +657,7 @@ If an application fee is payable, the application must be accompanied by the fee
 
 - (a) have the purpose of informing owners of Māori land and other parties materially affected of a proceeding under these rules and all stages of it; and
 - (b) recognise the difficulty in some cases of informing all the owners of Māori land owned by multiple owners; and
-- (c) must be interpreted in the light of [rule 4.12(a) and (b)](#DLM4072919).
+- (c) must be interpreted in the light of rule 4.12(a) and (b).
 
 (2) A proceeding, or an order made in a proceeding, under these rules is not invalid merely because an owner of Māori land or other party materially affected has not been given notice of the proceeding or any step in the proceeding.
 
@@ -704,9 +704,9 @@ If an application fee is payable, the application must be accompanied by the fee
 (1) The applicant must serve on each person who must be served—
 
 - (a) a copy of the application and any supporting documents; and
-- (b) a notice to accompany service in form 3 duly completed.
+- (b) a notice to accompany service in [form 3](#DLM4073150) duly completed.
 
-(2) However, if the persons who must be served are persons materially affected and are not named as a party to the application, the applicant may as an alternative to compliance with [rule 4.15(1)](#DLM4072128) serve those persons with a notice of application in [form 4](#DLM4073151).
+(2) However, if the persons who must be served are persons materially affected and are not named as a party to the application, the applicant may as an alternative to compliance with rule 4.15(1) serve those persons with a notice of application in [form 4](#DLM4073151).
 
 (3) The applicant must without delay, on request by a person served with a notice of application in [form 4](#DLM4073151), supply that person with a copy of the application and any supporting documents.
 
@@ -751,9 +751,9 @@ If an application fee is payable, the application must be accompanied by the fee
 
 #### 4.19 Specific applications that do not require notification to other parties, notification in Panui, nor appearance by applicant
 
-(1) Subject to a direction by the Court or the Registrar otherwise, the applications set out in [rule 4.19(2)](#DLM4072925) may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
+(1) Subject to a direction by the Court or the Registrar otherwise, the applications set out in rule 4.19(2) may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
 
-(2) [Rule 4.19(1)](#DLM4072925) applies to the following applications:
+(2) Rule 4.19(1) applies to the following applications:
 
 - (a) an application under [section 25](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290560) of the Act (application for order to restore effect of lost instrument of alienation) if [rule 9.10(4)](#DLM4073044) applies:
 - (b) an application under [section 43](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290907) of the Act (application for rehearing) if [rule 8.1(3)](#DLM4073007) applies:
@@ -770,7 +770,7 @@ If an application fee is payable, the application must be accompanied by the fee
 - (m) an application under [section 158](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291560) of the Act (application for exemption from providing special valuation) that complies with [rule 11.4](#DLM4072172):
 - (n) an application under [section 173](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291595) of the Act (application to call meeting of owners) that complies with [rule 11.17](#DLM4073076):
 - (o) an application under [section 183](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291807) of the Act (application to appoint agent of owners) to which [section 182(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291806) of the Act applies:
-- (p) an application under [section 242](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292137)of the Act (application for order for payment of money held in trust) that complies with [rule 12.9](#DLM4073093):
+- (p) an application under [section 242](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292137) of the Act (application for order for payment of money held in trust) that complies with [rule 12.9](#DLM4073093):
 - (q) an application under [rule 4.11](#DLM4072126) (application for the appointment of a next friend):
 - (r) an application under [rule 6.11](#DLM4072953) (adjournment to another district):
 - (s) dismissal or reinstatement of an application under [rule 6.28](#DLM4072972):
@@ -811,15 +811,15 @@ The following rules exclude or modify the general rules as to notice and service
 
 #### 4.21 Responsibility of applicant as to sufficiency of notice, etc
 
-(1) This rule applies when, on an application under the [Act](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) or these rules, the Court must be satisfied as to any or all of the following matters:
+(1) This rule applies when, on an application under the Act or these rules, the Court must be satisfied as to any or all of the following matters:
 
 - (a) that sufficient notice of the application has been given to the owners of the Māori land in question:
 - (b) that there has been a sufficient opportunity for the owners of the Māori land to discuss and consider the application:
 - (c) that there is a sufficient degree of support for the application among the owners of the Māori land.
 
-(2) It is the responsibility of the applicant to satisfy the Court as to the matters referred to in [rule 4.21(1)](#DLM4072927).
+(2) It is the responsibility of the applicant to satisfy the Court as to the matters referred to in rule 4.21(1).
 
-(3) A Judge, if an applicant has failed to satisfy the Court as to the matters referred to in [rule 4.21(1)](#DLM4072927), may—
+(3) A Judge, if an applicant has failed to satisfy the Court as to the matters referred to in rule 4.21(1), may—
 
 - (a) direct the applicant or the Registrar to call a meeting of the owners of the Māori land to discuss and consider the application; and
 - (b) make such other directions to address the matter as the Judge thinks fit; and
@@ -831,17 +831,17 @@ The following rules exclude or modify the general rules as to notice and service
 
 #### 4.22 Method of service
 
-(1) A proceeding, notice, or other document that must be served on a person under the [Act](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) or these rules may be served in any of the following ways:
+(1) A proceeding, notice, or other document that must be served on a person under the Act or these rules may be served in any of the following ways:
 
 - (a) by personal service; or
 - (b) if the person to be served has provided or filed a contact address that indicates a means of communication (for example, fax, email, or post), by that means; or
 - (c) if the person to be served has not provided or filed a contact address, by post addressed to that person's usual or last known residence or place of business.
 
-(2) However, [rule 4.22(1)](#DLM4072928) does not apply to the extent the [Ac](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)t, these rules, or a direction of the Court requires that service be made by way of personal service.
+(2) However, rule 4.22(1) does not apply to the extent the Act, these rules, or a direction of the Court requires that service be made by way of personal service.
 
-(3) In the case of service under rule [4.22(1)(c)](#DLM4072928), service is treated as being made on the date that the proceeding, notice, or other document would have been received by the person to be served in the normal course of the post, whether that person actually received it or not.
+(3) In the case of service under rule 4.22(1)(c), service is treated as being made on the date that the proceeding, notice, or other document would have been received by the person to be served in the normal course of the post, whether that person actually received it or not.
 
-(4) A person who files or serves a document by fax or by electronic communication is taken to have provided or filed, for the purposes of rule [4.22(1)(b)](#DLM4072928), the sender's fax or email address (as the case may be) as a contact address that may used by the Registrar or any other person involved in the proceedings.
+(4) A person who files or serves a document by fax or by electronic communication is taken to have provided or filed, for the purposes of rule 4.22(1)(b), the sender's fax or email address (as the case may be) as a contact address that may used by the Registrar or any other person involved in the proceedings.
 
 SR 1994/35 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
@@ -856,7 +856,7 @@ SR 1994/35 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (1) The Registrar of the Court in which an application is filed must—
 
 - (a) set the application down for an initial hearing in that Court; or
-- (b) if in accordance with [rule 5.1(2)](#DLM4072930) or [5.2](#DLM4072931) the application must be set down in another Court, transfer the application to that Court.
+- (b) if in accordance with rule 5.1(2) or [5.2](#DLM4072931) the application must be set down in another Court, transfer the application to that Court.
 
 (2) An application must, except when it is set down for hearing under [rule 5.2](#DLM4072931), be set down for an initial hearing—
 
@@ -882,12 +882,12 @@ SR 1994/35 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (2) An application to which this rule applies may be set down for hearing in the Court in which it is filed or the Court requested by the applicant for hearing if—
 
 - (a) sufficient details to inform interested persons of the application, the Court in which it is set down, and the time, date, and place of hearing are at the same time notified in the Panui under the Court in the district in which most of the land that is affected by the application is situated; and
-- (b) the notification is in accordance with [rule 5.2(3)](#DLM4072931).
+- (b) the notification is in accordance with rule 5.2(3).
 
-(3) For the purposes of [rule 5.2(2)(b)](#DLM4072931), the notification must—
+(3) For the purposes of rule 5.2(2)(b), the notification must—
 
 - (a) appear under the heading “Applications for succession, whanau trust or kai tiaki trust to be heard in other Court districts”; and
-- (b) contain the following explanatory statement: “The following applications affecting land in this district will be heard under [rule 5.2](#DLM4072931) of the Māori Land Court Rules 2011 in the Court districts notified below”.
+- (b) contain the following explanatory statement: “The following applications affecting land in this district will be heard under rule 5.2 of the Māori Land Court Rules 2011 in the Court districts notified below”.
 
 (4) A Judge must not make an order on an application that has been set down for hearing in accordance with this rule unless the Judge is satisfied, having regard to the nature and circumstances of the application, that there has been appropriate notice or consultation with members of the whanau affected by the application.
 
@@ -903,7 +903,7 @@ SR 1994/35 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 5.4 Registrar must fix time, date, and place of hearing
 
-(1) The Registrar of the Court in which an application is filed must fix the time, date, and place for hearing the application, unless otherwise directed by a Judge or unless the [Act](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) or these rules provide otherwise, and must set the hearing down for that time, date, and place.
+(1) The Registrar of the Court in which an application is filed must fix the time, date, and place for hearing the application, unless otherwise directed by a Judge or unless the Act or these rules provide otherwise, and must set the hearing down for that time, date, and place.
 
 (2) The place of initial hearing must be in accordance with [rule 5.1(2)](#DLM4072930) or [5.2](#DLM4072931).
 
@@ -974,7 +974,7 @@ SR 1994/35 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 5.9 Notice of intention to appear
 
-(1) Any person who is not named as a party to an application and who wishes to appear and be heard in connection with an application must file in the Court and serve on the applicant a notice of intention to appear that complies with [rule 5.9(2)](#DLM4072131).
+(1) Any person who is not named as a party to an application and who wishes to appear and be heard in connection with an application must file in the Court and serve on the applicant a notice of intention to appear that complies with rule 5.9(2).
 
 (2) The notice must—
 
@@ -1016,7 +1016,7 @@ SR 1994/35 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) The Registrar must also forward to the Judge of the Court in the district in question the files for applications that were filed more than 2 years before the date of the schedule and that have not been finally determined, except the files for those applications that have been set down for a fixed date of hearing or are subject to fixed time limits.
 
-(4) For each file that the Registrar forwards under [rule 5.11(3)](#DLM4072939), the Registrar must include as appropriate a report on progress or a submission and recommendation for steps for the final determination of the application.
+(4) For each file that the Registrar forwards under rule 5.11(3), the Registrar must include as appropriate a report on progress or a submission and recommendation for steps for the final determination of the application.
 
 (5) Nothing in this rule limits the power of the Registrar at any time to contact and arrange with the parties to an application for the application to be set down for hearing.
 
@@ -1078,7 +1078,7 @@ The Registrar of the Court must ensure that the following persons attend every s
 (2) However, the Court must not hear or decide an application without formal notice, unless—
 
 - (a) the parties have, in the circumstances, been given adequate notice of the hearing; or
-- (b) the application is one which, in accordance with the [Act](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) or these rules, may heard and determined without notice.
+- (b) the application is one which, in accordance with the Act or these rules, may heard and determined without notice.
 
 <a id="DLM4072946"></a>
 
@@ -1281,7 +1281,7 @@ If the Court considers that a person or a class of persons, whether or not joine
 - (a) a Judge or Registrar of any court, including the District Court or any senior court:
 - (b) a Justice of the Peace:
 - (c) a Community Magistrate:
-- (d) subject to [rule 6.19(2)](#DLM4072964), a solicitor of the High Court.
+- (d) subject to rule 6.19(2), a solicitor of the High Court.
 
 (2) An affidavit, declaration, or affirmation sworn or made before a solicitor who was at the time engaged in, or the member of a firm that was engaged in, the proceedings must not be admitted in the proceedings, except in the case of an application made without notice that is uncontested.
 
@@ -1295,7 +1295,7 @@ If the Court considers that a person or a class of persons, whether or not joine
 - (f) a Justice of the Peace of Australia:
 - (g) a practising solicitor, lawyer, or attorney in the country where it is sworn or made.
 
-(4) A person listed in [rule 6.19(1) or (3)](#DLM4072964) before whom an affidavit, declaration, or affirmation is sworn or made must print beneath his or her signature his or her full name, occupation or qualification, and address, and affix his or her seal or stamp of office (if any).
+(4) A person listed in rule 6.19(1) or (3) before whom an affidavit, declaration, or affirmation is sworn or made must print beneath his or her signature his or her full name, occupation or qualification, and address, and affix his or her seal or stamp of office (if any).
 
 <details><summary>Amendment history</summary>
 
@@ -1326,7 +1326,7 @@ SR 1994/35 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 6.21 Exhibit notes
 
-(1) The presiding Judge or the Registrar must ensure that an exhibit note that complies with [rule 6.21(2)](#DLM4072965) is placed on every document, plan, or other paper produced in evidence in any proceedings.
+(1) The presiding Judge or the Registrar must ensure that an exhibit note that complies with rule 6.21(2) is placed on every document, plan, or other paper produced in evidence in any proceedings.
 
 (2) The exhibit note must contain the following:
 
@@ -1354,15 +1354,21 @@ SR 1994/35 [r 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) by being left at that person's usual place of residence with a member of his or her family living with the person and who appears to be over the age of 18 years; or
 - (c) by registered letter sent to that person at his or her usual place of residence or usual place of business.
 
-(4) There must be paid or tendered to the person summoned the sum estimated to be payable to that person for allowances and travelling expenses (but not fees) incurred in attending the hearing under the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
+(4) There must be paid or tendered to the person summoned the sum estimated to be payable to that person for allowances and travelling expenses (but not fees) incurred in attending the hearing under the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356).
 
-(5) The Court (or a Judge), in directing the Registrar to issue a witness summons, and despite [rule 6.22(3) and (4)](#DLM4072138),—
+(5) The Court (or a Judge), in directing the Registrar to issue a witness summons, and despite rule 6.22(3) and (4),—
 
 - (a) may specify how the summons may be served; and
 - (b) may—
   - (i) specify that no allowances and travelling expenses are payable; or
   - (ii) fix the sum of allowances and travelling expenses that are payable; or
-  - (iii) direct that the allowances and travelling expenses be payable in accordance with [rule 6.22(4)](#DLM4072138).
+  - (iii) direct that the allowances and travelling expenses be payable in accordance with rule 6.22(4).
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.22(4): amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
+
+</details>
 
 <a id="DLM4072966"></a>
 
@@ -1408,7 +1414,7 @@ SR 1994/35 [r 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) The evidence must be set out in a deposition and certified by the Registrar.
 
-(4) Evidence taken by the Registrar that complies with [rule 6.25(3)](#DLM4072968) forms part of the record of the hearing.
+(4) Evidence taken by the Registrar that complies with rule 6.25(3) forms part of the record of the hearing.
 
 SR 1994/35 [r 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
@@ -1458,7 +1464,7 @@ SR 1994/35 [r 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) the Court may reinstate the application and may make the reinstatement subject to payment of a further fee by the applicant; or
 - (b) the applicant may file a new application in respect of the same matter.
 
-(4) The Court must not reinstate an application under [rule 6.28(3)(a)](#DLM4072972) more than 1 year after the application is dismissed unless there are good grounds for reinstatement.
+(4) The Court must not reinstate an application under rule 6.28(3)(a) more than 1 year after the application is dismissed unless there are good grounds for reinstatement.
 
 (5) If an application has been dismissed without notification in the Panui, it must be notified in the Panui in accordance with [rule 6.6](#DLM4072947).
 
@@ -1497,9 +1503,9 @@ A bill of items that is required under [section 80](../../../act/public/1993/4-t
 
 (2) Notice of the date, time, and place for carrying out a taxation of costs, accompanied by a copy of the bill of items, (if any), must be given to every person directed by the Court or the Registrar to be served.
 
-(3) Subject to service as directed under [rule 6.31(2)](#DLM4072976), a taxation of costs may proceed on and at the appointed date, time, and place whether any or all or none of the parties attend.
+(3) Subject to service as directed under rule 6.31(2), a taxation of costs may proceed on and at the appointed date, time, and place whether any or all or none of the parties attend.
 
-(4) Despite [rule 6.31(1) to (3)](#DLM4072976), the Court or the Registrar may agree with the parties the procedure to be followed in a taxation of costs, including dispensing with a formal hearing and the filing of written submissions.
+(4) Despite rule 6.31(1) to (3), the Court or the Registrar may agree with the parties the procedure to be followed in a taxation of costs, including dispensing with a formal hearing and the filing of written submissions.
 
 <a id="DLM4072977"></a>
 
@@ -1508,15 +1514,21 @@ A bill of items that is required under [section 80](../../../act/public/1993/4-t
 (1) In a taxation of costs, the Court, the Registrar, or other officer of the Court appointed to tax the costs must—
 
 - (a) fix the amount or amounts that, in the opinion of the Court, the Registrar, or other officer are proper in the circumstances for the costs, charges, or expenses in question; and
-- (b) fix the amount of witnesses' and interpreters' fees, allowances, and travelling expenses in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) or as allowed by the Court under [rule 6.22(5)](#DLM4072138); and
+- (b) fix the amount of witnesses' and interpreters' fees, allowances, and travelling expenses in accordance with the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356) or as allowed by the Court under [rule 6.22(5)](#DLM4072138); and
 - (c) fix the amount of all other disbursements, agency charges, and fees; and
-- (d) issue a certificate for the amounts in [rule 6.32(1)(a) to (c)](#DLM4072977).
+- (d) issue a certificate for the amounts in rule 6.32(1)(a) to (c).
 
 (2) No charges, whether between party and party or between solicitor and client, may be claimed for the preparation or service of a bill of items for taxation.
 
 (3) If extra expenses that do not appear connected with the application are claimed, a statement must be filed in the Court and served on all the parties showing that the extra expenses were proper and necessary in the circumstances.
 
 SR 1994/35 [r 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.32(1)(b): amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
+
+</details>
 
 <a id="DLM4072978"></a>
 
@@ -1610,7 +1622,7 @@ SR 1994/35 [r 66(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 - (b) an order made by the Chief Judge under [section 44](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290911) of the Act must be signed by the Chief Judge unless signature by another person is authorised by the Act:
 - (c) an order made by a Registrar must be signed by that Registrar or a Judge.
 
-(2) An authority given to a Registrar for the purposes of [rule 7.6(1)(a)](#DLM4072985) may—
+(2) An authority given to a Registrar for the purposes of rule 7.6(1)(a) may—
 
 - (a) be limited to a specific order; or
 - (b) be limited to orders of a specific kind or class; or
@@ -1638,14 +1650,14 @@ SR 1994/35 [r 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) The plan must provide sufficient details of the land that is the subject of the order to enable it to be clearly identified.
 
-(3) In the following cases, but subject to [rule 7.7(4)](#DLM4072986), the plan of land that is required must at least be a survey plan of a standard that will produce a land transfer title or titles of the same status as the existing land transfer title for the land subject to the order (but nothing prevents the Court from requiring a higher standard of survey plan):
+(3) In the following cases, but subject to rule 7.7(4), the plan of land that is required must at least be a survey plan of a standard that will produce a land transfer title or titles of the same status as the existing land transfer title for the land subject to the order (but nothing prevents the Court from requiring a higher standard of survey plan):
 
 - (a) an order creating freehold title:
 - (b) a partition order:
 - (c) an order creating an easement or a right of way:
 - (d) an order laying out a roadway.
 
-(4) An order listed in [rule 7.7(3)](#DLM4072986) is subject to the condition that the applicant must provide a survey plan to the Court within 12 months of the order being made as if the condition were a condition imposed under [section 73](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290965) of the Act and the provisions of section 73(3) apply, except where—
+(4) An order listed in rule 7.7(3) is subject to the condition that the applicant must provide a survey plan to the Court within 12 months of the order being made as if the condition were a condition imposed under [section 73](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290965) of the Act and the provisions of section 73(3) apply, except where—
 
 - (a) the Court specifies the requirements for the plan and the order is conditional upon the applicant satisfying those conditions; or
 - (b) the Court under [rule 7.8](#DLM4072987) modifies or dispenses with the requirement of a survey plan.
@@ -1702,7 +1714,7 @@ SR 1994/35 [r 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) Each original order must be retained at all times in the office of the Court in the District in which the order was made, except where its removal is authorised under [rule 7.20(2)](#DLM4072999).
 
-(2) [Rule 7.11(1)](#DLM4072990) is complied with if—
+(2) Rule 7.11(1) is complied with if—
 
 - (a) the original order is retained; or
 - (b) an electronic image of the original order is retained in an information system at the office of the Court in question; or
@@ -1796,7 +1808,7 @@ The Registrar must ensure that—
 - (b) referenced by reference to volumes and folios, with a maximum of 300 folios per volume; and
 - (c) indexed in an index listing the block, deceased, or other subject of the application and the appropriate minute book reference.
 
-(5) Minutes, once completed in accordance with [rule 7.17(4)](#DLM4072996), must—
+(5) Minutes, once completed in accordance with rule 7.17(4), must—
 
 - (a) be imaged or copied and stored in electronic form on an information system that complies with [rule 7.23(3)](#DLM4073002); and
 - (b) be available in that form for normal office use and for searching by the public.
@@ -1817,7 +1829,7 @@ SR 1994/35 [r 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) a summary of the relevant facts, issues, evidence, and submissions in the case of any other application, unless a Judge directs that the minutes include a full transcript; and
 - (c) a full transcript of any decision, determination, or order of the Court.
 
-(2) Despite [rule 7.18(1)](#DLM4072997), a Judge may, in the case of an application of a civil nature to which [rule 9.1](#DLM4073035) applies, direct that—
+(2) Despite rule 7.18(1), a Judge may, in the case of an application of a civil nature to which [rule 9.1](#DLM4073035) applies, direct that—
 
 - (a) a full transcript of the hearing is not required (which direction must be recorded in the minutes); and
 - (b) the minutes include a summary of the relevant facts, issues, evidence, and submissions.
@@ -1843,8 +1855,8 @@ The permanent record of the Court comprises—
 - (e) any other documents, plans, materials, or records that—
   - (i) a Judge or Registrar considers necessary to preserve the Court's historical record of title and ownership; or
   - (ii) a Judge or Registrar considers necessary for the Court to function as a court of record; or
-  - (iii) are required to be kept or maintained under the [Act](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881); and
-- (f) any copy or image of any of the material in [rule 7.19(1)(a) to (e)](#DLM4072998) that is kept in electronic form in accordance with [rule 7.23](#DLM4073002); and
+  - (iii) are required to be kept or maintained under the Act; and
+- (f) any copy or image of any of the material in rule 7.19(1)(a) to (e) that is kept in electronic form in accordance with [rule 7.23](#DLM4073002); and
 - (g) any other record of the Court kept in electronic form in accordance with [rule 7.23](#DLM4073002).
 
 SR 1994/35 [r 165](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
@@ -1853,7 +1865,7 @@ SR 1994/35 [r 165](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 7.20 Custody of permanent record
 
-(1) Subject to [rule 7.20(2)](#DLM4072999), the permanent record must be kept in safe custody at the office of the Court in the district to which the information contained in the record relates.
+(1) Subject to rule 7.20(2), the permanent record must be kept in safe custody at the office of the Court in the district to which the information contained in the record relates.
 
 (2) The permanent record may be moved from the office of the Court in which it is kept if—
 
@@ -1908,7 +1920,7 @@ SR 1994/35 [r 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (d) that although the Court is required under these rules to make orders and produce minutes in hard-copy form, provision is made for these documents to be converted to an electronic form and used or accessed in that form:
 - (e) that the intent of the Court is eventually to hold, store, and manage the whole of the permanent record in electronic form on an information system held by the Court.
 
-(2) The permanent record comprising the hard-copy record and the continuing record, or a part of it, may be kept in electronic form on an information system at an office of the Court or on a central information system under the control of the Ministry of Justice if the information system complies with [rule 7.23(3)](#DLM4073002).
+(2) The permanent record comprising the hard-copy record and the continuing record, or a part of it, may be kept in electronic form on an information system at an office of the Court or on a central information system under the control of the Ministry of Justice if the information system complies with rule 7.23(3).
 
 (3) The information system must—
 
@@ -1936,13 +1948,13 @@ SR 1994/35 [r 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the hard-copy record may be used to resolve any question as to the accuracy of the electronic record; and
 - (b) a Judge, if satisfied that an error or omission has occurred in the process of converting the permanent record to electronic form, may direct that the error or omission be corrected.
 
-(4) A direction under [rule 7.24(3)(b)](#DLM4073003) must be given in a minute of the Court entered in the appropriate minute book and the Registrar making the correction must note on the entry that it has been made under [rule 7.24(3)(b)](#DLM4073003) and must include in the note the date and reference of the minute.
+(4) A direction under rule 7.24(3)(b) must be given in a minute of the Court entered in the appropriate minute book and the Registrar making the correction must note on the entry that it has been made under rule 7.24(3)(b) and must include in the note the date and reference of the minute.
 
 <a id="DLM4073004"></a>
 
 #### 7.25 Storage of permanent record in hard-copy form
 
-(1) On the replacement of a part of the permanent record in hard-copy form with the corresponding part in electronic form, the Chief Registrar, with the consent of the Chief Judge, may remove the hard-copy form for storage that meets the requirements of [rule 7.25(2)](#DLM4073004).
+(1) On the replacement of a part of the permanent record in hard-copy form with the corresponding part in electronic form, the Chief Registrar, with the consent of the Chief Judge, may remove the hard-copy form for storage that meets the requirements of rule 7.25(2).
 
 (2) The storage of the permanent record in hard-copy form must—
 
@@ -2070,9 +2082,9 @@ SR 1994/35 [r 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) the minute recording the making of that order or certificate:
 - (c) the memorial schedule for the title to any land to which the order applies.
 
-(2) The entry must also be made against of any of the records referred to rule 8.7(1) that are held in hard-copy form either in the Court record system or retired and held in storage under [rule 7.25](#DLM4072984).
+(2) The entry must also be made against of any of the records referred to rule 8.7(1) that are held in hard-copy form either in the Court record system or retired and held in storage under [rule 7.25](#DLM4073004).
 
-(3) The endorsement must state that the order or certificate is cancelled or amended, as the case may be, and include the reference and date of the order under[section 44](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290911) of the Act.
+(3) The endorsement must state that the order or certificate is cancelled or amended, as the case may be, and include the reference and date of the order under [section 44](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290911) of the Act.
 
 (4) The Registrar must similarly endorse any order, record, or document made, issued, or kept by the Court that is consequentially amended under [section 47(4)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290916) of the Act.
 
@@ -2086,7 +2098,7 @@ SR 1994/35 [rr 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 A notice of appeal must—
 
-- (a) be in form 13; and
+- (a) be in [form 13](#DLM4073160); and
 - (b) set out full details of the grounds of appeal and the relief sought, or have attached to it a statement that sets out the basis of the appeal in sufficient detail to inform the Court and any other party what the basis of the appeal is; and
 - (c) be signed by the appellant or the appellant's solicitor; and
 - (d) be filed—
@@ -2120,7 +2132,7 @@ SR 1994/35 [r 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) serve a copy of the notice of appeal and every accompanying document on the following persons:
   - (i) every person identified in the notice of appeal as a respondent:
   - (ii) every other person who was a party to the proceeding that is the subject of the appeal:
-  - (iii) any barrister, solicitor, or agent representing any of the persons in [rule 8.10(1)(a)(i) or (ii)](#DLM4073016); and
+  - (iii) any barrister, solicitor, or agent representing any of the persons in rule 8.10(1)(a)(i) or (ii); and
 - (b) give notice, to any person whose attendance is recorded at the proceeding that is the subject of the appeal or who appears from the record of that proceeding to be a person who should be notified, stating—
   - (i) that a notice of appeal has been filed; and
   - (ii) briefly the grounds of appeal; and
@@ -2129,7 +2141,7 @@ SR 1994/35 [r 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) The Chief Registrar must then without delay forward the notice of appeal and the file of the order or decision that is the subject of the appeal to the Chief Judge and include with the file a summary of the notification given under this rule.
 
-(3) The Chief Registrar must provide the parties, any person who has filed a notice of intention to appear, and any person who has advised the Court under [rule 8.10(1)(b)(iii)](#DLM4073016) with—
+(3) The Chief Registrar must provide the parties, any person who has filed a notice of intention to appear, and any person who has advised the Court under rule 8.10(1)(b)(iii) with—
 
 - (a) copies of all directions, rulings, and decisions of the Māori Appellate Court in respect of the appeal; and
 - (b) notice of at least 15 working days of time, date, and place of hearing of the appeal.
@@ -2146,7 +2158,7 @@ SR 1994/35 [r 171](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) fix security for costs (if any) and the date for payment of the security; and
 - (c) appoint an appeal panel comprising a presiding Judge and at least 2 other Judges to act as the Māori Appellate Court to hear the appeal.
 
-(2) However, the Chief Judge may defer taking any of the steps in [rule 8.11(1)](#DLM4073017) in order to deal with interlocutory or preliminary matters under [rule 8.17](#DLM4073022).
+(2) However, the Chief Judge may defer taking any of the steps in rule 8.11(1) in order to deal with interlocutory or preliminary matters under [rule 8.17](#DLM4073022).
 
 (3) The date of the hearing of the appeal must not be less than 2 months after the date of the order that is the subject of the appeal unless—
 
@@ -2199,7 +2211,7 @@ SR 1994/35 [r 169](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) The application must—
 
-- (a) be in form 1 and seek an extension of time for filing a notice of appeal; and
+- (a) be in [form 1](#DLM4073148) and seek an extension of time for filing a notice of appeal; and
 - (b) set out the reasons for the delay in filing a notice of appeal; and
 - (c) set out the grounds on which the extension is sought.
 
@@ -2306,7 +2318,7 @@ SR 1994/35 [r 174](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (d) with the consent of the parties, the hearing of the appeal or any issue or argument arising out of the appeal:
 - (e) the withdrawal of the appeal.
 
-(2) In a matter referred to in [rule 8.20(1)](#DLM4073025), the Māori Appellate Court may, after considering representations made to it, direct that the parties file written submissions and determine the matter on the basis of those submissions.
+(2) In a matter referred to in rule 8.20(1), the Māori Appellate Court may, after considering representations made to it, direct that the parties file written submissions and determine the matter on the basis of those submissions.
 
 (3) An order or a determination made by the Māori Appellate Court under this rule must be signed by the presiding Judge and endorsed with a note that it is made under this rule.
 
@@ -2413,7 +2425,7 @@ A case stated must—
 
 #### 9.1 Types of civil application
 
-(1) [Rules 9.2](#DLM4073036) to [9.4](#DLM4073037) apply to the following applications, which are civil in nature:
+(1) [Rules 9.2 to 9.4](#DLM4073036) apply to the following applications, which are civil in nature:
 
 - (a) an application for damages for trespass or other injury to Māori freehold land ([section 18(1)(c)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) of the Act):
 - (b) an application founded on contract or tort where the debt, demand, or damage relates to Māori freehold land ([section 18(1)(d)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) of the Act):
@@ -2423,7 +2435,7 @@ A case stated must—
 - (f) an application for the specific performance of a lease of Māori freehold land or of General land owned by Māori that ceased to be Māori land under Part 1 of the Maori Affairs Amendment Act 1967 ([section 22A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290554) of the Act):
 - (g) an application for entry on to neighbouring Māori freehold land ([section 23](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290556) of the Act):
 - (h) an application for relief for a wrongly placed structure on Māori freehold land ([section 24](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290557) of the Act):
-- (i) an application to determine a claim, dispute, or question arising under the Fencing Act 1978 in respect of Māori freehold land or General land owned by Māori ([section 26](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290564) of the Act).
+- (i) an application to determine a claim, dispute, or question arising under the [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md#DLM21806) in respect of Māori freehold land or General land owned by Māori ([section 26](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290564) of the Act).
 
 (2) The Court may adapt or amend the procedure set out in [rules 9.2 to 9.4](#DLM4073036) to fit the circumstances of a particular case, whether on its own initiative or at the request of a party.
 
@@ -2461,22 +2473,22 @@ An application to which this rule applies must—
 - (a) allocate a provisional fixture for hearing the application on a date that is not less than 1 month after the application is filed; and
 - (b) refer the application to a Judge for directions; and
 - (c) subject to any directions from the Judge,—
-  - (i) complete a notice in form 16; and
+  - (i) complete a notice in [form 16](#DLM4073163); and
   - (ii) attach that notice to the duplicate of the application; and
   - (iii) forward the duplicate and the [form 16](#DLM4073163) notice to the applicant.
 
 (4) The applicant must—
 
-- (a) serve a copy of the duplicate and the [form 16](#DLM4073163) notice on the respondent named in the application not less than 10 working says before the date of the provisional fixture allocated by the Registrar under [rule 9.3(3)(a)](#DLM4072154); and
+- (a) serve a copy of the duplicate and the [form 16](#DLM4073163) notice on the respondent named in the application not less than 10 working says before the date of the provisional fixture allocated by the Registrar under rule 9.3(3)(a); and
 - (b) either file an affidavit of service of the documents on the defendant or produce other evidence of that service at the hearing.
 
-(5) In giving directions under [rule 9.3(3)(b)](#DLM4072154), a Judge may direct that the provisional fixture be confirmed, in which case the Registrar must amend form 16 to refer to the confirmed fixture.
+(5) In giving directions under rule 9.3(3)(b), a Judge may direct that the provisional fixture be confirmed, in which case the Registrar must amend [form 16](#DLM4073163) to refer to the confirmed fixture.
 
 <a id="DLM4073037"></a>
 
 #### 9.4 Respondent may file notice of intention to appear
 
-(1) A respondent who intends to defend the application must, within 10 working days after service of the application and the [form 16](#DLM4073163) notice,—
+(1) A respondent who intends to defend the application must, within 10 working days after service of the application and the form 16 notice,—
 
 - (a) file in the Court a notice of intention to appear in accordance with [rule 5.9](#DLM4072131); and
 - (b) serve a copy of the notice of intention to appear on the applicant.
@@ -2605,7 +2617,7 @@ SR 1994/35 [r 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) An application for advice as to representation must be accompanied by a statement setting out—
 
-- (a) as much of the information in [rule 9.11(2)(a) to (c)](#DLM4072158) as is relevant when regard is had to the nature of the application; and
+- (a) as much of the information in rule 9.11(2)(a) to (c) as is relevant when regard is had to the nature of the application; and
 - (b) the purpose for which the advice is sought; and
 - (c) any other information that is necessary for the Chief Judge to exercise his or her powers under [section 30B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290764) of the Act.
 
@@ -2659,7 +2671,7 @@ SR 1994/35 [r 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
     - (F) the derivation of the interest; and
     - (G) the value of the interest, if known.
 
-(3) For the purposes of these rules, the schedule referred to in [rule 10.1(2)(b)](#DLM4072160) is called the **Part 4 search**.
+(3) For the purposes of these rules, the schedule referred to in rule 10.1(2)(b) is called the **Part 4 search**.
 
 SR 1994/35 [r 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
@@ -2723,7 +2735,7 @@ On the filing of an application for succession under [section 117](../../../act/
 
 (3) The original order must be noted as required by [rule 7.12(4)](#DLM4072991) and the date of registration and title reference entered on the memorial schedule for the land affected.
 
-(4) For the issue of further duplicate orders, the Registrar must follow the procedure set out in [rule 10.5(2) and (3)](#DLM4073050).
+(4) For the issue of further duplicate orders, the Registrar must follow the procedure set out in rule 10.5(2) and (3).
 
 SR 1994/35 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
@@ -2733,7 +2745,7 @@ SR 1994/35 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) An application under [section 111](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291249) of the Act—
 
-- (a) must be in form 1 or may be determined as a part of an application under [section 113](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291251), [117](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291256), or [118](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291257) of the Act; and
+- (a) must be in [form 1](#DLM4073148) or may be determined as a part of an application under [section 113](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291251), [117](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291256), or [118](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291257) of the Act; and
 - (b) must be accompanied by a current land transfer search of the title to all the land that is the subject of the application.
 
 (2) The applicant may—
@@ -2842,15 +2854,15 @@ SR 1994/35 [r 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (i) an up-to-date search of the title to the land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
   - (ii) the names and addresses of the owners of the land; and
   - (iii) the names and addresses of the persons who hold a mortgage, charge, or other encumbrance over the land; and
-  - (iv) a signed consent, witnessed in accordance with [rule 11.1(2)(b)](#DLM4073059), to the proposed order by each of the persons referred to in [rule 11.1(1)(b)(ii) and (iii)](#DLM4073059) where obtainable; and
+  - (iv) a signed consent, witnessed in accordance with rule 11.1(2)(b), to the proposed order by each of the persons referred to in rule 11.1(1)(b)(ii) and (iii) where obtainable; and
   - (v) a statement by the applicant—
     - (A) that the applicant is not aware that any proceedings in respect of the land have been filed in any court or are pending; or
     - (B) if the applicant is aware of such a proceeding, giving details of the proceeding.
 
 (2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under rule 6.6), without notice to any party, and without any appearance by the applicant if—
 
-- (a) the applicant's statement required by [rule 11.1(1)(b)(v)](#DLM4073059) does not disclose a proceeding in respect of the land; and
-- (b) the applicant files signed consents to the proposed order by each of the persons referred to in [rule 11.1(1)(b(ii) and (iii)](#DLM4073059) that has been witnessed by an independent witness who has printed beneath his or her signature his or her full name, occupation, and residential address; and
+- (a) the applicant's statement required by rule 11.1(1)(b)(v) does not disclose a proceeding in respect of the land; and
+- (b) the applicant files signed consents to the proposed order by each of the persons referred to in rule 11.1(1)(b(ii) and (iii) that has been witnessed by an independent witness who has printed beneath his or her signature his or her full name, occupation, and residential address; and
 - (c) the applicant files a brief statement sufficient to satisfy the Court that it is desirable that the status of the land be changed having regard to the history of the land and the personal association of the owners with the land.
 
 SR 1994/35 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
@@ -2861,7 +2873,7 @@ SR 1994/35 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) An application under [section 135](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291299) of the Act for an order changing the status of Māori freehold land or Māori customary land to General land must be—
 
-- (a) in form 1; and
+- (a) in [form 1](#DLM4073148); and
 - (b) include or be accompanied by a statement by the applicant—
   - (i) providing details of any trust to which the land or any interest in the land is subject; or
   - (ii) stating that neither the land nor any interest in the land is subject to a trust.
@@ -2898,7 +2910,7 @@ SR 1994/35 [r 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) in [form 26](#DLM4073173); and
 - (b) accompanied by a current roll valuation in respect of the land or interest alienated or other evidence of the current value of the land or interest alienated that is acceptable to the Court.
 
-(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under rule 6.6), without notice to any party, and without any appearance by the applicant.
+(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
 
 SR 1994/35 [r 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
@@ -2906,7 +2918,7 @@ SR 1994/35 [r 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 11.5 Procedure for notifying preferred classes of alienees as to right of first refusal
 
-(1) Where a right of first refusal must be given under [section 147A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291520) of the Act, an application for confirmation of alienation under rule 11.3 must be referred to a Judge for directions as to—
+(1) Where a right of first refusal must be given under [section 147A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291520) of the Act, an application for confirmation of alienation under [rule 11.3](#DLM4072170) must be referred to a Judge for directions as to—
 
 - (a) a hearing date that will allow sufficient time for notice of the right of first refusal to be given to the preferred classes of alienees; and
 - (b) any other matter that is relevant, including directions as to notice.
@@ -2917,7 +2929,7 @@ SR 1994/35 [r 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) following publication, without delay file a copy of the notice with the Registrar; and
 - (c) comply with any directions that the Court has made in relation to notice.
 
-(3) The notice required under [rule 11.5(2)](#DLM4072174) must—
+(3) The notice required under rule 11.5(2) must—
 
 - (a) be in [form 27](#DLM4073174); and
 - (b) be published at least twice at intervals of not less than 5 working days in a newspaper approved by the Registrar and circulating in the district in which the land is situated; and
@@ -2941,7 +2953,7 @@ SR 1994/35 [r 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 11.6 Requirement of right of first refusal: when Court may confirm alienation
 
-(1) In a case where a right of first refusal must be given under [section 147A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291520)of the Act, the Court may—
+(1) In a case where a right of first refusal must be given under [section 147A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291520) of the Act, the Court may—
 
 - (a) confirm the alienation that is the subject of the application if the applicant establishes to the satisfaction of the Court that—
   - (i) no preferred alienee has given notice of his or her intention to exercise the right of first refusal; or
@@ -2973,7 +2985,7 @@ SR 1994/35 [r 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (5) If the preferred alienee who exercises the right of first refusal is not the alienee named in the original application, the Court may amend the application and confirm the alienation without the necessity for a new application.
 
-(6) If a preferred alienee who is selected under [rule 11.7(2)](#DLM4073063) fails to complete the alienation, the alienor must then offer the opportunity of exercising the right of first refusal to any of the other preferred alienees who were involved in the selection process under rule 11.7(2) and the provisions of this rule continue to apply until—
+(6) If a preferred alienee who is selected under rule 11.7(2) fails to complete the alienation, the alienor must then offer the opportunity of exercising the right of first refusal to any of the other preferred alienees who were involved in the selection process under rule 11.7(2) and the provisions of this rule continue to apply until—
 
 - (a) the right of first refusal has been exercised; or
 - (b) all preferred alienees who have given notice have been given the opportunity to exercise the right of first refusal.
@@ -2992,7 +3004,7 @@ SR 1994/35 [r 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) An application for the approval of the Court of the alienation of Māori freehold land by long-term lease under [section 150A(1)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291531), [150B(1)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291533), or [150C(1)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291535) of the Act must—
 
-- (a) be in form 1; and
+- (a) be in [form 1](#DLM4073148); and
 - (b) include or be accompanied by—
   - (i) a statement by the applicants as to the following matters:
     - (A) the reasons for entering into a long-term lease; and
@@ -3031,7 +3043,7 @@ SR 1994/35 [r 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) the alienor appears before the Court and confirms that he or she has signed the instrument of alienation; or
 - (b) suitable evidence is adduced in the Court that establishes that the alienor has signed the instrument of alienation; or
-- (c) in a case where the requirement of [rule 11.10(5)](#DLM4073066) has not been satisfied because of a technicality, the Court is satisfied that the signature of the alienor has in fact been witnessed by a witness listed in that sub-rule or has been witnessed before a public official of standing in the country in question.
+- (c) in a case where the requirement of rule 11.10(5) has not been satisfied because of a technicality, the Court is satisfied that the signature of the alienor has in fact been witnessed by a witness listed in that sub-rule or has been witnessed before a public official of standing in the country in question.
 
 (7) For the purposes of this rule,—
 
@@ -3054,7 +3066,7 @@ SR 1994/35 [r 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) a copy of the instrument of alienation for retention by the Court; and
 - (c) a certificate by the alienor that the land is not subject to any trust or alternatively that the alienation is not in breach of any trust to which the land is subject.
 
-(2) On production of the documents listed in [rule 11.11(1)](#DLM4073071) and on being satisfied as to the provisions of [section 160(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291565) of the Act, the Registrar must issue and seal a certificate of confirmation as to the instrument of alienation.
+(2) On production of the documents listed in rule 11.11(1) and on being satisfied as to the provisions of [section 160(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291565) of the Act, the Registrar must issue and seal a certificate of confirmation as to the instrument of alienation.
 
 SR 1994/35 [r 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
@@ -3089,7 +3101,7 @@ SR 1994/35 [r 114(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 - (a) the Māori Trustee:
 - (b) an agent appointed by the Court:
-- (c) a trustee appointed under the [Act](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) and authorised to give the certificate:
+- (c) a trustee appointed under the Act and authorised to give the certificate:
 - (d) the alienor.
 
 (5) Where the application is to vest by gift land or an interest in land having a value greater than $2,000, evidence by the alienor in support of the application may be—
@@ -3121,7 +3133,7 @@ SR 1994/35 [r 115(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 #### 11.15 Notice of application for vesting order
 
-(1) An application for a vesting order is not required to be notified under rule 4.13.
+(1) An application for a vesting order is not required to be notified under [rule 4.13](#DLM4072920).
 
 (2) However, the applicant must give notice of the time, date, and place of the hearing to the other parties to the alienation.
 
@@ -3150,7 +3162,7 @@ The Registrar must ensure that all completed alienations of Māori freehold land
   - (iii) if it is proposed that any land be alienated by sale or gift to a preferred alienee, details of whakapapa establishing that status; and
   - (iv) any other information that is necessary to explain the full nature and effect of the proposal put forward in the resolution to be considered by the meeting.
 
-(2) Details of the valuation required by [rule 11.17(1)(b)(ii)](#DLM4073076) must be included in the notice of meeting, unless a Judge directs otherwise.
+(2) Details of the valuation required by rule 11.17(1)(b)(ii) must be included in the notice of meeting, unless a Judge directs otherwise.
 
 (3) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
 
@@ -3187,7 +3199,7 @@ SR 1994/35 [r 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 11.19 Notice of meeting and procedure
 
-Subject to any direction made by a Judge as to notice under [rule 11.18](#DLM4073077), the notice of the meeting, the provisions for proxies, the procedure and conduct of the meeting, and the powers and duties of Recording Officers must be in accordance with the Maori Assembled Owners Regulations 1995 or regulations made in substitution.
+Subject to any direction made by a Judge as to notice under [rule 11.18](#DLM4073077), the notice of the meeting, the provisions for proxies, the procedure and conduct of the meeting, and the powers and duties of Recording Officers must be in accordance with the [Maori Assembled Owners Regulations 1995](../1995/83-maori-assembled-owners-regulations-1995.md#DLM200125) or regulations made in substitution.
 
 SR 1994/35 [r 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
@@ -3227,7 +3239,7 @@ SR 1994/35 [r 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) The Court may adjourn the hearing of the application for the purpose of allowing the alienors and any preferred alienee to negotiate any issue relating to the right of first refusal under [section 147A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291520) of the Act.
 
-(4) The Court may waive strict compliance with [rule 11.21(1)(v)](#DLM4072184) if it is satisfied that the meeting has been conducted fairly and that the majority of owners necessary to pass the resolution has voted in favour of it.
+(4) The Court may waive strict compliance with rule 11.21(1)(v) if it is satisfied that the meeting has been conducted fairly and that the majority of owners necessary to pass the resolution has voted in favour of it.
 
 (5) The applicant must give reasonable notice of the time, date, and place of the hearing of the application to—
 
@@ -3280,7 +3292,7 @@ The Court may cancel an order confirming a resolution passed at a meeting of ass
 
 (2) An exchange order must be drawn up in 2 parts, each 1 of the parts vesting 1 piece of land subject to the exchange order.
 
-(3) The application is not required to be notified under[rule 4.13](#DLM4072920) but the applicant must give notice of the time, date, and place of the hearing to any owner of land or an interest in land that is the subject of the application who voted against a resolution for the exchange or who objected during the process of consultation.
+(3) The application is not required to be notified under [rule 4.13](#DLM4072920) but the applicant must give notice of the time, date, and place of the hearing to any owner of land or an interest in land that is the subject of the application who voted against a resolution for the exchange or who objected during the process of consultation.
 
 (4) A Judge may make any other direction as to notice.
 
@@ -3344,7 +3356,7 @@ SR 1994/35 [r 124](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) An application to constitute a trust under [Part 12](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291869) of the Act must—
 
-- (a) be in form 1, unless these rules prescribe the use of another form; and
+- (a) be in [form 1](#DLM4073148), unless these rules prescribe the use of another form; and
 - (b) state the grounds on which the application is made; and
 - (c) state the names of the proposed trustees and describe the process for their selection; and
 - (d) include or be accompanied by the following:
@@ -3357,9 +3369,9 @@ SR 1994/35 [r 124](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (v) a copy of the minutes of any meeting approving the proposal, including a list of the persons who attended the meeting; and
   - (vi) a current search of the registered title of any General land to be vested in the trust.
 
-(2) Notice of the application is not required to be made under[rule 4.13](#DLM4072920) except that,—
+(2) Notice of the application is not required to be made under [rule 4.13](#DLM4072920) except that,—
 
-- (a) in the case of an application to constitute a putea trust, an ahu whenua trust, or a whenua topu trust, the applicant must give notice of the time, date, and place of hearing of the application to the persons listed in [rule 12.1(1)(d)(iv)](#DLM4073088); and
+- (a) in the case of an application to constitute a putea trust, an ahu whenua trust, or a whenua topu trust, the applicant must give notice of the time, date, and place of hearing of the application to the persons listed in rule 12.1(1)(d)(iv); and
 - (b) a Judge may issue directions as to notice.
 
 <a id="DLM4073089"></a>
@@ -3469,7 +3481,7 @@ SR 1994/35 [r 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (i) in the case of the appointment of trustees, the written consent of each proposed trustee to the appointment; and
   - (ii) the minutes of any meeting confirming the appointment, removal, or replacement of trustees; and
   - (iii) a statement setting out—
-    - (A) details of the persons who attended the meeting referred to in [rule 12.8(1)(b)(ii)](#DLM4072191) and of how notice of the meeting was given; and
+    - (A) details of the persons who attended the meeting referred to in rule 12.8(1)(b)(ii) and of how notice of the meeting was given; and
     - (B) details of any notice given to a trustee who is to be removed or replaced (except where the vacancy has occurred through death, resignation, or retirement).
 
 (2) An application to replace a trustee may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the vacancy has occurred through death, resignation, or retirement.
@@ -3480,7 +3492,7 @@ SR 1994/35 [r 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) An application under [section 242](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292137) of the Act for payment of money held in trust must—
 
-- (a) be in form 1; and
+- (a) be in [form 1](#DLM4073148); and
 - (b) include or be accompanied by a statement specifying—
   - (i) who holds the money; and
   - (ii) the nature of the trust; and
@@ -3498,7 +3510,7 @@ SR 1994/35 [r 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) An application for an order under [section 247](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292155) of the Act incorporating the owners of Māori freehold land as a Māori incorporation must—
 
-- (a) be in form 1; and
+- (a) be in [form 1](#DLM4073148); and
 - (b) include or be accompanied by the following:
   - (i) a schedule setting out a full description of the Māori freehold land, or the several areas of Māori freehold land, to which the application relates; and
   - (ii) a roll valuation of each area of Māori freehold land and any improvements on that land; and
@@ -3520,7 +3532,7 @@ SR 1994/35 [r 134](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 An application for an order under [section 251](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292160) of the Act including in a Māori incorporation the owners of additional Māori freehold land must be—
 
-- (a) in form 1; and
+- (a) in [form 1](#DLM4073148); and
 - (b) accompanied by the following:
   - (i) a schedule setting out a full description of the Māori freehold land, or the several areas of Māori freehold land, and any other property, to which the application relates; and
   - (ii) a valuation by a registered valuer of each area of Māori freehold land and any improvements on that land; and
@@ -3532,7 +3544,7 @@ SR 1994/35 [r 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 12.12 Application for amalgamation of incorporations
 
-An application for an order under[section 252](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292161) of the Act amalgamating 2 or more Māori incorporations must be—
+An application for an order under [section 252](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292161) of the Act amalgamating 2 or more Māori incorporations must be—
 
 - (a) in [form 1](#DLM4073148); and
 - (b) accompanied by the following:
@@ -3548,7 +3560,7 @@ SR 1994/35 [r 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) An application under [section 269(4)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292500) of the Act for the removal from office of a member of the committee of management of a Māori incorporation must—
 
-- (a) be in form 1; and
+- (a) be in [form 1](#DLM4073148); and
 - (b) set out full particulars of the grounds on which the application is made.
 
 (2) The applicant must, if the address is known, serve on the person sought to be removed a copy of the application and details of the time, date, and place of hearing of the application.
@@ -3635,7 +3647,7 @@ SR 1994/35 [r 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) The Court may at any time direct an applicant for a partition order that requires a subdivision consent under [section 303](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292577) of the Act to obtain that subdivision consent.
 
-(2) If the Court makes a direction under [rule 13.4(1)](#DLM4073104), the Registrar must forward to the territorial authority in question—
+(2) If the Court makes a direction under rule 13.4(1), the Registrar must forward to the territorial authority in question—
 
 - (a) a copy of the minutes of any hearing by the Court in relation to the application; and
 - (b) a list of the names and addresses of any owners who may wish to be heard at any hearing held by the territorial authority in relation to the grant of the subdivision consent.
@@ -3760,7 +3772,7 @@ An application under [section 316](../../../act/public/1993/4-te-ture-whenua-mao
   - (i) the block name and title description of each of—
     - (A) the areas of land served by the roadway; and
     - (B) the areas of land over which the roadway is to pass; and
-  - (ii) a current land transfer title search of any General land included in the land referred to in [rule 13.9(c)(i)](#DLM4073111); and
+  - (ii) a current land transfer title search of any General land included in the land referred to in rule 13.9(c)(i); and
   - (iii) if the persons or classes of persons entitled to use the roadway will be restricted, a statement of those restrictions; and
   - (iv) details of proposals, if any, for the payment of compensation; and
   - (v) a plan of the roadway showing—
@@ -3863,7 +3875,7 @@ An application under [section 326B](../../../act/public/1993/4-te-ture-whenua-ma
 - (c) include or be accompanied by the following:
   - (i) a sketch plan indicating—
     - (A) the location of the proposed occupation site, its proposed area, the position and length of its boundaries, and its position within the block marked by reference to boundaries, fences, areas of other occupation, or other landmarks and the approximate distances from them; and
-    - (B) the position of any access track or road to the occupation site marked by the same references as in [rule 13.15(1)(c)(i)(A)](#DLM4072195); and
+    - (B) the position of any access track or road to the occupation site marked by the same references as in rule 13.15(1)(c)(i)(A); and
   - (ii) a statement of the term for which the order is sought; and
   - (iii) evidence to satisfy the Court that—
     - (A) there is a sufficient degree of support for the application among the owners of the land; and
@@ -3885,7 +3897,7 @@ SR 1994/35 [r 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 An application for the Court to requisition a survey of Māori land under [section 332(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292874) of the Act—
 
 - (a) may be made by an owner of the land or by a surveyor on that owner's behalf; and
-- (b) must be in form 1; and
+- (b) must be in [form 1](#DLM4073148); and
 - (c) must contain a statement setting out the arrangements that have been made to pay for the survey so that the Court may satisfy the Surveyor-General that the cost of the survey has been paid or properly secured.
 
 <a id="DLM4072197"></a>
@@ -3894,7 +3906,7 @@ An application for the Court to requisition a survey of Māori land under [secti
 
 A requisition for the survey of Māori land transmitted by the Court or the Registrar under [section 332(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292874) of the Act must be—
 
-- (a) in[form 41](#DLM4073188); and
+- (a) in [form 41](#DLM4073188); and
 - (b) accompanied by a certificate in [form 42](#DLM4073189) for completion by the Surveyor-General.
 
 SR 1994/35 [r 157(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
@@ -3927,10 +3939,10 @@ SR 1994/35 [r 157(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/
 - (b) eliminate any duplication or apparent duplication of owners' names; and
 - (c) consolidate interests where it is apparent from the record that they are owned by the same person.
 
-(2) The Registrar must, where he or she makes a change to the ownership list that is permitted under [rule 14.1(1)](#DLM4073122),—
+(2) The Registrar must, where he or she makes a change to the ownership list that is permitted under rule 14.1(1),—
 
 - (a) make a minute in the appropriate minute book of the change and the reasons for it; and
-- (b) make a note of the change in the memorial schedule for the land affected and include a reference in the note to the minute made under [rule 14.1(2)(a)](#DLM4073122).
+- (b) make a note of the change in the memorial schedule for the land affected and include a reference in the note to the minute made under rule 14.1(2)(a).
 
 <a id="DLM4073123"></a>
 
@@ -3938,7 +3950,7 @@ SR 1994/35 [r 157(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (1) The Registrar may, for the purpose of identifying any land as Māori land, apply for an order under [section 131](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291292) of the Act determining the status of the land.
 
-(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under rule 6.6), without notice to any party, and without any appearance by the applicant if the status of the land appears to be clear on the face of the record.
+(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the status of the land appears to be clear on the face of the record.
 
 (3) If it becomes apparent in the course of an application made without notice that the status of the land is not clear, the Court must require the application to be notified under [rule 4.13](#DLM4072920) and set down for a hearing.
 
@@ -3946,14 +3958,14 @@ SR 1994/35 [r 157(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 14.3 Application for declaratory consolidated order
 
-(1) An application for a declaratory consolidated order under [section 128](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291285) of the Act must be in form 1.
+(1) An application for a declaratory consolidated order under [section 128](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291285) of the Act must be in [form 1](#DLM4073148).
 
-(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under rule 6.6), without notice to any party, and without any appearance by the applicant if—
+(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if—
 
 - (a) the only changes in the ownership of the land in question have occurred through succession orders or vesting orders made by the Court; or
 - (b) the ownership of the land is clear and no questions of fact or law arise.
 
-(3) An application to which [rule 14.3(2)(a)](#DLM4073124) or (b) does not apply must be notified in the Panui and set down for hearing.
+(3) An application to which rule 14.3(2)(a) or (b) does not apply must be notified in the Panui and set down for hearing.
 
 <a id="DLM4073125"></a>
 
@@ -3980,7 +3992,7 @@ SR 1994/35 [r 163](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 15.2 Claim, dispute, or question arising under Fencing Act 1978
 
-(1) An application to the Court under the Fencing Act 1978 must be in [form 1](#DLM4073148).
+(1) An application to the Court under the [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md#DLM21806) must be in [form 1](#DLM4073148).
 
 (2) The forms prescribed by the [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md#DLM21806) and any regulations made under that Act apply with all necessary modifications to an application under [section 26](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290564) of the Act for the exercise of the Court's jurisdiction under the Fencing Act 1978.
 
@@ -4052,7 +4064,7 @@ SR 1994/35 [r 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A request under [section 26B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290587) of the Act for advice or a non-binding ruling in relation to a fisheries dispute must—
 
-- (a) be in[form 48](#DLM4073195); and
+- (a) be in [form 48](#DLM4073195); and
 - (b) contain the names and addresses of the parties to the dispute; and
 - (c) give details as to the nature of the dispute and specify under which of the matters listed in [section 52](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324564) of the Maori Commercial Aquaculture Claims Settlement Act 2004 the dispute falls; and
 - (d) be accompanied by a statement of the steps taken to resolve the dispute and to agree to a process for resolution; and
@@ -4097,7 +4109,7 @@ SR 1994/35 [r 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 15.9 Memorial of assignment by way of security over vested land or reserved land
 
-(1) A memorial of assignment by way of security under section 4B of the Maori Vested Lands Administration Act 1954 or under section 10A of the Maori Reserved Land Act 1955 of an equitable and beneficial freehold interest in Māori vested land or Māori reserved land must be in [form 52](#DLM4073199).
+(1) A memorial of assignment by way of security under [section 4B](../../../act/public/1954/60-maori-vested-lands-administration-act-1954.md#DLM287791) of the Maori Vested Lands Administration Act 1954 or under [section 10A](../../../act/public/1955/38-maori-reserved-land-act-1955.md#DLM289777) of the Maori Reserved Land Act 1955 of an equitable and beneficial freehold interest in Māori vested land or Māori reserved land must be in [form 52](#DLM4073199).
 
 (2) The Registrar must, on receipt of a memorial of assignment and the appropriate fee (if any), enter details of the assignment in the memorial schedule of the title to any land that is subject to the assignment.
 
@@ -4252,14 +4264,14 @@ See section 17.2 Transitional provisions below when compiling
 
 #### 17.2 Transitional provisions
 
-(1) Subject to [rule 17.2(2) and (3),](#DLM4073146)—
+(1) Subject to rule 17.2(2) and (3),—
 
-- (a) the revocation of the Maori Land Court Rules 1994 (the **1994 Rules**) does not affect any document or thing done under those rules or under any corresponding rules; and
+- (a) the revocation of the [Maori Land Court Rules 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) (the **1994 Rules**) does not affect any document or thing done under those rules or under any corresponding rules; and
 - (b) every such document or thing, in so far as it is subsisting or in force immediately before revocation of the 1994 Rules and could have been made or done under these rules, continues to have effect as if it had been made or done under the corresponding provision of these rules and as if that provision had been in force when the document was made or the thing was done.
 
 (2) All proceedings in the Māori Land Court or the Māori Appellate Court commenced before and pending or in progress on the commencement of these rules may be continued, completed, and enforced under these rules, and accordingly these rules, so far as practicable, apply to those proceedings. In so far as it is not practicable for any provision of these rules to be applied to any of those proceedings, the 1994 Rules continue to apply to those proceedings to the extent necessary.
 
-(3) If, in any proceeding to which[rule 17.2(2)](#DLM4073146) applies, any question arises as to the application of any provision of these rules or of the 1994 Rules, the Court or the Registrar may, either on the application of any party to the proceedings or of the Court's or Registrar's own motion, determine the question and make the order or orders that the Court or the Registrar thinks fit.
+(3) If, in any proceeding to which rule 17.2(2) applies, any question arises as to the application of any provision of these rules or of the 1994 Rules, the Court or the Registrar may, either on the application of any party to the proceedings or of the Court's or Registrar's own motion, determine the question and make the order or orders that the Court or the Registrar thinks fit.
 
 <a id="DLM4073147"></a>
 
@@ -4683,7 +4695,7 @@ Before me: \[*name, signature*\]
 
 |  |
 | --- |
-| \*Witness must be a Judge or Registrar of any court, including a District Court or any senior court, or a Justice of the Peace or a Community Magistrate, or a solicitor of the High Court other than a solicitor or member of a firm of solicitors engaged in the proceedings. *See* rule 6.19. |
+| \*Witness must be a Judge or Registrar of any court, including a District Court or any senior court, or a Justice of the Peace or a Community Magistrate, or a solicitor of the High Court other than a solicitor or member of a firm of solicitors engaged in the proceedings. *See* [rule 6.19](#DLM4072964). |
 | †Select one. |
 
 <details><summary>Amendment history</summary>
@@ -4731,7 +4743,7 @@ Application No:
 
 |  |
 | --- |
-| \*Omit this heading and paragraph if a Judge has directed under[rule 6.22(5)](#DLM4072138) that no allowances or travelling expenses are payable. |
+| \*Omit this heading and paragraph if a Judge has directed under [rule 6.22(5)](#DLM4072138) that no allowances or travelling expenses are payable. |
 
 - (2) *Failure to appear*
 
@@ -4739,7 +4751,7 @@ Application No:
 
 |  |
 | --- |
-| \*Omit the words in italics if a Judge has directed under[rule 6.22(5)](#DLM4072138) that no allowances or travelling expenses are payable. |
+| \*Omit the words in italics if a Judge has directed under [rule 6.22(5)](#DLM4072138) that no allowances or travelling expenses are payable. |
 
 ###### This summons is issued on behalf of \[*full name*\].
 
@@ -4767,11 +4779,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 - (2) Service was effected by \[*describe how witness summons was delivered*\].
 - (3) *Select the statement that applies.*
   - No witness allowances and travelling expenses are payable.
-  - The sum of $\[*amount*\], being witness allowances and travelling expenses as fixed by the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md)/by the Court\*, has been paid to the person.
-
-    |  |
-    | --- |
-    | \*Select one. |
+  - The sum of $\[*amount*\], being witness allowances and travelling expenses in accordance with the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356), has been paid to the person.
 
 Signature of deponent:
 
@@ -4792,6 +4800,7 @@ Before me: \[*name, signature*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 8: amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
 - Schedule form 8: amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -6803,7 +6812,7 @@ Address of witness:
 
 ### 32 Application to call meeting of owners
 
-r 11.17
+[r 11.17](#DLM4073076)
 
 [Section 173](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291595), Te Ture Whenua Maori Act 1993
 
@@ -7306,7 +7315,7 @@ $\[*amount*\]
 
 ###### Notes
 
-- (1) The [Act](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) requires the owners to have had sufficient notice of the application and the opportunity to discuss and consider it. The applicant should be prepared to establish this at the hearing.
+- (1) The Act requires the owners to have had sufficient notice of the application and the opportunity to discuss and consider it. The applicant should be prepared to establish this at the hearing.
 - (2) The rules require that proper notice must be given of the time, date, and place of the hearing to persons who voted against the formation of a trust or objected to it (*see* paragraph 10 under **Details in support of application**). The applicant should produce evidence of that notice at the hearing.
 - (3) The CV for proposed trustees need not be comprehensive. A brief statement as to the candidate's strengths, qualifications, and experience showing his or her suitability for the position should be sufficient.
 
@@ -8009,7 +8018,7 @@ Sealed:
 
 [r 15.4](#DLM4072704)
 
-[Section 26P](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290724), Te Ture Whenua Maori Act 1993; Section 54, Maori Commercial Aquaculture Claims Settlement Act 2004
+[Section 26P](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290724), Te Ture Whenua Maori Act 1993; [Section 54](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324566), Maori Commercial Aquaculture Claims Settlement Act 2004
 
 **To** the Chief Judge of the Māori Land Court of New Zealand
 
@@ -8112,7 +8121,7 @@ $\[*amount*\]
 
 [r 15.5](#DLM4072706)
 
-[Section 26Q](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290726), Te Ture Whenua Maori Act 1993; Section 54, Maori Commercial Aquaculture Claims Settlement Act 2004
+[Section 26Q](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290726), Te Ture Whenua Maori Act 1993; [Section 54](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324566), Maori Commercial Aquaculture Claims Settlement Act 2004
 
 **To** the Chief Judge of the Māori Land Court of New Zealand
 
@@ -8255,9 +8264,9 @@ The applicant must serve a copy of the application on all other parties to the d
 - (5) The dispute is with the parties listed in the schedule to this application.
 - (6) The dispute is about \[*specify*\].
 - (7) *Select the statement that applies.*
-  - The dispute is over a matter specified in [section 180(1)(a) to (f)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291815) or (h) to (m) of the Act, and Te Ohu Kai Moana Trustee Limited is a party to the dispute.
-  - The dispute is over a matter specified in [section 180(1)(a) to (f)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291815) or (h) to (m) of the Act, and resolution is not able to be reached under [section 181](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) of the Act.
-  - The dispute is referred to the Court in accordance with a dispute resolution process agreed to under [section 181(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) of the Act.
+  - The dispute is over a matter specified in [section 180(1)(a) to (f) or (h) to (m)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313066) of the Act, and Te Ohu Kai Moana Trustee Limited is a party to the dispute.
+  - The dispute is over a matter specified in [section 180(1)(a) to (f) or (h) to (m)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313066) of the Act, and resolution is not able to be reached under [section 181](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313068) of the Act.
+  - The dispute is referred to the Court in accordance with a dispute resolution process agreed to under [section 181(1)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313068) of the Act.
 - (8) The names and contact details of all affected parties to this dispute are set out in the schedule to this application.
 - (9) I/We\* do/do not\* have a lawyer to assist with this application.
 
@@ -8322,7 +8331,7 @@ $\[*amount*\]
 
 ###### Checklist of documents required
 
-- Written notification from the decision maker of the decision specified in [section 180](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291804) of the Act that is disputed (if applicable and available)
+- Written notification from the decision maker of the decision specified in [section 180](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313066) of the Act that is disputed (if applicable and available)
 - A description of the process you have followed to resolve the dispute
 - Copies of any available reports, minutes, or other correspondence that support your attempts to resolve the dispute
 - The schedule listing the names and contact details of all affected parties to the dispute
@@ -8365,11 +8374,11 @@ The applicant must serve a copy of the application on all other parties to the d
 - (5) The dispute is with the parties listed in the schedule to this application.
 - (6) The dispute is about \[*specify*\].
 - (7) *Select the statement that applies.*
-  - The dispute is over a matter specified in section 180(1)(a) to (f) or (h) to (m) of the Act, and Te Ohu Kai Moana Trustee Limited is a party to the dispute.
-  - The dispute is over a matter specified in [section 180(1)(a) to (f)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291804) or (h) to (m) of the Act, and resolution is not able to be reached under [section 181](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) of the Act.
+  - The dispute is over a matter specified in [section 180(1)(a) to (f) or (h) to (m)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313066) of the Act, and Te Ohu Kai Moana Trustee Limited is a party to the dispute.
+  - The dispute is over a matter specified in [section 180(1)(a) to (f) or (h) to (m)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313066) of the Act, and resolution is not able to be reached under [section 181](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313068) of the Act.
   - The dispute has been referred to Te Ohu Kai Moana Trustee Limited, and the decision of Te Ohu Kai Moana Trustee Limited is referred to the Court.
   - The dispute has been referred to Te Ohu Kai Moana Trustee Limited, and Te Ohu Kai Moana Trustee Limited has not made a determination within a reasonable time.
-  - The dispute is in relation to an action taken against a mandated iwi organisation by Te Ohu Kai Moana Trustee Limited in reliance on section 186 of the Act.
+  - The dispute is in relation to an action taken against a mandated iwi organisation by Te Ohu Kai Moana Trustee Limited in reliance on [section 186](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313074) of the Act.
   - The dispute relates to the withdrawal of a group from a joint mandated iwi organisation.
 - (8) The parties to the dispute have been served with a copy of this application. Yes/No\*
 
@@ -8381,7 +8390,7 @@ The applicant must serve a copy of the application on all other parties to the d
 
   *Select the statements that apply.*
 
-  - written notification from the decision maker of the decision specified in [section 180](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291804) of the Act that is disputed:
+  - written notification from the decision maker of the decision specified in [section 180](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313066) of the Act that is disputed:
   - a description of the dispute resolution process that has been followed to try to resolve the dispute and an explanation of why that process was unsuccessful:
   - copies of any available reports, minutes, or other correspondence that support the attempts to resolve the dispute:
   - a copy of the decision of Te Ohu Kai Moana Trustee Limited in respect of the dispute:
@@ -8446,7 +8455,7 @@ $\[*amount*\]
 
 ###### Checklist of documents required (if applicable)
 
-- Written notification from the decision maker of the decision specified in [section 180](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291804) of the Act that is disputed
+- Written notification from the decision maker of the decision specified in [section 180](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313066) of the Act that is disputed
 - A description of the process you have followed to resolve the dispute
 - Copies of any available reports, minutes, or other correspondence that support your attempts to resolve the dispute
 - The Schedule listing the names and contact details of all affected parties to the dispute
@@ -8601,7 +8610,7 @@ The Māori Land Court of New Zealand
   | \*Select one. |
 
 - (2) \[*Full name, address*\] (the assignee) has lent and advanced to me the sum of $\[*amount*\] (the principal sum).
-- (3) In consideration of that loan, and pursuant to section 4B of the [Maori Vested Lands Administration Act 1954](../../../act/public/1954/60-maori-vested-lands-administration-act-1954.md#DLM287740)/[section 10A](../../../act/public/1955/38-maori-reserved-land-act-1955.md#DLM289777) of the Maori Reserved Land Act 1955\*, I assign and transfer the equitable and beneficial freehold interest in the land to the assignee by way of security.
+- (3) In consideration of that loan, and pursuant to [section 4B](../../../act/public/1954/60-maori-vested-lands-administration-act-1954.md#DLM287791) of the Maori Vested Lands Administration Act 1954/[section 10A](../../../act/public/1955/38-maori-reserved-land-act-1955.md#DLM289777) of the Maori Reserved Land Act 1955\*, I assign and transfer the equitable and beneficial freehold interest in the land to the assignee by way of security.
 
   |  |
   | --- |
@@ -8793,24 +8802,28 @@ If you have already paid a lawyer for work on the matter, please provide a copy 
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 13 October 2011.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Māori Land Court Rules 2011 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the Māori Land Court Rules 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
