@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2023-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2023
+**Version as at:** 1 May 2023
 
 **Former title:** District Courts Rules 2014
 
@@ -2015,7 +2015,7 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 (8) This rule is subject to [rule 5.1B](#LMS824788).
 
-HCR [5.1A](../2016/225-high-court-rules-2016.md#LMS336489)
+[HCR 5.1A](../2016/225-high-court-rules-2016.md#LMS336489)
 
 <details><summary>Amendment history</summary>
 
@@ -2053,7 +2053,7 @@ HCR [5.1A](../2016/225-high-court-rules-2016.md#LMS336489)
 - (a) no reliance can be placed on the document filed; or
 - (b) the document filed not be used in proceedings until the payment is received.
 
-HCR [5.1B](../2016/225-high-court-rules-2016.md#LMS336491)
+[HCR 5.1B](../2016/225-high-court-rules-2016.md#LMS336491)
 
 <details><summary>Amendment history</summary>
 
@@ -6096,9 +6096,15 @@ Unless otherwise directed by the court or required or authorised by these rules 
 
 #### 9.44 Service of summons
 
-A witness summons must be served on the witness personally, by leaving a sealed copy of it with the witness, together with any allowances and travelling expenses under the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
+A witness summons must be served on the witness personally, by leaving a sealed copy of it with the witness, together with any allowances and travelling expenses under the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356).
 
 [HCR 9.53](../2016/225-high-court-rules-2016.md#DLM6951915)
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.44: amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
+
+</details>
 
 <a id="DLM4874618"></a>
 
@@ -11286,7 +11292,7 @@ SR 2009/257 [r 7.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 This subpart must be construed so as to—
 
 - (a) ensure that the object of the Act (as set out in [section 6](../../../act/public/1997/92-harassment-act-1997.md#DLM417729)) is attained; and
-- (b) secure the just, speedy, simple, and inexpensive determination of proceedings under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077).
+- (b) secure the just, speedy, simple, and inexpensive determination of proceedings under the Act.
 
 SR 2009/257 [r 7.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
@@ -11294,9 +11300,9 @@ SR 2009/257 [r 7.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 20.25 Procedure and practice
 
-(1) This subpart prevails over any inconsistent practice in any proceeding under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077).
+(1) This subpart prevails over any inconsistent practice in any proceeding under the Act.
 
-(2) When a Judge hears or determines a proceeding under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077), the Judge may from time to time give directions that are not inconsistent with the Act or this subpart and that the Judge thinks proper for regulating the business of the court over which he or she presides.
+(2) When a Judge hears or determines a proceeding under the Act, the Judge may from time to time give directions that are not inconsistent with the Act or this subpart and that the Judge thinks proper for regulating the business of the court over which he or she presides.
 
 SR 2009/257 [r 7.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
@@ -11304,7 +11310,7 @@ SR 2009/257 [r 7.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 20.26 Application of rules in other Parts
 
-(1) The following rules do not apply to proceedings under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077):
+(1) The following rules do not apply to proceedings under the Act:
 
 - (a) [rule 1.11](#DLM4891416) (which relates to cases not provided for):
 - (b) [rule 4.37](#DLM4874155) (which relates to notifications of certain appointments):
@@ -11326,7 +11332,7 @@ SR 2009/257 [r 7.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (r) [rules 10.1 to 10.8](#DLM6119964) (which are about the mode of trial):
 - (s) [Part 12](#DLM4890288) (which relates to summary judgment).
 
-(2) Unless excluded by subclause (1), the provisions of a rule in another Part apply to proceedings under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) so far as they are applicable and with the necessary modifications.
+(2) Unless excluded by subclause (1), the provisions of a rule in another Part apply to proceedings under the Act so far as they are applicable and with the necessary modifications.
 
 (3) The court must apply subclause (2) and the provisions of a rule to which subclause (2) applies in the manner the court thinks best calculated to—
 
@@ -11341,7 +11347,7 @@ SR 2009/257 [r 7.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) The court may give directions with respect to the procedure and practice to be followed in a particular case if the court is satisfied, in the circumstances of the particular case,—
 
-- (a) that the provisions of the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077), or of these rules, or the practice of the court, do not make adequate provision for procedure or practice; or
+- (a) that the provisions of the Act, or of these rules, or the practice of the court, do not make adequate provision for procedure or practice; or
 - (b) that difficulties have arisen or doubt exists as to the appropriate procedure or practice.
 
 (2) The directions must in the opinion of the court be necessary to—
@@ -11376,10 +11382,10 @@ SR 2009/257 [r 7.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - (a) the registry of the court in which the application or other matter is proceeding; and
 - (b) the distinguishing number of the application or other matter; and
-- (c) the name of the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077); and
+- (c) the name of the Act; and
 - (d) subject to subclause (2) and [rule 20.35](#DLM4890531), the full name, address, and occupation of each party, so far as they are known to the party presenting the document for filing.
 
-(2) Unless any form authorised or directed to be used under these rules otherwise requires, and subject to [rule 20.35](#DLM4890531), all other documents that are filed, issued, or served in a proceeding under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) must have on the first page a general heading that complies with subclause (1), except that, in a case in which it is not necessary to distinguish between 2 or more persons,—
+(2) Unless any form authorised or directed to be used under these rules otherwise requires, and subject to [rule 20.35](#DLM4890531), all other documents that are filed, issued, or served in a proceeding under the Act must have on the first page a general heading that complies with subclause (1), except that, in a case in which it is not necessary to distinguish between 2 or more persons,—
 
 - (a) given names may be indicated by initials only:
 - (b) addresses and occupations may be omitted.
@@ -11392,7 +11398,7 @@ SR 2009/257 [r 7.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 20.30 How to start proceedings
 
-(1) A proceeding under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) must be started by filing a main application in the proper registry, as determined by [rule 20.37](#DLM4890535).
+(1) A proceeding under the Act must be started by filing a main application in the proper registry, as determined by [rule 20.37](#DLM4890535).
 
 (2) A main application must be made on notice to every person intended to be affected by the order sought by the application.
 
@@ -11464,7 +11470,7 @@ SR 2009/257 [r 7.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (1) In this rule and in [rule 20.36](#DLM4890533), **applicant** means—
 
 - (a) a person who applies for a restraining order; and
-- (b) a protected person who is a party to a proceeding under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077).
+- (b) a protected person who is a party to a proceeding under the Act.
 
 (2) An applicant who wishes that his or her residential address be kept confidential from the other party or parties must file a notice in [form 95](#DLM6124944)—
 
@@ -11638,7 +11644,7 @@ SR 2009/257 [r 7.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 20.47 Personal service of applications
 
-(1) A main application and the documents required under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) or under this Part to accompany the application must be served personally on every person who is required to be served with the application and those documents.
+(1) A main application and the documents required under the Act or under this Part to accompany the application must be served personally on every person who is required to be served with the application and those documents.
 
 (2) Subclause (1) is subject to [rule 20.50](#DLM4890552).
 
@@ -11653,9 +11659,9 @@ SR 2009/257 [r 7.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 20.48 Main applications served by Registrar
 
-(1) The Registrar must serve or cause to be served, without delay, every main application under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) unless this Part otherwise provides.
+(1) The Registrar must serve or cause to be served, without delay, every main application under the Act unless this Part otherwise provides.
 
-(2) Any other document required to be served for the purpose of any proceeding under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077)—
+(2) Any other document required to be served for the purpose of any proceeding under the Act—
 
 - (a) must be served by the Registrar if a Judge so directs:
 - (b) in the absence of a direction under paragraph (a), may be served by the Registrar.
@@ -11694,7 +11700,7 @@ SR 2009/257 [r 7.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 20.51 Power of Judge to call conference
 
-(1) For the purpose of ensuring that every application under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) may be determined in a just, expeditious, and economical manner, a Judge may at any time, either on application by either party or their solicitors or counsel or without an application by any of them, on any terms the Judge thinks fit, direct the holding of a conference of—
+(1) For the purpose of ensuring that every application under the Act may be determined in a just, expeditious, and economical manner, a Judge may at any time, either on application by either party or their solicitors or counsel or without an application by any of them, on any terms the Judge thinks fit, direct the holding of a conference of—
 
 - (a) the parties; or
 - (b) the solicitors or counsel representing the parties.
@@ -11713,8 +11719,8 @@ SR 2009/257 [r 7.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) At any conference held under [rule 20.51](#DLM4890554), the Judge presiding may make any orders and give any directions as appear best adapted—
 
-- (a) to ensure that the object of the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) (as set out in [section 6](../../../act/public/1997/92-harassment-act-1997.md#DLM417729)) is attained; and
-- (b) to secure the just, expeditious, and economical disposal of the application under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077).
+- (a) to ensure that the object of the Act (as set out in [section 6](../../../act/public/1997/92-harassment-act-1997.md#DLM417729)) is attained; and
+- (b) to secure the just, expeditious, and economical disposal of the application under the Act.
 
 (2) Subclause (1) includes (without limitation) the power to—
 
@@ -11845,7 +11851,7 @@ SR 2009/257 [r 7.38](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) This rule applies if, in the course of a criminal proceeding in respect of a harassment offence, there is reason to believe that—
 
-- (a) the defendant in that criminal proceeding is or has been a respondent or an associated respondent to a proceeding (the **civil proceeding**) under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) for a restraining order; and
+- (a) the defendant in that criminal proceeding is or has been a respondent or an associated respondent to a proceeding (the **civil proceeding**) under the Act for a restraining order; and
 - (b) information relating to the civil proceeding may be relevant to the criminal proceeding, including (without limitation) for the purposes of assisting with the preparation of a probation officer's report under [section 26](../../../act/public/2002/9-sentencing-act-2002.md#DLM135581) of the Sentencing Act 2002.
 
 (3) When this rule applies, the court dealing with the criminal proceeding, or a Registrar of that court, may request the Registrar of the registry of the court in which the civil proceeding was brought to supply either or both of the following:
@@ -11993,7 +11999,7 @@ SR 2009/257 [r 8.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 20.71 Service of removal order on other parties
 
-(1) After a removal order is made, all persons (other than the respondent) entitled to object under section 217(1) of the Act must, without delay, be served with a copy of—
+(1) After a removal order is made, all persons (other than the respondent) entitled to object under [section 217(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM173895) of the Act must, without delay, be served with a copy of—
 
 - (a) the removal order; and
 - (b) a notice in [form 100](#DLM6124988).
@@ -14059,7 +14065,7 @@ Signature:
 ###### Allowances and travelling expenses
 
 - 1 You are entitled to have paid to you, at the time you are served with this order, or at some other reasonable time before the hearing, a sum in respect of your allowances and travelling expenses.
-- 2 The scale of allowances and travelling expenses that applies is prescribed by the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
+- 2 The amount payable to you in respect of your allowances and travel expenses is the amount payable to witnesses under the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356).
 
 ###### Failure to attend
 
@@ -14067,6 +14073,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 27: amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
 - Schedule 2 form 27: amended, on 1 September 2017, by [rule 15(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
 
 </details>
@@ -19402,6 +19409,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
 [District Court (Electronic Filing) Amendment Rules 2023](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814609) (SL 2023/14)
 
