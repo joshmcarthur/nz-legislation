@@ -10,9 +10,9 @@ gazetted: "2018-07-05"
 
 # Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/111/en/2020-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/111/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 August 2020
+**Version as at:** 1 May 2023
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 2nd day of July 2018
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by Oranga Tamariki—Ministry for Children.
 
@@ -144,6 +144,8 @@ These regulations are the Oranga Tamariki (National Care Standards and Related M
 - (g) their knowledge and practice of 1 or more languages:
 - (h) their connection with places (whenua) relevant to their culture and identity (such as their marae)
 
+**Independent Monitor of the Oranga Tamariki System** has same meaning as in [section 8(1)](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591449) of the Oversight of Oranga Tamariki System Act 2022
+
 **need to maintain connections with family, whānau, hapū, iwi, or family group**, in relation to a child or young person, means their need to maintain connections with those persons, taking into account the outcomes of a process conducted by or on behalf of the chief executive under [regulation 12](#LMS56078)
 
 **play, recreation, and community needs**, in relation to a child or young person, means things needed to help them to—
@@ -168,6 +170,7 @@ These regulations are the Oranga Tamariki (National Care Standards and Related M
 <details><summary>Amendment history</summary>
 
 - Regulation 5(1) **identity and cultural needs** paragraph (h): inserted, on 13 August 2020, by [regulation 4](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361591) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+- Regulation 5(1) **Independent Monitor of the Oranga Tamariki System**: inserted, on 1 May 2023, by [section 73](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591560) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
 </details>
 
@@ -1381,150 +1384,119 @@ The chief executive must ensure that the advice and assistance to be provided un
 
 ### Monitoring and reporting by independent monitor
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 May 2023, by [section 74](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591561) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
+
+</details>
+
 <a id="LMS56180"></a>
 
 #### 77 Independent monitor must develop and establish assessment framework
 
-(1) The independent monitor appointed under [section 447A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223902) of the Act must develop and establish an assessment framework (to use in its monitoring and reporting on compliance by relevant persons or bodies with the regulations).
-
-(2) The assessment framework must be established no later than 31 December 2020.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 77 heading: amended, on 1 July 2019, by [regulation 5(1)](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200759) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019 (LI 2019/118).
-- Regulation 77(1): amended, on 1 July 2019, by [regulation 5(2)](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200759) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019 (LI 2019/118).
-- Regulation 77(2): inserted, on 1 July 2019, by [regulation 5(3)](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200759) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019 (LI 2019/118).
+- Regulation 77: revoked, on 1 May 2023, by [section 74](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591561) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS56181"></a>
 
 #### 78 What assessment framework must contain
 
-(1) The framework must—
+<details><summary>Amendment history</summary>
 
-- (a) explain how compliance with the regulations will be assessed; and
-- (b) explain how the quality of care will be assessed; and
-- (c) include the sources of information and key indicators of performance that will be used to assess compliance with the regulations.
+- Regulation 78: revoked, on 1 May 2023, by [section 74](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591561) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
-(2) The framework must be developed—
+</details>
 
-- (a) in consultation with the chief executive and any approved organisation with children or young persons in their care or custody; and
-- (b) having regard to the consistency of the framework with—
-  - (i) the systems for continuous improvement developed under [regulation 86(1)(a)](#LMS56190); and
-  - (ii) the systems of self-monitoring developed under [regulation 86(1)(b)](#LMS56190).
-
-(3) The assessment framework may identify particular priorities based on areas of focus for performance improvement, which may be—
-
-- (a) subject specific; or
-- (b) area or locality specific; or
-- (c) particular to specified groups of children and young persons.
+*\[Revoked\]*
 
 <a id="LMS56182"></a>
 
 #### 79 Sources of information to assess compliance with these regulations
 
-The independent monitor must use multiple information sources to assess compliance with these regulations, including—
+<details><summary>Amendment history</summary>
 
-- (a) information obtained directly from children and young people in respect of whom these regulations apply; and
-- (b) other information sources, such as the following:
-  - (i) chief executives’ and service providers’ practice guidance, policies, documents, reports, and service feedback:
-  - (ii) needs assessments and plans:
-  - (iii) site assessments:
-  - (iv) feedback, interviews, and participation from children, young persons, their families, whānau, hapū, iwi, and family group, the chief executive, any approved organisation, and caregivers:
-  - (v) stakeholder feedback, including from advocacy services:
-  - (vi) chief executives’ and service providers’ self-assessments:
-  - (vii) data collected by service providers or through other mechanisms:
-  - (viii) information from complaints and reviews.
+- Regulation 79: revoked, on 1 May 2023, by [section 74](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591561) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS56183"></a>
 
 #### 80 Method of assessing compliance with these regulations
 
-An assessment of compliance with these regulations prepared by the independent monitor, must—
-
-- (a) address the purposes of the Act (and, in particular, [section 4(1)(a)(ii) and (e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149438)), and must include—
-  - (i) an analysis of the nature and degree of compliance found; and
-  - (ii) the associated effect of that nature and degree of compliance on the fulfilment of those purposes; and
-- (b) have regard to other measures and indicators of performance developed to assess the performance of the care system; and
-- (c) encourage the chief executive and any approved organisation with children or young persons in care or custody to work towards continuous service improvement by identifying areas of high performance and areas for improvement.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 80(a): amended, on 13 August 2020, by [regulation 15(1)](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361602) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
-- Regulation 80(a): amended, on 13 August 2020, by [regulation 15(2)](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361602) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+- Regulation 80: revoked, on 1 May 2023, by [section 74](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591561) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS56184"></a>
 
 #### 81 Reporting requirements for independent monitoring body
 
-(1) The independent monitor must provide a report to the Minister every 3 years that makes an overall assessment of the state of care provided under the Act and these regulations.
+<details><summary>Amendment history</summary>
 
-(2) The report must include the following:
+- Regulation 81: revoked, on 1 May 2023, by [section 74](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591561) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
-- (a) the number of children and young people in care or custody, the length of the time spent in care or custody, and a summary of the reasons why they are in care or custody:
-- (b) a profile of the characteristics of children and young people in care or custody, including ethnicity, age, disability, and health needs:
-- (c) information on the number of times children and young persons in care have had a change of placement:
-- (d) information on the numbers of complaints and identified incidents of abuse and neglect found to have occurred in care or custody, and the procedures followed to resolve these matters:
-- (e) identification of areas of good practice as well as areas recommended as a focus for improvement:
-- (f) separate information or results for Māori children and young people, in terms of the level and degree of compliance with these regulations:
-- (g) separate information or results for children and young persons with disabilities, in terms of the level and degree of compliance with these regulations:
-- (h) the state of the systems of self-monitoring and continuous improvement operated by the chief executive and approved organisations with children and young persons in care or custody.
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS56185"></a>
 
 #### 82 Independent monitor may provide supplementary reports
 
-(1) The independent monitor may provide supplementary reports on any relevant topic to the Minister—
+<details><summary>Amendment history</summary>
 
-- (a) on its own initiative; or
-- (b) at the Minister’s request.
+- Regulation 82: revoked, on 1 May 2023, by [section 74](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591561) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
-(2) The Minister may require the chief executive or an approved organisation with children or young persons in care or custody to report to the Minister promptly on the matters raised in a supplementary report.
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS56186"></a>
 
 #### 83 Urgent reports of non-compliance where child or young person is at risk
 
-(1) If, in the course of performing its functions as an independent monitor, the independent monitor becomes aware of any non-compliance with the regulations that places a child or young person in care or custody at immediate risk of suffering, or being likely to suffer, serious harm, the independent monitor must report the non-compliance to the chief executive or an approved organisation as a matter of urgency.
-
-(2) The chief executive or approved organisation must report promptly to the Minister and the independent monitor on the outcome of actions taken by the chief executive or approved organisation in response to a report under subclause (1).
-
-(3) For the purposes of this regulation,—
-
-- (a) a child or young person suffers, or is likely to suffer, serious harm—
-  - (i) in the circumstances described in [section 14AA(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216359) of the Act; or
-  - (ii) having regard to the circumstances in [section 14AA(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216359) of the Act; and
-- (b) [section 14AA](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216359) of the Act applies with all necessary modifications.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 83(1): replaced, on 1 July 2019, by [regulation 6(1)](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200760) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019 (LI 2019/118).
-- Regulation 83(3): inserted, on 1 July 2019, by [regulation 6(2)](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200760) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019 (LI 2019/118).
+- Regulation 83: revoked, on 1 May 2023, by [section 74](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591561) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS56187"></a>
 
 #### 84 Independent monitor may request information
 
-(1) The chief executive and any approved organisation with children or young persons in care or custody must provide any information requested by the independent monitor that is reasonably required for the purpose of—
+<details><summary>Amendment history</summary>
 
-- (a) reporting on the matters set out in [regulation 81(2)](#LMS56184); or
-- (b) assessing compliance by the chief executive or approved organisation with these regulations.
+- Regulation 84: revoked, on 1 May 2023, by [section 74](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591561) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
-(2) This regulation does not require any person to provide information if that person could refuse to provide that information in proceedings on the grounds of privilege available in a court of law.
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS56188"></a>
 
 #### 85 Provision of information to independent monitor
 
-The chief executive must ensure that information is provided to the independent monitor on—
+<details><summary>Amendment history</summary>
 
-- (a) reports of abuse or neglect that the chief executive has received under [regulation 69](#LMS56164); and
-- (b) how those reports were responded to.
+- Regulation 85: revoked, on 1 May 2023, by [section 74](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591561) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
+
+</details>
+
+*\[Revoked\]*
 
 ### Requirements for self-monitoring and self-improvement
 
@@ -1537,11 +1509,17 @@ The chief executive must ensure that information is provided to the independent 
 - (a) having systems in place for continuous improvement that identify and address areas of practice that require improvement; and
 - (b) using a system for self-monitoring designed to ensure the collection of information that will support the independent monitor to fulfil its monitoring role.
 
-(2) The Minister may at any time require the chief executive or any approved organisation with a child or young person in care or custody to report on the matters referred to in subclause (1).
+(2) The Minister or the Independent Monitor of the Oranga Tamariki System may at any time require the chief executive or any approved organisation with a child or young person in care or custody to report on the matters referred to in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 86(2): amended, on 1 May 2023, by [section 75](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591562) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
+
+</details>
 
 <a id="LMS56191"></a>
 
-#### 87 Reporting to the Minister and independent monitor on results of self-monitoring
+#### 87 Reporting to Minister and Independent Monitor of Oranga Tamariki System on results of self-monitoring
 
 (1) The chief executive and an approved organisation with a child or young person in care or custody must report to the Minister and the independent monitor on their own self-monitoring, including—
 
@@ -1549,7 +1527,14 @@ The chief executive must ensure that information is provided to the independent 
 - (b) the identification of areas for improvement and reporting on progress in service improvement; and
 - (c) providing a plan setting out the actions to be taken.
 
-(2) A report under subclause (1) must be made every 3 years following a report of the independent monitor under [regulation 80](#LMS56183), concerning the chief executive’s or approved organisation’s compliance with these regulations.
+(2) A report under subclause (1) must be made every year before a report by the Independent Monitor of the Oranga Tamariki System under [sections 23](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591473) or [24](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591474) of the Oversight of Oranga Tamariki System Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 87 heading: amended, on 1 May 2023, by [section 76(1)](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591563) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
+- Regulation 87(2): amended, on 1 May 2023, by [section 76(2)](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591563) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
+
+</details>
 
 <a id="LMS56201"></a>
 
@@ -1715,25 +1700,29 @@ When we say **family and whānau**, it means all the people in your family. This
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 5 July 2018.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [sections 73–76](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591560)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
