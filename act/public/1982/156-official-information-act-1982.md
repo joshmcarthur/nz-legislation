@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 1 May 2023
 
 **Assent:** 17 December 1982
 
@@ -50,6 +50,8 @@ An Act to make official information more freely available, to provide for proper
 - (c) any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
 - (d) any book, map, plan, graph, or drawing:
 - (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+
+**Independent Monitor of the Oranga Tamariki System** has the same meaning as in [section 8(1)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591449) of the Oversight of Oranga Tamariki System Act 2022
 
 **international organisation** means any organisation of States or governments of States or any organ or agency of any such organisation; and includes the Commonwealth Secretariat
 
@@ -94,7 +96,11 @@ An Act to make official information more freely available, to provide for proper
 - (ha) does not include—
   - (i) any matter subject to an order under [section 15(1)(a)](../2013/60-inquiries-act-2013.md#DLM1566150) of the Inquiries Act 2013; or
   - (ii) documents referred to in [section 32(2)(b)](../2013/60-inquiries-act-2013.md#DLM1566180) of the Inquiries Act 2013; and
-- (i) does not include information contained in any correspondence or communication which has taken place between the office of the Ombudsmen and any public service agency or Minister of the Crown or organisation and which relates to an investigation conducted by an Ombudsman under this Act or under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), other than information that came into existence before the commencement of that investigation; and
+- (i) subject to paragraph (ia), does not include information contained in any correspondence or communication which has taken place between the office of the Ombudsmen and any public service agency or Minister of the Crown or organisation and which relates to an investigation conducted by an Ombudsman under this Act or under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), other than information that came into existence before the commencement of that investigation; and
+- (ia) does not include information contained in any correspondence or communication that has taken place between an Ombudsman and any public service agency, Minister of the Crown, or organisation and that relates to—
+  - (i) an agency delivering services or support to children and young people through the Oranga Tamariki system and the performance or potential performance of functions under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), whether or not an investigation is or was notified by an Ombudsman under that Act:
+  - (ii) the provision of guidance by an Ombudsman under [section 40](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591495) of the Oversight of Oranga Tamariki System Act 2022, other than information that came into existence before the commencement of the process to give such guidance; and
+- (ib) does not include information provided by an Ombudsman to the Independent Monitor of the Oranga Tamariki System under [section 51](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591517) of the Oversight of Oranga Tamariki System Act 2022; and
 - (j) does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any public service agency or Minister of the Crown or organisation and that relates to any investigation conducted by the Privacy Commissioner under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), other than information that came into existence before the commencement of that investigation; and
 - (k) does not include information contained in a victim impact statement (as defined in [section 17AA](../2002/39-victims-rights-act-2002.md#DLM6361317) of the Victims' Rights Act 2002); and
 - (l) does not include any evidence, submissions, or other information given or made to—
@@ -103,6 +109,8 @@ An Act to make official information more freely available, to provide for proper
 - (m) does not include information provided to the Government Statistician solely for research by or on behalf of an individual or an organisation (as defined in [section 6](../2022/39-data-and-statistics-act-2022.md#LMS418588) of the Data and Statistics Act 2022).
 
 **Ombudsmen** means the Ombudsmen holding office under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
+
+**Oranga Tamariki system** has the meaning given in [section 9](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS734250) of the Oversight of Oranga Tamariki System Act 2022
 
 **organisation** means—
 
@@ -176,6 +184,7 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **Authority**: expired, on 1 July 1988, by [section 53(a)(i)](#DLM65920).
 - Section 2(1) **department**: amended, on 1 October 1985, by section 71(1) of the Parliamentary Service Act 1985 (1985 No 128).
 - Section 2(1) **enactment**: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) **Independent Monitor of the Oranga Tamariki System**: inserted, on 1 May 2023, by [section 60(3)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591539) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 2(1) **local authority**: inserted, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 2(1) **member**: inserted, on 1 April 1987, by [section 2(1)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(1) **Minister of the Crown**: inserted, on 5 July 2016, by [section 4](../2016/34-official-information-parliamentary-under-secretaries-amendment-act-2016.md#DLM6545610) of the Official Information (Parliamentary Under-Secretaries) Amendment Act 2016 (2016 No 34).
@@ -197,8 +206,11 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **official information** paragraph (h): amended, on 1 April 1987, by [section 2(3)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(1) **official information** paragraph (ha): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 2(1) **official information** paragraph (i): inserted, on 1 April 1987, by [section 2(4)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 2(1) **official information** paragraph (i): amended, on 1 May 2023, by [section 60(1)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591539) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 2(1) **official information** paragraph (i): amended, on 7 August 2020, by [section 111(3)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **official information** paragraph (i): amended, on 1 July 1993, by [section 2(1)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
+- Section 2(1) **official information** paragraph (ia): inserted, on 1 May 2023, by [section 60(2)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591539) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
+- Section 2(1) **official information** paragraph (ib): inserted, on 1 May 2023, by [section 60(2)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591539) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 2(1) **official information** paragraph (j): inserted, on 1 July 1993, by [section 2(2)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 2(1) **official information** paragraph (j): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 2(1) **official information** paragraph (j): amended, on 7 August 2020, by [section 111(3)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
@@ -207,6 +219,7 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **official information** paragraph (l): inserted, on 1 August 2005, by [section 35(1)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
 - Section 2(1) **official information** paragraph (l)(i): amended, on 23 March 2010, by [section 16(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216636) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Section 2(1) **official information** paragraph (m): inserted, on 1 September 2022, by [section 104](../2022/39-data-and-statistics-act-2022.md#LMS454851) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 2(1) **Oranga Tamariki system**: inserted, on 1 May 2023, by [section 60(3)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591539) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 2(1) **organisation** paragraph (a): replaced, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 2(1) **permanent resident of New Zealand**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) **prohibited immigrant**: repealed, on 1 November 1987, by [section 151(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (1987 No 74).
@@ -2043,6 +2056,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [section 60](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591539)
 
 Data and Statistics Act 2022 (2022 No 39): [section 104](../2022/39-data-and-statistics-act-2022.md#LMS454851)
 
