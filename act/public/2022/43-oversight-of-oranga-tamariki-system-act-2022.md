@@ -9,11 +9,19 @@ assent: "2022-08-29"
 
 # Oversight of Oranga Tamariki System Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/43/en/2022-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/43/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2023
 
 **Assent:** 29 August 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -44,6 +52,12 @@ This Act is the Oversight of Oranga Tamariki System Act 2022.
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act brought into force, on 1 May 2023, by [clause 2](../../../secondary-legislation/pco-drafted/2023/35-oversight-of-oranga-tamariki-system-act-commencement-order-2023.md#LMS821127) of the Oversight of Oranga Tamariki System Act Commencement Order 2023 (SL 2023/35).
+
+</details>
+
 <a id="LMS591454"></a>
 
 ## Part 1 Preliminary provisions
@@ -65,16 +79,16 @@ This Act is the Oversight of Oranga Tamariki System Act 2022.
   - (vi) requiring the Monitor to have a code of ethics relating to their engagement with other people:
   - (vii) requiring the Monitor to prepare reports on the state of the Oranga Tamariki system, compliance with national care standards regulations, and outcomes for Māori children and young people and their whānau:
   - (viii) providing a power of entry to authorised employees and staff of the Monitor for the purpose of carrying out monitoring of the Oranga Tamariki system:
-- (b) in [subpart 2](#LMS591501), providing Ombudsmen with additional duties and powers when dealing with matters that fall under the Ombudsmen Act 1975 and relate to services or support delivered by Oranga Tamariki and care or custody providers.
+- (b) in [subpart 2](#LMS591501), providing Ombudsmen with additional duties and powers when dealing with matters that fall under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) and relate to services or support delivered by Oranga Tamariki and care or custody providers.
 
 (3) [Part 3](#LMS591530) deals with information and other miscellaneous matters and contains provisions,—
 
-- (a) in subpart 1,—
+- (a) in [subpart 1](#LMS591518),—
   - (i) relating to collection, use, and disclosure of information by the Monitor under this Act:
   - (ii) requiring the Monitor to make information rules relating to the collection, use, and disclosure of information by the Monitor:
   - (iii) providing for the sharing of information under this Act between the Monitor and Ombudsmen:
   - (iv) providing for the disclosure of information by Ombudsmen to appropriate agencies or persons:
-- (b) in subpart 2,—
+- (b) in [subpart 2](#LMS591529),—
   - (i) allowing the Monitor to report non-compliance or interference with the performance of their monitoring function to chief executives of departments or agencies and the Minister:
   - (ii) providing that the Monitor may not review any decision or recommendation, or any act or omission, of a court or tribunal when performing their monitoring function:
   - (iii) requiring the Monitor to refer certain matters to prescribed persons:
@@ -114,7 +128,7 @@ A person who performs a function or duty or exercises a power under this Act mus
 
 #### 6 Tiriti o Waitangi/Treaty of Waitangi
 
-In order to recognise and respect the Crown’s responsibility to give effect to [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), and to improve the well-being of children and young people within (without limitation) the context of their whānau, hapū, iwi, and communities,—
+In order to recognise and respect the Crown’s responsibility to give effect to te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), and to improve the well-being of children and young people within (without limitation) the context of their whānau, hapū, iwi, and communities,—
 
 - (a) [section 13(2)](#LMS591460) requires the Monitor when developing monitoring priorities, work programmes, and monitoring approaches to ensure that they have as a key priority the need to support improved outcomes for Māori children and young people:
 - (b) [section 14(2)(c)](#LMS591461) requires the Monitor to assess the outcomes for children, young people, families, and whānau who receive services or support through the Oranga Tamariki system, and the change in outcomes over time, with particular regard to Māori children and young people and their whānau:
@@ -530,7 +544,7 @@ The Minister responsible for the administration of the [Oranga Tamariki Act 1989
 - (b) specify the time frame in which the agency intends to make any necessary changes; and
 - (c) state how the agency intends to monitor the impact of those changes.
 
-(3) The chief executive must provide their response to the Monitor, the Minister responsible for the Monitor, and the Minister responsible for the administration of the Oranga Tamariki Act 1989,—
+(3) The chief executive must provide their response to the Monitor, the Minister responsible for the Monitor, and the Minister responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087),—
 
 - (a) for a final report prepared under [section 22](#LMS591472), [25](#LMS591475), or [26](#LMS591476), no later than 35 working days after receiving the report:
 - (b) for a final report prepared under [section 23](#LMS591473) or [24](#LMS591474), no later than 20 working days after receiving the report.
@@ -603,7 +617,7 @@ The Minister responsible for the administration of the [Oranga Tamariki Act 1989
 
 #### 35 Notice of entry
 
-(1) Before entering premises under section 34, an authorised staff member must give written notice of the proposed entry to the person in charge of the premises.
+(1) Before entering premises under [section 34](#LMS591487), an authorised staff member must give written notice of the proposed entry to the person in charge of the premises.
 
 (2) The notice must—
 
@@ -1131,15 +1145,15 @@ Act bought into force by SL 2023/35
 
 #### 62 Section 15 amended (House of Representatives may make rules for guidance of Ombudsmen)
 
-(1) In [section 15(1)](../1975/9-ombudsmen-act-1975.md#DLM431127), after “2000”, insert “or under the Oversight of Oranga Tamariki System Act 2022”.
+(1) In [section 15(1)](../1975/9-ombudsmen-act-1975.md#DLM431127), after “2022”, insert “or under the Oversight of Oranga Tamariki System Act 2022”.
 
-(2) In [section 15(2)](../1975/9-ombudsmen-act-1975.md#DLM431127), after “2000”, insert “or under the Oversight of Oranga Tamariki System Act 2022”.
+(2) In [section 15(2)](../1975/9-ombudsmen-act-1975.md#DLM431127), after “2022”, insert “or under the Oversight of Oranga Tamariki System Act 2022”.
 
 <a id="LMS591543"></a>
 
 #### 63 Schedule 1 amended
 
-In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, insert in its appropriate alphabetical order:
+In Schedule 1, [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296), insert in its appropriate alphabetical order:
 
 > Care or custody providers within the meaning of section 8(1) of the Oversight of Oranga Tamariki System Act 2022
 
@@ -1378,12 +1392,22 @@ In this Part, unless the context otherwise requires,—
 
 (2) Information privacy principle 11 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 does not apply to the transfer of information from MSD to the Monitoring Agency under subclause (1).
 
-**Legislative history**
+**Notes**
 
-2022-08-11 Divided from Oversight of Oranga Tamariki System and Children and Young People’s Commission Bill (Bill 94–2) as Bill 94–3A
+### 1 General
 
-2022-08-23 Third reading
+This is a consolidation of the Oversight of Oranga Tamariki System Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-08-29 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Social Development.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Oversight of Oranga Tamariki System Act Commencement Order 2023](../../../secondary-legislation/pco-drafted/2023/35-oversight-of-oranga-tamariki-system-act-commencement-order-2023.md#LMS821123) (SL 2023/35)
