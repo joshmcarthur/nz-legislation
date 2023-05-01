@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2023-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 March 2023
+**Version as at:** 1 May 2023
 
 **Assent:** 6 August 2020
 
@@ -2781,6 +2781,7 @@ The Treasury
 
 | **Departmental agency** | **Host department** | **Chief executive may operate outside strategic and policy framework of host department**<br>**(see [section 24(2)(a)](#LMS356884))** | **Chief executive may manage assets and liabilities**<br>**(see [section 24(2)(b)](#LMS356884))** |
 | --- | --- | --- | --- |
+| Aroturuki Tamariki—Independent Children’s Monitor | Education Review Office | ✓ |  |
 | Cancer Control Agency | Ministry of Health |  |  |
 | Ministry for Disabled People | Ministry of Social Development |  |  |
 | Ministry for Ethnic Communities | Department of Internal Affairs |  |  |
@@ -2790,6 +2791,7 @@ The Treasury
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2 Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/32-public-service-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) of the Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/32).
 - Schedule 2 Part 2 Health New Zealand: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 Part 2 Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 Part 2 Ministry for Disabled People: inserted, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/139-public-service-ministry-for-disabled-people-order-2022.md#LMS683290) of the Public Service (Ministry for Disabled People) Order 2022 (SL 2022/139).
@@ -4125,6 +4127,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/32-public-service-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) (SL 2023/32)
 
 [Public Service (Chief Executive, Cyclone Recovery) Order 2023](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821766) (SL 2023/25)
 
