@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2022
+**Version as at:** 1 May 2023
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -187,6 +187,8 @@ Title
 
 **hospital** has the same meaning as in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
+**Independent Monitor of the Oranga Tamariki System** has the same meaning as in [section 8(1)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591449) of the Oversight of Oranga Tamariki System Act 2022
+
 **independent person** means—
 
 - (a) a practitioner registered under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) who provides health or disability support services:
@@ -340,6 +342,7 @@ but nothing in this subsection shall—
 - Section 2(1) **health practitioner**: inserted, on 31 January 2018, by [section 4(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983908) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 2(1) **held**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **hospital**: inserted, on 31 January 2018, by [section 4(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983908) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 2(1) **Independent Monitor of the Oranga Tamariki System**: inserted, on 1 May 2023, by [section 65](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591548) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 2(1) **independent person**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(1) **iwi authority**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -635,7 +638,7 @@ This Act binds the Crown.
   - (ii) to receive responses to those complaints that are—
     - (A) timely and fair; and
     - (B) centred on the child or young person:
-- (bae) ensure that the policies and services provided by the department are informed by the outcomes of cases considered by the complaints process and the reviews of those outcomes undertaken in accordance with regulations made under [section 447(1)(fb)](#DLM155080):
+- (bae) ensure that the policies and services provided by the department are informed by the outcomes of cases considered by the complaints process and any reviews of those outcomes:
 - (baf) develop and publish policies and practice standards in relation to the chief executive’s role in—
   - (i) managing, and participating in, family group conferences; and
   - (ii) giving effect to the conferences’ outcomes:
@@ -691,7 +694,7 @@ This Act binds the Crown.
 - Section 7(2)(bac): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(2)(bad): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(2)(bad): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 7(2)(bae): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(2)(bae): replaced, on 1 May 2023, by [section 66](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591549) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 7(2)(baf): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(2)(bag): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(2)(ba): inserted, on 1 July 1995, by [section 4(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343896) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -2041,14 +2044,17 @@ Where an application is made to the court under [section 44](#DLM150014), or a c
 
 <a id="DLM150020"></a>
 
-#### 47 Report to be furnished to Commissioner where child or young person released before required to be brought before court
+#### 47 Report to be sent to Ombudsman if child or young person released before required to be brought before court
 
-(1) Where—
+(1) This section applies if—
 
-- (a) a child or young person is placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010); and
-- (b) the child or young person is released from that custody before the child or young person is required by [section 45(a)](#DLM150016) to be brought before the court,—
+- (a) a child or young person is placed in the custody of the chief executive under [section 39](#DLM150002), [40](#DLM150005), or [42](#DLM150010); and
+- (b) the child or young person is released from that custody before the child or young person is required by [section 45(a)](#DLM150016) to be brought before the court.
 
-the person who placed the child or young person in that custody shall, as soon as practicable after the release of the child or young person, send to the Commissioner a report containing the details required by subsection (2).
+(1A) If this section applies, the person who released the child or young person from that custody must, as soon as practicable after the release,—
+
+- (a) write a report containing the details required by subsection (2); and
+- (b) send a copy of the report to the Ombudsman to enable the Ombudsman to consider whether to exercise any functions or powers under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) in relation to any matter arising from the release of the child or young person from custody.
 
 (2) The details to be included in a report required by subsection (1) in relation to the placing of a child or young person in the custody of the chief executive are as follows:
 
@@ -2057,19 +2063,20 @@ the person who placed the child or young person in that custody shall, as soon a
 - (c) where and with whom the chief executive placed the child or young person while the child or young person was in the chief executive's custody:
 - (d) whether a medical examination of the child or young person was carried out pursuant to [section 53](#DLM150032), and, if so, the findings of that examination:
 - (e) the reason for releasing the child or young person from the custody of the chief executive:
-- (f) the details of any further action that the person who placed the child or young person in that custody has taken, or is proposing to take, in relation to the child or young person.
+- (f) the details of any follow up action, where needed, in relation to the child or young person and the proposed plan for undertaking the action, including who is responsible for undertaking the action and the time frame within which the action must be undertaken.
 
 <details><summary>Amendment history</summary>
 
+- Section 47 heading: amended, on 1 May 2023, by [section 67(1)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591550) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 47 heading: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
-- Section 47(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
-- Section 47(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 47(1): replaced, on 1 May 2023, by [section 67(2)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591550) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
+- Section 47(1A): inserted, on 1 May 2023, by [section 67(2)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591550) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 47(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(e): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 47(2)(f): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 47(2)(f): replaced, on 1 May 2023, by [section 67(3)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591550) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
 </details>
 
@@ -14366,9 +14373,9 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 
 (1) No proceedings may be brought in any court—
 
-- (a) in relation to any act or omission that occurred on or after the commencement of this section by the chief executive, the chief executive’s delegate, or an employee of the department that could have been the subject of a complaint under the 1 or more complaints mechanisms established, amended, or replaced by the chief executive and a review of the outcome of that complaint under the review mechanism provided for in regulations made under [section 447(1)(fb)](#DLM155080), unless—
+- (a) in relation to any act or omission that occurred on or after the commencement of this section by the chief executive, the chief executive’s delegate, or an employee of the department that could have been the subject of a complaint under the 1 or more complaints mechanisms established, amended, or replaced by the chief executive, unless—
   - (i) a complaint has been made under that mechanism and determined; and
-  - (ii) the opportunity for review established under regulations made under [section 447(1)(fb)](#DLM155080) has been exercised by the complainant and the review completed:
+  - (ii) *\[Repealed\]*
 - (b) in relation to any purported breach of duty owed to the child or young person under this Act or any regulations made under this Act by the chief executive or the chief executive’s delegate, or an employee or contractor of the department, or an organisation or other person having the care or custody of a child or young person (including an organisation or person with whom a child or young person is placed by the chief executive under [section 362](#DLM154313)), except by a child or young person to whom the duty is allegedly owed.
 
 (2) In this section and [section 445F](#LMS223842), **young person** includes a young person as defined in [section 386AAA](#LMS223404).
@@ -14376,6 +14383,8 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 <details><summary>Amendment history</summary>
 
 - Section 445E: inserted, on 1 July 2019, by [section 133](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064714) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 445E(1)(a): amended, on 1 May 2023, by [section 68(1)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591551) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
+- Section 445E(1)(a)(ii): repealed, on 1 May 2023, by [section 68(2)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591551) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
 </details>
 
@@ -14534,7 +14543,7 @@ Any warrant issued under any provision of this Act may be issued or executed at 
     - (A) caregivers; and
     - (B) organisations in which children or young persons may be placed:
   - (iv) the creation and maintenance of records for a child or young person recording important matters in their life (including significant life events and significant achievements) occurring while they are in care, and the provision of access to those records for the child or young person:
-  - (v) the manner in which care standards are monitored or reported on, within the department, by the organisations approved under [section 396](#DLM154552), and by the agency or body referred to in [section 447A](#LMS223902):
+  - (v) the manner in which care standards are monitored or reported on, within the department and by the organisations approved under [section 396](#DLM154552):
   - (vi) the assessment of the safety and suitability of caregivers and their households:
   - (vii) the assessment of the suitability of organisations in which children or young persons may be placed:
 - (fb) providing for the appointment by the Minister of a person or an organisation (independent of the department) to review the outcomes produced by the 1 or more complaints mechanisms established, amended, or replaced by the chief executive under [section 7(2)(bad)](#DLM149444), and establishing a review mechanism—
@@ -14595,6 +14604,7 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - Section 447(1)(fa)(iii): replaced, on 17 December 2022, by [section 46(1)](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597647) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
 - Section 447(1)(fa)(vi): inserted, on 17 December 2022, by [section 46(2)](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597647) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
 - Section 447(1)(fa)(vii): inserted, on 17 December 2022, by [section 46(2)](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597647) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
+- Section 447(1)(fa)(v): replaced, on 1 May 2023, by [section 69](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591552) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 447(1)(fb): inserted, on 14 July 2017, by [section 134(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(1)(ga): inserted, on 14 July 2017, by [section 134(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(1)(gb): inserted, on 14 July 2017, by [section 134(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -14607,16 +14617,13 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 
 #### 447A Minister to appoint independent persons to monitor compliance with prescribed standard of care
 
-The Minister must appoint an agency or a body (independent of the department) to—
-
-- (a) monitor compliance by the chief executive, the chief executive’s delegates, or bodies or organisations approved under [section 396](#DLM154552) with regulations made under [section 447(1)(fa)](#DLM155080):
-- (b) report on compliance with those regulations to the Minister.
-
 <details><summary>Amendment history</summary>
 
-- Section 447A: inserted, on 1 July 2019, by [section 135](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064719) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 447A: repealed, on 1 May 2023, by [section 70](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591553) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM155085"></a>
 
@@ -15148,11 +15155,12 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 #### 6 Application of complaints mechanism
 
-A complaints mechanism established under [section 7(2)(bad)](#DLM149444) of this Act applies to any act or omission that occurred on or after 1 January 2008.
+A complaints mechanism established under [section 7(2)(bad)](#DLM149444) of this Act applies to any act or omission that occurred on or after 1 April 2017.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 6: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1AA clause 6: amended, on 1 May 2023, by [section 71](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591554) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
 </details>
 
@@ -15924,6 +15932,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Oranga Tamariki Amendment Act 2022](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597593) (2022 No 81)
+
+Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [sections 65–71](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591548)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
