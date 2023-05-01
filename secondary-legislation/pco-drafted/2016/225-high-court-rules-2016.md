@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2022-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2022
+**Version as at:** 1 May 2023
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -9565,7 +9565,7 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 
 #### 14.3 Categorisation of proceedings
 
-(1) For the purposes of [rule 14.2(b)](#DLM6952105), proceedings must be classified as falling within one of the following categories:
+(1) For the purposes of [rule 14.2(1)(b)](#DLM6952105), proceedings must be classified as falling within one of the following categories:
 
 |  |  |
 | --- | --- |
@@ -9576,6 +9576,12 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 (2) The court may at any time determine in advance a proceeding’s category, which applies to all subsequent determinations of costs in the proceeding, unless there are special reasons to the contrary.
 
 1908 No 89 Schedule 2 r 48
+
+<details><summary>Amendment history</summary>
+
+- Rule 14.3(1): editorial change made by the PCO, on 5 August 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM6952108"></a>
 
@@ -14122,9 +14128,15 @@ Rules about the filing of documentary evidence in proceedings before the Commiss
 
 (1) At the request of a party, the court may order that a person who has made a statutory declaration or sworn an affidavit in the matter to which the appeal relates attend for cross-examination.
 
-(2) A party that requires a witness to attend for cross-examination must pay the witness the appropriate fees, allowances, and travelling expenses under the appropriate scales specified in the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) of the Witnesses and Interpreters Fees Regulations 1974.
+(2) A party that requires a witness to attend for cross-examination must pay the witness the appropriate fees, allowances, and travelling expenses under the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356).
 
 1908 No 89 Schedule 2 r 725ZZ
+
+<details><summary>Amendment history</summary>
+
+- Rule 22.37(2): amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
+
+</details>
 
 <a id="DLM6952564"></a>
 
@@ -20799,7 +20811,7 @@ Signature:
 ###### Allowances and travelling expenses
 
 - (1) You are entitled to have paid to you, at the time of the service of this order on you, or at some other reasonable time before the hearing, an amount in respect of your allowances and travelling expenses.
-- (2) The scale of allowances and travelling expenses that applies is prescribed for the time being by the Witnesses and Interpreters Fees Regulations 1974.
+- (2) The amount payable to you in respect of your allowances and travel expenses is the amount payable to witnesses under the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356).
 
 ###### Failure to attend
 
@@ -20808,6 +20820,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form G 25: amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
 - Schedule 1 form G 25: amended, on 1 July 2013, by [rule 13](../2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192060) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 - Schedule 1 form G 25: amended, on 1 December 2009, by [rule 9](../2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486519) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
 
@@ -27184,6 +27197,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
 Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154): [Part 5](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690277)
 
