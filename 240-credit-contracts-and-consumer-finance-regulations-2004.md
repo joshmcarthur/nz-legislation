@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2023-02-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2023-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 February 2023
+**Version as at:** 4 May 2023
 
 Silvia Cartwright, Governor-General
 
@@ -612,8 +612,8 @@ In this regulation and [regulations 4AC to 4AO](#LMS627533), unless the context 
 
 - (a) fixed financial commitments, including accommodation costs, insurance, rates, body corporate fees, school fees, and child support that is payable under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
 - (b) payments of any debts (whether existing debts or payments under the agreement being entered into or materially changed):
-- (c) living expenses, including utilities, food and groceries, personal expenses (including clothing and personal care), other costs associated with dependants if applicable (such as child care), medical expenses, and transport expenses:
-- (d) any regular or frequently recurring outgoings other than savings and investments (for example, gym memberships, entertainment costs, or tithing) that are material to the estimate of relevant expenses and that the borrower is unable or unwilling to cease after the agreement is entered into or materially changed
+- (c) essential living expenses, including necessary expenses for utilities, food and groceries, personal expenses (such as clothing and personal care), and other costs associated with dependants if applicable (such as child care), medical expenses, and transport expenses:
+- (d) any non-discretionary regular or frequently recurring outgoings that are material to the estimate of relevant expenses (excluding savings and investments)
 
 **relevant expenses**—
 
@@ -625,7 +625,8 @@ In this regulation and [regulations 4AC to 4AO](#LMS627533), unless the context 
 <details><summary>Amendment history</summary>
 
 - Regulation 4AE: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
-- Regulation 4AE **listed outgoings** paragraph (d): replaced, on 7 July 2022, by [regulation 4](../2022/177-credit-contracts-and-consumer-finance-amendment-regulations-2022.md#LMS697213) of the Credit Contracts and Consumer Finance Amendment Regulations 2022 (SL 2022/177).
+- Regulation 4AE **listed outgoings** paragraph (c): replaced, on 4 May 2023, by [regulation 4](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824812) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
+- Regulation 4AE **listed outgoings** paragraph (d): replaced, on 4 May 2023, by [regulation 4](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824812) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
 
 </details>
 
@@ -680,7 +681,7 @@ In this regulation and [regulations 4AC to 4AO](#LMS627533), unless the context 
   - (i) the borrower’s total credit limit will not increase under the varied or replaced contract; or
   - (ii) the borrower’s total credit limit under the varied or replaced contract will increase only to the extent reasonably necessary to allow for the postponement or reduction of existing repayments to reduce financial difficulties that the borrower is experiencing or reasonably expects to experience.
 
-(2) In this regulation, unless the context otherwise requires, **total credit limit** is calculated as follows:
+(2) In subclause (1), unless the context otherwise requires, **total credit limit** is calculated as follows:
 
 a + b
 
@@ -690,9 +691,54 @@ where—
 
 *b* is the unpaid balance on all other credit contracts between the lender and the borrower immediately before the variation or replacement.
 
+**Change of lenders**
+
+(3) [Regulations 4AF](#LMS627660) and [4AI](#LMS627671) do not apply if the borrower is replacing (or proposing to replace) 1 or more existing consumer credit contracts with a lender (**lender A**) and entering (or proposing to enter) into 1 or more new consumer credit contracts with another lender (**lender B**) and—
+
+- (a) the borrower’s total credit limit—
+  - (i) will not increase; or
+  - (ii) will increase only to the extent reasonably necessary to allow for the postponement or reduction of existing payments to reduce financial difficulties that the borrower is experiencing or reasonably expects to experience; and
+- (b) 1 or both of the following apply:
+  - (i) the annual interest rates on the new contracts are lower than the annual interest rates on all of the replaced contracts:
+  - (ii) the total monthly repayments under the new credit contracts will be equal to or lower than the total monthly repayments under the replaced credit contracts.
+
+(4) For the purposes of subclause (3),—
+
+- (a) the relevant monthly repayments on revolving credit contracts must be calculated on the assumptions that,—
+  - (i) in the case of repayments on a credit card, the borrower will make repayments equal to whichever is the greater of the following:
+    - (A) the minimum required payment:
+    - (B) an amount sufficient to repay the unpaid balance within no more than 3 years:
+    - (C) if the information required to make a calculation under subsubparagraph (A) or (B) is not readily accessible to lender B, payments equal to at least 3.8% of the total credit limit:
+  - (ii) in the case of a revolving credit contract that is a home loan, the borrower will pay the unpaid balance within no more than 30 years from the date on which the loan is taken out:
+  - (iii) in the case of any other revolving credit contract, the borrower will make payments sufficient to pay, within a reasonable period, the total amount advanced to the borrower under the contract:
+- (b) **total monthly repayments** means the sum of the payments required under each contract, expressed on a monthly basis.
+
+  **Example**
+
+  **Example**
+
+  **Total monthly repayments**
+
+  Borrower A is refinancing 3 contracts that have monthly payments of $150, $200, and $300 respectively. The total monthly payments on the 3 contracts are $650.
+
+(5) For the purpose of subclause (3), the **total credit limit** is calculated as follows:
+
+a + b
+
+where—
+
+*a* is the sum of the maximum unpaid balances permitted under all revolving credit contracts (including existing contracts being refinanced, or new contracts being entered into, as the case may be)
+
+*b* is the sum of the unpaid balances on all other credit contracts (including existing contracts being refinanced, or new contracts being entered into, as the case may be).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 4AH: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AH(2): amended, on 4 May 2023, by [regulation 5(1)](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824818) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
+- Regulation 4AH(3) heading: inserted, on 4 May 2023, by [regulation 5(2)](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824818) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
+- Regulation 4AH(3): inserted, on 4 May 2023, by [regulation 5(2)](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824818) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
+- Regulation 4AH(4): inserted, on 4 May 2023, by [regulation 5(2)](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824818) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
+- Regulation 4AH(5): inserted, on 4 May 2023, by [regulation 5(2)](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824818) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
 
 </details>
 
@@ -789,6 +835,8 @@ where—
 - (c) in the case of a revolving credit contract that is a home loan, the borrower will repay the credit contract within no more than 30 years; and
 - (d) in the case of any other revolving credit contract, the borrower will make payments sufficient to pay, within a reasonable period, the total amount advanced to the borrower under the contract.
 
+(2A) Subclause (2) does not apply in respect of a buy-now, pay-later contract.
+
 **Calculation if lump sum payments required**
 
 (3) Subclause (4) applies if any credit contract requires the borrower to make 1 or more lump sum payments (instead of, or in addition to, regular payments).
@@ -826,6 +874,7 @@ The second lump sum payment due on 1 October 2024 may be spread evenly—
 <details><summary>Amendment history</summary>
 
 - Regulation 4AL: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AL(2A): inserted, on 4 May 2023, by [regulation 6](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824819) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
 
 </details>
 
@@ -1546,7 +1595,7 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 (5) The exemption given by subclause (1) from the application of [subpart 8](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213107) of Part 2 of the Act applies only if—
 
-- (a) the local authority that sets (or is to set) the targeted rate has a rates remission policy adopted under [section 109](../../../act/public/2002/84-local-government-act-2002.md#DLM172372) of the Local Government Act 2002 or a rates postponement policy adopted under [section 110](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213195) of that Act; and
+- (a) the local authority that sets (or is to set) the targeted rate has a rates remission policy adopted under [section 109](../../../act/public/2002/84-local-government-act-2002.md#DLM172372) of the Local Government Act 2002 or a rates postponement policy adopted under [section 110](../../../act/public/2002/84-local-government-act-2002.md#DLM172374) of that Act; and
 - (b) the objectives stated in the adopted policy in accordance with [section 109(1)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172372) or [110(1)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172374) of the Local Government Act 2002 include—
   - (i) an objective of assisting ratepayers whose ability to pay their rates is impaired because they are in financial difficulty; or
   - (ii) an objective that is substantially the same as the objective referred to in subparagraph (i).
@@ -2569,6 +2618,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Credit Contracts and Consumer Finance Amendment Regulations 2023](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824805) (SL 2023/47)
 
 [Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations (No 2) 2023](../2023/9-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS817417) (SL 2023/9)
 
