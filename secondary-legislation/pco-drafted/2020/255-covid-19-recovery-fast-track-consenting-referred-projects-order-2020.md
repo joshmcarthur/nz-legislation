@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2023
+**Version as at:** 5 May 2023
 
 Patsy Reddy, Governor-General
 
@@ -2245,7 +2245,7 @@ The name of the project is Kapuni Green Hydrogen (the **project**).
 
 <a id="LMS478462"></a>
 
-#### 2 Authorised person
+#### 2 Authorised persons
 
 The authorised persons for the project are—
 
@@ -2432,7 +2432,7 @@ The name of the project is the New Dunedin Hospital—Whakatuputupu (the **proje
 
 <a id="LMS478558"></a>
 
-#### 2 Authorised person
+#### 2 Authorised persons
 
 The authorised persons for the project are—
 
@@ -2994,7 +2994,7 @@ The name of the project is Beachlands Housing Development (the **project**).
 
 <a id="LMS495390"></a>
 
-#### 2 Authorised person
+#### 2 Authorised persons
 
 The authorised persons for the project are—
 
@@ -11205,7 +11205,7 @@ The name of the project is the Waiterimu Solar Farm (the **project**).
 
 <a id="LMS792516"></a>
 
-#### 2 Authorised person
+#### 2 Authorised persons
 
 The authorised persons for the project are Waikato Solar Farms Limited and Transpower New Zealand Limited.
 
@@ -13061,7 +13061,7 @@ The name of the project is the Rangiriri Solar Farm (the **project**).
 
 <a id="LMS835092"></a>
 
-#### 2 Authorised person
+#### 2 Authorised persons
 
 The authorised persons for the project are Rangiriri Solar Farm Limited and Transpower New Zealand Limited.
 
@@ -13251,7 +13251,7 @@ The name of the project is the Waerenga Solar Farm (the **project**).
 
 <a id="LMS835162"></a>
 
-#### 2 Authorised person
+#### 2 Authorised persons
 
 The authorised persons for the project are Waerenga Solar Farm Limited and Transpower New Zealand Limited.
 
@@ -13416,6 +13416,163 @@ The Minister has accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS839959"></a>
+
+## Schedule 70 Upload Road Retirement Village
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 70: inserted, on 5 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/59-covid-19-recovery-fast-track-consenting-referred-projects-upland-road.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Upland Road Retirement Village) Amendment Order 2023 (SL 2023/59).
+
+</details>
+
+<a id="LMS839945"></a>
+
+##### Project referred to expert consenting panel
+
+<a id="LMS839947"></a>
+
+#### 1 Name of project
+
+The name of the project is the Upland Road Retirement Village (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 70 clause 1: inserted, on 5 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/59-covid-19-recovery-fast-track-consenting-referred-projects-upland-road.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Upland Road Retirement Village) Amendment Order 2023 (SL 2023/59).
+
+</details>
+
+<a id="LMS839948"></a>
+
+#### 2 Authorised persons
+
+The authorised persons for the project are HND Upland Limited and St Andrew’s Village Trust (Incorporated).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 70 clause 2: inserted, on 5 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/59-covid-19-recovery-fast-track-consenting-referred-projects-upland-road.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Upland Road Retirement Village) Amendment Order 2023 (SL 2023/59).
+
+</details>
+
+<a id="LMS839949"></a>
+
+#### 3 Description of project
+
+The scope of the project is to do the following on approximately 3.2 hectares of land at 17 Upland Road, Remuera, Auckland:
+
+- (a) construct and operate a retirement village, comprising approximately 11 buildings (each up to 17 metres high) that contain—
+  - (i) approximately 185 independent living units in total; and
+  - (ii) approximately 58 aged care beds in total; and
+  - (iii) ancillary facilities, including underground car parking, lounge and dining areas, activity rooms, a health and wellness centre, a cinema, and a gymnasium:
+- (b) develop land for private open space associated with the retirement village:
+- (c) construct or install infrastructure or structures associated with the retirement village.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 70 clause 3: inserted, on 5 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/59-covid-19-recovery-fast-track-consenting-referred-projects-upland-road.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Upland Road Retirement Village) Amendment Order 2023 (SL 2023/59).
+
+</details>
+
+<a id="LMS839950"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) clearing the land, including by—
+  - (i) removing vegetation; and
+  - (ii) demolishing infrastructure and structures:
+- (b) carrying out earthworks (including disturbing potentially contaminated soil):
+- (c) discharging stormwater (which may contain contaminants) onto land:
+- (d) constructing and operating a retirement village (including its ancillary facilities):
+- (e) constructing or installing infrastructure or structures, including—
+  - (i) private accessways for vehicles; and
+  - (ii) loading and parking areas; and
+  - (iii) infrastructure for three waters services:
+- (f) landscaping and planting, including for private open space:
+- (g) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (f); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS839949) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 70 clause 4: inserted, on 5 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/59-covid-19-recovery-fast-track-consenting-referred-projects-upland-road.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Upland Road Retirement Village) Amendment Order 2023 (SL 2023/59).
+
+</details>
+
+<a id="LMS839951"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur at 17 Upland Road, Remuera, Auckland.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 70 clause 5: inserted, on 5 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/59-covid-19-recovery-fast-track-consenting-referred-projects-upland-road.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Upland Road Retirement Village) Amendment Order 2023 (SL 2023/59).
+
+</details>
+
+<a id="LMS839952"></a>
+
+#### 6 Additional persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) Health New Zealand:
+- (b) the Ngāti Koheriki Claims Committee:
+- (c) the trustees, in their capacity as trustees, of Ngā Maunga Whakahii o Kaipara Development Trust:
+- (d) the trustees, in their capacity as trustees, of Te Ahiwaru Trust (previously named Makaurau Marae Māori Trust):
+- (e) the Hauraki Māori Trust Board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 70 clause 6: inserted, on 5 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/59-covid-19-recovery-fast-track-consenting-referred-projects-upland-road.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Upland Road Retirement Village) Amendment Order 2023 (SL 2023/59).
+
+</details>
+
+<a id="LMS839953"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 70 clause 7: inserted, on 5 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/59-covid-19-recovery-fast-track-consenting-referred-projects-upland-road.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Upland Road Retirement Village) Amendment Order 2023 (SL 2023/59).
+
+</details>
+
+<a id="LMS839954"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/59-covid-19-recovery-fast-track-consenting-referred-projects-upland-road.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Upland Road Retirement Village) Amendment Order 2023 (SL 2023/59).
+
+</details>
+
+<a id="LMS839955"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister for Seniors:
+- Auckland Council:
+- Health New Zealand.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 3,580 full-time equivalent jobs (**FTE jobs**) over a construction period of approximately 6 years and approximately 98 ongoing FTE jobs through the ongoing operation of the retirement village; and
+  - it has the potential to increase housing supply through the construction of approximately 185 independent units (of a range of types) and approximately 58 aged care beds; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -13439,6 +13596,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Upland Road Retirement Village) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/59-covid-19-recovery-fast-track-consenting-referred-projects-upland-road.md) (SL 2023/59)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wooing Tree Stage 4 and Wairatahi) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/53-covid-19-recovery-fast-track-consenting-referred-projects-wooing-tree-stage-4.md) (SL 2023/53)
 
