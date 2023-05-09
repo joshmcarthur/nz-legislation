@@ -10,9 +10,9 @@ gazetted: "2011-05-12"
 
 # Unit Titles Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/122/en/2022-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/122/en/2023-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 December 2022
+**Version as at:** 9 May 2023
 
 Anand Satyanand, Governor-General
 
@@ -176,7 +176,14 @@ These regulations come into force on 20 June 2011.
 - (a) a proxy appointment form; and
 - (b) a postal voting form; and
 - (c) a copy of the financial statements for the most recent financial year; and
+- (ca) a copy of the body corporate committee interests register; and
 - (d) any other document that the body corporate or chairperson (as the case may be) considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(5)(ca): inserted, on 9 May 2023, by [section 50](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS563021) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
 
 <a id="DLM3695726"></a>
 
@@ -304,7 +311,13 @@ In the case of an emergency, the chairperson or body corporate committee (as the
 (2) A candidate for election as chairperson must—
 
 - (a) be nominated by another unit owner in the unit title development; and
+- (ab) at the time nominations are required by [regulation 5(4)(f)](#DLM3695724) or [7(4)(e)](#DLM3695726) to be received, have no overdue body corporate levies or other amounts payable and owing to the body corporate; and
 - (b) consent to the nomination.
+
+(2A) Despite subclause (2), a candidate for election as chairperson may nominate themself—
+
+- (a) during the control period; and
+- (b) at any time that all the principal units in the unit title development are owned by the candidate.
 
 (3) If a candidate for election as chairperson is not a natural person, the candidate must nominate a director to act as chairperson on the candidate's behalf.
 
@@ -318,6 +331,13 @@ In the case of an emergency, the chairperson or body corporate committee (as the
 (6) Unless a chairperson sooner resigns or is removed from office by ordinary resolution of the body corporate, he or she holds office from the close of the general meeting at which he or she is elected until the close of the next annual general meeting.
 
 (7) Subject to [regulation 12(7)](#DLM3695732), a chairperson is eligible for re-election.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(2)(ab): inserted, on 9 May 2023, by [section 51(1)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368065) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 10(2A): inserted, on 9 May 2023, by [section 51(2)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368065) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
 
 <a id="DLM3695731"></a>
 
@@ -554,28 +574,46 @@ The body corporate operational rules set out in [Schedule 1](#DLM3695770) are pr
 
 (1) A body corporate that decides to form a body corporate committee must do the following at an annual general meeting:
 
-- (a) decide by ordinary resolution how many members the body corporate committee must have and the number of members required to constitute a quorum; and
-- (b) elect the members of the body corporate committee.
+- (a) decide by ordinary resolution how many elected members the body corporate committee must have and the total number of members required to constitute a quorum; and
+- (b) elect the elected members of the body corporate committee.
 
 (2) A body corporate that is required to form a body corporate committee under [section 112(2)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160692) of the Act (because it has not decided, by special resolution, not to do so) must take the steps specified in subclause (1) at the first annual general meeting of the body corporate.
 
-(3) Except as provided in subclause (5), a candidate for election as a committee member must—
+(3) A candidate for election as a committee member must—
 
-- (a) be nominated by another unit owner in the unit title development; and
-- (b) consent to the nomination.
+- (a) be the owner of a principal unit in the unit title development; and
+- (b) at the time nominations are required by [regulation 5(4)(f)](#DLM3695724) or [7(4)(e)](#DLM3695726) to be received, have no overdue body corporate levies or other amounts payable and owing to the body corporate.
 
-(4) If a candidate for election as a committee member is not a natural person, the candidate must nominate a director to act as a committee member on the candidate's behalf.
+(3A) A candidate for election who is nominated by another unit owner must consent to the nomination.
 
-(5) A candidate for election as a committee member may nominate himself or herself.
+(4) If a candidate for election as a committee member is not a natural person, the candidate may nominate a director of the candidate, or an employee or class of employee authorised by the directors of the candidate, to act as a committee member on the candidate's behalf.
 
-(6) A committee member must be—
+(5) A candidate for election as a committee member may—
 
-- (a) the owner of a principal unit in the unit title development; or
-- (b) a director who has been nominated under subclause (4).
+- (a) be nominated by another unit owner in the unit title development; or
+- (b) nominate themself.
+
+(6) *\[Revoked\]*
 
 (7) Unless a committee member sooner resigns or is removed from office by ordinary resolution of the body corporate, he or she holds office from the close of the general meeting at which he or she is elected until the close of the next annual general meeting.
 
 (8) A committee member is eligible for re-election.
+
+(9) *See* [section 112A](../../../act/public/2010/22-unit-titles-act-2010.md#LMS840695) of the Act that confers automatic membership of the body corporate committee on the chairperson of the body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1)(a): amended, on 9 May 2023, by [section 52(1)(a)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368066) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 24(1)(a): amended, on 9 May 2023, by [section 52(1)(b)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368066) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 24(1)(b): amended, on 9 May 2023, by [section 52(2)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368066) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 24(3): replaced, on 9 May 2023, by [section 52(3)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368066) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 24(3A): inserted, on 9 May 2023, by [section 52(3)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368066) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 24(4): amended, on 9 May 2023, by [section 52(4)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368066) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 24(5): replaced, on 9 May 2023, by [section 52(5)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368066) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 24(6): revoked, on 9 May 2023, by [section 52(5)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368066) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 24(9): inserted, on 9 May 2023, by [section 52(6)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368066) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
 
 <a id="DLM3695752"></a>
 
@@ -598,11 +636,19 @@ The body corporate operational rules set out in [Schedule 1](#DLM3695770) are pr
 
 #### 26 Body corporate committee chairperson
 
+(1AA) This regulation applies only if a body corporate has decided (in accordance with [section 112A](../../../act/public/2010/22-unit-titles-act-2010.md#LMS840695) of the Act) that the chairperson of the body corporate committee is to be a person other than the chairperson of the body corporate.
+
 (1) At the first meeting of a body corporate committee, the committee must appoint a chairperson, who must be a member of the committee.
 
 (2) A committee chairperson may be removed from office at a meeting of the body corporate committee.
 
 (3) Where a committee chairperson is removed from office under subclause (2), the body corporate committee must elect a new committee chairperson at that meeting or the first meeting that is held after the office of committee chairperson has become vacant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1AA): inserted, on 9 May 2023, by [section 53](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368067) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
 
 <a id="DLM3695754"></a>
 
@@ -610,7 +656,7 @@ The body corporate operational rules set out in [Schedule 1](#DLM3695770) are pr
 
 (1) A body corporate committee must meet within 1 month of the date of service of a notice of delegation under [section 108(1)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160687) of the Act.
 
-(2) A body corporate committee may meet as often as it considers necessary.
+(2) A body corporate committee may meet as often as it considers necessary (so long as it has a quorum).
 
 (2A) A meeting may be conducted by audio link, audiovisual link, or other remote access facility.
 
@@ -620,13 +666,50 @@ The body corporate operational rules set out in [Schedule 1](#DLM3695770) are pr
 - (b) the reconvened meeting must be held at the same time and place, unless the committee chairperson has notified the committee members of a change to the time or place (or both) at least 3 days before the reconvened meeting is due to take place:
 - (c) the reconvened meeting must proceed, whether a quorum exists or not.
 
-(4) If the chairperson of a body corporate is not a committee member, he or she is entitled to attend and be heard at a body corporate committee meeting, but not to vote.
+(3A) A committee member who, at a committee meeting, does not satisfy the eligibility requirements to exercise a vote as if the meeting were a general meeting of the body corporate (for example, because the member has outstanding levy amounts owing to the body corporate)—
 
-(5) The body corporate committee must provide copies of the minutes of its meetings to a unit owner in the unit title development if the unit owner requests them.
+- (a) must not be counted when determining whether there is a quorum for the meeting; and
+- (b) must not vote on any resolution put at the meeting; but
+- (c) may remain at the meeting and take part in any discussions.
+
+(4) *\[Revoked\]*
+
+(5) *\[Revoked\]*
+
+(6) *See* [regulation 24](#DLM3695751) for how the quorum number is determined. *See* [section 79(c)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160655) and [section 96](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160674) of the Act for eligibility to vote at a general meeting.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 27(2): amended, on 9 May 2023, by [section 54(1)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368068) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 - Regulation 27(2A): inserted, on 9 December 2022, by [section 54(2)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368068) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 27(3A): inserted, on 9 May 2023, by [section 54(3)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368068) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 27(4): revoked, on 9 May 2023, by [section 54(4)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368068) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 27(5): revoked, on 9 May 2023, by [section 54(4)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368068) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 27(6): inserted, on 9 May 2023, by [section 54(5)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368068) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841253"></a>
+
+#### 27A Body corporate committee minutes
+
+(1) A body corporate committee must provide copies of the minutes of its meetings to all unit owners promptly, but no later than 1 month after the meeting date.
+
+(2) Information in the minutes may be redacted from the copies provided to unit owners if—
+
+- (a) disclosing the information would be a breach of the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193) or any other enactment; or
+- (b) the information is subject to legal professional privilege; or
+- (c) confidentiality of the information must be protected on grounds of commercial sensitivity.
+
+(3) The copies of the minutes may be provided to unit owners electronically, including through an online portal.
+
+(4) A unit owner may request the body corporate committee to provide a physical copy of the minutes.
+
+(5) If a unit owner requests a physical copy of the minutes, the body corporate committee must provide the copy within a reasonable time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27A: inserted, on 9 May 2023, by [section 55](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS563426) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 
 </details>
 
@@ -640,8 +723,47 @@ The body corporate operational rules set out in [Schedule 1](#DLM3695770) are pr
 
 (3) A body corporate committee report must include the following information:
 
-- (a) a description of the duties or powers that have been delegated to the body corporate committee during the period covered by the report; and
-- (b) an update on the fulfilment of those duties or the exercise of those powers by the committee.
+- (a) a description of the duties or powers that have been delegated to the body corporate committee; and
+- (b) an account of how those duties have been performed or those powers have been exercised by the committee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(3)(a): amended, on 9 May 2023, by [section 56(1)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368069) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 28(3)(b): replaced, on 9 May 2023, by [section 56(2)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368069) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841839"></a>
+
+#### 28A Body corporate committee code of conduct
+
+The code of conduct set out in [Schedule 1A](#LMS841964) is the code prescribed for the purposes of [section 114A](../../../act/public/2010/22-unit-titles-act-2010.md#LMS840719) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28A: inserted, on 9 May 2023, by [section 57](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368074) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+### Body corporate managers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 May 2023, by section 57 of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841855"></a>
+
+#### 28B Body corporate manager code of conduct
+
+The code of conduct set out in [Schedule 1B](#LMS841986) is the code prescribed for the purposes of [section 114J](../../../act/public/2010/22-unit-titles-act-2010.md#LMS840884) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28B: inserted, on 9 May 2023, by [section 57](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368074) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
 
 ### Financial management
 
@@ -707,29 +829,63 @@ A body corporate must resolve by ordinary resolution any matter relating to—
 
 #### 33 Pre-contract disclosure statement
 
-The following information is prescribed for the purposes of [section 146(2)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160759) of the Act (which requires a pre-contract disclosure statement to be in the prescribed form and to contain the prescribed information):
+(1) The following information is prescribed for [section 146(2)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160759) of the Act (which requires a pre-contract disclosure statement to contain prescribed information) if the pre-contract disclosure is provided in relation to a sale and purchase of a unit other than an “off-the-plan” unit:
 
-- (a) the amount of the contribution levied by the body corporate under [section 121](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160704) of the Act in respect of the unit being sold; and
-- (b) the period covered by such contribution; and
-- (c) details of maintenance that the body corporate proposes to carry out on the unit title development in the year following the date of the disclosure statement, and how the body corporate proposes to meet the cost of that maintenance; and
-- (d) the balance of every fund or bank account held or operated by the body corporate at the date of the last financial statement; and
-- (e) whether the unit or the common property is, or has been, the subject of a claim under the [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529) or any other civil proceedings relating to water penetration of the buildings in the unit title development; and
-- (f) an explanation of the following:
-  - (i) unit title property ownership; and
-  - (ii) unit plans; and
-  - (iii) ownership and utility interests; and
-  - (iv) body corporate operational rules; and
-  - (v) the information required to be contained in a pre-settlement disclosure statement; and
-  - (vi) the information required to be contained in an additional disclosure statement; and
-  - (vii) records of title; and
-  - (viii) the land information memorandum issued under [section 44A](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987; and
-  - (ix) easements and covenants; and
-- (g) how to obtain further information about the matters referred to in paragraph (f); and
-- (h) an estimate of the cost of providing an additional disclosure statement.
+- (a) whether the body corporate or body corporate committee has actual knowledge that any part of the unit title development has—
+  - (i) weathertightness issues for which a claim has been made under the [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529); or
+  - (ii) weathertightness issues that have been remediated without a claim under that Act or other proceedings before a court or tribunal; or
+  - (iii) weathertightness issues that have not been remediated; or
+  - (iv) earthquake-prone issues; or
+  - (v) any other significant defects in the land (including the unit title development and the land on which it is situated) that may require remediation:
+- (b) whether the body corporate is involved in any proceedings in any court or tribunal and, if so, details of the proceedings:
+- (c) financial statements and audit reports for the previous 3 years or (as the case may be) audit reports for those of the previous 3 years for which an audit was carried out and a statement of the years in that time period for which no audit was carried out:
+- (d) notices and minutes of general meetings of the body corporate and the body corporate committee for the previous 3 years,—
+  - (i) including all supporting documentation; but
+  - (ii) excluding any information that may be redacted for the reasons specified in [regulation 27A(2)](#LMS841253):
+- (e) the name and contact details of the body corporate manager or managers:
+- (f) the 12-month period comprising the current financial year for the purposes of the financial statements of the body corporate:
+- (g) the body corporate levies payable for the unit for the current financial year:
+- (h) details of maintenance that the body corporate proposes to carry out on the unit title development in the year following the date of the disclosure statement and how the body corporate proposes to meet the cost of that maintenance:
+- (i) the balance of every fund or bank account held or operated by or on behalf of the body corporate at the date of the last financial statement:
+- (j) a copy of the long-term maintenance plan:
+- (k) any proposed works under the long-term maintenance plan for the unit title development to be carried out or begun within the next 3 years and the estimated costs of the works:
+- (l) the next review date for the long-term maintenance plan for the unit title development:
+- (m) any remediation reports commissioned by the body corporate within the previous 3 years:
+- (n) a summary of the insurance cover the body corporate maintains for the unit title development, including—
+  - (i) the insurer’s name and contact details; and
+  - (ii) the type and amount of cover, the annual amount payable for it, and the excess payable on any claim under it; and
+  - (iii) any specific exclusions from cover; and
+  - (iv) a statement of where and how the insurance policy can be viewed:
+- (o) an explanation of the following:
+  - (i) unit title property ownership:
+  - (ii) unit plans:
+  - (iii) ownership and utility interests:
+  - (iv) body corporate operational rules:
+  - (v) the information required to be contained in a pre-settlement disclosure statement:
+  - (vi) records of title:
+  - (vii) the land information memorandum issued under [section 44A](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987:
+  - (viii) easements and covenants.
+
+(2) The following information is prescribed for [section 146(2)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160759) of the Act if the pre-contract disclosure statement is provided in relation to the sale and purchase of an “off-the-plan” unit:
+
+- (a) a summary of the draft financial budget for the unit title development, including an estimate of the cost of operating the body corporate in an average 12 months:
+- (b) an estimate of the proposed ownership interest for the unit based on the sales value (or, in a case where an actual sales value is not available at the time the pre-contract disclosure is provided, based on an estimated sales value at that time):
+- (c) an estimate of the proposed utility interest for the unit:
+- (d) the draft (if any) of the body corporate operational rules that will first apply:
+- (e) what, if any, service contracts have been or are proposed to be entered into that will continue in force after the unit purchase is settled, including—
+  - (i) any contracts for utilities (for example, telecommunications, water, or electricity); and
+  - (ii) any contract appointing a body corporate manager.
+
+(3) For the purposes of subclause (1)(a), a unit title development has a **weathertightness issue** if—
+
+- (a) water has penetrated it because of some aspect of its design, construction, or alteration, or of materials used in its construction or alteration; and
+- (b) the penetration of water is likely to cause or has caused damage to it.
+
+(4) The information required by this regulation must be provided to the extent that it is capable of being provided in relation to the unit and the development concerned (*see* [section 146(2)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160759) of the Act).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 33(f)(vii): replaced, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Regulation 33: replaced, on 9 May 2023, by [section 60](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368077) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 
 </details>
 
@@ -737,7 +893,7 @@ The following information is prescribed for the purposes of [section 146(2)](../
 
 #### 34 Pre-settlement disclosure statement
 
-The following information is prescribed for the purposes of [section 147(3)(a)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160761) of the Act (which requires a pre-settlement disclosure statement to contain the prescribed information):
+(1) The following information is prescribed for the purposes of [section 147(3)(a)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160761) of the Act (which requires a pre-settlement disclosure statement to contain the prescribed information), subject to subclause (2):
 
 - (a) the unit number; and
 - (b) the body corporate number; and
@@ -751,41 +907,40 @@ The following information is prescribed for the purposes of [section 147(3)(a)](
 - (j) whether any costs relating to repairs to building elements or infrastructure contained in the unit are unpaid and, if so, the amount of unpaid costs; and
 - (k) the rate at which interest is accruing on any money owing to the body corporate by the seller; and
 - (l) whether there are any proceedings pending against the body corporate in any court or tribunal; and
-- (m) whether there have been any changes to the body corporate operational rules since—
-  - (i) the additional disclosure statement, if one has been provided; or
-  - (ii) the pre-contract disclosure statement.
+- (la) whether there are any proceedings—
+  - (i) initiated by the body corporate and pending in any court or tribunal; or
+  - (ii) intended to be initiated by the body corporate in any court or tribunal; and
+- (lb) whether there is any written claim by the body corporate against a third party that is yet to be resolved; and
+- (m) whether there have been any changes to the body corporate operational rules since the pre-contract disclosure statement.
+
+(2) If the pre-settlement disclosure statement is provided for an “off-the-plan” unit, the seller is required to—
+
+- (a) provide the information specified in subclause (1) to the extent that it is capable of being provided at the date the statement is provided; and
+- (b) provide the following additional information:
+  - (i) the name and contact details of the body corporate manager, if there is one; and
+  - (ii) the insurance information specified in regulation 33(1)(n).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(1): amended, on 9 May 2023, by [section 61(1)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS540289) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 34(1)(la): inserted, on 9 May 2023, by [section 61(2)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS540289) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 34(1)(lb): inserted, on 9 May 2023, by [section 61(2)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS540289) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 34(1)(m): inserted, on 9 May 2023, by [section 61(3)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS540289) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 34(2): inserted, on 9 May 2023, by [section 61(4)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS540289) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
 
 <a id="DLM3695766"></a>
 
 #### 35 Additional disclosure statement
 
-The following information is prescribed for the purposes of [section 148(4)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160763) of the Act (which requires an additional disclosure statement to contain the prescribed information):
+<details><summary>Amendment history</summary>
 
-- (a) the contact details for the body corporate and body corporate committee (if any); and
-- (b) the balance of every fund or bank account held or operated by the body corporate at the date of the last financial statement; and
-- (c) amounts due under invoices to be paid by the body corporate at the date the additional disclosure statement is requested; and
-- (d) details of regular expenses that are incurred at least once a year; and
-- (e) amounts owed to the body corporate at the date the additional disclosure statement is requested; and
-- (f) the following details of every current insurance policy held by the body corporate:
-  - (i) the name of the insurer; and
-  - (ii) the type of policy; and
-  - (iii) the amount of the current premium; and
-  - (iv) the amount of any excess payable under the policy; and
-- (g) the following details of every current contract entered into by the body corporate:
-  - (i) the names of the parties; and
-  - (ii) the goods or services to be provided under the contract; and
-  - (iii) the price at which the goods or services are to be provided; and
-  - (iv) the term of the contract; and
-- (h) information about every lease to which the base land is subject; and
-- (i) the text of motions voted on at the last general meeting and whether each motion was passed or not; and
-- (j) whether the body corporate's operational rules are different from the prescribed body corporate operational rules, and if so, what the differences are; and
-- (k) a summary of the long-term maintenance plan, including—
-  - (i) details of maintenance to be carried out; and
-  - (ii) details of maintenance carried out in the last year; and
-  - (iii) whether there is a long-term maintenance fund; and
-  - (iv) if there is a long-term maintenance fund,—
-    - (A) the amount determined by the body corporate that has been, or will be, levied during the term of the long-term maintenance plan to maintain the fund; and
-    - (B) whether the current balance of the fund is projected to be sufficient to meet the body corporate's obligations under the plan.
+- Regulation 35: revoked, on 9 May 2023, by [section 62](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS540327) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM3695767"></a>
 
@@ -831,6 +986,207 @@ The forms set out in [Schedule 2](#DLM3695772) are prescribed as the forms to be
   - (d) park on the common property unless the body corporate has designated it for car parking, or the body corporate consents:
   - (e) interfere with the reasonable use or enjoyment of the common property by other owners or occupiers.
 - (2) An owner or occupier of a unit must dispose of rubbish hygienically and tidily.
+
+<a id="LMS841964"></a>
+
+## Schedule 1A Code of conduct for body corporate committee members
+
+[r 28A](#LMS841839)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 9 May 2023, by [section 63](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368078) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841959"></a>
+
+#### 1 Commitment to acquiring understanding of Act, including this code
+
+A member must have a commitment to acquiring an understanding of anything in this Act and the regulations, including this code of conduct, that is relevant to the member’s role on the committee.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 1: inserted, on 9 May 2023, by [section 63](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368078) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841960"></a>
+
+#### 2 Honesty, fairness, and confidentiality
+
+(1) A member must act honestly and fairly in performing the member’s duties as a committee member.
+
+(2) A member must not unfairly or unreasonably disclose information held by the body corporate, including information about an owner of a unit, unless authorised or required to do so by law.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 2: inserted, on 9 May 2023, by [section 63](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368078) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841961"></a>
+
+#### 3 Acting in body corporate’s best interests
+
+A member must act in the best interests of the body corporate in performing the member’s duties as a committee member, unless it is unlawful to do so.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 3: inserted, on 9 May 2023, by [section 63](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368078) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841962"></a>
+
+#### 4 Complying with Act and this code
+
+A member must comply with the Act, these regulations, including this code, and any other applicable legislation relating to matters for which the committee has responsibility in performing the member’s duties as a committee member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 4: inserted, on 9 May 2023, by [section 63](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368078) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841963"></a>
+
+#### 5 Conflict of interest
+
+A committee member who is eligible to vote must disclose to the committee any conflict of interest the member may have in a matter before the committee.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 5: inserted, on 9 May 2023, by [section 63](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368078) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841986"></a>
+
+## Schedule 1B Code of conduct for body corporate managers
+
+[r 28B](#LMS841855)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B: inserted, on 9 May 2023, by [section 64](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS553412) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841977"></a>
+
+#### 1 Acting in body corporate’s best interests
+
+A body corporate manager must always act in the best interests of the body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 1: inserted, on 9 May 2023, by [section 64](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS553412) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841978"></a>
+
+#### 2 Good faith and due care and diligence
+
+A body corporate manager must act in good faith, exercise due care and diligence, and not make improper use of the position.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 2: inserted, on 9 May 2023, by [section 64](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS553412) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841979"></a>
+
+#### 3 Complying with Act and this code
+
+A body corporate manager must comply with—
+
+- (a) all relevant requirements of the Act, these regulations, including this code, and other legislation applicable to the body corporate for which the manager has responsibility (including financial management and reporting responsibilities); and
+- (b) the requirements of the Act and these regulations, including this code, applicable to body corporate managers.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 3: inserted, on 9 May 2023, by [section 64](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS553412) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841980"></a>
+
+#### 4 Acquiring understanding of Act and this code
+
+A body corporate manager must acquire a good understanding of the Act, these regulations, including this code of conduct, and other legislation and issues on which they are advising, or in relation to which they are acting on behalf of, the body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 4: inserted, on 9 May 2023, by [section 64](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS553412) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841981"></a>
+
+#### 5 Conflicts of interest
+
+A body corporate manager must, as soon as practicable after becoming aware of any conflict of interest, disclose the conflict of interest to the body corporate committee or, if there is no committee, to the chairperson.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 5: inserted, on 9 May 2023, by [section 64](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS553412) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841982"></a>
+
+#### 6 Significant developments and issues
+
+A body corporate manager must keep the body corporate informed of any significant development or issue relating to an activity that the manager performs for the body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 6: inserted, on 9 May 2023, by [section 64](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS553412) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841983"></a>
+
+#### 7 Employees of body corporate managers
+
+A body corporate manager must take reasonable steps to ensure that any person they employ, contract, or engage complies with the Act and these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 7: inserted, on 9 May 2023, by [section 64](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS553412) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841984"></a>
+
+#### 8 Competitive prices
+
+A body corporate manager must ensure that the goods and services they provide are supplied at competitive prices.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 8: inserted, on 9 May 2023, by [section 64](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS553412) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS841985"></a>
+
+#### 9 Record keeping
+
+A body corporate manager must keep records in accordance with the requirements of the Act and these regulations applicable to—
+
+- (a) the body corporate for which the manager has responsibility; and
+- (b) the body corporate committee for which the manager has responsibility; and
+- (c) body corporate managers.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B clause 9: inserted, on 9 May 2023, by [section 64](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS553412) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
 
 <a id="DLM3695772"></a>
 
@@ -1408,10 +1764,10 @@ If the general meeting is adjourned and reconvened, this proxy appointment is va
 
 *Complete the following table.*
 
-|  |  |
-| --- | --- |
-| **Motion** | **Type of resolution** |
-| \[*Summarise the motion.*\] | \[*State whether the motion requires an ordinary or special resolution and whether, if passed, the resolution would be a designated resolution.*\] |
+|  |  |  |
+| --- | --- | --- |
+| **Motion** | **Type of resolution** | **Direction on resolution** |
+| \[*Summarise the motion.*\] | \[*State whether the motion requires an ordinary or special resolution and whether, if passed, the resolution would be a designated resolution.*\] | \[*State if the eligible voter wishes to direct how the proxy votes on the resolution.*\] |
 
 Date: \[*day, month, year*\]
 
@@ -1425,6 +1781,12 @@ Signature of eligible voter:
 - (4) If the unit owner is a body corporate or an unincorporated body, the representative (recorded in the register of unit owners) of the unit owner must sign the form.
 - (5) If the unit is owned by more than 1 person, every owner must sign the form.
 - (6) If the unit is owned by more than 1 person, one of the unit owners may be appointed as proxy.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 11: amended, on 9 May 2023, by [section 65(1)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS592479) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
 
 <a id="DLM3695784"></a>
 
@@ -1632,54 +1994,11 @@ Date: \[*day, month, year*\]
 
 ### 18 Pre-contract disclosure statement
 
-[Section 146](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160759), Unit Titles Act 2010
-
-Unit plan: \[*reference number*\]
-
-Body Corporate Number: \[*number*\]
-
-Unit number: \[*number*\]
-
-###### Pre-contract disclosure statement
-
-- (1) This pre-contract disclosure statement is provided to prospective buyers of the property in accordance with [section 146(1)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160759) of the Unit Titles Act 2010.
-
-###### General information
-
-- (2) \[*Set out a brief explanation of each of the following:*
-  - *unit title property ownership:*
-  - *unit plan:*
-  - *ownership and utility interests:*
-  - *body corporate operational rules:*
-  - *pre-settlement disclosure:*
-  - *additional disclosure:*
-  - *record of title:*
-  - *land information memorandum:*
-  - *easements and covenants*.\]
-- (3) Further information about the matters set out above can be obtained from \[*name, address*\].
-
-###### Information about the unit
-
-- (4) The amount of the contribution levied by the body corporate under [section 121](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160704) of the Unit Titles Act 2010 in respect of the unit is $\[*amount*\].
-- (5) The period covered by the contribution in paragraph 4 is \[*period*\].
-- (6) The body corporate proposes to levy $\[*amount*\] under [section 121](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160704) of the Act in the next 12 months.
-- (7) The body corporate proposes to carry out the following maintenance on the unit title development in the next 12 months: \[*set out details of proposed maintenance*\].
-- (8) The body corporate has the following accounts: \[*set out details of every bank account held by the body corporate*\].
-- (9) Under [section 148](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160763) of the Unit Titles Act 2010, a buyer may request an additional disclosure statement before the settlement of an agreement for sale and purchase of a unit. The buyer must pay to the seller all reasonable costs incurred by the seller in providing the additional disclosure statement. The estimated cost of providing an additional disclosure statement is $\[*amount*\].
-- (10) *Select the statement that applies.*
-- The unit or the common property is, or has been, the subject of a claim under the [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529) or other civil proceedings relating to water penetration of the buildings in the unit title development.
-
-  ***or***
-
-  The unit or the common property is not currently, and has never been, the subject of a claim under the [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529) or any other civil proceedings relating to water penetration of the buildings in the unit title development.
-
-Date: \[*day, month, year*\]
-
-Signed:
+*\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 18: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 form 18: revoked, on 9 May 2023, by [section 65(2)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS592479) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 
 </details>
 
@@ -2411,7 +2730,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19): [section 54(2)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368068)
+Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19): Part 2 [subpart 2](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368079)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
