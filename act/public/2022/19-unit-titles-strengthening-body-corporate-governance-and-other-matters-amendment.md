@@ -9,9 +9,9 @@ assent: "2022-05-09"
 
 # Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/19/en/2022-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/19/en/2023-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 December 2022
+**Version as at:** 9 May 2023
 
 **Assent:** 9 May 2022
 
@@ -57,6 +57,7 @@ This Act is the Unit Titles (Strengthening Body Corporate Governance and Other M
 <details><summary>Amendment history</summary>
 
 - Section 2(1)(a): sections 12, 16, and 54(2) brought into force, on 9 December 2022, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2022/281-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS769517) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 Commencement Order 2022 (SL 2022/281).
+- Section 2(1)(a): the rest of this Act, except for sections 10(2), 17, 23, 24, 26, 29, 34 (in respect of new section 157C), 35(4) and (5), 37 to 41, 42(1), 57 (in respect of new regulation 28C), 58 and 59, brought into force, on 9 May 2023, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2022/281-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS769517) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 Commencement Order 2022 (SL 2022/281).
 
 </details>
 
