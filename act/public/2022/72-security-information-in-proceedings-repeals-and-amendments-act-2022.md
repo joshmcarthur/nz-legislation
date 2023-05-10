@@ -9,11 +9,19 @@ assent: "2022-11-28"
 
 # Security Information in Proceedings (Repeals and Amendments) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/72/en/2022-11-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/72/en/2023-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 May 2023
 
 **Assent:** 28 November 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1052,12 +1060,16 @@ After section 29C (as renumbered and repositioned by [section 77](#LMS782216) of
 
 > #### 29D Notification of decisions about expiry or revocation of designations
 >
-> (1) If a designation under this Act expires or is revoked under section 29B or 29C, the Prime Minister must—
+> **Expiry or revocation of designation**
+>
+> (1) If a designation under this Act expires or is revoked under section 29B , 29C, or 35D, the Prime Minister must—
 >
 > - (a) ensure that notice of the expiry or revocation is published in the *Gazette* as soon as practicable; and
 > - (b) take all reasonable steps to ensure that notice of the expiry or revocation is given, in the manner and form required by section 21(d) or 23(f), to every person and body—
 >   - (i) to whom notice of the designation was given under section 21(d) or 23(f); and
 >   - (ii) who is not already aware of the expiry or revocation.
+>
+> **Decision to decline application for revocation of designation**
 >
 > (2) If the Prime Minister declines an application for revocation of a designation, the Prime Minister must take all reasonable steps to ensure that notice of the decision is given to the applicant (in the prescribed manner and form (if any)) with all reasonable speed.
 >
@@ -1065,6 +1077,24 @@ After section 29C (as renumbered and repositioned by [section 77](#LMS782216) of
 >
 > - (a) the Prime Minister relied on that kind of information; and
 > - (b) the entity may request that a summary of the classified security information be provided to them under section 31.
+>
+> **Decision under section 35D that designation continues to be justified**
+>
+> (4) If the Prime Minister decides that the result of a review under section 35D is that the designation continues to be justified, the Prime Minister must take all reasonable steps to ensure that notice of the result of the review is given to the designated entity or a representative of the designated entity (in the prescribed manner and form (if any)) with all reasonable speed.
+>
+> (5) If the Prime Minister relied on classified security information in deciding that the result of a review under section 35D is that the designation continues to be justified, the notice must state that—
+>
+> - (a) the Prime Minister relied on that kind of information; and
+> - (b) the entity may request that a summary of the classified security information be provided to them under section 31.
+
+<details><summary>Amendment history</summary>
+
+- Section 71: amended, on 10 May 2023, by [section 15(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS809367) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 71: amended, on 10 May 2023, by [section 15(2)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS809367) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 71: amended, on 10 May 2023, by [section 15(3)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS809367) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 71: amended, on 10 May 2023, by [section 15(4)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS809367) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="LMS782206"></a>
 
@@ -1078,7 +1108,13 @@ Replace the cross-heading above [section 30](../2002/34-terrorism-suppression-ac
 
 #### 73 Section 30 amended (Information available to Prime Minister)
 
-In [section 30](../2002/34-terrorism-suppression-act-2002.md#DLM152765), replace “or section 22 or section 34” with “, 22, 29B, or 29C”.
+In [section 30](../2002/34-terrorism-suppression-act-2002.md#DLM152765), replace “34, 35,” with “29B, 29C,”.
+
+<details><summary>Amendment history</summary>
+
+- Section 73: replaced, on 10 May 2023, by [section 16](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS809306) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="LMS782212"></a>
 
@@ -1090,10 +1126,11 @@ After [section 30](../2002/34-terrorism-suppression-act-2002.md#DLM152765), inse
 >
 > #### 31 Provision of summary of classified security information
 >
-> (1) This section applies if a designated terrorist entity requests a summary (as referred to in section 26(da) or 29D(3)(b)) of the classified security information that the Prime Minister relied on in deciding—
+> (1) This section applies if a designated terrorist entity requests a summary (as referred to in section 26(da) or section 29D(3)(b) or (5)(b)) of the classified security information that the Prime Minister relied on in deciding—
 >
 > - (a) to make a designation under section 20 or 22; or
-> - (b) to decline an application for revocation of a designation under section 29C.
+> - (b) to decline an application for revocation of a designation under section 29C; or
+> - (c) the result of a review under section 35D is that the designation continues to be justified.
 >
 > (2) The purpose of the summary is to enable the designated terrorist entity to have a sufficient understanding of the classified security information the Prime Minister relied on in making the decision (without that information being disclosed to the entity).
 >
@@ -1109,11 +1146,20 @@ After [section 30](../2002/34-terrorism-suppression-act-2002.md#DLM152765), inse
 > (1) The Director-General of an intelligence and security agency must notify the Inspector-General of Intelligence and Security if the agency provides classified security information to the Prime Minister or department to assist the Prime Minister to decide whether to—
 >
 > - (a) make a designation under section 20 or 22 in relation to an entity; or
-> - (b) decline an application for revocation of a designation under section 29C.
+> - (b) to decline an application for revocation of a designation under section 29C; or
+> - (c) the result of a review under section 35D is that the designation continues to be justified.
 >
 > (2) The Director-General must make the notification as soon as practicable after providing the classified security information to assist the Prime Minister.
 >
 > (3) In this section, **department** has the meaning given to it in section 5 of the Public Service Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 74: amended, on 10 May 2023, by [section 17(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS809360) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 74: amended, on 10 May 2023, by [section 17(2)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS809360) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 74: amended, on 10 May 2023, by [section 17(3)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS809360) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="LMS782213"></a>
 
@@ -1129,27 +1175,13 @@ Replace the cross-heading above [section 33](../2002/34-terrorism-suppression-ac
 
 > ### Proceedings arising out of designations, renewals, and revocations
 
-<a id="LMS782216"></a>
+<a id="LMS924917"></a>
 
-#### 77 Section 34 renumbered as section 29C and repositioned (Revocation of designations)
+#### 76A New section 34 inserted (Proceedings involving classified security information)
 
-Renumber section 34 as section 29C and reposition it after section 29B (as renumbered and repositioned by [section 78](#LMS782217) of this Act).
+After [section 33](../2002/34-terrorism-suppression-act-2002.md#DLM152770), insert:
 
-<a id="LMS782217"></a>
-
-#### 78 Section 35 renumbered as section 29B and repositioned (Designations under section 22 to expire after 3 years unless renewed by Prime Minister)
-
-(1) Renumber [section 35](../2002/34-terrorism-suppression-act-2002.md#DLM152772) as section 29B and reposition it after the new cross-heading inserted after section 29A by [section 70](#LMS782202) of this Act.
-
-(2) In [section 35(1)(a)](../2002/34-terrorism-suppression-act-2002.md#DLM152772), replace “section 34” with “section 29C”.
-
-<a id="LMS782226"></a>
-
-#### 79 Section 38 replaced (Procedure in proceedings involving classified security information)
-
-Replace [section 38](../2002/34-terrorism-suppression-act-2002.md#DLM152775) with:
-
-> #### 38 Proceedings involving classified security information
+> #### 34 Proceedings involving classified security information
 >
 > (1) This section applies to any civil proceedings (including public law and judicial review proceedings) in a court relating to the administration or enforcement of this Act.
 >
@@ -1166,6 +1198,98 @@ Replace [section 38](../2002/34-terrorism-suppression-act-2002.md#DLM152775) wit
 >
 > **authorised court**, **national security information**, **NSI certificate**, and **security information order** have the meanings given to them in section 4 of the 2022 Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 76A: inserted, on 10 May 2023, by [section 18](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS810863) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS782216"></a>
+
+#### 77 Section 34 renumbered as section 29C and repositioned (Revocation of designations)
+
+Renumber section 34 as section 29C and reposition it after section 29B (as renumbered and repositioned by [section 78](#LMS782217) of this Act).
+
+<a id="LMS782217"></a>
+
+#### 78 Section 35 renumbered as section 29B and repositioned (Designations under section 22 to expire after 3 years unless renewed by Prime Minister)
+
+(1) Renumber [section 35](../2002/34-terrorism-suppression-act-2002.md#DLM152772) as section 29B and reposition it after the new cross-heading inserted after section 29A by [section 70](#LMS782202) of this Act.
+
+(2) In [section 35(1)(a)](../2002/34-terrorism-suppression-act-2002.md#DLM152772), replace “section 34” with “section 29C”.
+
+<a id="LMS924936"></a>
+
+#### 78A Section 35B amended (Certain revocation applications stopped)
+
+In [section 35B](../2002/34-terrorism-suppression-act-2002.md#LMS841358), replace “section 34(1)(a) or (b) on the ground specified in section 34(3)(b)” with “section 29C(1)(a) or (b) on the ground specified in section 29C(3)(b)”.
+
+<details><summary>Amendment history</summary>
+
+- Section 78A: inserted, on 10 May 2023, by [section 19](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS810448) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS924996"></a>
+
+#### 78B Section 35C amended (Duration of designation extended (3-year period until expiry paused))
+
+In [section 35C(1) and (2)](../2002/34-terrorism-suppression-act-2002.md#LMS841359), replace “35” with “29B”.
+
+<details><summary>Amendment history</summary>
+
+- Section 78B: inserted, on 10 May 2023, by [section 19](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS810448) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS924997"></a>
+
+#### 78C Section 35D amended (Periodic review whether designation no longer justified)
+
+In [section 35D(2)](../2002/34-terrorism-suppression-act-2002.md#LMS841360), replace “42” with “29D”.
+
+<details><summary>Amendment history</summary>
+
+- Section 78C: inserted, on 10 May 2023, by [section 19](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS810448) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS924998"></a>
+
+#### 78D Section 35F amended (Periodic review: procedure)
+
+In [section 35F(a)(ii)](../2002/34-terrorism-suppression-act-2002.md#LMS841362), replace “34(2)” with “29C(2)”.
+
+<details><summary>Amendment history</summary>
+
+- Section 78D: inserted, on 10 May 2023, by [section 19](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS810448) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS924999"></a>
+
+#### 78E Cross-heading below section 35G repealed
+
+Repeal the cross-heading below [section 35G](../2002/34-terrorism-suppression-act-2002.md#LMS841365).
+
+<details><summary>Amendment history</summary>
+
+- Section 78E: inserted, on 10 May 2023, by [section 19](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS810448) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS924942"></a>
+
+#### 79 Section 38 repealed (Procedure in proceedings involving classified security information)
+
+Repeal [section 38](../2002/34-terrorism-suppression-act-2002.md#DLM152775).
+
+<details><summary>Amendment history</summary>
+
+- Section 79: replaced, on 10 May 2023, by [section 20](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS810858) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
 <a id="LMS782227"></a>
 
 #### 80 Section 40 repealed (Ancillary general practices and procedures to protect classified security information)
@@ -1174,19 +1298,47 @@ Repeal [section 40](../2002/34-terrorism-suppression-act-2002.md#DLM152778).
 
 <a id="LMS782228"></a>
 
-#### 81 Section 42 amended (Notification of revocation, expiry, or invalidity of designations)
+#### 81 Section 42 renumbered as section 35 and repositioned (Notification of revocation, expiry, or invalidity of designations)
+
+(1AAA) Renumber section 42 as section 35 and reposition it after [section 34](../2002/34-terrorism-suppression-act-2002.md#DLM152771) (as inserted by section 76A of this Act).
 
 (1) In the heading to [section 42](../2002/34-terrorism-suppression-act-2002.md#DLM152780), delete “**revocation, expiry, or**”.
 
-(2) In [section 42(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152780), replace “expires or is revoked or is found to be or to have been invalid, under section 34 or section 35 or” with “is found to have been invalid”.
+(2) In [section 42(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152780), replace “expires or is revoked or is found to be or to have been invalid, under section 34, 35, or 35D” with “is found to have been invalid”.
 
 (3) In [section 42(1)(a) and (b)](../2002/34-terrorism-suppression-act-2002.md#DLM152780), delete “ revocation or expiry or”.
+
+<details><summary>Amendment history</summary>
+
+- Section 81 heading: amended, on 10 May 2023, by [section 21(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS810887) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 81(1AAA): inserted, on 10 May 2023, by [section 21(2)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS810887) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 81(2): replaced, on 10 May 2023, by [section 21(3)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS810887) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS924948"></a>
+
+#### 81A Section 56 amended (Notice of application under section 55)
+
+In [section 56(4)](../2002/34-terrorism-suppression-act-2002.md#DLM153325), replace “38” with “34”.
+
+<details><summary>Amendment history</summary>
+
+- Section 81A: inserted, on 10 May 2023, by [section 22](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS811066) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="LMS782229"></a>
 
 #### 82 Section 58 amended (Appeal against decision on application under section 55)
 
-In [section 58(2)](../2002/34-terrorism-suppression-act-2002.md#DLM153327), replace “sections 38 and 40” with “section 38”.
+In [section 58(2)](../2002/34-terrorism-suppression-act-2002.md#DLM153327), replace “sections 38 and 40” with “section 34”.
+
+<details><summary>Amendment history</summary>
+
+- Section 82: amended, on 10 May 2023, by [section 23](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS811056) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="LMS782230"></a>
 
@@ -1661,14 +1813,15 @@ Repeal [section 36](../2019/79-terrorism-suppression-control-orders-act-2019.md#
 >
 > **commencement date** means the date on which the 2022 Act comes into force
 >
-> **relevant action** means one of the following decisions of the Prime Minister:
+> **relevant action** means one of the following:
 >
 > - (a) a decision of the Prime Minister to make a designation under section 20 or 22:
 > - (b) the expiry of a designation under section 29B (as renumbered and repositioned by section 78 of the Security Information in Proceedings (Repeals and Amendments) Act 2022):
 > - (c) a decision of the Prime Minister to renew a designation under section 29B (as renumbered and repositioned by section 78 of the Security Information in Proceedings (Repeals and Amendments) Act 2022):
-> - (d) a decision of the Prime Minister to revoke a designation or to decline an application to revoke a designation under section 29C (as renumbered and repositioned by section 77 of the Security Information in Proceedings (Repeals and Amendments) Act 2022)
+> - (d) a decision of the Prime Minister to revoke a designation or to decline an application to revoke a designation under section 29C (as renumbered and repositioned by section 77 of the Security Information in Proceedings (Repeals and Amendments) Act 2022):
+> - (e) a decision of the Prime Minister that the result of a review under section 35D is that a designation continues to be justified
 >
-> **section 38 proceedings** means proceedings to which section 38 applies.
+> **section 34 proceedings** means proceedings to which section 34 applies.
 >
 > #### 4 Administrative decisions
 >
@@ -1676,11 +1829,21 @@ Repeal [section 36](../2019/79-terrorism-suppression-control-orders-act-2019.md#
 >
 > #### 5 Proceedings involving classified security information
 >
-> (1) The amendments made to this Act by the 2022 Act (except for this clause) apply to section 38 proceedings commenced on or after the commencement date.
+> (1) The amendments made to this Act by the 2022 Act (except for this clause) apply to section 34 proceedings commenced on or after the commencement date.
 >
-> (2) To avoid doubt, subclause (1) applies to section 38 proceedings that commence on or after the commencement date, but that relate to a relevant action that occurred before, on, or after the commencement date.
+> (2) To avoid doubt, subclause (1) applies to section 34 proceedings that commence on or after the commencement date, but that relate to a relevant action that occurred before, on, or after the commencement date.
 >
-> (3) Section 38 proceedings commenced before the commencement date, and not finally determined before the commencement date (including any rehearing, retrial, or appeal), continue as if the amendments made to this Act by the 2022 Act had not been enacted.
+> (3) Proceedings to which section 38 (as in force before the commencement date) applied, and that were not finally determined before the commencement date (including any rehearing, retrial, or appeal), continue as if the amendments made to this Act by the 2022 Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 10 May 2023, by [section 24(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS811226) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Schedule 6: amended, on 10 May 2023, by [section 24(2)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS811226) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Schedule 6: amended, on 10 May 2023, by [section 24(3)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS811226) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Schedule 6: amended, on 10 May 2023, by [section 24(4)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS811226) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Schedule 6: amended, on 10 May 2023, by [section 24(5)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS811226) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="LMS782358"></a>
 
@@ -1706,12 +1869,22 @@ Repeal [section 36](../2019/79-terrorism-suppression-control-orders-act-2019.md#
 >
 > (3) Proceedings commenced before the commencement date, and not finally determined before the commencement date (including any rehearing, retrial, or appeal), continue as if the amendments made to this Act by the 2022 Act had not been enacted.
 
-**Legislative history**
+**Notes**
 
-2022-11-15 Divided from Security Information in Proceedings Legislation Bill (Bill 97–2) as Bill 97–3B
+### 1 General
 
-2022-11-22 Third reading
+This is a consolidation of the Security Information in Proceedings (Repeals and Amendments) Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-11-28 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18): [sections 15–24](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS809367)
