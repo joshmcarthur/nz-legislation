@@ -9,17 +9,17 @@ assent: "2019-12-19"
 
 # Terrorism Suppression (Control Orders) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/79/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/79/en/2023-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2021
+**Version as at:** 10 May 2023
 
 **Assent:** 19 December 2019
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -81,6 +81,8 @@ In this Act, unless the context otherwise requires,—
 - (a) the Commissioner of Police holding office under [section 12](../2008/72-policing-act-2008.md#DLM1102191) of the Policing Act 2008; or
 - (b) an acting Commissioner of Police appointed or deemed to be appointed under [section 15](../2008/72-policing-act-2008.md#DLM1102194) of that Act
 
+**community-based sentence** has the meaning in [section 44](../2002/9-sentencing-act-2002.md#DLM136015) of the Sentencing Act 2002
+
 **constable** has the meaning in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
 **control order** means an interim control order or a final control order made under [section 12(1)](#LMS258659)
@@ -98,6 +100,17 @@ In this Act, unless the context otherwise requires,—
 
 **disclosable supporting information**, for an application for, or for the renewal, variation, or discharge of, a control order, means all information supporting the application that can be disclosed in accordance with all current directions, orders, or other relevant decisions, if any, of the court
 
+**EM address**, for a relevant person who is, or may be, subject to an EM requirement for a residential requirement, means the residence in which the relevant person is to reside and remain in accordance with the residential requirement
+
+**EM requirement** means a requirement (for a residential requirement, or for any other requirement imposed by a control order) of the kind stated in [section 17(n)](#LMS258666) (*see also* the relevant person’s obligations under [section 17A](#LMS842057))
+
+**EM requirement for a residential requirement** means a requirement of the kind stated in [section 17(n)](#LMS258666) and that requires the relevant person to—
+
+- (a) submit to electronic monitoring of compliance with a residential requirement of the control order concerned; and
+- (b) co-operate with, and comply with any lawful direction given by, Police; and
+- (c) not tamper with or damage or do anything to interfere with the functioning of the electronic monitoring equipment; and
+- (d) otherwise comply with their obligations under the EM requirement for the residential requirement (*see* [section 17A](#LMS842057))
+
 **engages in terrorism-related activities** has the meaning in [section 8(1)](#LMS258653)
 
 **foreign country** means a country other than New Zealand
@@ -112,19 +125,32 @@ In this Act, unless the context otherwise requires,—
 - (b) abets any person in the commission of the terrorism; or
 - (c) incites, counsels, or procures any person to commit the terrorism
 
+**overturned**, in [section 28A(1)](#LMS842143), in relation to a conviction or sentence specified in [section 6(5) or (6)](#LMS258649), has the meaning in section 28A(3) to (5)
+
+**post-detention conditions** has the meaning in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002
+
 **principal party**, in relation to terrorism, means a person who (alone or with any other person or other people) actually commits the terrorism
 
 **prison** has the meaning in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
 **release conditions**, in relation to 1 or more sentences of imprisonment that are or include a determinate sentence of imprisonment referred to in [section 6(5)(b) and (c)](#LMS258649), has the same meaning as in [section 4(1)](../2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002
 
-**relevant offender** means a person to whom [section 6(5)](#LMS258649) applies (*see* section 6(1AA))
+**relevant occupant** means, for a residence that is or may be an EM address,—
+
+- (a) if it is a family residence, every person of or over the age of 16 years who ordinarily lives there; and
+- (b) if it is any other residence, every person whom the Commissioner or the chief executive of the Department of Corrections identifies as being a relevant occupant for the purposes of [section 16D](#LMS842015) and [clause 3](#LMS842541) of Schedule 3
+
+**relevant offender** means a person to whom [section 6(5) or (6)](#LMS258649) applies (*see* section 6(1AA))
 
 **relevant person** has the meaning in [section 6(1AA)](#LMS258649)
 
 **relevant returner** means a person to whom [section 6(1)](#LMS258649) applies (*see* section 6(1AA))
 
 **requirements**, of a control order, means the prohibitions, restrictions, or other requirements that the order imposes, in accordance with this Act, on the relevant person in respect of whom the order is made
+
+**residential requirement** means a requirement of the kind stated in [section 17(j)](#LMS258666)
+
+**sentence of home detention** means a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002
 
 **short-term sentence** has the meaning in [section 4(1)](../2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002
 
@@ -136,11 +162,21 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **community-based sentence**: inserted, on 10 May 2023, by [section 26(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766374) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 5 **determinate sentence of imprisonment**: inserted, on 5 October 2021, by [section 44(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479437) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 5 **EM address**: inserted, on 10 May 2023, by [section 26(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766374) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 5 **EM requirement**: inserted, on 10 May 2023, by [section 26(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766374) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 5 **EM requirement for a residential requirement**: inserted, on 10 May 2023, by [section 26(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766374) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 5 **overturned**: inserted, on 10 May 2023, by [section 26(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766374) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 5 **post-detention conditions**: inserted, on 10 May 2023, by [section 26(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766374) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 5 **release conditions**: inserted, on 5 October 2021, by [section 44(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479437) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 5 **relevant occupant**: inserted, on 10 May 2023, by [section 26(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766374) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 5 **relevant offender**: inserted, on 5 October 2021, by [section 44(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479437) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 5 **relevant offender**: amended, on 10 May 2023, by [section 26(2)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766374) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 5 **relevant person**: amended, on 5 October 2021, by [section 44(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479437) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 5 **relevant returner**: inserted, on 5 October 2021, by [section 44(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479437) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 5 **residential requirement**: inserted, on 10 May 2023, by [section 26(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766374) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 5 **sentence of home detention**: inserted, on 10 May 2023, by [section 26(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766374) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 5 **statutory release date**: inserted, on 5 October 2021, by [section 44(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479437) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 5 **terrorism-related New Zealand offence**: inserted, on 5 October 2021, by [section 44(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479437) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
@@ -155,7 +191,7 @@ In this Act, unless the context otherwise requires,—
 (1AA) A **relevant person** means a person who is—
 
 - (a) a person to whom subsection (1) applies (and who, in this Act, is called, under [section 5](#LMS258647), a relevant returner); or
-- (b) a person to whom subsection (5) applies (and who, in this Act, is called, under [section 5](#LMS258647), a relevant offender).
+- (b) a person to whom subsection (5) or (6) applies (and who, in this Act, is called, under [section 5](#LMS258647), a relevant offender).
 
 **Engagement in terrorism-related activities in foreign country**
 
@@ -177,18 +213,39 @@ In this Act, unless the context otherwise requires,—
 
 (5) This subsection applies to a person who is 18 years old or older and—
 
-- (a) who, on or after the commencement date of the [Counter-Terrorism Legislation Act 2021](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479291), committed, and was convicted of, a terrorism-related New Zealand offence (*see* [section 8A](#LMS564750)); and
+- (a) who, on or after 5 October 2021 (which is the commencement date of the [Counter-Terrorism Legislation Act 2021](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479291)), committed, and was convicted of, a terrorism-related New Zealand offence (*see* [section 8A](#LMS564750)); and
 - (b) who was sentenced, on or after that commencement date, for that offence, to a determinate sentence of imprisonment; and
 - (c) whose statutory release date, or whose last day as an offender who is subject to release conditions, for 1 or more sentences of imprisonment that are or include that determinate sentence of imprisonment, is after that commencement date.
+
+**Commission of terrorism-related New Zealand offence punished by sentence of home detention or community-based sentence**
+
+(6) This subsection applies to a person who is 18 years old or older and—
+
+- (a) who, on or after the commencement date of the [Counter-Terrorism Acts (Designation and Control Orders) Amendment Act 2023](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766322), committed, and was convicted of, a terrorism-related New Zealand offence (*see* [section 8A](#LMS564750)); and
+- (b) who was sentenced, on or after that commencement date, for that offence, to a sentence of home detention or a community-based sentence; and
+- (c) whose last day as an offender who is subject to that sentence of home detention (including while subject to post-detention conditions), or that community-based sentence, is after that commencement date.
+
+**Effect of appeal against conviction or sentence**
+
+(7) Subsections (5) and (6) apply (subject to [section 28A](#LMS842143) (discharge if conviction or sentence overturned on criminal appeal)) even if—
+
+- (a) the convicted person or a prosecutor has appealed against the conviction or sentence; and
+- (b) the sentence is suspended, or ceases to run, because of the filing of a notice of appeal or application for leave to appeal.
 
 <details><summary>Amendment history</summary>
 
 - Section 6(1AA) heading: inserted, on 5 October 2021, by [section 45(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479439) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 6(1AA): inserted, on 5 October 2021, by [section 45(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479439) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 6(1AA)(b): amended, on 10 May 2023, by [section 27(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766375) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 6(1) heading: inserted, on 5 October 2021, by [section 45(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479439) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 6(1): amended, on 5 October 2021, by [section 45(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479439) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 6(5) heading: inserted, on 5 October 2021, by [section 45(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479439) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 6(5): inserted, on 5 October 2021, by [section 45(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479439) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 6(5)(a): amended, on 10 May 2023, by [section 27(2)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766375) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 6(6) heading: inserted, on 10 May 2023, by [section 27(3)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766375) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 6(6): inserted, on 10 May 2023, by [section 27(3)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766375) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 6(7) heading: inserted, on 10 May 2023, by [section 27(3)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766375) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 6(7): inserted, on 10 May 2023, by [section 27(3)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766375) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 
 </details>
 
@@ -245,16 +302,29 @@ In this Act, unless the context otherwise requires,—
 
 #### 8A Meaning of terrorism-related New Zealand offence
 
-A **terrorism-related New Zealand offence** means an offence that is—
+(1) A **terrorism-related New Zealand offence** means an offence that is—
 
 - (a) an offence against the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) (even if that offence was committed wholly, or partly, outside New Zealand, but is prosecuted in New Zealand under any of [sections 15 to 18](../2002/34-terrorism-suppression-act-2002.md#DLM152741) of that Act and [sections 7](../1961/43-crimes-act-1961.md#DLM328024), [8](../1961/43-crimes-act-1961.md#DLM328038), and [8A](../1961/43-crimes-act-1961.md#DLM328042) of the Crimes Act 1961); or
 - (b) an offence—
   - (i) against [section 124(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148), [127(4)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155), [129(3)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314159), or [131A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) of the Films, Videos, and Publications Classification Act 1993, or [section 390](../2018/4-customs-and-excise-act-2018.md#DLM7039859) of the Customs and Excise Act 2018; and
-  - (ii) that involves a publication that is objectionable (as those terms are defined in [sections 2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) and [3](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313407) of the Films, Videos, and Publications Classification Act 1993) for reasons that are or include the extent and degree to which, and the manner in which, the publication (as provided in section 3(3)(d) of that Act) promotes or encourages acts of terrorism.
+  - (ii) that involves a specified objectionable publication.
+
+(2) In this section, **specified objectionable publication** means a publication that is objectionable (as those terms are defined in [sections 2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) and [3](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313407) of the Films, Videos, and Publications Classification Act 1993 (the **FVPC Act**)) for reasons that are or include all or any of the following:
+
+**Publication deemed objectionable under section 3(2) of FVPC Act**
+
+- (a) the publication promotes or supports, or tends to promote or support, acts of torture or the infliction of extreme violence or extreme cruelty (as provided in [section 3(2)(f)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313407) of the FVPC Act):
+
+**Publication determined objectionable under section 3(3) of FVPC Act**
+
+- (b) the extent and degree to which, and the manner in which, the publication describes, depicts, or otherwise deals with acts of torture, the infliction of serious physical harm, or acts of significant cruelty (as provided in [section 3(3)(a)(i)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313407) of the FVPC Act):
+- (c) the extent and degree to which, and the manner in which, the publication promotes or encourages acts of terrorism (as provided in [section 3(3)(d)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313407) of the FVPC Act).
 
 <details><summary>Amendment history</summary>
 
 - Section 8A: inserted, on 5 October 2021, by [section 47](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479443) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 8A(1)(b)(ii): replaced, on 10 May 2023, by [section 28(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766378) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 8A(2): inserted, on 10 May 2023, by [section 28(2)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766378) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 
 </details>
 
@@ -305,13 +375,14 @@ This Act binds the Crown.
 
 (3) In determining any requirements imposed, the court must also—
 
-- (a) consider how requirements, if imposed, will or may affect the person’s personal circumstances (for example, financial position, health, and privacy); and
+- (a) consider how requirements, if imposed, will or may affect the person’s personal circumstances (for example, financial position, health, and privacy), and their ability to comply with any conditions of any sentence they are serving, order they are subject to, or relevant conditions imposed upon them; and
 - (b) consider whether requirements are justified limits on rights and freedoms in the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), and consider any other matters the court thinks relevant; and
 - (c) comply with [section 17](#LMS258666) and with the limits in [sections 18](#LMS258668), [19](#LMS258669), and [20](#LMS258670).
 
 <details><summary>Amendment history</summary>
 
 - Section 12(1)(a): amended, on 5 October 2021, by [section 48](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479444) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 12(3)(a): amended, on 10 May 2023, by [section 29](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766379) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 
 </details>
 
@@ -341,7 +412,7 @@ This Act binds the Crown.
 (2) The application must—
 
 - (a) state whether the order sought by the Commissioner is an interim control order or a final control order; and
-- (b) if it is made, and to be heard and determined by the court, without notice to the relevant person, make clear how the application complies with [section 15(2)(a) or (b)](#LMS258663).
+- (b) if it is made, and to be heard and determined by the court, without notice to the relevant person, make clear how the application complies with [section 15(2)(a) or (b)](#LMS258663) or [16A(2)](#LMS565044).
 
 (3) The application must also state whether any final control order sought replaces an interim control order.
 
@@ -349,6 +420,12 @@ This Act binds the Crown.
 
 - (a) the requirements the order would impose for the main purposes stated in [section 3(a) and (b)](#LMS258607); or (if applicable)
 - (b) any requirements the order would impose for 1 or both of the incidental purposes stated in [section 3(c)](#LMS258607).
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2)(b): amended, on 10 May 2023, by [section 30](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766380) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="LMS258663"></a>
 
@@ -437,7 +514,7 @@ This Act binds the Crown.
 
 - (a) the application is made—
   - (i) after they become a relevant offender; and
-  - (ii) on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in [section 6(5)(c)](#LMS258649); and
+  - (ii) on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in [section 6(5)(c)](#LMS258649) or, as the case requires, on or before their last day as an offender who is subject to the sentence of home detention (including while subject to post-detention conditions), or the community-based sentence, mentioned in [section 6(6)(c)](#LMS258649); and
 - (b) the Commissioner believes on reasonable grounds that it is necessary and appropriate that the interim control order is made as soon as practicable in order to manage the real risks posed by the relevant offender of engagement in terrorism-related activities in a country.
 
 (2) The application for the interim control order may be made, and must be heard and determined by the court, without notice to the relevant offender if the Commissioner believes on reasonable grounds that it is necessary and appropriate to make the application, and for it to be heard and determined, without notice in order to manage the real risks posed by the relevant offender of engagement in terrorism-related activities in a country.
@@ -454,6 +531,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 16A: inserted, on 5 October 2021, by [section 51](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479449) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 16A(1)(a)(ii): amended, on 10 May 2023, by [section 31](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766381) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 
 </details>
 
@@ -465,13 +543,13 @@ This Act binds the Crown.
 
 - (a) no interim control order in respect of the relevant offender has been applied for, and the application for the final control order is made—
   - (i) after they become a relevant offender; and
-  - (ii) on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in [section 6(5)(c)](#LMS258649); or
+  - (ii) on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in [section 6(5)(c)](#LMS258649) or, as the case requires, on or before their last day as an offender who is subject to the sentence of home detention (including while subject to post-detention conditions), or the community-based sentence, mentioned in section 6(6)(c); or
 - (b) an interim control order in respect of the relevant offender was applied for and made, and the application for the final control order is made—
   - (i) within 3 months after the date on which the interim order was served on the relevant offender; or
   - (ii) within any longer or shorter period the court directs (on its own initiative or on an application for the purpose made) on or after making the interim order and during that 3-month period; or
 - (c) an interim control order in respect of the relevant offender was applied for and declined, and the application for the final control order is made—
   - (i) after they become a relevant offender; and
-  - (ii) on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in [section 6(5)(c)](#LMS258649); and
+  - (ii) on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in [section 6(5)(c)](#LMS258649) or, as the case requires, on or before their last day as an offender who is subject to the sentence of home detention (including while subject to post-detention conditions), or the community-based sentence, mentioned in section 6(6)(c); and
   - (iii) because of a material change in circumstances since the interim control order was declined.
 
 (2) The application for the final control order must be—
@@ -485,6 +563,81 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 16B: inserted, on 5 October 2021, by [section 51](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479449) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 16B(1)(a)(ii): amended, on 10 May 2023, by [section 32](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766382) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 16B(1)(c)(ii): amended, on 10 May 2023, by [section 32](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766382) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842014"></a>
+
+#### 16C Report on whether EM requirement practicable and appropriate
+
+(1) If the requirements of a control order sought are or include an EM requirement (*see* [section 14(4)](#LMS258662)), the application for the order must be accompanied by a report on whether an EM requirement is practicable and appropriate.
+
+(2) The report must address whether an EM requirement is practicable and appropriate, including—
+
+- (a) whether the monitoring equipment will function adequately; and
+- (b) if the report relates only or in part to an EM requirement for a residential requirement, complying with [section 16D](#LMS842015).
+
+(3) The report may also address any of the following matters:
+
+- (a) the relevant person’s circumstances, including their employment, training, and childcare commitments; and
+- (b) any other matter that is or may be relevant to whether (and if so, on what terms, and any conditions) a control order should impose an EM requirement.
+
+2000 No 38 [s 30F](../2000/38-bail-act-2000.md#DLM5595330)
+
+<details><summary>Amendment history</summary>
+
+- Section 16C: inserted, on 10 May 2023, by [section 33](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS808041) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842015"></a>
+
+#### 16D EM address for EM requirement for residential requirement
+
+(1) In preparing a report under [section 16C](#LMS842014) relating only or in part to an EM requirement for a residential requirement, the Commissioner or the chief executive of the Department of Corrections must ascertain the following:
+
+- (a) whether the proposed EM address is appropriate for electronic monitoring of the relevant person, including whether there is any evidence of violence between—
+  - (i) the relevant person and any occupant of that address; and
+  - (ii) the relevant person and any person who may reasonably be expected to visit that address:
+- (b) after following the steps set out in subsection (2), whether the relevant occupants consent to the relevant person remaining at the EM address with an EM requirement for a residential requirement.
+
+(2) Before ascertaining whether or not a relevant occupant consents, the Commissioner or the chief executive of the Department of Corrections must—
+
+- (a) ensure that the occupant—
+  - (i) is aware of the nature of the circumstances that may lead to the relevant person becoming subject to an EM requirement for a residential requirement; and
+  - (ii) is aware of the nature of any past offending by the relevant person; and
+  - (iii) is aware of and understands the effects of an EM requirement for a residential requirement; and
+- (b) inform the occupant that the information in paragraph (a) is given to the occupant to enable them to make an informed decision whether to consent to the relevant person remaining at the EM address with an EM requirement for a residential requirement; and
+- (c) inform the occupant that the information in paragraph (a) must be used only for the purpose of making the decision referred to in paragraph (b); and
+- (d) inform the occupant that consent to the relevant person remaining at the EM address with an EM requirement for a residential requirement can be withdrawn at any time and inform the occupant how they may withdraw their consent.
+
+2000 No 38 [s 30G](../2000/38-bail-act-2000.md#DLM5595326)
+
+<details><summary>Amendment history</summary>
+
+- Section 16D: inserted, on 10 May 2023, by [section 33](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS808041) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842016"></a>
+
+#### 16E Use of information obtained for report
+
+(1) The uses to which information obtained for the purpose of preparing a report under [section 16C](#LMS842014) may be put are the following:
+
+- (a) use in the determination of the application to which the report relates:
+- (b) any use to which the relevant person has consented:
+- (c) any other use that is or may be necessary for the purposes of this Act.
+
+(2) That information may not be used except in accordance with subsection (1).
+
+2000 No 38 [s 30H](../2000/38-bail-act-2000.md#DLM5598989)
+
+<details><summary>Amendment history</summary>
+
+- Section 16E: inserted, on 10 May 2023, by [section 33](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS808041) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 
 </details>
 
@@ -510,29 +663,148 @@ A control order may impose on a relevant person only requirements that do all or
 
 **Other requirements**
 
-- (j) require the relevant person to reside at a specified address agreed between the relevant person and the Police (or as otherwise specified by the court) and to remain at that address between specified times each day, or on specified days (*see also* [section 18](#LMS258668)):
+- (j) require the relevant person to reside at a specified address agreed between the relevant person and the Police (or as otherwise specified by the court) and to remain at that address (except as authorised by or under [section 18](#LMS258668)) between specified times each day, or on specified days (*see also* [section 18](#LMS258668)):
 - (k) require the relevant person to report to specified constables at specified times and places (for example, meeting a constable twice a week):
 - (l) require the relevant person to facilitate reasonable access by the Police or their agents to premises, equipment, or information if that access is necessary for monitoring compliance with the requirements stated in the order (for example, facilitating access to search the relevant person’s residence, electronic devices, or financial accounts):
 - (m) require that the relevant person allow themselves to be photographed and impressions made of their fingerprints:
-- (n) require that the relevant person submits to electronic monitoring of compliance with the requirements of the control order concerned and does not tamper with, or damage, or do anything to interfere with the functioning of the electronic monitoring device (*see also* [section 19](#LMS258669)):
+- (n) require that the relevant person submits to electronic monitoring of compliance with the requirements of the control order concerned and complies with their other obligations under [section 17A](#LMS842057) (*see also* [section 19(1)](#LMS258669)):
 - (o) require that the relevant person undertake alcohol and drug assessments, and rehabilitative or reintegrative needs assessments:
-- (p) require that the relevant person, if they have given and not withdrawn their informed consent to do so, engage with specified rehabilitative services (for example, alcohol and drug treatment services) (*see also* [section 20](#LMS258670)).
+- (p) require that the relevant person, if they have given and not withdrawn their informed consent to do so, engage with specified rehabilitative services (for example, alcohol and drug treatment services) (*see also* [section 20](#LMS258670)):
+- (q) require that the relevant person comply with any requirements that are not of a kind specified in paragraphs (a) to (p), that are specified in the order, and that are imposed under [section 12(2)(b) and (c) and (3)](#LMS258659) for (as the case requires)—
+  - (i) the main purposes stated in [section 3(a) and (b)](#LMS258607); or
+  - (ii) 1 or both of the incidental purposes stated in [section 3(c)](#LMS258607).
+
+<details><summary>Amendment history</summary>
+
+- Section 17(j): amended, on 10 May 2023, by [section 34(1)](#LMS258691) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 17(n): replaced, on 10 May 2023, by [section 34(2)](#LMS258691) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 17(q): inserted, on 10 May 2023, by [section 34(3)](#LMS258691) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842057"></a>
+
+#### 17A Relevant person’s obligations under EM requirement
+
+**Obligations under any EM requirement**
+
+(1) A relevant person who is subject to a control order with an EM requirement must—
+
+- (a) submit to electronic monitoring of compliance with the requirements of the control order concerned (*see* [section 17(n)](#LMS258666)); and
+- (b) co-operate with, and comply with any lawful direction given by, Police; and
+- (c) not tamper with or damage or do anything to interfere with the functioning of the electronic monitoring equipment.
+
+**Obligations under EM requirement for residential requirement**
+
+(2) A relevant person who is subject to a control order with an EM requirement for a residential requirement must (as well as complying with their obligations under subsection (1))—
+
+- (a) not leave the EM address at any time except as authorised by or under [section 18](#LMS258668); and
+- (b) remain in the area of the EM address that has been defined under [clause 3](#LMS842541) of Schedule 3, except as authorised by or under [section 18](#LMS258668); and
+- (c) present themselves at the door of the EM address when required to do so by a constable.
+
+**Breach**
+
+(3) A breach by a relevant person of an obligation under subsection (1) or (2) is a breach of the EM requirement (*see* [section 32](#LMS258688)).
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 10 May 2023, by [section 35](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS808087) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 ### Limits on requirements
 
 <a id="LMS258668"></a>
 
-#### 18 Limit on requiring relevant person to remain at specified address
+#### 18 Limits on residential requirement
 
-No requirement of the kind stated in [section 17(j)](#LMS258666) can require the relevant person to remain at a specified address for more than 12 hours in any 24-hour period.
+**Daily limit on residential requirement**
+
+(1) No residential requirement can require the relevant person to remain at a specified address for more than 12 hours in any 24-hour period.
+
+**Authorised absences: general**
+
+(2) A residential requirement does not prevent the relevant person from leaving a specified address—
+
+- (a) as authorised under subsection (3) or (5); or
+- (b) to seek urgent medical or dental treatment; or
+- (c) to avoid or minimise a serious risk of death or injury to the relevant person or any other person; or
+- (d) to surrender themselves to Police custody.
+
+**Authorised absences: court-authorised absences**
+
+(3) A court imposing a residential requirement can authorise the relevant person to be absent from a specified address.
+
+(4) In authorising a relevant person to be absent from the specified address, the court must specify—
+
+- (a) the time or times during which the relevant person may be absent; and
+- (b) the purpose or purposes for which the relevant person may be absent.
+
+**Authorised absences: Police-authorised absences**
+
+(5) In addition to absences authorised under subsection (3), if the relevant person is subject to a residential requirement (whether or not the relevant person is also subject to an EM requirement for a residential requirement), a constable who is of or above the level of position of inspector may authorise the relevant person to be absent from the specified address with or without a specified purpose for any or all days remaining to be served under the order.
+
+**Further provision if EM requirement for residential requirement**
+
+(6) If the relevant person is, or is to be, also subject to an EM requirement for a residential requirement,—
+
+- (a) a specified address under [section 17(j)](#LMS258666) must be the same as the EM address:
+- (b) references in subsections (1) to (5) to a, or the, specified address include a reference to the area defined under [clause 3](#LMS842541) of Schedule 3.
+
+2000 No 38 [s 30M](../2000/38-bail-act-2000.md#DLM5598997)
+
+<details><summary>Amendment history</summary>
+
+- Section 18: replaced, on 10 May 2023, by [section 36](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766386) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="LMS258669"></a>
 
-#### 19 Limit on requiring electronic monitoring
+#### 19 Limits on EM requirement
 
-The court must not impose a requirement of the kind stated in [section 17(n)](#LMS258666) if the court considers that a less restrictive requirement or combination of requirements would be sufficient to achieve the main purposes stated in [section 3(a) and (b)](#LMS258607) and (if applicable) 1 or both of the incidental purposes stated in section 3(c).
+**Limit on any EM requirement**
 
-2000 No 38 [s 30C](../2000/38-bail-act-2000.md#DLM5598983)
+(1) An EM requirement requires (*see* [section 17(n)](#LMS258666)) the relevant person—
+
+- (a) to submit to electronic monitoring of compliance with the requirements of the control order concerned; and
+- (b) to comply with their other obligations under [section 17A](#LMS842057).
+
+(2) An EM requirement may be imposed by a control order only—
+
+- (a) under [section 12(2)(b) or (c)](#LMS258659); and
+- (b) for the relevant purposes mentioned in [section 12(2)(b) or (c)](#LMS258659).
+
+(3) The court must not impose an EM requirement if the court considers that a less restrictive requirement or combination of requirements would be sufficient to achieve—
+
+- (a) the main purposes stated in [section 3(a) and (b)](#LMS258607); and (if applicable)
+- (b) 1 or both of the incidental purposes stated in [section 3(c)](#LMS258607).
+
+(4) The court must not impose an EM requirement unless the court is satisfied on reasonable grounds that the relevant person has been made aware of and understands their obligations under the EM requirement (*see* [section 17A](#LMS842057)).
+
+(5) In considering whether (and if so, on what terms, and any conditions) to impose an EM requirement, the court—
+
+- (a) must consider the report referred to in [section 16C](#LMS842014); and
+- (b) may have regard to any other relevant information.
+
+**Limits on EM requirement for residential requirement**
+
+(6) In imposing an EM requirement for a residential requirement, a court must specify the EM address (*see also* [sections 17(j)](#LMS258666) and [18(6)(a)](#LMS258668)).
+
+(7) The court must not impose an EM requirement for a residential requirement unless the court is satisfied on reasonable grounds (*see also* [section 16D](#LMS842015)) that—
+
+- (a) the proposed EM address is appropriate for the purpose of a control order with an EM requirement for a residential requirement:
+- (b) it is practicable for the relevant person to remain at the proposed EM address:
+- (c) every relevant occupant of the proposed EM address has consented to the relevant person remaining at the proposed EM address with an EM requirement for a residential requirement:
+- (d) the consent of the relevant occupant has been obtained after the steps set out in [section 16D(2)](#LMS842015) have been followed.
+
+2000 No 38 [ss 30C](../2000/38-bail-act-2000.md#DLM5598983), [30I](../2000/38-bail-act-2000.md#DLM5595320), [30J](../2000/38-bail-act-2000.md#DLM5598992)
+
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 10 May 2023, by [section 36](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766386) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="LMS258670"></a>
 
@@ -552,6 +824,26 @@ The court must not impose a requirement of the kind stated in [section 17(n)](#L
 
 2000 No 38 [ss 30(4), (4A)](../2000/38-bail-act-2000.md#DLM68944), [30AA](../2000/38-bail-act-2000.md#DLM7253651); 2002 No 10 [s 15(4), (5)](../2002/10-parole-act-2002.md#DLM138471)
 
+### Management of EM requirement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 May 2023, by [section 37](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766389) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842543"></a>
+
+#### 20A Management of EM requirement
+
+An EM requirement, if imposed, is managed under [Schedule 3](#LMS842542).
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 10 May 2023, by [section 37](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766389) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
 ### Service
 
 <a id="LMS258673"></a>
@@ -566,7 +858,7 @@ The court must not impose a requirement of the kind stated in [section 17(n)](#L
 - (b) if P is a relevant returner, and if service on P’s arrival in New Zealand is not practicable, as soon as is reasonably practicable after P’s arrival in New Zealand; but
 - (c) in any event, not later than 12 months after the control order is made.
 
-(3) The control order and its requirements expire if the control order is not served within that 12-month period, but its expiry does not prevent another control order being applied for and made in respect of the same relevant person based on engagement in 1 or both of the following:
+(3) The control order and its requirements expire if the control order is not served within that 12-month period, but its expiry does not prevent another control order being applied for and made in respect of the same relevant person based on engagement in, or commission of, 1 or both of the following:
 
 - (a) the same terrorism-related activities in a foreign country or, as the case requires, the same terrorism-related New Zealand offence:
 - (b) later and different terrorism-related activities in a foreign country or, as the case requires, a later and different terrorism-related New Zealand offence.
@@ -575,6 +867,7 @@ The court must not impose a requirement of the kind stated in [section 17(n)](#L
 
 - Section 21(2)(a): replaced, on 5 October 2021, by [section 52(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479450) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 21(2)(b): replaced, on 5 October 2021, by [section 52(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479450) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 21(3): amended, on 10 May 2023, by [section 38](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766390) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 21(3)(a): amended, on 5 October 2021, by [section 52(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479450) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 21(3)(b): amended, on 5 October 2021, by [section 52(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479450) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
@@ -596,11 +889,17 @@ The Commissioner must prepare, and serve with an interim control order made with
 - (h) a copy of the disclosable supporting information; and
 - (i) how the relevant person can challenge the order, its requirements, or both—
   - (i) by applying to the High Court under this Act to vary or discharge the order, its requirements, or both:
-  - (ii) by opposing an application made (no later than the date stated in or directed under [section 16(1)(b)](#LMS258664)) by the Commissioner to the High Court for a final control order in respect of the relevant person and to replace the interim order:
+  - (ii) by opposing an application made (no later than the date stated in or directed under [section 16(1)(b)](#LMS258664) or [16B(1)(b)](#LMS565045)) by the Commissioner to the High Court for a final control order in respect of the relevant person and to replace the interim order:
   - (iii) by appealing under the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) to the Court of Appeal, or the Supreme Court, or both against the order, its requirements, or both (or, if the order is replaced by a final control order, against the final control order, its requirements, or both); and
 - (j) an explanation of the relevant person’s related rights to legal advice and representation; and
 - (k) an explanation of the relevant person’s related rights to apply for legal aid; and
 - (l) a general explanation of the effect of automatic suppression under this Act of the identity of the relevant person.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(i)(ii): amended, on 10 May 2023, by [section 39](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766391) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="LMS258675"></a>
 
@@ -648,13 +947,19 @@ The Commissioner must prepare, and serve with an interim control order made with
 
 (5) Those 2 years exclude, for a final control order, any period during which both the order and its requirements are wholly suspended under [section 28](#LMS258682).
 
-(6) A final control order expires (subject to earlier variation, discharge, or expiry of the order or its requirements and to [section 26(2)](#LMS258679)) at the end of its duration, but its expiry does not prevent another control order being applied for and made in respect of the same relevant person but based on engagement in later and different terrorism-related activities in a foreign country or terrorism-related New Zealand offence.
+(6) A final control order expires (subject to earlier variation, discharge, or expiry of the order or its requirements and to [section 26(2)](#LMS258679)) at the end of its duration.
+
+(7) However, the expiry of a final control order does not prevent another control order being applied for and made in respect of the same relevant person, but based on—
+
+- (a) engagement in later and different terrorism-related activities in a foreign country; or
+- (b) commission of a later and different terrorism-related New Zealand offence.
 
 <details><summary>Amendment history</summary>
 
 - Section 25(1)(b): amended, on 5 October 2021, by [section 53(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479451) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 25(4A): inserted, on 5 October 20212, by [section 53(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479451) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
-- Section 25(6): amended, on 5 October 2021, by [section 53(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479451) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 25(6): replaced, on 10 May 2023, by [section 40](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766392) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 25(7): inserted, on 10 May 2023, by [section 40](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766392) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 
 </details>
 
@@ -668,15 +973,25 @@ The Commissioner must prepare, and serve with an interim control order made with
 
 (3) No final control order can be renewed more than twice.
 
-(4) No control order that has expired under [section 29](#LMS258683) (expiry if relevant person sentenced to long-term sentence) can be renewed.
+(4) No control order can be renewed if it has expired under—
+
+- (a) [section 28B](#LMS842146) (expiry if relevant person recalled to prison and remains in prison because of that recall for at least 2 years); or
+- (b) [section 29](#LMS258683) (expiry if relevant person sentenced to long-term sentence).
 
 (5) In deciding the application, the court must apply the provisions of this Act about making, and the requirements of, a final control order.
 
 (6) In particular, because the application is made on notice, the documents to be served must exclude any information supporting the application that is not disclosable supporting information.
 
-(7) However, [sections 14(1) to (3)](#LMS258662) and [16(1)](#LMS258664) do not apply to the application.
+(7) However, [sections 14(1) to (3)](#LMS258662), [16(1)](#LMS258664), and [16B(1)](#LMS565045) do not apply to the application.
 
 (8) A renewed final control order takes effect and expires, and is varied, suspended, or discharged, in the same way as one that has not been renewed.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(4): replaced, on 10 May 2023, by [section 41(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766393) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 26(7): amended, on 10 May 2023, by [section 41(2)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766393) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 ### Variation or discharge, and suspension or expiry, of control order and requirements
 
@@ -711,7 +1026,7 @@ The Commissioner must prepare, and serve with an interim control order made with
 
 (1) This section applies if, while a relevant person is subject to a control order, the relevant person is detained—
 
-- (a) in a prison on remand; or
+- (a) in a prison on remand, or in a prison on a recall; or
 - (b) in a prison while serving a short-term sentence; or
 - (c) in a hospital under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
 - (d) in a facility under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577).
@@ -720,17 +1035,86 @@ The Commissioner must prepare, and serve with an interim control order made with
 
 2014 No 68 [s 139](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050230)
 
+<details><summary>Amendment history</summary>
+
+- Section 28(1)(a): amended, on 10 May 2023, by [section 42](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766394) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842143"></a>
+
+#### 28A Discharge if conviction or sentence overturned on criminal appeal
+
+**When control order discharged**
+
+(1) A control order made in respect of a relevant offender is discharged if, on a criminal appeal by the offender or by a prosecutor, the conviction or sentence specified in [section 6(5) or (6)](#LMS258649) is overturned.
+
+(2) The control order is discharged regardless of whether the relevant person is a relevant person in reliance on [section 6(7)](#LMS258649).
+
+**When conviction overturned**
+
+(3) The conviction is **overturned** if it is set aside—
+
+- (a) without an order for retrial; or
+- (b) with a retrial being ordered but—
+  - (i) not being proceeded with; or
+  - (ii) not resulting in a conviction specified in [section 6(5) or (6)](#LMS258649); or
+  - (iii) being ended by a stay of proceedings.
+
+**When sentence overturned**
+
+(4) The sentence is **overturned** if—
+
+- (a) it is set aside or remitted; and
+- (b) another sentence (whether more or less severe) specified in [section 6(5) or (6)](#LMS258649) is not imposed (by an appeal court or by the sentencing court) on the offender for the relevant offence.
+
+(5) The sentence is also **overturned** if—
+
+- (a) it, or any part of it, or any condition of it, is varied (by an appeal court); and
+- (b) because of that variation, the sentence imposed on the offender for the relevant offence is not a sentence specified in [section 6(5) or (6)](#LMS258649).
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 10 May 2023, by [section 43](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766400) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842146"></a>
+
+#### 28B Expiry if relevant person recalled to prison and remains in prison because of that recall for at least 2 years
+
+(1) This section applies if, while a relevant person is subject to a control order, the relevant person is recalled to prison and remains in prison because of that recall (and not because of any later recall to prison of that relevant person) for at least 2 years.
+
+(2) The control order and its requirements expire, and the control order cannot be replaced by a final control order or renewed.
+
+(3) However, the expiry of the control order does not prevent another control order being applied for and made in respect of the same relevant person, but based on—
+
+- (a) engagement in later and different terrorism-related activities in a foreign country; or
+- (b) commission of a later and different terrorism-related New Zealand offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: inserted, on 10 May 2023, by [section 43](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766400) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
 <a id="LMS258683"></a>
 
 #### 29 Expiry if relevant person sentenced to long-term sentence
 
 (1) This section applies if, while a relevant person is subject to a control order, the relevant person is sentenced to a long-term sentence.
 
-(2) The control order and its requirements expire, and the control order cannot be replaced by a final control order or renewed, but its expiry does not prevent another control order being applied for and made in respect of the same relevant person but based on engagement in later and different terrorism-related activities in a foreign country or terrorism-related New Zealand offence.
+(2) The control order and its requirements expire, and the control order cannot be replaced by a final control order or renewed.
+
+(3) However, the expiry of the control order does not prevent another control order being applied for and made in respect of the same relevant person, but based on—
+
+- (a) engagement in later and different terrorism-related activities in a foreign country; or
+- (b) commission of a later and different terrorism-related New Zealand offence.
 
 <details><summary>Amendment history</summary>
 
-- Section 29(2): amended, on 5 October 2021, by [section 54](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479452) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 29(2): replaced, on 10 May 2023, by [section 44](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766401) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 29(3): inserted, on 10 May 2023, by [section 44](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766401) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 
 </details>
 
@@ -794,12 +1178,31 @@ SR 2004/199 [r 30](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 
 (3) No person may publish, in any report or account of the proceeding in which the court considers and determines the application or (as the case requires) makes, renews, varies, or discharges the control order, the person’s name, address, or occupation, unless the court, by order, permits the publication.
 
-(4) The court may make an order that permits the publication (for example, if the person applies to the court for such an order and the court is satisfied that the person understands the nature and effect of their decision to apply for the order) only if satisfied that permitting the publication is consistent with the purposes of this section.
+(3A) The court may make an order that permits the publication—
+
+- (a) on its own initiative; or
+- (b) on an application for the purpose made by the Commissioner or by the person.
+
+(3B) In particular, the court may make an order that permits the publication—
+
+- (a) on an application for the purpose made by the Commissioner, if—
+  - (i) the Commissioner has made, without notice to the person, an application for a control order in respect of the person; and
+  - (ii) the court has not yet heard or finally determined the application for the control order in respect of the person:
+- (b) on an application for the purpose made by the Commissioner or by the person, if—
+  - (i) the Commissioner has made, on notice to the person, an application for a control order in respect of the person; and
+  - (ii) the court has not yet heard or finally determined the application for the control order in respect of the person.
+
+(4) The court may make an order that permits the publication—
+
+- (a) only if satisfied that permitting the publication is consistent with the purposes of this section; and
+- (b) if the order is made on an application by the person, only if satisfied that the person understands the nature and effect of their decision to apply for the order.
 
 (5) In particular, before making an order that permits the publication, the court must consider whether the order will or may lead to the publicising of views that do either or both of the following:
 
 - (a) promote or encourage hostility towards any group of persons on 1 or more of the grounds specified in [section 21](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993:
 - (b) promote or encourage criminal acts or terrorism.
+
+(5A) For the purposes of subsection (5)(a), the ground in [section 21(1)(i)](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993 must be taken to be “age, which means any age commencing with the age of 16 years”.
 
 (6) An order under this section that permits the publication does not limit any power to clear the court, or to forbid publication, that a court has under any other law.
 
@@ -808,6 +1211,15 @@ SR 2004/199 [r 30](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 (8) In this section, **name**, in relation to a person, means the person’s name and any particulars likely to lead to the person’s identification.
 
 2011 No 81 [ss 194](../2011/81-criminal-procedure-act-2011.md#DLM3360329), [195](../2011/81-criminal-procedure-act-2011.md#DLM3360334), [201](../2011/81-criminal-procedure-act-2011.md#DLM3360347)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(3A): inserted, on 10 May 2023, by [section 45(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766402) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 33(3B): inserted, on 10 May 2023, by [section 45(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766402) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 33(4): replaced, on 10 May 2023, by [section 45(1)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766402) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 33(5A): inserted, on 10 May 2023, by [section 45(2)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766402) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="LMS258691"></a>
 
@@ -918,34 +1330,189 @@ A person’s conduct before the commencement of this Act may be relied on (with 
 - (a) under this Act; and
 - (b) after that commencement.
 
+<a id="LMS842532"></a>
+
+## Part 2 Provisions relating to Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 10 May 2023, by [section 46(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766403) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842528"></a>
+
+#### 2 Definitions
+
+In this Part,—
+
+**Amendment Act** means the [Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766322)
+
+**commencement** means the commencement of the Amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 10 May 2023, by [section 46(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766403) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842529"></a>
+
+#### 3 Pre-commencement residential requirements or EM requirements
+
+[Sections 16C to 16E](#LMS842014), [17(j) and (n)](#LMS258666), [17A](#LMS842057), [18](#LMS258668), [19](#LMS258669), and [20A](#LMS842543) apply, after the commencement, to a requirement—
+
+- (a) of the kind stated in [section 17(j) or (n)](#LMS258666); and
+- (b) in a control order made before the commencement; and
+- (c) if the order and requirement are in force after the commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 10 May 2023, by [section 46(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766403) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842530"></a>
+
+#### 4 Effect of appeal against conviction or sentence
+
+[Sections 6(7)](#LMS258649) and [28A](#LMS842143) apply only to—
+
+- (a) an application for a control order made after the commencement:
+- (b) a control order made after the commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 10 May 2023, by [section 46(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766403) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842531"></a>
+
+#### 5 Expiry if relevant person recalled to prison and remains in prison because of that recall for at least 2 years
+
+[Section 28B](#LMS842146) applies, after the commencement, to a control order—
+
+- (a) made before or after the commencement; and
+- (b) in force after the commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 10 May 2023, by [section 46(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766403) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
 <a id="LMS258698"></a>
 
 ## Schedule 2 Overview of decisions in making control order
 
 [s 4](#LMS258608)
 
-![Overview of decisions in making control order](79-terrorism-suppression-control-orders-act-2019/terrorismsch2g1v18.jpg)
+![Overview of decisions in making control order](79-terrorism-suppression-control-orders-act-2019/terrorismsch2g1v19.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 10 May 2023, by [section 47](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766404) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Schedule 2: amended, on 5 October 2021, by [section 56](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479454) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
-**Reprints notes**
+<a id="LMS842542"></a>
+
+## Schedule 3 Management of EM requirement
+
+[s 20A](#LMS842543)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 10 May 2023, by [section 48](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766405) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842539"></a>
+
+#### 1 Responsibility for management of EM requirement
+
+(1) The Minister of Justice, in consultation with the Minister of Police and the Minister of Corrections, may, by notice in writing, nominate 1 or both of the following as the person or persons responsible for the management of an EM requirement for a residential requirement:
+
+- (a) the Commissioner:
+- (b) the chief executive of the Department of Corrections.
+
+(2) The person or persons nominated under subclause (1)—
+
+- (a) is or are responsible for the management of the EM requirement; and
+- (b) may authorise their respective employees to carry out any functions related to all or any of the following:
+  - (i) applying for a control order that would impose the EM requirement:
+  - (ii) managing the EM requirement (including, without limitation, authorising absences under [section 18(5)](#LMS258668)):
+  - (iii) applying for the EM requirement to be varied or discharged.
+
+(3) The Minister of Justice may make a nomination under subclause (1) from time to time, and, in consultation with the Minister of Police and the Minister of Corrections, may revoke a nomination by notice in writing to the person or persons concerned.
+
+2000 No 38 [s 30E](../2000/38-bail-act-2000.md#DLM5598935)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1: inserted, on 10 May 2023, by [section 48](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766405) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842540"></a>
+
+#### 2 Use of information obtained
+
+Information that is obtained from the electronic monitoring of a relevant person with a control order with an EM requirement for a residential requirement may be used for any of the following purposes:
+
+- (a) verifying compliance by the relevant person with the requirements of the order:
+- (b) detecting non-compliance by the relevant person with requirements of the order and providing evidence of that non-compliance:
+- (c) detecting the commission by the relevant person of an offence and providing evidence of that offence:
+- (d) verifying that the relevant person has not tampered with or damaged or done anything to interfere with the functioning of the electronic monitoring equipment:
+- (e) achieving the relevant purposes mentioned in [section 12(2)(b) or (c)](#LMS258659).
+
+2000 No 38 [s 30O](../2000/38-bail-act-2000.md#DLM5599600)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2: inserted, on 10 May 2023, by [section 48](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766405) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS842541"></a>
+
+#### 3 Commissioner or chief executive of the Department of Corrections must define area of EM address to which relevant person is confined
+
+(1) The Commissioner or the chief executive of the Department of Corrections must define the area of an EM address to which a relevant person with an EM requirement for a residential requirement is confined.
+
+(2) After defining the area of an EM address under subclause (1), the Commissioner or the chief executive of the Department of Corrections must—
+
+- (a) show the area to the relevant person; and
+- (b) ensure that the relevant occupants are advised of the area.
+
+2000 No 38 [s 30K](../2000/38-bail-act-2000.md#DLM5598994)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 3: inserted, on 10 May 2023, by [section 48](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766405) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Terrorism Suppression (Control Orders) Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Terrorism Suppression (Control Orders) Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18): [Part 2](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766406)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): Part 2 [subpart 2](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479455)
