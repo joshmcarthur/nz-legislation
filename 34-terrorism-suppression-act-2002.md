@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2023-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 10 May 2023
 
 **Assent:** 17 October 2002
 
@@ -168,6 +168,8 @@ The purpose of this Act is—
 
 - (a) means assets of every kind, whether tangible or intangible, moveable or immoveable, however acquired; and
 - (b) includes legal documents or instruments (for example, bank credits, travellers' cheques, bank cheques, money orders, shares, securities, bonds, drafts, and letters of credit) in any form (for example, in electronic or digital form) evidencing title to, or an interest in, assets of any kind
+
+**imprisoned**, in relation to an entity, has, in [sections 35A to 35E](#LMS841357) (and in [Part 2](#LMS841390) of Schedule 1AA), the meaning given to it in [section 35G](#LMS841365)
 
 **infrastructure facility** means a facility (whether publicly or privately owned) providing or distributing basic services for a population (for example, water, sewage disposal, energy, fuel, or communications)
 
@@ -357,6 +359,7 @@ The purpose of this Act is—
 - Section 4(1) **facility** and **financial institution**: repealed, on 5 October 2021, by [section 5(5)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **financing of, or provision of material support for, terrorism** (previously **financing of terrorism**): amended, on 5 October 2021, by [section 5(6)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **financing of, or provision of material support for, terrorism** (previously **financing of terrorism**) paragraph (a): amended, on 5 October 2021, by [section 5(7)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **imprisoned**: inserted, on 10 May 2023, by [section 4](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766339) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 4(1) **intelligence and security agency** paragraph (c): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4(1) **ISIL (Da’esh)**: inserted, on 5 October 2021, by [section 5(8)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **ISIL (Da’esh) and Al-Qaida Sanctions Resolutions**: inserted, on 5 October 2021, by [section 5(8)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
@@ -1329,11 +1332,12 @@ A designation under [section 22](#DLM152753)—
   - (i) by a notice (in the prescribed form (if any)) indicating that it has been made being given (in the prescribed manner (if any)) with all reasonable speed to the designated entity, if practicable, where that entity or a representative of it is in New Zealand; and
   - (ii) by a notice indicating that it has been made being given to any other persons or bodies, as the Prime Minister directs under [section 28(2)](#DLM152760):
 - (g) *\[Repealed\]*
-- (h) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court and is not sooner revoked under [section 34](#DLM152771), continues to operate until those proceedings are withdrawn or finally determined.
+- (h) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court and is not sooner revoked under [section 34](#DLM152771) or [35D](#LMS841360), continues to operate until those proceedings are withdrawn or finally determined.
 
 <details><summary>Amendment history</summary>
 
 - Section 23(g): repealed, on 20 November 2007, by [section 16(a)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034445) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 23(h): amended, on 10 May 2023, by [section 5](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766340) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 23(h): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 23(h): amended, on 20 November 2007, by [section 16(b)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034445) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
@@ -1461,7 +1465,14 @@ No designation under [section 20](#DLM152750) or [section 22](#DLM152753) is inv
 
 #### 30 Information available to Prime Minister
 
-In considering whether to make or to revoke a designation under [section 20](#DLM152750) or [section 22](#DLM152753) or [section 34](#DLM152771), the Prime Minister may take into account any relevant information, including classified security information.
+In considering whether to make, revoke, or renew a designation under [section 20](#DLM152750), [22](#DLM152753), [34](#DLM152771), [35](#DLM152772), or [35D](#LMS841360), the Prime Minister may take into account any relevant information, including classified security information.
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 10 May 2023, by [section 6(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766341) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 30: amended, on 10 May 2023, by [section 6(b)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766341) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
 
 <a id="DLM152766"></a>
 
@@ -1554,7 +1565,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 (1) A designation under [section 22](#DLM152753) expires 3 years after the date on which it takes effect, unless it is earlier—
 
-- (a) revoked under [section 34](#DLM152771); or
+- (a) revoked under [section 34](#DLM152771) or [35D](#LMS841360); or
 - (b) renewed by an order under subsection (2) or (3).
 
 (2) The Prime Minister may order that a designation made under [section 22](#DLM152753) remain in force for a further 3 years after the making of the order if the Prime Minister is satisfied that there are still reasonable grounds as set out in section 22 for an entity to be designated under that section.
@@ -1568,6 +1579,162 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 <details><summary>Amendment history</summary>
 
 - Section 35: substituted, on 20 November 2007, by [section 20](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034449) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 35(1)(a): amended, on 10 May 2023, by [section 7](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766342) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+### Effect on final designation if entity imprisoned
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS841357"></a>
+
+#### 35A Effect on final designation if entity imprisoned
+
+**When sections 35B to 35F apply**
+
+(1) [Sections 35B to 35F](#LMS841358) apply if an entity is for the time being—
+
+- (a) the subject of a designation made under [section 22](#DLM152753) as—
+  - (i) a terrorist entity; or
+  - (ii) an associated entity; and
+- (b) imprisoned (as defined in [section 35G](#LMS841365)).
+
+**When imprisonment starts does not matter**
+
+(2) [Sections 35B to 35F](#LMS841358) apply whether the entity starts to be imprisoned before, at, or after 1 or both of—
+
+- (a) the time when the designation takes effect:
+- (b) the time when the last renewal (if any) of the designation takes effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 35A: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS841358"></a>
+
+#### 35B Certain revocation applications stopped
+
+While the entity is imprisoned, no application for revocation of the designation can be made under [section 34(1)(a) or (b)](#DLM152771) on the ground specified in section 34(3)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 35B: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS841359"></a>
+
+#### 35C Duration of designation extended (3-year period until expiry paused)
+
+(1) While the entity is imprisoned, any incomplete 3-year period, or further 3-year period, under [section 35](#DLM152772), for expiry of the designation, does not run or end.
+
+(2) When the entity ceases to be imprisoned, that period, or further period, resumes, and the designation may expire (if it is not renewed under [section 35](#DLM152772)).
+
+<details><summary>Amendment history</summary>
+
+- Section 35C: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS841360"></a>
+
+#### 35D Periodic review whether designation no longer justified
+
+(1) The Prime Minister must, at least once every 3 years while the entity is imprisoned, review the designation and decide whether it is no longer justified.
+
+(2) The Prime Minister must revoke under this section a designation that they decide under this section is no longer justified (*see also* [sections 23(h)](#DLM152754) and [42](#DLM152780)).
+
+<details><summary>Amendment history</summary>
+
+- Section 35D: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS841361"></a>
+
+#### 35E Periodic review: when designation no longer justified
+
+(1) The Prime Minister may decide a designation is no longer justified under [section 35D](#LMS841360) only if satisfied that none of its effects is necessary or desirable for the prevention, or other suppression, of terrorism.
+
+(2) Subsection (1) applies regardless of whether, at all or any times while imprisoned, the entity is no longer involved in any way in acts of the kind that made, or that would make, the entity eligible for designation under [section 22](#DLM152753).
+
+<details><summary>Amendment history</summary>
+
+- Section 35E: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS841362"></a>
+
+#### 35F Periodic review: procedure
+
+For a review under [section 35D](#LMS841360), the Prime Minister—
+
+- (a) must take reasonable steps to allow the following to make available relevant information:
+  - (i) the entity; and
+  - (ii) a third party with an interest in the designation that, in the Prime Minister’s opinion after having regard to [section 34(2)](#DLM152771), is an interest apart from any interest in common with the public; and
+- (b) must take into account any relevant information made available in response to those steps; and
+- (c) may take into account any other relevant information, including classified security information (*see also* [section 30](#DLM152765)).
+
+<details><summary>Amendment history</summary>
+
+- Section 35F: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS841365"></a>
+
+#### 35G Definition: when entity is imprisoned
+
+**Definition**
+
+(1) For [sections 35A to 35E](#LMS841357), an entity is **imprisoned** only if the entity—
+
+**Prisoner under Corrections Act 2004**
+
+- (a) is in the legal custody under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) of—
+  - (i) the chief executive (as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of that Act); or
+  - (ii) the Commissioner of Police; or
+
+**Arrested and detained or sentenced for armed forces discipline**
+
+- (b) is arrested and detained under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) pending release or trial; or
+- (c) is a service detainee or a service prisoner (as those terms are defined in [section 4](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350828) of the Prisoners' and Victims' Claims Act 2005).
+
+**When entity may be in specified legal custody under Corrections Act 2004**
+
+(2) Subsection (1)(a) applies, without limiting the generality of that provision, if the entity is in the legal custody specified in that provision and—
+
+- (a) is detained for the purposes of any remand pending or during trial or sentence in the District Court or High Court; or
+- (b) is detained in a prison as a young person (aged 17 years), pending hearing in the Youth Court, and under an order made under [section 238(1)(f)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) of the Oranga Tamariki Act 1989; or
+- (c) is serving a sentence of imprisonment (for example, is serving a sentence of imprisonment as a young person—
+  - (i) detained under that sentence in a prison or in a Police jail under [section 34(1) or (2)](../2004/50-corrections-act-2004.md#DLM295439) of the Corrections Act 2004; and so
+  - (ii) not detained under that sentence in a residence under [section 34A(1)](../2004/50-corrections-act-2004.md#DLM5340700) of that Act); or
+- (d) is detained under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) (for example, pending deportation); or
+- (e) is detained under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) (for example, pending the surrender of the entity to the extradition country).
+
+**Meaning of young person**
+
+(3) In this section, **young person** means a young person within the meaning given in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 35G: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+### Classified security information, and notification
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 
 </details>
 
@@ -1674,7 +1841,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 #### 42 Notification of revocation, expiry, or invalidity of designations
 
-(1) If a designation under this Act expires or is revoked or is found to be or to have been invalid, under [section 34](#DLM152771) or [section 35](#DLM152772) or by virtue of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court, the Prime Minister must—
+(1) If a designation under this Act expires or is revoked or is found to be or to have been invalid, under [section 34](#DLM152771), [35](#DLM152772), or [35D](#LMS841360) or by virtue of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court, the Prime Minister must—
 
 - (a) ensure that notice of the revocation or expiry or invalidity is published in the *Gazette* as soon as practicable; and
 - (b) take all reasonable steps to ensure that notice of the revocation or expiry or invalidity is given, in the manner and form required by [section 21(d)](#DLM152751) or [section 23(f)](#DLM152754), to every person and body specified in subsection (2) who is not already aware of it.
@@ -1683,6 +1850,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <details><summary>Amendment history</summary>
 
+- Section 42(1): amended, on 10 May 2023, by [section 9](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766354) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 42(1): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
@@ -2291,7 +2459,7 @@ The following sections of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-
 
 (1) *\[Repealed\]*
 
-(2) The revocation, under [section 34](#DLM152771), of a designation that has been renewed by an order made under [section 35(2)](#DLM152772), does not discharge any order made under [section 55](#DLM153324) against property of the entity who was the subject of the designation.
+(2) The revocation, under [section 34](#DLM152771) or [35D](#LMS841360), of a designation that has been renewed by an order made under [section 35(2)](#DLM152772), does not discharge any order made under [section 55](#DLM153324) against property of the entity who was the subject of the designation.
 
 (3) If an order under [section 55](#DLM153324) in respect of any property is discharged  by a court hearing an appeal, under [section 58](#DLM153327), against the making of the order, the Attorney-General must,—
 
@@ -2313,6 +2481,7 @@ The following sections of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-
 
 - Section 59 heading: amended, on 20 November 2007, by [section 32(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034463) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 59(1): repealed, on 20 November 2007, by [section 32(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034463) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 59(2): amended, on 10 May 2023, by [section 10](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766355) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 59(2): amended, on 20 November 2007, by [section 32(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034463) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 59(3): amended, on 20 November 2007, by [section 32(4)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034463) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 59(5): amended, on 20 November 2007, by [section 32(5)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034463) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
@@ -2768,6 +2937,121 @@ The amendments made by the Amendment Act apply only to conduct after the commenc
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 2: inserted, on 5 October 2021, by [section 35](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479413) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+</details>
+
+<a id="LMS841390"></a>
+
+## Part 2 Provisions relating to Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 10 May 2023, by [section 11(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766356) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS841403"></a>
+
+#### 3 Definitions
+
+In this Part,—
+
+**Amendment Act** means the [Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766322)
+
+**commencement** means the commencement of the Amendment Act
+
+**imprisoned**, in relation to an entity, has the meaning given to it in [section 35G](#LMS841365)
+
+**new sections** means—
+
+- (a) [section 30](#DLM152765) (as amended by the Amendment Act); and
+- (b) [sections 35A to 35G](#LMS841357) (as inserted by the Amendment Act)
+
+**refusal**, of a revocation application, includes, without limitation, a failure or refusal to decide the application
+
+**revocation application** means an application—
+
+- (a) for revocation of the designation of an entity who, at any time or times before the commencement, was for the time being—
+  - (i) the subject of a designation made under [section 22](#DLM152753) as—
+    - (A) a terrorist entity; or
+    - (B) an associated entity; and
+  - (ii) imprisoned; and
+- (b) made under [section 34(1)(a) or (b)](#DLM152771); and
+- (c) made on the ground specified in [section 34(3)(b)](#DLM152771).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 10 May 2023, by [section 11(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766356) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS841404"></a>
+
+#### 4 New sections apply to designations in force after commencement
+
+The new sections apply, after the commencement, to a designation in force after the commencement, regardless of whether the commencement is before, at, or after—
+
+- (a) the time when the designation takes effect:
+- (b) the time when the last renewal (if any) of the designation takes effect:
+- (c) the time when the entity starts to be imprisoned.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 10 May 2023, by [section 11(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766356) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS841405"></a>
+
+#### 5 New sections also apply to revocation applications made, but not withdrawn or determined, before commencement
+
+(1) The new sections also apply, after the commencement, to a revocation application if the application—
+
+- (a) is made before the commencement; and
+- (b) is not withdrawn, or determined, before the commencement.
+
+(2) In particular, after the commencement, [section 35B](#LMS841358) applies to the application as if it were a purported revocation application that—
+
+- (a) was made on or after the commencement; and
+- (b) need not be decided because of [section 35B](#LMS841358).
+
+(3) This clause does not limit how [section 35B](#LMS841358) affects a purported application made on or after the commencement for revocation of the designation of an entity who, at any time or times before, on, or after the commencement, was for the time being—
+
+- (a) the subject of a designation made under [section 22](#DLM152753) as—
+  - (i) a terrorist entity; or
+  - (ii) an associated entity; and
+- (b) imprisoned.
+
+(4) Subclause (3) applies whether the purported application was made—
+
+- (a) under [section 34(1)(a) or (b)](#DLM152771), on the ground specified in section 34(3)(b), and before the [Security Information in Proceedings (Repeals and Amendments) Act 2022](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782027) comes into force; or
+- (b) under section 29C(1)(a) or (b), on the ground specified in section 29C(3)(b), and when or after the [Security Information in Proceedings (Repeals and Amendments) Act 2022](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782027) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 10 May 2023, by [section 11(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766356) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS841407"></a>
+
+#### 6 Validation of pre-commencement refusals of revocation applications
+
+(1) This clause makes valid, from when it was made, a refusal of a revocation application if—
+
+- (a) the application was made, determined, and refused before the commencement; and
+- (b) the refusal is invalid.
+
+(2) This clause applies even if the refusal, its making, or both is or are the subject of any judicial review, or other proceedings before a court,—
+
+- (a) commenced before the commencement; and
+- (b) not finally determined (including any rehearing, retrial, or appeal) before the commencement.
+
+(3) Subclause (2) does not limit subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 10 May 2023, by [section 11(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766356) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 
 </details>
 
@@ -5157,6 +5441,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18): [Part 1](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766334)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [Part 1](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479416)
 
