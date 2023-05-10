@@ -9,11 +9,19 @@ assent: "2022-11-28"
 
 # Security Information in Proceedings Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/71/en/2022-11-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/71/en/2023-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 May 2023
 
 **Assent:** 28 November 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -91,9 +99,9 @@ In this Act, unless the context otherwise requires,—
 **classified security information**, in or in connection with a civil proceeding, has the meaning given by one of the following (whichever is relevant to that proceeding):
 
 - (a) [section 114](../2005/82-overseas-investment-act-2005.md#LMS359060) of the Overseas Investment Act 2005:
-- (b) section 2AA of the Passports Act 1992:
-- (c) section 3A of the Telecommunications (Interception Capability and Security) Act 2013:
-- (d) section 4A of the Terrorism Suppression Act 2002
+- (b) [section 2AA](../1992/92-passports-act-1992.md#LMS924967) of the Passports Act 1992:
+- (c) [section 3A](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#LMS925310) of the Telecommunications (Interception Capability and Security) Act 2013:
+- (d) [section 4A](../2002/34-terrorism-suppression-act-2002.md#LMS925315) of the Terrorism Suppression Act 2002
 
 **closed hearing**, in relation to a specified proceeding, means an oral hearing in the proceeding conducted in the absence of all persons except the following:
 
@@ -112,7 +120,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) any public service agency; and
   - (iii) the New Zealand Defence Force; and
   - (iv) the New Zealand Police; and
-- (b) when used in relation to a non-party disclosure hearing to which section 26B of the Criminal Disclosure Act 2008 applies, also includes a Crown agent (within the meaning of [section 10(1)](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004)
+- (b) when used in relation to a non-party disclosure hearing to which [section 26B](../2008/38-criminal-disclosure-act-2008.md#LMS926178) of the Criminal Disclosure Act 2008 applies, also includes a Crown agent (within the meaning of [section 10(1)](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004)
 
 **designated agency** means the public service agency that is designated by the Prime Minister as responsible for one or both of the following:
 
@@ -168,24 +176,24 @@ In this Act, unless the context otherwise requires,—
 
 **protective order** has the meaning given by [section 31(3)](#LMS498963)
 
-**public service agency** has the meaning given by section 5 of the Public Service Act 2020
+**public service agency** has the meaning given by [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **relevant CSI certification**, in relation to an SI application in respect of a civil proceeding, means the certification described in whichever of the following provisions applies to that proceeding:
 
-- (a) section 114(1)(b) of the Overseas Investment Act 2005:
-- (b) section 2AA(1)(c) of the Passports Act 1992:
-- (c) section 3A(1)(b) of the Telecommunications (Interception Capability and Security) Act 2013:
-- (d) section 4A(1)(b) of the Terrorism Suppression Act 2002
+- (a) [section 114(1)(b)](../2005/82-overseas-investment-act-2005.md#LMS359060) of the Overseas Investment Act 2005:
+- (b) [section 2AA(1)(c)](../1992/92-passports-act-1992.md#LMS924967) of the Passports Act 1992:
+- (c) [section 3A(1)(b)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#LMS925310) of the Telecommunications (Interception Capability and Security) Act 2013:
+- (d) [section 4A(1)(b)](../2002/34-terrorism-suppression-act-2002.md#LMS925315) of the Terrorism Suppression Act 2002
 
 **security clearance** means a New Zealand Government-sponsored national security clearance that allows a person holding that clearance to access security information
 
 **security information** or **SI**, in relation to a proceeding, means—
 
 - (a) classified security information, if one of the following applies to the proceeding:
-  - (i) section 113 of the Overseas Investment Act 2005:
-  - (ii) section 29AB of the Passports Act 1992:
-  - (iii) section 101 of the Telecommunications (Interception Capability and Security) Act 2013:
-  - (iv) section 38 of the Terrorism Suppression Act 2002; and
+  - (i) [section 113](../2005/82-overseas-investment-act-2005.md#LMS359058) of the Overseas Investment Act 2005:
+  - (ii) [section 29AB](../1992/92-passports-act-1992.md#DLM278081) of the Passports Act 1992:
+  - (iii) [section 101](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626118) of the Telecommunications (Interception Capability and Security) Act 2013:
+  - (iv) [section 34](../2002/34-terrorism-suppression-act-2002.md#LMS925757) of the Terrorism Suppression Act 2002; and
 - (b) in any other proceeding, national security information
 
 **security information order** has the meaning given by [section 31](#LMS498963)
@@ -208,11 +216,17 @@ In this Act, unless the context otherwise requires,—
 
 **unsatisfactory conduct** has the meaning given by [section 12](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365712) of the Lawyers and Conveyancers Act 2006.
 
+<details><summary>Amendment history</summary>
+
+- Section 4 **security information** or **SI** paragraph (a)(iv): amended, on 10 May 2023, by [section 13](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS811091) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
 <a id="LMS417850"></a>
 
 #### 5 Transitional, savings, and related provisions
 
-The transitional, savings, and related provisions set out in Schedule 1 have effect according to their terms.
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS418142) have effect according to their terms.
 
 <a id="LMS417851"></a>
 
@@ -224,7 +238,7 @@ This Act binds the Crown.
 
 #### 7 Act does not apply to proceedings under Immigration Act 2009
 
-This Act does not apply in relation to a proceeding under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) that is a proceeding involving classified information within the meaning of section 7 of that Act.
+This Act does not apply in relation to a proceeding under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) that is a proceeding involving classified information within the meaning of [section 7](../2009/51-immigration-act-2009.md#DLM1440582) of that Act.
 
 <a id="LMS417903"></a>
 
@@ -254,9 +268,9 @@ This Act does not apply in relation to a proceeding under the [Immigration Act 2
 
 **Criminal proceedings: national security information**
 
-- (b) a non-party disclosure hearing to which section 26B of the Criminal Disclosure Act 2008 applies:
-- (c) the hearing of an application to which section 30A of the Criminal Disclosure Act 2008 applies:
-- (d) the hearing of an application referred to in [section 78(2A)](../2011/81-criminal-procedure-act-2011.md#DLM3360141) or [101(2A)](../2011/81-criminal-procedure-act-2011.md#DLM3360164), or made under section 113A, of the Criminal Procedure Act 2011:
+- (b) a non-party disclosure hearing to which [section 26B](../2008/38-criminal-disclosure-act-2008.md#LMS926178) of the Criminal Disclosure Act 2008 applies:
+- (c) the hearing of an application to which [section 30A](../2008/38-criminal-disclosure-act-2008.md#LMS926197) of the Criminal Disclosure Act 2008 applies:
+- (d) the hearing of an application referred to in [section 78(2A)](../2011/81-criminal-procedure-act-2011.md#DLM3360141) or [101(2A)](../2011/81-criminal-procedure-act-2011.md#DLM3360164), or made under [section 113A](../2011/81-criminal-procedure-act-2011.md#LMS925686), of the Criminal Procedure Act 2011:
 
 **Special procedures order: national security information or classified security information**
 
@@ -270,7 +284,7 @@ This Act does not apply in relation to a proceeding under the [Immigration Act 2
 
 (2) The court may make a special procedures order in connection with the following proceedings:
 
-- (a) a civil proceeding to which an SI application relates (*see* [section 36](#LMS498659), under which the court may make a special procedures order when making a security information order in determining an SI application, after considering the matters set out in section 38), or an appeal from that proceeding:
+- (a) a civil proceeding to which an SI application relates (*see* [section 36](#LMS498659), under which the court may make a special procedures order when making a security information order in determining an SI application, after considering the matters set out in [section 38](#LMS460902)), or an appeal from that proceeding:
 - (b) an application to the court for judicial review of the issue of an NSI certificate, or an appeal from an interlocutory or a final order made in respect of that application:
 - (c) an appeal to the court from a decision made by another authorised court in a specified proceeding set out in [section 8(3)](#LMS417858).
 
@@ -296,7 +310,7 @@ This Act does not apply in relation to a proceeding under the [Immigration Act 2
 
 (2) Any person not excluded from a hearing must ensure that the confidentiality of the security information considered in the hearing remains protected.
 
-1992 No 92 [s 29AB(1](../1992/92-passports-act-1992.md#DLM278081)); 2002 No 34 [s 38(3)(b)](../2002/34-terrorism-suppression-act-2002.md#DLM152775); 2005 No 82 [s 123(2)(b)](../2005/82-overseas-investment-act-2005.md#LMS359084); 2013 No 91 [s 111(2)(b)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178177)
+1992 No 92 [s 29AB(1)](../1992/92-passports-act-1992.md#DLM278081); 2002 No 34 [s 38(3)(b)](../2002/34-terrorism-suppression-act-2002.md#DLM152775); 2005 No 82 [s 123(2)(b)](../2005/82-overseas-investment-act-2005.md#LMS359084); 2013 No 91 [s 111(2)(b)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178177)
 
 <a id="LMS417866"></a>
 
@@ -309,7 +323,7 @@ This Act does not apply in relation to a proceeding under the [Immigration Act 2
 - (a) any special advocate appointed to act on behalf of a non-Crown party to the specified proceeding; and
 - (b) any special adviser appointed for the purposes of advising the court in relation to the specified proceeding.
 
-(3) However, the Crown is not required to give access to the security information to the special advocate or special adviser if, or to the extent that, the court is satisfied that withholding the information from the special advocate or special adviser would not have any unfairly prejudicial effect on the party or the proceeding (for example, because the information is not admissible under the Evidence Act 2006).
+(3) However, the Crown is not required to give access to the security information to the special advocate or special adviser if, or to the extent that, the court is satisfied that withholding the information from the special advocate or special adviser would not have any unfairly prejudicial effect on the party or the proceeding (for example, because the information is not admissible under the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462)).
 
 (4) *See* [sections 21](#LMS417882), [22](#LMS417885), and [26](#LMS417896), which deal with the obligations of special advocates and special advisers to keep the confidentiality of the security information protected.
 
@@ -571,11 +585,17 @@ The designated agency must meet out of money appropriated by Parliament for the 
 This Part applies in relation to the following civil proceedings:
 
 - (a) a civil proceeding described in one of the following, in which the Crown proposes to present classified security information:
-  - (i) section 113(1) of the Overseas Investment Act 2005:
-  - (ii) section 29AA(1) of the Passports Act 1992:
-  - (iii) section 101(1) of the Telecommunications (Interception Capability and Security) Act 2013:
-  - (iv) section 38(1) of the Terrorism Suppression Act 2002:
+  - (i) [section 113(1)](../2005/82-overseas-investment-act-2005.md#LMS359058) of the Overseas Investment Act 2005:
+  - (ii) [section 29AA(1)](../1992/92-passports-act-1992.md#DLM278078) of the Passports Act 1992:
+  - (iii) [section 101(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626118) of the Telecommunications (Interception Capability and Security) Act 2013:
+  - (iv) [section 34(1)](../2002/34-terrorism-suppression-act-2002.md#LMS925757) of the Terrorism Suppression Act 2002:
 - (b) any civil proceeding in which NSI is or may be at issue in the proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(a)(iv): editorial change made by the PCO, on 8 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS461012"></a>
 
@@ -818,10 +838,10 @@ The Attorney-General may intervene in any civil proceeding in relation to matter
 
 (1) Any general practices and procedures that are in force immediately before the commencement of [section 28](#LMS417900) under any of the following provisions are to continue in force, with any necessary modifications, as if the general practices and procedures had been agreed under that provision:
 
-- (a) section 125 of the Overseas Investment Act 2005:
-- (b) section 29AC of the Passports Act 1992:
-- (c) section 113 of the Telecommunications (Interception Capability and Security) Act 2013:
-- (d) section 40 of the Terrorism Suppression Act 2002.
+- (a) [section 125](../2005/82-overseas-investment-act-2005.md#LMS359904) of the Overseas Investment Act 2005:
+- (b) [section 29AC](../1992/92-passports-act-1992.md#DLM278083) of the Passports Act 1992:
+- (c) [section 113](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178178) of the Telecommunications (Interception Capability and Security) Act 2013:
+- (d) [section 40](../2002/34-terrorism-suppression-act-2002.md#DLM152778) of the Terrorism Suppression Act 2002.
 
 (2) The general practices and procedures referred to in subclause (1) may be revoked or replaced by general practices and procedures agreed to under [section 28](#LMS417900).
 
@@ -843,12 +863,22 @@ The Attorney-General may intervene in any civil proceeding in relation to matter
 
 ![Overview of SI application process](71-security-information-in-proceedings-act-2022/secinfsch2g1.v6.jpg)
 
-**Legislative history**
+**Notes**
 
-2022-11-15 Divided from Security Information in Proceedings Legislation Bill (Bill 97–2) as Bill 97–3A
+### 1 General
 
-2022-11-22 Third reading
+This is a consolidation of the Security Information in Proceedings Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-11-28 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18): [section 13](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS811091)
