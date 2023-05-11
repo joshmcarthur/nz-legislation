@@ -10,9 +10,9 @@ gazetted: "2019-01-24"
 
 # Judicial Officers Superannuation Determination 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/5/en/2022-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/5/en/2023-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2022
+**Version as at:** 11 May 2023
 
 **Former title:** Judicial Superannuation Determination 2019
 
@@ -127,6 +127,7 @@ This determination applies to the following judicial officers:
 - (b) the following persons are not entitled to a superannuation subsidy under this determination:
   - (i) a former coroner appointed under [section 103(5)](../../../act/public/2006/38-coroners-act-2006.md#DLM377850) of the Coroners Act 2006; and
   - (ii) a relief coroner appointed under [section 104](../../../act/public/2006/38-coroners-act-2006.md#DLM377853) of the Coroners Act 2006; and
+  - (iia) an associate coroner appointed under [section 104A](../../../act/public/2006/38-coroners-act-2006.md#LMS833293) of the Coroners Act 2006; and
   - (iii) an appointed Judge of the Court Martial Appeal Court appointed in an acting, fixed-term, or temporary capacity; and
   - (iv) the Chief Judge or any other Judge of the Court Martial appointed in an acting, fixed-term, or temporary capacity.
 
@@ -136,6 +137,7 @@ This determination applies to the following judicial officers:
 
 - Clause 5: replaced (with effect on 1 January 2020), on 5 March 2020, by [clause 7](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320375) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
 - Clause 5(1)(ab): replaced (with effect on 1 October 2021), on 24 March 2022, by [clause 4(1)](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658476) of the Judicial Officers Superannuation Amendment Determination 2022 (SL 2022/78).
+- Clause 5(2)(b)(iia): inserted (with effect on 11 April 2023), on 11 May 2023, by [clause 4](../2023/76-judicial-officers-superannuation-amendment-determination-2023.md#LMS839119) of the Judicial Officers Superannuation Amendment Determination 2023 (SL 2023/76).
 - Clause 5(2)(b)(iii): replaced (with effect on 1 October 2021), on 24 March 2022, by [clause 4(2)](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658476) of the Judicial Officers Superannuation Amendment Determination 2022 (SL 2022/78).
 - Clause 5(2)(b)(iv): replaced (with effect on 1 October 2021), on 24 March 2022, by [clause 4(2)](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658476) of the Judicial Officers Superannuation Amendment Determination 2022 (SL 2022/78).
 - Clause 5(3): revoked (with effect on 1 October 2021), on 24 March 2022, by [clause 4(3)](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658476) of the Judicial Officers Superannuation Amendment Determination 2022 (SL 2022/78).
@@ -217,6 +219,7 @@ Len Cook,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Judicial Officers Superannuation Amendment Determination 2023**
 - **Judicial Officers Superannuation Amendment Determination 2022**
 - **Judicial Officers Superannuation Amendment Determination (No 2) 2020**
 - **Judicial Officers Superannuation Amendment Determination 2020**
@@ -239,6 +242,7 @@ The Authority sought and received advice from an independent firm of actuaries w
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Judicial Officers Superannuation Amendment Determination 2023**
 - **Judicial Officers Superannuation Amendment Determination 2022**
 - **Judicial Officers Superannuation Amendment Determination (No 2) 2020**
 - **Judicial Officers Superannuation Amendment Determination 2020**
@@ -264,6 +268,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Judicial Officers Superannuation Amendment Determination 2023](../2023/76-judicial-officers-superannuation-amendment-determination-2023.md#LMS839113) (SL 2023/76)
 
 [Judicial Officers Superannuation Amendment Determination 2022](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658470) (SL 2022/78)
 
