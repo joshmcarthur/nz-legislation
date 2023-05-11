@@ -10,7 +10,13 @@ gazetted: "2022-11-10"
 
 # Judicial Officers Salaries and Allowances (2022/23) Determination 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/288-judicial-officers-salaries-and-allowances-2022-23-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/288-judicial-officers-salaries-and-allowances-2022-23-determination-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/288-judicial-officers-salaries-and-allowances-2022-23-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/288/en/2022-11-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/288-judicial-officers-salaries-and-allowances-2022-23-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/288-judicial-officers-salaries-and-allowances-2022-23-determination-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/288-judicial-officers-salaries-and-allowances-2022-23-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/288/en/2023-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 11 May 2023
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This determination is made by the Remuneration Authority under [sections 12B(1)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) and [19](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16167) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636).
 
@@ -128,19 +134,25 @@ In [clauses 9](#LMS770954) and [10](#LMS770955), unless the context otherwise re
 
 In [clauses 12](#LMS770958) and [13](#LMS770959), unless the context otherwise requires, **Coroner**—
 
-- (a) means a person holding office under any of [sections 103](../../../act/public/2006/38-coroners-act-2006.md#DLM377850), [104](../../../act/public/2006/38-coroners-act-2006.md#DLM377853), [105](../../../act/public/2006/38-coroners-act-2006.md#DLM377856), and [105A](../../../act/public/2006/38-coroners-act-2006.md#DLM6907534) of the Coroners Act 2006; but
+- (a) means a person holding office under any of [sections 103](../../../act/public/2006/38-coroners-act-2006.md#DLM377850), [104](../../../act/public/2006/38-coroners-act-2006.md#DLM377853), [104A](../../../act/public/2006/38-coroners-act-2006.md#LMS833293), [105](../../../act/public/2006/38-coroners-act-2006.md#DLM377856), and [105A](../../../act/public/2006/38-coroners-act-2006.md#DLM6907534) of the Coroners Act 2006; but
 - (b) does not include a person who, under [section 22(a)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016, is a Coroner by virtue of holding office as a District Court Judge.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(a): amended (with effect on 11 April 2023), on 11 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/75-judicial-officers-salaries-and-allowances-2022-23-amendment-determination-2023.md) of the Judicial Officers Salaries and Allowances (2022/23) Amendment Determination 2023 (SL 2023/75).
+
+</details>
 
 <a id="LMS770958"></a>
 
-#### 12 Salaries of Chief Coroner, Deputy Chief Coroner, Coroner, and Relief Coroner
+#### 12 Salaries of Chief Coroner, Deputy Chief Coroner, Coroner, Relief Coroner, and Associate Coroner
 
 (1) The salary payable to a Chief Coroner must be paid at the rate set out in [Part 3](#LMS770967) of the Schedule, but, if the Chief Coroner is also a District Court Judge, the Chief Coroner must be paid the higher of the following:
 
 - (a) the salary payable to a Chief Coroner set out in [Part 3](#LMS770967) of the Schedule; and
 - (b) the salary payable to a District Court Judge set out in the [Part 1](#LMS770963) of the Schedule.
 
-(2) The salaries payable to a Deputy Chief Coroner, Coroner, and Relief Coroner must be paid at the rates set out in [Part 3](#LMS770967) of the Schedule.
+(2) The salaries payable to a Deputy Chief Coroner, Coroner, Relief Coroner, and Associate Coroner must be paid at the rates set out in [Part 3](#LMS770967) of the Schedule.
 
 (3) If a Chief Coroner or Deputy Chief Coroner ceases to hold that office but continues to hold office as a Coroner, their salary and allowances must be reduced by the amount of any salary or allowances received solely because of their being a Chief Coroner or Deputy Chief Coroner.
 
@@ -150,11 +162,32 @@ In [clauses 12](#LMS770958) and [13](#LMS770959), unless the context otherwise r
 - (b) any additional payment under this subclause; and
 - (c) any superannuation subsidy (inclusive of any tax liability) that the Relief Coroner is entitled to be paid by the Crown otherwise than under the [Judicial Officers Superannuation Determination 2019](../2019/5-judicial-superannuation-determination-2019.md#LMS148091).
 
+(5) An Associate Coroner appointed under [section 104A](../../../act/public/2006/38-coroners-act-2006.md#LMS833293) of the Coroners Act 2006 is entitled to an additional payment of up to $6,000 per annum by way of salary, in recognition of the fact that an Associate Coroner is not entitled to receive superannuation contributions under the [Judicial Officers Superannuation Determination 2019](../2019/5-judicial-superannuation-determination-2019.md#LMS148091), provided that the annual sum of the following amounts does not exceed $206,000:
+
+- (a) the salary payable under subclause (2); and
+- (b) any additional payment under this subclause; and
+- (c) any superannuation subsidy (inclusive of any tax liability) that the Associate Coroner is entitled to be paid by the Crown otherwise than under the [Judicial Officers Superannuation Determination 2019](../2019/5-judicial-superannuation-determination-2019.md#LMS148091).
+
+<details><summary>Amendment history</summary>
+
+- Clause 12 heading: amended (with effect on 11 April 2023), on 11 May 2023, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/75-judicial-officers-salaries-and-allowances-2022-23-amendment-determination-2023.md) of the Judicial Officers Salaries and Allowances (2022/23) Amendment Determination 2023 (SL 2023/75).
+- Clause 12(2): amended (with effect on 11 April 2023), on 11 May 2023, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/75-judicial-officers-salaries-and-allowances-2022-23-amendment-determination-2023.md) of the Judicial Officers Salaries and Allowances (2022/23) Amendment Determination 2023 (SL 2023/75).
+- Clause 12(5): inserted (with effect on 11 April 2023), on 11 May 2023, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/75-judicial-officers-salaries-and-allowances-2022-23-amendment-determination-2023.md) of the Judicial Officers Salaries and Allowances (2022/23) Amendment Determination 2023 (SL 2023/75).
+
+</details>
+
 <a id="LMS770959"></a>
 
-#### 13 Allowance of Chief Coroner, Deputy Chief Coroner, Coroner, and Relief Coroner
+#### 13 Allowance of Chief Coroner, Deputy Chief Coroner, Coroner, Relief Coroner, and Associate Coroner
 
-The Chief Coroner, the Deputy Chief Coroner, each Coroner, and each Relief Coroner appointed by the Chief Coroner to act as National Duty Coroner must be paid a taxable allowance at the rate of $11,420 per annum, in recognition of the fact that each is, from time to time, rostered to act as National Duty Coroner.
+The Chief Coroner, the Deputy Chief Coroner, each Coroner, each Relief Coroner, and each Associate Coroner appointed by the Chief Coroner to act as National Duty Coroner must be paid a taxable allowance at the rate of $11,420 per annum, in recognition of the fact that each is, from time to time, rostered to act as National Duty Coroner.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13 heading: amended (with effect on 11 April 2023), on 11 May 2023, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/75-judicial-officers-salaries-and-allowances-2022-23-amendment-determination-2023.md) of the Judicial Officers Salaries and Allowances (2022/23) Amendment Determination 2023 (SL 2023/75).
+- Clause 13: amended (with effect on 11 April 2023), on 11 May 2023, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/75-judicial-officers-salaries-and-allowances-2022-23-amendment-determination-2023.md) of the Judicial Officers Salaries and Allowances (2022/23) Amendment Determination 2023 (SL 2023/75).
+
+</details>
 
 <a id="LMS770960"></a>
 
@@ -214,14 +247,23 @@ Deemed to have come into force on 1 October 2022 (see clause 2)
 
 <a id="LMS770967"></a>
 
-## Part 3 Salaries payable to Coroners on and after 1 October 2022
+## Part 3 Salaries payable to Coroners
 
-| **Judicial officer** | **Yearly rate of salary payable on and after 1 October 2022 ($)** |
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3: replaced (with effect on 11 April 2023), on 11 May 2023, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/75-judicial-officers-salaries-and-allowances-2022-23-amendment-determination-2023.md) of the Judicial Officers Salaries and Allowances (2022/23) Amendment Determination 2023 (SL 2023/75).
+
+</details>
+
+| **Judicial officer** | **Yearly rate of salary ($)** |
 | --- | --- |
+|  | *Salary payable on and after 1 October 2022* |
 | Chief Coroner | 380,400 |
 | Deputy Chief Coroner | 345,100 |
 | Coroner | 333,300 |
 | Relief Coroner | 333,300 |
+|  | *Salary payable on and after 11 April 2023* |
+| Associate Coroner | 200,000 |
 
 Dated at Wellington this 4th day of November 2022.
 
@@ -234,6 +276,10 @@ Vern Walsh,<br>Member.
 <a id="LMS770969"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Judicial Officers Salaries and Allowances (2022/23) Amendment Determination 2023**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -255,6 +301,30 @@ After carefully considering the criteria listed in the [Remuneration Authority A
 
 This determination is for the year commencing 1 October 2022. The determination could not be finalised earlier because a number of benches had asked for and were granted an extension to the deadline for the receipt of their submissions.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Judicial Officers Salaries and Allowances (2022/23) Amendment Determination 2023**
+
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 November 2022.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Judicial Officers Salaries and Allowances (2022/23) Determination 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Judicial Officers Salaries and Allowances (2022/23) Amendment Determination 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/75-judicial-officers-salaries-and-allowances-2022-23-amendment-determination-2023.md) (SL 2023/75)
