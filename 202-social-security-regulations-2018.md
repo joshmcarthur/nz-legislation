@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2023-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2023
+**Version as at:** 12 May 2023
 
 Patsy Reddy, Governor-General
 
@@ -7150,6 +7150,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 | 26 | An MSD lump sum payment and any income to which [clause 54](#LMS266003) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 27 | A lump sum residential care subsidy refund and any income to which [clause 56](#LMS505895) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 28 | A cost of living payment to which [clause 58](#LMS96394) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 29 | A Kāinga Ora energy subsidy to which [clause 60](#LMS96399) applies | Not income for the person in relation to whom the subsidy was paid |  |
 
 <details><summary>Amendment history</summary>
 
@@ -7163,6 +7164,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 - Schedule 8 clause 4 item 26: inserted, on 17 October 2019, by [regulation 4(4)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
 - Schedule 8 clause 4 item 27: inserted, on 11 June 2021, by [regulation 4(4)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
 - Schedule 8 clause 4 item 28: inserted, on 1 August 2022, by [regulation 4(4)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
+- Schedule 8 clause 4 item 29: inserted, on 12 May 2023, by [regulation 4(1)](../2023/63-social-security-cash-assets-and-income-exemptionskainga-ora-energy-subsidy.md#LMS836549) of the Social Security (Cash Assets and Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/63).
 
 </details>
 
@@ -8208,6 +8210,40 @@ This clause applies to a cost of living payment made to a person.
 
 </details>
 
+<a id="LMS843518"></a>
+
+## Part 34 Kāinga Ora energy subsidies
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 34: inserted, on 12 May 2023, by [regulation 4(2)](../2023/63-social-security-cash-assets-and-income-exemptionskainga-ora-energy-subsidy.md#LMS836549) of the Social Security (Cash Assets and Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/63).
+
+</details>
+
+<a id="LMS843520"></a>
+
+#### 59 Interpretation
+
+In this Part, **Kāinga Ora energy subsidy** means a subsidy paid by Kāinga Ora to an energy retailer for the supply of electricity to a person residing in Kāinga Ora housing (as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 59: inserted, on 12 May 2023, by [regulation 4(2)](../2023/63-social-security-cash-assets-and-income-exemptionskainga-ora-energy-subsidy.md#LMS836549) of the Social Security (Cash Assets and Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/63).
+
+</details>
+
+<a id="LMS843522"></a>
+
+#### 60 Energy subsidy
+
+This clause applies to a Kāinga Ora energy subsidy.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 60: inserted, on 12 May 2023, by [regulation 4(2)](../2023/63-social-security-cash-assets-and-income-exemptionskainga-ora-energy-subsidy.md#LMS836549) of the Social Security (Cash Assets and Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/63).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -8231,6 +8267,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Cash Assets and Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023](../2023/63-social-security-cash-assets-and-income-exemptionskainga-ora-energy-subsidy.md#LMS836542) (SL 2023/63)
 
 [Social Security Amendment Regulations 2023](../2023/37-social-security-amendment-regulations-2023.md#LMS821707) (SL 2023/37)
 
