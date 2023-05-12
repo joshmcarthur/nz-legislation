@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2023-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2023
+**Version as at:** 12 May 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -129,6 +129,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **independent circumstances grant** means an independent circumstances grant continued by [regulation 3(b)](#DLM259987)
 
+**Kāinga Ora energy subsidy** means a subsidy paid by Kāinga Ora to an energy retailer for the supply of electricity to a person residing in Kāinga Ora housing (as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992)
+
 **living with a parent** has the same meaning as in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **married**—
@@ -200,7 +202,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (e) does not include income from work that is a pre-requisite to a course; and
 - (f) does not include any financial assistance received by the student under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989; and
 - (g) does not include any Christchurch mosques attack support payment received by the student; and
-- (h) does not include any cost of living payment received by the student
+- (h) does not include any cost of living payment received by the student; and
+- (i) does not include a Kāinga Ora energy subsidy paid in relation to the student
 
 **predecessor in title**, in relation to Health New Zealand, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
@@ -272,7 +275,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (e) does not include income from work that is a pre-requisite to a course; and
 - (f) does not include any financial assistance received by the spouse or partner under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989; and
 - (g) does not include any Christchurch mosques attack support payment received by the spouse or partner; and
-- (h) does not include any cost of living payment received by the spouse or partner
+- (h) does not include any cost of living payment received by the spouse or partner; and
+- (i) does not include a Kāinga Ora energy subsidy paid in relation to the spouse or partner
 
 **spouse**, in relation to an applicant, means a person who is legally married to that applicant if—
 
@@ -347,6 +351,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **income limit**: revoked, on 1 September 2005, by [regulation 4(a)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 - Regulation 2(1) **income year**: revoked, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Regulation 2(1) **Kāinga Ora energy subsidy**: inserted, on 12 May 2023, by [regulation 4(1)](../2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md#LMS836872) of the Student Allowances (Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/64).
 - Regulation 2(1) **living with a parent**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **married**: substituted, on 7 October 2004, by [regulation 3(2)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **merit grant**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -382,6 +387,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **personal income** paragraph (f): inserted, on 13 December 2019, by [regulation 4(2)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **personal income** paragraph (g): inserted, on 21 September 2020, by [regulation 4(2)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 2(1) **personal income** paragraph (h): inserted, on 1 August 2022, by [regulation 4(2)](../2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md#LMS699292) of the Student Allowances (Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/184).
+- Regulation 2(1) **personal income** paragraph (i): inserted, on 12 May 2023, by [regulation 4(2)](../2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md#LMS836872) of the Student Allowances (Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/64).
 - Regulation 2(1) **predecessor in title**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **programme**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
@@ -414,6 +420,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner’s income** paragraph (f): inserted, on 13 December 2019, by [regulation 4(4)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **spousal or partner’s income** paragraph (g): inserted, on 21 September 2020, by [regulation 4(3)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 2(1) **spousal or partner’s income** paragraph (h): inserted, on 1 August 2022, by [regulation 4(3)](../2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md#LMS699292) of the Student Allowances (Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/184).
+- Regulation 2(1) **spousal or partner’s income** paragraph (i): inserted, on 12 May 2023, by [regulation 4(3)](../2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md#LMS836872) of the Student Allowances (Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/64).
 - Regulation 2(1) **spouse**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(5)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
@@ -2286,6 +2293,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Student Allowances (Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023](../2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md#LMS836862) (SL 2023/64)
+
 [Student Allowances Amendment Regulations 2023](../2023/40-student-allowances-amendment-regulations-2023.md#LMS821810) (SL 2023/40)
 
 Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
@@ -2350,7 +2359,7 @@ Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
 
-[Student Allowances Amendment Regulations (No 2) 2007](../2007/253-student-allowances-amendment-regulations-no-2-2007.md#DLM972178) (SR 2007/253).
+[Student Allowances Amendment Regulations (No 2) 2007](../2007/253-student-allowances-amendment-regulations-no-2-2007.md#DLM972178) (SR 2007/253)
 
 [Student Allowances Amendment Regulations (No 4) 2006](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421613) (SR 2006/379)
 
