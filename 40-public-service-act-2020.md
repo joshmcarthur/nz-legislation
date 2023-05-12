@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2023-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 12 May 2023
 
 **Assent:** 6 August 2020
 
@@ -2813,6 +2813,7 @@ The Treasury
 |  |  | Ministry of Transport |  |
 |  |  | New Zealand Customs Service |  |
 | Climate Change Chief Executives Board |  | Department of Conservation | Ministry for the Environment |
+|  | Department of Internal Affairs |  |  |
 |  | Ministry of Business, Innovation, and Employment |  |  |
 |  |  | Ministry for the Environment |  |
 |  |  | Ministry of Foreign Affairs and Trade |  |
@@ -2820,6 +2821,7 @@ The Treasury
 |  |  | Ministry for Primary Industries |  |
 |  |  | Ministry of Social Development |  |
 |  |  | Ministry of Transport |  |
+|  |  | National Emergency Management Agency |  |
 |  |  | The Treasury |  |
 | Digital Executive Board |  | Department of Internal Affairs | Department of Internal Affairs |
 |  |  | Department of the Prime Minister and Cabinet |  |
@@ -2848,6 +2850,7 @@ The Treasury
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 3: amended, on 12 May 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md#LMS819862) of the Public Service (Climate Change Chief Executives Board) Order 2023 (SL 2023/51).
 - Schedule 2 Part 3: amended, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/227-public-service-digital-executive-board-order-2022.md#LMS726961) of the Public Service (Digital Executive Board) Order 2022 (SL 2022/227).
 - Schedule 2 Part 3: amended, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/197-public-service-climate-change-chief-executives-board-order-2022.md#LMS706231) of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
 - Schedule 2 Part 3: amended, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635892) of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
@@ -4127,6 +4130,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Service (Climate Change Chief Executives Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md#LMS819855) (SL 2023/51)
 
 [Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/32-public-service-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) (SL 2023/32)
 
