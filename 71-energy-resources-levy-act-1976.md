@@ -9,9 +9,9 @@ assent: "1976-12-07"
 
 # Energy Resources Levy Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/71-energy-resources-levy-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/71/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/71-energy-resources-levy-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/71/en/2023-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 20 May 2023
 
 **Assent:** 7 December 1976
 
@@ -90,6 +90,18 @@ This Act may be cited as the Energy Resources Levy Act 1976.
 - Section 2(1) **New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **New Zealand**: amended, on 1 October 1977, pursuant to [section 33(2)(b)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
 - Section 2(1) **Secretary**: substituted, on 2 January 1990, by [section 5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
+
+</details>
+
+<a id="LMS845897"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS845907) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 20 May 2023, by [section 4](../2023/22-energy-resources-levy-amendment-act-2023.md#LMS844066) of the Energy Resources Levy Amendment Act 2023 (2023 No 22).
 
 </details>
 
@@ -182,9 +194,12 @@ provided that no such rate may be increased under this subsection to such an ext
 - (a) where the total energy content of all natural gas that is produced during a particular month and the levy on which would be payable by the same person does not exceed 50 gigajoules, no levy shall be payable on that natural gas:
 - (b) where the total weight of all coal that is produced during a particular month and the levy on which would be payable by the same person does not exceed 10 tonnes, no levy shall be payable on that coal.
 
+(3) The exemption in subsection (1)(a) does not apply to any natural gas produced from any land to which a licence relates if the licence was granted in relation to a discovery of natural gas made before 1 January 1986 (even if the licence was extended on or after that date).
+
 <details><summary>Amendment history</summary>
 
 - Section 6(1): substituted (with effect on 1 January 1986), on 28 September 1993, by section 2(1) of the Energy Resources Levy Amendment Act 1993 (1993 No 145).
+- Section 6(3): inserted, on 20 May 2023, by [section 5](../2023/22-energy-resources-levy-amendment-act-2023.md#LMS844067) of the Energy Resources Levy Amendment Act 2023 (2023 No 22).
 
 </details>
 
@@ -813,6 +828,71 @@ provided that this subsection shall not require the retention of any books and d
 
 *\[Repealed\]*
 
+<a id="LMS845907"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2A](#LMS845897)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 22 May 2023, by [section 6](../2023/22-energy-resources-levy-amendment-act-2023.md#LMS844069) of the Energy Resources Levy Amendment Act 2023 (2023 No 22).
+
+</details>
+
+<a id="LMS845906"></a>
+
+## Part 1 Provisions relating to Energy Resources Levy Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 22 May 2023, by [section 6](../2023/22-energy-resources-levy-amendment-act-2023.md#LMS844069) of the Energy Resources Levy Amendment Act 2023 (2023 No 22).
+
+</details>
+
+<a id="LMS845903"></a>
+
+#### 1 Meaning of commencement date
+
+In this schedule, **commencement date** means the date on which the amendment to [section 6](#DLM439855) of this Act was made by [section 5](../2023/22-energy-resources-levy-amendment-act-2023.md#LMS844067) of the Energy Resources Levy Amendment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 22 May 2023, by [section 6](../2023/22-energy-resources-levy-amendment-act-2023.md#LMS844069) of the Energy Resources Levy Amendment Act 2023 (2023 No 22).
+
+</details>
+
+<a id="LMS845904"></a>
+
+#### 2 Amended section 6 does not apply retrospectively
+
+[Section 6(3)](#DLM439855), as inserted by [section 5](../2023/22-energy-resources-levy-amendment-act-2023.md#LMS844067) of the Energy Resources Levy Amendment Act 2023, applies to natural gas produced on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 22 May 2023, by [section 6](../2023/22-energy-resources-levy-amendment-act-2023.md#LMS844069) of the Energy Resources Levy Amendment Act 2023 (2023 No 22).
+
+</details>
+
+<a id="LMS845905"></a>
+
+#### 3 Validation of levy payments made before commencement date
+
+(1) This clause applies if, before the commencement date,—
+
+- (a) a levy was paid on natural gas; and
+- (b) the exemption in [section 6(1)(a)](#DLM439855) applied or might have applied to that natural gas.
+
+(2) The levy was properly payable by the person who paid it.
+
+(3) Money received by the Secretary in payment of the levy is and always has been lawfully collected and applied.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 22 May 2023, by [section 6](../2023/22-energy-resources-levy-amendment-act-2023.md#LMS844069) of the Energy Resources Levy Amendment Act 2023 (2023 No 22).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -830,6 +910,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Energy Resources Levy Amendment Act 2023](../2023/22-energy-resources-levy-amendment-act-2023.md#LMS844079) (2023 No 22)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
