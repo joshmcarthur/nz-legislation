@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2023
+**Version as at:** 26 May 2023
 
 Patsy Reddy, Governor-General
 
@@ -5258,7 +5258,7 @@ The project will occur at—
 
 #### 6 Further information to be submitted
 
-The following information must be submitted to the panel with any consent application or notice of requirement relating to the project (in addition to the information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) or [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+The following information must be submitted to the panel with any consent application or notice of requirement relating to the project (in addition to the information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) or [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6of the Act):
 
 - (a) an archaeological assessment of the project site:
 - (b) a transport assessment, including an assessment of the impact of the project on the local transport network and the likely demand for parking:
@@ -13746,6 +13746,322 @@ The Minister has accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS849619"></a>
+
+## Schedule 72 Holly Lea Village—Buildings D and E
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 72: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849605"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849607"></a>
+
+#### 1 Name of project
+
+The name of the project is Holly Lea Village—Buildings D and E (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 72 clause 1: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849608"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Holly Lea Village Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 72 clause 2: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849609"></a>
+
+#### 3 Description of project
+
+The scope of the project is to do the following at the retirement village known as Holly Lea Village in Fendalton, Christchurch:
+
+- (a) construct a 3-storey building that contains approximately 10 independent living units, and staff and administrative areas:
+- (b) construct a 3-storey building that contains approximately 22 independent living units:
+- (c) carry out landscaping and planting:
+- (d) construct or install infrastructure or structures associated with the 2 new buildings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 72 clause 3: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849610"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) demolishing infrastructure or structures:
+- (b) carrying out earthworks (including earthworks within a natural watercourse):
+- (c) constructing buildings:
+- (d) discharging stormwater (which may contain contaminants) onto land or into water:
+- (e) taking and diverting groundwater and discharging it onto land or into water:
+- (f) installing structures within a natural watercourse:
+- (g) landscaping and planting:
+- (h) constructing or installing infrastructure or structures, including—
+  - (i) private accessways for vehicles; and
+  - (ii) car parking areas; and
+  - (iii) infrastructure for three waters services:
+- (i) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (h); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS848675) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 72 clause 4: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849611"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur in Fendalton, Christchurch at—
+
+- (a) 19, 19A, and 21 Tui Street; and
+- (b) 121 and 123 Fendalton Road; and
+- (c) 2 and 8 Heathfield Avenue.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 72 clause 5: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849612"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Minister for Seniors:
+- (b) Mahaanui Kurataiao Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 72 clause 6: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849613"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 72 clause 7: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849614"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849615"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister for Seniors:
+- Christchurch City Council:
+- Canterbury Regional Council (also known as Environment Canterbury).
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 108 full-time equivalent jobs (**FTE jobs)** per year over a 3-year construction period and 8 ongoing FTE jobs once the new buildings are operational; and
+  - it has the potential to increase housing supply through the construction of approximately 32 residential units that are independent living units; and
+  - it has the potential to contribute to a well-functioning urban environment through the construction of residential units within walkable distance of public rapid transit services; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+<a id="LMS849662"></a>
+
+## Schedule 73 Man Street Hotel—Queenstown
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 73: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849648"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849650"></a>
+
+#### 1 Name of project
+
+The name of the project is Man Street Hotel—Queenstown (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 73 clause 1: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849651"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is The Queenstown Hotel (NZ) Limited Partnership.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 73 clause 2: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849652"></a>
+
+#### 3 Description of project
+
+The scope of the project is to do the following on land in Man Street, Queenstown:
+
+- (a) construct and operate a hotel that is—
+  - (i) above an existing car parking building that is below ground level; and
+  - (ii) up to 6 storeys high above ground level:
+- (b) construct or install infrastructure or structures associated with the hotel, including a loading zone in a road reserve.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 73 clause 3: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849653"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) demolishing infrastructure or structures:
+- (b) constructing and operating a hotel:
+- (c) discharging stormwater (which may contain contaminants) onto land:
+- (d) discharging contaminants into the air in the course of constructing the hotel:
+- (e) constructing or installing infrastructure or structures, including—
+  - (i) a loading area in a road reserve; and
+  - (ii) infrastructure for three waters services:
+- (f) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (e); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS849609) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 73 clause 4: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849654"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur at 12 to 26 Man Street, Queenstown and on land in the adjacent road reserve.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 73 clause 5: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849655"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) Te Ao Marama Incorporated:
+- (b) Aukaha (1997) Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 73 clause 6: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849656"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 73 clause 7: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849657"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023 (SL 2023/101).
+
+</details>
+
+<a id="LMS849658"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- Queenstown-Lakes District Council:
+- Otago Regional Council.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 180 direct full-time equivalent jobs (**FTE jobs**) over a 2-year construction period and a further 100 FTE jobs once the hotel is operational; and
+  - it has the potential to contribute to a well-functioning urban environment through the construction of the hotel in an area that is easily accessible from housing by public transport and active modes of transport; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -13769,6 +14085,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) (SL 2023/101)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Metlifecare Retirement Village—Karori) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/79-covid-19-recovery-fast-track-consenting-referred-projects-metlifecare.md) (SL 2023/79)
 
