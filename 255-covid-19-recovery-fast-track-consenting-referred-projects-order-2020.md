@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 May 2023
+**Version as at:** 28 May 2023
 
 Patsy Reddy, Governor-General
 
@@ -14420,6 +14420,181 @@ The Minister has accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS851801"></a>
+
+## Schedule 76 Auckland Surf Park Community
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 76: inserted, on 28 May 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/100-covid-19-recovery-fast-track-consenting-referred-projects-auckland-surf-park.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Auckland Surf Park Community) Amendment Order 2023 (SL 2023/100).
+
+</details>
+
+<a id="LMS851787"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 May 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/100-covid-19-recovery-fast-track-consenting-referred-projects-auckland-surf-park.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Auckland Surf Park Community) Amendment Order 2023 (SL 2023/100).
+
+</details>
+
+<a id="LMS851789"></a>
+
+#### 1 Name of project
+
+The name of the project is the Auckland Surf Park Community (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 76 clause 1: inserted, on 28 May 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/100-covid-19-recovery-fast-track-consenting-referred-projects-auckland-surf-park.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Auckland Surf Park Community) Amendment Order 2023 (SL 2023/100).
+
+</details>
+
+<a id="LMS851790"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is AW Holdings 2021 Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 76 clause 2: inserted, on 28 May 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/100-covid-19-recovery-fast-track-consenting-referred-projects-auckland-surf-park.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Auckland Surf Park Community) Amendment Order 2023 (SL 2023/100).
+
+</details>
+
+<a id="LMS851791"></a>
+
+#### 3 Description of project
+
+The scope of the project is to develop approximately 43 hectares of land in Silverdale, Auckland by—
+
+- (a) constructing and operating a mixed-use development that comprises a recreational surf park, including—
+  - (i) a surf pool; and
+  - (ii) a wellness retreat centre with approximately 20 units of visitor accommodation; and
+  - (iii) approximately 40 units of other visitor accommodation; and
+  - (iv) a restaurant; and
+  - (v) a data centre; and
+- (b) constructing and operating a solar farm that occupies approximately 7 hectares of the land and provides power to the mixed-use development; and
+- (c) constructing or installing infrastructure or structures associated with the mixed-use development and solar farm.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 76 clause 3: inserted, on 28 May 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/100-covid-19-recovery-fast-track-consenting-referred-projects-auckland-surf-park.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Auckland Surf Park Community) Amendment Order 2023 (SL 2023/100).
+
+</details>
+
+<a id="LMS851792"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) removing vegetation:
+- (b) carrying out earthworks:
+- (c) constructing and operating the mixed-use development described in [clause 3](#LMS851791):
+- (d) constructing and operating a solar farm:
+- (e) discharging stormwater and contaminants onto land:
+- (f) discharging treated wastewater onto land:
+- (g) taking and diverting groundwater and discharging it onto land:
+- (h) developing land for private open space, including by—
+  - (i) landscaping; and
+  - (ii) planting within and outside the riparian margins of a stream:
+- (i) constructing or installing infrastructure or structures, including—
+  - (i) roads and other accessways for vehicles; and
+  - (ii) driveways and parking areas for vehicles; and
+  - (iii) infrastructure for three waters services:
+- (j) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (i); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS851791) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 76 clause 4: inserted, on 28 May 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/100-covid-19-recovery-fast-track-consenting-referred-projects-auckland-surf-park.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Auckland Surf Park Community) Amendment Order 2023 (SL 2023/100).
+
+</details>
+
+<a id="LMS851793"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur at 1350 Dairy Flat Highway, Silverdale, Auckland.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 76 clause 5: inserted, on 28 May 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/100-covid-19-recovery-fast-track-consenting-referred-projects-auckland-surf-park.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Auckland Surf Park Community) Amendment Order 2023 (SL 2023/100).
+
+</details>
+
+<a id="LMS851794"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Minister for Sport and Recreation:
+- (b) Auckland Transport:
+- (c) Watercare Services Limited:
+- (d) the New Zealand Transport Agency:
+- (e) the Ngātiwai Trust Board:
+- (f) the trustees, acting in their capacity as trustees, of the Ngāti Manuhiri Settlement Trust:
+- (g) Ngāti Whātua O Ōrākei Māori Trust Board:
+- (h) Ngāti Whātua Ōrākei Trustee Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 76 clause 6: inserted, on 28 May 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/100-covid-19-recovery-fast-track-consenting-referred-projects-auckland-surf-park.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Auckland Surf Park Community) Amendment Order 2023 (SL 2023/100).
+
+</details>
+
+<a id="LMS851795"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 76 clause 7: inserted, on 28 May 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/100-covid-19-recovery-fast-track-consenting-referred-projects-auckland-surf-park.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Auckland Surf Park Community) Amendment Order 2023 (SL 2023/100).
+
+</details>
+
+<a id="LMS851796"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 May 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/100-covid-19-recovery-fast-track-consenting-referred-projects-auckland-surf-park.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Auckland Surf Park Community) Amendment Order 2023 (SL 2023/100).
+
+</details>
+
+<a id="LMS851797"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- Auckland Council:
+- Auckland Transport:
+- the New Zealand Transport Agency:
+- Watercare Services Limited:
+- North Shore Aero Club Incorporated.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 2,100 full-time equivalent jobs (**FTE jobs**) over a 4-year design and construction period and 200 ongoing FTE jobs; and
+  - it has the potential to have positive effects on social well-being by—
+    - providing opportunities for active recreation; and
+    - enhancing the ecological values of streams and wetlands; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -14447,6 +14622,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Quarterdeck and North) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/102-covid-19-recovery-fast-track-consenting-referred-projects-quarterdeck-and-north.md) (SL 2023/102)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Holly Lea Village and Man Street Hotel) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/101-covid-19-recovery-fast-track-consenting-referred-projects-holly-lea-village-and.md) (SL 2023/101)
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Auckland Surf Park Community) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/100-covid-19-recovery-fast-track-consenting-referred-projects-auckland-surf-park.md) (SL 2023/100)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Metlifecare Retirement Village—Karori) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/79-covid-19-recovery-fast-track-consenting-referred-projects-metlifecare.md) (SL 2023/79)
 
