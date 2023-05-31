@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2023-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2023-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 April 2023
+**Version as at:** 31 May 2023
 
 **Assent:** 26 September 2001
 
@@ -309,7 +309,7 @@ The purpose of this Act is to—
 
 **quota year** means, for designated markets in—
 
-- (a) the European Communities, the United States of America, and the Dominican Republic, a period of 12 months beginning on 1 January and ending on 31 December; and
+- (a) the European Communities, the United States of America, the Dominican Republic, and the United Kingdom, a period of 12 months beginning on 1 January and ending on 31 December; and
 - (b) Japan, a period of 12 months beginning on 1 April and ending on 31 March in the following year
 
 **quoted** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
@@ -431,6 +431,7 @@ The purpose of this Act is to—
 - Section 5(1) **qualifying company**: repealed, on 1 June 2021, by [section 5(4)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **qualifying products or services**: repealed, on 1 June 2021, by [section 5(4)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **quota year**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **quota year** paragraph (a): amended, on 31 May 2023, by [section 6](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701525) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 5(1) **quoted**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **raw milk**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **registered market**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -846,7 +847,8 @@ This Act binds the Crown.
 - (a) any rights in respect of designated markets that become available as a result of the expiry of the initial period under [section 24](#DLM108988):
 - (b) any rights in respect of designated markets in the European Communities listed in [Schedule 5A](#DLM1125418) that become available as a result of reductions under [section 25](#DLM108990):
 - (c) any quantities that become available as a result of increases in rights in respect of designated markets listed in [Schedule 5A](#DLM1125418) after the initial periods, except where the quantities are reallocated in accordance with [section 27A(2)](#DLM1124170):
-- (d) any rights in respect of designated markets listed in [Schedule 5A](#DLM1125418) that become available at the expiry of any other allocations.
+- (d) any rights in respect of designated markets listed in [Schedule 5A](#DLM1125418) that become available at the expiry of any other allocations:
+- (e) any rights in respect of the United Kingdom listed in [Schedule 5A](#DLM1125418) that become available at the expiry of any other allocations.
 
 (2) Following the expiry of the initial and interim licences, export licences for the designated markets listed in [Schedule 5A](#DLM1125418) must be allocated or reallocated by, or on behalf of, the Crown.
 
@@ -882,7 +884,32 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 26: substituted, on 15 December 2007, by [section 10](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062984) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 26(1)(e): inserted, on 31 May 2023, by [section 7](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701526) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 26(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS850899"></a>
+
+#### 26A Commencement and expiry of UK quotas
+
+(1) If the UK FTA first comes into force on a day other than 1 January in any year, a transitional tariff rate quota must be applied in that year on a pro rata basis.
+
+(2) If a UK WTO tariff quota first becomes available under this Act on a day other than 1 January in any year, the tariff quota must be applied in that year on a pro rata basis.
+
+(3) Despite anything to the contrary in [section 26](#DLM108991), a transitional tariff rate quota expires at the end of the last day of the fourth year after the year in which the UK FTA comes into force.
+
+(4) In this section,—
+
+**transitional tariff rate quota** means a UK transitional tariff rate quota listed in [Schedule 5A](#DLM1125418)
+
+**UK FTA** means the Free Trade Agreement between New Zealand and the United Kingdom of Great Britain and Northern Ireland, done at London on 28 February 2022
+
+**UK WTO tariff quota** means a UK WTO tariff quota listed in [Schedule 5A](#DLM1125418).
+
+<details><summary>Amendment history</summary>
+
+- Section 26A: inserted, on 31 May 2023, by [section 8](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701534) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 
 </details>
 
@@ -1196,9 +1223,9 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 <a id="DLM1124198"></a>
 
-#### 29H Power to audit milk collection data
+#### 29H Power to audit milk solids collection data
 
-(1) For the purpose of determining and monitoring compliance with the rules set out in [Schedule 5B](#DLM1125420), the chief executive, or a person authorised by the chief executive, may audit the milk collection data received from an eligible participant.
+(1) For the purpose of determining and monitoring compliance with the rules set out in [Schedule 5B](#DLM1125420), the chief executive, or a person authorised by the chief executive, may audit the milk solids collection data received from an eligible participant.
 
 (2) Participants must be notified of the possibility of an audit on a cost-recovery basis at the time of an application for an export licence.
 
@@ -1207,6 +1234,8 @@ For the purpose of determining and monitoring compliance with the rules set out 
 <details><summary>Amendment history</summary>
 
 - Section 29H: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 29H heading: amended, on 31 May 2023, by [section 9(1)](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701535) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Section 29H(1): amended, on 31 May 2023, by [section 9(2)](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701535) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 
 </details>
 
@@ -1315,7 +1344,7 @@ For the purpose of determining and monitoring compliance with the rules set out 
 - (a) a fine not exceeding $200,000; and
 - (b) a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
-(3) Every person commits an offence against this Act, and is liable for the following, who provides a false declaration in relation to milk collection data contrary to [Schedule 5B](#DLM1125420):
+(3) Every person commits an offence against this Act, and is liable for the following, who provides a false declaration in relation to milk solids collection data contrary to [Schedule 5B](#DLM1125420):
 
 - (a) a declaration by a court of competent jurisdiction that the person is not eligible for further allocations of export licences for a period determined by the court; and
 - (b) a fine not exceeding $200,000 or a term of imprisonment not exceeding 3 months, or both.
@@ -1328,6 +1357,7 @@ For the purpose of determining and monitoring compliance with the rules set out 
 - Section 31(2): added, on 15 December 2007, by [section 15](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063009) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 31(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 31(3): added, on 15 December 2007, by [section 15](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063009) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 31(3): amended, on 31 May 2023, by [section 10](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701536) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 
 </details>
 
@@ -5502,6 +5532,19 @@ Regulations made under [section 134](#DLM109541) (as replaced by [section 32](..
 | United States of America | Other American-type cheese | Product that falls within the product description provided in headnote 17 of Schedule XX/United States of America of the World Trade Organization for entry under the tariff quota for other American-type cheese of New Zealand origin, only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product destined for import into the United States of America other than under the terms of that tariff quota. |
 | Japan | Prepared edible fat | Product falling within HS code 2106.90 that falls within the product description provided in Schedule XXXVIII/Japan of the World Trade Organization for entry under the tariff quota for prepared edible fat of New Zealand origin, including trade outside the terms of the quota. |
 | Dominican Republic | Milk powder | Product that falls within the product description provided in Schedule XXIII/Dominican Republic of the World Trade Organization for entry under the tariff quota for milk powder of New Zealand origin, including trade outside the terms of the quota. |
+| *UK WTO tariff quotas* |  |  |
+| United Kingdom | Butter | Destined for import into the United Kingdom under the World Trade Organization tariff quota for butter of New Zealand origin, as provided for in the United Kingdom’s Customs (Tariff Quotas) (EU Exit) Regulations 2020, including any amendment or any successor to those regulations. |
+| United Kingdom | Cheddar cheese | Destined for import into the United Kingdom under the World Trade Organization tariff quota for cheddar cheese of New Zealand origin, as provided for in the United Kingdom’s Customs (Tariff Quotas) (EU Exit) Regulations 2020, including any amendment or any successor to those regulations. |
+| United Kingdom | Cheese for processing | Destined for import into the United Kingdom under the World Trade Organization tariff quota for cheese for processing of New Zealand origin, as provided for in the United Kingdom’s Customs (Tariff Quotas) (EU Exit) Regulations 2020, including any amendment or any successor to those regulations. |
+| *UK transitional tariff rate quotas* |  |  |
+| United Kingdom | Butter | Destined for import into the United Kingdom under the transitional tariff rate quota for butter of New Zealand origin, as provided for in TRQ-3 Butter, Part 2B-2, Annex 2A of the Free Trade Agreement between the United Kingdom and New Zealand, including any amendment or any successor to that Annex. |
+| United Kingdom | Cheese | Destined for import into the United Kingdom under the transitional tariff rate quota for cheese of New Zealand origin, as provided for in TRQ-4 Cheese, Part 2B-2, Annex 2A of the Free Trade Agreement between the United Kingdom and New Zealand, including any amendment or successor to that Annex. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5A table: amended, on 31 May 2023, by [section 11](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701538) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+
+</details>
 
 <a id="DLM1125420"></a>
 
@@ -5537,11 +5580,17 @@ To be eligible to receive a share of export licences, participants must collect 
 
 #### 3
 
-For the purposes of assessing the share of export licences, each participant must submit milk collection data to the chief executive or a person authorised by the chief executive by statutory declaration (as set out in [Schedule 5C](#DLM1125422)), including—
+For the purposes of assessing the share of export licences, each participant must submit milk solids collection data to the chief executive or a person authorised by the chief executive by statutory declaration (as set out in [Schedule 5C](#DLM1125422)), including—
 
 - (a) data from the most recent season; and
 - (b) data from the previous season (if a participant wishes to use an average of the most recent 2 seasons for the purpose of assessing his or her share of export licences); and
 - (c) data from the season immediately prior to the season referred to in paragraph (b) (if a participant wishes to use an average of the most recent 3 seasons for the purpose of assessing his or her share of export licences).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5B clause 3: amended, on 31 May 2023, by [section 12](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701539) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+
+</details>
 
 <a id="DLM1124137"></a>
 
@@ -6129,6 +6178,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Organic Products and Production Act 2023 (2023 No 14): [section 161](../2023/14-organic-products-and-production-act-2023.md#LMS456121)
 
 [Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750899) (2022 No 67)
+
+United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59): [Part 2](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701540)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 20](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504259)
 
