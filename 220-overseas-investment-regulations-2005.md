@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2023-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2023-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2023
+**Version as at:** 31 May 2023
 
 Silvia Cartwright, Governor-General
 
@@ -3353,17 +3353,25 @@ In this subpart, **Singaporean investor**—
 
 (3) [Subpart 2](#LMS151327) relates to the following:
 
-- (a) the Comprehensive and Progressive Agreement for Trans-Pacific Partnership done at Santiago on 8 March 2018 (the **CPTPP Agreement**):
-- (b) the Free Trade Agreement between New Zealand and the Republic of Korea done at Seoul on 23 March 2015 (the **Korea FTA**):
-- (c) the Agreement between New Zealand and the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu on Economic Cooperation done at Wellington on 10 July 2013 (**ANZTEC**):
-- (d) the New Zealand–Hong Kong, China Closer Economic Partnership Agreement done at Hong Kong on 29 March 2010 (the **Hong Kong CEP**):
-- (e) the Free Trade Agreement between the Government of New Zealand and the Government of the People’s Republic of China done at Beijing on 7 April 2008 (the **China FTA**):
-- (f) the Trans-Pacific Strategic Economic Partnership Agreement done at Wellington on 18 July 2005 (the **P4 Agreement**).
+- (a) the Trans-Pacific Strategic Economic Partnership Agreement, done at Wellington on 18 July 2005 (the **P4 Agreement**):
+- (b) the Free Trade Agreement between the Government of New Zealand and the Government of the People’s Republic of China, done at Beijing on 7 April 2008 (the **China FTA**):
+- (c) the New Zealand–Hong Kong, China Closer Economic Partnership Agreement, done at Hong Kong on 29 March 2010 (the **Hong Kong CEP**):
+- (d) the Agreement between New Zealand and the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu on Economic Cooperation, done at Wellington on 10 July 2013 (**ANZTEC**):
+- (e) the Free Trade Agreement between New Zealand and the Republic of Korea, done at Seoul on 23 March 2015 (the **Korea FTA**):
+- (f) the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago on 8 March 2018 (the **CPTPP Agreement**):
+- (g) the Free Trade Agreement between New Zealand and the United Kingdom of Great Britain and Northern Ireland, done at London on 28 February 2022 (the **UK FTA**).
 
 (4) [Subpart 3](#LMS151368) relates to the Protocol on Investment to the New Zealand–Australia Closer Economic Relations Trade Agreement done at Wellington on 16 February 2011 (the **Australian CER Investment Protocol**).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 84(3)(a): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 84(3)(b): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 84(3)(c): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 84(3)(d): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 84(3)(e): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 84(3)(f): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 84(3)(g): inserted, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 84: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 
 </details>
@@ -3373,10 +3381,6 @@ In this subpart, **Singaporean investor**—
 #### 85 Definitions
 
 (1) In this Part, unless the context otherwise requires,—
-
-**ANZTEC** is to be read in accordance with [regulation 84(3)(c)](#LMS151192)
-
-**Australian CER Investment Protocol** is to be read in accordance with [regulation 84(4)](#LMS151192)
 
 **Brunei branch** means a branch of an enterprise if the branch—
 
@@ -3398,11 +3402,7 @@ In this subpart, **Singaporean investor**—
 
 **China enterprise** means an enterprise that is constituted or organised under the law of the People’s Republic of China
 
-**China FTA** is to be read in accordance with [regulation 84(3)(e)](#LMS151192)
-
 **China individual** means a natural person who is a national or permanent resident of the People’s Republic of China under its laws
-
-**CPTPP Agreement** is to be read in accordance with [regulation 84(3)(a)](#LMS151192)
 
 **enterprise** means any of the following, whether acting for profit or not:
 
@@ -3420,13 +3420,9 @@ In this subpart, **Singaporean investor**—
 - (a) is located in the Hong Kong area; and
 - (b) is carrying out business activities in the Hong Kong area
 
-**Hong Kong CEP** is to be read in accordance with [regulation 84(3)(d)](#LMS151192)
-
 **Hong Kong enterprise** means an enterprise that is constituted or organised under the law of the Hong Kong Special Administrative Region of the People’s Republic of China
 
 **Hong Kong individual** means a natural person who is a permanent resident of the Hong Kong Special Administrative Region of the People’s Republic of China under its domestic law
-
-**Korea FTA** is to be read in accordance with [regulation 84(3)(b)](#LMS151192)
 
 **non-NZ enterprise** means an enterprise that is neither constituted nor organised under the law of New Zealand
 
@@ -3438,8 +3434,6 @@ In this subpart, **Singaporean investor**—
 - (b) a natural person who is ordinarily resident in New Zealand
 
 **ownership and control test** is to be read in accordance with regulation 86
-
-**P4 Agreement** is to be read in accordance with [regulation 84(3)(f)](#LMS151192)
 
 **relevant investor**, in relation to a transaction, means—
 
@@ -3478,7 +3472,8 @@ In this subpart, **Singaporean investor**—
   - (v) Singapore:
   - (vi) Viet Nam:
 - (b) the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
-- (c) the Republic of Korea
+- (c) the Republic of Korea:
+- (d) the United Kingdom of Great Britain and Northern Ireland
 
 **type A individual** means a natural person who is any of the following:
 
@@ -3494,7 +3489,8 @@ In this subpart, **Singaporean investor**—
   - (vi) Viet Nam:
 - (b) a person who is a permanent resident of a party to the CPTPP Agreement listed in paragraph (a):
 - (c) a person who is a citizen or permanent resident under the laws of the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
-- (d) a national of the Republic of Korea as defined by paragraph (a) of the definition of national in Article 1.5 of the Korea FTA
+- (d) a national of the Republic of Korea as defined by paragraph (a) of the definition of national in Article 1.5 of the Korea FTA:
+- (e) a person who is a British citizen or permanent resident described in paragraph (b) of the definition of national in Article 1.3 of the UK FTA
 
 **type A territory** means any of the following:
 
@@ -3509,31 +3505,45 @@ In this subpart, **Singaporean investor**—
   - (v) Singapore:
   - (vi) Viet Nam:
 - (b) the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
-- (c) the territory for the Republic of Korea as defined by paragraph (a) of the definition of territory in Article 1.5 of the Korea FTA.
+- (c) the territory for the Republic of Korea as defined by paragraph (a) of the definition of territory in Article 1.5 of the Korea FTA:
+- (d) the territory of the United Kingdom of Great Britain and Northern Ireland.
+
+(1A) *See* [regulation 84(3)](#LMS151192) for the meanings of **ANZTEC**, **Australian CER Investment Protocol**, **China FTA**, **CPTPP Agreement**, **Hong Kong CEP**, **Korea FTA**, **P4 Agreement**, and **UK FTA**.
 
 (2) *See* [regulation 98](#LMS151348) for further definitions that apply in [subpart 3](#LMS151368).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 85: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+- Regulation 85(1) **ANZTEC**: revoked, on 31 May 2023, by [section 17(4)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1) **Australian CER Investment Protocol**: revoked, on 31 May 2023, by [section 17(4)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 85(1) **Chile branch**: revoked, on 21 February 2023, by [regulation 4(1)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **Chile enterprise**: revoked, on 21 February 2023, by [regulation 4(1)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **Chile individual**: revoked, on 21 February 2023, by [regulation 4(1)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **Chile territory**: revoked, on 21 February 2023, by [regulation 4(1)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
+- Regulation 85(1) **China FTA**: revoked, on 31 May 2023, by [section 17(4)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1) **CPTPP Agreement**: revoked, on 31 May 2023, by [section 17(4)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1) **Hong Kong CEP**: revoked, on 31 May 2023, by [section 17(4)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1) **Korea FTA**: revoked, on 31 May 2023, by [section 17(4)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 85(1) **non-NZ government investor**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 85(1) **P4 Agreement**: revoked, on 31 May 2023, by [section 17(4)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 85(1) **relevant government enterprise**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
 - Regulation 85(1) **type A enterprise** paragraph (a)(iia): inserted, on 21 February 2023, by [regulation 4(2)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **type A enterprise** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(1)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
 - Regulation 85(1) **type A enterprise** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(1)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A enterprise** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(1)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
+- Regulation 85(1) **type A enterprise** paragraph (d): inserted, on 31 May 2023, by [section 17(1)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 85(1) **type A individual** paragraph (a)(iia): inserted, on 21 February 2023, by [regulation 4(3)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **type A individual** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(2)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
 - Regulation 85(1) **type A individual** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(2)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A individual** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(2)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
+- Regulation 85(1) **type A individual** paragraph (e): inserted, on 31 May 2023, by [section 17(2)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 85(1) **type A territory** paragraph (a)(iia): inserted, on 21 February 2023, by [regulation 4(4)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **type A territory** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(3)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
 - Regulation 85(1) **type A territory** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(3)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A territory** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(3)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
+- Regulation 85(1) **type A territory** paragraph (d): inserted, on 31 May 2023, by [section 17(3)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1A): inserted, on 31 May 2023, by [section 17(5)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 
 </details>
 
@@ -3609,11 +3619,12 @@ In this subpart, **Singaporean investor**—
 
 <a id="LMS151327"></a>
 
-### Subpart 2 Implementation of CPTPP Agreement, Korea FTA, ANZTEC, Hong Kong CEP, China FTA, and P4 Agreement
+### Subpart 2 Implementation of free trade agreements
 
 <details><summary>Amendment history</summary>
 
 - Subpart 2: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+- Subpart 2 heading: replaced, on 31 May 2023, by [section 18](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701573) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 
 </details>
 
@@ -3621,22 +3632,25 @@ In this subpart, **Singaporean investor**—
 
 #### 88 Introduction to subpart 2 and interaction between regulations in Part 5
 
-(1) The purpose of this subpart is to implement obligations in the CPTPP Agreement, the Korea FTA, ANZTEC, the Hong Kong CEP, the China FTA, and the P4 Agreement.
+(1) The purpose of this subpart is to implement obligations in the agreements listed in [regulation 84(3)](#LMS151192).
 
 (2) For that purpose, this subpart is to be applied subject to the exclusions contained in the following provisions:
 
-- (a) Article 9.12.6 of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) as incorporated into the CPTPP Agreement by Article 1.1 of that agreement:
-- (b) Articles 10.3.3 and 10.15.5 of the Korea FTA:
-- (c) Articles 3.3 and 9.5 of Chapter 12 of ANZTEC:
-- (d) Article 2 of Chapter 13 of the Hong Kong CEP:
-- (e) Articles 105 and 137.5 of the China FTA:
-- (f) Article 12.3 of the P4 Agreement.
+- (a) Article 12.3 of the P4 Agreement:
+- (b) Articles 105 and 137.5 of the China FTA:
+- (c) Article 2 of Chapter 13 of the Hong Kong CEP:
+- (d) Articles 3.3 and 9.5 of Chapter 12 of ANZTEC:
+- (e) Articles 10.3.3 and 10.15.5 of the Korea FTA:
+- (f) Article 9.12.6 of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) as incorporated into the CPTPP Agreement by Article 1.1 of that agreement:
+- (g) Articles 14.3.3, 14.3.5, 14.10.5, and 14.10.6 of the UK FTA.
 
 (3) This subpart is subject to [regulation 97(2) and (3)](#LMS151328) (which deals with the interaction between this subpart and [subpart 3](#LMS151368)).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 88: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+- Regulation 88(1): replaced, on 31 May 2023, by [section 19](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701574) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 88(2): replaced, on 31 May 2023, by [section 19](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701574) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 
 </details>
 
@@ -3816,7 +3830,7 @@ In this Part, **type 1 investor**—
 
 - (a) means any of the following who is also a type 3 service supplier:
   - (i) a type A individual, a Hong Kong individual, a China individual, or a Brunei individual:
-  - (ii) a type A enterprise, a Hong Kong enterprise, a China enterprise, or a Brunei enterpriseif the enterprise—
+  - (ii) a type A enterprise, a Hong Kong enterprise, a China enterprise, or a Brunei enterprise if the enterprise—
     - (A) has substantial business activities in a type A territory, the Hong Kong area, the China customs territory, or the Brunei territory; or
     - (B) meets the ownership and control test:
   - (iii) a non-NZ enterprise that is acting through a type A branch, a Hong Kong branch, a China branch, or a Brunei branch of the enterprise if—
@@ -4595,6 +4609,40 @@ The time frames set out in [Schedule 5](#LMS619243) apply to applications receiv
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 18: inserted, on 24 November 2021, by [regulation 8(a)](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572201) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS851658"></a>
+
+## Part 9 Provisions relating to United Kingdom Free Trade Agreement Legislation Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 9: inserted, on 31 May 2023, by [section 20(a)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701575) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+
+</details>
+
+<a id="LMS851656"></a>
+
+#### 19 Application
+
+The amendments made by the [United Kingdom Free Trade Agreement Legislation Act 2022](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701500) apply only to the acquisition of rights or interests in securities or of other property, or the establishment of any business, after the commencement of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 19: inserted, on 31 May 2023, by [section 20(a)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701575) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+
+</details>
+
+<a id="LMS851657"></a>
+
+#### 20 No refunds
+
+No person is entitled to a refund of any fee or charge paid to the regulator for a matter under [Schedule 2](#DLM341960) of these regulations on the ground that the amendments made by the [United Kingdom Free Trade Agreement Legislation Act 2022](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701500) mean that the matter is no longer relevant (for example, that a consent that had been applied for is no longer required).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 20: inserted, on 31 May 2023, by [section 20(a)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701575) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 
 </details>
 
@@ -5467,6 +5515,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Overseas Investment (CPTPP—Chile) Amendment Regulations 2023](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812980) (SL 2023/4)
+
+United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59): Part 3 [subpart 2](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701576)
 
 [Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772167) (SL 2022/284)
 
