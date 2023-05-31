@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2023-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2023-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2023
+**Version as at:** 31 May 2023
 
 Michael Hardie Boys, Governor General
 
@@ -1792,48 +1792,23 @@ provided that with respect to specific goods, the chief executive may determine 
 
 ### Provisions relating to the United Kingdom of Great Britain and Northern Ireland, the Isle of Man, and the Channel Islands
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 31 May 2023, by [section 31](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701596) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+
+</details>
+
 <a id="DLM220744"></a>
 
 #### 42 United Kingdom of Great Britain and Northern Ireland, the Isle of Man, and the Channel Islands (Group 1)
 
-(1) For the purposes of this regulation, the expression **Group 1** means the United Kingdom of Great Britain and Northern Ireland, the Isle of Man, and the Channel Islands.
+<details><summary>Amendment history</summary>
 
-(2) The following classes of goods are deemed, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), to be the produce or the manufacture of the countries included in Group 1 namely—
+- Regulation 42: revoked, on 31 May 2023, by [section 31](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701596) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 
-- (a) goods wholly the produce of 1 or more of the countries included in Group 1:
-- (b) goods wholly manufactured in 1 or more of the countries included in Group 1 from unmanufactured raw materials:
-- (c) goods partly manufactured in 1 or more of the countries included in Group 1 subject to the following conditions:
-  - (i) that the process last performed in the manufacture of the goods was performed in a country included in Group 1; and
-  - (ii) that in respect of the goods, the expenditure—
-    - (A) in material that is the origin of 1 or more countries included in Group 1; or
-    - (B) in other items of factory or works cost (as defined in this regulation) incurred in 1 or more countries included in Group 1; or
-    - (C) partly in such material and partly in such other items as aforesaid,—
+</details>
 
-    is not less than half of the factory or works cost of the goods in their finished state.
-
-(3) Subclause (1) applies only in respect of goods exported directly from a country in Group 1 to New Zealand, without entering the commerce of another country (other than a country also listed in Group 1) after shipment from that country and before importation into New Zealand unless the chief executive otherwise permits and subject to such conditions as the chief executive in any case approves.
-
-(4) For the purposes of this regulation, the factory or works cost of any article shall be the sum of the following items:
-
-- (a) cost of materials as received into factory, excluding customs duty or excise duty or other duties paid or payable in respect of those materials:
-- (b) manufacturing wages:
-- (c) factory overhead expenses, namely—
-  - (i) all expenses directly or indirectly connected with manufacture, for example, rent, rates, and taxes in respect of factory:
-  - (ii) motive power, gas, fuel, water, lighting, and heating of factory:
-  - (iii) expenses of factory supervision, for example, wages and salaries of manager, supervisor, timekeepers, and guards:
-  - (iv) repairs, renewals, and depreciation of plant, machinery, and tools:
-  - (v) interest on capital outlay on plant, machinery, tools, and factory buildings:
-  - (vi) royalties payable in respect of patented machines or processes used in the manufacture of the goods:
-- (d) cost of containers other than the outside package.
-
-(5) In calculating the factory or works cost in subclause (4), and in calculating the expenditure in any item of factory or works cost, none of the following items shall be included or considered:
-
-- (a) manufacturer's profit, or the profit or remuneration of any trader, agent, broker, or other person dealing in the article in its finished condition:
-- (b) royalties payable in respect of the finished goods:
-- (c) the cost of outside packages or any cost of packing the goods into them:
-- (d) administrative and general office expenses:
-- (e) any cost of conveying, insuring, or shipping the goods after their manufacture:
-- (f) any other charges incurred after the completion of the manufacture of the goods.
+*\[Revoked\]*
 
 ### Provisions relating to less developed countries
 
@@ -3779,6 +3754,46 @@ Particular goods are treated for the purposes of the Act and the [Tariff Act 198
 
 - Regulation 51ZZJ: inserted, on 1 January 2022, by [regulation 4](../2021/404-customs-and-excise-rules-of-origin-for-rcep-goods-amendment-regulations-2021.md#LMS603522) of the Customs and Excise (Rules of Origin for RCEP Goods) Amendment Regulations 2021 (SL 2021/404).
 - Regulation 51ZZJ(b): replaced, on 1 January 2023, by [regulation 4](../2022/286-customs-and-excise-rules-of-origin-for-rcep-goodsharmonised-system-amendment.md#LMS770877) of the Customs and Excise (Rules of Origin for RCEP Goods—Harmonised System) Amendment Regulations 2022 (SL 2022/286).
+
+</details>
+
+### Provisions relating to UK FTA parties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 May 2023, by [section 32](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701604) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+
+</details>
+
+<a id="LMS851986"></a>
+
+#### 51ZZK Interpretation
+
+In [regulation 51ZZL](#LMS851987), unless the context otherwise requires,—
+
+**UK FTA** means the Free Trade Agreement between New Zealand and the United Kingdom of Great Britain and Northern Ireland, done at London on 28 February 2022
+
+**United Kingdom and the Crown Dependencies** means the United Kingdom of Great Britain and Northern Ireland, the Bailiwick of Guernsey, the Bailiwick of Jersey, and the Isle of Man.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZK: inserted, on 31 May 2023, by [section 32](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701604) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+
+</details>
+
+<a id="LMS851987"></a>
+
+#### 51ZZL Originating goods
+
+Particular goods are treated for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) as being the produce or manufacture of the United Kingdom and the Crown Dependencies if the goods meet all applicable requirements set out in the following provisions of the UK FTA:
+
+- (a) Chapter 3 (Rules of Origin and Origin Procedures); and
+- (b) Annex 3A (Product Specific Rules of Origin); and
+- (c) Annex 3B (Origin Declarations – Guidance).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZL: inserted, on 31 May 2023, by [section 32](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701604) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 
 </details>
 
@@ -6765,6 +6780,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59): [sections 31](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701596), [32](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701604)
 
 [Customs and Excise (Rules of Origin for RCEP Goods—Harmonised System) Amendment Regulations 2022](../2022/286-customs-and-excise-rules-of-origin-for-rcep-goodsharmonised-system-amendment.md#LMS770871) (SL 2022/286)
 
