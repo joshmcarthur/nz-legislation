@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2023-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 31 May 2023
 
 **Assent:** 15 December 1994
 
@@ -7437,13 +7437,16 @@ This subpart applies only to recordings that are sound recordings.
 
 <a id="LMS151863"></a>
 
-#### 174B Consent required for making sound recording available to public
+#### 174B Consent required to communicate or play sound recording to public
 
-A performer’s rights are infringed by a person who, without the performer’s consent and by means of a recording, communicates to the public the whole or a substantial part of a performance.
+A performer’s rights are infringed by a person who, without the performer’s consent, and by means of a recording,—
+
+- (a) communicates to the public the whole or a substantial part of a performance; or
+- (b) plays in public the whole or a substantial part of a performance.
 
 <details><summary>Amendment history</summary>
 
-- Section 174B: inserted, on 30 December 2018, by [section 24](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838097) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 174B: replaced, on 31 May 2023, by [section 4](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701521) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 
 </details>
 
@@ -10816,6 +10819,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59): [Part 1](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701522)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
