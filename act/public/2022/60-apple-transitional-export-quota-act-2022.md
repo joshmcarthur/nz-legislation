@@ -9,11 +9,19 @@ assent: "2022-11-15"
 
 # Apple Transitional Export Quota Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/60/en/2022-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/60/en/2023-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 May 2023
 
 **Assent:** 15 November 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for Primary Industries.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -40,6 +48,12 @@ This Act is the Apple Transitional Export Quota Act 2022.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act brought into force, on 31 May 2023, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/107-apple-transitional-export-quota-act-commencement-order-2023.md) of the Apple Transitional Export Quota Act Commencement Order 2023 (SL 2023/107).
+
+</details>
 
 <a id="LMS781094"></a>
 
@@ -834,12 +848,22 @@ NZAPI must, as soon as practicable after the application period closes,—
 
 (3) The amount of the fee may include an amount necessary to recover NZAPI’s costs associated with processing the quota application concerned.
 
-**Legislative history**
+**Notes**
 
-2022-11-08 Divided from United Kingdom Free Trade Agreement Legislation Bill (Bill 145–2) as Bill 145–3A
+### 1 General
 
-2022-11-09 Third reading
+This is a consolidation of the Apple Transitional Export Quota Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-11-15 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry for Primary Industries.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Apple Transitional Export Quota Act Commencement Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/107-apple-transitional-export-quota-act-commencement-order-2023.md) (SL 2023/107)
