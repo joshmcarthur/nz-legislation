@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2022-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2023-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2022
+**Version as at:** 1 June 2023
 
 David Beattie, Governor-General
 
@@ -232,7 +232,7 @@ whether natural or synthetic, that is intended for diagnostic, prophylactic, or 
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, on 1 April 2020, by [regulation 84](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS288165) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
-- Regulation 4A(4): amended, on 30 March 2021, by [regulation 4](../2020/262-medicines-amendment-regulations-2020.md#LMS409247) of the Medicines Amendment Regulations 2021 (LI 2021/44).
+- Regulation 4A(4): amended, on 30 March 2021, by [regulation 4](../2021/44-medicines-amendment-regulations-2021.md#LMS459257) of the Medicines Amendment Regulations 2021 (LI 2021/44).
 - Regulation 4A(4): amended, on 30 September 2020, by [regulation 4](../2020/262-medicines-amendment-regulations-2020.md#LMS409247) of the Medicines Amendment Regulations 2020 (LI 2020/262).
 
 </details>
@@ -1282,7 +1282,7 @@ A prescription medicine may be sold or dispensed otherwise than under a prescrip
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44 heading: amended, on 11 October 2001, by [regulation 13(1)](../2001/232-medicines-amendment-regulations-2001.md#DLM69575) of the Medicine Amendment Regulations 2001 (SR 2001/232).
+- Regulation 44 heading: amended, on 11 October 2001, by [regulation 13(1)](../2001/232-medicines-amendment-regulations-2001.md#DLM69575) of the Medicines Amendment Regulations 2001 (SR 2001/232).
 - Regulation 44: amended, on 30 November 2000, by [regulation 10(1)](../2000/220-medicines-amendment-regulations-2000.md#DLM12092) of the Medicines Amendment Regulations 2000 (SR 2000/220).
 - Regulation 44(d): substituted, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Regulation 44(e): substituted, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
@@ -1378,27 +1378,7 @@ A prescription medicine may be sold or dispensed otherwise than under a prescrip
 
 <a id="LMS500584"></a>
 
-#### 44AB Authorisation of **COVID-19 vaccinators**
-
-(1) The Director-General or a Medical Officer of Health may authorise a person who meets the requirements of this regulation to be a COVID-19 vaccinator—
-
-- (a) to prepare the COVID-19 vaccine:
-- (b) to administer the COVID-19 vaccine without a prescription.
-
-(2) In applying for authorisation as a COVID-19 vaccinator, a person must provide evidence to satisfy the Director-General or Medical Officer of Health, as the case may be,—
-
-- (a) that the person has successfully completed training as approved by the Director-General for either or both of the following:
-  - (i) the preparation of the COVID-19 vaccine for administration:
-  - (ii) the administration of the COVID-19 vaccine; and
-- (b) that the person also has the following competencies:
-  - (i) the person can carry out basic emergency techniques, including resuscitation and the treatment of anaphylaxis; and
-  - (ii) the person has knowledge of the safe and effective handling of immunisation products and equipment.
-
-(3) A person authorised as a COVID-19 vaccinator must, at all times while performing the tasks authorised under these regulations, work under the clinical supervision and direction of a suitably qualified health practitioner.
-
-(4) This regulation applies to the authorisation of COVID-19 vaccinators instead of [regulation 44AA](#LMS695268).
-
-(5) This regulation is revoked on 1 June 2023.
+#### 44AB Authorisation of COVID-19 vaccinators
 
 2023-06-01
 
@@ -1408,12 +1388,11 @@ see section 44AB(5)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44AB: inserted, on 28 May 2021, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/123-medicines-covid-19-vaccinators-amendment-regulations-2021.md) of the Medicines (COVID-19 Vaccinators) Amendment Regulations 2021 (LI 2021/123).
-- Regulation 44AB heading: amended, on 19 May 2022, by [regulation 5(1)](../2022/116-medicines-amendment-regulations-2022.md#LMS676365) of the Medicines Amendment Regulations 2022 (SL 2022/116).
-- Regulation 44AB(4): inserted, on 19 May 2022, by [regulation 5(2)](../2022/116-medicines-amendment-regulations-2022.md#LMS676365) of the Medicines Amendment Regulations 2022 (SL 2022/116).
-- Regulation 44AB(5): inserted, on 19 May 2022, by [regulation 5(2)](../2022/116-medicines-amendment-regulations-2022.md#LMS676365) of the Medicines Amendment Regulations 2022 (SL 2022/116).
+- Regulation 44AB: revoked, on 1 June 2023, by regulation 44AB(5).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM96582"></a>
 
@@ -5743,8 +5722,6 @@ Water Services Act 2021 (2021 No 36): [section 206(2)](../../../act/public/2021/
 
 [Medicines Amendment Regulations (No 2) 2021](../2021/228-medicines-amendment-regulations-no-2-2021.md#LMS538880) (LI 2021/228)
 
-[Medicines (COVID-19 Vaccinators) Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/123-medicines-covid-19-vaccinators-amendment-regulations-2021.md) (LI 2021/123)
-
 [Medicines Amendment Regulations 2021](../2021/44-medicines-amendment-regulations-2021.md#LMS459250) (LI 2021/44)
 
 [Medicines Amendment Regulations 2020](../2020/262-medicines-amendment-regulations-2020.md#LMS409240) (LI 2020/262)
@@ -5794,3 +5771,5 @@ Medicines Regulations 1984, Amendment No 6 (SR 1994/299)
 Medicines Regulations 1984, Amendment No 5 (SR 1992/43)
 
 Medicines Regulations 1984, Amendment No 4 (SR 1991/134)
+
+Medicines Regulations 1984 (SR 1984/143): [regulation 44AB(5)](#LMS500584)
