@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2023-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2023-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2023
+**Version as at:** 1 June 2023
 
 **Assent:** 26 September 2001
 
@@ -295,9 +295,13 @@ The purpose of this Act is to—
 
 **person eligible to hold an export licence** means a natural person, unincorporated body, or body corporate who is registered to export under [Part 5](../1999/93-animal-products-act-1999.md#DLM34802) of the Animal Products Act 1999
 
+**personal information** has the meaning given by [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
+
 **previous manager**, in relation to the core database, means an entity (or the Crown) replaced as manager of the core database by regulations made under [section 65A](#DLM1125412)
 
 **price range**, in relation to an application under [section 73](#DLM109150) or a notice of withdrawal under [section 97](#DLM109182), means the range of prices from 7.5% more than the published price at the time that the application is made or the notice is given to 7.5% less than the published price at that time
+
+**publicly accessible**, in relation to making a document or information accessible, means that the document or information is available for inspection, free of charge, on an Internet site that is accessible to the public at all reasonable times (except to the extent that making the document or information available would infringe copyright in the material in question or is inconsistent with any enactment or rule of law)
 
 **publicly available**, in relation to making a document or information available, means that—
 
@@ -426,7 +430,9 @@ The purpose of this Act is to—
 - Section 5(1) **peak note standard**: repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **peak notes**: repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **person eligible to hold an export licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **personal information**: inserted, on 1 June 2023, by [section 13](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750927) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 5(1) **previous manager**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) **publicly accessible**: inserted, on 1 June 2023, by [section 13](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750927) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 5(1) **publicly available**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **qualifying company**: repealed, on 1 June 2021, by [section 5(4)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **qualifying products or services**: repealed, on 1 June 2021, by [section 5(4)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
@@ -466,7 +472,7 @@ The purpose of this Act is to—
 
 #### 5B Transitional, savings, and related provisions
 
-The transitional, savings, and related provisions set out in [Schedule 1](#DLM110118) have effect according to their terms.
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS502927) have effect according to their terms.
 
 <details><summary>Amendment history</summary>
 
@@ -2270,7 +2276,7 @@ The purpose of this subpart is to promote the efficient operation of dairy marke
 The intention of this subpart is to promote the following principles:
 
 - (a) independent processors must be able to obtain raw milk, and other dairy goods and services, necessary for them to compete in dairy markets:
-- (b) new co-op must accept applications by new entrants and shareholding farmers to supply it with milk, as shareholding farmers:
+- (b) new co-op must accept applications by shareholding farmers to supply it with milk:
 - (c) new co-op must not discriminate between new entrants and shareholding farmers whose circumstances are the same:
 - (d) shareholding farmers who withdraw from new co-op, and cease or reduce supply, must receive their capital in new co-op without unreasonable delay:
 - (e) the amount per unit of milk production paid, at a time, to new co-op to become a shareholding farmer must be the same as the amount per unit of milk production received, at the same time, from new co-op by a shareholding farmer who withdraws from new co-op.
@@ -2278,6 +2284,7 @@ The intention of this subpart is to promote the following principles:
 
 <details><summary>Amendment history</summary>
 
+- Section 71(b): replaced, on 1 June 2023, by [section 20](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS311313) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 71(f): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 </details>
@@ -2286,11 +2293,11 @@ The intention of this subpart is to promote the following principles:
 
 #### 72 Overview
 
-(1) [Sections 73 to 85](#DLM109150) describe the obligation of new co-op to accept applications from new entrants and shareholding farmers to supply milk, as shareholding farmers.
+(1) [Sections 73 to 85](#DLM109150) describe the obligations of new co-op if it accepts applications from new entrants and shareholding farmers to supply milk, as shareholding farmers.
 
 (2) [Sections 86 to 93](#DLM109164) describe circumstances when the commencement of supply of milk to new co-op may be deferred.
 
-(3) [Sections 94 to 96](#DLM109173) are exceptions to the obligation to accept applications.
+(3) *\[Repealed\]*
 
 (4) [Sections 97 to 105](#DLM109182) describe the right of shareholding farmers to cease or reduce the supply of milk to new co-op as shareholding farmers.
 
@@ -2308,10 +2315,7 @@ The intention of this subpart is to promote the following principles:
 
 (9) [Section 134](#DLM109541) provides for the imposition of a levy on new co-op to pay the costs of the Commission.
 
-(10) [Sections 135 to 146](#DLM109543)—
-
-- (a) allocate responsibility for enforcing this subpart; and
-- (b) contain general provisions.
+(10) [Sections 135 to 139](#DLM109543) contain general provisions.
 
 (11) [Sections 147 to 150](#LMS502885) provide for reports on the operation of [subparts 5](#DLM109144) and [5A](#DLM4640149) of Part 2.
 
@@ -2321,45 +2325,50 @@ The intention of this subpart is to promote the following principles:
 
 <details><summary>Amendment history</summary>
 
+- Section 72(1): replaced, on 1 June 2023, by [section 21(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS311314) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 72(3): repealed, on 1 June 2023, by [section 21(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS311314) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 72(5A): inserted, on 27 July 2012, by [section 5](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371945) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 72(5A): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 72(5B): inserted, on 27 July 2012, by [section 5](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371945) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 72(6): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 72(10): replaced, on 1 June 2023, by [section 4](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750911) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 72(11): inserted, on 1 June 2021, by [section 40](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243562) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 72(11): repealed, on 20 February 2018, by [section 6](../2018/2-dairy-industry-restructuring-amendment-act-2018.md#DLM7518516) of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).
 - Section 72(12): repealed, on 20 February 2018, by [section 6](../2018/2-dairy-industry-restructuring-amendment-act-2018.md#DLM7518516) of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).
 
 </details>
 
-### New co-op must accept supply
+### New co-op may accept supply
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 June 2023, by [section 23](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS311315) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM109150"></a>
 
-#### 73 New co-op must accept application
+#### 73 New co-op’s obligations relating to applications by shareholding farmers and discretion to accept new entrants
 
-(1) New co-op must accept an application to become a shareholding farmer that is made by a new entrant in an application period.
+(1) New co-op must accept an application to increase the volume of milk supplied as a shareholding farmer to new co-op that is made by a shareholding farmer in an application period.
 
-(2) New co-op must accept an application to increase the volume of milk supplied as a shareholding farmer to new co-op that is made by a shareholding farmer in an application period.
+(2) New co-op may, in its discretion, accept or decline an application made in an application period by a new entrant to supply milk to new co-op.
 
-(3) New co-op must notify the applicant, within 15 working days of receipt of the application,—
+(3) In exercising its discretion to accept or decline an application to become a shareholder, new co-op must have regard to—
 
-- (a) of its acceptance of the application; or
-- (b) of its rejection of the application under [section 94](#DLM109173) or [95](#DLM109174).
+- (a) the effect of its decision on the ongoing viability of the farm to which the application relates, if new co-op had a supply agreement in respect of the farm at any time in the previous season; and
+- (b) the land-use opportunities available to the applicant.
 
-(3A) Further provisions relating to the exceptions are in—
+(4) New co-op must notify the applicant of its decision on the application within 15 working days of receipt of the application.
 
-- (a) [section 94](#DLM109173) (the first exception):
-- (b) [section 95](#DLM109174) (the second exception).
-
-(4) [Sections 136 to 139](#DLM109544) specify—
+(5) [Sections 136 to 139](#DLM109544) specify—
 
 - (a) how an application may be given; and
 - (b) when an application is made.
 
 <details><summary>Amendment history</summary>
 
-- Section 73(3): replaced, on 1 June 2021, by [section 22](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243515) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
-- Section 73(3A): inserted, on 1 June 2021, by [section 22](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243515) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 73: replaced, on 1 June 2023, by [section 24](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS311317) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -2367,11 +2376,17 @@ The intention of this subpart is to promote the following principles:
 
 #### 74 Commencement and terms of supply
 
-(1) If an application referred to in [section 73](#DLM109150) is made to new co-op in an application period, new co-op must accept the milk to which the application relates from the beginning of the season following that application period.
+(1) If new co-op accepts an application under [section 73](#DLM109150) made in an application period, new co-op must accept the milk to which the application relates from the beginning of the season following that application period.
 
 (2) Despite subsection (1), new co-op is not required to accept milk if the shareholding farmer fails to satisfy the applicable terms of supply.
 
 (3) New co-op may, in its discretion, accept an application made outside an application period from a dairy farmer, including a shareholding farmer, to supply milk as a shareholding farmer.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(1): replaced, on 1 June 2023, by [section 25](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS311318) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM109152"></a>
 
@@ -2516,20 +2531,22 @@ where—
 
 #### 81 Requirements applying to co-operative shares for applications in application period
 
-(1) The price of a co-operative share issued to a new entrant or a shareholding farmer in response to an application that new co-op is required by [section 73](#DLM109150) to accept is—
+(1) The price of a co-operative share issued to a new entrant or a shareholding farmer in response to an application that new co-op accepts under [section 73](#DLM109150) is—
 
 - (a) the June price in the first season for the supply of milk to which the application relates if the new entrant or shareholding farmer elects to pay that price; or
 - (b) the default price if that election is not made.
 
 (2) An election under subsection (1)(a) must be made with the application from the new entrant or shareholding farmer.
 
-(3) The co-operative share standard that applies to a new entrant or a shareholding farmer who makes an application under [section 73](#DLM109150) that new co-op is required to accept is the co-operative share standard published at the beginning of the application period in which the application is made.
+(3) The co-operative share standard that applies to a new entrant or a shareholding farmer who makes an application under [section 73](#DLM109150) that new co-op accepts is the co-operative share standard published at the beginning of the application period in which the application is made.
 
 <details><summary>Amendment history</summary>
 
 - Section 81: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 81 heading: amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 81(1): amended, on 1 June 2023, by [section 26(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS311319) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 81(3): replaced, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 81(3): amended, on 1 June 2023, by [section 26(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS311319) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
 
@@ -2629,13 +2646,20 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 #### 87 Effect of capacity constraint notice on supply
 
-(1) New co-op must defer, until the end of the period specified in the capacity constraint notice, the commencement of the supply of milk that is the subject of applications that new co-op is required to accept under [section 73](#DLM109150) in the area to which the capacity constraint notice applies.
+(1) New co-op must defer, until the end of the period specified in the capacity constraint notice, the commencement of the supply of milk that is the subject of applications that new co-op accepts under [section 73](#DLM109150) in the area to which the capacity constraint notice applies.
 
 (2) However, a subsequent capacity constraint notice is of no effect in relation to a supply of milk that has previously been deferred under subsection (1).
 
-(3) Despite subsection (1), new co-op may accept a supply of milk that is the subject of an application that new co-op is required to accept under [section 73](#DLM109150) earlier than the end of a period of deferral specified by new co-op under [section 86(2)](#DLM109164).
+(3) Despite subsection (1), new co-op may accept a supply of milk that is the subject of an application that new co-op accepts under [section 73](#DLM109150) earlier than the end of a period of deferral specified by new co-op under [section 86(2)](#DLM109164).
 
 (4) Offers to accept supply of milk under subsection (3) must be made in the same order that applications to supply the milk were received by new co-op.
+
+<details><summary>Amendment history</summary>
+
+- Section 87(1): amended, on 1 June 2023, by [section 27(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS371311) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 87(3): amended, on 1 June 2023, by [section 27(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS371311) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM109166"></a>
 
@@ -2783,59 +2807,47 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 ### Exceptions
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 June 2023, by [section 28](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS371312) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
 <a id="DLM109173"></a>
 
 #### 94 Minimal supply: first exception
 
-New co-op may reject an application by a new entrant or a shareholding farmer if the supply of milk solids obtainable from milk to be supplied by the applicant in a season is less than 10 000 kilograms.
+<details><summary>Amendment history</summary>
+
+- Section 94: repealed, on 1 June 2023, by [section 28](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS371312) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM109174"></a>
 
 #### 95 Transport costs: second exception
 
-(1) New co-op may reject an application by a new entrant if the cost of transporting the milk of the new entrant exceeds the highest cost of transporting another shareholding farmer’s milk.
+<details><summary>Amendment history</summary>
 
-(2) In subsection (1) and this subsection,—
+- Section 95: repealed, on 1 June 2023, by [section 28](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS371312) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
-**cost of transporting the milk of the new entrant** is the lowest cost practically available to new co-op for transporting 1 000 litres of that milk to a factory
+</details>
 
-**highest cost of transporting another shareholding farmer’s milk** is the highest cost incurred by new co-op of transporting 1 000 litres of milk to the same factory from any of the shareholding farmers whose milk is routinely transported to that factory in the season in which the application is made.
-
-(3) In subsection (2), **factory** means a facility operated by new co-op that—
-
-- (a) has a capacity to store at least 50 000 litres of milk; and
-- (b) has operated for more than 120 days in the season before the season in which the application is made.
-
-(4) New co-op must disclose the evidence on which it relies to reject an application, on demand, to—
-
-- (a) the new entrant whose application is rejected; and
-- (b) the Commission.
+*\[Repealed\]*
 
 <a id="DLM109180"></a>
 
 #### 96 Order in Council may terminate second exception
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare that [section 95](#DLM109174) does not apply to a geographical area specified in the order from a date specified in the order.
-
-(2) The Minister must not make a recommendation under subsection (1) unless the Minister is satisfied that new co-op pays shareholding farmers in the geographical area different amounts for milk based on the different costs of transporting that milk.
-
-(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 96(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 96: repealed, on 1 June 2023, by [section 28](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS371312) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 </details>
+
+*\[Repealed\]*
 
 ### New co-op must allow withdrawal
 
@@ -3050,7 +3062,7 @@ New co-op must ensure that redeemable preference shares issued by it under [sect
 
 #### 107 Regulation of supply contracts for raw milk
 
-(1) New co-op must offer new entrants contracts for milk supply as shareholding farmers for 1 season.
+(1) If new co-op accepts applications from new entrants, it must offer them contracts for milk supply as shareholding farmers for 1 season.
 
 (2) New co-op may offer new entrants and shareholding farmers longer-term contracts for milk supply if new co-op complies with subsection (3).
 
@@ -3062,6 +3074,12 @@ New co-op must ensure that redeemable preference shares issued by it under [sect
   - (ii) on expiry or termination, end all the supplier’s obligations to supply milk to new co-op.
 
 (4) A requirement in a supply contract that the supplier give new co-op up to 3 months’ notice to terminate the contract is not a penalty under subsection (3)(b)(i).
+
+<details><summary>Amendment history</summary>
+
+- Section 107(1): replaced, on 1 June 2023, by [section 30](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS374472) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+</details>
 
 <a id="DLM109502"></a>
 
@@ -3382,7 +3400,10 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 #### 109L New co-op's obligations in relation to market in co-operative shares and to new co-op fund
 
-(1) New co-op must ensure that there are 1 or more market makers in co-operative shares operating during the periods of operation of the licensed market on which the co-operative shares are quoted.
+(1) New co-op must ensure that there are 1 or more market makers in co-operative shares who—
+
+- (a) are designated a market maker under the market rules of the licensed market on which the co-operative shares are quoted; and
+- (b) operate during the periods of operation of the licensed market on which the co-operative shares are quoted.
 
 (2) New co-op must ensure that the holders of new co-op fund securities have the following rights:
 
@@ -3391,10 +3412,60 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 - (c) the right to vote on resolutions proposed at general meetings of the fund; and
 - (d) the right to pass a resolution for the liquidation of the fund.
 
+(3) In this section, **market rules** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
 <details><summary>Amendment history</summary>
 
 - Section 109L: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 109L(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 109L(1): replaced, on 1 June 2023, by [section 5(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750913) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 109L(3): inserted, on 1 June 2023, by [section 5(2)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750913) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS853753"></a>
+
+#### 109LA New co-op must commission financial markets research and analysis about its performance
+
+(1) New co-op must commission, on an ongoing basis, financial markets research and analysis in respect of new co-op’s performance.
+
+(2) New co-op must ensure that the commissioned financial markets research and analysis—
+
+- (a) is free from bias and independent of new co-op; and
+- (b) provides credible analysis.
+
+(3) New co-op must make the commissioned financial markets research and analysis publicly accessible.
+
+<details><summary>Amendment history</summary>
+
+- Section 109LA: inserted, on 1 June 2023, by [section 6](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750916) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS853765"></a>
+
+#### 109LB New co-op must keep list of financial markets research and analysis about its performance
+
+(1) New co-op must keep and maintain a list of financial markets research and analysis relating to new co-op’s performance.
+
+(2) New co-op must ensure that the list—
+
+- (a) reflects a diverse range of financial markets research and analysis of new co-op’s performance (to the extent that the research and analysis is readily available); and
+- (b) is regularly updated to maintain currency.
+
+(3) New co-op must make the list publicly accessible.
+
+(4) New co-op must ensure that the following are complied with in relation to each item of financial markets research and analysis on the list:
+
+- (a) the item is a credible analysis of new co-op’s performance; and
+- (b) the item is accompanied by information that describes the extent, if any, of new co-op’s involvement in the preparation of the item; and
+- (c) the item is available to be accessed; and
+- (d) the item is accompanied by information about how to access the item or a means of accessing the item.
+
+(5) New co-op may include in the list additional information that is not an item of analysis. Any additional information must be clearly identified in the list as additional information.
+
+<details><summary>Amendment history</summary>
+
+- Section 109LB: inserted, on 1 June 2023, by [section 6](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750916) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -3409,15 +3480,23 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 - (c) the ability of shareholding farmers and new entrants to exchange co-operative shares for new co-op fund securities, and vice versa; or
 - (d) the liquidity of the market for co-operative shares or for new co-op fund securities.
 
+(1A) Despite subsection (1)(c) and (d), subsection (2) does not apply to conduct by new co-op that—
+
+- (a) restricts the exchange of co-operative shares for new co-op fund securities by setting a limit on the number of new co-op shares that may be exchanged for new co-op fund securities; or
+- (b) prevents the exchange of co-operative shares for new co-op fund securities when a limit referred to in paragraph (a) has been reached.
+
 (2) New co-op must not engage in any conduct to which this subsection applies for the purpose of restricting, preventing, or deterring—
 
-- (a) a new entrant from becoming a shareholding farmer pursuant to an application under [section 73(1)](#DLM109150); or
-- (b) a shareholding farmer from increasing the volume of milk supplied to new co-op pursuant to an application under [section 73(2)](#DLM109150); or
+- (a) a new entrant from becoming a shareholding farmer pursuant to an application under [section 73(2)](#DLM109150); or
+- (b) a shareholding farmer from increasing the volume of milk supplied to new co-op pursuant to an application under [section 73(1)](#DLM109150); or
 - (c) a shareholder farmer from ceasing or reducing the supply of milk to new co-op pursuant to a notice of withdrawal under [section 97(1)](#DLM109182).
 
 <details><summary>Amendment history</summary>
 
 - Section 109M: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109M(1A): inserted, on 1 June 2023, by [section 7(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750917) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 109M(2)(a): amended, on 1 June 2023, by [section 7(2)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750917) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 109M(2)(b): amended, on 1 June 2023, by [section 7(3)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750917) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -3670,7 +3749,11 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 - (aa) fails, without reasonable excuse, to comply with a requirement to provide periodic returns or periodic forecasts specified in regulations made under [section 115](#DLM109519); or
 - (a) fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under [section 116](#DLM109520); or
 - (b) fails, without reasonable excuse, to comply with the requirements of [section 117(1) and (3)](#DLM109521):
+- (c) fails, without reasonable excuse, to comply with the requirements of [section 109LA](#LMS853753); and
 - (c) *\[Repealed\]*
+- (d) fails, without reasonable excuse, to comply with the requirements of [section 109LB](#LMS853765); and
+- (e) fails, without reasonable excuse, to comply with the requirements of [section 135A](#LMS853846):
+- (f) fails, without reasonable excuse, to comply with the requirements of a notice given under [section 150ZF(2)(a), (b), or (c)](#LMS854021).
 
 (2) Every person commits an offence against this section who makes a false declaration under [section 117(4)](#DLM109521) in relation to any information, statement, or report supplied under section 117(1) or (3).
 
@@ -3682,7 +3765,11 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 - Section 118(1)(aa): inserted, on 27 July 2012, by [section 9](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544203) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 118(1)(b): amended, on 20 February 2018, by [section 7(1)](../2018/2-dairy-industry-restructuring-amendment-act-2018.md#DLM7518517) of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).
+- Section 118(1)(c): inserted, on 1 June 2023, by [section 8](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750918) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 118(1)(c): repealed, on 20 February 2018, by [section 7(2)](../2018/2-dairy-industry-restructuring-amendment-act-2018.md#DLM7518517) of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).
+- Section 118(1)(d): inserted, on 1 June 2023, by [section 8](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750918) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 118(1)(e): inserted, on 1 June 2023, by [section 8](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750918) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 118(1)(f): inserted, on 1 June 2023, by [section 8](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750918) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 118(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 118(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -3928,14 +4015,14 @@ The Commission may amend a determination to clarify it if—
 (4) In calculating estimated costs for the purposes of subsection (2)(a), the Commission—
 
 - (a) may include—
-  - (i) the cost of making determinations; and
+  - (i) the cost of making determinations and directions; and
   - (ii) the cost of enforcing this subpart or [subpart 5A](#DLM4640149); and
-  - (iii) the cost of enforcing determinations in the High Court; and
+  - (iii) the cost of enforcing determinations and directions in the High Court; and
   - (iv) over-recoveries or under-recoveries of actual costs; and
   - (v) the cost of conducting reviews under [subpart 5A](#DLM4640149); and
 - (b) must exclude—
   - (i) the cost of taking other proceedings in the High Court, or defending proceedings against the Commission in the High Court; and
-  - (ii) the cost of investigations that are not related to complaints or determinations made under this subpart; and
+  - (ii) the cost of investigations that are not related to complaints or determinations made under this subpart, or directions made under [subpart 5A](#DLM4640149); and
   - (iii) the cost of providing input for the reports under [section 147](#DLM109559) on the operation of [subparts 5](#DLM109144) and [5A](#DLM4640149); and
 - (c) must calculate and deduct the total amount of application fees likely to be received.
 
@@ -3960,6 +4047,9 @@ The Commission may amend a determination to clarify it if—
 - Section 134: replaced, on 1 June 2021, by [section 32](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243546) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 134(1): amended, on 1 January 2023, by [section 9(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750919) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 134(3): amended, on 1 January 2023, by [section 9(2)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750919) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 134(4)(a)(i): amended, on 1 June 2023, by [section 9(3)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750919) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 134(4)(a)(iii): amended, on 1 June 2023, by [section 9(4)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750919) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 134(4)(b)(ii): amended, on 1 June 2023, by [section 9(5)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750919) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 134(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -3971,6 +4061,20 @@ The Commission may amend a determination to clarify it if—
 #### 135 Constitution of new co-op
 
 This subpart applies despite anything in the constitution of new co-op or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+
+<a id="LMS853846"></a>
+
+#### 135A Dividends and retentions policy
+
+(1) New co-op must keep and maintain a dividends and retentions policy.
+
+(2) New co-op must make the policy publicly accessible.
+
+<details><summary>Amendment history</summary>
+
+- Section 135A: inserted, on 1 June 2023, by [section 10](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750921) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
 
 <a id="DLM109544"></a>
 
@@ -4004,103 +4108,95 @@ An application or notice sent electronically is made or given at the time that t
 
 ### Enforcement
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 June 2023, by [section 11](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750922) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
 <a id="DLM109549"></a>
 
 #### 140 Jurisdiction of High Court
 
-The High Court may hear and determine the following matters:
+<details><summary>Amendment history</summary>
 
-- (a) proceedings for recovering pecuniary penalties under [section 141](#DLM109550):
-- (b) applications for injunctions under [section 142](#DLM109551):
-- (c) actions for damages under [section 143](#DLM109552).
+- Section 140: repealed, on 1 June 2023, by [section 11](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750922) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM109550"></a>
 
 #### 141 Pecuniary penalties
 
-(1) If the court is satisfied, on the application of the Commission, that a person has contravened this subpart or regulations made under [section 115](#DLM109519), the court may order the person to pay to the Crown a pecuniary penalty that the court determines to be appropriate.
+<details><summary>Amendment history</summary>
 
-(2) The maximum amount of a pecuniary penalty under subsection (1) is the same as the amount that applies under [section 80](../1986/5-commerce-act-1986.md#DLM89442) of the Commerce Act 1986.
+- Section 141: repealed, on 1 June 2023, by [section 11](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750922) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
-(3) Despite [section 145](#DLM109554), [section 79](../1986/5-commerce-act-1986.md#DLM89439) of the Commerce Act 1986 does not apply to proceedings under this section.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM109551"></a>
 
 #### 142 Injunctions
 
-If the court is satisfied, on the application of the Commission or any other person, that a person has contravened this subpart or regulations made under [section 115](#DLM109519), the court may grant an injunction restraining a person from continuing the contravention.
+<details><summary>Amendment history</summary>
+
+- Section 142: repealed, on 1 June 2023, by [section 11](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750922) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM109552"></a>
 
 #### 143 Actions for damages
 
-(1) Every person is liable for damages for loss or damage caused by that person engaging in conduct that constitutes a contravention of this subpart or regulations made under [section 115](#DLM109519).
+<details><summary>Amendment history</summary>
 
-(2) [Sections 82](../1986/5-commerce-act-1986.md#DLM89467) and [82A](../1986/5-commerce-act-1986.md#DLM89469) of the Commerce Act 1986 apply to actions for damages under this section.
+- Section 143: repealed, on 1 June 2023, by [section 11](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750922) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM109553"></a>
 
 #### 144 Miscellaneous
 
-(1) In determining an appropriate penalty under [section 141](#DLM109550), the court must have regard to all relevant matters, including the following:
+<details><summary>Amendment history</summary>
 
-- (a) the purpose and principles of this subpart, as expressed in [sections 70](#DLM109146) and [71](#DLM109147):
-- (b) the nature and extent of the act or omission:
-- (c) the nature and extent of any loss or damage suffered by any person as a result of the act or omission:
-- (d) in the case of a body corporate, the nature and extent of any commercial gain resulting from the contravention:
-- (e) the circumstances in which the act or omission took place:
-- (f) whether or not the person has previously been found by the court in proceedings under this subpart to have engaged in similar conduct.
+- Section 144: repealed, on 1 June 2023, by [section 11](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750922) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
-(2) The standard of proof in proceedings under this subpart is the standard of proof that applies in civil proceedings.
+</details>
 
-(3) In any proceedings under this subpart, the Commission, on the order of the court, may obtain discovery and administer interrogatories.
-
-(4) Proceedings under this subpart may be commenced within 3 years after the matter giving rise to the contravention arose.
-
-(5) If conduct by a person constitutes a contravention of 2 or more provisions of this subpart, proceedings may be instituted under this subpart against that person in relation to the contravention of 1 or more of the provisions, but no person is liable to more than 1 pecuniary penalty under this subpart for the same conduct.
+*\[Repealed\]*
 
 <a id="DLM109554"></a>
 
 #### 145 Application of Commerce Act 1986 provisions
 
-The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) apply with all necessary modifications:
-
-- (a) [sections 15 to 17](../1986/5-commerce-act-1986.md#DLM88206) (proceedings of the Commission):
-- (aa) [sections 74A to 74C](../1986/5-commerce-act-1986.md#DLM89406) (provisions relating to undertakings):
-- (b) [sections 77](../1986/5-commerce-act-1986.md#DLM89425) and [78](../1986/5-commerce-act-1986.md#DLM89430) (lay members):
-- (c) [section 79](../1986/5-commerce-act-1986.md#DLM89439) (evidence not otherwise admissible):
-- (d) [section 88](../1986/5-commerce-act-1986.md#DLM89490) (general provisions relating to granting of injunctions):
-- (e) [section 88A](../1986/5-commerce-act-1986.md#DLM89493) (when undertakings as to damages not required):
-- (f) [section 89](../1986/5-commerce-act-1986.md#DLM89495) (other orders):
-- (g) [section 90](../1986/5-commerce-act-1986.md#DLM89496) (conduct by servants or agents):
-- (h) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
-- (i) [section 98A](../1986/5-commerce-act-1986.md#DLM89919) (power to search):
-- (j) [section 98G](../1986/5-commerce-act-1986.md#DLM89932) (relating to warrants, etc):
-- (k) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
-- (l) [section 100](../1986/5-commerce-act-1986.md#DLM89944) (powers of Commission to prohibit disclosure of information, documents, and evidence):
-- (la) [section 100A](../1986/5-commerce-act-1986.md#DLM89946) (stating case for High Court):
-- (m) [sections 101](../1986/5-commerce-act-1986.md#DLM89948) and [102](../1986/5-commerce-act-1986.md#DLM89950) (notices):
-- (n) [section 103](../1986/5-commerce-act-1986.md#DLM89951) (offences):
-- (o) [section 104](../1986/5-commerce-act-1986.md#DLM89955) (determinations of Commission):
-- (p) [section 106](../1986/5-commerce-act-1986.md#DLM89961) (proceedings privileged):
-- (q) [section 106A](../1986/5-commerce-act-1986.md#DLM89967) (judicial notice):
-- (r) [section 109](../1986/5-commerce-act-1986.md#DLM89981) (Commission may prescribe forms).
-
 <details><summary>Amendment history</summary>
 
-- Section 145(a): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 145(aa): inserted, on 1 June 2021, by [section 33(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243547) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
-- Section 145(j): amended, on 1 October 2012, by [section 230(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2136958) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 145(la): inserted, on 1 June 2021, by [section 33(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243547) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
-- Section 145(o): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 145: repealed, on 1 June 2023, by [section 11](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750922) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM109557"></a>
 
 #### 146 Additional proceedings
 
-Proceedings brought under this Part are in addition to any proceedings brought under any other Act.
+<details><summary>Amendment history</summary>
+
+- Section 146: repealed, on 1 June 2023, by [section 11](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750922) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+*\[Repealed\]*
 
 ### Regular reports on operation of subparts 5 and 5A
 
@@ -4142,11 +4238,12 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 (1) The Minister may, in consultation with the Minister responsible for the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622), require the Commission to provide input for a regular report under [section 147](#DLM109559).
 
-(2) In providing any input to the report as required by the Minister, the Commission may exercise the powers specified in [section 145](#DLM109554).
+(2) In providing any input to the report as required by the Minister, the Commission may exercise the powers specified in [section 150ZF](#LMS854021).
 
 <details><summary>Amendment history</summary>
 
 - Section 148: inserted, on 1 June 2021, by [section 34](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243554) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 148(2): amended, on 1 June 2023, by [section 12](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750923) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -4397,7 +4494,7 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 (3) The panel must, for each season,—
 
-- (a) supervise the calculation of the base milk price; and
+- (a) supervise the calculation of the base milk price carried out by the person or persons engaged under [section 150EA](#LMS853960); and
 - (b) advise new co-op as necessary on the application of the milk price manual; and
 - (c) recommend to new co-op the base milk price.
 
@@ -4410,6 +4507,7 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 <details><summary>Amendment history</summary>
 
 - Section 150D: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150D(3)(a): amended, on 1 June 2023, by [section 15](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750929) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 150D(6): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -4418,20 +4516,86 @@ Proceedings brought under this Part are in addition to any proceedings brought u
 
 #### 150E Appointment of members of panel
 
-(1) New co-op must appoint the members of the panel and must appoint one of the members as the chair.
+(1) New co-op must appoint—
 
-(1A) New co-op must appoint 1 member of the panel who is nominated by the Minister, and the appointment must be on the same terms and conditions that apply to members appointed under subsection (1).
+- (a) 2 members nominated by the Minister to the panel; and
+- (b) a chair of the panel nominated by new co-op who has been approved by the Minister; and
+- (c) 2, 3, or 4 more members to the panel; and
+- (d) an additional member nominated by the Minister if the chair is a member nominated by the Minister.
+
+(1A) Members appointed on the nomination of the Minister must be appointed on the same terms and conditions as other members appointed by new co-op to the panel.
 
 (2) New co-op must ensure that at all times the chair and a majority of the members (including the chair) are independent.
 
-(3) If, without reasonable excuse, new co-op contravenes subsection (1A) or (2), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
+(2A) New co-op must ensure at all times that the chair does not have a meaningful association with new co-op or with a shareholding farmer, for example, the chair must not be—
+
+- (a) a sitting director of new co-op, a member of new co-op’s Co-operative Council, or a current panel member appointed by that council; or
+- (b) a relative of a person described in paragraph (a); or
+- (c) an associated person or an employee of a person described in paragraph (a).
+
+(2B) The obligation in subsection (2A)—
+
+- (a) is in addition to the obligation in subsection (2); and
+- (b) applies regardless of how a position or relationship referred to in subsection (2A)(a) to (c) is described in new co-op’s constitution or any other document.
+
+(3) If, without reasonable excuse, new co-op contravenes subsection (1), (1A), (2), or (2A), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 150E: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 150E(1A): inserted, on 1 June 2021, by [section 37(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243558) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 150E(1): replaced, on 1 June 2023, by [section 16(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750930) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 150E(1A): replaced, on 1 June 2023, by [section 16(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750930) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 150E(2A): inserted, on 1 June 2023, by [section 16(2)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750930) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 150E(2B): inserted, on 1 June 2023, by [section 16(2)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750930) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 150E(3): amended, on 1 June 2023, by [section 16(3)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750930) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 150E(3): amended, on 1 June 2021, by [section 37(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243558) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 150E(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
+
+<a id="LMS853960"></a>
+
+#### 150EA Calculation of base milk price
+
+(1) New co-op must engage 1 or more persons to calculate a base milk price that will enable the panel to perform its function under [section 150D(3)](#DLM4640155).
+
+(2) New co-op must ensure that a person—
+
+- (a) is engaged to provide the service for a term of no more than 6 consecutive seasons; and
+- (b) is not re-engaged to provide the service until at least 4 seasons have passed since the end of their previous term.
+
+(3) New co-op must ensure that a person it engages to provide the service—
+
+- (a) is independent of new co-op; and
+- (b) operates at arm’s length in relation to new co-op when providing the service.
+
+(4) The requirements in subsection (2) apply, in respect of a person that is an entity, to the entity and its key personnel.
+
+(5) In this section,—
+
+**arm’s length** includes, without limiting the ordinary meaning of the expression, having relationships, dealings, and transactions that—
+
+- (a) do not include elements that parties in their respective positions would usually omit, if the parties were—
+  - (i) connected or related only by the transaction or dealing in question; and
+  - (ii) acting independently; and
+  - (iii) each acting in their own best interests; and
+- (b) do not omit elements that parties in their respective positions would usually include, if the parties were—
+  - (i) connected or related only by the transaction or dealing in question; and
+  - (ii) acting independently; and
+  - (iii) each acting in their own best interests
+
+**key personnel**, in respect of an entity, means—
+
+- (a) a director, partner, trustee, or senior manager of the entity who has a role in providing the service; and
+- (b) senior personnel engaged by the entity for the purpose of providing the service
+
+**service** means the calculation of the base milk price described in subsection (1).
+
+(6) If, without reasonable excuse, new co-op contravenes subsection (1), (2), or (3), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Section 150EA: inserted, on 1 June 2023, by [section 17](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750938) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -4542,6 +4706,24 @@ The Commission must finalise its report under [section 150I](#DLM4640162) and ma
 
 </details>
 
+<a id="LMS853964"></a>
+
+#### 150JA Milk price manual review information to be published
+
+(1) New co-op must make all non-sensitive information publicly accessible within 20 working days after the date on which the Commission makes its final report publicly available under [section 150J](#DLM4640163).
+
+(2) In this section, **non-sensitive information** means information that has been requested by or provided to the Commission in relation to the review of the milk price manual and that new co-op reasonably considers is not—
+
+- (a) commercially sensitive; or
+- (b) subject to legal professional privilege; or
+- (c) personal information.
+
+<details><summary>Amendment history</summary>
+
+- Section 150JA: inserted, on 1 June 2023, by [section 19](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750942) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
 ### Procedure for Commission's review of milk price manual
 
 <details><summary>Amendment history</summary>
@@ -4577,7 +4759,7 @@ The Commission must finalise its report under [section 150I](#DLM4640162) and ma
 New co-op must, not later than 1 August in each year,—
 
 - (a) provide the Commission with the milk price manual for the current season; and
-- (b) provide the Commission with any recommendations by the panel in relation to the setting of the base milk price; and
+- (b) provide the Commission with any recommendations by the panel in relation to the milk price manual; and
 - (c) notify the Commission of any change in the economic and business environment that, in new co-op's view, requires a change to the milk price manual; and
 - (d) certify to the Commission the extent to which new co-op considers that the milk price manual is consistent with the purpose of this subpart (*see* [section 150A](#DLM4640151)); and
 - (e) provide the Commission with reasons for the view expressed in new co-op's certificate given under paragraph (d).
@@ -4585,6 +4767,7 @@ New co-op must, not later than 1 August in each year,—
 <details><summary>Amendment history</summary>
 
 - Section 150L: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150L(b): amended, on 1 June 2023, by [section 20](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750943) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -4690,6 +4873,24 @@ The Commission must finalise its report under [section 150P](#DLM4640171) and ma
 
 </details>
 
+<a id="LMS853989"></a>
+
+#### 150QA Base milk price calculation review information to be published
+
+(1) New co-op must make all non-sensitive information publicly accessible within 20 working days after the date on which the Commission makes its final report publicly available under [section 150Q](#DLM4640172).
+
+(2) In this section, **non-sensitive information** means information that has been requested by or provided to the Commission in relation to the review of the calculation of the base milk price and that new co-op reasonably considers is not—
+
+- (a) commercially sensitive; or
+- (b) subject to legal professional privilege; or
+- (c) personal information.
+
+<details><summary>Amendment history</summary>
+
+- Section 150QA: inserted, on 1 June 2023, by [section 22](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750947) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
 <a id="DLM4640173"></a>
 
 #### 150R Steps new co-op must take if base milk price changed after Commission report
@@ -4742,16 +4943,19 @@ The Commission must finalise its report under [section 150P](#DLM4640171) and ma
 
 #### 150T New co-op must provide Commission with certain information
 
-New co-op must, not later than 15 June in each year,—
+(1) New co-op must, not later than 15 June in each year,—
 
 - (a) provide the Commission with the assumptions adopted and the inputs and process used by new co-op in calculating the base milk price for the preceding season; and
 - (b) certify to the Commission the extent to which, in new co-op's view, the assumptions adopted and the inputs and process used by new co-op in calculating the proposed base milk price are consistent with the purpose of this subpart (*see* [section 150A](#DLM4640151)); and
 - (c) provide the Commission with reasons for the view expressed in new co-op's certificate given under paragraph (b).
 
+(2) New co-op must, no later than 5 working days before 15 September in each year, provide to the Commission the panel recommendations described in [section 150D(3)(c)](#DLM4640155) in relation to the setting of the base milk price.
+
 <details><summary>Amendment history</summary>
 
 - Section 150T: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 150T: amended, on 1 January 2023, by [section 23(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750948) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 150T(1): amended, on 1 January 2023, by [section 23(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750948) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 150T(2): inserted, on 1 June 2023, by [section 23(2)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750948) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -4774,11 +4978,100 @@ New co-op must, not later than 15 June in each year,—
 
 </details>
 
+### Directions relating to Commission reviews
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2023, by [section 25](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750956) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS855840"></a>
+
+#### 150UA Commission may give directions in relation to reviews
+
+(1) The Commission may, by notice, direct new co-op to do 1 or more of the following in the manner specified in the notice:
+
+- (a) take any action in relation to a matter referred to in any of the following reports:
+  - (i) a report made under [section 150I](#DLM4640162):
+  - (ii) a report made under [section 150P](#DLM4640171):
+- (b) publish any information requested by or provided to the Commission as part of a review under [section 150H](#DLM4640161) or [150O](#DLM4640170) (whether or not the information is actually provided to the Commission).
+
+(2) A direction must state—
+
+- (a) the date by which, or period within which, the direction must be complied with; and
+- (b) the reasons for which it is given.
+
+(3) New co-op must comply with a direction given under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 150UA: inserted, on 1 June 2023, by [section 25](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750956) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS855841"></a>
+
+#### 150UB Criteria for giving directions
+
+(1) The Commission may only give a direction that is consistent with the purpose set out in [section 150A](#DLM4640151).
+
+(2) A direction under [section 150UA(1)(b)](#LMS855840) is consistent with the purpose set out in [section 150A](#DLM4640151) for the purpose of subsection (1).
+
+(3) A direction under [section 150UA(1)(b)](#LMS855840) to publish information applies despite [sections 150JA](#LMS853964) and [150QA](#LMS853989) if the Commission is satisfied that the information is not—
+
+- (a) commercially sensitive; or
+- (b) subject to legal professional privilege; or
+- (c) personal information.
+
+<details><summary>Amendment history</summary>
+
+- Section 150UB: inserted, on 1 June 2023, by [section 25](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750956) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS855843"></a>
+
+#### 150UC Process for giving directions
+
+(1) Before giving a direction (the **proposed direction**), the Commission must—
+
+- (a) make the proposed direction and the reasons for the proposed direction publicly available; and
+- (b) consult new co-op about the proposed direction (including the Commission’s reasons for giving the proposed direction); and
+- (c) have regard to any submissions or evidence provided by the persons consulted.
+
+(2) If the Commission gives a direction, it must provide the direction to new co-op.
+
+(3) After providing the direction to new co-op, the Commission must make the direction, and the Commission’s reasons for giving the direction, publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Section 150UC: inserted, on 1 June 2023, by [section 25](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750956) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS855844"></a>
+
+#### 150UD Amendment and revocation of directions
+
+(1) The Commission may amend or revoke a direction—
+
+- (a) on its own initiative; or
+- (b) at the request of new co-op, if the Commission is satisfied that new co-op has provided the Commission with evidence of reasonable grounds to amend or revoke the direction.
+
+(2) A direction may be amended or revoked in the same way in which it may be made, except that [section 150UC(1)](#LMS855843) does not apply to an amendment of a direction if the Commission is satisfied that the amendment is only correcting a minor error or is otherwise of a minor nature.
+
+<details><summary>Amendment history</summary>
+
+- Section 150UD: inserted, on 1 June 2023, by [section 25](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750956) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
 ### Application of Commerce Act 1986
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Heading: repealed, on 1 June 2023, by [section 26](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750957) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -4786,20 +5079,251 @@ New co-op must, not later than 15 June in each year,—
 
 #### 150V Application of Commerce Act 1986 to review by Commission under this subpart
 
-(1) The following provisions of the Commerce Act 1986 apply, with all necessary modifications, to a review by the Commission under this subpart as if the review were an investigation by the Commission of a contravention of that Act:
+<details><summary>Amendment history</summary>
 
-- (a) [sections 15 to 17](../1986/5-commerce-act-1986.md#DLM88206):
-- (b) [sections 98 to 98G](../1986/5-commerce-act-1986.md#DLM89917):
-- (c) [section 99](../1986/5-commerce-act-1986.md#DLM89937):
-- (d) [sections 100 to 103](../1986/5-commerce-act-1986.md#DLM89944):
-- (e) [section 106](../1986/5-commerce-act-1986.md#DLM89961):
-- (f) [section 109](../1986/5-commerce-act-1986.md#DLM89981).
+- Section 150V: repealed, on 1 June 2023, by [section 26](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750957) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
-(2) For the purpose of carrying out its functions and exercising its powers under this subpart, the Commission may, in addition to exercising its powers under [section 98](../1986/5-commerce-act-1986.md#DLM89917) of the Commerce Act 1986, by notice in writing, require new co-op, at the time and place specified in the notice, to produce or supply to the Commission an expert opinion from an appropriately qualified person, or from a member of a class of appropriately qualified persons, as determined by the Commission in relation to any matter specified by the Commission.
+</details>
+
+*\[Repealed\]*
+
+<a id="LMS854023"></a>
+
+### Subpart 5B Enforcement
 
 <details><summary>Amendment history</summary>
 
-- Section 150V: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Subpart 5B: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854005"></a>
+
+#### 150W Jurisdiction of High Court
+
+The High Court may hear and determine the following matters:
+
+- (a) applications for orders under [section 150Y](#LMS854008):
+- (b) proceedings for recovering pecuniary penalties under [section 150Z](#LMS854010):
+- (c) applications for injunctions under [section 150ZC](#LMS854018):
+- (d) actions for damages under [section 150ZD](#LMS854019).
+
+<details><summary>Amendment history</summary>
+
+- Section 150W: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854007"></a>
+
+#### 150X Meaning of relevant provision
+
+In this subpart, **relevant provision** means [subpart 5](#DLM109144) or [5A](#DLM4640149) or regulations made under [section 115](#DLM109519).
+
+<details><summary>Amendment history</summary>
+
+- Section 150X: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854008"></a>
+
+#### 150Y Court may order new co-op to comply with direction
+
+The court may, on application by the Commission, order new co-op to comply with a direction given under [section 150UA](#LMS855840) by a specified date or within a specified period.
+
+<details><summary>Amendment history</summary>
+
+- Section 150Y: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854010"></a>
+
+#### 150Z Pecuniary penalties
+
+(1) The court may, on application by the Commission, order a person to pay to the Crown a pecuniary penalty if satisfied that the person—
+
+- (a) has contravened a relevant provision; or
+- (b) has been involved in a contravention of a relevant provision.
+
+(2) The maximum amount of a pecuniary penalty under subsection (1) is,—
+
+- (a) for contravention of [section 150UA](#LMS855840) or [150Y](#LMS854008), $500,000 in respect of each act or omission; and
+- (b) for any other contravention, the same as the amount that applies under [section 80](../1986/5-commerce-act-1986.md#DLM89442) of the Commerce Act 1986.
+
+(3) Despite [section 150ZF](#LMS854021), [section 79](../1986/5-commerce-act-1986.md#DLM89439) of the Commerce Act 1986 does not apply to proceedings under this section.
+
+(4) In this section and [section 150ZB](#LMS854017), a person is **involved in a contravention** of a relevant provision if the person—
+
+- (a) has attempted to contravene the provision; or
+- (b) has aided, abetted, counselled, or procured any other person to contravene the provision; or
+- (c) has induced, or attempted to induce, any other person, whether by threats or promises or otherwise, to contravene the provision; or
+- (d) has been in any way, directly or indirectly, knowingly concerned in, or party to, the contravention by any other person of the provision; or
+- (e) has conspired with any other person to contravene the provision.
+
+<details><summary>Amendment history</summary>
+
+- Section 150Z: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854013"></a>
+
+#### 150ZA Defences for person in contravention of relevant provision
+
+(1) In any proceeding under [section 150Z](#LMS854010) against a person (**A**) for a contravention of a relevant provision, it is a defence if A proves that—
+
+- (a) A’s contravention was due to reasonable reliance on information supplied by another person; or
+- (b) both of the following apply:
+  - (i) A’s contravention was due to the act or default of another person, or to an accident or to some other cause beyond A’s control; and
+  - (ii) A took reasonable precautions and exercised due diligence to avoid the contravention.
+
+(2) For the purposes of subsection (1)(a) and (b)(i), **another person** does not include a director, an employee, or an agent of A.
+
+<details><summary>Amendment history</summary>
+
+- Section 150ZA: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854017"></a>
+
+#### 150ZB Defences for person involved in contravention of relevant provision
+
+(1) This section applies if—
+
+- (a) a person (**A**) contravenes a relevant provision; and
+- (b) another person (**B**) is involved in the contravention.
+
+(2) In any proceeding under [section 150Z](#LMS854010) against B for involvement in the contravention of a relevant provision, it is a defence if B proves that—
+
+- (a) B’s involvement in the contravention was due to reasonable reliance on information supplied by another person; or
+- (b) B took all reasonable steps to ensure that A complied with the provision.
+
+(3) For the purposes of subsection (2)(a), **another person** does not include a director, an employee, or an agent of B.
+
+<details><summary>Amendment history</summary>
+
+- Section 150ZB: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854018"></a>
+
+#### 150ZC Injunctions
+
+(1) If the court is satisfied, on application under subsection (2), that a person has contravened a relevant provision, the court may grant an injunction restraining a person from continuing the contravention.
+
+(2) An application may be made by—
+
+- (a) the Commission, if the application relates to the contravention of any relevant provision:
+- (b) any other person, if the application relates to the contravention of [subpart 5](#DLM109144) or regulations made under [section 115](#DLM109519).
+
+<details><summary>Amendment history</summary>
+
+- Section 150ZC: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854019"></a>
+
+#### 150ZD Actions for damages
+
+(1) Every person (other than the Commerce Commission) is liable for damages for loss or damage caused by that person engaging in conduct that constitutes a contravention of [subpart 5](#DLM109144) or regulations made under [section 115](#DLM109519).
+
+(2) [Sections 82(1)](../1986/5-commerce-act-1986.md#DLM89467) and [82A](../1986/5-commerce-act-1986.md#DLM89469) of the Commerce Act 1986 apply to actions for damages under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 150ZD: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854020"></a>
+
+#### 150ZE Miscellaneous
+
+(1) In determining an appropriate penalty under [section 150Z](#LMS854010), the court must have regard to all relevant matters, including the following:
+
+- (a) for a contravention of [subpart 5](#DLM109144) or regulations made under [section 115](#DLM109519), the purpose and principles of subpart 5, as expressed in [sections 70](#DLM109146) and [71](#DLM109147); and
+- (b) for a contravention of [subpart 5A](#DLM4640149), the purpose of subpart 5A, as expressed in [section 150A](#DLM4640151); and
+- (c) the nature and extent of the contravention; and
+- (d) the nature and extent of any loss or damage suffered by any person because of the contravention; and
+- (e) any gains made or losses avoided by the person in contravention; and
+- (f) whether the person in contravention has paid an amount in compensation or taken other steps for reparation or restitution; and
+- (g) the circumstances in which the contravention or other act or omission took place (including whether it was intentional, inadvertent, or caused by negligence); and
+- (h) any previous contraventions of a similar nature; and
+- (i) any other relevant matter.
+
+(2) The standard of proof in proceedings under this subpart is the standard of proof that applies in civil proceedings.
+
+(3) In any proceedings under this subpart, the Commission, on the order of the court, may obtain discovery and administer interrogatories.
+
+(4) Proceedings under this subpart may be commenced within 3 years after the matter giving rise to the contravention arose.
+
+(5) If conduct by a person constitutes a contravention of 2 or more provisions of [subpart 5](#DLM109144) or [5A](#DLM4640149), proceedings may be instituted under this subpart against that person in relation to the contravention of 1 or more of the provisions, but no person is liable to more than 1 pecuniary penalty under this subpart for the same conduct.
+
+<details><summary>Amendment history</summary>
+
+- Section 150ZE: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854021"></a>
+
+#### 150ZF Application of Commerce Act 1986 provisions
+
+(1) The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) apply in respect of this subpart and [subparts 5](#DLM109144) and [5A](#DLM4640149) with all necessary modifications:
+
+- (a) [sections 15 to 17](../1986/5-commerce-act-1986.md#DLM88206) (proceedings of the Commission):
+- (b) [sections 74A to 74C](../1986/5-commerce-act-1986.md#DLM89406) (provisions relating to undertakings):
+- (c) [sections 77](../1986/5-commerce-act-1986.md#DLM89425) and [78](../1986/5-commerce-act-1986.md#DLM89430) (lay members):
+- (d) [section 79](../1986/5-commerce-act-1986.md#DLM89439) (evidence not otherwise admissible):
+- (e) [section 88](../1986/5-commerce-act-1986.md#DLM89490) (general provisions relating to granting of injunctions):
+- (f) [section 88A](../1986/5-commerce-act-1986.md#DLM89493) (when undertakings as to damages not required):
+- (g) [section 89](../1986/5-commerce-act-1986.md#DLM89495) (other orders):
+- (h) [section 90](../1986/5-commerce-act-1986.md#DLM89496) (conduct by employees or agents):
+- (i) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
+- (j) [section 98A](../1986/5-commerce-act-1986.md#DLM89919) (power to search):
+- (k) [section 98G](../1986/5-commerce-act-1986.md#DLM89932) (relating to warrants, etc):
+- (l) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
+- (m) [section 100](../1986/5-commerce-act-1986.md#DLM89944) (powers of Commission to prohibit disclosure of information, documents, and evidence):
+- (n) [section 100A](../1986/5-commerce-act-1986.md#DLM89946) (stating case for High Court):
+- (o) [sections 101](../1986/5-commerce-act-1986.md#DLM89948) and [102](../1986/5-commerce-act-1986.md#DLM89950) (notices):
+- (p) [section 103](../1986/5-commerce-act-1986.md#DLM89951) (offences):
+- (q) [section 104](../1986/5-commerce-act-1986.md#DLM89955) (determinations of Commission):
+- (r) [section 106](../1986/5-commerce-act-1986.md#DLM89961) (proceedings privileged):
+- (s) [section 106A](../1986/5-commerce-act-1986.md#DLM89967) (judicial notice):
+- (t) [section 109](../1986/5-commerce-act-1986.md#DLM89981) (Commission may prescribe forms).
+
+(2) For the purpose of carrying out its functions and exercising its powers under a relevant provision, the Commission may, in addition to exercising its powers under [section 98](../1986/5-commerce-act-1986.md#DLM89917) of the Commerce Act 1986, by notice in writing, require new co-op—
+
+- (a) to do either or both of the following, at the time and place specified in the notice, if the Commission has reason to believe new co-op may have information relevant for that purpose:
+  - (i) prepare and produce, or supply to the Commission, documents and information in relation to any matter specified in the notice:
+  - (ii) answer any questions in relation to any matter specified in the notice; and
+- (b) to have prepared and to produce, or to supply to the Commission, at the time and place specified in the notice, an expert opinion from an appropriately qualified person, or from a member of a class of appropriately qualified persons, as determined by the Commission in relation to any matter specified in the notice; and
+- (c) to provide any or all of the following:
+  - (i) a written statement that states whether or not new co-op has complied with relevant provisions:
+  - (ii) a report on the written statement referred to in subparagraph (i) that is signed by an auditor in accordance with any form specified by the Commission:
+  - (iii) sufficient information to enable the Commission to properly determine whether relevant provisions have been complied with:
+  - (iv) a certificate, in the form specified by the Commission and signed by at least 1 director of new co-op, confirming the truth and accuracy of any information provided under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 150ZF: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854022"></a>
+
+#### 150ZG Additional proceedings
+
+Proceedings brought under this Part are in addition to any proceedings brought under any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 150ZG: inserted, on 1 June 2023, by [section 27](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750970) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -5425,13 +5949,50 @@ Regulations made under [section 134](#DLM109541) (as replaced by [section 32](..
 
 (2) An application under [section 120](#DLM109525) may not be made later than 1 year after that commencement.
 
-(3) The commencement of [section 73](#DLM109150) (as so enacted) does not affect the liability of a person for a contravention of [subpart 5](#DLM109144) or regulations made under this Act committed before that commencement, and [sections 140 to 146](#DLM109549) have effect for that purpose.
+(3) The commencement of [section 73](#DLM109150) (as so enacted) does not affect the liability of a person for a contravention of [subpart 5](#DLM109144) or regulations made under this Act committed before that commencement, and [sections 150W to 150ZG](#LMS854005) have effect for that purpose.
 
 (4) Proceedings for a contravention described in subclause (3) may be taken as if [section 73](#DLM109150) (as so enacted) had not been enacted.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 5: inserted, on 1 June 2021, by [section 39](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243560) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Schedule 1 clause 5(3): amended, on 1 June 2023, by [section 28(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750971) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854082"></a>
+
+## Part 2 Provisions relating to Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 June 2023, by [section 28(2)(a)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750971) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854080"></a>
+
+#### 6 Interpretation
+
+In this Part, **commencement date** means the date on which [section 28](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750971) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 1 June 2023, by [section 28(2)(a)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750971) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+
+</details>
+
+<a id="LMS854081"></a>
+
+#### 7 Calculation of base milk price
+
+(1) A person that, immediately before the commencement date, was engaged by new co-op to calculate a base milk price is a person engaged by new co-op under [section 150EA(1)](#LMS853960) if the person meets the requirements in section 150EA(3).
+
+(2) Despite [section 150EA(2)(a)](#LMS853960), the maximum term of engagement for a person referred to in subclause (1) is 2 consecutive seasons starting on the day after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 1 June 2023, by [section 28(2)(a)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750971) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 
 </details>
 
@@ -6216,8 +6777,6 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-200
 [Dairy Industry Restructuring Amendment Act 2007](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062940) (2007 No 107)
 
 [Dairy Industry Restructuring Amendment Act 2005](../2005/99-dairy-industry-restructuring-amendment-act-2005.md#DLM361196) (2005 No 99)
-
-Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
