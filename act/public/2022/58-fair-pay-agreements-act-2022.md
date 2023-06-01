@@ -9,11 +9,19 @@ assent: "2022-11-01"
 
 # Fair Pay Agreements Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/58-fair-pay-agreements-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/58-fair-pay-agreements-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/58/en/2022-11-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/58-fair-pay-agreements-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/58-fair-pay-agreements-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/58/en/2023-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 June 2023
 
 **Assent:** 1 November 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -823,9 +831,9 @@ Bargaining for a proposed FPA may be initiated only in accordance with this subp
 
 #### 34 Time frame for chief executive
 
-(1) The chief executive must comply with [section 33(1)](#LMS656136) as soon as is reasonably practicable.
+(1) *\[Expired\]*
 
-(2) This subsection and subsection (1) expire on the date that is 6 months after [section 33](#LMS656136) comes into force.
+(2) *\[Expired\]*
 
 (3) The chief executive must comply with [section 33(1)](#LMS656136)—
 
@@ -844,6 +852,13 @@ Bargaining for a proposed FPA may be initiated only in accordance with this subp
 [Fair Pay Agreements Act 2022](#LMS655982)
 
 Section 34(1) and (2) expire 6 months after section 33 comes into force; see section 34(2).
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): expired, on 1 June 2023, by section 34(2).
+- Section 34(2): expired, on 1 June 2023, by section 34(2).
+
+</details>
 
 <a id="LMS773127"></a>
 
@@ -6182,20 +6197,22 @@ Replace [section 8(6)](../1983/115-minimum-wage-act-1983.md#DLM74421) with:
 >
 > **disability** has the same meaning as in section 21(1)(h) of the Human Rights Act 1993.
 
-**Legislative history**
+**Notes**
 
-2022-03-29 Introduction (Bill 115–1)
+### 1 General
 
-2022-04-05 First reading and referral to Education and Workforce Committee
+This is a consolidation of the Fair Pay Agreements Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-10-05 Reported from Education and Workforce Committee (Bill 115–2)
+### 2 Legal status
 
-2022-10-18 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-10-25 Committee of the whole House (Bill 115–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2022-10-26 Third reading
+### 3 Editorial and format changes
 
-2022-11-01 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 4 Amendments incorporated in this consolidation
+
+Fair Pay Agreements Act 2022 (2022 No 58): [section 34(2)](#LMS745370)
