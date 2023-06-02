@@ -10,7 +10,9 @@ gazetted: "2023-02-23"
 
 # Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/18/en/2023-02-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/18/en/2023-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 June 2023
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 20th day of February 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
 
 These regulations are made under [section 81](../../../act/public/1989/44-public-finance-act-1989.md#DLM163155) of the [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md#DLM160808), [section 387](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360606) of the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), [section 156](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759513) of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202), [section 230](../../../act/public/2016/49-district-court-act-2016.md#DLM6942631) of the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200), and [section 410](../../../act/public/1961/43-crimes-act-1961.md#DLM332198) of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381)—
 
@@ -189,10 +197,6 @@ The [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmc
 
 #### 16 Consequential amendments
 
-(1) Amend the secondary legislation specified in [Schedule 3](#LMS814412) as set out in that schedule.
-
-(2) This regulation and [Schedule 3](#LMS814412) are revoked on the close of 1 June 2023.
-
 2023-05-01
 
 [Armed Forces Discipline Rules of Procedure 2008](../2008/237-armed-forces-discipline-rules-of-procedure-2008.md#DLM1462458) [Child Support Rules 1992](../1992/58-child-support-rules-1992.md#DLM152692) [Coroners (Pathologists Fees) Regulations 2007](../2007/166-coroners-pathologists-fees-regulations-2007.md#DLM440415) [Costs in Criminal Cases Regulations 1987](../1987/200-costs-in-criminal-cases-regulations-1987.md#DLM120022) [Court Martial Appeals (Fees and Allowances) Regulations 2008](../2008/239-court-martial-appeals-fees-and-allowances-regulations-2008.md#DLM1452234) [Disputes Tribunal Rules 1989](../1989/34-disputes-tribunals-rules-1989.md#DLM128837) [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) [District Courts Fees Regulations 2009](../2009/318-district-courts-fees-regulations-2009.md#DLM2438152) [Family Court Rules 2002](../2002/261-family-courts-rules-2002.md#DLM142994) [Family Proceedings Rules 1981](../1981/261-family-proceedings-rules-1981.md#DLM75493) [Family Violence Regulations 2019](../2019/96-family-violence-regulations-2019.md#LMS194746) [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) [Insolvency (Personal Insolvency) Regulations 2007](../2007/333-insolvency-personal-insolvency-regulations-2007.md#DLM981325) [International War Crimes Tribunals Regulations 1995](../1995/138-international-war-crimes-tribunals-regulations-1995.md#DLM201185) [Māori Land Court Rules 2011](../2011/374-maori-land-court-rules-2011.md#DLM4072718) [Mutual Assistance in Criminal Matters Regulations 1993](../1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md#DLM173026) [Residential Tenancies Rules 2010](../2010/256-residential-tenancies-rules-2010.md#DLM3170993) [Retirement Villages (Disputes Panel) Regulations 2006](../2006/198-retirement-villages-disputes-panel-regulations-2006.md#DLM397499)
@@ -202,6 +206,14 @@ The [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmc
 [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](#LMS814356)
 
 r 16 and Schedule 3 revoked.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: revoked, on the close of 2 June 2023, by regulation 16(2).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS814381"></a>
 
@@ -260,166 +272,34 @@ There are no transitional, savings, or related provisions relating to these regu
 
 [r 16](#LMS814378)
 
-<a id="LMS814389"></a>
+<details><summary>Amendment history</summary>
 
-#### Armed Forces Discipline Rules of Procedure 2008 (SR 2008/237)
+- Schedule 3: revoked, on the close of 2 June 2023, by [regulation 16(2)](#LMS814378).
 
-In [rule 154(2)](../2008/237-armed-forces-discipline-rules-of-procedure-2008.md#DLM1462650), replace “according to the Witnesses and Interpreters Fees Regulations 1974” with “in accordance with the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814390"></a>
-
-#### Child Support Rules 1992 (SR 1992/58)
-
-In [rule 59](../1992/58-child-support-rules-1992.md#DLM153297), replace “Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814395"></a>
-
-#### Coroners (Pathologists Fees) Regulations 2007 (SR 2007/166)
-
-In [regulation 3](../2007/166-coroners-pathologists-fees-regulations-2007.md#DLM440423), definition of **applicable determination**, replace paragraph (a) with:
-
-> - (a) is made under regulation 6 of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023; and
-
-In [regulation 3](../2007/166-coroners-pathologists-fees-regulations-2007.md#DLM440423), replace the definition of **range of expert witness fees** with:
-
-> **range of expert witness fees** means the range of hourly fees specified in regulation 6(3) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023.
-
-In [regulation 4(2)](../2007/166-coroners-pathologists-fees-regulations-2007.md#DLM440430), delete “relevant” in each place.
-
-<a id="LMS814396"></a>
-
-#### Costs in Criminal Cases Regulations 1987 (SR 1987/200)
-
-In [Schedule 1](../1987/200-costs-in-criminal-cases-regulations-1987.md#DLM120042), Part 2, subpart C, replace “prescribed by the Witnesses and Interpreters Fees Regulations 1974” with “payable under the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814398"></a>
-
-#### Court Martial Appeals (Fees and Allowances) Regulations 2008 (SR 2008/239)
-
-Replace [regulation 9](../2008/239-court-martial-appeals-fees-and-allowances-regulations-2008.md#DLM1452260) with:
-
-> #### 9 Remuneration of special commissioners
->
-> (1) The Court must fix the remuneration of a special commissioner as if that special commissioner were an expert witness entitled to be paid fees under regulation 6 of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023.
->
-> (2) The hourly fee payable to a special commissioner under subclause (1) must be within the range specified in regulation 6(3) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023.
-
-In [regulation 10(1)](../2008/239-court-martial-appeals-fees-and-allowances-regulations-2008.md#DLM1452261), replace “Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814399"></a>
-
-#### Disputes Tribunal Rules 1989 (SR 1989/34)
-
-In [rule 17(1)](../1989/34-disputes-tribunals-rules-1989.md#DLM128868), replace “scale set out in the Schedule of the Witnesses and Interpreters Fees Regulations 1974 (SR 1974/124)” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814400"></a>
-
-#### District Court Rules 2014 (LI 2014/179)
-
-In [rule 9.44](../2014/179-district-courts-rules-2014.md#DLM4874617), replace “Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-In Schedule 2, [form 27](../2014/179-district-courts-rules-2014.md#DLM6121703), under the heading “*Notes*”, replace paragraph 2 with:
-
-> - (2) The amount payable to you in respect of your allowances and travel expenses is the amount payable to witnesses under the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023.
-
-<a id="LMS814401"></a>
-
-#### District Courts Fees Regulations 2009 (SR 2009/318)
-
-In [Schedule 1](../2009/318-district-courts-fees-regulations-2009.md#DLM2438104), item 19, note, replace “Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814402"></a>
-
-#### Family Court Rules 2002 (SR 2002/261)
-
-In [rule 50(4)](../2002/261-family-courts-rules-2002.md#DLM144727), replace “Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-In [rule 51(1)](../2002/261-family-courts-rules-2002.md#DLM144728), replace “Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-In [rule 402(3)](../2002/261-family-courts-rules-2002.md#DLM150105), replace “scale prescribed by the Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814403"></a>
-
-#### Family Proceedings Rules 1981 (SR 1981/261)
-
-In [rule 77](../1981/261-family-proceedings-rules-1981.md#DLM76528), replace “Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814404"></a>
-
-#### Family Violence Regulations 2019 (LI 2019/96)
-
-In [regulation 8(3)](../2019/96-family-violence-regulations-2019.md#LMS194761), replace “Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814405"></a>
-
-#### High Court Rules 2016 (LI 2016/225)
-
-In [rule 22.37(2)](../2016/225-high-court-rules-2016.md#DLM6952563), replace “appropriate scales specified in the Schedule of the Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-In Schedule 1, [form G 25](../2016/225-high-court-rules-2016.md#DLM6953130), under the heading “*Notes*”, replace paragraph 2 with:
-
-> - (2) The amount payable to you in respect of your allowances and travel expenses is the amount payable to witnesses under the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023.
-
-<a id="LMS814406"></a>
-
-#### Insolvency (Personal Insolvency) Regulations 2007 (SR 2007/333)
-
-In [regulation 13(1) and (2)](../2007/333-insolvency-personal-insolvency-regulations-2007.md#DLM981349), replace “Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814407"></a>
-
-#### International War Crimes Tribunals Regulations 1995 (SR 1995/138)
-
-In [regulation 5](../1995/138-international-war-crimes-tribunals-regulations-1995.md#DLM201195), replace “scale set out in the Witnesses and Interpreters Fees Regulations 1974 (SR 1974/124)” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814408"></a>
-
-#### Māori Land Court Rules 2011 (SR 2011/374)
-
-In [rule 6.22(4)](../2011/374-maori-land-court-rules-2011.md#DLM4072138), replace “Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-In [rule 6.32(1)(b)](../2011/374-maori-land-court-rules-2011.md#DLM4072977), replace “Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-In the Schedule, [form 8](../2011/374-maori-land-court-rules-2011.md#DLM4073155), under the heading **Affidavit of service**, paragraph 3, replace “as fixed by the Witnesses and Interpreters Fees Regulations 1974/by the Court\*” with “in accordance with the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814409"></a>
-
-#### Mutual Assistance in Criminal Matters Regulations 1993 (SR 1993/92)
-
-In [regulation 5](../1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md#DLM173036), replace “scale set out in the Witnesses and Interpreters Fees Regulations 1974 (SR 1974/124)” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814410"></a>
-
-#### Residential Tenancies Rules 2010 (SR 2010/256)
-
-In [rule 13](../2010/256-residential-tenancies-rules-2010.md#DLM3171417), replace “scale set out in the Schedule of the Witnesses and Interpreters Fees Regulations 1974” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-<a id="LMS814411"></a>
-
-#### Retirement Villages (Disputes Panel) Regulations 2006 (SR 2006/198)
-
-In [regulation 16(3)](../2006/198-retirement-villages-disputes-panel-regulations-2006.md#DLM398034), replace “scale set out in the Schedule of the Witnesses and Interpreters Fees Regulations 1974 (SR 1974/124)” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
-
-In the Schedule, [form 3](../2006/198-retirement-villages-disputes-panel-regulations-2006.md#DLM398060), note, replace “scale set out in the Schedule of the Witnesses and Interpreters Fees Regulations 1974 (SR 1974/124)” with “Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023”.
+</details>
 
 Rachel Hayward,<br>Clerk of the Executive Council.
-
-<a id="LMS814414"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 May 2023, revoke and replace the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) (the **1974 regulations**).
-
-The key change is that these regulations, unlike the 1974 regulations, do not prescribe a scale of the fees payable to interpreters and expert witnesses. Instead, the Secretary for Justice is to determine the classes of interpreters and expert witnesses to whom fees are payable, and the hourly fee payable to each class. The allowances payable to interpreters and expert witnesses are also not prescribed, but are to be determined by the Secretary for Justice. These regulations also provide that interpreters and expert witnesses are entitled to be reimbursed their actual and reasonable travel expenses.
-
-The fees, allowances and travel expenses payable to non-expert witnesses, however, remain unchanged.
-
-These regulations also make consequential amendments to secondary legislation to replace references to the 1974 regulations with references to these regulations.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 February 2023.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(2)](#LMS814378)
