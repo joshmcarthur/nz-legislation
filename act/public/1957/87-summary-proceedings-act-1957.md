@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2023-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2023-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 April 2023
+**Version as at:** 7 June 2023
 
 **Assent:** 24 October 1957
 
@@ -135,6 +135,7 @@ Title
 - (jga) [section 97](../2023/14-organic-products-and-production-act-2023.md#LMS312837) of the Organic Products and Production Act 2023; or
 - (jh) [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020; or
 - (ji) [section 70](../2022/39-data-and-statistics-act-2022.md#LMS450246) of the Data and Statistics Act 2022; or
+- (jj) [section 27](../2011/61-freedom-camping-act-2011.md#DLM3742886) of the Freedom Camping Act 2011; or
 - (k) any provision of any other Act providing for the use of the infringement notice procedure under [section 21](#DLM311346)
 
 **infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
@@ -201,6 +202,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (jga): inserted, on 6 April 2023, by [section 166(2)](../2023/14-organic-products-and-production-act-2023.md#LMS456125) of the Organic Products and Production Act 2023 (2023 No 14).
 - Section 2(1) **infringement notice** paragraph (jh): inserted, on 20 November 2021, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 2(1) **infringement notice** paragraph (ji): inserted, on 1 September 2022, by [section 106](../2022/39-data-and-statistics-act-2022.md#LMS450254) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 2(1) **infringement notice** paragraph (jj): inserted, on 7 June 2023, by [section 58](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737673) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 2(1) **infringement notice** paragraph (k): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement offence**: inserted, on 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) **medical practitioner**: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
@@ -7959,6 +7961,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24): [section 58](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737673)
 
 Organic Products and Production Act 2023 (2023 No 14): [section 166](../2023/14-organic-products-and-production-act-2023.md#LMS456125)
 
