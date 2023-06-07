@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2023-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 7 June 2023
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -1317,6 +1317,8 @@ The Deputy Health and Disability Commissioners
 
 The Environment Commissioners and Deputy Environment Commissioners of the Environment Court
 
+The Family Court Associates
+
 The Governor of the Reserve Bank of New Zealand
 
 The Health and Disability Commissioner
@@ -1377,6 +1379,7 @@ The Solicitor-General
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 7 June 2023, by [section 94](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716140) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Schedule 4: amended, on 1 December 2022, by [section 4(1)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563722) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 - Schedule 4: amended, on 1 December 2022, by [section 4(2)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563722) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 - Schedule 4: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
@@ -1563,6 +1566,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): [section 94](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716140)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
