@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Court Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2023-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 7 June 2023
 
 **Former title:** Family Courts Act 1980
 
@@ -175,6 +175,115 @@ The District Court has a division known as the Family Court.
 
 - Section 7(1): replaced, on 1 March 2017, by [section 4](../2016/63-family-courts-amendment-act-2016.md#DLM6944508) of the Family Courts Amendment Act 2016 (2016 No 63).
 - Section 7(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="LMS854277"></a>
+
+#### 7A Appointment of Family Court Associates
+
+(1) The Governor-General may, on the recommendation of the Attorney-General, appoint 1 or more Family Court Associates.
+
+(2) The Governor-General appoints a Family Court Associate by a signed warrant of appointment.
+
+(3) A Family Court Associate may be appointed on a part-time or full-time basis.
+
+(4) A person may be appointed a Family Court Associate if the person—
+
+- (a) has, for at least 7 years, held a New Zealand practising certificate as a barrister or as a barrister and solicitor; and
+- (b) is, by reason of their training, experience, and personality a suitable person to hold the office of Family Court Associate.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 6 June 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS855033"></a>
+
+#### 7B Term of appointment of Family Court Associates
+
+A Family Court Associate is appointed for a term of not more than 7 years and may be reappointed for 1 or more further terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 6 June 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS855079"></a>
+
+#### 7E Remuneration of Family Court Associates
+
+(1) A Family Court Associate must be paid, out of public money and without further appropriation than this section,—
+
+- (a) a salary, a fee, or an allowance at the rate determined by the Remuneration Authority; and
+- (b) any additional allowances, (including travelling allowances and expenses) in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+
+(2) Expenses may be incurred, without further appropriation than this section, to meet the salaries, fees, or allowances determined under subsection (1)(a).
+
+(3) For the purposes of subsection (1)(b), the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) applies as if a Family Court Associate were a member of a statutory Board as defined in [section 2](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264958) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 7E: inserted, on 6 June 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS855086"></a>
+
+#### 7F Remuneration of Family Court Associates must not be reduced
+
+The remuneration payable to a Family Court Associate must not be reduced while the Family Court Associate holds office.
+
+<details><summary>Amendment history</summary>
+
+- Section 7F: inserted, on 6 June 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS855089"></a>
+
+#### 7G Restrictions on Family Court Associates
+
+A Family Court Associate must not—
+
+- (a) hold any office or engage in any employment or occupation that will, in the opinion of the Governor-General, impair the proper discharge of the functions of a Family Court Associate; or
+- (b) practise as a lawyer; or
+- (c) be employed by the Ministry of Justice or the Department of Corrections.
+
+<details><summary>Amendment history</summary>
+
+- Section 7G: inserted, on 6 June 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS855093"></a>
+
+#### 7I Resignation of Family Court Associates
+
+A Family Court Associate may at any time resign by written notice to the Attorney-General.
+
+<details><summary>Amendment history</summary>
+
+- Section 7I: inserted, on 6 June 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS855104"></a>
+
+#### 7J Removal of Family Court Associates
+
+(1) The Governor-General may, on the advice of the Attorney-General, remove a Family Court Associate from office for inability or misbehaviour.
+
+(2) Subsection (1) is subject to [sections 33(2)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293716) and [34](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293717) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004, which prevent removal unless—
+
+- (a) a Judicial Conduct Panel has reported to the Attorney-General that it is of the opinion that consideration of the removal of the Family Court Associate is justified; or
+- (b) the Family Court Associate has been convicted of a criminal offence punishable by imprisonment for 2 or more years and the Attorney-General takes steps independently of that Act to initiate the removal of the Family Court Associate.
+
+<details><summary>Amendment history</summary>
+
+- Section 7J: inserted, on 6 June 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1020,6 +1129,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
