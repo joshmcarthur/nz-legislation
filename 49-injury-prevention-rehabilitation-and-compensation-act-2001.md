@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2022-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2023-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2022
+**Version as at:** 7 June 2023
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -65,10 +65,17 @@ The purpose of this Act is to enhance the public good and reinforce the social c
 
 - (a) establishing as a primary function of the Corporation the promotion of measures to reduce the incidence and severity of personal injury:
 - (b) providing for a framework for the collection, co-ordination, and analysis of injury-related information:
+- (ba) ensuring that the Corporation monitors access to the accident compensation scheme by Māori and identified population groups in order to deliver services under this Act in a manner that supports access to the scheme by injured Māori and injured persons in those population groups:
 - (c) ensuring that, where injuries occur, the Corporation's primary focus should be on rehabilitation with the goal of achieving an appropriate quality of life through the provision of entitlements that restores to the maximum practicable extent a claimant's health, independence, and participation:
 - (d) ensuring that, during their rehabilitation, claimants receive fair compensation for loss from injury, including fair determination of weekly compensation and, where appropriate, lump sums for permanent impairment:
 - (e) ensuring positive claimant interactions with the Corporation through the development and operation of a Code of ACC Claimants' Rights:
 - (f) ensuring that persons who suffered personal injuries before the commencement of this Act continue to receive entitlements where appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(ba): inserted, on 7 June 2023, by [section 4](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784606) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
+
+</details>
 
 <a id="DLM100101"></a>
 
@@ -251,6 +258,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 - (a) means a person who is, or is deemed to be, registered with an authority established or continued by [section 114](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession; but
 - (b) in relation to that health profession and to any purpose stated in a relevant notice under [section 322A](#DLM103484), does not include a person who, for that purpose, is declared not to be a health practitioner
+
+**identified population group** means a population group identified by the Corporation as appropriate for the purposes of a report under [section 278B](#LMS853786)
 
 **impairment**, unless otherwise defined in regulations made under [section 322](#DLM103482), means a loss, loss of use, or derangement of any body part, organ system, or organ function
 
@@ -482,6 +491,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **health and safety regulator**: inserted, on 4 April 2016, by [section 5](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564810) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 6(1) **Health New Zealand, the Māori Health Authority, or other provider**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 6(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **identified population group**: inserted, on 7 June 2023, by [section 5](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS823857) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
 - Section 6(1) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 6(1) **medical error**: repealed, on 1 July 2005, by [section 3(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -6724,6 +6734,7 @@ Except as otherwise specified in this Act or as required by virtue of any delega
 
 - (a) carry out the duties referred to in [section 165](#DLM101862); and
 - (b) promote measures to reduce the incidence and severity of personal injury in accordance with [section 263](#DLM103143); and
+- (ba) monitor access to the accident compensation scheme by Māori and identified population groups to identify how to improve delivery of services under this Act to injured Māori and injured persons in those population groups; and
 - (c) manage assets, liabilities, and risks in relation to the Accounts, including risk management by means of reinsurance or other means; and
 - (d) carry out such other functions as are conferred on it by this Act, or are ancillary to and consistent with those functions.
 
@@ -6740,6 +6751,7 @@ Except as otherwise specified in this Act or as required by virtue of any delega
 
 <details><summary>Amendment history</summary>
 
+- Section 262(1)(ba): inserted, on 7 June 2023, by [section 6](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784607) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
 - Section 262(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -7212,6 +7224,29 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 <details><summary>Amendment history</summary>
 
 - Section 278A: inserted, on 3 March 2010, by [section 43](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417562) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+</details>
+
+<a id="LMS853786"></a>
+
+#### 278B Corporation to report in each financial year on access to accident compensation scheme by Māori and identified population groups
+
+(1) The Corporation must, in each financial year, prepare a report concerning access to the accident compensation scheme by Māori and identified population groups.
+
+(2) The report must provide analysis of—
+
+- (a) the level of access to the accident compensation scheme in that financial year by Māori and identified population groups; and
+- (b) any disparities the Corporation identifies in access to the accident compensation scheme that affect Māori or any identified population group; and
+- (c) any barriers the Corporation identifies that affect access to the accident compensation scheme by Māori or any identified population group; and
+- (d) the causes of, or factors contributing to, those disparities and barriers, as identified by the Corporation.
+
+(3) The Corporation must provide the report to the Minister as soon as practicable after the end of each financial year.
+
+(4) The Minister must present the report to the House of Representatives as soon as practicable after receiving it.
+
+<details><summary>Amendment history</summary>
+
+- Section 278B: inserted, on 7 June 2023, by [section 7](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784609) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
 
 </details>
 
@@ -10419,6 +10454,90 @@ An assessment of a claimant’s vocational independence that has been commenced,
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 11: inserted, on 30 October 2022, by [section 16(a)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564312) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+
+</details>
+
+<a id="LMS853802"></a>
+
+## Part 4 Provisions relating to Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 7 June 2023, by [section 8(a)](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784611) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
+
+</details>
+
+<a id="LMS853798"></a>
+
+#### 12 Interpretation
+
+In this Part,—
+
+**2023 amendment Act** means the [Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784597)
+
+**annual scheme access report** means a report prepared by the Corporation under [section 278B](#LMS853786).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 7 June 2023, by [section 8(a)](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784611) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
+
+</details>
+
+<a id="LMS853799"></a>
+
+#### 13 First annual scheme access report
+
+(1) The Corporation must, before preparing the first annual scheme access report, consult with such organisations and people as the Corporation considers appropriate about the methods that it proposes to use in preparing that report, including the methods the Corporation proposes to use to identify—
+
+- (a) the levels of access to the accident compensation scheme by Māori and identified population groups the Corporation proposes to report on in the first annual scheme access report; and
+- (b) disparities in access to the accident compensation scheme that affect Māori or any identified population group.
+
+(2) The Corporation must provide the first annual scheme access report to the Minister as soon as practicable after 30 June 2024.
+
+(3) [Section 278B(2)(c) and (d)](#LMS853786) does not apply to the first annual scheme access report and subclauses (4) and (5) apply instead.
+
+(4) The first annual scheme access report must also—
+
+- (a) state that Māori will be reported on in all subsequent annual scheme access reports; and
+- (b) describe the identified population groups that the Corporation proposes to report on, in addition to Māori, in the second and third annual scheme access reports; and
+- (c) describe the methods that the Corporation proposes to use in preparing the second and third annual scheme access reports.
+
+(5) The description of the methods referred to in subclause (4)(c) must include,—
+
+- (a) in the cases of the second and third annual scheme access reports, a description of how the Corporation, when preparing those reports, proposes to engage with Māori and the identified population groups that the Corporation proposes to report on in those reports:
+- (b) in the case of the second annual scheme access report, a description of the methods the Corporation proposes to use to identify any barriers that affect access to the accident compensation scheme by Māori and the identified population groups that the Corporation proposes to report on in that report:
+- (c) in the case of the third annual scheme access report, a description of the methods the Corporation proposes to use to identify the causes of, or factors contributing to, those disparities and barriers.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13: inserted, on 7 June 2023, by [section 8(a)](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784611) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
+
+</details>
+
+<a id="LMS853800"></a>
+
+#### 14 Second annual scheme access report
+
+[Section 278B(2)(d)](#LMS853786) does not apply to the second annual scheme access report.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 7 June 2023, by [section 8(a)](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784611) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
+
+</details>
+
+<a id="LMS853801"></a>
+
+#### 15 Minimum weekly earnings of earners in full-time employment
+
+The amendments set out in [section 9](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784612) of the 2023 amendment Act apply only in respect of claimants—
+
+- (a) whose entitlement to weekly compensation arose on or after the date on which [section 9](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784612) commences; or
+- (b) who were receiving weekly compensation before the date on which [section 9](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784612) commences and remain entitled to receive weekly compensation on or after that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 7 June 2023, by [section 8(a)](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784611) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
 
 </details>
 
@@ -14286,6 +14405,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784597) (2023 No 26)
 
 Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51): [Part 1](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564314)
 
