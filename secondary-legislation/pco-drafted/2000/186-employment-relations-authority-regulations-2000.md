@@ -10,9 +10,9 @@ gazetted: "2000-09-21"
 
 # Employment Relations Authority Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/186/en/2022-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/186/en/2023-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2022
+**Version as at:** 8 June 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -28,11 +28,11 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) and [section 98](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS296917) of the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316), [section 98](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS296917) of the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341), and [section 283](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 <details><summary>Amendment history</summary>
 
-- Enacting statement: amended, on 30 December 2022, by [regulation 4](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777314) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+- Enacting statement: amended, on 8 June 2023, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
 
 </details>
 
@@ -77,9 +77,10 @@ These regulations come into force on 2 October 2000.
 
 (2) In these regulations, unless the context otherwise requires,—
 
-- (a) any word or expression that is defined in the Act or the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341), and that is used, but not defined, in these regulations—
+- (a) any word or expression that is defined in the Act, the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341), or the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), and that is used, but not defined, in these regulations,—
   - (i) has the same meaning as in the Act, for the purpose of any matter that relates to the Act; and
-  - (ii) has the same meaning as in the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341), for the purpose of any matter that relates to the Screen Industry Workers Act 2022:
+  - (ii) has the same meaning as in the **Screen Industry Workers Act 2022**, for the purpose of any matter that relates to the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341); and
+  - (iii) has the same meaning as in the **Fair Pay Agreements Act 2022**, for the purpose of any matter that relates to the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md):
 - (b) a reference to a numbered form is a reference to the form so numbered in [Schedule 1](#DLM8240).
 
 SR 1991/227 r 2
@@ -88,7 +89,7 @@ SR 1991/227 r 2
 
 - Regulation 3(1) **bargaining notice**: inserted, on 30 December 2022, by [regulation 5(1)](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777317) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
 - Regulation 3(1) **overseas party**: inserted, on 10 December 2004, by [regulation 3](../2004/423-employment-relations-authority-amendment-regulations-2004.md#DLM302146) of the Employment Relations Authority Amendment Regulations 2004 (SR 2004/423).
-- Regulation 3(2)(a): replaced, on 30 December 2022, by [regulation 5(2)](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777317) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+- Regulation 3(2)(a): replaced, on 8 June 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
 
 </details>
 
@@ -100,6 +101,7 @@ SR 1991/227 r 2
 
 - (a) to support successful employment relationships and the good faith obligations that underpin them; and
 - (aa) to support successful workplace relationships under the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341) and the good faith obligations that underpin them; and
+- (ab) to support the development of fair pay agreements under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) and the good faith and other obligations that underpin them; and
 - (b) to determine the substantial merits of any case, without regard to technicalities; and
 - (c) to deliver speedy, informal, and practical justice to the parties to any matter before it.
 
@@ -110,6 +112,7 @@ SR 1991/227 r 3
 <details><summary>Amendment history</summary>
 
 - Regulation 4(1)(aa): inserted, on 30 December 2022, by [regulation 6](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777318) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+- Regulation 4(1)(ab): inserted, on 8 June 2023, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
 
 </details>
 
@@ -126,11 +129,12 @@ SR 1991/227 r 3
 
 (2) A person commences proceedings by lodging with an officer of the Authority an application that complies with these regulations.
 
-(3) Except as provided in [regulations 9A](#DLM6407804), [10](#DLM8208), [12](#DLM8212), [26A](#LMS806620), [26G](#LMS806701), and [26I](#LMS806703), the application must be in [form 1](#DLM8243).
+(3) Except as provided in [regulations 9A](#DLM6407804), [10](#DLM8208), [12](#DLM8212), [26A](#LMS806620), [26G](#LMS806701), [26I](#LMS806703), [26L](#LMS863667), [26O](#LMS863670), [26Q](#LMS863672), [26S to 26U](#LMS863674), and [26W](#LMS863678), the application must be in [form 1](#DLM8243).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5(2): amended, on 28 June 2020, by [regulation 4](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348490) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
+- Regulation 5(3): amended, on 8 June 2023, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
 - Regulation 5(3): amended, on 30 December 2022, by [regulation 7](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777319) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
 
 </details>
@@ -169,7 +173,7 @@ SR 1991/227 r 3
 
 #### 8 Statement in reply
 
-(1) Subject to any directions given by the Authority in relation to any particular case, a party who has been served with an application lodged under [regulation 5](#DLM8200), [10](#DLM8208), [12](#DLM8212), [26G](#LMS806701), or [26I](#LMS806703) and who intends to reply or respond to the application must, within 14 days after the date of the service of the application on that party, lodge with an officer of the Authority a statement in reply.
+(1) Subject to any directions given by the Authority in relation to any particular case, a party who has been served with an application lodged under [regulation 5](#DLM8200), [10](#DLM8208), [12](#DLM8212), [26G](#LMS806701), [26I](#LMS806703), [26L](#LMS863667), [26O](#LMS863670), [26Q](#LMS863672), or [26U](#LMS863676) and who intends to reply or respond to the application must, within 14 days after the date of the service of the application on that party, lodge with an officer of the Authority a statement in reply.
 
 (1A) Subclause (1B) applies to a controlling third party—
 
@@ -185,6 +189,10 @@ SR 1991/227 r 3
 - (a) be in [form 5](#DLM8247) if it relates to an application for joining a controlling third party to proceedings to resolve a personal grievance:
 - (b) be made in accordance with [regulation 26H](#LMS806702), if it relates to an application for determination of a dispute under the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341):
 - (c) be made in accordance with [regulation 26J](#LMS806704), if it relates to an application for the Authority to fix disputed terms under the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341):
+- (ca) be made in accordance with [regulation 26N](#LMS863669) if it relates to an application for the Authority to fix the terms of a proposed agreement in the absence of a bargaining side under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md):
+- (cb) be made in accordance with [regulation 26P](#LMS863671) if it relates to an application for the Authority to fix the terms of a proposed agreement when the bargaining sides are unable to agree under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md):
+- (cc) be made in accordance with [regulation 26R](#LMS863673) if it relates to an application for a non-binding recommendation in relation to the terms of a proposed agreement or a proposed variation under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md):
+- (cd) be made in accordance with [regulation 26V](#LMS863677) if it relates to an application for a determination for other specified matters under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md):
 - (d) be in [form 3](#DLM8245) in any other case.
 
 (3) If a party fails to lodge a statement in reply within the time specified in subclause (1) or (1B), that party is entitled to reply or respond to the application only with the leave of the Authority.
@@ -195,12 +203,17 @@ SR 1991/227 r 3
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8(1): amended, on 8 June 2023, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
 - Regulation 8(1): amended, on 30 December 2022, by [regulation 8(1)](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777320) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
 - Regulation 8(1): amended, on 28 June 2020, by [regulation 6(1)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Regulation 8(1A): inserted, on 28 June 2020, by [regulation 6(2)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Regulation 8(1B): inserted, on 28 June 2020, by [regulation 6(2)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Regulation 8(1C): inserted, on 28 June 2020, by [regulation 6(2)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Regulation 8(2): replaced, on 30 December 2022, by [regulation 8(2)](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777320) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+- Regulation 8(2)(ca): inserted, on 8 June 2023, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+- Regulation 8(2)(cb): inserted, on 8 June 2023, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+- Regulation 8(2)(cc): inserted, on 8 June 2023, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+- Regulation 8(2)(cd): inserted, on 8 June 2023, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
 - Regulation 8(3): amended, on 28 June 2020, by [regulation 6(4)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Regulation 8(5): amended, on 28 June 2020, by [regulation 6(5)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348492) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 
@@ -284,7 +297,7 @@ SR 1991/227 r 22
 
 #### 12 Removal of matters to court
 
-Every application under [section 178](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60965) of the Act for the removal of a matter, or part of a matter, to the court must—
+Every application under [section 178](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60965) of the Act, or under [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022, for the removal of a matter, or part of a matter, to the court must—
 
 - (a) be lodged with an officer of the Authority; and
 - (b) be in [form 7](#DLM8249); and
@@ -294,6 +307,7 @@ SR 1991/227 r 23
 
 <details><summary>Amendment history</summary>
 
+- Regulation 12: amended, on 8 June 2023, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
 - Regulation 12(b): amended, on 12 March 2015, by [regulation 8](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377540) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
 
 </details>
@@ -385,15 +399,15 @@ SR 1991/227 r 38
 
 #### 16 Service of notices and documents
 
-(1) Except where the Authority or an officer of the Authority otherwise orders, every notice, order, or other document which is required to be served under the Act or these regulations must be served—
+(1) Except where the Authority or an officer of the Authority otherwise orders, every notice, order, or other document which is required to be served under the Act, the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), or these regulations must be served—
 
 - (a) by an officer of the Authority; or
 - (b) by an authorised agent of the Authority; or
 - (c) with the consent of an officer of the Authority, by any party to the proceedings before the Authority.
 
-(2) If a party lodges a document under any provision of [regulations 5](#DLM8200), [9A](#DLM6407804), [10](#DLM8208), [12](#DLM8212), [26G](#LMS806701), and [26I](#LMS806703), a copy of that document must, as soon as practicable after the lodging of that document, be served on the other party to the proceedings.
+(2) If a party lodges a document under any provision of [regulations 5](#DLM8200), [9A](#DLM6407804), [10](#DLM8208), [12](#DLM8212), [26G](#LMS806701), [26I](#LMS806703), [26L](#LMS863667), [26O](#LMS863670), [26Q](#LMS863672), and [26U](#LMS863676), a copy of that document must, as soon as practicable after the lodging of that document, be served on the other party to the proceedings.
 
-(3) Except where an Act, or these regulations, prescribes a particular or exclusive mode of service, service of a notice, order, or other document required to be served by the Act or these regulations may be effected,—
+(3) Except where an Act, or these regulations, prescribes a particular or exclusive mode of service, service of a notice, order, or other document required to be served by the Act, the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), or these regulations may be effected,—
 
 - (a) if the person to be served has not given an address for service,—
   - (i) by leaving the notice, order, or document with the person to be served or, if that person does not accept it, by putting it down in that person's presence and bringing it to that person's notice; or
@@ -416,7 +430,10 @@ SR 1991/227 r 39
 
 <details><summary>Amendment history</summary>
 
+- Regulation 16(1): amended, on 8 June 2023, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+- Regulation 16(2): amended, on 8 June 2023, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
 - Regulation 16(2): amended, on 30 December 2022, by [regulation 9](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777321) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+- Regulation 16(3): amended, on 8 June 2023, by [regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
 - Regulation 16(3)(b)(iii): revoked, on 28 June 2020, by [regulation 11(2)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348501) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Regulation 16(3)(b)(iv): revoked, on 28 June 2020, by [regulation 11(2)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348501) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 
@@ -426,7 +443,7 @@ SR 1991/227 r 39
 
 #### 17 Service on New Zealand corporations
 
-(1) Service of a notice, order, or other document required to be served by the Act or these regulations may be effected on a corporation incorporated in New Zealand (including a union)—
+(1) Service of a notice, order, or other document required to be served by the Act, the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), or these regulations may be effected on a corporation incorporated in New Zealand (including a union)—
 
 - (a) by service in accordance with [regulation 16(3)(a)(i)](#DLM8218) or regulation 16(3)(b)(i) on—
   - (i) the mayor, chairperson, president, principal administrative officer, managing director, secretary, treasurer, or other similar officer of the corporation; or
@@ -438,21 +455,33 @@ SR 1991/227 r 39
 
 SR 1991/227 r 40
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 8 June 2023, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
 <a id="DLM8220"></a>
 
 #### 18 Service on unincorporated societies
 
-(1) Service of a notice, order, or other document required to be served by the Act or these regulations may be effected on an unincorporated society by service in accordance with [regulation 16(3)(a)(i)](#DLM8218) or regulation 16(3)(b)(i) on the president, chairperson, or secretary or any similar officer of the society.
+(1) Service of a notice, order, or other document required to be served by the Act, the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), or these regulations may be effected on an unincorporated society by service in accordance with [regulation 16(3)(a)(i)](#DLM8218) or regulation 16(3)(b)(i) on the president, chairperson, or secretary or any similar officer of the society.
 
 (2) Subclause (1) is in addition to any provision made by or under any Act or these regulations for service of a notice, order, or other document on an unincorporated society unless the provision so made is expressed to be exclusive of any other mode of service.
 
 SR 1991/227 r 41
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18(1): amended, on 8 June 2023, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
 <a id="DLM8221"></a>
 
 #### 19 Service on partnership or apparent partnership
 
-(1) Service of a notice, order, or other document required to be served by the Act or these regulations on a partnership or on a person carrying on business in the name of a firm apparently consisting of more than 1 person may be effected by service in accordance with [regulation 16(3)(a)(i)](#DLM8218) or regulation 16(3)(b)(i)—
+(1) Service of a notice, order, or other document required to be served by the Act, the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), or these regulations on a partnership or on a person carrying on business in the name of a firm apparently consisting of more than 1 person may be effected by service in accordance with [regulation 16(3)(a)(i)](#DLM8218) or regulation 16(3)(b)(i)—
 
 - (a) on any partner or on any such person; or
 - (b) at the principal place in New Zealand of the business of the partnership or apparent partnership, on any person appearing to have control of the business there.
@@ -460,6 +489,12 @@ SR 1991/227 r 41
 (2) Subclause (1) is in addition to any provision made by or under any Act or these regulations for service of a notice, order, or other document on a partnership or on a person carrying on business in the name of a firm apparently consisting of more than 1 person unless the provision so made is expressed to be exclusive of any other mode of service.
 
 SR 1991/227 r 42
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, on 8 June 2023, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
 
 <a id="DLM8222"></a>
 
@@ -861,6 +896,405 @@ SR 1991/227 r 50
 <details><summary>Amendment history</summary>
 
 - Regulation 26J: inserted, on 30 December 2022, by [regulation 10](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777333) of the Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022 (SL 2022/298).
+
+</details>
+
+### Applications under Fair Pay Agreements Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863666"></a>
+
+#### 26K Definition of FPA reference number
+
+In [regulations 26L](#LMS863667) and [26N to 26V](#LMS863669) , unless the context otherwise requires, **FPA reference number** means, in relation to a proposed agreement or a fair pay agreement, the reference number issued by the department when the chief executive received the application for approval to initiate bargaining for the proposed agreement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26K: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863667"></a>
+
+#### 26L Application to fix terms of proposed agreement: absence of bargaining side
+
+(1) An application made under [section 244](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 for a determination that fixes the terms of a proposed agreement under that Act must be made in accordance with [regulations 12A to 15](#LMS369295).
+
+(2) The application must include the following information:
+
+- (a) the full name, address, phone number, and email address of the respondent (if there is a respondent, *see* [regulation 26M](#LMS863668)):
+- (b) the FPA reference number:
+- (c) a list of the terms (if any) that the applicant considers should be included in the proposed agreement in addition to the mandatory content required by [section 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+- (d) for each term listed under paragraph (c), an explanation of why the applicant considers it should be included in the proposed agreement:
+- (e) a statement of what the applicant considers the terms of the proposed agreement should contain:
+- (f) a statement confirming that the applicant has not received either of the following documents from the chief executive in relation to the proposed agreement:
+  - (i) notification that the chief executive has received an application under [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 for approval to be a bargaining party on a bargaining side on which the default bargaining party was able to elect to be a bargaining party:
+  - (ii) notification that the chief executive has approved an application to initiate bargaining for another proposed agreement that would cover the same industry as the industry that the proposed agreement would cover:
+- (g) a statement of whether the coverage of the proposed agreement has changed since the chief executive approved initiating bargaining:
+- (h) a statement of whether the applicant knows of any existing fair pay agreements that may apply to any of the industries or occupations covered by the proposed agreement (the applicant may also provide the FPA reference number of each existing fair pay agreement):
+- (i) a list of all of the documents to be provided with the application in accordance with subclause (3).
+
+(3) The applicant must provide the following, along with the application:
+
+- (a) a copy of the notice issued by the chief executive under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 in relation to the proposed agreement:
+- (b) a copy of the notice issued by the chief executive under [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 confirming that the chief executive has approved the applicant to be a bargaining party in relation to the proposed agreement:
+- (c) a copy of the notice issued by the chief executive under [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 specifying that the applicant may apply to the Authority for a determination to fix the terms of the proposed agreement:
+- (d) if the chief executive has approved an application to change the coverage of the proposed agreement, a copy of the notice issued by the chief executive under [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+- (e) any other documents that are relevant to the application.
+
+(4) The application must be dated and signed by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26L: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863668"></a>
+
+#### 26M Who may make statement in reply to application to fix terms of proposed agreement in absence of bargaining side
+
+A statement in reply to an application made under [regulation 26L](#LMS863667) may be made only by a bargaining party on the opposing bargaining side.
+
+**Example**
+
+**Example**
+
+A specified employer bargaining party may make a statement in reply if—
+
+- (a) an eligible union initiates bargaining for a proposed agreement; and
+- (b) the proposed agreement covers—
+  - (i) employees that are employed by an SEBP employer; and
+  - (ii) employees that are employed by a non-SEBP employer; and
+- (c) the chief executive has publicly notified that a specified employer bargaining party is an employer bargaining party in relation to the proposed agreement (*see* [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022); and
+- (d) the chief executive has not publicly notified that it has approved an application from an employer association to be an employer bargaining party in relation to the proposed agreement and the employer default bargaining party has not elected to be a bargaining party.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26M: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863669"></a>
+
+#### 26N Statement in reply to application to fix terms of proposed agreement in absence of bargaining side
+
+(1) A statement in reply to an application made under [section 244](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 for a determination that fixes the terms of a proposed agreement under that Act must be made in accordance with [regulations 8](#DLM8204) and [12A to 15](#LMS369295).
+
+(2) The statement must include the following information:
+
+- (a) the full name, address, phone number, and email address of the applicant:
+- (b) the FPA reference number:
+- (c) a statement of whether the respondent considers that the proposed agreement should include any terms in addition to the mandatory content required by [section 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022, and a list of the terms (if any):
+- (d) for each term listed under paragraph (c), an explanation of why the respondent considers it should be included in the proposed agreement:
+- (e) for each term listed in an application in accordance with [regulation 26L(2)(c)](#LMS863667) that the respondent considers should not be included in the proposed agreement, an explanation of why the respondent considers it should not be included:
+- (f) a statement of what the respondent considers the terms of the proposed agreement should contain:
+- (g) the respondent’s view of the relevant facts:
+- (h) any other comments the respondent wishes the Authority to consider:
+- (i) a list of all of the documents to be provided with the statement in accordance with subclause (3).
+
+(3) The respondent must provide, along with the statement in reply, any other documents that are relevant to the statement.
+
+(4) The statement in reply must be dated and signed by the respondent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26N: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863670"></a>
+
+#### 26O Application to fix terms of proposed agreement: bargaining sides' inability to agree
+
+(1) An application made under [section 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 for a determination that fixes the terms of a proposed agreement under that Act must be made in accordance with [regulations 12A to 15](#LMS369295).
+
+(2) The application must include the following information:
+
+- (a) the full name, address, phone number, and email address of the respondent:
+- (b) the FPA reference number:
+- (c) a list of the terms (if any) that the applicant considers should be included in the proposed agreement in addition to the mandatory content required by [section 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+- (d) for each term listed under paragraph (c), an explanation of why the applicant considers it should be included in the proposed agreement:
+- (e) a statement of what the applicant considers the terms of the proposed agreement should contain:
+- (f) a list of the terms (if any) of the proposed agreement that the bargaining sides have already agreed:
+- (g) an explanation of what the terms listed in accordance with paragraph (f) contain:
+- (h) a statement confirming that 1 or more of the following criteria for the Authority to make a determination have been met:
+  - (i) the bargaining sides have exhausted all other reasonable alternatives for reaching agreement:
+  - (ii) the bargaining sides have, for a reasonable period, used their best endeavours to identify and use reasonable alternatives to agree the terms of the proposed agreement:
+  - (iii) a bargaining side has breached the duty of good faith imposed by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 and the breach—
+    - (A) was deliberate, serious, and sustained; or
+    - (B) involved behaviour that undermined the bargaining process:
+  - (iv) the proposed agreement has been the subject of 2 ratification processes, without having been ratified:
+- (i) a statement of whether the bargaining sides have tried to agree the terms of the proposed agreement by using mediation services provided by the Ministry of Business, Innovation, and Employment (and, if so, the date or dates on which mediations took place):
+- (j) a statement of whether the bargaining sides have tried to agree the terms of the proposed agreement by using mediation services other than those provided by the Ministry of Business, Innovation, and Employment:
+- (k) if the bargaining sides have not attempted to agree the terms of the proposed agreement by using mediation services, a statement explaining why not:
+- (l) a description of any other steps taken to agree the terms of the proposed agreement:
+- (m) a statement of whether the coverage of the proposed agreement has changed since the chief executive approved initiating bargaining:
+- (n) a list of all of the documents to be provided with the application in accordance with subclause (3):
+- (o) a statement of whether the applicant knows of any existing fair pay agreements that may apply to any of the industries or occupations covered by the proposed agreement (the applicant may also provide the FPA reference number of each existing fair pay agreement).
+
+(3) The applicant must provide the following, along with the application:
+
+- (a) a copy of the notice issued by the chief executive under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 in relation to the proposed agreement:
+- (b) if the applicant has provided a statement under subclause (2)(h)(iii) that a bargaining side has breached the duty of good faith, evidence of that breach:
+- (c) if the applicant has provided a statement under subclause (2)(h)(iv) confirming that the proposed agreement has been the subject of 2 ratification processes without having been ratified, evidence of the failed ratification processes:
+- (d) if the chief executive has approved an application to change the coverage of the proposed agreement, a copy of the notice issued by the chief executive under [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+- (e) any other documents that are relevant to the application.
+
+(4) The application must be dated and signed by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26O: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863671"></a>
+
+#### 26P Statement in reply to application to fix terms of proposed agreement when bargaining sides unable to agree
+
+(1) A statement in reply to an application made under [section 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 for a determination that fixes the terms of a proposed agreement under that Act must be made in accordance with [regulations 8](#DLM8204) and [12A to 15](#LMS369295).
+
+(2) The statement must include the following information:
+
+- (a) the full name, address, phone number, and email address of the applicant:
+- (b) the FPA reference number:
+- (c) a statement of whether the respondent considers that the proposed agreement should include any terms in addition to the mandatory content required by [section 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022, and a list of the terms (if any):
+- (d) for each term listed under paragraph (c), an explanation of why the respondent considers it should be included in the proposed agreement:
+- (e) for each term listed in an application in accordance with [regulation 26O(2)(c)](#LMS863670) that the respondent considers should not be included in the proposed agreement, an explanation of why the respondent considers it should not be included:
+- (f) a statement of what the respondent considers the terms of the proposed agreement should contain:
+- (g) the respondent’s view of the relevant facts, including whether the criteria for the Authority to make a determination have been met:
+- (h) a statement confirming or disputing the terms of the proposed agreement that the bargaining parties have already agreed:
+- (i) any other comments the respondent wishes the Authority to consider:
+- (j) a list of all of the documents to be provided with the statement in reply in accordance with subclause (3):
+- (k) a statement of whether the bargaining sides have tried to agree the terms of the proposed agreement by using mediation services provided by the Ministry of Business, Innovation, and Employment (and, if so, the date or dates on which mediations took place):
+- (l) a statement of whether the bargaining sides have tried to agree the terms of the proposed agreement by using mediation services other than those provided by the Ministry of Business, Innovation, and Employment:
+- (m) if the bargaining sides have not attempted to agree the terms of the proposed agreement by using mediation services, a statement explaining why not:
+- (n) a description of any other steps taken to agree the terms of the proposed agreement.
+
+(3) The respondent must provide, along with the statement in reply, any other documents that are relevant to the statement.
+
+(4) The statement in reply must be dated and signed by the respondent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26P: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863672"></a>
+
+#### 26Q Application for non-binding recommendation for proposed variation or proposed agreement
+
+(1) An application for a non-binding recommendation in relation to a proposed variation under [section 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 or in relation to a proposed agreement under [section 231](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of that Act must be made in accordance with [regulations 12A to 15](#LMS369295).
+
+(2) The application must include the following information:
+
+- (a) the full name, address, phone number, and email address of the applicant:
+- (b) the FPA reference number:
+- (c) a statement of whether the application is being made under [section 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [231](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+- (d) a list of the terms (if any) of the proposed agreement or the proposed variation that the bargaining parties have already agreed:
+- (e) an explanation of what the terms listed in accordance with paragraph (d) contain:
+- (f) a list of the terms for which the applicant is seeking a recommendation from the Authority:
+- (g) a statement of what the applicant considers the terms listed in accordance with paragraph (f) should contain:
+- (h) a list of all of the documents to be provided with the application in accordance with subclause (3):
+- (i) a statement of whether the bargaining sides have tried to agree the terms of the proposed agreement or the proposed variation by using mediation services provided by the Ministry of Business, Innovation, and Employment (and, if so, the date or dates on which mediations took place):
+- (j) a statement of whether the bargaining sides have tried to agree the terms of the proposed agreement or the proposed variation by using mediation services other than those provided by the Ministry of Business, Innovation, and Employment:
+- (k) if the bargaining sides have not attempted to agree the terms of the proposed agreement or the proposed variation by using mediation services, a statement explaining why not:
+- (l) a description of any other steps taken to agree the terms of the proposed agreement or the proposed variation:
+- (m) if the application is made in relation to a proposed agreement under [section 231](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022, a statement of whether the coverage of the proposed agreement has changed since the chief executive approved initiating bargaining.
+
+(3) The applicant must provide the following, along with the application:
+
+- (a) if the application is made in relation to a proposed variation under [section 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022,—
+  - (i) a copy of the notice issued by the chief executive under [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 in relation to the fair pay agreement to which the proposed variation relates; and
+  - (ii) evidence that both bargaining sides agree to seek a non-binding recommendation from the Authority in relation to the proposed variation:
+- (b) if the application is made in relation to a proposed agreement under [section 231](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022,—
+  - (i) a copy of the notice issued by the chief executive under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 in relation to the proposed agreement; and
+  - (ii) if the chief executive has approved an application to change the coverage of the proposed agreement, a copy of the notice issued by the chief executive under [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+- (c) any other documents that are relevant to the application.
+
+(4) The application must be dated and signed by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26Q: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863673"></a>
+
+#### 26R Statement in reply to application for non-binding recommendation for proposed variation or proposed agreement
+
+(1) A statement in reply to an application for a non-binding recommendation in relation to a proposed variation under [section 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 or in relation to a proposed agreement under [section 231](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of that Act must be made in accordance with [regulations 8](#DLM8204) and [12A to 15](#LMS369295).
+
+(2) The statement must include the following information:
+
+- (a) the full name, address, phone number, and email address of the applicant:
+- (b) the FPA reference number:
+- (c) if the statement relates to an application made under [section 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022, a statement confirming or disputing that the respondent has agreed to seek a non-binding recommendation from the Authority in relation to the proposed variation:
+- (d) a statement confirming or disputing the terms of the proposed agreement or the proposed variation that the bargaining sides have already agreed:
+- (e) a statement of what the respondent considers the relevant terms of the proposed agreement or the proposed variation should contain:
+- (f) the respondent’s view of the relevant facts:
+- (g) any other comments the respondent wishes the Authority to consider:
+- (h) a list of all of the documents to be provided with the statement of reply in accordance with subclause (3):
+- (i) a statement of whether the bargaining sides have tried to agree the terms of the proposed agreement or the proposed variation by using mediation services provided by the Ministry of Business, Innovation, and Employment (and, if so, the date or dates on which mediations took place):
+- (j) a statement of whether the bargaining sides have tried to agree the terms of the proposed agreement or the proposed variation by using mediation services other than those provided by the Ministry of Business, Innovation, and Employment:
+- (k) if the bargaining sides have not attempted to agree the terms of the proposed agreement or the proposed variation by using mediation services, a statement explaining why not:
+- (l) a description of any other steps taken to agree the terms of the proposed agreement or the proposed variation.
+
+(3) The respondent must provide, along with the statement in reply, any other documents that are relevant to the statement.
+
+(4) The statement in reply must be dated and signed by the respondent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26R: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863674"></a>
+
+#### 26S Submission for compliance assessment
+
+(1) A submission for a compliance assessment under [section 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 must be made in accordance with [regulations 12A to 15](#LMS369295).
+
+(2) The submission must include the following information:
+
+- (a) the FPA reference number:
+- (b) a statement confirming whether the submitters are making an application in relation to a proposed FPA, a proposed renewal, a proposed replacement, or a proposed variation:
+- (c) a statement confirming that both bargaining sides have agreed to the wording of the proposed FPA, the proposed renewal, the proposed replacement, or the proposed variation:
+- (d) a statement confirming that the wording of the proposed FPA, the proposed renewal, the proposed replacement, or the proposed variation is in the form prescribed in any regulations made under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md):
+- (e) if the submission relates to a proposed agreement, a statement of whether the coverage of the proposed agreement has changed since the chief executive approved initiating bargaining:
+- (f) a statement of whether the submitters know of any existing fair pay agreements that may apply to any of the industries or occupations covered by the proposed agreement (the submitters may also provide the FPA reference number of each existing fair pay agreement):
+- (g) if the submitters are aware of a potential coverage overlap between an existing fair pay agreement and the proposed agreement, a statement containing any information that the submitters consider may assist the Authority, if it determines there is a coverage overlap, to determine which agreement provides the better terms overall.
+
+(3) The submitters must provide the following, along with the submission:
+
+- (a) a copy of the proposed FPA, the proposed renewal, the proposed replacement, or the proposed variation (as applicable), which must be signed by the bargaining side lead advocate for each bargaining side:
+- (b) if the submission is made in relation to a proposed agreement, a copy of the notice issued by the chief executive under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 in relation to the proposed agreement:
+- (c) if the submission is made in relation to a proposed variation, a copy of the notice issued by the chief executive under [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 in relation to the fair pay agreement to which the proposed variation relates:
+- (d) if the submission is made in relation to a proposed agreement and the chief executive has approved an application to change the coverage of the proposed agreement, a copy of the notice issued by the chief executive under [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+- (e) if the submitters are aware of a potential coverage overlap between an existing fair pay agreement and the proposed FPA, the proposed renewal, or the proposed replacement (as applicable), any documents the submitters consider may assist the Authority, if it determines there is a coverage overlap, to determine which agreement provides the better terms overall.
+
+(4) The submission must be dated and signed by both submitters.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26S: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863675"></a>
+
+#### 26T Submission for determinations relating to coverage overlap
+
+(1) A submission for a determination relating to coverage overlap under [section 164(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 must be made in accordance with [regulations 12A to 15](#LMS369295).
+
+(2) The submission must include the following information:
+
+- (a) the FPA reference number:
+- (b) a statement of whether the coverage of the proposed agreement has changed since the chief executive approved initiating bargaining:
+- (c) a statement listing the existing fair pay agreements that may apply to any of the industries or occupations covered by the proposed agreement, including the fair pay agreement indicated by the chief executive and any other fair pay agreements the submitters are aware of (the submitters may also provide the FPA reference number of each existing fair pay agreement):
+- (d) a statement containing any information that the submitters consider may assist the Authority, if it determines there is a coverage overlap, to determine which agreement provides the better terms overall.
+
+(3) The submitters must provide the following, along with the submission:
+
+- (a) a copy of the proposed agreement:
+- (b) a copy of the notice issued by the chief executive under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 in relation to the proposed agreement:
+- (c) if the chief executive has approved an application to change the coverage of the proposed agreement, a copy of the notice issued by the chief executive under [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+- (d) a copy of the advice from the chief executive under [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+- (e) any other documents that are relevant to the submission.
+
+(4) The submission must be dated and signed by both submitters.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26T: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863676"></a>
+
+#### 26U Application for determination in relation to other matters
+
+(1) An application for a determination under [section 229(a) to (c), (g), or (h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [230](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 must be made in accordance with [regulations 12A to 15](#LMS369295).
+
+(2) The application must include the following information:
+
+- (a) the full name, address, phone number, and email address of the respondent:
+- (b) the FPA reference number:
+- (c) a statement of the matter on which the applicant wants the Authority to make a determination:
+- (d) a statement of the facts that have given rise to the matter:
+- (e) a statement of how the applicant would like the matter to be resolved:
+- (f) if the application is for a determination under [section 230](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022, a statement of the topic the applicant considers the proposed agreement should include, and why:
+- (g) a list of all of the documents to be provided with the application in accordance with subclause (3):
+- (h) a statement of whether the parties have tried to resolve the matter by using mediation services provided by the Ministry of Business, Innovation, and Employment (and, if so, the date or dates on which mediations took place):
+- (i) a statement of whether the parties have tried to resolve the matter by using mediation services other than those provided by the Ministry of Business, Innovation, and Employment:
+- (j) if the parties have not attempted to resolve the matter by using mediation services, a statement explaining why not:
+- (k) a description of any other steps taken to resolve the matter:
+- (l) if the application relates to a proposed agreement, a statement of whether the coverage of the proposed agreement has changed since the chief executive approved initiating bargaining.
+
+(3) The application must provide the following, along with the application:
+
+- (a) if the application relates to a proposed agreement, a copy of the notice issued by the chief executive under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 in relation to the proposed agreement:
+- (b) if the application relates to a fair pay agreement, a copy of the notice issued by the chief executive under [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 in relation to the fair pay agreement:
+- (c) if the application relates to a proposed variation, a copy of the notice issued by the chief executive under [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 in relation to the fair pay agreement to which the proposed variation relates:
+- (d) if the application relates to a proposed agreement and the chief executive has approved an application to change the coverage of the proposed agreement, a copy of the notice issued by the chief executive under [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+- (e) any other documents that are relevant to the application.
+
+(4) The application must be dated and signed by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26U: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863677"></a>
+
+#### 26V Statement in reply to application for determination in relation to other matters
+
+(1) A statement in reply to an application for a determination under [section 229(a) to (c), (g), or (h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [230](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 must be made in accordance with [regulations 8](#DLM8204) and [12A to 15](#LMS369295).
+
+(2) The statement must include the following information:
+
+- (a) the full name, address, phone number, and email address of the applicant:
+- (b) the FPA reference number:
+- (c) the respondent’s view in relation to the matter:
+- (d) the respondent’s view of the relevant facts:
+- (e) if the application is for a determination under [section 230](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022, the respondent’s view on whether the relevant topic should be included in the proposed agreement:
+- (f) any other comments the respondent wishes the Authority to consider:
+- (g) a list of all of the documents to be provided with the statement of report in accordance with subclause (3):
+- (h) a statement of whether the parties have tried to resolve the matter by using mediation services provided by the Ministry of Business, Innovation, and Employment (and, if so, the date or dates on which mediations took place):
+- (i) a statement of whether the parties have tried to resolve the matter by using mediation services other than those provided by the Ministry of Business, Innovation, and Employment:
+- (j) if the parties have not attempted to resolve the matter by using mediation services, a statement explaining why not:
+- (k) a description of any other steps taken to resolve the matter.
+
+(3) The respondent must provide, along with the statement in reply, any other documents that are relevant to the statement.
+
+(4) The statement in reply must be dated and signed by the respondent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26V: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
+
+<a id="LMS863678"></a>
+
+#### 26W Application for removal of matter to court
+
+An application to remove a matter, or part of a matter, to the court under [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022 must be made in accordance with [regulation 12](#DLM8212).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26W: inserted, on 8 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
 
 </details>
 
@@ -1451,7 +1885,11 @@ Signature:
 
 [r 12](#DLM8212)
 
-[Section 178](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60965), Employment Relations Act 2000
+[Section 178](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60965), Employment Relations Act 2000/[Clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3, Fair Pay Agreements Act 2022\*
+
+|  |
+| --- |
+| \*Select one. |
 
 Between \[*full name, address, telephone number, email address*\]
 
@@ -1525,6 +1963,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 7: replaced, on 12 March 2015, by [regulation 13](../2015/13-employment-relations-authority-amendment-regulations-2015.md#DLM6377516) of the Employment Relations Authority Amendment Regulations 2015 (LI 2015/13).
+- Schedule 1 form 7: amended, on 8 June 2023, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
 - Schedule 1 form 7: amended, on 28 June 2020, by [regulation 12(14)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348502) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Schedule 1 form 7: amended, on 28 June 2020, by [regulation 12(15)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348502) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
 - Schedule 1 form 7: amended, on 28 June 2020, by [regulation 12(16)](../2020/107-employment-relations-authority-amendment-regulations-2020.md#LMS348502) of the Employment Relations Authority Amendment Regulations 2020 (LI 2020/107).
@@ -1667,6 +2106,15 @@ Schedule 2, [clause 4A](../../../act/public/2000/24-employment-relations-act-200
 | 4 | Investigation meeting fee, for each half day or part thereof after the first day | 133.33 |
 | 5 | Lodging an application under [regulation 26G](#LMS806701) for the determination of a dispute under the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341) | 62.22 |
 | 6 | Lodging an application under [regulation 26I](#LMS806703) for the Authority to fix disputed terms in a collective contract under the [Screen Industry Workers Act 2022](../../../act/public/2022/52-screen-industry-workers-act-2022.md#LMS230341) | 62.22 |
+| 7 | Lodging an application under [regulation 26O](#LMS863670) for the Authority to fix the terms of a proposed agreement under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) (bargaining sides’ inability to agree) | 62.22 |
+| 8 | Lodging an application under [regulation 26Q](#LMS863672) for a non-binding recommendation for a proposed agreement or a proposed variation under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) | 62.22 |
+| 9 | Lodging an application under [regulation 26U](#LMS863676) for a determination to resolve another specified matter under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) | 62.22 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 8 June 2023, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) of the Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/66).
+
+</details>
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
@@ -1691,6 +2139,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) (SL 2023/66)
 
 [Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022](../2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md#LMS777308) (SL 2022/298)
 
