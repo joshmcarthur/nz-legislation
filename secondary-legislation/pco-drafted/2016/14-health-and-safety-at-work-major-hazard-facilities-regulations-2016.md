@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Major Hazard Facilities) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/14/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/14/en/2023-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2017
+**Version as at:** 8 June 2023
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -1646,7 +1646,7 @@ Model Work Health and Safety Regulations (Aust) r 573
 
 (1) The fee for assessing the safety case for a facility for the purpose of WorkSafe making a decision under [regulation 48(1)](#DLM6243989) is the relevant fee specified in the second column of [Part 1](#DLM6949357) of Schedule 8, unless subclause (3) applies.
 
-(2) The fee for assessing a revised safety case for the facility for the purpose of WorkSafe making a decision under [regulation 55](#DLM6244000) is the relevant fee specified in the second column of [Part 2](#DLM6949359) of Schedule 8, unless subclause (3) applies.
+(2) The fee for assessing a revised safety case for the facility for the purpose of WorkSafe making a decision under [regulation 55](#DLM6244000) is the relevant fee specified in the second or fourth column of [Part 2](#DLM6949359) of Schedule 8, unless subclause (3) applies.
 
 (3) If an operator operates more than 1 upper tier facility under safety management systems that are substantially the same,—
 
@@ -1674,6 +1674,7 @@ If the operator operates two Type 2 and two Type 1 upper tier major hazard facil
 <details><summary>Amendment history</summary>
 
 - Regulation 70: inserted, on 1 September 2016, by [regulation 15](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907720) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+- Regulation 70(2): amended, on 8 June 2023, by [regulation 4](../2023/65-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2023.md#LMS836257) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2023 (SL 2023/65).
 
 </details>
 
@@ -2399,56 +2400,78 @@ rr [5](#DLM6698514), [6](#DLM6698516), [7](#DLM6698517), [8](#DLM6698518), [26](
 
 ### Part 1 Fees for assessment of new safety case
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 1: replaced, on 8 June 2023, by [regulation 5](../2023/65-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2023.md#LMS836258) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2023 (SL 2023/65).
+
+</details>
+
 | **Type of upper tier major hazard facility** | **Fee ($)** | **Discounted fee for each additional facility ($)** |
 | --- | --- | --- |
-| Type 1 | 45,000 | 36,000 |
-| Type 2 | 56,000 | 44,800 |
-| Type 3 | 67,000 | 54,000 |
+| Type 1 | 31,000 | 31,000 |
+| Type 2 | 31,000 | 31,000 |
+| Type 3 | 31,000 | 31,000 |
 
 <a id="DLM6949359"></a>
 
 ### Part 2 Fees for assessment of revised safety case
 
-| **Type of upper tier major hazard facility** | **Fee ($)** | **Discounted fee for each additional facility ($)** |
-| --- | --- | --- |
-| Type 1 | 20,000 | 16,000 |
-| Type 2 | 25,000 | 20,000 |
-| Type 3 | 30,000 | 24,000 |
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 2: replaced, on 8 June 2023, by [regulation 5](../2023/65-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2023.md#LMS836258) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2023 (SL 2023/65).
+
+</details>
+
+| **Type of upper tier major hazard facility** | **Fee before 1 July 2028 ($)** | **Fee before 1 July 2028 for each additional facility ($)** | **Fee on and after 1 July 2028 ($)** | **Fee on and after 1 July 2028 for each additional facility ($)** |
+| --- | --- | --- | --- | --- |
+| Type 1 | 8,000 | 8,000 | 28,100 | 22,500 |
+| Type 2 | 8,000 | 8,000 | 28,100 | 22,500 |
+| Type 3 | 8,000 | 8,000 | 28,100 | 22,500 |
 
 <a id="DLM6949369"></a>
 
 ### Part 3 Annual levies for major hazard facility
 
-| **Category of major hazard facility** | **Levy ($)** |
-| --- | --- |
-| Lower tier major hazard facility—Type 1 | 12,500 |
-| Lower tier major hazard facility—Type 2 | 15,000 |
-| Lower tier major hazard facility—Type 3 | 18,000 |
-| Upper tier major hazard facility—Type 1 | 23,000 |
-| Upper tier major hazard facility—Type 2 | 28,000 |
-| Upper tier major hazard facility—Type 3 | 34,000 |
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 3: replaced, on 8 June 2023, by [regulation 5](../2023/65-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2023.md#LMS836258) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2023 (SL 2023/65).
+
+</details>
+
+| **Category of major hazard facility** | **2023 and 2024 ($)** | **For 2025 and every subsequent year ($)** |
+| --- | --- | --- |
+| Lower tier major hazard facility—Type 1 | 7,800 | 14,600 |
+| Lower tier major hazard facility—Type 2 | 9,000 | 17,600 |
+| Lower tier major hazard facility—Type 3 | 10,200 | 19,900 |
+| Upper tier major hazard facility—Type 1 | 14,700 | 28,800 |
+| Upper tier major hazard facility—Type 2 | 17,900 | 35,000 |
+| Upper tier major hazard facility—Type 3 | 20,400 | 39,900 |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health and Safety at Work (Major Hazard Facilities) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Health and Safety at Work (Major Hazard Facilities) Regulations 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2023](../2023/65-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2023.md#LMS836251) (SL 2023/65)
 
 [Health and Safety at Work (Major Hazard Facilities) Amendment Regulations (No 2) 2017](../2017/222-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-no-2.md#DLM7389612) (LI 2017/222)
 
