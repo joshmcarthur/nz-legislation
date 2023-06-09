@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2023
+**Version as at:** 9 June 2023
 
 Patsy Reddy, Governor-General
 
@@ -52,6 +52,8 @@ This order comes into force on 22 September 2020.
 
 **Act** means the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
 
+**natural inland wetland** has the meaning given in [regulation 3](174-resource-management-national-environmental-standards-for-freshwater-regulations.md#LMS364209) of the Resource Management (National Environmental Standards for Freshwater) Regulations 2020
+
 **residential unit** means a dwellinghouse, a townhouse, an apartment, or any other dwelling
 
 **three waters services** has the meaning given in [section 9](../../../act/public/2020/42-urban-development-act-2020.md#LMS291011) of the Urban Development Act 2020.
@@ -63,6 +65,7 @@ This order comes into force on 22 September 2020.
 <details><summary>Amendment history</summary>
 
 - Clause 3(1): replaced, on 13 August 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/208-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-8.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 8) 2021 (LI 2021/208).
+- Clause 3(1) **natural inland wetland**: inserted, on 9 June 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
 - Clause 3(1) **residential unit**: inserted, on 10 September 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/240-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-11.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 11) 2021 (LI 2021/240).
 - Clause 3(3): inserted, on 13 August 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/208-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-8.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 8) 2021 (LI 2021/208).
 
@@ -14595,6 +14598,583 @@ The Minister has accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS854632"></a>
+
+## Schedule 77 Harmony Energy Solar Farm—Marton
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 77: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854616"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854618"></a>
+
+#### 1 Name of project
+
+The name of the project is the Harmony Energy Solar Farm—Marton (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 77 clause 1: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854619"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Harmony Energy NZ #3 Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 77 clause 2: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854620"></a>
+
+#### 3 Description of project
+
+(1) The scope of the project is to do the following on approximately 120 hectares of land in Marton, Rangitikei:
+
+- (a) construct and operate a solar farm on approximately 93 hectares of the land (with an output of approximately 65 megawatts peak) for the purpose of supplying electricity to the national grid:
+- (b) construct or install associated infrastructure and structures, including—
+  - (i) 28 power stations, 2 substations, and a transformer; and
+  - (ii) underground electricity cables; and
+  - (iii) private accessways for vehicles:
+- (c) upgrade roads:
+- (d) carry out landscaping and planting (including for enhancing the Tutaenui Stream and for boundary screening):
+- (e) operate educational visits to the solar farm.
+
+(2) The solar farm is proposed to include—
+
+- (a) approximately 103,000 photovoltaic panels; and
+- (b) inverter cabinets, arrays, and mounting structures.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 77 clause 3: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854621"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) carrying out earthworks, including—
+  - (i) earthworks that disturb potentially contaminated soil; and
+  - (ii) earthworks within, or within 10 metres of, natural inland wetlands:
+- (b) removing vegetation (including within, or within 10 metres of, natural inland wetlands):
+- (c) diverting groundwater:
+- (d) discharging stormwater, groundwater, and contaminants onto land or into water:
+- (e) constructing or installing infrastructure and structures, including—
+  - (i) approximately 103,000 photovoltaic panels; and
+  - (ii) inverter cabinets, arrays, and mounting structures; and
+  - (iii) 28 power stations, 2 substations, and a transformer; and
+  - (iv) underground electricity cables; and
+  - (v) private accessways for vehicles; and
+  - (vi) parking areas; and
+  - (vii) fencing; and
+  - (viii) poles on which CCTV monitors are mounted:
+- (f) upgrading roads:
+- (g) operating a solar farm:
+- (h) landscaping and planting (including for enhancing a stream and for boundary screening):
+- (i) operating educational visits:
+- (j) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (i); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS854620) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 77 clause 4: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854622"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur on the following land at Marton:
+
+- (a) 122 and 196 Whales Line:
+- (b) 379 Pukepapa Road:
+- (c) the road reserve that is part of Pukepapa Road (to enable connection to the substation at 362 Pukepapa Road that is operated by Transpower New Zealand Limited).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 77 clause 5: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854624"></a>
+
+#### 6 Further information to be submitted
+
+(1) A landscape assessment must be submitted to the panel with any consent application relating to the project (in addition to the information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act).
+
+(2) The landscape assessment is to assess—
+
+- (a) any visual effects of the solar farm on the biophysical features and rural character of the surrounding landscape (from the vantage points of both public and private land); and
+- (b) any cumulative visual effects of solar farms on those features and that character.
+
+(3) In this clause, a reference to a **solar farm** includes a reference to the infrastructure and structures that are associated with the solar farm.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 77 clause 6: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854625"></a>
+
+#### 7 Persons who must be invited to comment on project
+
+The panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Minister of Energy and Resources:
+- (b) the Minister of Agriculture:
+- (c) Transpower New Zealand Limited:
+- (d) the Tūwharetoa Māori Trust Board:
+- (e) the trustees, acting in their capacity as trustees, of the Tūwharetoa Settlement Trust:
+- (f) Te Runanga o Raukawa Incorporated:
+- (g) Ngā Kaitiaki o Ngāti Kauwhata Incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 77 clause 7: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854626"></a>
+
+#### 8 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 77 clause 8: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854627"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854628"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister of Energy and Resources:
+- Rangitikei District Council:
+- Manawatū–Whanganui Regional Council:
+- Transpower New Zealand Limited.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to contribute to improving economic and employment outcomes through the provision of infrastructure; and
+  - it has the potential to generate—
+    - approximately 87 direct full-time equivalent jobs (**FTE jobs**) over a 12-month construction period, or approximately 130 direct FTE jobs over an 18-month construction period; and
+    - 5 ongoing FTE jobs; and
+  - it has the potential to contribute to New Zealand’s efforts to mitigate climate change and transition more quickly to a low-emissions economy by generating renewable energy; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+<a id="LMS854664"></a>
+
+## Schedule 78 Harmony Energy Solar Farm—Opunake
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 78: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854650"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854652"></a>
+
+#### 1 Name of project
+
+The name of the project is the Harmony Energy Solar Farm—Opunake (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 78 clause 1: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854653"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Harmony Energy NZ #4 Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 78 clause 2: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854654"></a>
+
+#### 3 Description of project
+
+(1) The scope of the project is to do the following on approximately 151 hectares of land in Opunake, South Taranaki:
+
+- (a) construct and operate a solar farm on approximately 58 hectares of the land (with an output of approximately 94 megawatts peak) for the purpose of supplying electricity to the national grid:
+- (b) construct or install associated infrastructure and structures, including—
+  - (i) 26 power stations, 2 substations, a transformer, and a transmission line; and
+  - (ii) underground electricity cables; and
+  - (iii) private accessways for vehicles:
+- (c) upgrade roads:
+- (d) carry out landscaping and planting (including for enhancing the Otahi Stream and natural inland wetlands and for boundary screening):
+- (e) operate educational visits to the solar farm.
+
+(2) The solar farm is proposed to include—
+
+- (a) approximately 142,650 photovoltaic panels; and
+- (b) inverter cabinets, arrays, and mounting structures.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 78 clause 3: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854655"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) carrying out earthworks, including—
+  - (i) earthworks that disturb potentially contaminated soil; and
+  - (ii) earthworks within, or within 10 metres of, natural inland wetlands:
+- (b) removing vegetation (including within, or within 10 metres of, natural inland wetlands):
+- (c) diverting groundwater:
+- (d) discharging stormwater, groundwater, and contaminants onto land or into water:
+- (e) constructing or installing infrastructure and structures, including—
+  - (i) approximately 142,650 photovoltaic panels; and
+  - (ii) inverter cabinets, arrays, and mounting structures; and
+  - (iii) 26 power stations, 2 substations, a transformer, and a transmission line; and
+  - (iv) underground electricity cables; and
+  - (v) private accessways for vehicles; and
+  - (vi) parking areas; and
+  - (vii) fencing; and
+  - (viii) poles on which CCTV monitors are mounted:
+- (f) upgrading roads:
+- (g) operating a solar farm:
+- (h) landscaping and planting (including for enhancing streams and natural inland wetlands and for boundary screening):
+- (i) operating educational visits:
+- (j) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (i); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS854654) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 78 clause 4: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854656"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur at land at 915 Ihaia Road, Opunake, South Taranaki that is comprised in Lot 2 DP 19301 and Part Lot 8 DP 792.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 78 clause 5: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854657"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+The panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Minister of Energy and Resources:
+- (b) the Minister of Agriculture:
+- (c) Transpower New Zealand Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 78 clause 6: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854658"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 78 clause 7: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854659"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854660"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister of Agriculture:
+- the Minister of Energy and Resources:
+- South Taranaki District Council:
+- Taranaki Regional Council:
+- Transpower New Zealand Limited.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to contribute to improving economic and employment outcomes through the provision of infrastructure; and
+  - it has the potential to generate—
+    - approximately 179 direct full-time equivalent jobs (**FTE jobs**) over a 12-month construction period, or approximately 286 direct FTE jobs over an 18-month construction period; and
+    - 5 ongoing FTE jobs; and
+  - it has the potential to contribute to New Zealand’s efforts to mitigate climate change and transition more quickly to a low-emissions economy by generating renewable energy; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+<a id="LMS854679"></a>
+
+## Schedule 79 Harmony Energy Solar Farm—Carterton
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 79: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854665"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854667"></a>
+
+#### 1 Name of project
+
+The name of the project is the Harmony Energy Solar Farm—Carterton (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 79 clause 1: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854668"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Harmony Energy NZ #2 Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 79 clause 2: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854669"></a>
+
+#### 3 Description of project
+
+(1) The scope of the project is to do the following on approximately 218 hectares of land in Carterton:
+
+- (a) construct and operate a solar farm on approximately 148 hectares of the land (with an output of approximately 133 megawatts peak) for the purpose of supplying electricity to the national grid:
+- (b) construct or install associated infrastructure and structures, including—
+  - (i) 32 medium voltage power stations, 2 substations, a transformer, and a transmission line; and
+  - (ii) underground electricity cables; and
+  - (iii) private accessways for vehicles:
+- (c) upgrade roads:
+- (d) carry out landscaping and planting (including for enhancing streams and natural inland wetlands and for boundary screening):
+- (e) operate educational visits to the solar farm.
+
+(2) The solar farm is proposed to include—
+
+- (a) approximately 201,500 photovoltaic panels; and
+- (b) inverter cabinets, arrays, and mounting structures.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 79 clause 3: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854670"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) carrying out earthworks, including—
+  - (i) earthworks that disturb potentially contaminated soil; and
+  - (ii) earthworks within, or within 10 metres of, natural inland wetlands:
+- (b) removing vegetation (including within, or within 10 metres of, natural inland wetlands):
+- (c) diverting groundwater:
+- (d) discharging stormwater, groundwater, and contaminants onto land or into water:
+- (e) constructing or installing infrastructure and structures, including—
+  - (i) approximately 201,500 photovoltaic panels; and
+  - (ii) inverter cabinets, arrays, and mounting structures; and
+  - (iii) 32 medium voltage power stations, 2 substations, a transformer, and a transmission line; and
+  - (iv) underground electricity cables; and
+  - (v) private accessways for vehicles; and
+  - (vi) parking areas; and
+  - (vii) fencing; and
+  - (viii) poles on which CCTV monitors are mounted:
+- (f) upgrading roads:
+- (g) operating a solar farm:
+- (h) landscaping and planting (including for enhancing streams and natural inland wetlands and for boundary screening):
+- (i) operating educational visits:
+- (j) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (i); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS854669) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 79 clause 4: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854671"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur on the following land at Carterton:
+
+- (a) land at 271 Perrys Road that is comprised in Lot 4 DP 89025 and Part Section 157 Taratahi District:
+- (b) land at 510 Hughes Line that is comprised in Lot 5 DP 582960 and Section 158 Taratahi Plain Block:
+- (c) land at 303 East Taratahi Road that is comprised in Part Section 74 Taratahi Plain Block and Part Defined on Application Plan 1737:
+- (d) the following road reserves (to enable connection to the substation at 113 Cornwall Road that is operated by Transpower New Zealand Limited):
+  - (i) the road reserve that is part of Hughes Line:
+  - (ii) the road reserve that is part of Cornwall Road.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 79 clause 5: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854672"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+The panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Minister of Energy and Resources:
+- (b) the Minister of Agriculture:
+- (c) Transpower New Zealand Limited:
+- (d) the New Zealand Transport Agency:
+- (e) the Wairarapa Moana Statutory Board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 79 clause 6: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854673"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 79 clause 7: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854674"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 June 2023, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023 (SL 2023/115).
+
+</details>
+
+<a id="LMS854675"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister of Energy and Resources:
+- Carterton District Council:
+- Wellington Regional Council:
+- Transpower New Zealand Limited.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to contribute to improving economic and employment outcomes through the provision of infrastructure; and
+  - it has the potential to generate—
+    - approximately 202 direct full-time equivalent jobs (**FTE jobs**) over a 12-month construction period, or approximately 303 direct FTE jobs over an 18-month construction period; and
+    - 5 ongoing FTE jobs; and
+  - it has the potential to contribute to New Zealand’s efforts to mitigate climate change and transition more quickly to a low-emissions economy by generating renewable energy; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -14618,6 +15198,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Harmony Energy Solar Farms) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/115-covid-19-recovery-fast-track-consenting-referred-projects-harmony-energy-solar.md) (SL 2023/115)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Quarterdeck and North) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/102-covid-19-recovery-fast-track-consenting-referred-projects-quarterdeck-and-north.md) (SL 2023/102)
 
