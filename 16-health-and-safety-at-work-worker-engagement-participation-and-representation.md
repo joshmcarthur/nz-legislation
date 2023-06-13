@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Worker Engagement, Participation, and Representation) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/2023-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2022
+**Version as at:** 13 June 2023
 
 Jerry Mateparae, Governor-General
 
@@ -66,11 +66,6 @@ These regulations come into force on 4 April 2016.
 
 **annual training entitlement** means the training entitlement that a health and safety representative has under [clause 12(1)(a)(i)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6385215) of Schedule 2 of the Act
 
-**ANZSIC classification code** means the *Australian and New Zealand Standard Industrial Classification (New Zealand Version) 2006*—
-
-- (a) published by Statistics New Zealand in chapter 8 of the ANZSIC 2006 Manual; and
-- (b) accessible at an Internet site maintained by or on behalf of Statistics New Zealand
-
 **initial training** means training that covers the content required to achieve the New Zealand Qualifications Authority unit standard 29315
 
 **transition training** means training defined in clause 1(4) of Schedule 1.
@@ -80,6 +75,7 @@ These regulations come into force on 4 April 2016.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **additional training** paragraph (a): amended, on 1 August 2022, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 3(1) **ANZSIC classification code**: revoked, on 13 June 2023, by [section 8](../../../act/public/2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788039) of the Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30).
 
 </details>
 
@@ -97,35 +93,23 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 ### Subpart 1 High-risk sectors or industries
 
+<details><summary>Amendment history</summary>
+
+- Subpart 1: revoked, on 13 June 2023, by [section 9](../../../act/public/2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788040) of the Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30).
+
+</details>
+
 <a id="DLM6567802"></a>
 
 #### 5 High-risk sectors or industries for purposes of sections 62(4)(b) and 66(3)(b) of Act
 
-(1) For the purposes of [sections 62(4)(b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976964) and [66(3)(b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6447100) of the Act, the high-risk sectors or industries—
+<details><summary>Amendment history</summary>
 
-- (a) include a business or undertaking that is subject to any of the following regulations:
-  - (i) [Health and Safety at Work (Adventure Activities) Regulations 2016](19-health-and-safety-at-work-adventure-activities-regulations-2016.md#DLM6725702):
-  - (ii) [Health and Safety at Work (Major Hazard Facilities) Regulations 2016](14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md#DLM6243900):
-  - (iii) [Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016](17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md#DLM6732828):
-  - (iv) [Health and Safety at Work (Petroleum Exploration and Extraction) Regulations 2016](18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md#DLM6728800); and
-- (b) include a business or undertaking that is subject to the Civil Aviation Rules Part 115; and
-- (c) include a business or undertaking—
-  - (i) that is carrying out an activity for which a maritime document is required; and
-  - (ii) that would, but for [regulation 4(2)(a)](19-health-and-safety-at-work-adventure-activities-regulations-2016.md#DLM6725604) of the Health and Safety at Work (Adventure Activities) Regulations 2016, have been subject to those regulations; and
-- (d) include a business or undertaking that is operating predominantly in a high-risk sector or industry specified in [Schedule 2](#DLM6567803); but
-- (e) exclude a business or undertaking that is carrying out work of a type or in a sector specified in the third column of [Schedule 3](#DLM6701408) (**Schedule 3 work**) if—
-  - (i) the business or undertaking only carries out Schedule 3 work and no other type of work; or
-  - (ii) the Schedule [3](#DLM6701408) work carried out by the business or undertaking is in conjunction with any other type of work and the Schedule 3 work is predominant, relative to all other work carried out by that business or undertaking.
+- Regulation 5: revoked, on 13 June 2023, by [section 9](../../../act/public/2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788040) of the Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30).
 
-(2) This regulation and [Schedules 2](#DLM6567803) and [3](#DLM6701408) are subject to review, by the Minister, as follows:
+</details>
 
-- (a) a review must commence as soon as practicable after 4 April 2018 (**the first review**); and
-- (b) another review must be completed within 5 years from the date of completion of the first review; and
-- (c) subsequent reviews must be completed no less frequently than 5 years from the date of completion of the immediately preceding review.
-
-(3) However, nothing in subclause (2) prevents the Minister from reviewing this regulation and [Schedules 2](#DLM6567803) and [3](#DLM6701408) at any other time.
-
-(4) In this regulation, **maritime document** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
+*\[Revoked\]*
 
 <a id="DLM6569601"></a>
 
@@ -234,11 +218,17 @@ Model Work Health and Safety Act s 62 (Aust)
 (2) A person conducting an election for a health and safety representative must—
 
 - (a) call for nominations from workers for candidates, specifying a reasonable time frame in which workers must respond; and
-- (b) based on the number of nominations received, determine whether an election needs to be held and notify workers and the PCBU of that decision.
+- (b) based on the number of nominations received, determine whether an election needs to be conducted and notify workers and the PCBU of that decision.
 
 (3) Subclause (1)(a) is subject to [regulation 14](#DLM6561809).
 
 (4) Subclause (2)(b) is subject to [regulation 15](#DLM6487514).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(2)(b): amended, on 13 June 2023, by [section 10](../../../act/public/2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788041) of the Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30).
+
+</details>
 
 <a id="DLM6561809"></a>
 
@@ -272,7 +262,7 @@ Model Work Health and Safety Act s 63 (Aust)
 - (d) the calculation of results; and
 - (e) the communication of the results to relevant parties.
 
-(2) In order to initiate the election of a health and safety representative under [section 62(2) or (3)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976964) of the Act, a PCBU must—
+(2) In order to initiate the election of a health and safety representative under [section 62(2) or (4)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976964) of the Act, a PCBU must—
 
 - (a) inform the workers in the business or undertaking—
   - (i) of the work group they are in; and
@@ -290,6 +280,12 @@ Model Work Health and Safety Act s 63 (Aust)
 - (b) for any other person, to a fine not exceeding $30,000.
 
 Model Work Health and Safety Act s 61(4) (Aust); Model Work Health and Safety Regulations r 18 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2): amended, on 13 June 2023, by [section 11](../../../act/public/2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788042) of the Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30).
+
+</details>
 
 <a id="DLM6561811"></a>
 
@@ -435,7 +431,13 @@ Model Work Health and Safety Act s 73 (Aust)
 
 #### 27 Duty to give notice of decision on health and safety committee
 
-For the purposes of [section 66(6)(b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6447100) of the Act, the time within which a PCBU must give written notice of its decision under section 66(2) of the Act as to whether to establish a health and safety committee is 14 days after the date of the decision.
+<details><summary>Amendment history</summary>
+
+- Regulation 27: revoked, on 13 June 2023, by [section 12](../../../act/public/2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788043) of the Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6341402"></a>
 
@@ -521,18 +523,11 @@ Model Work Health and Safety Act ss 72, 76 (Aust)
 
 [r 5](#DLM6567802)
 
-| **ANZSIC classification code** | **High-risk sectors or industries** |
-| --- | --- |
-| A02 | Aquaculture |
-| A03 | Forestry and logging |
-| A04 | Fishing, hunting, and trapping |
-| B06 | Coal mining |
-| C11 | Food product manufacturing |
-| D28 | Water supply, sewerage, and drainage services |
-| D29 | Waste collection, treatment, and disposal services |
-| E30 | Building construction |
-| E31 | Heavy and civil engineering construction |
-| E32 | Construction services |
+<details><summary>Amendment history</summary>
+
+- Schedule 2: revoked, on 13 June 2023, by [section 13](../../../act/public/2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788044) of the Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30).
+
+</details>
 
 <a id="DLM6701408"></a>
 
@@ -540,16 +535,11 @@ Model Work Health and Safety Act ss 72, 76 (Aust)
 
 [5(1)(e)](#DLM6567802)
 
-| **ANZSIC classification code** | **Sector or industry** | **Work type/sector excluded** |
-| --- | --- | --- |
-| A02 | Aquaculture |  |
-| A0203 |  | Onshore aquaculture |
-| A03 | Forestry and logging | Forest product gathering, which comprises—<br>Kauri gum digging<br>Native orchid gathering<br>Pine cone gathering<br>Resin gathering<br>Mushroom gathering |
-| A04 | Fishing, hunting, and trapping | Hunting or trapping of certain non-New Zealand species, which comprises—<br>Turtle hunting<br>Buffalo hunting<br>Crocodile hunting<br>Dingo hunting or trapping<br>Kangaroo hunting<br>Snake catching |
-| C11 | Food product manufacturing |  |
-| C117 |  | Bakery product manufacturing when carried out in the home |
-| C1174 |  | Bakery product manufacturing (non-factory-based) |
-| E32 | Construction services | Curtain installation<br>Fly wire screen installation |
+<details><summary>Amendment history</summary>
+
+- Schedule 3: revoked, on 13 June 2023, by [section 13](../../../act/public/2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788044) of the Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -574,5 +564,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30): [Part 2](../../../act/public/2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788045)
 
 Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
