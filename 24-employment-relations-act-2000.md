@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2022-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2023-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2022
+**Version as at:** 13 June 2023
 
 **Assent:** 19 August 2000
 
@@ -1761,7 +1761,9 @@ During facilitation, a party to bargaining for a collective agreement must deal 
   - (i) a coverage clause; and
   - (ii) the rates of wages or salary payable to employees bound by the agreement; and
   - (ii) *\[Repealed\]*
-  - (iii) a plain language explanation of the services available for the resolution of employment relationship problems, including a reference to the period of 90 days in [section 114](#DLM60354) within which a personal grievance must be raised; and
+  - (iii) a plain language explanation of the services available for the resolution of employment relationship problems, including a reference to—
+    - (A) the 12-month period within which a personal grievance must be raised under [section 114(1)](#DLM60354) if the grievance is in respect of sexual harassment under [section 103(1)(d)](#DLM60322); and
+    - (B) the 90-day period within which any other personal grievance must be raised under [section 114(1)](#DLM60354); and
   - (iv) a clause providing how the agreement can be varied; and
   - (v) the date on which the agreement expires or an event on the occurrence of which the agreement is to expire; and
 - (b) must not contain anything—
@@ -1780,6 +1782,7 @@ During facilitation, a party to bargaining for a collective agreement must deal 
 
 - Section 54(3)(a)(ii): inserted, on 6 May 2019, by [section 19(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8139) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 54(3)(a)(ii): repealed, on 1 December 2004, by [section 15](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315943) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 54(3)(a)(iii): replaced, on 13 June 2023, by [section 4](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577477) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
 - Section 54(4): inserted, on 6 May 2019, by [section 19(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8139) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
@@ -2320,7 +2323,9 @@ The object of this Part is—
   - (iii) an indication of where the employee is to perform the work; and
   - (iv) any agreed hours of work specified in accordance with [section 67C](#DLM6803000) or, if no hours of work are agreed, an indication of the arrangements relating to the times the employee is to work; and
   - (v) the wages or salary payable to the employee; and
-  - (vi) a plain language explanation of the services available for the resolution of employment relationship problems, including a reference to the period of 90 days in [section 114](#DLM60354) within which a personal grievance must be raised; and
+  - (vi) a plain language explanation of the services available for the resolution of employment relationship problems, including a reference to—
+    - (A) the 12-month period within which a personal grievance must be raised under [section 114(1)](#DLM60354) if the grievance is in respect of sexual harassment under [section 103(1)(d)](#DLM60322); and
+    - (B) the 90-day period within which any other personal grievance must be raised under [section 114(1)](#DLM60354); and
 - (b) must not contain anything—
   - (i) contrary to law; or
   - (ii) inconsistent with this Act.
@@ -2334,6 +2339,7 @@ The object of this Part is—
 - Section 65 heading: replaced, on 6 March 2015, by [section 20(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160237) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 65(1): amended, on 6 March 2015, by [section 20(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160237) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 65(2)(a)(iv): amended, on 1 April 2016, by [section 8(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774123) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 65(2)(a)(vi): replaced, on 13 June 2023, by [section 5](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577478) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
 - Section 65(3): repealed, on 6 March 2015, by [section 20(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160237) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 65(4): added, on 1 April 2011, by [section 12](../2010/125-employment-relations-amendment-act-2010.md#DLM3172527) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 65(4): amended, on 1 April 2016, by [section 8(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774123) of the Employment Relations Amendment Act 2016 (2016 No 9).
@@ -6619,11 +6625,11 @@ Each of the terms **personal grievance**, **discrimination**, **sexual harassmen
 
 #### 114 Raising personal grievance
 
-(1) Every employee who wishes to raise a personal grievance must, subject to subsections (3) and (4), raise the grievance with his or her employer within the period of 90 days beginning with the date on which the action alleged to amount to a personal grievance occurred or came to the notice of the employee, whichever is the later, unless the employer consents to the personal grievance being raised after the expiration of that period.
+(1) An employee who wishes to raise a personal grievance must, subject to subsections (3) and (4), raise the grievance with their employer within the applicable employee notification period unless the employer consents to the personal grievance being raised after the expiration of that period.
 
 (2) For the purposes of subsection (1), a grievance is raised with an employer as soon as the employee has made, or has taken reasonable steps to make, the employer or a representative of the employer aware that the employee alleges a personal grievance that the employee wants the employer to address.
 
-(3) Where the employer does not consent to the personal grievance being raised after the expiration of the 90-day period, the employee may apply to the Authority for leave to raise the personal grievance after the expiration of that period.
+(3) Where the employer does not consent to the personal grievance being raised after the expiration of the employee notification period, the employee may apply to the Authority for leave to raise the personal grievance after the expiration of that period.
 
 (4) On an application under subsection (3), the Authority, after giving the employer an opportunity to be heard, may grant leave accordingly, subject to such conditions (if any) as it thinks fit, if the Authority—
 
@@ -6634,7 +6640,20 @@ Each of the terms **personal grievance**, **discrimination**, **sexual harassmen
 
 (6) No action may be commenced in the Authority or the court in relation to a personal grievance more than 3 years after the date on which the personal grievance was raised in accordance with this section.
 
+(7) In this section, **employee notification period** means,—
+
+- (a) in respect of a personal grievance under [section 103(1)(d)](#DLM60322), the period of 12 months beginning with the date on which the action alleged to amount to the personal grievance occurred or came to the notice of the employee, whichever is later:
+- (b) in respect of any other personal grievance, the period of 90 days beginning with the date on which the action alleged to amount to a personal grievance occurred or came to the notice of the employee, whichever is later.
+
 1991 No 22 s 33
+
+<details><summary>Amendment history</summary>
+
+- Section 114(1): replaced, on 13 June 2023, by [section 6(1)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577479) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+- Section 114(3): amended, on 13 June 2023, by [section 6(2)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577479) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+- Section 114(7): inserted, on 13 June 2023, by [section 6(3)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577479) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+
+</details>
 
 <a id="DLM60355"></a>
 
@@ -6642,10 +6661,16 @@ Each of the terms **personal grievance**, **discrimination**, **sexual harassmen
 
 For the purposes of [section 114(4)(a)](#DLM60354), exceptional circumstances include—
 
-- (a) where the employee has been so affected or traumatised by the matter giving rise to the grievance that he or she was unable to properly consider raising the grievance within the period specified in [section 114(1)](#DLM60354); or
+- (a) where the employee has been so affected or traumatised by the matter giving rise to the grievance that he or she was unable to properly consider raising the grievance within the applicable employee notification period under [section 114](#DLM60354); or
 - (b) where the employee made reasonable arrangements to have the grievance raised on his or her behalf by an agent of the employee, and the agent unreasonably failed to ensure that the grievance was raised within the required time; or
 - (c) where the employee's employment agreement does not contain the explanation concerning the resolution of employment relationship problems that is required by [section 54](#DLM59115) or [section 65](#DLM59157), as the case may be; or
 - (d) where the employer has failed to comply with the obligation under [section 120(1)](#DLM60360) to provide a statement of reasons for dismissal.
+
+<details><summary>Amendment history</summary>
+
+- Section 115(a): amended, on 13 June 2023, by [section 7](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS759675) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+
+</details>
 
 <a id="LMS363789"></a>
 
@@ -6655,16 +6680,16 @@ For the purposes of [section 114(4)(a)](#DLM60354), exceptional circumstances in
 
 - (a) when an employee—
   - (i) considers that the actions of a controlling third party caused or contributed to the personal grievance; and
-  - (ii) notifies the controlling third party of that fact within the 90-day employee notification period; or
+  - (ii) notifies the controlling third party of that fact within the applicable employee notification period; or
 - (b) when an employer—
   - (i) considers that the actions of a controlling third party caused or contributed to the personal grievance; and
   - (ii) notifies the controlling third party of that fact within the 90-day employer notification period; or
 - (c) if the controlling third party has consented to being notified under subsection (2); or
 - (d) if the Authority has granted leave to notify the controlling third party under subsection (4).
 
-(2) Subsection (1)(a) or (b) does not apply if the controlling third party consents to being notified after the expiration of the relevant 90-day notification period.
+(2) Subsection (1)(a) or (b) does not apply if the controlling third party consents to being notified after the expiration of the relevant notification period.
 
-(3) If the controlling third party does not consent to being notified after the relevant 90-day notification period, the employee or the employer may apply to the Authority for leave to notify the controlling third party after the expiration of that period.
+(3) If the controlling third party does not consent to being notified after the relevant notification period, the employee or the employer may apply to the Authority for leave to notify the controlling third party after the expiration of that period.
 
 (4) On an application under subsection (3), the Authority, after giving the controlling third party an opportunity to be heard, may grant leave accordingly, subject to any conditions that it thinks fit, if the Authority considers it just to do so.
 
@@ -6672,15 +6697,22 @@ For the purposes of [section 114(4)(a)](#DLM60354), exceptional circumstances in
 
 (6) In this section,—
 
-**90-day employee notification period** means the period of 90 days beginning with the date on which the action alleged to amount to a personal grievance occurred or came to the notice of the employee, whichever is later
-
 **90-day employer notification period** means the period of 90 days beginning with the date on which the employer’s employee raised the personal grievance with the employer
 
-**relevant 90-day notification period** means the 90-day employee notification period or the 90-day employer notification period.
+**employee notification period** has the same meaning as in [section 114(7)](#DLM60354)
+
+**relevant notification period** means the applicable employee notification period or the 90-day employer notification period.
 
 <details><summary>Amendment history</summary>
 
 - Section 115A: inserted, on 27 June 2020, by [section 7](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS124535) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+- Section 115A(1)(a)(ii): amended, on 13 June 2023, by [section 8(1)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577486) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+- Section 115A(2): amended, on 13 June 2023, by [section 8(2)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577486) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+- Section 115A(3): amended, on 13 June 2023, by [section 8(3)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577486) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+- Section 115A(6) **90-day employee notification period**: repealed, on 13 June 2023, by [section 8(4)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577486) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+- Section 115A(6) **employee notification period**: inserted, on 13 June 2023, by [section 8(5)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577486) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+- Section 115A(6) **relevant 90-day notification period**: repealed, on 13 June 2023, by [section 8(4)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577486) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+- Section 115A(6) **relevant notification period**: inserted, on 13 June 2023, by [section 8(5)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577486) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
 
 </details>
 
@@ -11976,6 +12008,73 @@ Section 238A and Schedule 3A repealed on same date as COVID-19 Public Health Res
 
 </details>
 
+<a id="LMS858287"></a>
+
+## Part 5 Provisions relating to Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 13 June 2023, by [section 9(a)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577487) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+
+</details>
+
+<a id="LMS858284"></a>
+
+#### 19 Interpretation
+
+In this Part,—
+
+**2023 amendment Act** means the [Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577468)
+
+**commencement** means commencement of the 2023 amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 19: inserted, on 13 June 2023, by [section 9(a)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577487) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+
+</details>
+
+<a id="LMS858285"></a>
+
+#### 20 Application of requirement for employment agreement to explain new personal-grievance period for sexual harassment
+
+**Collective agreements**
+
+(1) [Section 54](#DLM59115) (as amended by [section 4](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577477) of the 2023 amendment Act) applies to a collective agreement concluded on or after the date of commencement whether bargaining for the agreement was initiated before, on, or after the date of commencement.
+
+(2) [Section 54](#DLM59115) (as it read immediately before commencement) continues to apply to a collective agreement concluded before commencement.
+
+**Individual employment agreements**
+
+(3) [Section 65](#DLM59157) (as amended by [section 5](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577478) of the 2023 amendment Act) applies to an individual employment agreement entered into on or after the date of commencement whether bargaining for the agreement was initiated before, on, or after the date of commencement.
+
+(4) [Section 65](#DLM59157) (as it read immediately before commencement) continues to apply to an individual employment agreement entered into before commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 20: inserted, on 13 June 2023, by [section 9(a)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577487) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+
+</details>
+
+<a id="LMS858286"></a>
+
+#### 21 Application of new personal-grievance period for sexual harassment
+
+(1) This clause applies for the purposes of determining the period within which an employee who wishes to raise a personal grievance under [section 103(1)(d)](#DLM60322) must—
+
+- (a) raise the personal grievance; and
+- (b) if applicable, notify a controlling third party that the employee considers that the actions of the controlling third party caused or contributed to the personal grievance.
+
+(2) [Sections 114 to 115A](#DLM60354) (as amended by the 2023 amendment Act) apply in respect of a personal grievance if the action alleged to amount to the personal grievance occurred or came to the notice of the employee on or after the date of commencement.
+
+(3) [Sections 114 to 115A](#DLM60354) (as they read immediately before commencement) continue to apply in respect of a personal grievance if the action alleged to amount to the personal grievance occurred and came to the notice of the employee before commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 21: inserted, on 13 June 2023, by [section 9(a)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577487) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
+
+</details>
+
 <a id="DLM61702"></a>
 
 ## Schedule 1 Essential services
@@ -14322,6 +14421,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577468) (2023 No 28)
 
 Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
 
