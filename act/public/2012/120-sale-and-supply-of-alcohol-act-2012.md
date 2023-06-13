@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2023-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 13 June 2023
 
 **Assent:** 18 December 2012
 
@@ -4290,6 +4290,27 @@ In considering an application for the renewal of a manager's certificate, the li
 
 1989 No 63 [s 153](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
 
+<a id="LMS857624"></a>
+
+#### 235A Exemption to section 235 for certain race meetings
+
+(1) [Section 235](#DLM3339732) does not apply in the following circumstances:
+
+- (a) the person **(A)** referred to in [section 235(1)](#DLM3339732) is a small racing club; and
+- (b) the consumption of alcohol takes place on a day when A is using the unlicensed premises referred to in [section 235(1)](#DLM3339732) to hold a race meeting; and
+- (c) A holds either an on-licence or an on-site special licence that applies to an area within the premises for the duration of the race meeting.
+
+(2) In this section, the following terms have the same meanings as in [section 5(1)](../2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020:
+
+- (a) **race meeting**:
+- (b) **small racing club**.
+
+<details><summary>Amendment history</summary>
+
+- Section 235A: inserted, on 13 June 2023, by [section 4](../2023/29-sale-and-supply-of-alcohol-exemption-for-race-meetings-amendment-act-2023.md#LMS577505) of the Sale and Supply of Alcohol (Exemption for Race Meetings) Amendment Act 2023 (2023 No 29).
+
+</details>
+
 <a id="DLM3339733"></a>
 
 #### 236 People found on unlicensed premises kept as place of resort for consumption of alcohol
@@ -8018,6 +8039,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Sale and Supply of Alcohol (Exemption for Race Meetings) Amendment Act 2023](../2023/29-sale-and-supply-of-alcohol-exemption-for-race-meetings-amendment-act-2023.md#LMS577493) (2023 No 29)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 38](../2022/75-statutes-amendment-act-2022.md#LMS600251)
 
