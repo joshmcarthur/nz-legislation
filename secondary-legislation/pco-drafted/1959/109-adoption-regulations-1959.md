@@ -10,9 +10,9 @@ gazetted: "1959-07-09"
 
 # Adoption Regulations 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1959/109/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1959/109/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 15 June 2023
 
 Cobham, Governor-General
 
@@ -22,9 +22,9 @@ At the Government House at Wellington this 8th day of July 1959
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -90,12 +90,13 @@ These regulations apply only to applications made to a District Court, but do no
 
 #### 5
 
-(1) The Minister of Justice may from time to time direct in writing that any specified adoption records in any court or courts shall be transferred for custody to the office of the Registrar-General appointed under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md); and the person having the custody of any such specified records shall upon receipt of the direction forthwith deliver the records to the said Registrar-General.
+(1) The Minister of Justice may from time to time direct in writing that any specified adoption records in any court or courts shall be transferred for custody to the office of the Registrar-General appointed under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500); and the person having the custody of any such specified records shall upon receipt of the direction forthwith deliver the records to the said Registrar-General.
 
 (2) The said Registrar-General shall be deemed to be the officer having the proper custody of any records entrusted to him in pursuance of any such direction.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5(1): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 5(1): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -137,10 +138,16 @@ Before furnishing the report required under [section 10(1)](../../../act/public/
 
 (2) Before the hearing of the application the following documents shall be lodged in the court:
 
-- (a) a certified copy of the entry in the register of births relating to the child proposed to be adopted, which copy shall be annexed to either parent's consent if such a consent is given, and otherwise shall be verified by the affidavit of some person who has knowledge of the facts:
+- (a) a certified copy of the entry in the birth record relating to the child proposed to be adopted, which copy shall be annexed to either parent's consent if such a consent is given, and otherwise shall be verified by the affidavit of some person who has knowledge of the facts:
 - (b) where there are 2 applicants, a certified copy of the entry relating to their marriage:
 
 provided that the production of either the birth certificate or the marriage certificate or both of them may be excused by the court if in its opinion there are sufficient grounds for doing so.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(2)(a): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="DLM13669"></a>
 
@@ -570,25 +577,29 @@ Signature:<br>(Registrar)
 
 T J Sherrard,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 9 July 1959.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Adoption Regulations 1959 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Adoption Regulations 1959 that incorporates the amendments made to the regulations so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 [Adoption Amendment Regulations 2013](../2013/298-adoption-amendment-regulations-2013.md#DLM5350600) (SR 2013/298)
 
