@@ -9,9 +9,9 @@ assent: "1964-11-18"
 
 # Burial and Cremation Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 15 June 2023
 
 **Assent:** 18 November 1964
 
@@ -63,7 +63,7 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 
 **crematorium** means appliances and machinery and furnaces for effecting cremation, and includes any building in which any such appliances, machinery, or furnaces are fixed
 
-**dead foetus** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**dead foetus** has the meaning given to it in [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **denominational burial ground** means any land, outside the boundaries of a cemetery, held, purchased, acquired, set apart, or dedicated, under the provisions of any Act or before the commencement of this Act, for the burial of the dead belonging to 1 or more religious denominations
 
@@ -113,7 +113,7 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 
 **specified not-for-profit entity** has the same meaning as in [section 46](../2013/101-financial-reporting-act-2013.md#DLM4632962) of the Financial Reporting Act 2013
 
-**stillborn child** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**stillborn child** has the same meaning as in [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **tablet** includes a plaque
 
@@ -135,6 +135,7 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 - Section 2(1) **coroner's authorisation**: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) **corporation**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **dead foetus**: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(1) **dead foetus**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 2(1) **disposal**: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) **doctor**: repealed, on 31 January 2018, by [section 4(1)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) **doctor's certificate**: repealed, on 31 January 2018, by [section 4(1)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
@@ -153,7 +154,7 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 - Section 2(1) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) **specified not-for-profit entity**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **stillborn child**: substituted, on 28 July 1997, by [section 2](../1997/36-burial-and-cremation-amendment-act-1997.md#DLM409971) of the Burial and Cremation Amendment Act 1997 (1997 No 36).
-- Section 2(1) **stillborn child**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(1) **stillborn child**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 2(1) **unavailable**: added, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -1093,7 +1094,7 @@ provided that nothing in this subsection shall compel the burial in a denominati
 - (a) a written certificate relating to the cause of the stillbirth signed—
   - (i) by a medical practitioner who was present at the birth or examined the child after birth; or
   - (ii) if no medical practitioner was present at the birth or examined the child after birth, by a midwife; or
-- (b) a statutory declaration, made by the person or one of the persons required under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) to notify the birth, to the effect that the child was born dead, and that—
+- (b) a statutory declaration, made by the person or one of the persons required under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500) to notify the birth, to the effect that the child was born dead, and that—
   - (i) no medical practitioner or midwife was present at the birth; or
   - (ii) it is impossible to obtain a certificate under paragraph (a) from a medical practitioner or midwife present at the birth; or
 - (c) a coroner's authorisation.
@@ -1105,6 +1106,7 @@ provided that nothing in this subsection shall compel the burial in a denominati
 - Section 46A: substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 46A(1)(a)(i): amended, on 31 January 2018, by [section 6](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983824) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 46A(1)(a)(ii): amended, on 31 January 2018, by [section 6](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983824) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 46A(1)(b): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 46A(1)(b)(i): amended, on 31 January 2018, by [section 6](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983824) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 46A(1)(b)(ii): amended, on 31 January 2018, by [section 6](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983824) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 
@@ -1232,7 +1234,7 @@ To avoid doubt, the Crown is not liable for the costs incurred by a person in su
 (1) A person having charge of a body must not transfer charge of it to another person unless he or she first—
 
 - (a) gives the other person a certificate of cause of death or coroner's authorisation; and
-- (b) gets from the other person a notice, in the standard form, taking responsibility for notifying a Registrar under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 of the death of the person whose body it is, and (except where the body is being removed by the other person for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935))—
+- (b) gets from the other person a notice taking responsibility for notifying a Registrar under [section 40](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273677) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 of the death of the person whose body it is, and (except where the body is being removed by the other person for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935))—
   - (i) taking responsibility for disposing of the body; and
   - (ii) describing (with enough detail to enable it to be identified) the place where the other person intends to dispose of the body.
 
@@ -1248,7 +1250,7 @@ To avoid doubt, the Crown is not liable for the costs incurred by a person in su
 
 (4) A person must not take charge of a body for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935), or removal from New Zealand for disposal outside New Zealand, without first obtaining a certificate of cause of death or coroner's authorisation.
 
-(5) In this section, **standard form** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+(5) A notice under subsection (1)(b) must be provided in accordance with any directions issued by the Registrar-General under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500).
 
 1995 No 16 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
@@ -1256,9 +1258,11 @@ To avoid doubt, the Crown is not liable for the costs incurred by a person in su
 
 - Section 46F: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 46F(1)(a): amended, on 31 January 2018, by [section 9](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983830) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 46F(1)(b): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 46F(2)(b)(i): amended, on 24 January 2009, by [section 130(2)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 46F(3): amended, on 31 January 2018, by [section 9](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983830) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 46F(4): amended, on 31 January 2018, by [section 9](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983830) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 46F(5): replaced, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -1698,6 +1702,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
