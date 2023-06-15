@@ -9,9 +9,9 @@ assent: "1955-10-26"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 June 2023
 
 **Assent:** 27 October 1955
 
@@ -772,7 +772,7 @@ An adoption order may be made under this Act on the application of any person, w
 
 (2) Adoption records are open to inspection by—
 
-- (a) any Registrar (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) or marriage celebrant under the [Marriage Act 1955](92-marriage-act-1955.md#DLM292027) for the purpose of investigating forbidden degrees of relationship under the Marriage Act 1955; and
+- (a) any Registrar (as defined in [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021) or marriage celebrant under the [Marriage Act 1955](92-marriage-act-1955.md#DLM292027) for the purpose of investigating forbidden degrees of relationship under the Marriage Act 1955; and
 - (b) any Registrar (as so defined) or civil union celebrant under the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) for the purpose of investigating prohibited degrees of civil union under the Civil Union Act 2004.
 
 (2A) Adoption records are open to inspection by a social worker for the purpose of preparing a report required under [section 23A(1)](#DLM293320).
@@ -789,7 +789,7 @@ An adoption order may be made under this Act on the application of any person, w
 
 - Section 23: replaced, on 1 March 1986, by [section 15](../1985/127-adult-adoption-information-act-1985.md#DLM80590) of the Adult Adoption Information Act 1985 (1985 No 127).
 - Section 23(2): replaced, on 26 April 2005, by [section 40(2)](../2004/102-civil-union-act-2004.md#DLM323476) of the Civil Union Act 2004 (2004 No 102).
-- Section 23(2)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 23(2)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 23(2A): inserted, on 15 November 2000, by [section 3(1)](../2000/49-adoption-amendment-act-2000.md#DLM75089) of the Adoption Amendment Act 2000 (2000 No 49).
 - Section 23(3)(a): amended, on 15 November 2000, by [section 3(2)](../2000/49-adoption-amendment-act-2000.md#DLM75089) of the Adoption Amendment Act 2000 (2000 No 49).
 - Section 23(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -1192,6 +1192,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
@@ -1213,8 +1215,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 [Adoption Amendment Act 2011](../2011/60-adoption-amendment-act-2011.md#DLM3314942) (2011 No 60)
 
 [Adoption Amendment Act 2008](../2008/73-adoption-amendment-act-2008.md#DLM1230100) (2008 No 73)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Civil Union Act 2004 (2004 No 102): [section 40](../2004/102-civil-union-act-2004.md#DLM323476)
 
