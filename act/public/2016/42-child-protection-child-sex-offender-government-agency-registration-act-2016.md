@@ -9,9 +9,9 @@ assent: "2016-09-14"
 
 # Child Protection (Child Sex Offender Government Agency Registration) Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 June 2023
 
 **Assent:** 14 September 2016
 
@@ -1040,19 +1040,31 @@ Sex Offenders Registration Act 2004 s 71 (Vic)
 
 #### 52 Application of subpart
 
-This subpart applies despite anything to the contrary in the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md).
+This subpart applies despite anything to the contrary in the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500).
 
 Child Protection (Offenders Registration) Act 2000 s 19C(1) (NSW)
+
+<details><summary>Amendment history</summary>
+
+- Section 52: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="DLM6775611"></a>
 
 #### 53 Application for change of name by registrable offender
 
-(1) A registrable offender must not apply to the Registrar-General to register a change of his or her name under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) without first having obtained the written approval of the Commissioner.
+(1) A registrable offender must not apply to the Registrar-General to register a change of his or her name under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500) without first having obtained the written approval of the Commissioner.
 
 (2) An offender who, without reasonable excuse, contravenes subsection (1) commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years, or a fine not exceeding $4,000, or both.
 
 Child Protection (Offenders Registration) Act 2000 s 19E(1) (NSW)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="DLM6775612"></a>
 
@@ -1569,6 +1581,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
