@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 15 June 2023
 
 **Assent:** 21 November 2004
 
@@ -268,7 +268,7 @@ In this Act, unless the context otherwise requires,—
 - (b) any State or Territory of Australia; or
 - (c) any other country outside New Zealand that is declared by Order in Council to be a prescribed overseas country for the purposes of this Act; and, for the purposes of this paragraph, the Cook Islands, Niue, and Tokelau must each be treated as a country outside New Zealand
 
-**Registrar-General** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**Registrar-General** has the meaning given to it by [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **role of providing day-to-day care for a child**—
 
@@ -298,7 +298,7 @@ In this Act, unless the context otherwise requires,—
 - Section 8 **parenting information programme**: inserted, on 31 March 2014, by [section 6(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896299) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 8 **partner of a parent**: repealed (without coming into force), on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 - Section 8 **prescribed**: repealed, on 31 March 2014, by [section 6(2)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896299) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
-- Section 8 **Registrar-General**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 8 **Registrar-General**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 8 **social worker**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 8 **spouse or partner of a parent**: inserted, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 
@@ -422,6 +422,7 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 (2) **Important matters affecting the child** include (without limitation)—
 
 - (a) the child’s name (and any changes to it); and
+- (aa) the child’s registered sex under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500) (and any changes to it); and
 - (b) changes to the child’s place of residence (including, without limitation, changes of that kind arising from travel by the child) that may affect the child’s relationship with his or her parents and guardians; and
 - (c) medical treatment for the child (if that medical treatment is not routine in nature); and
 - (d) where, and how, the child is to be educated; and
@@ -436,6 +437,12 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 (6) Subsection (5) does not apply to the exclusive responsibility for the child’s day-to-day living arrangements of a guardian exercising the role of providing day-to-day care.
 
 1968 No 63 s 3; Family Law Act 1975 s 61C (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2)(aa): inserted, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 ### Guardianship based on parental status
 
@@ -479,13 +486,14 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 
 #### 18 Father identified on birth certificate is guardian
 
-(1) A child’s father who is not a guardian of the child just because of [section 17(2) or (3)](#DLM317418) becomes a guardian of the child if his particulars are registered after the commencement of this section as part of the child’s birth information because he and the child’s mother both notified the birth as required by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+(1) A child’s father who is not a guardian of the child just because of [section 17(2) or (3)](#DLM317418) becomes a guardian of the child if his particulars are registered after the commencement of this section as part of the child’s birth information because he and the child’s mother both notified the birth as required by [section 12](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273622) of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
 (2) Subsection (1) does not change the guardianship status of a father who became a guardian before the commencement of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 18: replaced, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 18(1): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -5104,6 +5112,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 7](../2022/75-statutes-amendment-act-2022.md#LMS600070)
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
