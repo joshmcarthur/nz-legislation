@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Marriage (Prescribed Information and Forms) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/184/en/2018-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/184/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 October 2018
+**Version as at:** 15 June 2023
 
 **Former title:** Marriage (Forms) Regulations 1995
 
@@ -24,9 +24,9 @@ At Wellington this 4th day of September 1995
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -79,8 +79,8 @@ There are hereby prescribed—
 - (ab) *\[Revoked\]*
 - (b) *\[Revoked\]*
 - (c) for a marriage licence under [section 24(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act, [form 3](#DLM204722):
-- (d) subject to paragraph (da), for a form to be issued under [section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act by a Registrar for the purpose of returning (under [section 56(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) information relating to marriages solemnised by marriage celebrants, exempt religious bodies, or under [section 32](../../../act/public/1955/92-marriage-act-1955.md#DLM292333) of the Act, [form 4](#DLM204724):
-- (da) for a form to be issued under [section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act by a Registrar for the purpose of returning (under [section 56(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) information relating to marriages solemnised by marriage celebrants, exempt religious bodies, or under [section 32](../../../act/public/1955/92-marriage-act-1955.md#DLM292333) of the Act, which are a change in the form of relationship from civil union, [form 4A](#DLM204727):
+- (d) subject to paragraph (da), for a form to be issued under [section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act by a Registrar for the purpose of returning (under [section 53](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273691) or [54](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7376403) of the Births, Deaths, Marriages, and Relationships Registration Act 2021) information relating to marriages solemnised by marriage celebrants, exempt religious bodies, or under [section 32](../../../act/public/1955/92-marriage-act-1955.md#DLM292333) of the Act, [form 4](#DLM204724):
+- (da) for a form to be issued under [section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act by a Registrar for the purpose of returning (under [section 53](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273691) or [54](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7376403) of the Births, Deaths, Marriages, and Relationships Registration Act 2021) information relating to marriages solemnised by marriage celebrants, exempt religious bodies, or under [section 32](../../../act/public/1955/92-marriage-act-1955.md#DLM292333) of the Act, which are a change in the form of relationship from civil union, [form 4A](#DLM204727):
 - (e) for an application under [section 41](../../../act/public/1955/92-marriage-act-1955.md#DLM292372) by a person who intends to marry outside New Zealand for a certificate of no impediment, [form 5](#DLM204730):
 - (f) *\[Revoked\]*
 - (g) *\[Revoked\]*
@@ -93,9 +93,9 @@ There are hereby prescribed—
 - Regulation 3(ab): revoked, on 26 October 2018, by [regulation 6](../2018/208-marriage-prescribed-information-and-forms-amendment-regulations-2018.md#LMS104890) of the Marriage (Prescribed Information and Forms) Amendment Regulations 2018 (LI 2018/208).
 - Regulation 3(b): revoked, on 26 October 2018, by [regulation 6](../2018/208-marriage-prescribed-information-and-forms-amendment-regulations-2018.md#LMS104890) of the Marriage (Prescribed Information and Forms) Amendment Regulations 2018 (LI 2018/208).
 - Regulation 3(d): substituted, on 26 April 2005, by [regulation 3(3)](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322486) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
-- Regulation 3(d): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 3(d): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 3(da): inserted, on 26 April 2005, by [regulation 3(3)](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322486) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
-- Regulation 3(da): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 3(da): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 3(e): replaced, on 25 February 2012, by [section 5(2)](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509) of the Marriage Amendment Act 2012 (2012 No 13).
 - Regulation 3(f): revoked, on 25 February 2012, by [section 5(3)](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509) of the Marriage Amendment Act 2012 (2012 No 13).
 - Regulation 3(g): revoked, on 26 October 2018, by [regulation 6](../2018/208-marriage-prescribed-information-and-forms-amendment-regulations-2018.md#LMS104890) of the Marriage (Prescribed Information and Forms) Amendment Regulations 2018 (LI 2018/208).
@@ -586,32 +586,34 @@ In relation to each of the parties to the intended marriage,—
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 September 1995.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Marriage (Prescribed Information and Forms) Regulations 1995 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Marriage (Prescribed Information and Forms) Regulations 1995 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 [Marriage (Prescribed Information and Forms) Amendment Regulations 2018](../2018/208-marriage-prescribed-information-and-forms-amendment-regulations-2018.md#LMS104881) (LI 2018/208)
 
 [Marriage (Forms) Amendment Regulations 2013](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349700) (SR 2013/294)
 
 Marriage Amendment Act 2012 (2012 No 13): [section 5](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [Marriage (Forms) Amendment Regulations 2005](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322479) (SR 2005/84)
