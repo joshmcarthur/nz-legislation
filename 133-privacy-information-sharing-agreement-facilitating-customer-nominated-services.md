@@ -10,7 +10,9 @@ gazetted: "2020-06-25"
 
 # Privacy (Information Sharing Agreement Facilitating Customer Nominated Services) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/133-privacy-information-sharing-agreement-facilitating-customer-nominated-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/133-privacy-information-sharing-agreement-facilitating-customer-nominated-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/133-privacy-information-sharing-agreement-facilitating-customer-nominated-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/133/en/2020-06-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/133-privacy-information-sharing-agreement-facilitating-customer-nominated-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/133-privacy-information-sharing-agreement-facilitating-customer-nominated-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/133-privacy-information-sharing-agreement-facilitating-customer-nominated-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/133/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 June 2023
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 22nd day of June 2020
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Department of Internal Affairs.
 
 This order is made under [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)—
 
@@ -53,7 +61,7 @@ This order comes into force on 25 July 2020.
 
 **application** means the submission of a formal request for the provision of a public service
 
-**BDMRR Act** means the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+**BDMRR Act** means the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500)
 
 **DIA** means the Department of Internal Affairs
 
@@ -83,7 +91,7 @@ This order comes into force on 25 July 2020.
 
 **MSD services** means public services provided to individuals within the legislative responsibilities of MSD
 
-**non-disclosure direction** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the BDMRR Act
+**non-disclosure direction** has the same meaning as in [section 4](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the BDMRR Act
 
 **NZTA** means the New Zealand Transport Agency
 
@@ -99,7 +107,7 @@ This order comes into force on 25 July 2020.
 
 **personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act
 
-**Registrar-General** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the BDMRR Act
+**Registrar-General** has the same meaning as in [section 4](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the BDMRR Act
 
 **relevant legislation** means the following Acts:
 
@@ -121,6 +129,14 @@ This order comes into force on 25 July 2020.
 **visa** means a visa as defined in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009.
 
 (2) Any term that is used but not defined in this order has the same meaning as in [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **BDMRR Act**: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Clause 3(1) **non-disclosure direction**: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Clause 3(1) **Registrar-General**: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="LMS356020"></a>
 
@@ -299,7 +315,7 @@ DIA may share the personal information about an individual specified in columns 
 
 #### 2 How DIA may use personal information provided by DIA
 
-The personal information received by DIA from DIA may be used to––
+The personal information received by DIA from DIA may be used to—
 
 - (a) identify the individual about whom information is requested and issue a partner specific customer identifier if one does not already exist:
 - (b) confirm the validity of identity information in support of an electronic identity credential:
@@ -442,7 +458,7 @@ The Registrar-General may share the personal information about an individual spe
 | **Column 1**<br>**Item** | **Column 2**<br>**Information** | **Column 3**<br>**Description** | **Column 4**<br>**Uses** |
 | --- | --- | --- | --- |
 | 1 | Identifying information | Information to identify the individual, including current name, previous names, date of birth, place of birth, partner specific customer identifier | All |
-| 2 | Birth information | Information relating to the individual’s birth that is maintained by the Registrar-General under the BDMRR Act, excluding information protected by [sections 63 to 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act | [Schedule 1](#LMS356053), clause 3, uses c, e, f, g, h, and j<br>[Schedule 3](#LMS356071), clause 3, uses a, b, d, f, and i<br>[Schedule 4](#LMS356077), clause 3, uses a, c, g, and i<br>[Schedule 5](#LMS356083), clause 3, uses a, c, and g<br>[Schedule 6](#LMS356089), clause 3, uses a, b, c, d, g, and i<br>[Schedule 7](#LMS356095), clause 3, uses a, c, and f<br>[Schedule 8](#LMS356101), clause 3, uses a, c, e, and h<br>[Schedule 9](#LMS356107), clause 3, uses a, c, e, and g |
+| 2 | Birth information | Information relating to the individual’s birth that is maintained by the Registrar-General under the BDMRR Act, excluding information protected by [sections 27](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#LMS613216), [75 to 77](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7357056), and [81 to 83](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#LMS518837) of that Act | [Schedule 1](#LMS356053), clause 3, uses c, e, f, g, h, and j<br>[Schedule 3](#LMS356071), clause 3, uses a, b, d, f, and i<br>[Schedule 4](#LMS356077), clause 3, uses a, c, g, and i<br>[Schedule 5](#LMS356083), clause 3, uses a, c, and g<br>[Schedule 6](#LMS356089), clause 3, uses a, b, c, d, g, and i<br>[Schedule 7](#LMS356095), clause 3, uses a, c, and f<br>[Schedule 8](#LMS356101), clause 3, uses a, c, e, and h<br>[Schedule 9](#LMS356107), clause 3, uses a, c, e, and g |
 | 3 | Pre-sexual assignment or reassignment | An individual’s new name and previous name contained within the register maintained by the Registrar-General relating to births when a pre-sexual assignment or reassignment has occurred | [Schedule 1](#LMS356053), clause 3, uses c, e, f, and j<br>[Schedule 3](#LMS356071), clause 3, uses d and i<br>[Schedule 4](#LMS356077), clause 3, uses c and i<br>[Schedule 5](#LMS356083), clause 3, uses c and g |
 | 4 | Death information | Information relating to the individual’s death that is maintained by the Registrar-General under the BDMRR Act | [Schedule 1](#LMS356053), clause 3, uses b, e, f, and j<br>[Schedule 3](#LMS356071), clause 3, uses a, c, and i<br>[Schedule 4](#LMS356077), clause 3, uses a, b, f, and i<br>[Schedule 5](#LMS356083), clause 3, uses a, b, e, and g<br>[Schedule 6](#LMS356089), clause 3, uses a, b, f, and i<br>[Schedule 7](#LMS356095), clause 3, uses a, b, and f<br>[Schedule 8](#LMS356101), clause 3, uses a, b, and h<br>[Schedule 9](#LMS356107), clause 3, uses a, b, and g |
 | 5 | Marriage information | Information relating to the individual’s marriage that is maintained by the Registrar-General under the BDMRR Act | [Schedule 1](#LMS356053), clause 3, uses d, e, f, g, h, and j<br>[Schedule 3](#LMS356071), clause 3, uses a, e, f, and i<br>[Schedule 4](#LMS356077), clause 3, uses a, d, e, and i<br>[Schedule 5](#LMS356083), clause 3, uses a, d, and g<br>[Schedule 6](#LMS356089), clause 3, uses a, h, and i<br>[Schedule 7](#LMS356095), clause 3, uses a, d, and f<br>[Schedule 8](#LMS356101), clause 3, uses a, d, e, and h<br>[Schedule 9](#LMS356107), clause 3, uses a, d, e, and g |
@@ -453,6 +469,12 @@ The Registrar-General may share the personal information about an individual spe
 | 10 | Overseas name change information | Information relating to the name change of an individual outside New Zealand | [Schedule 1](#LMS356053), clause 3, uses c, e, f, g, h, and j<br>[Schedule 3](#LMS356071), clause 3, uses a, d, f, and i<br>[Schedule 4](#LMS356077), clause 3, uses a, c, and i<br>[Schedule 5](#LMS356083), clause 3, uses a, c, and g<br>[Schedule 6](#LMS356089), clause 3, uses a, g, and i<br>[Schedule 7](#LMS356095), clause 3, uses a, c, and f<br>[Schedule 8](#LMS356101), clause 3, uses a, c, e, and h<br>[Schedule 9](#LMS356107), clause 3, uses a, c, e, and g |
 | 11 | Overseas marriage and civil union information | Information relating to the individual’s marriage or civil union outside New Zealand or the dissolution of the individual’s marriage or civil union outside New Zealand | [Schedule 1](#LMS356053), clause 3, uses d, e, f, g, h, and j<br>[Schedule 3](#LMS356071), clause 3, uses a, e, f, and i<br>[Schedule 4](#LMS356077), clause 3, uses a, d, e, and i<br>[Schedule 5](#LMS356083), clause 3, uses a, d, and g<br>[Schedule 6](#LMS356089), clause 3, uses a, h, and i<br>[Schedule 7](#LMS356095), clause 3, uses a, d, and f<br>[Schedule 8](#LMS356101), clause 3, uses a, d, e, and h<br>[Schedule 9](#LMS356107), clause 3, uses a, d, e, and g |
 | 12 | Non-disclosure directions information | Information contained within the non-disclosure direction application, under the BDMRR Act, including the date it came into force | [Schedule 1](#LMS356053), clause 3, uses i and j<br>[Schedule 3](#LMS356071), clause 3, uses g, h, and i<br>[Schedule 4](#LMS356077), clause 3, uses h and i<br>[Schedule 5](#LMS356083), clause 3, uses f and g<br>[Schedule 6](#LMS356089), clause 3, uses e and i<br>[Schedule 7](#LMS356095), clause 3, uses e and f<br>[Schedule 8](#LMS356101), clause 3, uses f, g, and h<br>[Schedule 9](#LMS356107), clause 3, uses f and g |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1 item 2: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="LMS356056"></a>
 
@@ -963,55 +985,26 @@ The RUC collector can reasonably be expected to potentially take any of the foll
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS356110"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 25 July 2020, approves an information sharing agreement entered into under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (the Act) between the following:
-
-- The Accident Compensation Corporation:
-- the Department of Internal Affairs:
-- the Ministry of Business, Innovation and Employment:
-- the Ministry of Education:
-- the Ministry of Social Development:
-- the New Zealand Transport Agency:
-- the Registrar of Motor Vehicles:
-- the Registrar-General of Births, Deaths, and Marriages:
-- the Road User Charges Collector.
-
-Under the agreement, a party can share with another party, and the Department of Internal Affairs may share within the Department of Internal Affairs, the personal information they hold as set out in [Schedules 1 to 9](#LMS356053). The effect of Schedules 1 to 9 is that personal information may be shared under the agreement only where the Department of Internal Affairs or the Registrar-General is either the providing or receiving party.
-
-The sharing of this information between the parties is intended to facilitate—
-
-- the accurate and efficient assessment of eligibility for and entitlement to receive public services that an individual applies for or decides to utilise; and
-- the accurate and efficient delivery of public services that an individual applies for or decides to utilise; and
-- the prevention, detection, investigation, and prosecution of offences, and the conduct of civil proceedings, including judicial review.
-
-The purposes for which the personal information may be shared (see *[clause 6](#LMS356024)*) include notifying an individual of public services they may be eligible to access and ensuring that an individual is not required to provide certain records that the Department of Internal Affairs or the Registrar-General already holds when applying for, or utilising, public services. Other purposes are to ensure eligibility and entitlement requirements are met when an individual is applying for or receiving public services and to enable the prevention, detection, investigation, and prosecution of offences, and the conduct of civil proceedings.
-
-The agreement replaces a number of existing information matching agreements and memoranda of understanding. Some of the purposes for which information may be used under the agreement are new or differ from those in the agreements being replaced. For example, the prevention, detection, investigation, and prosecution of offences, and the conduct of civil proceedings is a new purpose for which the information may be shared.
-
-Various types of information shared under the agreement may be subject to other specific requirements relating to privacy. For example,—
-
-- the access and use of photographic images of driver licence holders stored under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) is subject to the restricted information sharing provision in [section 200(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435611) of that Act. Section 200(2) provides for a person acting in the course of their official duties as an employee of the Department of Internal Affairs to access or use photographic images of driver licence holders to verify the identity of a particular individual. The agreement duplicates that restricted information sharing provision (as long as the office of the Registrar-General continues to be within the Department of Internal Affairs):
-- [section 26A](../../../act/public/1977/61-citizenship-act-1977.md#DLM444014) of the Citizenship Act 1977 is an information matching provision. The agreement extends the information sharing included in section 26A (and [Schedule 4](../../../act/public/1977/61-citizenship-act-1977.md#DLM444045) of the Citizenship Act 1977) under the authority provided by [section 96B(3)(d)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993:
-- [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 imposes requirements relating to information that is subject to a non-disclosure direction under that Act, and the agreement does not affect those.
-
-This order inserts into [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act information regarding the agreement that is required to be inserted under [section 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
-
-**Regulatory impact assessment**
-
-The Department of Internal Affairs produced a regulatory impact assessment on 5 September 2019 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://www.dia.govt.nz/diawebsite.nsf/wpg\_URL/Resource-material-Regulatory-Impact-Statements-Index
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 25 June 2020.
 
-This order is administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Privacy (Information Sharing Agreement Facilitating Customer Nominated Services) Order 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
