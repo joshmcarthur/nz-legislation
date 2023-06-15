@@ -9,9 +9,9 @@ assent: "1955-10-26"
 
 # Marriage Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 June 2023
 
 **Assent:** 27 October 1955
 
@@ -58,7 +58,7 @@ An Act to consolidate and amend the law relating to marriage
 - (a) is both a chaplain and a marriage celebrant; or
 - (b) in the case only of a marriage solemnised before 1 September 1995, is a person duly authorised to solemnise it.
 
-(2) In this Act, unless the context otherwise requires, the terms **Registrar-General**, **Deputy Registrar-General**, and **Registrar** have the meanings assigned to them by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+(2) In this Act, unless the context otherwise requires, the terms **Registrar-General**, **Deputy Registrar-General**, and **Registrar** have the meanings assigned to them by [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
 <details><summary>Amendment history</summary>
 
@@ -67,7 +67,7 @@ An Act to consolidate and amend the law relating to marriage
 - Section 2(1) **Minister**: inserted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **minor**: repealed, on 14 August 2018, by [section 4](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25339) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 2(1) **service marriage** paragraph (b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 2(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(2): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -195,14 +195,14 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 (2A) The statement must be—
 
 - (a) signed by the persons specified in subsection (2B), each of whom must state his or her age and address; or
-- (b) approved electronically by, or on behalf of, the persons specified in subsection (2B) in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+- (b) approved electronically by, or on behalf of, the persons specified in subsection (2B) in a manner specified by the Registrar-General (*see also* [section 128](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7246300) of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
 (2B) The persons are—
 
 - (a) the chief office bearer and at least 10 members of the organisation who are of or over the age of 18; or
 - (b) in the case of an organisation whose constitution or tenets do not recognise a chief office bearer, at least 10 members of the organisation who are of or over the age of 18.
 
-(3) Another person must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to a statement signed under subsection (2A)(a) are who they claim to be and are members of the organisation (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+(3) Another person must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to a statement signed under subsection (2A)(a) are who they claim to be and are members of the organisation (*see also* [section 128](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7246300) of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
 (4) If the Registrar-General is satisfied that the principal object or one of the principal objects of the organisation is to uphold or promote religious beliefs or philosophical or humanitarian convictions, he or she may by notice in the *Gazette* declare the organisation to be an approved organisation.
 
@@ -248,8 +248,10 @@ the Minister may, by notice in the *Gazette*, cancel the approval of that organi
 - Section 9: replaced, on 1 January 1977, by [section 3(1)](../1976/8-marriage-amendment-act-1976.md#DLM437927) of the Marriage Amendment Act 1976 (1976 No 8).
 - Section 9(2): replaced, on 16 December 2017, by [section 19](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962141) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 9(2A): inserted, on 16 December 2017, by [section 19](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962141) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 9(2A)(b): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 9(2B): inserted, on 16 December 2017, by [section 19](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962141) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 9(3): replaced, on 16 December 2017, by [section 19](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962141) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 9(3): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 9(4): replaced, on 6 November 1986, by section 2(1) of the Marriage Amendment Act 1986 (1986 No 97).
 - Section 9(4A): inserted, on 6 November 1986, by section 2(1) of the Marriage Amendment Act 1986 (1986 No 97).
 - Section 9(4A): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
@@ -308,12 +310,13 @@ the Minister may, by notice in the *Gazette*, cancel the approval of that organi
 - (a) the applicant is—
   - (i) a Justice of the Peace; or
   - (ii) a person who is otherwise of good character; and
-- (b) the applicant will conscientiously perform the duties of a marriage celebrant under this Act and under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md); and
+- (b) the applicant will conscientiously perform the duties of a marriage celebrant under this Act and under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500); and
 - (c) it is in the interests of the public generally, or of a particular community (whether defined by geography, interest, belief, or some other factor) that the person be a marriage celebrant.
 
 <details><summary>Amendment history</summary>
 
 - Section 11: replaced, on 7 July 2010, by [section 4](../2010/71-marriage-amendment-act-2010.md#DLM3042805) of the Marriage Amendment Act 2010 (2010 No 71).
+- Section 11(3)(b): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -574,7 +577,7 @@ The grounds on which a marriage is void *ab initio* are set out in [section 31](
 
 (2A) The information in subsection (2) may be verified—
 
-- (a) electronically in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995); or
+- (a) electronically in a manner specified by the Registrar-General (*see also* [section 128](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7246300) of the Births, Deaths, Marriages, and Relationships Registration Act 2021); or
 - (b) by the person giving notice appearing personally before the Registrar and making a statutory declaration.
 
 (3) However, if the 2 parties to an intended marriage are ordinarily resident outside New Zealand, the requirements of subsection (1) and (2A)(b) are satisfied if—
@@ -589,6 +592,7 @@ The grounds on which a marriage is void *ab initio* are set out in [section 31](
 - Section 23(1): amended, on 16 December 2017, by [section 21(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962143) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 23(2): replaced, on 16 December 2017, by [section 21(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962143) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 23(2A): inserted, on 16 December 2017, by [section 21(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962143) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 23(2A)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 23(3): replaced, on 16 December 2017, by [section 21(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962143) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
@@ -829,22 +833,24 @@ provided also that every such marriage shall be solemnised at a place stated in 
 (3) The statement referred to in subsection (2)(a) must be—
 
 - (a) signed by the persons specified in subsection (4), each of whom must state his or her age and address; or
-- (b) approved electronically by, or on behalf of, the persons specified in subsection (4) in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+- (b) approved electronically by, or on behalf of, the persons specified in subsection (4) in a manner specified by the Registrar-General (*see also* [section 128](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7246300) of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
 (4) The persons are—
 
 - (a) the chief office bearer and at least 10 members of the religious body who are of or over the age of 18; or
 - (b) in the case of a religious body whose rules and procedures or tenets do not recognise a chief office bearer, at least 10 members of the organisation who are of or over the age of 18.
 
-(5) Another person must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to an application signed under subsection (3)(a) are who they claim to be and are members of the body (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+(5) Another person must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to an application signed under subsection (3)(a) are who they claim to be and are members of the body (*see also* [section 128](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7246300) of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
 <details><summary>Amendment history</summary>
 
 - Section 32B: inserted, on 1 January 2002, by [section 61](../2001/96-human-rights-amendment-act-2001.md#DLM122554) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 32B(2)(a): amended, on 16 December 2017, by [section 22(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962144) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 32B(3): replaced, on 16 December 2017, by [section 22(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962144) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 32B(3)(b): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 32B(4): replaced, on 16 December 2017, by [section 22(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962144) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 32B(5): inserted, on 16 December 2017, by [section 22(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962144) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 32B(5): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -1119,7 +1125,7 @@ provided also that this section shall not affect any estate, right, or interest 
 
 (2A) The information in subsection (2) may be verified—
 
-- (a) electronically in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995); or
+- (a) electronically in a manner specified by the Registrar-General (*see also* [section 128](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7246300) of the Births, Deaths, Marriages, and Relationships Registration Act 2021); or
 - (b) by the person giving notice appearing personally before the Registrar and making a statutory declaration.
 
 (3) If the person giving notice is under the age of 20 years, the same consent shall be required as in the case of a marriage to be solemnised in New Zealand.
@@ -1135,6 +1141,7 @@ provided also that this section shall not affect any estate, right, or interest 
 - Section 42(1): amended, on 16 December 2017, by [section 23(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962145) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 42(2): replaced, on 16 December 2017, by [section 23(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962145) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 42(2A): inserted, on 16 December 2017, by [section 23(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962145) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 42(2A)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 42(3): amended, on 14 August 2018, by [section 9](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26378) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 42(3): amended, on 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970 (1970 No 137).
 
@@ -1845,6 +1852,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
