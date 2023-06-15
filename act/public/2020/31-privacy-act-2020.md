@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2023-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 April 2023
+**Version as at:** 15 June 2023
 
 **Assent:** 30 June 2020
 
@@ -250,7 +250,7 @@ This Act binds the Crown.
 **personal information**—
 
 - (a) means information about an identifiable individual; and
-- (b) includes information relating to a death that is maintained by the Registrar-General under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or any former Act (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995)
+- (b) includes information relating to a death that is maintained by the Registrar-General under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500) or any former Act (as defined in [Schedule 1](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273813) of that Act)
 
 **private sector agency** means an agency that is not a public sector agency
 
@@ -305,6 +305,7 @@ This Act binds the Crown.
 - Section 7(1) **departmental agency**: inserted, on 7 August 2020, by [section 125(2)](40-public-service-act-2020.md#LMS369825) of the Public Service Act 2020 (2020 No 40).
 - Section 7(1) **interdepartmental executive board**: inserted, on 7 August 2020, by [section 125(2)](40-public-service-act-2020.md#LMS369825) of the Public Service Act 2020 (2020 No 40).
 - Section 7(1) **interdepartmental venture**: inserted, on 7 August 2020, by [section 125(2)](40-public-service-act-2020.md#LMS369825) of the Public Service Act 2020 (2020 No 40).
+- Section 7(1) **personal information**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 7(1) **working day** paragraph (a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
@@ -4874,11 +4875,12 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 
 |  |
 | --- |
-| **Note:**<br>- 1 References in this schedule to the **Department of Internal Affairs** are references to the parts of the Department of Internal Affairs that administer the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) and the [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432).<br>- 2 References in this schedule to **MBIE (Immigration)** are references to the part of the Ministry of Business, Innovation, and Employment that administers the Immigration Act 2009.<br>- 3 References in this schedule to the **Registrar-General** are references to the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, and include a Deputy Registrar-General. |
+| **Note:**<br>- 1 References in this schedule to the **Department of Internal Affairs** are references to the parts of the Department of Internal Affairs that administer the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) and the [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432).<br>- 2 References in this schedule to **MBIE (Immigration)** are references to the part of the Ministry of Business, Innovation, and Employment that administers the Immigration Act 2009.<br>- 3 References in this schedule to the **Registrar-General** are references to the Registrar-General appointed under [section 124(1)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273773) of the Births, Deaths, Marriages, and Relationships Registration Act 2021, and include a Deputy Registrar-General. |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 note 3: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -4984,7 +4986,7 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 | **Enactment** | **Information matching provision** |
 | --- | --- |
 | [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) | [Sections 246](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103110), [280](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103199), and [281](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103402) |
-| [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | [Section 78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
+| [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500) | [Section 112](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7316526) |
 | [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) | [Section 26A](../1977/61-citizenship-act-1977.md#DLM444014) |
 | [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) | [Sections 180 to 180D](../2004/50-corrections-act-2004.md#DLM296572) and [181](../2004/50-corrections-act-2004.md#DLM296574) |
 | [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) | [Sections 306 to 310](../2018/4-customs-and-excise-act-2018.md#DLM7039692) |
@@ -5000,6 +5002,8 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 Births, Deaths, Marriages, and Relationships Registration Act 1995: repealed, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Schedule 5 Births, Deaths, Marriages, and Relationships Registration Act 2021: inserted, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Schedule 5 Education Act 1989: repealed, on 1 August 2020, by [section 668](38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 5 Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
@@ -5215,6 +5219,8 @@ Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-or
 [Privacy Act (Schedule 2) Order 2022](../../../secondary-legislation/pco-drafted/2022/142-privacy-act-schedule-2-order-2022.md#LMS688971) (SL 2022/142)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (SL 2021/247): [regulation 85](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504302)
 
