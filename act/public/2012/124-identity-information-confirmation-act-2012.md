@@ -9,17 +9,17 @@ assent: "2012-12-18"
 
 # Identity Information Confirmation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/124-identity-information-confirmation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/124-identity-information-confirmation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/124-identity-information-confirmation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/124/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/124-identity-information-confirmation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/124-identity-information-confirmation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/124-identity-information-confirmation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/124/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 15 June 2023
 
 **Assent:** 18 December 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -89,7 +89,7 @@ In this Act, unless the context otherwise requires,—
 
 **applicable database** means any file, register, device, or computer system in or on which information is recorded under each of the following:
 
-- (a) the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+- (a) the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500):
 - (b) the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683):
 - (c) the [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432)
 
@@ -120,7 +120,7 @@ In this Act, unless the context otherwise requires,—
 
 **recorded information** means information that is recorded in or on any or all of the applicable databases
 
-**Registrar-General** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**Registrar-General** has the meaning given to it in [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **responsible officials** means either or both of the following (as the case may be):
 
@@ -129,7 +129,9 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **applicable-database** paragraph (a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 5 **Privacy Commissioner**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 5 **Registrar-General**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -190,7 +192,7 @@ The purpose of the confirmation service is to allow an agency or intermediary to
 
 (5) However, subsection (4) does not limit or prevent the disclosure of—
 
-- (a) information, under section 78K of the Births, Deaths, Marriages, and Relationships Registration Act 1995, that the individual is dead or that name change information exists in relation to the individual:
+- (a) information, under [section 117](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7316538) of the Births, Deaths, Marriages, and Relationships Registration Act 2021, that the individual is dead or that name change information exists in relation to the individual:
 - (b) any information about the status of any other recorded information in relation to the individual (for example, whether a passport has been cancelled).
 
 (6) After carrying out the search referred to in subsection (2), the confirmation service must supply to the agency or intermediary information about the search result and, in particular, whether any or all of the individual's identity information submitted to the service is consistent with any recorded information.
@@ -214,6 +216,12 @@ The name “Michele” is treated as consistent with the name “Michèle” des
 
 The name “Steel-Baker” is treated as consistent with the name “Steel Baker” despite the absence of the hyphen in the latter.
 
+<details><summary>Amendment history</summary>
+
+- Section 9(5)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
+
 <a id="DLM3136852"></a>
 
 ### Subpart 2 Confirmation agreements
@@ -232,13 +240,19 @@ The name “Steel-Baker” is treated as consistent with the name “Steel Baker
 
 (2) For the purposes of subsection (1), a confirmation agreement must be entered into by—
 
-- (a) the Registrar-General, if the agreement relates to identity information checks against any recorded information under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+- (a) the Registrar-General, if the agreement relates to identity information checks against any recorded information under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500):
 - (b) the chief executive, if the agreement relates to identity information checks against any recorded information under either or both of the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) and the [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432).
 
 (3) To avoid doubt, the responsible officials—
 
 - (a) have the sole discretion to decide whether to enter into a confirmation agreement with an agency or intermediary; and
 - (b) may decide not to do so if either or both of them, as the case may be, are not satisfied in accordance with subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="DLM3619703"></a>
 
@@ -392,11 +406,17 @@ The Privacy Commissioner may, at intervals not shorter than 12 months, require t
 (2) Subsection (1) applies whether the loss or damage is caused by any person taking any action or failing to take any action, so long as the act or omission occurred in the exercise or performance of his or her functions, duties, or powers under any of the following:
 
 - (a) this Act:
-- (b) the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+- (b) the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500):
 - (c) the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683):
 - (d) the [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432).
 
 (3) A person is not exempted from liability under subsection (1) for any act or omission to act that constitutes bad faith or gross negligence on the part of that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2)(b): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 ### Relationship with other enactments
 
@@ -406,18 +426,24 @@ The Privacy Commissioner may, at intervals not shorter than 12 months, require t
 
 (1) If there is any inconsistency between this Act and any of the following Acts, or any regulations made under the following Acts, this Act prevails:
 
-- (a) the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+- (a) the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500):
 - (b) the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683):
 - (c) the [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432):
 - (d) the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
-(2) However, despite subsection (1), this Act must be read subject to [sections 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995. Accordingly, nothing in this Act authorises the giving of permission to inspect, or the disclosure of, any document containing information to which those sections apply.
+(2) However, despite subsection (1), this Act must be read subject to [sections 106](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7316522), [107](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7316523), and [110](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273795) of the Births, Deaths, Marriages, and Relationships Registration Act 2021. Accordingly, nothing in this Act authorises the giving of permission to inspect, or the disclosure of, any document containing information to which those sections apply.
 
-(3) [Sections 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [78(6) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 apply for the purposes, and in connection with the operation, of the confirmation service.
+(3) The following provisions of the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500) apply for the purposes, and in connection with the operation, of the confirmation service:
+
+- (a) [clause 12](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273718) of Schedule 1; and
+- (b) [section 108(2) to (4)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7316525).
 
 <details><summary>Amendment history</summary>
 
+- Section 21(1)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 21(1)(d): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 21(2): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Section 21(3): replaced, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -480,20 +506,24 @@ New section 37A: insert after [section 37](../1992/92-passports-act-1992.md#DLM2
 >
 > Nothing in this Act limits access to information that is recorded under this Act if the access is for the purposes of, and in accordance with, the Identity Information Confirmation Act 2012.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Identity Information Confirmation Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Identity Information Confirmation Act 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
