@@ -9,9 +9,9 @@ assent: "1977-12-01"
 
 # Citizenship Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 15 June 2023
 
 **Assent:** 1 December 1977
 
@@ -43,7 +43,7 @@ An Act to make better provision with respect to the status of New Zealand citize
 
 **Armed Forces** has the meaning given to it by [section 2](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
-**Crown service under the New Zealand Government** means the service of the Crown under the Government of New Zealand or under the Government of a New Zealand mandated territory or New Zealand trust territory, whether that service is in any part of Her Majesty's realms and territories or elsewhere; and includes employment in any of the State Services, as that term is defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+**Crown service under the New Zealand Government** means the service of the Crown under the Government of New Zealand or under the Government of a New Zealand mandated territory or New Zealand trust territory, whether that service is in any part of the Sovereign's realms and territories or elsewhere; and includes employment in any of the State Services, as that term is defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **employee** has the meaning given to it by [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020, except that it includes—
 
@@ -58,9 +58,9 @@ An Act to make better provision with respect to the status of New Zealand citize
 
 **prescribed** means prescribed by regulations made under this Act or by the Minister
 
-**protected State** means a State or territory that is declared by Her Majesty by Order in Council to be a protected State for the purposes of the British Nationality Act 1948 (UK); and includes the New Hebrides and Canton Island
+**protected State** means a State or territory that is declared by the Sovereign by Order in Council to be a protected State for the purposes of the British Nationality Act 1948 (UK); and includes the New Hebrides and Canton Island
 
-**protectorate** means a State or territory that is declared by Her Majesty by Order in Council to be a protectorate for the purposes of the British Nationality Act 1948 (UK)
+**protectorate** means a State or territory that is declared by the Sovereign by Order in Council to be a protectorate for the purposes of the British Nationality Act 1948 (UK)
 
 **Secretary** means the Secretary for Internal Affairs.
 
@@ -75,12 +75,15 @@ An Act to make better provision with respect to the status of New Zealand citize
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **Armed Forces**: inserted, on 18 November 1992, by [section 2(2)](../1992/104-citizenship-amendment-act-1992.md#DLM280673) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 2(1) **Crown service under the New Zealand Government**: editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **Crown service under the New Zealand Government**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **Crown service under the New Zealand Government**: amended, on 18 November 1992, by [section 2(1)](../1992/104-citizenship-amendment-act-1992.md#DLM280673) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 2(1) **employee**: inserted, on 18 November 1992, by [section 2(2)](../1992/104-citizenship-amendment-act-1992.md#DLM280673) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 2(1) **employee**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **employee** paragraph (b): repealed, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2(1) **ordinarily resident**: repealed, on 21 April 2005, by [section 3](../2005/43-citizenship-amendment-act-2005.md#DLM346739) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 2(1) **protected state**: editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(1) **protectorate**: editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -758,7 +761,7 @@ A person who ceases to be a New Zealand citizen shall not thereby be discharged 
 
 (5) The Secretary may disclose citizenship information to the chief executive only in accordance with [Schedule 4](#DLM444045) and an agreement entered into under subsection (2).
 
-(5A) Despite anything in this section, the Secretary may disclose information about a person's citizenship status or the citizenship status of a person's parent or parents to the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 for the purpose of recording that person's citizenship status on his or her birth record.
+(5A) Despite anything in this section, the Secretary may disclose information about a person's citizenship status or the citizenship status of a person's parent or parents to the Registrar-General appointed under [section 124(1)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273773) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 for the purpose of recording that person's citizenship status on his or her birth record.
 
 (5B) On or after 1 December 2020, no information may be supplied under this section except under—
 
@@ -778,7 +781,7 @@ A person who ceases to be a New Zealand citizen shall not thereby be discharged 
 - Section 26A(1): amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 - Section 26A(2): amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 - Section 26A(5A): inserted, on 21 April 2005, by [section 12(2)](../2005/43-citizenship-amendment-act-2005.md#DLM346757) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 26A(5A): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 26A(5A): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 26A(5B): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 - Section 26A(6): replaced, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
@@ -994,9 +997,15 @@ Consents given under [section 3(5A)(b)(i) or (ii)](#DLM443820) before the commen
 
 </details>
 
-I, \[*full name*\], swear that I will be faithful and bear true allegiance to Her (*or* His) Majesty \[*specify the name of the reigning Sovereign, as thus*: Queen Elizabeth the Second, Queen of New Zealand,\] Her (*or* His) heirs and successors, according to law, and that I will faithfully observe the laws of New Zealand and fulfil my duties as a New Zealand citizen.
+I, \[*full name*\], swear that I will be faithful and bear true allegiance to His (*or* Her) Majesty \[*specify the name of the reigning Sovereign, as thus*: King Charles the Third, King of New Zealand,\] His (*or* Her) heirs and successors, according to law, and that I will faithfully observe the laws of New Zealand and fulfil my duties as a New Zealand citizen.
 
 So help me God.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM444042"></a>
 
@@ -1102,7 +1111,7 @@ So help me God.
 | **Agency** | **Purpose** |
 | --- | --- |
 | Department of Internal Affairs | To verify whether a person is eligible to hold a New Zealand passport |
-| Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 | For the Registrar-General to be satisfied whether or not a person is a New Zealand citizen |
+| Registrar-General appointed under [section 124(1)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273773) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 | For the Registrar-General to be satisfied whether or not a person is a New Zealand citizen |
 | Department of Inland Revenue | To verify the identity of a person to establish—<br>- (a) the tax file number of the person:<br>- (b) the details of an applicant for child support |
 | Department of Labour | To verify—<br>- (a) a person's citizenship status:<br>- (b) a person's entitlement to reside in New Zealand |
 | Ministry of Social Development | To—<br>- (a) verify a person's eligibility or continuing eligibility for benefits, war pensions, grants, loans, or allowances:<br>- (b) verify a person's eligibility or continuing eligibility for a community services card |
@@ -1110,8 +1119,8 @@ So help me God.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Schedule 4: amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
-- Schedule 4: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Schedule 4: amended, on 21 April 2005, by [section 15](../2005/43-citizenship-amendment-act-2005.md#DLM346763) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Schedule 4: amended (with effect on 1 October 2001), on 2 August 2003, pursuant to [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Schedule 4: amended, on 19 December 2002, by [section 3(1)](../2002/62-citizenship-amendment-act-2002.md#DLM167883) of the Citizenship Amendment Act 2002 (2002 No 62).
@@ -1194,6 +1203,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
@@ -1209,8 +1220,6 @@ Identity Information Confirmation Act 2012 (2012 No 124): [section 22](../2012/1
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Overseas Investment Act 2005 (2005 No 82): [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540)
 
