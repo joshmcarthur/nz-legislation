@@ -10,7 +10,9 @@ gazetted: "2019-09-26"
 
 # Privacy (Information Sharing Agreement between Registrar-General and New Zealand Police) Order 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/231/en/2019-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/231/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 June 2023
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 23rd day of September 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the New Zealand Police.
 
 This order is made under [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [section 78AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)—
 
@@ -49,19 +57,27 @@ This order comes into force on 24 October 2019.
 
 **agreement** means the information sharing agreement approved under clause 4
 
-**BDMRR Act** means the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+**BDMRR Act** means the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500)
 
 **information privacy principle** means an information privacy principle in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act
 
-**non-disclosure direction** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the BDMRR Act
+**non-disclosure direction** has the same meaning as in [section 4](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the BDMRR Act
 
 **NZ Police** means the New Zealand Police
 
 **personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act
 
-**Registrar-General** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the BDMRR Act.
+**Registrar-General** has the same meaning as in [section 4](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the BDMRR Act.
 
 (2) Any term that is used but not defined in this order has the same meaning as in [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **BDMRR Act**: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Clause 3(1) **non-disclosure direction**: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Clause 3(1) **Registrar-General**: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="LMS256170"></a>
 
@@ -116,23 +132,33 @@ The public services that the agreement is intended to facilitate are to enable N
 
 #### 8 Personal information that may be shared under agreement
 
-(1) When the death of an individual is registered under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the BDMRR Act, the Registrar-General may share with NZ Police the information described in item 1 of [Schedule 1](#LMS256192).
+(1) When the death of an individual is registered under [section 46](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273684) of the BDMRR Act, the Registrar-General may share with NZ Police the information described in item 1 of [Schedule 1](#LMS256192).
 
-(2) When an individual’s name change is registered under [section 21B(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the BDMRR Act, the Registrar-General may share with NZ Police the information described in item 2 of [Schedule 1](#LMS256192).
+(2) When an individual’s name change is registered under [section 71](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273646) (if the individual’s birth is registered in New Zealand) of the BDMRR Act, the Registrar-General may share with NZ Police the information described in item 2 of [Schedule 1](#LMS256192).
 
-(3) When an individual’s name change is registered under [section 21B(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the BDMRR Act, the Registrar-General may share with NZ Police the information described in item 3 of [Schedule 1](#LMS256192).
+(3) When an individual’s name change is registered under [section 71](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273646) (if the individual’s birth cannot be registered in New Zealand) of the BDMRR Act, the Registrar-General may share with NZ Police the information described in item 3 of [Schedule 1](#LMS256192).
 
 (4) When a non-disclosure direction is made or withdrawn or expires in relation to an individual’s birth information, the Registrar-General may share with NZ Police the information described in item 4 of [Schedule 1](#LMS256192).
 
-(5) When a non-disclosure direction is made or withdrawn or expires in relation to an individual’s name change registered under [section 21B(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the BDMRR Act, the Registrar-General may share with NZ Police the information described in item 5 of [Schedule 1](#LMS256192).
+(5) When a non-disclosure direction is made or withdrawn or expires in relation to an individual’s name change registered under [section 71](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273646) (if the individual’s birth is registered in New Zealand) of the BDMRR Act, the Registrar-General may share with NZ Police the information described in item 5 of [Schedule 1](#LMS256192).
 
-(6) When a non-disclosure direction is made or withdrawn or expires in relation to an individual’s name change registered under [section 21B(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the BDMRR Act, the Registrar-General may share with NZ Police the information described in item 6 of [Schedule 1](#LMS256192).
+(6) When a non-disclosure direction is made or withdrawn or expires in relation to an individual’s name change registered under [section 71](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273646) (if the individual’s birth cannot be registered in New Zealand) of the BDMRR Act, the Registrar-General may share with NZ Police the information described in item 6 of [Schedule 1](#LMS256192).
 
 (7) As soon as is reasonably practicable after the date on which the agreement comes into force (the **commencement date**), the Registrar-General may share with NZ Police on 1 occasion only,—
 
 - (a) in respect of an individual whose birth information is subject to a non-disclosure direction at the commencement date, the information specified in item 4(a), (b), (c), and (d)(i) of [Schedule 1](#LMS256192); and
 - (b) in respect of an individual whose name change information is subject to a non-disclosure direction at the commencement date, and whose birth is registered in New Zealand, the information specified in item 5(a), (b), (c), (d), and (e)(i) of [Schedule 1](#LMS256192); and
 - (c) in respect of an individual whose name change information is subject to a non-disclosure direction at the commencement date, and whose birth is not registered in New Zealand, the information specified in item 6(a), (b), (c), and (d)(i) of [Schedule 1](#LMS256192).
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(1): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Clause 8(2): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Clause 8(3): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Clause 8(5): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Clause 8(6): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="LMS256180"></a>
 
@@ -262,39 +288,26 @@ The public services that the agreement is intended to facilitate are to enable N
 
 Michael Webster, <br>Clerk of the Executive Council.
 
-<a id="LMS256197"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 24 October 2019, approves an information sharing agreement entered into under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (the **Act**) between the Registrar-General and the New Zealand Police (**NZ Police**).
-
-Under the agreement, the Registrar-General can share personal information with NZ Police after—
-
-- the death of an individual is registered:
-- the name change of an individual is registered:
-- a non-disclosure direction in relation to an individual’s birth information or name change information is made, or is withdrawn, or expires.
-
-The information that may be shared by the Registrar-General is the information listed in the second column of *[Schedule 1](#LMS256192)* and described in the third column of that schedule.
-
-The Registrar-General can also do a one-off sharing of personal information with NZ Police after the agreement comes into force in relation to individuals who have in force at that time a non-disclosure direction in respect of their birth information or name change information.
-
-The purpose of the sharing of that information is to assist NZ Police to perform its statutory functions relating to the maintenance of the law by improving the accuracy of the personal information held by NZ Police on its national database of identity information.
-
-The order inserts into [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act information regarding the agreement that is required to be inserted by [section 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
-
-**Regulatory impact assessment**
-
-The New Zealand Police produced a regulatory impact assessment on 18 April 2019 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://www.police.govt.nz/about-us/publication/information-sharing-agreement-registrar-general-births-deaths-and-marriages
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 September 2019.
 
-This order is administered by the New Zealand Police.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Privacy (Information Sharing Agreement between Registrar-General and New Zealand Police) Order 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
