@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Gambling (Harm Prevention and Minimisation) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/276/en/2015-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/276/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 March 2015
+**Version as at:** 15 June 2023
 
 Silvia Cartwright, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 30th day of August 2004
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Department of Internal Affairs.
 
-Pursuant to [sections 313](../../../act/public/2003/51-gambling-act-2003.md#DLM210250) and [314](../../../act/public/2003/51-gambling-act-2003.md#DLM210251) of the Gambling Act 2003, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the advice of the Minister of Internal Affairs after consultation with persons or organisations that appear to the Minister to be representative of the interests of persons likely to be substantially affected by these regulations, makes the following regulations.
+Pursuant to [sections 313](../../../act/public/2003/51-gambling-act-2003.md#DLM210250) and [314](../../../act/public/2003/51-gambling-act-2003.md#DLM210251) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the advice of the Minister of Internal Affairs after consultation with persons or organisations that appear to the Minister to be representative of the interests of persons likely to be substantially affected by these regulations, makes the following regulations.
 
 **Regulations**
 
@@ -164,7 +164,7 @@ The holder of a class 4 operator’s licence must ensure, in relation to a gamin
 
 (1) This regulation applies to—
 
-- (a) the holder of a class 4 venue licence, and to the venue manager and venue operator, in relation to that licence; and
+- (a) the holder of a class 4 venue licence, and to the venue operator, in relation to that licence; and
 - (b) the holder of a casino operator’s licence.
 
 (2) A person referred to in subclause (1) must ensure that no advertising relating to a gaming machine jackpot at the class 4 venue or casino venue (as the case may be) is published, either—
@@ -172,18 +172,30 @@ The holder of a class 4 operator’s licence must ensure, in relation to a gamin
 - (a) inside the venue in a way that makes the gaming machine jackpot advertising visible or audible to persons outside the venue; or
 - (b) outside the venue.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(a): amended, on 15 June 2023, by [regulation 4](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839232) of the Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/83).
+
+</details>
+
 <a id="DLM283958"></a>
 
 #### 10 Restriction on jackpot branding
 
 (1) This regulation applies to—
 
-- (a) the holder of a class 4 venue licence, and to the venue manager and venue operator, in relation to that licence; and
+- (a) the holder of a class 4 venue licence, and to the venue operator, in relation to that licence; and
 - (b) the holder of a casino operator’s licence.
 
 (2) A person referred in subclause (1) must ensure that, in any advertising related to the class 4 venue or casino venue, the word “jackpot” is not published in a way that explicitly or implicitly conveys the impression that there is a gaming machine jackpot at the venue.
 
 (3) Subclause (2) applies to any other similar word or get-up.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(a): amended, on 15 June 2023, by [regulation 5](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839233) of the Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/83).
+
+</details>
 
 ### Requirements relating to problem gambling
 
@@ -228,24 +240,28 @@ The holder of a class 4 venue licence or casino operator’s licence must, at a 
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 2 September 2004.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Gambling (Harm Prevention and Minimisation) Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Gambling (Harm Prevention and Minimisation) Regulations 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82): [Part 1](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839234)
 
 Gambling Amendment Act 2015 (2015 No 3): [section 131](../../../act/public/2015/3-gambling-amendment-act-2015.md#DLM1328613)
