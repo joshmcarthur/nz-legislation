@@ -10,13 +10,13 @@ gazetted: "2018-11-12"
 
 # Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/223/en/2021-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/223/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2021
+**Version as at:** 15 June 2023
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Department of Internal Affairs.
 
@@ -26,9 +26,8 @@ To—
 
 - Ali’imuamua Sandra Alofivae, MNZM, of South Auckland, lawyer, former Families Commissioner, and Pacific community leader,
 - Dr Andrew Erueti, of Auckland, Associate Professor at the University of Auckland Law School,
-- Paul Gibson, of Wellington, disability adviser, advocate, and community leader, and former Human Rights (Disability Rights) Commissioner,
-- Her Honour Judge Coral Shaw, of Te Awamutu, former lawyer, District Court Judge, Employment Court Judge, and Judge of the United Nations Dispute Tribunal, and
-- Julia Anne Steenson, of Auckland, director and elected leader of Ngāti Whātua Ōrākei:
+- Paul Gibson, of Wellington, disability adviser, advocate, and community leader, and former Human Rights (Disability Rights) Commissioner, and
+- Her Honour Judge Coral Shaw, of Te Awamutu, former lawyer, District Court Judge, Employment Court Judge, and Judge of the United Nations Dispute Tribunal:
 
 Greeting!
 
@@ -61,8 +60,8 @@ It is declared that this Order in Council constituting Our Commission is made—
 
 <details><summary>Amendment history</summary>
 
+- Preamble: amended, on 15 June 2023, by [clause 4](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851392) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
 - Preamble: amended, on 5 August 2021, by [clause 4(1)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511788) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
-- Preamble: amended, on 5 August 2021, by [clause 4(2)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511788) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
 - Preamble: amended, on 15 November 2019, by [clause 4](../2019/268-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS265390) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2019 (LI 2019/268).
 
 </details>
@@ -105,13 +104,13 @@ The following persons are appointed to be the members of the Royal Commission to
 - (b) Ali’imuamua Sandra Alofivae, MNZM:
 - (c) Dr Andrew Erueti:
 - (d) Paul Gibson:
-- (e) Her Honour Judge Coral Shaw:
-- (f) Julia Anne Steenson.
+- (e) Her Honour Judge Coral Shaw.
+- (f) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Clause 5(a): revoked, on 15 November 2019, by [clause 5](../2019/268-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS265391) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2019 (LI 2019/268).
-- Clause 5(f): inserted, on 18 June 2020, by [clause 5](../2020/118-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS354413) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2020 (LI 2020/118).
+- Clause 5(f): revoked, on 15 June 2023, by [clause 5](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851393) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
 
 </details>
 
@@ -457,6 +456,13 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
 - (28.) The inquiry will be based in New Zealand, where almost all of its work will be undertaken. The inquiry will use, wherever possible and appropriate, modern technology to communicate with participants or others who are based overseas (for example, by video link).
   - (28.1) From time to time, and only where the inquiry determines that it is necessary to gather information or evidence from participants or others who are based overseas, the chairperson, members, or nominated Secretariat staff may travel outside New Zealand. The inquiry will ensure that it has all relevant legal or other permissions (as the case may be) to undertake investigative work outside New Zealand. It will also ensure that it conducts this work in an appropriate, effective, and efficient manner in accordance with the principles and standards contained in clauses 18, 19, 20, and 25.
 - (29.) The inquiry’s approach to its analysis and reporting will be sensitive to the different contexts in which abuse occurred (for example, State care or faith-based institutions, the different groups of affected individuals, or abuse occurring at different points in time). The inquiry will reflect this in its work and reporting.
+- (29A.) Without limiting [sections 14(2) and (3)](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566149) of the Act, after 31 July 2023 the inquiry may not request information from any person, or receive evidence or information from any person, if doing so may delay completion of the inquiry’s final report.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 29A: inserted, on 15 June 2023, by [clause 6(1)](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851394) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
+
+</details>
 
 **Findings and recommendations**
 
@@ -484,6 +490,14 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
 <details><summary>Amendment history</summary>
 
 - Schedule clause 32A: inserted, on 5 August 2021, by [clause 5(13)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (32B.) The inquiry is to present the recommendations required by clause 32, and any recommendations under clause 32A, in writing to the appropriate Minister by 30 November 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 32B: inserted, on 15 June 2023, by [clause 6(2)](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851394) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
 
 </details>
 
@@ -546,12 +560,46 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
 
 </details>
 
-- (39.) The inquiry is to issue its final report, in writing and containing its final findings and recommendations on the matters in clauses 31 and 32, to the Governor-General by 30 June 2023. The process for tabling the final report will follow the process provided in [section 12](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566145) of the Act. Once tabled in the House of Representatives, the final report may also be published on the inquiry’s website.
+- (38A.) After 31 July 2023, the inquiry may not produce any interim report.
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 39: amended, on 5 August 2021, by [clause 5(16)(a)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+- Schedule clause 38A: inserted, on 15 June 2023, by [clause 6(3)](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851394) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
+
+</details>
+
+- (38B.) After 31 July 2023, the inquiry may not produce any research reports, case studies, or issues papers if doing so may delay completion of the final report.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 38B: inserted, on 15 June 2023, by [clause 6(3)](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851394) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
+
+</details>
+
+- (39.) The inquiry is to issue its final report, in writing and containing its final findings and recommendations on the matters in clauses 31 and 32, to the Governor-General by 28 March 2024. The process for tabling the final report will follow the process provided in [section 12](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566145) of the Act. Once tabled in the House of Representatives, the final report may also be published on the inquiry’s website.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 39: amended, on 15 June 2023, by [clause 6(4)](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851394) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
 - Schedule clause 39: amended, on 5 August 2021, by [clause 5(16)(b)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
+
+</details>
+
+- (39A.) If any of the inquiry’s recommendations under clauses 32 and 32A made to the appropriate Minister by 30 November 2023 (*see* clause 32B) differ from the inquiry’s recommendations on those matters made in its final report to the Governor-General, the inquiry must ensure that the final report includes—
+  - (a) an explanation of the changes made to the recommendations; and
+  - (b) the reasons for the changes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 39A: inserted, on 15 June 2023, by [clause 6(5)](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851394) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
+
+</details>
+
+- (39B.) If the Minister considers that the final report includes information that, if disclosed, would be likely to prejudice the right to a fair trial, the Minister may make redactions to the report to exclude that information. However, if the Minister presents a redacted report, the Minister must table the complete report as soon as practicable after the information is no longer likely to prejudice the right to a fair trial.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 39B: inserted, on 15 June 2023, by [clause 6(5)](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851394) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
 
 </details>
 
@@ -563,7 +611,13 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
 
 </details>
 
-- (41.) In addition to issuing its final report, the inquiry will find other ways to ensure that the public understands and has access to its work, whether by public statements, events, videos, research reports, issues papers, or similar documents.
+- (41.) The inquiry must take steps to ensure that its final report is easy for the public to access and understand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 41: replaced, on 15 June 2023, by [clause 6(6)](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851394) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
+
+</details>
 
 **Amendments**
 
@@ -589,28 +643,30 @@ Approved in Council,
 
 Rachel Hayward,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 November 2018.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851385) (SL 2023/141)
 
 [Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511781) (LI 2021/179)
-
-[Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2020](../2020/118-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS354404) (LI 2020/118)
 
 [Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2019](../2019/268-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS265382) (LI 2019/268)
