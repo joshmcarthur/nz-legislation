@@ -9,9 +9,9 @@ assent: "1969-08-22"
 
 # Status of Children Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 June 2023
 
 **Assent:** 22 August 1969
 
@@ -326,10 +326,10 @@ provided that if it appears to the court that an executor, administrator, or tru
 
 (1) If, pursuant to—
 
-- (a) any provision of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or the corresponding provision of any former Act (within the meaning of that Act); or
+- (a) any provision of the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500) or the corresponding provision of any former Act (as defined in [Schedule 1](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273813) of that Act); or
 - (b) any provision of any law of any country to which [section 141](../2006/69-evidence-act-2006.md#DLM393984), or any of [sections 145 to 149](../2006/69-evidence-act-2006.md#DLM393989) of the Evidence Act 2006 applies,—
 
-the name of the father of the child to whom an entry relates has been entered (whether before or after the commencement of this Act) in the Register of Births, or, in the case of any country to which [section 141](../2006/69-evidence-act-2006.md#DLM393984), or any of [sections 145 to 149](../2006/69-evidence-act-2006.md#DLM393989) of the Evidence Act 2006 applies, in a register of that country relating to births, a certified copy of the entry made or given and purporting to be signed or sealed in accordance with that Act or that law shall be prima facie evidence that the person named as the father is the father of the child.
+the name of the father of the child to whom an entry relates has been entered (whether before or after the commencement of this Act) in the child’s birth record, or, in the case of any country to which [section 141](../2006/69-evidence-act-2006.md#DLM393984), or any of [sections 145 to 149](../2006/69-evidence-act-2006.md#DLM393989) of the Evidence Act 2006 applies, in a register of that country relating to births, a certified copy of the entry made or given and purporting to be signed or sealed in accordance with that Act or that law shall be prima facie evidence that the person named as the father is the father of the child.
 
 (2) Any instrument signed by the mother of a child and by any person acknowledging that he is the father of the child shall, if executed as a deed or by each of those persons in the presence of a solicitor, be prima facie evidence that the person named as the father is the father of the child.
 
@@ -356,8 +356,10 @@ the name of the father of the child to whom an entry relates has been entered (w
 <details><summary>Amendment history</summary>
 
 - Section 8(1): replaced, on 19 March 1990, by section 2 of the Status of Children Amendment Act 1990 (1990 No 15).
+- Section 8(1): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 8(1): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
 - Section 8(1)(a): replaced, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
+- Section 8(1)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 8(1)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 8(1)(b): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
 - Section 8(3): amended, on 1 January 1981 (applying for the purposes of any proceeding commenced on or after 1 January 1981, but shall not apply for the purposes of any proceeding commenced before that date or any appeal, review, or other proceeding relating to the determination of any such proceeding), by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 (1980 No 27).
@@ -389,7 +391,7 @@ the name of the father of the child to whom an entry relates has been entered (w
 - (a) the Registrar of the court must forward a copy of the declaration or order, as the case may require, to the Registrar-General for filing in his or her office under this section; and
 - (b) on receipt of any such copy, the Registrar-General must file it accordingly as if it were an instrument of the kind described in [section 8(2)](#DLM391005).
 
-(4) For the purposes of this section, **Registrar-General** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+(4) For the purposes of this section, **Registrar-General** has the same meaning as in [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
 <details><summary>Amendment history</summary>
 
@@ -399,7 +401,7 @@ the name of the father of the child to whom an entry relates has been entered (w
 - Section 9(3): replaced, on 1 July 2005, by [section 11](../2004/91-status-of-children-amendment-act-2004.md#DLM318355) of the Status of Children Amendment Act 2004 (2004 No 91).
 - Section 9(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 9(4): replaced, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
-- Section 9(4): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 9(4): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -1019,6 +1021,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
