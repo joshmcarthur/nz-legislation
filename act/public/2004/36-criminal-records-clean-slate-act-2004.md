@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 June 2023
 
 **Assent:** 16 May 2004
 
@@ -112,7 +112,7 @@ In this Act, unless the context otherwise requires,—
     - (B) convictions entered (including, without limitation, any item on a list of previous convictions); and
     - (C) sentences imposed (including, without limitation, any item on a list of previous sentences); and
     - (D) orders imposed on an offender as a result of a conviction; but
-  - (ii) does not include details in a marriage certificate or civil union certificate of a conviction for bigamy or coerced marriage or civil union recorded under [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (or any corresponding provision of an earlier enactment) or [section 62F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act and included in the certificate under regulations made under [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act
+  - (ii) does not include details in a marriage certificate or civil union certificate of a conviction for bigamy registered under [section 66](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7341106) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (or any corresponding provision of an earlier enactment) and included in the certificate under regulations made under [section 144(1)(g)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273801) of that Act
 
 **custodial sentence** means a sentence of imprisonment imposed under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) or under any earlier corresponding enactment; and includes—
 
@@ -226,9 +226,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **criminal record** paragraph (a): amended, on 3 December 2018, by [section 39(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113514) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4 **criminal record** paragraph (b)(i): amended, on 3 December 2018, by [section 39(3)](../2018/47-family-violence-amendments-act-2018.md#LMS113514) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4 **criminal record** paragraph (b)(i): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
-- Section 4 **criminal record** paragraph (b)(ii): amended, on 3 December 2018, by [section 39(4)](../2018/47-family-violence-amendments-act-2018.md#LMS113514) of the Family Violence (Amendments) Act 2018 (2018 No 47).
-- Section 4 **criminal record** paragraph (b)(ii): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 4 **criminal record** paragraph (b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 **criminal record** paragraph (b)(ii): replaced, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 4 **law enforcement agency** paragraph (a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 4 **non-custodial sentence**: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 **offence**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -677,6 +675,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
@@ -705,15 +705,11 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 Policing Act 2008 (2008 No 72): [sections 123(2)](../2008/72-policing-act-2008.md#DLM1102361), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
-
 Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
 Crimes Amendment Act 2005 (2005 No 41): [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419)
-
-Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
 Corrections Act 2004 (2004 No 50): [section 206](50-corrections-act-2004.md#DLM297136)
 
