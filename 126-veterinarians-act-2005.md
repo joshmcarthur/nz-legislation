@@ -9,9 +9,9 @@ assent: "2005-12-21"
 
 # Veterinarians Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 June 2023
 
 **Assent:** 21 December 2005
 
@@ -432,7 +432,7 @@ If the Council is satisfied that a person with provisional registration is fit f
   - (ii) by any other means; or
 - (c) the person has been registered as a result of an error and the Council is informed of or discovers the error.
 
-(2) On the registration of the death of any person who is stated to be a veterinarian, or who is registered under this Act, every Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995)—
+(2) On the registration of the death of any person who is stated to be a veterinarian, or who is registered under this Act, every Registrar (within the meaning of [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021)—
 
 - (a) must notify the Council in writing of the death of the person and particulars of the date and place of death; and
 - (b) may charge the Council a reasonable fee for a notification under paragraph (a).
@@ -443,7 +443,7 @@ If the Council is satisfied that a person with provisional registration is fit f
 
 <details><summary>Amendment history</summary>
 
-- Section 17(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 17(2): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -2550,6 +2550,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 30 to 35](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508183)
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
@@ -2565,7 +2567,5 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 [Veterinarians Amendment Act 2012](../2012/116-veterinarians-amendment-act-2012.md#DLM4989116) (2012 No 116)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [Veterinarians Amendment Act 2008](../2008/19-veterinarians-amendment-act-2008.md#DLM1209200) (2008 No 19)
