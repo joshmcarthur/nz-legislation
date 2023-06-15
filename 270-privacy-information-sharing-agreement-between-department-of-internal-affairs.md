@@ -10,7 +10,9 @@ gazetted: "2019-11-14"
 
 # Privacy (Information Sharing Agreement between Department of Internal Affairs and Registrar-General) Order 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/270-privacy-information-sharing-agreement-between-department-of-internal-affairs.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/270-privacy-information-sharing-agreement-between-department-of-internal-affairs.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/270-privacy-information-sharing-agreement-between-department-of-internal-affairs.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/270/en/2019-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/270-privacy-information-sharing-agreement-between-department-of-internal-affairs.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/270-privacy-information-sharing-agreement-between-department-of-internal-affairs.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/270-privacy-information-sharing-agreement-between-department-of-internal-affairs.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/270/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 June 2023
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 11th day of November 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Department of Internal Affairs.
 
 This order is made under [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)—
 
@@ -49,7 +57,7 @@ This order comes into force on 12 December 2019.
 
 **agreement** means the information sharing agreement approved under [clause 4](#LMS274748)
 
-**BDMRR Act** means the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+**BDMRR Act** means the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500)
 
 **celebrant** means a person—
 
@@ -70,22 +78,31 @@ This order comes into force on 12 December 2019.
 
 **personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act
 
-**Registrar-General** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**Registrar-General** has the same meaning as in [section 4](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **relevant legislation** means any of the following:
 
-- (a) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+- (a) [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500):
 - (b) [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md#DLM443683):
 - (c) [Citizenship (Western Samoa) Act 1982](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#DLM59015):
 - (d) [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384):
 - (e) [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027):
 - (f) [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md#DLM277432)
 
-**source document** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**source document** has the same meaning as in [section 87](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326356) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **travel document** means a New Zealand travel document as defined in [section 2](../../../act/public/1992/92-passports-act-1992.md#DLM277439) of the Passports Act 1992.
 
 (2) Any term that is used but not defined in this order has the same meaning as in [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **BDMRR Act**: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Clause 3(1) **Registrar-General**: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Clause 3(1) **relevant legislation** paragraph (a): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Clause 3(1) **source document**: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="LMS274748"></a>
 
@@ -329,7 +346,7 @@ The [Privacy (Information Sharing Agreement between Department of Internal Affai
 
 | **Item** | **Information** | **Description** |
 | --- | --- | --- |
-| 1 | Birth information | Information relating to the individual’s birth that is maintained by the Registrar-General under the BDMRR Act, excluding any information protected by [sections 63 to 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act |
+| 1 | Birth information | Information relating to the individual’s birth that is maintained by the Registrar-General under the BDMRR Act, excluding any information protected by [sections 27](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#LMS613216), [75 to 77](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7357056), and [81 to 83](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#LMS518837) of that Act |
 | 2 | Death information | Information relating to the individual's death as maintained by the Registrar-General under the BDMRR Act |
 | 3 | Marriage information | Information relating to the individual’s marriage as maintained by the Registrar-General under the BDMRR Act |
 | 4 | Civil union information | Information relating to the individual’s civil union that is maintained by the Registrar-General under the BDMRR Act |
@@ -342,6 +359,12 @@ The [Privacy (Information Sharing Agreement between Department of Internal Affai
 | 11 | Customer alerts | An alert that indicates the Registrar-General holds personal information about the individual that is of some concern or that indicates particular care needs to be taken when providing an identity service to that individual, including alerts that indicate that—<br>- (a) the individual is under investigation; or<br>- (b) information about the individual provided to the Registrar-General has not yet been registered; or<br>- (c) the individual’s appearance has changed |
 | 12 | Contact details | Information that may be used to contact the individual, including any telephone numbers, postal addresses, email addresses, or social media account details, and information about the individual’s preferred communication medium |
 | 13 | Name change lodgements | All deed poll name changes lodged with the Registrar-General that are included in the birth information or name change information (as applicable) for the individual |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 item 1: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="LMS274773"></a>
 
@@ -384,36 +407,26 @@ The [Privacy (Information Sharing Agreement between Department of Internal Affai
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS274779"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 12 December 2019, approves an information sharing agreement entered into under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (the **Act**) between the Department of Internal Affairs and the Registrar-General of Births, Deaths, and Marriages.
-
-Under the agreement, each party can share with the other party, and the Department of Internal Affairs may share within the Department of Internal Affairs, the personal information they hold as set out in *[Schedules 1 to 3](#LMS274771)*.
-
-The personal information that may be shared includes information relating to an individual’s birth, death, marriage, civil union, name changes, citizenship, New Zealand travel documents, and contact details.
-
-The purposes for which the personal information may be shared include verifying an individual’s identity or citizenship, verifying an individual's eligibility to have a life event registered or recorded, and verifying an individual’s eligibility to be issued a New Zealand travel document.
-
-The sharing of this information between the parties is intended to facilitate the efficient provision of identity services, the prevention, detection, investigation, and prosecution of offences, and the conduct of civil proceedings.
-
-This order inserts into [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act information regarding the agreement that is required to be inserted under [section 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
-
-This order revokes the [Privacy (Information Sharing Agreement between Department of Internal Affairs and Registrar-General) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/275-privacy-information-sharing-agreement-between-department-of-internal-affairs.md), which is superseded.
-
-**Regulatory impact assessment**
-
-The Department of Internal Affairs produced a regulatory impact assessment on 18 January 2019 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://www.treasury.govt.nz/publications/risa/regulatory-impact-assessment-impact-summary-information-sharing-identity-services
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 November 2019.
 
-This order is administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Privacy (Information Sharing Agreement between Department of Internal Affairs and Registrar-General) Order 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
