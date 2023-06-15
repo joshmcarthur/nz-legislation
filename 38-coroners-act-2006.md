@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 15 June 2023
 
 **Assent:** 29 August 2006
 
@@ -187,7 +187,7 @@ In this Act, unless the context otherwise requires,—
 - (a) includes a part of a person (whether or not the person's identity is known when the part is discovered or is later determined)—
   - (i) without which no person can live; or
   - (ii) discovered in such circumstances or such a state that it is probable that the person is dead; and
-- (b) does not include a dead foetus or a still-born child (as those terms are defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995); and
+- (b) does not include a dead foetus or a stillborn child (as those terms are defined in [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021); and
 - (c) for the purposes of an authorisation for release under [section 42](#DLM377576), does not include any body part or bodily sample retained in accordance with [section 48(2)](#DLM377582)
 
 **body part**, in relation to a body,—
@@ -333,7 +333,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 9 **approved form**: inserted, on 5 April 2023, by [section 4](../2023/8-coroners-amendment-act-2023.md#LMS737277) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 9 **associate coroner**: inserted, on 5 April 2023, by [section 4](../2023/8-coroners-amendment-act-2023.md#LMS737277) of the Coroners Amendment Act 2023 (2023 No 8).
-- Section 9 **body** paragraph (b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 9 **body** paragraph (b): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 9 **chief coroner**: replaced, on 21 July 2016, by [section 7(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **death**: amended, on 21 July 2016, by [section 7(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **death in official custody or care**: replaced, on 21 July 2016, by [section 7(3)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
@@ -1789,7 +1789,7 @@ A coroner who opens an inquiry under any of [sections 60](#DLM377596), [62](#DLM
 
 (3) A coroner who has under subsection (2) postponed or adjourned an inquiry must not open or proceed with it until criminal proceedings against the person have been finally concluded (as defined in subsection (6)).
 
-(4) Subsections (2) and (3) do not limit or affect [sections 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (which require the coroner to notify a Registrar of the death).
+(4) Subsections (2) and (3) do not limit or affect [section 42](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273679) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (which requires the coroner to notify a Registrar of the death).
 
 (5) Despite subsection (3), a coroner who has under subsection (2) postponed or adjourned an inquiry may later open or resume it if satisfied that—
 
@@ -1803,7 +1803,7 @@ A coroner who opens an inquiry under any of [sections 60](#DLM377596), [62](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 68(1): amended, on 21 July 2016, by [section 44](../2016/29-coroners-amendment-act-2016.md#DLM6223502) of the Coroners Amendment Act 2016 (2016 No 29).
-- Section 68(4): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 68(4): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -4199,6 +4199,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Coroners (Coronial Cap) Amendment Act 2022](../2022/29-coroners-coronial-cap-amendment-act-2022.md#LMS694259) (2022 No 29)
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
+
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [Part 1](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558243)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -4236,8 +4238,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5): [section 15(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216635)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
