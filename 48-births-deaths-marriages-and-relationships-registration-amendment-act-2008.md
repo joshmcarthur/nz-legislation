@@ -9,11 +9,25 @@ assent: "2008-07-24"
 
 # Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/48/en/2008-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/48/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 June 2023
 
 **Assent:** 24 July 2008
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008: repealed, on 15 June 2023, pursuant to [section 146](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326400) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -84,11 +98,9 @@ The following section is inserted before [section 2](https://github.com/joshmcar
 
 (2) The definitions of **doctor's certificate**, and **register** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) are repealed and the following definitions substituted:
 
-> **doctor's certificate**, in relation to a death or a body, means a doctor's certificate referred to in  sections 46B and 46C of the Burial and Cremation Act 1964 relating to the cause of death or, as the case may be, the cause of death of the person whose body it is
+> **doctor's certificate**, in relation to a death or a body, means a doctor's certificate referred to in sections 46B and 46C of the Burial and Cremation Act 1964 relating to the cause of death or, as the case may be, the cause of death of the person whose body it is
 >
 > **register** means that a Registrar records (in a manner authorised by the Registrar-General) information under this Act, a former Act, or a former Adoption Act
-
-.
 
 (3) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) is amended by inserting the following definitions in their appropriate alphabetical order:
 
@@ -121,8 +133,6 @@ The following section is inserted before [section 2](https://github.com/joshmcar
 >   - (iii) the Chief Archivist
 >
 > **standard form** means the relevant form issued by the Registrar-General under section 87B
-
-.
 
 <a id="DLM1048846"></a>
 
@@ -587,7 +597,7 @@ The heading to [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guid
 >
 > (6) Subsection (2)(a) is subject to section 75E.
 >
-> (7) Subsection (2)(b)  is subject to sections 75F and 75G.
+> (7) Subsection (2)(b) is subject to sections 75F and 75G.
 >
 > #### 75B Effect and duration of non-disclosure direction
 >
@@ -614,7 +624,7 @@ The heading to [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guid
 >
 > (5) Section 75A(3) to (5) applies with any necessary modifications to a request under subsection (4).
 >
-> (6) Subsection (2)  is subject to sections 75F and 75G.
+> (6) Subsection (2) is subject to sections 75F and 75G.
 >
 > #### 75C Registrar may provide limited verification of registered information that becomes publicly available while non-disclosure direction in force
 >
@@ -787,7 +797,7 @@ The following sections are inserted after [section 78A](https://github.com/joshm
 >
 > #### 78E Supply of information to foreign registration authorities must be in accordance with written agreement
 >
-> (1) The supply of information under section 78D must be in accordance with a written agreement that complies with subsection (2)  between the Registrar-General and the foreign registration authority concerned.
+> (1) The supply of information under section 78D must be in accordance with a written agreement that complies with subsection (2) between the Registrar-General and the foreign registration authority concerned.
 >
 > (2) An agreement must state—
 >
@@ -883,7 +893,7 @@ The following sections are inserted after [section 78A](https://github.com/joshm
 >   - (iv) the date of birth of the person who died or the age of the person on death, or both:
 >   - (v) the registration number.
 >
-> (4) Subsection (3)  is subject to sections 75A(2)(b) and 75B(2).
+> (4) Subsection (3) is subject to sections 75A(2)(b) and 75B(2).
 >
 > (5) If this section applies, sections 74(2)(e) and (3) and 75D(2) do not apply.
 >
@@ -1049,8 +1059,6 @@ The following sections are inserted after [section 87](https://github.com/joshmc
 > - (ab) specifying the grounds on which a request for a non-disclosure direction may be made to the Registrar-General under section 75A(2)(b):
 > - (ac) specifying the grounds on which a request for the reinstatement of a non-disclosure direction may be made to the Registrar-General under section 75B(4)(b):
 > - (ad) prescribing the period referred to in section 75B(3)(a) for which a non-disclosure direction under section 75A(2)(b) remains in force, including the conditions subject to which any such direction ceases to be in force:
-
-.
 
 <a id="DLM1048932"></a>
 
@@ -1219,7 +1227,7 @@ The Acts specified in [Schedule 3](#DLM1048961) are amended in the manner set ou
 
 <a id="DLM1048950"></a>
 
-#### [Section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+#### Section 11
 
 Subsection (1): omit “prescribed” and substitute “standard”.
 
@@ -1229,7 +1237,7 @@ Subsection (3)(a): omit “prescribed” and substitute “standard”.
 
 <a id="DLM1048951"></a>
 
-#### [Section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+#### Section 12
 
 Subsection (1): omit “prescribed” and substitute “standard”.
 
@@ -1239,19 +1247,19 @@ Subsection (2)(b): omit “prescribed” and substitute “standard”.
 
 <a id="DLM1048952"></a>
 
-#### [Section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+#### Section 23
 
 Paragraph (g): omit “form prescribed” and substitute “standard form”.
 
 <a id="DLM1048953"></a>
 
-#### [Section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+#### Section 45
 
 Subsection (1)(a): omit “order” and substitute “authorisation”.
 
 <a id="DLM1048954"></a>
 
-#### [Section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+#### Section 47
 
 Subsection (1)(a): omit “prescribed” and substitute “standard”.
 
@@ -1261,7 +1269,7 @@ Subsection (3)(a): omit “prescribed” and substitute “standard”.
 
 <a id="DLM1048955"></a>
 
-#### [Section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+#### Section 49
 
 Subsection (1): omit “prescribed” and substitute “standard”.
 
@@ -1271,7 +1279,7 @@ Subsection (2)(b): omit “prescribed” and substitute “standard”.
 
 <a id="DLM1048956"></a>
 
-#### [Section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+#### Section 56
 
 Subsection (1)(a): omit “prescribed” and substitute “standard”.
 
@@ -1281,13 +1289,13 @@ Subsection (2)(c): omit “prescribed” and substitute “standard”.
 
 <a id="DLM1048957"></a>
 
-#### [Section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+#### Section 59
 
 Subsection (1): omit “in the prescribed form”.
 
 <a id="DLM1048958"></a>
 
-#### [Section 62C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+#### Section 62C
 
 Subsection (1)(a): omit “prescribed” and substitute “standard”.
 
@@ -1295,13 +1303,13 @@ Subsection (2)(a): omit “prescribed” and substitute “standard”.
 
 <a id="DLM1048959"></a>
 
-#### [Section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+#### Section 71
 
 Omit “or civil union” and substitute “civil union, or name change”.
 
 <a id="DLM1048960"></a>
 
-#### [Section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+#### Section 72
 
 Omit “or civil union” and substitute “civil union, or name change”.
 
@@ -1362,8 +1370,6 @@ Definition of **still-born child** in [section 2(1)](../1964/75-burial-and-crema
 > **give a doctor's certificate**, in relation to a person's death, means complete and sign a doctor's certificate and give it to the person having charge of the person's body
 >
 > **unavailable** means dead, unknown, missing, of unsound mind, or unable to act by virtue of a medical condition
-
-.
 
 [Section 46A](../1964/75-burial-and-cremation-act-1964.md#DLM355846): repeal and substitute:
 
@@ -1588,8 +1594,6 @@ Definition of **Registrar of Births and Deaths** in [section 3(1)](../1993/87-el
 > - (a) of a death certificate (within the meaning of section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995) relating to the death of the member or other person; or
 > - (ab) of a doctor's certificate (within the meaning of section 2(1) of the Burial and Cremation Act 1964) relating to the death of the member or other person; or
 
-.
-
 <a id="DLM1049008"></a>
 
 #### Health Practitioners Competence Assurance Act 2003 (2003 No 48)
@@ -1645,8 +1649,6 @@ Definition of **specified agency** in [section 97](https://github.com/joshmcarth
 > - (bb) the Board of the Government Superannuation Fund Authority:
 > - (bc) the Board of Trustees of the National Provident Fund:
 > - (bd) the Ministry of Health:
-
-.
 
 Paragraph (gd) of the definition of **specified agency** in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): omit “Births, Deaths, and Marriages Registration Act 1995” and substitute “Births, Deaths, Marriages, and Relationships Registration Act 1995”.
 
@@ -1743,7 +1745,7 @@ Definition of **Registrar** in [section 4(1)](../2004/59-visiting-forces-act-200
 
 <a id="DLM1049035"></a>
 
-#### [Regulation 1(1)](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM204033)
+#### Regulation 1(1)
 
 Revoke and substitute:
 
@@ -1751,13 +1753,11 @@ Revoke and substitute:
 
 <a id="DLM1049036"></a>
 
-#### [Regulation 2](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM204034)
+#### Regulation 2
 
 Subclause (1): insert in its appropriate alphabetical order:
 
 > **contact details** for a person includes a contact telephone number and, if the Registrar-General has approved use of electronic means for provision of information, a contact email address
-
-.
 
 Definition of **the Act** in subclause (1): omit “Births, Deaths, and Marriages Registration Act 1995” and substitute “Births, Deaths, Marriages, and Relationships Registration Act 1995”.
 
@@ -1765,7 +1765,7 @@ Subclause (2): revoke.
 
 <a id="DLM1049040"></a>
 
-#### [Regulation 3](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM204043)
+#### Regulation 3
 
 Subclause (1): omit “section 4” and substitute “section 5A”.
 
@@ -1827,7 +1827,7 @@ Insert after [regulation 5A](../../../secondary-legislation/pco-drafted/1995/183
 
 <a id="DLM1049045"></a>
 
-#### [Regulation 6A](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM204052)
+#### Regulation 6A
 
 Revoke and substitute:
 
@@ -1844,25 +1844,25 @@ Revoke and substitute:
 
 <a id="DLM1250756"></a>
 
-#### [Regulation 7(1)(a)(xv)](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM204054)
+#### Regulation 7(1)(a)(xv)
 
 Insert “buried, cremated, or otherwise” after “was”.
 
 <a id="DLM1250757"></a>
 
-#### [Regulation 7(1)(c)(iv)](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM204054)
+#### Regulation 7(1)(c)(iv)
 
 Insert “buried, cremated, or otherwise” after “was”.
 
 <a id="DLM1049047"></a>
 
-#### Heading above [regulation 9](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM204069)
+#### Heading above regulation 9
 
 Revoke.
 
 <a id="DLM1049048"></a>
 
-#### [Regulation 9](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM204069)
+#### Regulation 9
 
 Revoke and substitute:
 
@@ -1878,7 +1878,7 @@ Revoke and substitute:
 
 <a id="DLM1049050"></a>
 
-#### [Schedule](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM204070)
+#### Schedule
 
 Revoke.
 
@@ -1896,7 +1896,7 @@ Revoke.
 
 <a id="DLM1049053"></a>
 
-#### [Births and Deaths Registration (Forms) Regulations 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1953/69-births-and-deaths-registration-forms-regulations-1953.md) (SR 1953/69)
+#### Births and Deaths Registration (Forms) Regulations 1953 (SR 1953/69)
 
 Revoke.
 
@@ -1952,7 +1952,7 @@ Item relating to Births, Deaths, and Marriages Registration Act 1995 in [Schedul
 
 |  |  |
 | --- | --- |
-| Births, Deaths, Marriages, and Relationships Registration Act 1995 | Sections 5, 7(2), 8,  21B, 24, 25, 34, 36, 48(3), 50, 53, 56, 58, 62A, and 62C |
+| Births, Deaths, Marriages, and Relationships Registration Act 1995 | Sections 5, 7(2), 8, 21B, 24, 25, 34, 36, 48(3), 50, 53, 56, 58, 62A, and 62C |
 
 <a id="DLM1049061"></a>
 
@@ -1990,20 +1990,22 @@ Item relating to Births, Deaths, and Marriages Registration Act 1995 in [Schedul
 
 [Regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md): omit “of Births and Deaths” and substitute “(within the meaning of section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995)”.
 
-**Legislative history**
+**Notes**
 
-2007-02-20 Introduction (Bill 98–1)
+### 1 General
 
-2007-03-01 First reading and referral to Government Administration Committee
+This is a consolidation of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2007-11-23 Reported from Government Administration Committee
+### 2 Legal status
 
-2008-05-13 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2008-05-20 Committee of the whole House (Bill 98–2)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2008-07-22 Third reading
+### 3 Editorial and format changes
 
-2008-07-24 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Department of Internal Affairs.
+### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 146](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326400)
