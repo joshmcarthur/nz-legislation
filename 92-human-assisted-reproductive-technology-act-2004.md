@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 15 June 2023
 
 **Assent:** 21 November 2004
 
@@ -151,9 +151,9 @@ In this Act, unless the context otherwise requires,—
 - (a) means a person who, in the course of a business (whether or not carried on with a view to making a profit), performs, or arranges the performance of, services in which donated embryos or donated cells are used; and
 - (b) includes a successor provider
 
-**Registrar-General** means the person for the time being appointed to that office under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**Registrar-General** means the person for the time being appointed to that office under [section 124(1)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273773) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
-**still-born child** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**still-born child** has the meaning given to it by [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **successor provider** means the successor, receiver, or liquidator of any provider or successor provider
 
@@ -164,8 +164,8 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 5 **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 5 **Registrar-General**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 5 **still-born child**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 5 **Registrar-General**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Section 5 **still-born child**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -2010,6 +2010,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
@@ -2023,8 +2025,6 @@ Search and Surveillance Act 2012 (2012 No 24): [section 257](../2012/24-search-a
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Human Assisted Reproductive Technology (Storage) Amendment Act 2010](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM2398900) (2010 No 117)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Human Tissue Act 2008 (2008 No 28): [section 91(2)](../2008/28-human-tissue-act-2008.md#DLM1154309)
 
