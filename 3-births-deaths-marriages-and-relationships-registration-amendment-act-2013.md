@@ -9,11 +9,25 @@ assent: "2013-02-26"
 
 # Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/3/en/2013-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/3/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 June 2023
 
 **Assent:** 26 February 2013
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013: repealed, on 15 June 2023, pursuant to [section 146](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326400) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -73,12 +87,22 @@ The following section is inserted after [section 78A](https://github.com/joshmca
 >
 > **non-disclosure direction** means a direction made by the Registrar-General on a request under section 75A(2)(b) that a person's birth information, marriage information, civil union information, or name change information not be disclosed to the public.
 
-**Legislative history**
+**Notes**
 
-2013-02-19 Divided from Privacy (Information Sharing) Bill (Bill 318–2) by committee of the whole House as Bill 318–3C
+### 1 General
 
-2013-02-21 Third reading
+This is a consolidation of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2013-02-26 Royal assent
+### 2 Legal status
 
-This Act is administered by the Department of Internal Affairs.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 146](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326400)
