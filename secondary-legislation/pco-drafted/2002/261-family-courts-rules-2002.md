@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 15 June 2023
 
 **Former title:** Family Courts Rules 2002
 
@@ -206,7 +206,7 @@ A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014
 
 (1) [Part 5](#DLM147518) contains no rules that apply to proceedings to be brought under the following family law Acts:
 
-- (a) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+- (a) [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500):
 - (ab) [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384):
 - (b) [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467):
 - (c) [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027).
@@ -215,6 +215,7 @@ A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014
 
 <details><summary>Amendment history</summary>
 
+- Rule 7(1)(a): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Rule 7(1)(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Rule 7(1)(ab): inserted, on 26 April 2005, by [section 46](../../../act/public/2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 
@@ -798,7 +799,7 @@ Every document or form to be filed must comply with applicable requirements stat
 
 (2) Subclause (1) does not apply to the following appeals and applications (which must each be filed or made in the office of the court nearest the Registrar-General's office):
 
-- (a) appeals to the office of the court under section [15A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), or [section 18(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995:
+- (a) appeals to the office of the court under [section 30](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7356028) of the Births, Deaths, Marriages, and Relationships Registration Act 2021:
 - (b) applications to the office of the court under [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act.
 
 (3) [Part 5](#DLM147518) contains special rules about the proper office of the court for the following applications:
@@ -817,8 +818,8 @@ Every document or form to be filed must comply with applicable requirements stat
 - Rule 28(1)(b): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 28(1)(c): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 28(2): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 28(2)(a): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Rule 28(2)(a): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 28(2)(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Rule 28(2)(b): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 28(3): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 28(3)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -1006,15 +1007,14 @@ However, [rule 36](#DLM144700) is modified by special rules in [Part 5](#DLM1475
 
 If an application is made under one of the following family law Acts, [rule 36](#DLM144700) is subject to provisions in that Act that affect who must be served with the application:
 
-- (a) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (*see*, for example, [sections 15A(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [18(7)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [85(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act):
+- (a) [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500) (*see*, for example, [sections 30(2)(a)](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7356028) and [133(3)(a)](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273783) of that Act):
 - (ab) *\[Revoked\]*
 - (b) [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467) (*see*, for example, [section 10(1)](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM435301) of that Act):
 - (c) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Rule 38(a): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
-- Rule 38(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Rule 38(a): replaced, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Rule 38(ab): revoked, on 14 August 2018, by [section 40](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26402) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Rule 38(c): revoked, on 14 August 2018, by [section 40](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26402) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
@@ -3376,7 +3376,7 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 (4) The Acts referred to in subclause (1) are the—
 
 - (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660):
-- (b) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+- (b) [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500):
 - (c) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
 - (d) [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (e) [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467):
@@ -3398,6 +3398,7 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - Rule 130: replaced, on 1 July 2014, by [rule 12](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095323) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 130 heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 130(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 130(4)(b): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Rule 130(4)(d): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 130(4)(f): amended, on 1 July 2019, by [rule 33](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194004) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 130(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -10622,7 +10623,7 @@ SR 1996/148 [r 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 425 Transfer of adoption records
 
-(1) The Minister of Justice may give written notice to a Registrar requiring the Registrar to transfer adoption records to the Registrar-General appointed under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md).
+(1) The Minister of Justice may give written notice to a Registrar requiring the Registrar to transfer adoption records to the Registrar-General appointed under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500).
 
 (2) A Registrar who receives a notice under subclause (1) must deliver the records to the Registrar-General without delay.
 
@@ -10632,6 +10633,7 @@ SR 1959/109 [r 5](../1959/109-adoption-regulations-1959.md#DLM13665)
 
 <details><summary>Amendment history</summary>
 
+- Rule 425(1): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Rule 425(1): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -12362,7 +12364,7 @@ Signature of applicant:
 
 We (*or* I), \[*full name(s)*\], of \[*address*\], \[*occupation*\], the parents (*or* the mother *or* the father *or* the guardian) of \[*full name*\], a \[*sex*\] child, born at \[*place*\] on \[*date*\], consent to an order being made for the adoption of that child by \[*full name*\], of \[*address*\], \[*occupation*\], \*and \[*full name*\], \[*address*\], \[*occupation*\], his (*or* her) spouse.
 
-\*\[*If required under [rule 245(1)(a)](#DLM147531),*\] a copy of the entry in the register of births relating to the said child is annexed.\]
+\*\[*If required under [rule 245(1)(a)](#DLM147531),*\] a copy of the entry in the birth record relating to the said child is annexed.\]
 
 |  |
 | --- |
@@ -12400,6 +12402,7 @@ I certify that, before \[*full name(s)*\] signed the consent set out above, I fu
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form A 4: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Schedule 2 form A 4: amended, on 19 August 2013, by [rule 4(2)](../2013/300-family-courts-amendment-rules-no-2-2013.md#DLM5350808) of the Family Courts Amendment Rules (No 2) 2013 (SR 2013/300).
 - Schedule 2 form A 4: amended, on 1 July 2005, by [rule 32(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 2 form A 4: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -22814,7 +22817,7 @@ Any money that is not forfeited by a direction of the court will be refunded to 
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 19 September 2002.
 
@@ -22904,6 +22907,8 @@ Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [section 80](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS687671)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 [Family Court Amendment Rules (No 2) 2020](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362114) (LI 2020/150)
 
