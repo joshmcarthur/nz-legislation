@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2023
+**Version as at:** 15 June 2023
 
 **Assent:** 17 August 1993
 
@@ -242,7 +242,7 @@ This Act may be cited as the Electoral Act 1993.
 
 **Registrar**, in relation to any district, means the Registrar of Electors appointed for that district under [section 22](#DLM308175); and includes his or her deputy
 
-**Registrar of Births and Deaths** means Registrar within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**Registrar of Births and Deaths** means Registrar within the meaning of [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **regulated period** has the meaning given to it by—
 
@@ -363,7 +363,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **public servant** paragraph (bb): inserted, on 1 October 2010, by [section 5(5)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **public servant** paragraph (d)(i): amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 3(1) **Registrar of Births and Deaths**: inserted, on 28 July 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
-- Section 3(1) **Registrar of Births and Deaths**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 3(1) **Registrar of Births and Deaths**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 3(1) **regulated period**: replaced, on 1 January 2023, by [section 23](../2022/80-electoral-amendment-act-2022.md#LMS722447) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 3(1) **representative**: inserted, on 25 March 2014, by [section 4](../2014/8-electoral-amendment-act-2014.md#DLM5559714) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **Returning Officer**: substituted, on 28 February 2002, by [section 3(6)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -4064,9 +4064,9 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 
 #### 92 Notification of death of registered elector
 
-(1) The Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 must, as soon as is reasonably practicable after the registration of the death of any person of or over the age of 17 years, notify the information described in subsection (2) to the Electoral Commission.
+(1) The Registrar-General appointed under [section 124(1)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273773) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 must, as soon as is reasonably practicable after the registration of the death of any person of or over the age of 17 years, notify the information described in subsection (2) to the Electoral Commission.
 
-(2) The information referred to in subsection (1) is the fact of the death, together with any particulars known to the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 that may be required to enable the Electoral Commission—
+(2) The information referred to in subsection (1) is the fact of the death, together with any particulars known to the Registrar-General appointed under [section 124(1)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273773) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 that may be required to enable the Electoral Commission—
 
 - (a) to determine the electoral district in which the deceased person resided; and
 - (b) to take appropriate steps in relation to the roll and other records.
@@ -4074,8 +4074,10 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 <details><summary>Amendment history</summary>
 
 - Section 92: substituted, on 18 March 2002, by [section 28(1)](../2002/1-electoral-amendment-act-2002.md#DLM130245) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 92(1): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 92(1): amended, on 1 July 2012, by [section 52(16)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 92(1): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 92(2): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 92(2): amended, on 1 July 2012, by [section 52(5)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 92(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 92(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -4095,9 +4097,9 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 
 #### 93 Notification of marriages and civil unions
 
-(1) In this section, **Registrar-General** means the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+(1) In this section, **Registrar-General** means the Registrar-General appointed under [section 124(1)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273773) of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
-(2) As soon as is reasonably practicable after the registration of a marriage under [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, or the registration of a civil union under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act, the Registrar-General must provide to the Electoral Commission the following information in respect of each of the parties to the marriage or civil union:
+(2) As soon as is reasonably practicable after the registration of a marriage or a civil union under [subpart 5](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326341) of Part 2 of the Births, Deaths, Marriages, and Relationships Registration Act 2021, the Registrar-General must provide to the Electoral Commission the following information in respect of each of the parties to the marriage or civil union:
 
 - (a) full name:
 - (b) date of birth:
@@ -4119,6 +4121,8 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 <details><summary>Amendment history</summary>
 
 - Section 93: substituted, on 7 July 2010, by [section 4](../2010/63-electoral-amendment-act-2010.md#DLM3041905) of the Electoral Amendment Act 2010 (2010 No 63).
+- Section 93(1): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Section 93(2): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 93(2): amended, on 1 July 2012, by [section 52(17)(i)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 93(4): amended, on 1 July 2012, by [section 52(17)(i)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
@@ -4136,9 +4140,9 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 
 #### 94 Notification of change of name
 
-(1) This section applies if a person registers a change of his or her name under [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+(1) This section applies if a person registers a change of his or her name under [section 69 or 70](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#LMS53760) of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
-(2) The Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 must provide to the Electoral Commission the following information for the purposes of determining whether any change is required to the name and address under which that person is registered on the roll:
+(2) The Registrar-General appointed under [section 124(1)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273773) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 must provide to the Electoral Commission the following information for the purposes of determining whether any change is required to the name and address under which that person is registered on the roll:
 
 - (a) the old name and the new name of the person; and
 - (b) the person’s date of birth; and
@@ -4147,7 +4151,8 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 <details><summary>Amendment history</summary>
 
 - Section 94: substituted, on 18 March 2002, by [section 28(1)](../2002/1-electoral-amendment-act-2002.md#DLM130245) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 94(1): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 94(1): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Section 94(2): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 94(2): amended, on 1 July 2012, by [section 52(17)(j)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 94(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -6151,10 +6156,10 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 (2) Subject to the concurrence of the Electoral Commission, the Returning Officer shall not accept the nomination of any constituency candidate if the Returning Officer is not satisfied, by such evidence (if any) as the Returning Officer requires, that the name under which the candidate is nominated is—
 
-- (a) the name under which the candidate’s birth was registered, with any alteration or addition made thereto under [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 or an earlier corresponding provision; or
+- (a) the name under which the candidate’s birth was registered, with any alteration or addition made to it under [section 67](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273644) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (or an earlier corresponding provision); or
 - (b) in the case of a person who has been adopted, the name conferred on that person by the adoption order; or
 - (c) the name by which the candidate was commonly known throughout the period of 12 months ending with the day on which the nomination paper is lodged with the Returning Officer; or
-- (d) the name which was adopted by the candidate through a name change registered under [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (or an earlier corresponding provision) before the period of 12 months ending with the day on which the nomination paper is lodged with the Returning Officer and which was used by the candidate throughout that period.
+- (d) the name which was adopted by the candidate through a name change registered under [section 71](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273646) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (or an earlier corresponding provision) before the period of 12 months ending with the day on which the nomination paper is lodged with the Returning Officer and which was used by the candidate throughout that period.
 
 (3) Despite anything in subsection (2), in applying that subsection in the case of any constituency candidate who is, or has been, married to, or in a civil union with, another person, the other person’s surname may be substituted for the candidate’s surname in any of the cases specified in paragraphs (a) to (d) of that subsection, unless, if the other person were nominated as a constituency candidate under that surname, the Returning Officer would be required to reject his or her nomination under the provisions of that subsection.
 
@@ -6173,9 +6178,10 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 - Section 145(1): amended, on 21 March 2017, by [section 71](../2017/9-electoral-amendment-act-2017.md#DLM6963837) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 145(1)(ca): repealed, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 145(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 145(2)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 145(2)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 145(2)(a): amended, on 1 September 1995, pursuant to [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
 - Section 145(2)(d): substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 145(2)(d): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 145(3): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 145(4): repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 145(5): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -15199,6 +15205,8 @@ Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-
 [Electoral (Expenditure Limit) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) (SL 2022/153)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57) [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
