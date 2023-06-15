@@ -9,11 +9,21 @@ assent: "2001-09-26"
 
 # Births, Deaths, and Marriages Registration Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/56/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/56/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 June 2023
 
 **Assent:** 26 September 2001
 
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
 This Act is administered in the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Births, Deaths, and Marriages Registration Amendment Act 2001: repealed, on 15 June 2023, pursuant to [section 146](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326400) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,9 +43,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <a id="DLM110961"></a>
 
-#### 3 New section [78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) inserted
+#### 3 New section 78A inserted
 
-The principal Act is amended by inserting, after section [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), the following section:
+The principal Act is amended by inserting, after [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), the following section:
 
 > #### 78A Disclosure of birth information, death information, and marriage information to certain specified agencies for certain purposes
 >
@@ -51,15 +61,15 @@ The principal Act is amended by inserting, after section [78](https://github.com
 
 <a id="DLM110964"></a>
 
-#### 4 New Schedule [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) inserted
+#### 4 New Schedule 1A inserted
 
-The principal Act is amended by inserting, before Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), the Schedule [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) set out in the [Schedule](#DLM110965).
+The principal Act is amended by inserting, before [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), the Schedule 1A set out in the [Schedule](#DLM110965).
 
 <a id="DLM110965"></a>
 
-## Schedule New Schedule [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) inserted in [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+## Schedule New Schedule 1A inserted in Births, Deaths, and Marriages Registration Act 1995
 
-s 4
+[s 4](#DLM110964)
 
 > ## Schedule 1A Disclosure of information to specified agencies
 >
@@ -80,8 +90,16 @@ s 4
 > |  | Death information | To identify deceased holders of limited term permits or visas |
 > | Department of Work and Income | Birth information, marriage information, and death information | To verify a person's eligibility or continuing eligibility for benefits, war pensions, grants, loans, or allowances |
 
-**Legislative history**
+**Consolidation notes**
 
-20 September 2001 Divided from Statutes Amendment Bill (Bill 97-2), third reading
+### 1 General
 
-26 September 2001 Royal assent
+This is a consolidation of the Births, Deaths, and Marriages Registration Amendment Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 146](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326400)
