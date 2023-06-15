@@ -9,11 +9,25 @@ assent: "2010-07-06"
 
 # Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/49/en/2010-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/49/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 June 2023
 
 **Assent:** 6 July 2010
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010: repealed, on 15 June 2023, pursuant to [section 146](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326400) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -61,8 +75,6 @@ The definition of **delivery** in [section 2](https://github.com/joshmcarthur/nz
 >   - (i) he or she is overseas; and
 >   - (ii) he or she cannot be contacted within a period of time that is reasonable in the circumstances; or
 
-.
-
 <a id="DLM3040109"></a>
 
 #### 7 Record of citizenship
@@ -72,8 +84,6 @@ The definition of **delivery** in [section 2](https://github.com/joshmcarthur/nz
 (2) [Section 12A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) is amended by repealing paragraph (b) and substituting the following paragraph:
 
 > - (b) any birth information registered under this Act or a former Act about the parents or parent of the person:
-
-.
 
 <a id="DLM3040110"></a>
 
@@ -105,10 +115,22 @@ The definition of **delivery** in [section 2](https://github.com/joshmcarthur/nz
 
 [Section 76(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) is amended by omitting “section 11(4)(b)” in each place where it appears and substituting in each case “section 11(4)(a)”.
 
-**Legislative history**
+**Notes**
 
-2010-06-29 Divided from Statutes Amendment Bill by committee of the whole House, third reading
+### 1 General
 
-2010-07-06 Royal assent
+This is a consolidation of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Department of Internal Affairs.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 146](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326400)
