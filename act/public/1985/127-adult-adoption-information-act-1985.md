@@ -9,9 +9,9 @@ assent: "1985-09-13"
 
 # Adult Adoption Information Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/127-adult-adoption-information-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/127-adult-adoption-information-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/127-adult-adoption-information-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/127/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/127-adult-adoption-information-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/127-adult-adoption-information-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/127-adult-adoption-information-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/127/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 June 2023
 
 **Assent:** 13 September 1985
 
@@ -43,7 +43,7 @@ In this Act, unless the context otherwise requires,—
 
 **adopted person** means a person in respect of whom an adoption order has at any time been made; and **adopted** has a corresponding meaning
 
-**adoption order** means an adoption order made under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) or any corresponding former enactment; and includes an instrument details of which have been registered under section 21A of the Births and Deaths Registration Act 1951 or [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**adoption order** means an adoption order made under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) or any corresponding former enactment; and includes an instrument details of which have been registered under section 21A of the Births and Deaths Registration Act 1951 or [section 33](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273651) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **adoptive parent**, in relation to any other person, means a person who has at any time, either alone or pursuant to an application made jointly with a spouse, adopted that other person under an adoption order; but no person shall be an adoptive parent by reason only of—
 
@@ -64,21 +64,24 @@ In this Act, unless the context otherwise requires,—
 
 **identifying information**, in relation to any person, means that person's name or address; and includes any information that is likely to enable any other person to ascertain that person's name or address
 
-**original birth certificate**, in relation to any person, means a birth certificate (within the meaning of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)) containing information recorded under that Act or a former Act (within the meaning of that Act) relating to the person's birth, bearing on its face the words “ISSUED FOR THE PURPOSES OF THE ADULT ADOPTION INFORMATION ACT 1985”; and includes any such certificate from which there have been omitted, in accordance with this Act, any details relating to either or both of the person's birth parents
+**original birth certificate**, in relation to any person, means a birth certificate (within the meaning of the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500)) containing information recorded under that Act or a former Act (within the meaning of that Act) relating to the person's birth, bearing on its face the words “ISSUED FOR THE PURPOSES OF THE ADULT ADOPTION INFORMATION ACT 1985”; and includes any such certificate from which there have been omitted, in accordance with this Act, any details relating to either or both of the person's birth parents
 
-**Registrar-General** means the Registrar-General appointed under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+**Registrar-General** means the Registrar-General appointed under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500)
 
 **social worker** means a social worker employed in the Department; and, in relation to any matter undertaken by one social worker, includes any other social worker dealing with that matter.
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **adoption order**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 2 **adoption order**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **chief executive**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **Department**: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **Department**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2 **Director-General**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **original birth certificate**: substituted, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- Section 2 **original birth certificate**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 2 **original birth certificate**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 **Registrar-General**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 2 **Registrar-General**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **social worker**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2 **social worker**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -143,9 +146,9 @@ paragraphs (b) and (c) of subsection (1) shall apply to any application under th
 
 #### 5 Certificates for persons adopted before commencement of Act
 
-(1) The Registrar-General shall inform every applicant to whom this subsection is applied by [section 4(1)(b)](#DLM80556) of the existence, effect, and date of expiry of the endorsements concerned, and, notwithstanding section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, shall send the applicant an original birth certificate from which there have been removed all details relating to the applicant's birth parents, and every reference to any surname registered for the applicant.
+(1) The Registrar-General shall inform every applicant to whom this subsection is applied by [section 4(1)(b)](#DLM80556) of the existence, effect, and date of expiry of the endorsements concerned, and, notwithstanding [section 83](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7357053) of the Births, Deaths, Marriages, and Relationships Registration Act 2021, shall send the applicant an original birth certificate from which there have been removed all details relating to the applicant's birth parents, and every reference to any surname registered for the applicant.
 
-(2) Notwithstanding section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, but subject to subsection (3), the following provisions shall apply to every application under [section 4(1)](#DLM80556) made by an applicant to whom this subsection is applied by section 4(1)(c):
+(2) Notwithstanding [section 83](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7357053) of the Births, Deaths, Marriages, and Relationships Registration Act 2021, but subject to subsection (3), the following provisions shall apply to every application under [section 4(1)](#DLM80556) made by an applicant to whom this subsection is applied by section 4(1)(c):
 
 - (a) the Registrar-General shall notify the applicant in writing,—
   - (i) if the applicant lives within New Zealand, of the counselling available in the area in which the applicant lives, from social workers and approved persons and organisations; and
@@ -171,9 +174,9 @@ paragraphs (b) and (c) of subsection (1) shall apply to any application under th
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 5(1): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 5(1): amended, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
-- Section 5(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 5(2): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 5(2)(d): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 5(4): added, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
 
@@ -183,7 +186,7 @@ paragraphs (b) and (c) of subsection (1) shall apply to any application under th
 
 #### 6 Certificates for persons adopted after commencement of Act
 
-Notwithstanding [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, the following provisions shall apply to every application under [section 4(1)](#DLM80556) by an applicant to whom this section is applied by section 4(1)(d):
+Notwithstanding [section 83](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7357053) of the Births, Deaths, Marriages, and Relationships Registration Act 2021, the following provisions shall apply to every application under [section 4(1)](#DLM80556) by an applicant to whom this section is applied by section 4(1)(d):
 
 - (a) the Registrar-General shall notify the applicant in writing—
   - (i) of the counselling available in the area in which the applicant lives, from social workers and approved persons and organisations; and
@@ -204,7 +207,7 @@ as the case requires; and the applicant shall be entitled to uplift it at any re
 
 <details><summary>Amendment history</summary>
 
-- Section 6: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 6: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -342,7 +345,7 @@ may give the chief executive notice in writing to that effect, specifying the in
 
 (4) A social worker may produce a notice under subsection (2) or subsection (3)—
 
-- (a) to the Registrar-General; and in that case, notwithstanding [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, the social worker shall be entitled to obtain an original birth certificate of the adopted person concerned:
+- (a) to the Registrar-General; and in that case, notwithstanding [section 83](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7357053) of the Births, Deaths, Marriages, and Relationships Registration Act 2021, the social worker shall be entitled to obtain an original birth certificate of the adopted person concerned:
 - (b) to the Registrar of the court where the court file relating to the adoption concerned is held; and in that case the social worker shall be entitled to search, inspect, and take a copy of any document on the file concerned.
 
 (5) A social worker may disclose to the doctor concerned (in the case of a notice under subsection (2)) or the doctor of any unknown relative (in the case of a notice under subsection (3)) any information whatsoever (not being identifying information) relevant to the medical or genetic history of the patient or relative concerned.
@@ -354,8 +357,7 @@ may give the chief executive notice in writing to that effect, specifying the in
 - Section 11(1) **doctor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 11(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 11(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 11(4)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 11(4)(a): amended, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- Section 11(4)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57)
 
 </details>
 
@@ -478,6 +480,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
