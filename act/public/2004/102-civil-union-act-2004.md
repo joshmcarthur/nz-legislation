@@ -9,9 +9,9 @@ assent: "2004-12-13"
 
 # Civil Union Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/102-civil-union-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/102-civil-union-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/102-civil-union-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/102/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/102-civil-union-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/102-civil-union-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/102-civil-union-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/102/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 June 2023
 
 **Assent:** 13 December 2004
 
@@ -61,14 +61,14 @@ In this Act, unless the context otherwise requires,—
 
 **prohibited degrees of civil union** means the degrees of relationship set out in [Schedule 2](#DLM323488)
 
-**Registrar** and **Registrar-General** have the meanings given in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+**Registrar** and **Registrar-General** have the meanings given in [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
 1955 No 92 [s 2](../1955/92-marriage-act-1955.md#DLM292034)
 
 <details><summary>Amendment history</summary>
 
 - Section 3 **guardian**: amended, on 1 July 2005, by [section 151](90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 3 **Registrar** and **Registrar-General**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 3 **Registrar** and **Registrar-General**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -84,7 +84,7 @@ In this Act, unless the context otherwise requires,—
 
 (2) A civil union may be solemnised by a Registrar or, if a Registrar has issued a licence, by a civil union celebrant or an exempt body.
 
-(3) After a civil union is solemnised, it is registered as a civil union under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+(3) After a civil union is solemnised, it is registered as a civil union under [subpart 5 of Part 2](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326341) of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
 (4) The dissolution of a civil union is governed by the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722).
 
@@ -92,7 +92,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 4(3): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 4(3): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -185,7 +185,7 @@ Two people who are within the prohibited degrees of civil union, as set out in [
 
 (2A) The information in subsection (2) may be verified—
 
-- (a) electronically in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995); or
+- (a) electronically in a manner specified by the Registrar-General (*see also* [section 128](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7246300) of the Births, Deaths, Marriages, and Relationships Registration Act 2021); or
 - (b) by the person giving notice appearing personally before the Registrar and making a statutory declaration.
 
 (3) However, if the 2 parties to an intended civil union are ordinarily resident outside New Zealand, the requirements of subsections (1) and (2A)(b) are satisfied if—
@@ -203,6 +203,7 @@ Two people who are within the prohibited degrees of civil union, as set out in [
 - Section 11(1): amended, on 16 December 2017, by [section 14(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962134) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 11(2): replaced, on 16 December 2017, by [section 14(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962134) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 11(2A): inserted, on 16 December 2017, by [section 14(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962134) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 11(2A)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 11(3): amended, on 16 December 2017, by [section 14(4)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962134) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 11(3)(a): amended, on 16 December 2017, by [section 14(5)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962134) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
@@ -275,13 +276,13 @@ A licence authorises, but does not oblige, a civil union celebrant or an exempt 
 - (a) names both parties; and
 - (b) acknowledges that they are freely joining in a civil union with each other.
 
-(3) The celebrant must, under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, take all reasonable steps to ensure that the civil union is registered under that Act.
+(3) The celebrant must, under [section 53](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273691) of the Births, Deaths, Marriages, and Relationships Registration Act 2021, take all reasonable steps to ensure that the civil union is registered under that Act.
 
 1955 No 92 [s 31(1), (2), (3)](../1955/92-marriage-act-1955.md#DLM292325)
 
 <details><summary>Amendment history</summary>
 
-- Section 15(3): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 15(3): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -291,13 +292,13 @@ A licence authorises, but does not oblige, a civil union celebrant or an exempt 
 
 (1) A civil union may be solemnised by an exempt body if it is solemnised in accordance with the rules and procedures of the body as most recently notified to the Registrar-General in accordance with [Schedule 1](#DLM323484).
 
-(2) When a civil union is solemnised by an exempt body, the obligations imposed on civil union celebrants by [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 must be performed by the person or office holder, or in the manner, as set out in the rules and procedures of the exempt body that have been most recently notified to the Registrar-General in accordance with [Schedule 1](#DLM323484).
+(2) When a civil union is solemnised by an exempt body, the obligations imposed on civil union celebrants by [section 53](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273691) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 must be performed by the person or office holder, or in the manner, as set out in the rules and procedures of the exempt body that have been most recently notified to the Registrar-General in accordance with [Schedule 1](#DLM323484).
 
 1955 No 92 [ss 31(4), (5)](../1955/92-marriage-act-1955.md#DLM292325), [32](../1955/92-marriage-act-1955.md#DLM292333), [32A](../1955/92-marriage-act-1955.md#DLM292337)
 
 <details><summary>Amendment history</summary>
 
-- Section 16(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 16(2): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -510,7 +511,7 @@ The purpose of [section 18](#DLM323429) is to allow couples who are married or i
 (2) The Registrar-General may appoint a person as a civil union celebrant if the person has paid any prescribed application fee and the Registrar-General is satisfied that—
 
 - (a) the person is of good character; and
-- (b) the person will conscientiously perform the duties of a civil union celebrant under this Act and under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md); and
+- (b) the person will conscientiously perform the duties of a civil union celebrant under this Act and under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500); and
 - (c) it is in the interests of the public generally, or of a particular community (whether defined by geography, interest, belief, or some other factor) that the person be appointed as a civil union celebrant.
 
 (3) The Registrar-General must give notice in the *Gazette* of the name of every person who is appointed or reappointed as a civil union celebrant.
@@ -519,6 +520,7 @@ The purpose of [section 18](#DLM323429) is to allow couples who are married or i
 
 <details><summary>Amendment history</summary>
 
+- Section 26(2)(b): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 26(2)(b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -859,9 +861,9 @@ Consents given under [section 19](#DLM323431) or [20](#DLM323432) before the com
 (3) The application must be—
 
 - (a) signed by at least 10 members of the body who are of or over the age of 16, each of whom must state his or her age and address; or
-- (b) approved electronically by, or on behalf of, at least 10 members of the body who are of or over the age of 16 in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+- (b) approved electronically by, or on behalf of, at least 10 members of the body who are of or over the age of 16 in a manner specified by the Registrar-General (*see also* [section 128](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7246300) of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
-(3A) A person who is not a member of the organisation must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to an application signed under subsection (3)(a) are who they claim to be and are members of the body (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+(3A) A person who is not a member of the organisation must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to an application signed under subsection (3)(a) are who they claim to be and are members of the body (*see also* [section 128](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7246300) of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
 <details><summary>Amendment history</summary>
 
@@ -869,7 +871,9 @@ Consents given under [section 19](#DLM323431) or [20](#DLM323432) before the com
 - Schedule 1 clause 1(2)(e): amended, on 16 December 2017, by [section 17(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962137) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Schedule 1 clause 1(2)(f): inserted, on 16 December 2017, by [section 17(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962137) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Schedule 1 clause 1(3): replaced, on 16 December 2017, by [section 17(4)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962137) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Schedule 1 clause 1(3)(b): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Schedule 1 clause 1(3A): inserted, on 16 December 2017, by [section 17(4)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962137) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Schedule 1 clause 1(3A): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -1048,6 +1052,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
