@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 15 June 2023
 
 **Assent:** 18 December 1991
 
@@ -467,7 +467,7 @@ child support may not be sought in respect of the child in relation to any perio
 
 (1) For the purposes of this Act, a person is a **parent** of a child if—
 
-- (a) the person's name is entered in the Register of Births pursuant to the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), or is entered in a register of births or parentage information kept under the law of any overseas jurisdiction, as a parent of the child; or
+- (a) the person's name is entered in the child’s birth record under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500), or is entered in a register of births or parentage information kept under the law of any overseas jurisdiction, as a parent of the child; or
 - (b) the person is or was a party to a legal marriage and the child was conceived by or born to the person, or the other party to the marriage, during the legal marriage; or
 - (c) the person adopted the child under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) or under an adoption to which [section 17](../1955/93-adoption-act-1955.md#DLM293196) of that Act applies and that adoption order has not been discharged; or
 - (d) a New Zealand court, or a court or public authority of any overseas jurisdiction, has at any time found that the person is a parent of the child, and the finding has not been cancelled or set aside; or
@@ -499,7 +499,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 7(1)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 7(1)(a): amended, on 26 September 2006, by [section 5(1)](../2006/42-child-support-amendment-act-2006.md#DLM380679) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 7(1)(d): amended, on 26 September 2006, by [section 5(1)](../2006/42-child-support-amendment-act-2006.md#DLM380679) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 7(1)(e): amended, on 26 September 2006, by [section 5(2)](../2006/42-child-support-amendment-act-2006.md#DLM380679) of the Child Support Amendment Act 2006 (2006 No 42).
@@ -11203,6 +11203,8 @@ Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [sections 234–244](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544261)
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
+
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [Part 2](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496048)
@@ -11266,8 +11268,6 @@ Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.
 [Child Support Amendment Act 2008](../2008/75-child-support-amendment-act-2008.md#DLM1301670) (2008 No 75)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
