@@ -10,9 +10,9 @@ gazetted: "2019-05-16"
 
 # Family Violence Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/96/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/96/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 15 June 2023
 
 Patsy Reddy, Governor-General
 
@@ -183,13 +183,19 @@ In this regulation and [regulations 12 to 24](#LMS194780) and [Schedule 4](#LMS1
 - (a) has the same meaning as in [section 8](../../../act/public/2018/46-family-violence-act-2018.md#LMS112963) of the Act; and
 - (b) includes any order that is deemed by [clause 3](../../../act/public/2018/46-family-violence-act-2018.md#LMS45618) of Schedule 1 of the Act to be a protection order
 
-**Registrar-General** means the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**Registrar-General** means the Registrar-General appointed under [section 124(1)](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273773) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **Registrar-General of Land** has the meaning given to Registrar in [section 5(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017
 
 **working day**, in relation to an agency, means any day of the week on which an office of the agency is open for business.
 
 SR 1998/342 [r 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 **Registrar-General**: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="LMS194780"></a>
 
@@ -290,9 +296,15 @@ SR 1998/342 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) If, under [section 239](../../../act/public/2018/46-family-violence-act-2018.md#LMS113368) of the Act, the person on whose application a direction was made or a Registrar notifies an agency that the protection order to which the direction relates has been discharged, the direction ceases to be in force on the expiry of 5 working days after the date on which the agency receives that notification.
 
-(2) Despite subclause (1), if a direction relates to any public register maintained under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), the direction ceases to be in force on the expiry of 10 working days after the date on which the agency responsible for administering that public register receives notification in accordance with [section 239](../../../act/public/2018/46-family-violence-act-2018.md#LMS113368) of the Act.
+(2) Despite subclause (1), if a direction relates to any public register maintained under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500), the direction ceases to be in force on the expiry of 10 working days after the date on which the agency responsible for administering that public register receives notification in accordance with [section 239](../../../act/public/2018/46-family-violence-act-2018.md#LMS113368) of the Act.
 
 SR 1998/342 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(2): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="LMS194788"></a>
 
@@ -323,17 +335,19 @@ SR 1998/342 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 22 Effect of direction on indexes provided by Registrar-General
 
-(1) Even though a direction is in force in respect of relevant information included on a public register maintained under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), nothing in [section 235](../../../act/public/2018/46-family-violence-act-2018.md#LMS113363) of the Act applies to the inclusion of that information in an index provided by the Registrar-General before the commencement, on 24 January 2009, of [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008.
+<details><summary>Amendment history</summary>
 
-(2) A notice given by the Registrar-General under [regulation 16(b)](#LMS194784) must include information about any index that was kept by the Registrar-General before the commencement, on 24 January 2009, of [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 and that includes relevant information, including the type of relevant information the index contains and the availability of access to the register by the public.
+- Regulation 22: revoked, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
-SR 1998/342 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md)
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS194791"></a>
 
-#### 23 Disclosure of information under Births, Deaths, Marriages, and Relationships Registration Act 1995 for administration of estates
+#### 23 Disclosure of information under Births, Deaths, Marriages, and Relationships Registration Act 2021 for administration of estates
 
-(1) If a direction is made, nothing in [Part 9](../../../act/public/2018/46-family-violence-act-2018.md#LMS112997) of the Act or in [regulations 11 to 24](#LMS194779) prevents the Registrar-General from permitting a person to inspect any document containing information to which [section 76(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [77(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 applies, or from providing any person with a printout or copy of the document or a printout of the information, if the Registrar-General is satisfied that—
+(1) If a direction is made, nothing in [Part 9](../../../act/public/2018/46-family-violence-act-2018.md#LMS112997) of the Act or in [regulations 11 to 24](#LMS194779) prevents the Registrar-General from permitting a person to inspect any document containing restricted adoption information or restricted sex information (as those terms are defined in [section 4](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021), or from providing any person with a printout or copy of the document or a printout of the information, if the Registrar-General is satisfied that—
 
 - (a) the person wishes to inspect the document or have the printout or copy for a purpose in connection with the administration of an estate or trust; and
 - (b) the person is executor, administrator, or trustee of the estate or trust; and
@@ -344,6 +358,13 @@ SR 1998/342 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (3) Despite subclause (2), if it is not practicable to give notice under that subclause before disclosure of the relevant information, then the Registrar-General must give that notice as soon as practicable after disclosure of that information.
 
 SR 1998/342 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23 heading: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Regulation 23(1): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="LMS194792"></a>
 
@@ -931,7 +952,7 @@ Ministry of Justice call centre: 0800 268 787
 
 | **Enactment** | **Public register provision** |
 | --- | --- |
-| Births, Deaths, Marriages, and Relationships Registration Act 1995 | [Sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [62C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
+| Births, Deaths, Marriages, and Relationships Registration Act 2021 | [Sections 9](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326345), [16](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273629), [17](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7369516), [32](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273650), [33](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273651), [35](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7369519), [46](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273684), [47](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7369521), [58](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273692), and [71](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273646) |
 | Building Act 2004 | [Sections 216](../../../act/public/2004/72-building-act-2004.md#DLM307859), [273](../../../act/public/2004/72-building-act-2004.md#DLM308255), and [298](../../../act/public/2004/72-building-act-2004.md#DLM308616) |
 | Civil Union Act 2004 | [Section 29](../../../act/public/2004/102-civil-union-act-2004.md#DLM323445) |
 | Companies Act 1993 | [Sections 87](../../../act/public/1993/105-companies-act-1993.md#DLM320447), [88](../../../act/public/1993/105-companies-act-1993.md#DLM320448), [189](../../../act/public/1993/105-companies-act-1993.md#DLM320862), and [360](../../../act/public/1993/105-companies-act-1993.md#DLM323203) |
@@ -956,6 +977,7 @@ Ministry of Justice call centre: 0800 268 787
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Births, Deaths, Marriages, and Relationships Registration Act 2021: replaced, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Schedule 3 Insolvency Practitioners Regulation Act 2019: inserted, on 1 September 2020, by [section 83](../../../act/public/2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205689) of the Insolvency Practitioners Regulation Act 2019 (2019 No 29).
 
 </details>
@@ -1073,6 +1095,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
