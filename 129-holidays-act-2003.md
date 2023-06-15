@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2022
+**Version as at:** 15 June 2023
 
 **Assent:** 17 December 2003
 
@@ -1814,7 +1814,7 @@ An employee is not entitled to be paid for any sick leave that has not been take
 
 **miscarriage** means the end of a pregnancy in the first 20 weeks of pregnancy other than as a result of abortion services provided in accordance with the [Contraception, Sterilisation, and Abortion Act 1977](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM17679)
 
-**still-birth** means a still-birth within the meaning of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) other than as a result of abortion services provided in accordance with the [Contraception, Sterilisation, and Abortion Act 1977](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM17679).
+**still-birth** means a still-birth within the meaning of the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500) other than as a result of abortion services provided in accordance with the [Contraception, Sterilisation, and Abortion Act 1977](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM17679).
 
 1981 No 15 s 30A(7)
 
@@ -1826,6 +1826,7 @@ An employee is not entitled to be paid for any sick leave that has not been take
 - Section 69(2)(c): inserted, on 31 March 2021, by [section 4(2)](../2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md#LMS220716) of the Holidays (Bereavement Leave for Miscarriage) Amendment Act 2021 (2021 No 10).
 - Section 69(2)(d): inserted, on 31 March 2021, by [section 4(2)](../2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md#LMS220716) of the Holidays (Bereavement Leave for Miscarriage) Amendment Act 2021 (2021 No 10).
 - Section 69(4): inserted, on 31 March 2021, by [section 4(3)](../2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md#LMS220716) of the Holidays (Bereavement Leave for Miscarriage) Amendment Act 2021 (2021 No 10).
+- Section 69(4) **still-birth**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -2237,7 +2238,7 @@ An employee—
 
 In determining an appropriate penalty under [section 76](#DLM237184), the Authority or the court (as the case may be) must have regard to all relevant matters, including—
 
-- (a) the purpose stated in [section 3](#DLM236393) and, to the extent relevant, the object stated in [section 3](../2000/24-employment-relations-act-2000.md#DLM5198917) of the Employment Relations Act 2000; and
+- (a) the purpose stated in [section 3](#DLM236393) and, to the extent relevant, the object stated in [section 3](../2000/24-employment-relations-act-2000.md#DLM58323) of the Employment Relations Act 2000; and
 - (b) the matters referred to in [section 133A(b) to (g)](../2000/24-employment-relations-act-2000.md#DLM6803043) of the Employment Relations Act 2000.
 
 <details><summary>Amendment history</summary>
@@ -2924,6 +2925,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 [Holidays (Increasing Sick Leave) Amendment Act 2021](../2021/18-holidays-increasing-sick-leave-amendment-act-2021.md#LMS430529) (2021 No 18)
 
