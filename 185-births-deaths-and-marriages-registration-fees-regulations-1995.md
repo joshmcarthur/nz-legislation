@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Births, Deaths, Marriages, and Relationships Registration (Fees) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/185/en/2017-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/185/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 May 2017
+**Version as at:** 15 June 2023
 
 **Former title:** Births, Deaths, and Marriages Registration (Fees) Regulations 1995
 
@@ -24,9 +24,9 @@ At Wellington this 4th day of September 1995
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Department of Internal Affairs.
 
@@ -36,7 +36,7 @@ These regulations are administered by the Department of Internal Affairs.
 
 </details>
 
-Pursuant to [section 88(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 88(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -87,14 +87,15 @@ The Births and Deaths Registration (Fees) Regulations 1989 (SR 1989/319) and Bir
 
 <a id="DLM204757"></a>
 
-## Schedule Fees to be paid under Births, Deaths, Marriages, and Relationships Registration Act 1995 (inclusive of GST)
+## Schedule Fees to be paid under Births, Deaths, Marriages, and Relationships Registration Act 2021 (inclusive of GST)
 
 [r 2](#DLM204753)
 
 <details><summary>Amendment history</summary>
 
 - Schedule: substituted, on 3 October 2001, by [regulation 3](../2001/297-births-deaths-and-marriages-registration-fees-amendment-regulations-2001.md#DLM86282) of the Births, Deaths, and Marriages Registration (Fees) Amendment Regulations 2001 (SR 2001/297).
-- Schedule heading: amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Schedule heading: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Schedule heading: amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -114,7 +115,7 @@ The Births and Deaths Registration (Fees) Regulations 1989 (SR 1989/319) and Bir
 | 10 | Change of name | 170.00 |
 | 11 | *\[Revoked\]* |  |
 | 12 | Change of name in relation to marriage or civil union | 55.00 |
-| 13 | Recording additional information in relation to sexual assignment or reassignment | 55.00 |
+| 13 | Registering nominated sex | 55.00 |
 | 14 | Verification of death of adopted person, adoptive parents, or adopted person's natural parents | 55.00 |
 | 15 | *\[Revoked\]* |  |
 | 16 | Deposit of overseas death certificate | 55.00 |
@@ -155,7 +156,7 @@ The Births and Deaths Registration (Fees) Regulations 1989 (SR 1989/319) and Bir
 - Schedule item 11: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Schedule item 12: amended, on 22 May 2017, by [regulation 4(k)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
 - Schedule item 12: amended, on 26 April 2005, by [regulation 3(1)](../2005/83-births-deaths-and-marriages-registration-fees-amendment-regulations-2005.md#DLM322475) of the Births, Deaths, and Marriages Registration (Fees) Amendment Regulations 2005 (SR 2005/83).
-- Schedule item 13: amended, on 22 May 2017, by [regulation 4(l)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
+- Schedule item 13: replaced, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Schedule item 14: amended, on 22 May 2017, by [regulation 4(m)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
 - Schedule item 15: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Schedule item 16: amended, on 22 May 2017, by [regulation 4(n)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
@@ -180,25 +181,29 @@ The Births and Deaths Registration (Fees) Regulations 1989 (SR 1989/319) and Bir
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 September 1995.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Births, Deaths, Marriages, and Relationships Registration (Fees) Regulations 1995 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Births, Deaths, Marriages, and Relationships Registration (Fees) Regulations 1995 that incorporates the amendments made to the regulations so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 [Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209500) (LI 2017/78)
 
