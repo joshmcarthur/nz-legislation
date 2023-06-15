@@ -10,9 +10,9 @@ gazetted: "2005-04-07"
 
 # Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/81/en/2018-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/81/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 October 2018
+**Version as at:** 15 June 2023
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 4th day of April 2005
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Department of Internal Affairs.
 
@@ -90,8 +90,8 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 - (b) *\[Revoked\]*
 - (c) *\[Revoked\]*
 - (d) [form 4](#DLM322423) for a civil union licence under [section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422):
-- (e) subject to paragraph (f), [form 5](#DLM322425) for a form to be issued under [section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422) for the purpose of returning to a Registrar (under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) information relating to civil unions solemnised by celebrants or exempt bodies:
-- (f) [form 6](#DLM322427) for an information return form to be issued under [section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422) for the purpose of returning to a Registrar (under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [62D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) information relating to civil unions solemnised by celebrants or exempt bodies, that are a change in the form of relationship from marriage.
+- (e) subject to paragraph (f), [form 5](#DLM322425) for a form to be issued under [section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422) for the purpose of returning to a Registrar (under [section 53](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273691) of the Births, Deaths, Marriages, and Relationships Registration Act 2021) information relating to civil unions solemnised by celebrants or exempt bodies:
+- (f) [form 6](#DLM322427) for an information return form to be issued under [section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422) for the purpose of returning to a Registrar (under [sections 53](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273691) and [59](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273703) of the Births, Deaths, Marriages, and Relationships Registration Act 2021) information relating to civil unions solemnised by celebrants or exempt bodies, that are a change in the form of relationship from marriage.
 - (g) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
@@ -99,8 +99,8 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 - Regulation 6(a): revoked, on 26 October 2018, by [regulation 4](../2018/209-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2018.md#LMS104995) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2018 (LI 2018/209).
 - Regulation 6(b): revoked, on 26 October 2018, by [regulation 4](../2018/209-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2018.md#LMS104995) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2018 (LI 2018/209).
 - Regulation 6(c): revoked, on 26 October 2018, by [regulation 4](../2018/209-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2018.md#LMS104995) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2018 (LI 2018/209).
-- Regulation 6(e): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Regulation 6(f): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 6(e): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Regulation 6(f): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 6(g): revoked, on 26 October 2018, by [regulation 4](../2018/209-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2018.md#LMS104995) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2018 (LI 2018/209).
 
 </details>
@@ -292,30 +292,32 @@ In relation to each of the parties to the intended civil union,—
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 April 2005.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005 that incorporates the amendments made to the regulations so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 [Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2018](../2018/209-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2018.md#LMS104988) (LI 2018/209)
 
 [Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209300) (LI 2017/70)
 
 [Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2013](../2013/293-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2013.md#DLM5303900) (SR 2013/293)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
