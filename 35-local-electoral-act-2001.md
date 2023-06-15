@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2023
+**Version as at:** 15 June 2023
 
 **Assent:** 29 May 2001
 
@@ -2629,7 +2629,7 @@ In the case of a poll, a notice under [section 52](#DLM94326) must also—
 An electoral officer must not accept the nomination of a candidate if the electoral officer is not satisfied, by the evidence (if any) that the electoral officer requires, that the name under which the candidate is nominated is—
 
 - (a) the name under which the candidate's birth was registered; or
-- (b) the name which the candidate adopted by deed poll or by statutory declaration under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, at least 6 months before nomination day; or
+- (b) the name registered for the candidate under [subpart 6](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326329) of Part 2 of the Births, Deaths, Marriages, and Relationships Registration Act 2021 at least 6 months before nomination day; or
 - (c) the name by which the candidate was commonly known during the 6 months before nomination day, not being a name that—
   - (i) might cause offence to a reasonable person; or
   - (ii) is unreasonably long; or
@@ -2638,7 +2638,7 @@ An electoral officer must not accept the nomination of a candidate if the electo
 
 <details><summary>Amendment history</summary>
 
-- Section 56(b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 56(b): replaced, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 56(c)(iii): substituted, on 25 December 2002, by [section 20](../2002/85-local-electoral-amendment-act-2002.md#DLM181486) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
@@ -6360,6 +6360,8 @@ Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442031) (2021 No 3)
@@ -6389,8 +6391,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 58](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [Local Electoral Amendment Act 2006](../2006/25-local-electoral-amendment-act-2006.md#DLM373598) (2006 No 25)
 
