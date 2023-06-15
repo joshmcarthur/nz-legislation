@@ -9,9 +9,9 @@ assent: "2000-11-14"
 
 # Referenda (Postal Voting) Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 15 June 2023
 
 **Assent:** 14 November 2000
 
@@ -112,7 +112,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **referendum roll** means the list of electors described in [section 21(1)](#DLM74591)
 
-**Registrar of Births and Deaths** means a registrar within the meaning of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+**Registrar of Births and Deaths** means a registrar within the meaning of the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500)
 
 **Registrar of the court** means the Registrar of the High Court in Wellington
 
@@ -161,6 +161,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 - Section 3(1) **electoral roll** paragraph (a): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 3(1) **electoral roll** paragraph (b): amended, on 25 March 2014, by [section 49](../2014/8-electoral-amendment-act-2014.md#DLM5559861) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **Registrar**: repealed, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 3(1) **Registrar of Births and Deaths**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 3(1) **Registrar of Births and Deaths**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 3(1) **roll identifier number**: amended, on 1 July 2012, by [section 60(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
@@ -2124,6 +2125,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
