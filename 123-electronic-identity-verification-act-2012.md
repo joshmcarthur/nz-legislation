@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Electronic Identity Verification Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 June 2023
 
 **Assent:** 18 December 2012
 
@@ -189,7 +189,7 @@ In this Act, unless the context otherwise requires,—
 **identity-related information**—
 
 - (a) means any or all of the following:
-  - (i) adoption information, birth information, death information, marriage information, civil union information, and name change information under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+  - (i) adoption information, birth information, death information, marriage information, civil union information, and name change information under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500):
   - (ii) citizenship information (within the meaning of [section 26A(6)](../1977/61-citizenship-act-1977.md#DLM444014) of the Citizenship Act 1977):
   - (iii) identifying information (within the meaning of [section 303(8)](../2009/51-immigration-act-2009.md#DLM2391029) of the Immigration Act 2009, except that it also includes the expiry date of any visa granted to the individual (if applicable)):
   - (iv) New Zealand travel document information of a kind referred to in [section 37](../1992/92-passports-act-1992.md#DLM278329) of the Passports Act 1992:
@@ -228,7 +228,7 @@ In this Act, unless the context otherwise requires,—
 
 **record of usage history** means the record that the chief executive is required to keep under [section 44](#DLM1777896) about the usage history of each electronic identity credential and each electronic identity photograph
 
-**Registrar-General** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+**Registrar-General** has the meaning given to it by [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021
 
 **Service** means the Electronic Identity Verification Service described in [section 55](#DLM1777898)
 
@@ -269,10 +269,12 @@ In this Act, unless the context otherwise requires,—
 
 - Section 7 **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 7 **electronic identity photograph**: inserted, on 16 December 2017, by [section 28(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 **identity-related information** paragraph (a)(i): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 7 **organisation** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7 **personal information**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 7 **Privacy Commissioner**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 7 **record of usage history**: amended, on 16 December 2017, by [section 28(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 **Registrar-General**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 7 **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 7 **usage history** paragraph (a): amended, on 16 December 2017, by [section 28(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 7 **usage history** paragraph (b): amended, on 16 December 2017, by [section 28(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
@@ -313,10 +315,16 @@ An **electronic identity credential** is a record kept in electronic form that�
 
 | **Core identity information** | **Details that may be included** |
 | --- | --- |
-| Full name | May include all or any of the following:<br>- (a) the individual's current name (that is, the individual's name at the time of applying for an electronic identity credential to be issued):<br>- (b) the individual's full name at birth (if different from the current name):<br>- (c) other names the individual has used before applying for an electronic identity credential to be issued or renewed:<br>- (d) other names the individual may use while an electronic identity credential is current (for example, a name change registered under [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 or under a corresponding provision in overseas legislation) |
-| Sex | May include all or any of the following:<br>- (a) the individual's sex as recorded at birth:<br>- (b) the individual's nominated sex if the individual can provide to the chief executive evidence of a sex change (for example, a declaration of the Family Court under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) |
+| Full name | May include all or any of the following:<br>- (a) the individual's current name (that is, the individual's name at the time of applying for an electronic identity credential to be issued):<br>- (b) the individual's full name at birth (if different from the current name):<br>- (c) other names the individual has used before applying for an electronic identity credential to be issued or renewed:<br>- (d) other names the individual may use while an electronic identity credential is current (for example, a name change registered under [section 71](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273646) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 or under a corresponding provision in overseas legislation) |
+| Sex | May include all or any of the following:<br>- (a) the individual's sex as recorded at birth:<br>- (ab) the individual’s registered sex (as defined in [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021):<br>- (b) the individual's nominated sex if the individual can provide to the chief executive evidence of a sex change |
 | Date of birth | May include day, month, and year of birth |
 | Place of birth | May include all or any of the following details about the individual's place of birth:<br>- (a) locality or town or city:<br>- (b) state or province or territory:<br>- (c) country |
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2) table: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="DLM1777865"></a>
 
@@ -344,7 +352,7 @@ An **electronic identity credential** is a record kept in electronic form that�
 
 #### 12 Exception to section 11 for certain individuals with new identity information
 
-(1) [Section 11](#DLM1777866) does not apply to an individual who is specified in subsection (2) for whom new identity information has been created under [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (which relates to the protection of certain witnesses, undercover police officers, and other protected persons).
+(1) [Section 11](#DLM1777866) does not apply to an individual who is specified in subsection (2) for whom new identity information has been created under [sections 75 and 76](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7357056) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (which relates to the protection of certain witnesses, undercover police officers, and other protected persons).
 
 (2) An individual referred to in subsection (1) (a **specified individual**) is—
 
@@ -373,10 +381,11 @@ An **electronic identity credential** is a record kept in electronic form that�
 
 **intelligence and security agency** has the meaning given to it by [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
 
-**undercover Police officer** has the meaning given to it by [section 65(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+**undercover Police officer** has the meaning given to it by [section 75(2)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7357056) of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 12(2): replaced, on 28 September 2017, by [section 262(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921324) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 12(9): replaced, on 28 September 2017, by [section 262(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921324) of the Intelligence and Security Act 2017 (2017 No 10).
 
@@ -386,7 +395,7 @@ An **electronic identity credential** is a record kept in electronic form that�
 
 #### 13 Limits of exception in section 12
 
-(1) The following individuals for whom new identity information has been created under [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 do not come within the exception set out in [section 12](#DLM1777867):
+(1) The following individuals for whom new identity information has been created under [sections 75 to 77](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7357056) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 do not come within the exception set out in [section 12](#DLM1777867):
 
 - (a) an individual who is, has been, or will be a witness in any proceeding and who is not a specified individual:
 - (b) an individual who needs protection because of his or her relationship to an individual who is, has been, or will be a witness in any proceeding.
@@ -395,6 +404,12 @@ An **electronic identity credential** is a record kept in electronic form that�
 
 - (a) may, on application under [section 28](#DLM1777881), issue an electronic identity credential in respect of the individual's new identity; and
 - (b) if applicable, must cancel, in accordance with [section 33](#DLM3967931), an electronic identity credential that has been issued in respect of the individual's original identity.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="DLM1777868"></a>
 
@@ -2113,6 +2128,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
