@@ -9,11 +9,21 @@ assent: "2007-05-21"
 
 # Social Security (Entitlement Cards) Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/17/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/17/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 June 2023
 
 **Assent:** 21 May 2007
 
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
 This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Entitlement Cards) Amendment Act 2007: repealed, on 15 June 2023, pursuant to [section 146](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326400) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -31,7 +41,7 @@ This Act comes into force on the day after the date on which this Act receives t
 
 <a id="DLM407653"></a>
 
-## Part 1 [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+## Part 1 Social Security Act 1964
 
 <a id="DLM407654"></a>
 
@@ -53,11 +63,9 @@ The purpose of this Part is to provide regulation-making powers for—
 
 #### 5 Regulations providing for issue and use of entitlement cards
 
-(1) Section [132A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is amended by inserting the following paragraph after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+(1) Section [132A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is amended by inserting the following paragraph after paragraph (b):
 
 > - (ba) providing for cardholders' photographs to be affixed to or imaged into a category of entitlement cards and prescribing procedures, requirements, and other matters in relation to those photographs:
-
-.
 
 (2) Section [132A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is amended by omitting “a magnetic stripe on them,” and substituting “all or any of a magnetic stripe or a barcode on them, or a microchip embedded in them,”.
 
@@ -73,13 +81,13 @@ The purpose of this Part is to provide regulation-making powers for—
 
 <a id="DLM407657"></a>
 
-## Part 2 [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+## Part 2 Births, Deaths, and Marriages Registration Act 1995
 
 <a id="DLM407658"></a>
 
 #### 6 Principal Act amended
 
-This Part amends the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md).
+This Part amends the Births, Deaths, and Marriages Registration Act 1995.
 
 <a id="DLM407659"></a>
 
@@ -95,16 +103,16 @@ The purpose of this Part is to allow the disclosure of information required to g
 
 (2) Paragraph (b) of the item relating to the Department of Work and Income in Schedule [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) is amended by adding “or a card the availability of which is based principally on the age and residence of a person, or of his or her spouse or civil union partner, or former spouse or civil union partner”.
 
-**Legislative history**
+**Consolidation notes**
 
-22 November 2006 Introduction (Bill 95-1)
+### 1 General
 
-6 December 2006 First reading and referral to Social Services Committee
+This is a consolidation of the Social Security (Entitlement Cards) Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-29 March 2007 Reported from Social Services Committee
+### 2 About this consolidation
 
-1 May 2007 Second reading
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-10 May 2007 Committee of the whole House (Bill 95-2)
+### 3 Amendments incorporated in this consolidation
 
-15 May 2007 Third reading
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 146](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326400)
