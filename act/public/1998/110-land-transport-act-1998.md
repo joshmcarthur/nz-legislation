@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 15 June 2023
 
 **Assent:** 8 December 1998
 
@@ -13522,7 +13522,7 @@ Every person has the same privileges in relation to providing information and do
 (3) A person who is the next of kin of a deceased individual to whom a photographic image stored under [section 28(5)](#DLM434559) relates may access the photographic image—
 
 - (a) on production to the Agency of—
-  - (i) a death certificate (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) relating to the death of the individual; or
+  - (i) a death certificate (within the meaning of [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021) relating to the death of the individual; or
   - (ii) the grant of probate of the will of the individual or of letters of administration to the individual’s estate; and
 - (b) only if the person who is seeking access to the photographic image satisfies the Agency that the person is the individual’s next of kin.
 
@@ -13546,6 +13546,7 @@ Every person has the same privileges in relation to providing information and do
 - Section 200(1): replaced, on 28 September 2017, by [section 282](../2017/10-intelligence-and-security-act-2017.md#DLM6921399) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 200(1A): inserted, on 28 September 2017, by [section 282](../2017/10-intelligence-and-security-act-2017.md#DLM6921399) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 200(1A)(c): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 200(3)(a)(i): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -16902,6 +16903,8 @@ Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-or
 Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5): [Part 1](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378946)
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [Part 1](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536384)
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 91](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504311)
 
