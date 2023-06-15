@@ -9,9 +9,9 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 15 June 2023
 
 **Assent:** 28 March 2017
 
@@ -2445,13 +2445,14 @@ In this subpart, **restricted information** means—
 
 - (a) information that a revenue officer must keep confidential under [section 18(1)](../1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994:
 - (b) information relating to national student numbers assigned by the Secretary of Education under [clause 3](../2020/38-education-and-training-act-2020.md#LMS267885) of Schedule 24 of the Education and Training Act 2020 to students enrolled with a tertiary education provider:
-- (c) information relating to an adoption held by the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995:
+- (c) information relating to an adoption held by the Registrar-General appointed under [section 124(1)](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273773) of the Births, Deaths, Marriages, and Relationships Registration Act 2021:
 - (d) photographic images used for driver licences that are stored under [section 28(5)](../1998/110-land-transport-act-1998.md#DLM434559) of the Land Transport Act 1998.
 
 <details><summary>Amendment history</summary>
 
 - Section 135(a): replaced, on 18 March 2019, by [section 366](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55705) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 135(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 135(c): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
 
@@ -5921,7 +5922,13 @@ In this Part, **commencement date** means the date on which this Part comes into
 | GCSB and NZSIS | Information about border-crossing persons, goods, and craft that has been collected in connection with the performance or exercise of a function, duty, or power under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | New Zealand Customs Service |
 | GCSB and NZSIS | Financial intelligence information | New Zealand Police |
 | NZSIS | Information about people and locations identified as posing a possible physical threat to GCSB or NZSIS employees | New Zealand Police |
-| **Note**<br>In this schedule,—<br>**birth information**, **civil union information**, **death information**, **marriage information**, **name change information**, and **Registrar-General** have the meanings given to them by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995<br>**citizenship information** means information that relates to the acquisition or loss of citizenship by, or to the citizenship status of, any person<br>**financial intelligence information** means information held by the Commissioner of Police in the performance of his or her financial intelligence functions specified in [sections 142](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141047) and [143](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141048) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009<br>**GCSB** means the Government Communications Security Bureau<br>**NZSIS** means the New Zealand Security Intelligence Service. |  |  |
+| **Note**<br>In this schedule,—<br>**birth information**, **death information**, **marriage information**, **civil union information**, **name-change information**, and **Registrar-General** have the meanings given to them by [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021<br>**citizenship information** means information that relates to the acquisition or loss of citizenship by, or to the citizenship status of, any person<br>**financial intelligence information** means information held by the Commissioner of Police in the performance of his or her financial intelligence functions specified in [sections 142](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141047) and [143](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141048) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009<br>**GCSB** means the Government Communications Security Bureau<br>**NZSIS** means the New Zealand Security Intelligence Service. |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 note: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+
+</details>
 
 <a id="DLM6921502"></a>
 
@@ -6680,6 +6687,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207)
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 [Intelligence and Security (Review) Amendment Act 2021](../2021/24-intelligence-and-security-review-amendment-act-2021.md#LMS497981) (2021 No 24)
 
