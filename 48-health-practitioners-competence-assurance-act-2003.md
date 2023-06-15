@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2023-06-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 15 June 2023
 
 **Assent:** 18 September 2003
 
@@ -1392,11 +1392,35 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 
 (5) The Director-General of Health may from time to time, by notice in the *Gazette*, state requirements relating to the form, content, and quality standards of an application under subsection (1); and such requirements may, without limitation, require statements in the application to be verified by statutory declaration.
 
+2031-06-05
+
+[Health Practitioners (Protected Quality Assurance Activity—Forensic Pathology and Mortuary Department, Health New Zealand—Waitaha) Notice 2026](../../../secondary-legislation/pco-drafted/2026/160-health-practitioners-protected-quality-assurance-activityforensic-pathology-and.md#LMS1608327) [Health Practitioners (Protected Quality Assurance Activity—Royal Australasian College of Physicians Professional Qualities Reflection) Notice 2026](../../../secondary-legislation/pco-drafted/2026/161-health-practitioners-protected-quality-assurance-activityroyal-australasian.md#LMS1608445) [Health Practitioners (Protected Quality Assurance Activity—Royal Australasian College of Physicians MyCPD) Notice 2026](../../../secondary-legislation/pco-drafted/2026/162-health-practitioners-protected-quality-assurance-activityroyal-australasian.md#LMS1609149) [Health Practitioners (Protected Quality Assurance Activity—Evolution Healthcare NZ Limited) Notice 2026](../../../secondary-legislation/pco-drafted/2026/163-health-practitioners-protected-quality-assurance-activityevolution-healthcare.md#LMS1610033)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period. Commencement date for these notices is the day after being Gazetted on 4 June 2026, being 5 June 2026. close of date 5 years is 5/6/2031
+
+2030-07-08
+
+[Health Practitioners (Protected Quality Assurance Activity—Te Herenga Waka—Victoria University of Wellington) Notice 2025](../../../secondary-legislation/pco-drafted/2025/132-health-practitioners-protected-quality-assurance-activityte-herenga.md#LMS1441214) [Health Practitioners (Protected Quality Assurance Activity—Te Whatu Ora—Capital, Coast and Hutt Valley) Notice 2025](../../../secondary-legislation/pco-drafted/2025/133-health-practitioners-protected-quality-assurance-activityte-whatu-oracapital.md#LMS1441231)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period. Commencement date for these notices is 28 days after being Gazetted on 9 June 2025. 28 days from this date is 7/7/2025. close of date 5 years is 8/7/2030
+
+2030-01-17
+
+[Health Practitioners (Protected Quality Assurance Activity—New Zealand Orthopaedic Association Joint Registry Trust) Notice 2024](../../../secondary-legislation/pco-drafted/2024/260-health-practitioners-protected-quality-assurance-activitynew-zealand.md#LMS1005830) [Health Practitioners (Protected Quality Assurance Activity—New Zealand Orthopaedic Association Practice Visit Programme) Notice 2024](../../../secondary-legislation/pco-drafted/2024/261-health-practitioners-protected-quality-assurance-activitynew-zealand.md#LMS1005800) [Health Practitioners (Protected Quality Assurance Activity—New Zealand Orthopaedic Association—The ACL Registry Trust) Notice 2024](../../../secondary-legislation/pco-drafted/2024/262-health-practitioners-protected-quality-assurance-activitynew-zealand.md#LMS1006074) [Health Practitioners (Protected Quality Assurance Activity—Northern Rescue Helicopter Limited) Notice 2024](../../../secondary-legislation/pco-drafted/2024/263-health-practitioners-protected-quality-assurance-activitynorthern-rescue.md#LMS1005783) [Health Practitioners (Protected Quality Assurance Activity—Australian and New Zealand Tripartite Anaesthetic Data Committee) Notice 2024](../../../secondary-legislation/pco-drafted/2024/264-health-practitioners-protected-quality-assurance-activityaustralian-and-new.md#LMS1006037) [Health Practitioners (Protected Quality Assurance Activity—Breast Surgeons of Australia & New Zealand Incorporated) Notice 2024](../../../secondary-legislation/pco-drafted/2024/265-health-practitioners-protected-quality-assurance-activitybreast-surgeons-of.md#LMS1006019) [Health Practitioners (Protected Quality Assurance Activity—Royal Australian and New Zealand College of Psychiatrists) Notice 2024](../../../secondary-legislation/pco-drafted/2024/266-health-practitioners-protected-quality-assurance-activityroyal-australian-and.md#LMS1006095) [Health Practitioners (Protected Quality Assurance Activity—Te Whatu Ora—Southern) Notice 2024](../../../secondary-legislation/pco-drafted/2024/267-health-practitioners-protected-quality-assurance-activityte-whatu-orasouthern.md#LMS1006240) [Health Practitioners (Protected Quality Assurance Activity—Te Whatu Ora—Te Toka Tumai Auckland) Notice 2024](../../../secondary-legislation/pco-drafted/2024/268-health-practitioners-protected-quality-assurance-activityte-whatu-orate-toka.md#LMS1006290)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period. Commencement date for these notices is 28 days after being Gazetted on 19 December 2024. 28 days from this date is 16/1/2025. close of date 5 years is 17/1/2030
+
+2029-05-16
+
+[Health Practitioners (Protected Quality Assurance Activities—New Zealand Family Planning Association Incorporated) Notice 2024](../../../secondary-legislation/pco-drafted/2024/39-health-practitioners-protected-quality-assurance-activitiesnew-zealand-family.md#LMS938682) [Health Practitioners (Protected Quality Assurance Activity—Royal Australian and New Zealand College of Obstetricians and Gynaecologists) Notice 2024](../../../secondary-legislation/pco-drafted/2024/40-health-practitioners-protected-quality-assurance-activityroyal-australian-and.md#LMS938634) [Health Practitioners (Protected Quality Assurance Activity—Australian and New Zealand Association of Oral and Maxillofacial Surgeons) Notice 2024](../../../secondary-legislation/pco-drafted/2024/41-health-practitioners-protected-quality-assurance-activityaustralian-and-new.md#LMS938661) [Health Practitioners (Protected Quality Assurance Activity—Oceania Healthcare Limited) Notice 2024](../../../secondary-legislation/pco-drafted/2024/42-health-practitioners-protected-quality-assurance-activityoceania-healthcare.md#LMS938619)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period. Gazette date 18 April 2024
+
 2025-12-23
 
 [Health Practitioners (Protected Quality Assurance Activity—Bridgewater Surgical Services Limited) Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/335-health-practitioners-protected-quality-assurance-activitybridgewater-surgical.md) [Health Practitioners (Protected Quality Assurance Activity—Forensic Pathology South Island, Canterbury DHB) Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/336-health-practitioners-protected-quality-assurance-activityforensic-pathology.md) [Health Practitioners (Protected Quality Assurance Activity—Waikato DHB) Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/337-health-practitioners-protected-quality-assurance-activitywaikato-dhb-notice-2020.md)
 
-Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period. Gazette date 22 December 2020
 
 2024-11-22
 
@@ -1870,7 +1894,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
 - (a) an offence punishable by imprisonment for a term of 3 months or longer; or
 - (b) an offence against—
-  - (i) the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md); or
+  - (i) the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500); or
   - (ii) the [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078); or
   - (iii) the [Contraception, Sterilisation, and Abortion Act 1977](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM17679); or
   - (iv) the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056); or
@@ -1887,6 +1911,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
 <details><summary>Amendment history</summary>
 
+- Section 67(b)(i): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 67(b)(i): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 67(b)(iv): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 67(b)(vii): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
@@ -2667,7 +2692,7 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 (2) The Tribunal may make a finding under subsection (1)(c) only if the conviction concerned—
 
 - (a) is for an offence against—
-  - (i) the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md); or
+  - (i) the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500); or
   - (ii) the [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078); or
   - (iii) the [Contraception, Sterilisation, and Abortion Act 1977](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM17679); or
   - (iv) the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056); or
@@ -2690,6 +2715,7 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 
 <details><summary>Amendment history</summary>
 
+- Section 100(2)(a)(i): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 100(2)(a)(i): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 100(2)(a)(iv): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 100(2)(a)(vii): amended, on 1 November 2008, pursuant to [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
@@ -3873,7 +3899,7 @@ On payment of the fee (if any) set by the Registrar's authority, the Registrar m
 
 #### 143 Entry to be cancelled on death of health practitioner
 
-(1) Promptly after registering the death of a person who appears to have been a health practitioner, a Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) must give the Registrar of the responsible authority written notice of the death, with particulars of its date and place.
+(1) Promptly after registering the death of a person who appears to have been a health practitioner, a Registrar (within the meaning of [section 4](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021) must give the Registrar of the responsible authority written notice of the death, with particulars of its date and place.
 
 (2) If there is an entry in the register relating to the health practitioner, the Registrar must, as soon as is practicable after receiving the notice, cancel it.
 
@@ -3884,6 +3910,7 @@ On payment of the fee (if any) set by the Registrar's authority, the Registrar m
 <details><summary>Amendment history</summary>
 
 - Section 143(1): substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 143(1): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 143(3): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 143(4): repealed, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -6793,6 +6820,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
+Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
