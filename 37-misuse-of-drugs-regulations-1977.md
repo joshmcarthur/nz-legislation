@@ -10,9 +10,9 @@ gazetted: "1977-03-09"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2022-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2023-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2022
+**Version as at:** 16 June 2023
 
 Denis Blundell, Governor-General
 
@@ -151,6 +151,18 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 - Regulation 2(1) **registered midwife**: revoked, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2(1) **registered nurse**: inserted, on 20 September 2016, by [regulation 4(3)](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870423) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
 - Regulation 2(2): amended, on 1 July 1993, by regulation 2(3) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
+
+</details>
+
+<a id="LMS860921"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AAA](#LMS860996) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 16 June 2023, by [regulation 4](../2023/129-misuse-of-drugs-amendment-regulations-2023.md#LMS852128) of the Misuse of Drugs Amendment Regulations 2023 (SL 2023/129).
 
 </details>
 
@@ -862,9 +874,9 @@ provided that in cases of emergency a controlled drug may be supplied without th
 - (c) the name of the person in charge of the animal; and
 - (d) the words “Not for Human Use” or the words “For Veterinary Use Only”.
 
-(6) Notwithstanding anything in subclause (1), nothing in that subclause shall apply during the period of 12 months commencing with the date of the commencement of the Act with respect to any controlled drug that, immediately before that date, was a poison within the meaning of the Poisons Act 1960 and that, at that date, was part of the existing stock-in-trade in New Zealand of any person lawfully carrying on business there, if the controlled drug is contained in a container labelled in accordance with all of those requirements of the Poisons Regulations 1964 (SR 1964/64) that were applicable to it at the said date. For the purposes of this subclause any controlled drug purchased before the said date for importation into New Zealand shall be deemed to be part of the purchaser's stock-in-trade in New Zealand.
+(6) In any proceedings in respect of an alleged contravention of subclause (1) in which [regulation 25A](#LMS860977) is pleaded in defence, the burden of proving that defence lies on the person charged.
 
-(7) In any proceedings in respect of an alleged contravention of subclause (1) in which subclause (6) is pleaded in defence, the burden of proving that the provisions of that subclause afford a defence to the particular charge shall lie on the person charged.
+(7) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -873,6 +885,28 @@ provided that in cases of emergency a controlled drug may be supplied without th
 - Regulation 25(3)(b)(ii): replaced, on 1 August 2011, by [regulation 30(3)](../2011/245-medicines-amendment-regulations-2011.md#DLM3856704) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 25(3A): replaced, on 1 July 2014, by [regulation 8](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156055) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 25(3A): amended, on 22 December 2022, by [regulation 8](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784030) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 25(6): replaced, on 16 June 2023, by [regulation 5](../2023/129-misuse-of-drugs-amendment-regulations-2023.md#LMS852129) of the Misuse of Drugs Amendment Regulations 2023 (SL 2023/129).
+- Regulation 25(7): revoked, on 16 June 2023, by [regulation 5](../2023/129-misuse-of-drugs-amendment-regulations-2023.md#LMS852129) of the Misuse of Drugs Amendment Regulations 2023 (SL 2023/129).
+
+</details>
+
+<a id="LMS860977"></a>
+
+#### 25A Exemptions from regulation 25
+
+(1) The requirement in [regulation 25(1)](#DLM55378) for a label to display the appropriate designation does not apply in respect of a controlled drug supplied by a manufacturer or wholesaler,—
+
+- (a) if the appropriate designation of the controlled drug described in [regulation 25(2)](#DLM55378) has changed, for the period of 6 months immediately following the date on which the designation changed; and
+- (b) if the designation as a controlled drug is new, for the period of 6 months immediately following the date on which the substance was added to [Schedule 1](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436576), [2](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436586), or [3](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436723) of the Act.
+
+(2) The requirement in [regulation 25(1)](#DLM55378) for a label to display the appropriate designation does not apply in respect of a controlled drug supplied by a retailer,—
+
+- (a) if the appropriate designation of the controlled drug described in [regulation 25(2)](#DLM55378) has changed, for the period of 9 months immediately following the date on which the designation changed; and
+- (b) if the designation as a controlled drug is new, for the period of 9 months immediately following the date on which the substance was added to [Schedule 1](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436576), [2](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436586), or [3](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436723) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25A: inserted, on 16 June 2023, by [regulation 6](../2023/129-misuse-of-drugs-amendment-regulations-2023.md#LMS852131) of the Misuse of Drugs Amendment Regulations 2023 (SL 2023/129).
 
 </details>
 
@@ -1648,21 +1682,53 @@ Every person who commits an offence against these regulations shall be liable to
 
 #### 53 Transitional
 
-(1) Without limiting any provision of the [Acts Interpretation Act 1924](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1924/11-acts-interpretation-act-1924.md),—
+<details><summary>Amendment history</summary>
 
-- (a) in relation to any controlled drug that, immediately before the commencement of the Act, was a narcotic within the meaning of the Narcotics Act 1965, every subsisting licence granted under the Narcotics Regulations 1966 (SR 1966/82) shall be deemed to be a licence granted under these regulations, and shall continue, subject to the provisions of these regulations, to have the same force and effect as it would have continued to have if the Act had not been enacted:
-- (b) every subsisting licence to cultivate a prohibited plant granted under the Narcotics Regulations 1966 (SR 1966/82) shall be deemed to be a licence granted under these regulations, and shall continue, subject to the provisions of these regulations, to have the same force and effect as it would have continued to have if the Act had not been enacted:
-- (c) in relation to any controlled drug that, immediately before the commencement of the Act, was a poison within the meaning of the Poisons Act 1960, every subsisting licence granted under the Poison Licences Regulations 1961 (SR 1961/39) shall be deemed to be a licence granted under these regulations, and shall continue, subject to the provisions of these regulations, to have the same force and effect (except to the extent, if any, that it permits the hawking of poisons) as it would have continued to have if the Act had not been enacted.
+- Regulation 53: revoked, on 16 June 2023, by [regulation 7](../2023/129-misuse-of-drugs-amendment-regulations-2023.md#LMS852132) of the Misuse of Drugs Amendment Regulations 2023 (SL 2023/129).
 
-(2) Notwithstanding anything in subclause (1), any licence to which that subclause applies may be surrendered by the licensee, by writing addressed to the Director-General, at any time, whereupon that licence shall cease to have effect.
+</details>
 
-(3) Notwithstanding any other provision of these regulations, every licence to which subclause (1) applies shall, unless it is sooner surrendered or revoked under these regulations, continue in force until the date on which it would have expired if the Act had not been enacted, or, if there is no such date, until 1 April 1978.
+*\[Revoked\]*
 
 <a id="DLM55996"></a>
 
 #### 54 Revocations
 
 The regulations specified in [Schedule 2](#DLM56109) are hereby revoked.
+
+<a id="LMS860996"></a>
+
+## Schedule 1AAA Transitional, savings, and related provisions
+
+[r 2A](#LMS860921)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA: inserted, on 16 June 2023, by [regulation 8](../2023/129-misuse-of-drugs-amendment-regulations-2023.md#LMS852133) of the Misuse of Drugs Amendment Regulations 2023 (SL 2023/129).
+
+</details>
+
+<a id="LMS860998"></a>
+
+## Part 1 Provision relating to Misuse of Drugs Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA Part 1: inserted, on 16 June 2023, by [regulation 8](../2023/129-misuse-of-drugs-amendment-regulations-2023.md#LMS852133) of the Misuse of Drugs Amendment Regulations 2023 (SL 2023/129).
+
+</details>
+
+<a id="LMS861000"></a>
+
+#### 1 Exemption from requirement in regulation 25(1) for fentanyl supplied before 1 July 2023
+
+The requirement in [regulation 25(1)](#DLM55378) for a label to display the appropriate designation does not apply in respect of fentanyl supplied by a retailer, manufacturer, or wholesaler before 1 July 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA clause 1: inserted, on 16 June 2023, by [regulation 8](../2023/129-misuse-of-drugs-amendment-regulations-2023.md#LMS852133) of the Misuse of Drugs Amendment Regulations 2023 (SL 2023/129).
+
+</details>
 
 <a id="DLM55997"></a>
 
@@ -1895,6 +1961,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Misuse of Drugs Amendment Regulations 2023](../2023/129-misuse-of-drugs-amendment-regulations-2023.md#LMS852121) (SL 2023/129)
 
 [Misuse of Drugs Amendment Regulations 2022](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784020) (SL 2022/303)
 
