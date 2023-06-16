@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2023-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2023-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2023
+**Version as at:** 16 June 2023
 
 David Beattie, Governor-General
 
@@ -162,6 +162,18 @@ whether natural or synthetic, that is intended for diagnostic, prophylactic, or 
 - Regulation 2(1) **registered midwife**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2(1) **safety container** paragraph (b): amended, on 1 January 1995, by regulation 2 of the Medicines Regulations 1984, Amendment No 6 (SR 1994/299).
 - Regulation 2(1) **student**: added, on 19 December 2002, by [regulation 3(4)](../2002/374-medicines-amendment-regulations-no-2-2002.md#DLM170149) of the Medicines Amendment Regulations (No 2) 2002 (SR 2002/374).
+
+</details>
+
+<a id="LMS860925"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS860938) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 16 June 2023, by [regulation 4](../2023/130-medicines-amendment-regulations-2023.md#LMS851732) of the Medicines Amendment Regulations 2023 (SL 2023/130).
 
 </details>
 
@@ -2133,15 +2145,13 @@ No person shall sell any medical device that is claimed to operate by inducing, 
 
 #### 65A Transitional provision arising from enactment of Medicines Amendment Regulations 2011
 
-(1) Until 1 February 2012, it is sufficient compliance with the advertising requirements of [regulations 8](#DLM96148) and [11](#DLM96152) to comply with regulations 8 and 11 as in force immediately before 1 August 2011.
-
-(2) For medicines and related products manufactured or imported before 1 September 2012, it is sufficient compliance with the labelling requirements of [regulations 13 to 16](#DLM96156), [19](#DLM96177), [22](#DLM96186), [23](#DLM96188), and [37](#DLM96512) to comply with regulations 13 to 16, 19, 20, 22, 23, and 37 as in force immediately before 1 August 2011.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 65A: inserted, on 1 August 2011, by [regulation 26](../2011/245-medicines-amendment-regulations-2011.md#DLM3831965) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 65A: revoked, on 16 June 2023, by [regulation 5](../2023/130-medicines-amendment-regulations-2023.md#LMS851733) of the Medicines Amendment Regulations 2023 (SL 2023/130).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM96861"></a>
 
@@ -2150,6 +2160,52 @@ No person shall sell any medical device that is claimed to operate by inducing, 
 (1) The regulations specified in [Schedule 6](#DLM98140) are hereby revoked.
 
 (2) *Amendment(s) incorporated in the Drug Tariff 1981 (SR 1981/171)*.
+
+<a id="LMS860938"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 2A](#LMS860925)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 16 June 2023, by [regulation 6](../2023/130-medicines-amendment-regulations-2023.md#LMS851734) of the Medicines Amendment Regulations 2023 (SL 2023/130).
+
+</details>
+
+<a id="LMS860937"></a>
+
+## Part 1 Provisions relating to Medicines Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 16 June 2023, by [regulation 6](../2023/130-medicines-amendment-regulations-2023.md#LMS851734) of the Medicines Amendment Regulations 2023 (SL 2023/130).
+
+</details>
+
+<a id="LMS860935"></a>
+
+#### 1 Exemption from requirement in regulation 13(1)(f) for zopiclone and zolpidem supplied before 1 July 2023
+
+The requirement in [regulation 13(1)(f)](#DLM96156) does not apply in respect of zopiclone or zolpidem supplied by a retailer, manufacturer, or wholesaler before 1 July 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 16 June 2023, by [regulation 6](../2023/130-medicines-amendment-regulations-2023.md#LMS851734) of the Medicines Amendment Regulations 2023 (SL 2023/130).
+
+</details>
+
+<a id="LMS860936"></a>
+
+#### 2 Exemption from requirement in regulation 13(1)(f) for tramadol supplied before 1 October 2023
+
+The requirement in [regulation 13(1)(f)](#DLM96156) does not apply in respect of tramadol supplied by a retailer, manufacturer, or wholesaler before 1 October 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 16 June 2023, by [regulation 6](../2023/130-medicines-amendment-regulations-2023.md#LMS851734) of the Medicines Amendment Regulations 2023 (SL 2023/130).
+
+</details>
 
 <a id="DLM96863"></a>
 
@@ -5709,6 +5765,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Medicines Amendment Regulations 2023](../2023/130-medicines-amendment-regulations-2023.md#LMS851725) (SL 2023/130)
 
 [Medicines Amendment Regulations (No 2) 2022](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784254) (SL 2022/304)
 
