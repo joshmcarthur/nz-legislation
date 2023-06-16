@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 June 2023
+**Version as at:** 16 June 2023
 
 Patsy Reddy, Governor-General
 
@@ -16259,6 +16259,167 @@ The Minister has accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS860563"></a>
+
+## Schedule 86 Wairau Housing Development
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 86: inserted, on 16 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023 (SL 2023/133).
+
+</details>
+
+<a id="LMS860550"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023 (SL 2023/133).
+
+</details>
+
+<a id="LMS860552"></a>
+
+#### 1 Name of project
+
+The name of the project is the Wairau Housing Development (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 86 clause 1: inserted, on 16 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023 (SL 2023/133).
+
+</details>
+
+<a id="LMS860553"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Hāpai Development Property Limited Partnership.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 86 clause 2: inserted, on 16 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023 (SL 2023/133).
+
+</details>
+
+<a id="LMS860554"></a>
+
+#### 3 Description of project
+
+The scope of the project is to subdivide approximately 4.5 hectares of land in Blenheim and do the following on that land:
+
+- (a) construct a housing development comprising approximately 105 residential units:
+- (b) develop land for private open space and public reserves:
+- (c) construct or install infrastructure or structures associated with the subdivision, the housing development, and the open space and reserves.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 86 clause 3: inserted, on 16 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023 (SL 2023/133).
+
+</details>
+
+<a id="LMS860555"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) subdividing land:
+- (b) demolishing buildings and other structures:
+- (c) removing vegetation:
+- (d) carrying out earthworks:
+- (e) constructing residential units:
+- (f) discharging stormwater (which may contain contaminants) onto land:
+- (g) developing land for private open space and public reserves, including by landscaping and planting:
+- (h) constructing or installing infrastructure or structures, including—
+  - (i) roads (which are intended to be vested in Marlborough District Council) and other accessways for vehicles; and
+  - (ii) driveways and car parking areas; and
+  - (iii) infrastructure for three waters services:
+- (i) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (h); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS860554) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 86 clause 4: inserted, on 16 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023 (SL 2023/133).
+
+</details>
+
+<a id="LMS860556"></a>
+
+#### 5 Approximate geographical location
+
+(1) The project will occur on the following land in Blenheim:
+
+- (a) 46 Hospital Road:
+- (b) land on Hospital Road that is adjacent to Wairau Hospital.
+
+(2) The legal description of the land on which the project will occur is Lots 9 and 10 DP 527731.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 86 clause 5: inserted, on 16 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023 (SL 2023/133).
+
+</details>
+
+<a id="LMS860557"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+The panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the trustees, acting in their capacity as trustees, of the Ngāti Tama ki Te Waipounamu Trust:
+- (b) the trustees, acting in their capacity as trustees, of the Ngāti Apa ki Te Rā Tō Post-Settlement Trust:
+- (c) the Ngāti Apa ki Te Rā Tō Charitable Trust.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 86 clause 6: inserted, on 16 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023 (SL 2023/133).
+
+</details>
+
+<a id="LMS860558"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 86 clause 7: inserted, on 16 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023 (SL 2023/133).
+
+</details>
+
+<a id="LMS860559"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023 (SL 2023/133).
+
+</details>
+
+<a id="LMS860560"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- Marlborough District Council.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 219 direct full-time equivalent jobs per year over a 5-year design and construction period; and
+  - it has the potential to increase housing supply through the construction of approximately 105 residential units; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -16282,6 +16443,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) (SL 2023/133)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Ōtaki Māori Racecourse Development) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/118-covid-19-recovery-fast-track-consenting-referred-projects-otaki-maori.md) (SL 2023/118)
 
