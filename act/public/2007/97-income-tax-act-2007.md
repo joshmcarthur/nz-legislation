@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2023-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2023
+**Version as at:** 16 June 2023
 
 **Assent:** 1 November 2007
 
@@ -47254,9 +47254,9 @@ amount, attributing interest, calculation method, deemed rate of return method, 
 
 <details><summary>Amendment history</summary>
 
-- Section EX 55(4)(b): 6.01% is the deemed rate applying for the 2021–22 income year, on 27 May 2022, by [clause 3](../../../secondary-legislation/pco-drafted/2022/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS690194) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2021–22 Income Year) Order 2022 (SL 2022/151).
+- Section EX 55(4)(b): 8.15% is the deemed rate applying for the 2022–23 income year, on 16 June 2023, by [clause 3](../../../secondary-legislation/pco-drafted/2023/134-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS845913) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023 (SL 2023/134).
 - Section EX 55(4)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section EX 55(6)(c): 6.01% is the deemed rate applying for the 2021–22 income year, on 27 May 2022, by [clause 3](../../../secondary-legislation/pco-drafted/2021/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS496546) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021 (LI 2022/151).
+- Section EX 55(6)(c): 8.15% is the deemed rate applying for the 2022–23 income year, on 16 June 2023, by [clause 3](../../../secondary-legislation/pco-drafted/2023/134-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS845913) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023 (SL 2023/134).
 - Section EX 55(6)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EX 55(8)(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 55(15) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -140696,6 +140696,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023](../../../secondary-legislation/pco-drafted/2023/134-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS845908) (SL 2023/134)
+
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [Part 2](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749821)
 
 [Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/16-tax-administration-extension-of-period-of-relief-for-certain-disposals-of.md) (SL 2023/16)
@@ -140709,8 +140711,6 @@ Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Taxation (Cost of Living Payments) Act 2022 (2022 No 25): [Part 2](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695021)
-
-[Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2021–22 Income Year) Order 2022](../../../secondary-legislation/pco-drafted/2022/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS690189) (SL 2022/151)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
