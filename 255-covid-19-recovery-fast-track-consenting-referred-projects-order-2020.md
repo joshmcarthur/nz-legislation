@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 June 2023
+**Version as at:** 17 June 2023
 
 Patsy Reddy, Governor-General
 
@@ -16420,6 +16420,365 @@ The Minister has accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS863090"></a>
+
+## Schedule 87 Summerset Rotorua
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 87: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863077"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863079"></a>
+
+#### 1 Name of project
+
+The name of the project is Summerset Rotorua (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 87 clause 1: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863080"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Summerset Villages (Rotorua) Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 87 clause 2: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863081"></a>
+
+#### 3 Description of project
+
+The scope of the project is to subdivide approximately 14.2 hectares of land at Fairy Springs, Rotorua and develop that land by—
+
+- (a) constructing and operating a retirement village that contains—
+  - (i) approximately 280 independent living units; and
+  - (ii) approximately 100 (in total) assisted living suites, care suites, and care beds; and
+  - (iii) ancillary facilities; and
+- (b) constructing and operating a separate commercial development that includes medical facilities, child care facilities, a cafe, and convenience stores; and
+- (c) constructing or installing infrastructure or structures associated with the retirement village and the separate commercial development.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 87 clause 3: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863082"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) subdividing land:
+- (b) removing vegetation:
+- (c) carrying out earthworks:
+- (d) constructing and operating a retirement village:
+- (e) constructing and operating the commercial development described in [clause 3(b)](#LMS863081):
+- (f) discharging stormwater (which may contain contaminants) onto land:
+- (g) landscaping and planting:
+- (h) constructing or installing infrastructure or structures, including—
+  - (i) private accessways for vehicles; and
+  - (ii) car parking areas; and
+  - (iii) infrastructure for three waters services:
+- (i) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (h); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS863081) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 87 clause 4: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863083"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur on land at 171–193 Fairy Springs Road, Fairy Springs, Rotorua that is comprised in the following:
+
+- (a) Kawaha 3K Block in the record of title SA273/201:
+- (b) Kawaha 3L1 Block in the record of title SA382/103.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 87 clause 5: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863084"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+The panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Minister for Seniors:
+- (b) Health New Zealand:
+- (c) the New Zealand Transport Agency:
+- (d) KiwiRail Holdings Limited:
+- (e) the trustees, acting in their capacity as trustees, of the Raukawa Settlement Trust.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 87 clause 6: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863085"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 87 clause 7: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863086"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863087"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister for Seniors:
+- Rotorua District Council:
+- Bay of Plenty Regional Council:
+- Health New Zealand:
+- the New Zealand Transport Agency:
+- KiwiRail Holdings Limited.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 1,819 full-time equivalent jobs over a 7-year design and construction period; and
+  - it has the potential to increase housing supply through the construction of—
+    - approximately 280 independent living units; and
+    - approximately 100 (in total) assisted living suites, care suites, and care beds; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+<a id="LMS863106"></a>
+
+## Schedule 88 Foundation Village—Building 3
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 88: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863091"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863093"></a>
+
+#### 1 Name of project
+
+The name of the project is Foundation Village—Building 3 (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 88 clause 1: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863094"></a>
+
+#### 2 Authorised persons
+
+The authorised persons for the project are—
+
+- (a) Foundation Village Limited; and
+- (b) Generus Foundation Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 88 clause 2: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863096"></a>
+
+#### 3 Description of project
+
+(1) The scope of the project is to do the following on 2 separate areas of land in Parnell, Auckland:
+
+- (a) on one of those areas of land,—
+  - (i) construct a building (**Building 3**) that is up to 49 metres high; and
+  - (ii) operate Building 3 as part of a retirement village; and
+  - (iii) operate any communal facilities within the building that are commercial facilities; and
+  - (iv) construct or install infrastructure or structures that are associated with Building 3; and
+  - (v) carry out landscaping and planting of outdoor open space:
+- (b) temporarily use the other area of land for parking vehicles that are used—
+  - (i) in connection with the activities referred to in paragraph (a)(i), (iv), or (v); or
+  - (ii) to transport workers involved in carrying out those activities.
+
+(2) Building 3 is proposed to contain—
+
+- (a) approximately 65 independent living units; and
+- (b) communal facilities for the people living in those units (for example, lounge rooms, a bar, a cafe, a hairdressing salon and spa, a swimming pool, a health and wellness centre, and a library); and
+- (c) a lobby, staff and administrative areas (including a reception area), and a kitchen; and
+- (d) 2 levels of underground car parking areas.
+
+(3) The infrastructure or structures associated with Building 3 include—
+
+- (a) outdoor car parking areas; and
+- (b) accessways for vehicles (including an accessway that is below ground level and runs between Building 3 and another building in the retirement village); and
+- (c) a walkway between Building 3 and the building known as Pearson House; and
+- (d) a suspended walkway between Building 3 and another building in the retirement village.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 88 clause 3: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863097"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) carrying out earthworks (including earthworks that disturb potentially contaminated soil):
+- (b) constructing Building 3 and operating it as part of a retirement village:
+- (c) operating any communal facilities contained in Building 3 that are commercial facilities:
+- (d) discharging stormwater (which may contain contaminants) onto land:
+- (e) taking and diverting groundwater and discharging it onto land:
+- (f) constructing or installing infrastructure or structures, including—
+  - (i) private accessways for vehicles; and
+  - (ii) driveways and car parking areas; and
+  - (iii) walkways; and
+  - (iv) infrastructure for three waters services:
+- (g) landscaping and planting:
+- (h) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (g); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS863096) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 88 clause 4: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863098"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur at the following locations:
+
+- (a) an area of approximately 1.4 hectares of land at 10 and 16 Titoki Street and 4 Maunsell Road, Parnell, Auckland, which is the land referred to in [clause 3(1)(a)](#LMS863096):
+- (b) an area of approximately 0.12 hectares of land at 8 Domain Drive, Parnell, Auckland, which is the land referred to in [clause 3(1)(b)](#LMS863096).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 88 clause 5: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863099"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+The panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Minister for Seniors:
+- (b) Health New Zealand:
+- (c) Auckland Transport:
+- (d) the Ngāti Koheriki Claims Committee:
+- (e) Ngāti Whanaunga Incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 88 clause 6: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863100"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 88 clause 7: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863101"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+
+</details>
+
+<a id="LMS863102"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister for Seniors:
+- Auckland Council:
+- Auckland Transport.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate—
+    - approximately 385 full-time equivalent jobs (**FTE jobs**) over a 6-year design and construction period; and
+    - approximately 15 ongoing FTE jobs; and
+  - it has the potential to increase housing supply through the construction of approximately 65 independent living units (which are apartment-style residential units); and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -16445,6 +16804,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) (SL 2023/133)
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) (SL 2023/132)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Ōtaki Māori Racecourse Development) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/118-covid-19-recovery-fast-track-consenting-referred-projects-otaki-maori.md) (SL 2023/118)
 
