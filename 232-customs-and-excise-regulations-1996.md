@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2023-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2023-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2023
+**Version as at:** 21 June 2023
 
 Michael Hardie Boys, Governor General
 
@@ -471,6 +471,97 @@ The time within which an inward report must be delivered under [section 24(1)(a)
 
 </details>
 
+<a id="LMS861078"></a>
+
+#### 14A Prescribed time by which arrivals must provide information
+
+For the purposes of [section 28A(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS863212) of the Act, the prescribed time by which a person arriving in New Zealand must provide Customs with the information prescribed by the chief executive’s rules is the time by which the person must report to a Customs officer or a Police station under [section 28](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039225) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 21 June 2023, by [regulation 4](../2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md#LMS841200) of the Customs and Excise (Arrival Information) Amendment Regulations 2023 (SL 2023/87).
+
+</details>
+
+<a id="LMS861082"></a>
+
+#### 14B Unconditional exemption for certain arrivals from requirement to provide information to Customs
+
+The following persons are exempt from [section 28A(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS863212) of the Act:
+
+- (a) a person arriving in New Zealand after having been rescued at sea:
+- (b) a person arriving in New Zealand wholly for the purpose of seeking temporary relief from stress of weather:
+- (c) a person arriving in New Zealand after having been medically evacuated.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14B: inserted, on 21 June 2023, by [regulation 4](../2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md#LMS841200) of the Customs and Excise (Arrival Information) Amendment Regulations 2023 (SL 2023/87).
+
+</details>
+
+<a id="LMS861085"></a>
+
+#### 14C Conditional exemption for arriving transit passengers from requirement to provide information to Customs
+
+(1) A person arriving in New Zealand by aircraft who is in transit to a place outside New Zealand is exempt from [section 28A(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS863212) of the Act.
+
+(2) It is a condition of that exemption—
+
+- (a) that, until the person departs from New Zealand, they are only—
+  - (i) on board the aircraft or another aircraft; or
+  - (ii) in those parts of any airport through which they transit that are inaccessible to the general public but accessible to international transiting passengers who do not intend to enter New Zealand in accordance with the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); or
+- (b) that, if the person becomes aware only after arriving in New Zealand that they will be entering New Zealand in accordance with the Immigration Act 2009, they provide Customs with the information prescribed by the chief executive’s rules—
+  - (i) in the way prescribed by those rules; and
+  - (ii) as soon as practicable after becoming so aware.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14C: inserted, on 21 June 2023, by [regulation 4](../2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md#LMS841200) of the Customs and Excise (Arrival Information) Amendment Regulations 2023 (SL 2023/87).
+
+</details>
+
+<a id="LMS861088"></a>
+
+#### 14D Conditional exemption for arriving crew members of cargo ships from requirement to provide information to Customs
+
+(1) A person arriving in New Zealand as a member of a crew on a cargo ship is exempt from [section 28A(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS863212) of the Act.
+
+(2) It is a condition of that exemption—
+
+- (a) that the person depart from New Zealand on the ship when it next departs from New Zealand; or
+- (b) that, if the person becomes aware only after arriving in New Zealand that they will not be departing on that ship, they provide Customs with the information prescribed by the chief executive’s rules—
+  - (i) in the way prescribed by those rules; and
+  - (ii) as soon as practicable after becoming so aware.
+
+(3) In this regulation, **cargo ship** means a ship that is operated primarily for transporting goods for commercial purposes.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14D: inserted, on 21 June 2023, by [regulation 4](../2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md#LMS841200) of the Customs and Excise (Arrival Information) Amendment Regulations 2023 (SL 2023/87).
+
+</details>
+
+<a id="LMS861091"></a>
+
+#### 14E Conditional exemption for arrivals on diplomatically-cleared ships from requirement to provide information to Customs
+
+(1) A person arriving in New Zealand on a diplomatically-cleared ship that is owned or operated by the Government of a foreign country is exempt from [section 28A(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS863212) of the Act.
+
+(2) It is a condition of that exemption—
+
+- (a) that the person depart from New Zealand on the ship when it next departs from New Zealand; or
+- (b) that, if the person becomes aware only after arriving in New Zealand that they will not be departing on that ship, they provide Customs with the information prescribed by the chief executive’s rules—
+  - (i) in the way prescribed by those rules; and
+  - (ii) as soon as practicable after becoming so aware.
+
+(3) In this regulation, **diplomatically-cleared ship** means a ship in respect of which there is a diplomatic clearance from the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14E: inserted, on 21 June 2023, by [regulation 4](../2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md#LMS841200) of the Customs and Excise (Arrival Information) Amendment Regulations 2023 (SL 2023/87).
+
+</details>
+
 <a id="DLM220080"></a>
 
 #### 15 Exemptions from requirements relating to disembarkation and presentation of baggage
@@ -848,6 +939,7 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
   - (i) the passenger or crew member provides to a Customs officer, in the prescribed form, the prescribed information and declaration relating to—
     - (A) the passenger or crew member; and
     - (B) the passenger’s or crew member’s personal baggage or household or other effects; or
+  - (ia) the passenger or crew member arrives in New Zealand if they are exempt from [section 28A(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS137124) of the Act under [regulation 14B](#LMS861082), [14C](#LMS861085), [14D](#LMS861088), or [14E](#LMS861091); or
   - (ii) the exempt goods are lawfully removed from a Customs-controlled area:
 - (c) goods the total value of which is equal to or less than $1,000 where those goods are the only goods imported by the importer in any one craft or, in the case of postal articles, in any one mail consignment.
 
@@ -889,6 +981,7 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 - Regulation 26(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 26(1)(a): replaced, on 1 February 2013, by [regulation 5(1)](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909408) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 - Regulation 26(1)(b): replaced, on 1 October 2018, by [regulation 8(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 26(1)(b)(ia): inserted, on 21 June 2023, by [regulation 5](../2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md#LMS841201) of the Customs and Excise (Arrival Information) Amendment Regulations 2023 (SL 2023/87).
 - Regulation 26(1)(c): amended, on 1 July 2021, by [regulation 8(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476420) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 26(1)(c): amended, on 1 December 2019, by [regulation 7](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264669) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
 - Regulation 26(1A): inserted, on 1 October 2018, by [regulation 8(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
@@ -6426,6 +6519,8 @@ Payment may be made at The Customhouse, 50 Anzac Avenue, Auckland or any other N
 | [25(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039217) | Person in charge of arriving craft fails to comply with Customs direction | 400 | 400 |
 | [27(1)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039223) | Owner or person in charge of arriving craft, or crew member or passenger, refuses to answer Customs officer’s question | 400 | 800 |
 | [27(1)(c)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039223) | Owner or person in charge of arriving craft, or crew member or passenger, fails to comply immediately with Customs officer’s request to produce documents | 400 | 800 |
+| [28B(1)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS863213) | Person arriving in New Zealand fails to provide Customs with the information prescribed by the chief executive’s rules or fails to do so in the way prescribed by those rules or by the prescribed time | 400 | — |
+| [28B(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS863213) | Person arriving in New Zealand provides Customs with information under [section 28A(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS863212) that is erroneous in a material particular | 400 | — |
 | [38(1)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039236) | Person in charge of craft seeking clearance certificate fails to provide advance notice of departure, or provides it otherwise than in accordance with chief executive’s rules | 400 | 400 |
 | [38(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039236) | Person in charge of craft seeking clearance certificate fails to produce document required by Customs officer | 400 | 400 |
 | [38(1)(c)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039236) | Person in charge of craft seeking clearance certificate refuses to answer Customs officer’s question | 400 | 400 |
@@ -6486,6 +6581,12 @@ Payment may be made at The Customhouse, 50 Anzac Avenue, Auckland or any other N
 | [419(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039908) | Person fails to keep or maintain records that they are required by levy order to keep or maintain | 400 | 800 |
 | [419(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039908) | Person fails to make return that they are required by levy order to make | 400 | 800 |
 | [419(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039908) | Person who is required by levy order to keep records fails to produce them when required by auditor to do so | 400 | 800 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 21 June 2023, by [regulation 6](../2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md#LMS841203) of the Customs and Excise (Arrival Information) Amendment Regulations 2023 (SL 2023/87).
+
+</details>
 
 <a id="DLM221676"></a>
 
@@ -6780,6 +6881,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Customs and Excise (Arrival Information) Amendment Regulations 2023](../2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md#LMS841187) (SL 2023/87)
 
 United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59): [sections 31](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701596), [32](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701604)
 
