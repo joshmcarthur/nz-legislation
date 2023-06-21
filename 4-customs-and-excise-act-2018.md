@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2023-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 21 June 2023
 
 **Assent:** 29 March 2018
 
@@ -1129,6 +1129,49 @@ Except as otherwise provided in this Act, every person arriving in New Zealand m
 
 1996 No 27 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+<a id="LMS863212"></a>
+
+#### 28A Persons arriving in New Zealand to provide information
+
+(1) Every person arriving in New Zealand must provide Customs with the information prescribed by the chief executive’s rules.
+
+(2) The information must be provided—
+
+- (a) in the way prescribed by the chief executive’s rules; and
+- (b) by the prescribed time.
+
+(3) The prescribed time may be before a person arrives in New Zealand.
+
+(4) In that case, the person is to be treated as complying with subsections (1) and (2) if (and only if) they have provided the information—
+
+- (a) in the way prescribed by the chief executive’s rules; and
+- (b) by that prescribed time.
+
+(5) Regulations may prescribe exemptions from subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 21 June 2023, by [section 4](../2023/21-customs-and-excise-arrival-information-amendment-act-2023.md#LMS774555) of the Customs and Excise (Arrival Information) Amendment Act 2023 (2023 No 21).
+
+</details>
+
+<a id="LMS863213"></a>
+
+#### 28B Offences in relation to providing information
+
+(1) A person commits an offence if the person—
+
+- (a) fails to comply with [section 28A(1) or (2)](#LMS863212); or
+- (b) provides Customs with information under [section 28A(1)](#LMS863212) that is erroneous in a material particular.
+
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: inserted, on 21 June 2023, by [section 4](../2023/21-customs-and-excise-arrival-information-amendment-act-2023.md#LMS774555) of the Customs and Excise (Arrival Information) Amendment Act 2023 (2023 No 21).
+
+</details>
+
 <a id="DLM7039226"></a>
 
 #### 29 Disembarkation
@@ -1224,11 +1267,17 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 #### 34 Offence in relation to wilful failure to comply with requirements when arriving in, or departing from, New Zealand
 
-(1) A person commits an offence if the person wilfully fails to comply with any requirement imposed on the person by or under any of [sections 28 to 33](#DLM7039225).
+(1) A person commits an offence if the person wilfully fails to comply with any requirement imposed on the person by or under [section 28](#DLM7039225) or any of [sections 29 to 33](#DLM7039226).
 
 (2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
 
 1996 No 27 [s 180](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 21 June 2023, by [section 5](../2023/21-customs-and-excise-arrival-information-amendment-act-2023.md#LMS774556) of the Customs and Excise (Arrival Information) Amendment Act 2023 (2023 No 21).
+
+</details>
 
 ### Departure of craft
 
@@ -1617,6 +1666,34 @@ Customs may, for the purposes of passenger and crew processing, monitoring the m
 
 1996 No 27 [s 279](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+### Power to collect other arrival information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 June 2023, by [section 8](../2023/21-customs-and-excise-arrival-information-amendment-act-2023.md#LMS774562) of the Customs and Excise (Arrival Information) Amendment Act 2023 (2023 No 21).
+
+</details>
+
+<a id="LMS863235"></a>
+
+#### 53A Power to collect information designated as arrival information
+
+(1) Customs may collect information from a person to verify their compliance with a requirement under another Act if—
+
+- (a) the information is designated as arrival information by 1 or more provisions of that Act (the **relevant provisions**); and
+- (b) the relevant provisions are listed in subsection (2); and
+- (c) the person must comply with the requirement before or when they arrive in New Zealand.
+
+(2) There are no relevant provisions for the purpose of this section as enacted.
+
+(3) [Section 28A](#LMS863212) does not apply to information designated as arrival information for the purposes of this section (*see* the relevant provisions for requirements relating to how and when the information is to be provided).
+
+<details><summary>Amendment history</summary>
+
+- Section 53A: inserted, on 21 June 2023, by [section 8](../2023/21-customs-and-excise-arrival-information-amendment-act-2023.md#LMS774562) of the Customs and Excise (Arrival Information) Amendment Act 2023 (2023 No 21).
+
+</details>
+
 ### Defences
 
 <a id="DLM7039256"></a>
@@ -1630,7 +1707,15 @@ Customs may, for the purposes of passenger and crew processing, monitoring the m
 
 (2) Subsection (1) does not apply to an offence under [section 34](#DLM7039231) or [52](#DLM7039253).
 
+(3) It is a defence to a prosecution for an offence under [section 28B(1)(b)](#LMS863213) if the defendant proves that the defendant took all reasonable steps to ensure that the information provided was not erroneous in a material particular.
+
 1996 No 27 [s 195](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 54(3): inserted, on 21 June 2023, by [section 6](../2023/21-customs-and-excise-arrival-information-amendment-act-2023.md#LMS774557) of the Customs and Excise (Arrival Information) Amendment Act 2023 (2023 No 21).
+
+</details>
 
 <a id="DLM7039257"></a>
 
@@ -2460,12 +2545,6 @@ No person may interfere with a Customs-approved export seal that has been applie
 - (b) are not goods for the purposes of [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985.
 
 1996 No 27 [ss 54(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56(2)(a), (b), (2A), (2G)–(4), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
-
-2024-01-01
-
-[Customs Export Prohibition (Green-lipped Mussel Spat) Order 2022](../../../secondary-legislation/pco-drafted/2022/248-customs-export-prohibition-green-lipped-mussel-spat-order-2022.md#LMS738326)
-
-This order is a confirmable instrument and will be revoked at the close of 31 December 2023, unless confirmed by an Act of Parliament.
 
 **Example**
 
@@ -11401,6 +11480,31 @@ In this Part,—
 
 </details>
 
+<a id="LMS863229"></a>
+
+## Part 6 Provisions relating to Customs and Excise (Arrival Information) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6: inserted, on 21 June 2023, by [section 7](../2023/21-customs-and-excise-arrival-information-amendment-act-2023.md#LMS826079) of the Customs and Excise (Arrival Information) Amendment Act 2023 (2023 No 21).
+
+</details>
+
+<a id="LMS863231"></a>
+
+#### 45 Application of section 28A to arrivals on Defence Force ships and cruise ships
+
+[Section 28A](#LMS863212) applies to a person arriving in New Zealand on one of the following kinds of ship only on or after 31 October 2023:
+
+- (a) a ship under the control of the Defence Force:
+- (b) a ship operated as part of an international cruise business.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 45: inserted, on 21 June 2023, by [section 7](../2023/21-customs-and-excise-arrival-information-amendment-act-2023.md#LMS826079) of the Customs and Excise (Arrival Information) Amendment Act 2023 (2023 No 21).
+
+</details>
+
 <a id="DLM7039980"></a>
 
 ## Schedule 2 Application of Act to Defence Force
@@ -16366,6 +16470,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Customs and Excise (Arrival Information) Amendment Act 2023](../2023/21-customs-and-excise-arrival-information-amendment-act-2023.md#LMS774541) (2023 No 21)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 12](../2022/75-statutes-amendment-act-2022.md#LMS600087)
 
