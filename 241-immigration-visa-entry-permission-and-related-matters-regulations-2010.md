@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2022-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2023-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 September 2022
+**Version as at:** 21 June 2023
 
 Anand Satyanand, Governor-General
 
@@ -388,9 +388,9 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 
 #### 7 Applications at immigration control area for second or subsequent resident visa
 
-(1) *\[Revoked\]*
+(1) This regulation applies to an application for a resident visa by a person who previously held a resident visa unless the application is made online under [regulation 23AA](#DLM6682179) or [23A](#DLM6090115).
 
-(2) An application for a resident visa by a person who previously held a resident visa may be made at an immigration control area.
+(2) The application may be made at an immigration control area.
 
 (3) An application must—
 
@@ -412,7 +412,8 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(1): revoked, at 2 am on 29 November 2010, by [regulation 9(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324601) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 7(1): inserted, on 21 June 2023, by [regulation 4](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839471) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 7(2): replaced, on 21 June 2023, by [regulation 4](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839471) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 - Regulation 7(3)(a): amended, at 2 am on 29 November 2010, by [regulation 9(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324601) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 7(4): amended, at 2 am on 29 November 2010, by [regulation 9(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324601) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 7(5)(b): amended, at 2 am on 29 November 2010, by [regulation 9(4)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324601) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
@@ -423,7 +424,9 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 
 #### 8 Applications at immigration control area or port by Australian citizens and permanent residents for resident visa
 
-(1) A citizen of Australia or a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia may apply for a residence class visa at an immigration control area or at a port.
+(1AA) This regulation applies to an application for a resident visa by a citizen of Australia or a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia unless the application is made online under [regulation 23AA](#DLM6682179) or [23A](#DLM6090115).
+
+(1) The application may be made at an immigration control area or at a port.
 
 (2) An application must—
 
@@ -449,7 +452,8 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 <details><summary>Amendment history</summary>
 
 - Regulation 8 heading: amended, on 1 July 2019, by [regulation 24(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210073) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
-- Regulation 8(1): amended, on 1 July 2019, by [regulation 24(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210073) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 8(1AA): inserted, on 21 June 2023, by [regulation 5](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839472) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 8(1): replaced, on 21 June 2023, by [regulation 5](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839472) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 - Regulation 8(2)(a): amended, at 2 am on 29 November 2010, by [regulation 10(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317323) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 8(2)(e): substituted, at 2 am on 29 November 2010, by [regulation 10(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317323) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 8(3): amended, at 2 am on 29 November 2010, by [regulation 10(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317323) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
@@ -548,7 +552,9 @@ Revocation of regulation 9A. See regulation 9A(4).
 
 #### 11 Application requirements at immigration control area
 
-(1) An application for a temporary entry class visa made at an immigration control area must—
+(1AA) This regulation applies to an application for a temporary entry class visa made at an immigration control area unless the application is made online under [regulation 23AA](#DLM6682179) or [23A](#DLM6090115).
+
+(1) The application must—
 
 - (a) be made on the approved form; and
 - (b) relate to only 1 person; and
@@ -575,6 +581,8 @@ Revocation of regulation 9A. See regulation 9A(4).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11(1AA): inserted, on 21 June 2023, by [regulation 6(1)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839473) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 11(1): amended, on 21 June 2023, by [regulation 6(2)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839473) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 - Regulation 11(1)(a): amended, at 2 am on 29 November 2010, by [regulation 13(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317326) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 11(1)(e): substituted, at 2 am on 29 November 2010, by [regulation 13(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317326) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 11(2): amended, at 2 am on 29 November 2010, by [regulation 13(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317326) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
@@ -1004,24 +1012,26 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 
 (2) If the chief executive requires certain visa applications to be made online, a list of those applications must be made publicly available on an Internet site maintained by or on behalf of the Department.
 
-(3) Subclauses (4) to (6) apply in respect of an application that the chief executive requires to be made online.
+(3) This regulation applies in respect of an application that the chief executive requires to be made online.
 
 (4) The application must be made—
 
-- (a) online on an Internet site maintained by or on behalf of the Department; and
-- (b) using the electronic form provided on the site for the purpose.
+- (a) by means of one of the following that is made available and maintained by or on behalf of the Department for that purpose:
+  - (i) an Internet site; or
+  - (ii) a software application that is designed to be used on a mobile device; and
+- (b) using an electronic form provided on the Internet site or the software application for the purpose.
 
 (5) Without limiting subclause (4)(b), the electronic form must require the applicant to—
 
-- (a) complete the form in English; and
+- (a) complete the form in English (except as provided in subclause (5D)(b)); and
 - (b) state the applicant’s full name; and
 - (c) state the applicant’s date and place of birth; and
 - (d) state the details of the applicant’s passport or certificate of identity; and
 - (e) if applicable, upload a photograph of the applicant’s head and shoulders that complies with the standards specified for the purpose by the Department; and
 - (f) produce the information and evidence required by immigration instructions to demonstrate that the applicant fits the category under which the applicant is applying; and
 - (g) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant’s knowledge; and
-- (h) agree that, if the applicant’s circumstances change before any visa is granted, or before the application is determined, the applicant will notify an immigration officer of the change; and
-- (i) pay the prescribed fee or arrange for its payment in a manner acceptable to an immigration officer; and
+- (h) agree (except as provided in subclause (5D)(c)) that, if the applicant’s circumstances change before any visa is granted, or before the application is determined, the applicant will notify an immigration officer of the change; and
+- (i) pay the prescribed fee (if any) or arrange for its payment in a manner acceptable to an immigration officer; and
 - (j) pay the immigration levy that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer; and
 - (k) pay the IVL that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer.
 
@@ -1032,6 +1042,20 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (c) an applicant who has notified an expression of interest in applying for a residence class visa—Skilled Migrant Category that has not been determined.
 
 (5B) An application must also comply with [regulation 20(2A)](#DLM3148143), if applicable.
+
+(5C) If an application to which a regulation specified in the first column of the following table would otherwise apply is required to be made online, the applicant must comply with the requirement specified in the second column opposite that regulation in order to complete the making of the application:
+
+|  |  |
+| --- | --- |
+| **Regulation** | **Requirement** |
+| [7](#DLM3148126) | Give the applicant’s passport or certificate of identity to an immigration officer. |
+| [8](#DLM3148128), [11](#DLM3148132) | Either—<br>- (a) give the applicant’s passport or certificate of identity to an immigration officer; or<br>- (b) give the applicant’s passport to an automated electronic system. |
+
+(5D) For an application to which [regulation 7](#DLM3148126), [8](#DLM3148128), or [11](#DLM3148132) would apply if the application were not made online,—
+
+- (a) the application must relate to only 1 person; and
+- (b) the application may be completed in English or any other language enabled by the electronic form referred to in subclause (4)(b); and
+- (c) subclause (5)(h) does not apply.
 
 (6) An immigration officer or automated electronic system processing the application may, in order for the application to be determined, require the applicant to—
 
@@ -1047,10 +1071,16 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 <details><summary>Amendment history</summary>
 
 - Regulation 23AA: inserted, on 7 December 2015, by [regulation 16](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651151) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
-- Regulation 23AA(4): replaced, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23AA(3): replaced, on 21 June 2023, by [regulation 7(1)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839475) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 23AA(4): replaced, on 21 June 2023, by [regulation 7(2)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839475) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 - Regulation 23AA(5): replaced, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23AA(5)(a): amended, on 21 June 2023, by [regulation 7(3)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839475) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 23AA(5)(h): amended, on 21 June 2023, by [regulation 7(4)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839475) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 23AA(5)(i): amended, on 21 June 2023, by [regulation 7(5)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839475) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 - Regulation 23AA(5A): inserted, on 1 December 2021, by [regulation 7](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594906) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
 - Regulation 23AA(5B): inserted, on 1 December 2021, by [regulation 7](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594906) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
+- Regulation 23AA(5C): inserted, on 21 June 2023, by [regulation 7(6)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839475) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 23AA(5D): inserted, on 21 June 2023, by [regulation 7(6)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839475) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 - Regulation 23AA(6): replaced, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 - Regulation 23AA(7): inserted, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 
@@ -1060,35 +1090,46 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 
 #### 23A Applications that may be made online
 
-(1) The following applications may be made online if electronic forms have been provided for the purpose on an Internet site maintained by or on behalf of the Department:
+(1) The following applications may be made online if electronic forms have been provided for the purpose on an Internet site or a software application referred to in subclause (3):
 
 - (a) an application for a residence class visa to which [regulation 5](#DLM3148123) would otherwise apply:
 - (b) an application by a holder, or former holder, of a resident visa to which [regulation 6](#DLM3148124) would otherwise apply:
-- (c) an application for a temporary entry class visa to which [regulation 10](#DLM3148131) would otherwise apply:
-- (d) an application for a transit visa to which [regulation 15](#DLM3148137) would otherwise apply:
-- (e) an application for confirmation of a person's immigration status to which [regulation 32](#DLM3148157) would otherwise apply:
-- (f) an application for endorsement of New Zealand citizenship in a foreign passport to which [regulation 33](#DLM3148158) would otherwise apply.
+- (c) an application at an immigration control area for a second or subsequent resident visa to which [regulation 7](#DLM3148126) would otherwise apply:
+- (d) an application at an immigration control area or a port by an Australian citizen or permanent resident for a resident visa to which [regulation 8](#DLM3148128) would otherwise apply:
+- (e) an application for a temporary entry class visa to which [regulation 10](#DLM3148131) would otherwise apply:
+- (f) an application for a temporary entry class visa made at an immigration control area to which [regulation 11](#DLM3148132) would otherwise apply:
+- (g) an application for a transit visa to which [regulation 15](#DLM3148137) would otherwise apply:
+- (h) an application for confirmation of a person’s immigration status to which [regulation 32](#DLM3148157) would otherwise apply:
+- (i) an application for endorsement of New Zealand citizenship in a foreign passport to which [regulation 33](#DLM3148158) would otherwise apply.
 
-(2) Subclauses (3) to (5) apply to an application made online in accordance with subclause (1).
+(2) This regulation applies to an application made online in accordance with subclause (1).
 
 (3) The application must be made—
 
-- (a) online on an Internet site maintained by or on behalf of the Department; and
-- (b) using the electronic form provided on the site for the purpose.
+- (a) by means of one of the following that is made available and maintained by or on behalf of the Department for that purpose:
+  - (i) an Internet site; or
+  - (ii) a software application that is designed to be used on a mobile device; and
+- (b) using an electronic form provided on the Internet site or the software application for the purpose.
 
 (4) Without limiting subclause (3)(b), the electronic form must require the applicant to—
 
-- (a) complete the form in English; and
+- (a) complete the form in English (except as provided in subclause (4A)(b)); and
 - (b) state the applicant’s full name; and
 - (c) state the applicant’s date and place of birth; and
 - (d) state the details of the applicant’s passport or certificate of identity; and
 - (e) if applicable, upload a photograph of the applicant’s head and shoulders that complies with the standards specified for the purpose by the Department (unless the form relates to an application referred to in subclause (1)(e) or (f)); and
 - (f) produce the information and evidence required by immigration instructions to demonstrate that the applicant fits the category under which the applicant is applying; and
 - (g) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant’s knowledge; and
-- (h) agree that, if the applicant’s circumstances change before any visa is granted, or before the application is determined, the applicant will notify an immigration officer of the change; and
-- (i) pay the prescribed fee or arrange for its payment in a manner acceptable to an immigration officer; and
+- (h) agree (except as provided in subclause (4AA)(c)) that, if the applicant’s circumstances change before any visa is granted, or before the application is determined, the applicant will notify an immigration officer of the change; and
+- (i) pay the prescribed fee (if any) or arrange for its payment in a manner acceptable to an immigration officer; and
 - (j) pay the immigration levy that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer; and
 - (k) pay the IVL that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer.
+
+(4AA) For an application to which [regulation 7](#DLM3148126), [8](#DLM3148128), or [11](#DLM3148132) would apply if the application were not made online,—
+
+- (a) the application must relate to only 1 person; and
+- (b) the application may be completed in English or any other language enabled by the electronic form referred to in subclause (3)(b); and
+- (c) subclause (4)(h) does not apply.
 
 (4A) However, an application for a 2021 Resident Visa made by the following persons is not required to satisfy subclause (4)(i) until payment is requested by the immigration officer processing the application:
 
@@ -1097,6 +1138,14 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (c) an applicant who has notified an expression of interest in applying for a residence class visa—Skilled Migrant Category that has not been determined.
 
 (4B) An application must also comply with [regulation 20(2A)](#DLM3148143), if applicable.
+
+(4C) A person making an application that, if not made online, would be made under a regulation specified in the first column of the following table must comply with the requirement specified in the second column opposite that regulation in order to complete the making of the application:
+
+|  |  |
+| --- | --- |
+| **Regulation** | **Requirement** |
+| [7](#DLM3148126) | Give the applicant’s passport or certificate of identity to an immigration officer. |
+| [8](#DLM3148128), [11](#DLM3148132) | Either—<br>- (a) give the applicant’s passport or certificate of identity to an immigration officer; or<br>- (b) give the applicant’s passport to an automated electronic system. |
 
 (5) An immigration officer or automated electronic system processing the application may, in order for the application to be determined, require the applicant to—
 
@@ -1112,10 +1161,17 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 <details><summary>Amendment history</summary>
 
 - Regulation 23A: inserted, on 18 April 2014, by [regulation 11](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975256) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Regulation 23A(3): replaced, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23A(1): replaced, on 21 June 2023, by [regulation 8(1)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839477) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 23A(2): replaced, on 21 June 2023, by [regulation 8(1)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839477) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 23A(3): replaced, on 21 June 2023, by [regulation 8(1)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839477) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 - Regulation 23A(4): replaced, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23A(4)(a): amended, on 21 June 2023, by [regulation 8(2)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839477) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 23A(4)(h): amended, on 21 June 2023, by [regulation 8(3)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839477) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 23A(4)(i): amended, on 21 June 2023, by [regulation 8(4)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839477) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
+- Regulation 23A(4AA): inserted, on 21 June 2023, by [regulation 8(5)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839477) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 - Regulation 23A(4A): inserted, on 1 December 2021, by [regulation 8](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594907) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
 - Regulation 23A(4B): inserted, on 1 December 2021, by [regulation 8](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594907) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
+- Regulation 23A(4C): inserted, on 21 June 2023, by [regulation 8(6)](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839477) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 - Regulation 23A(5): replaced, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 - Regulation 23A(6): inserted, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 
@@ -1418,6 +1474,8 @@ To avoid doubt, a person may hold 2 or more ETAs of the same type, or 2 or more 
 
 #### 24 Application requirements
 
+(1AA) This regulation applies to an application for entry permission unless the application is made online under [regulation 24A](#LMS863024).
+
 (1) An application for entry permission must be made at an immigration control area.
 
 (2) An application must—
@@ -1448,10 +1506,54 @@ To avoid doubt, a person may hold 2 or more ETAs of the same type, or 2 or more 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 24(1AA): inserted, on 21 June 2023, by [regulation 9](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839478) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 - Regulation 24(2)(a): amended, at 2 am on 29 November 2010, by [regulation 22(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317333) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 24(2)(e): substituted, at 2 am on 29 November 2010, by [regulation 22(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317333) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 24(3): amended, at 2 am on 29 November 2010, by [regulation 22(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317333) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 24(4): substituted, at 2 am on 29 November 2010, by [regulation 22(4)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317333) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
+<a id="LMS863024"></a>
+
+#### 24A Application may be made online
+
+(1) An application at an immigration control area for entry permission may be made online if electronic forms have been provided for the purpose on an Internet site or a software application referred to in subclause (4).
+
+(2) This regulation applies to an application made in accordance with subclause (1).
+
+(3) The application must relate to only 1 person.
+
+(4) The application must be made—
+
+- (a) by means of one of the following that is made available and maintained by or on behalf of the Department for that purpose:
+  - (i) an Internet site; or
+  - (ii) a software application that is designed to be used on a mobile device; and
+- (b) using an electronic form provided on the Internet site or the software application for the purpose.
+
+(5) Without limiting subclause (4)(b), the electronic form must require the applicant to—
+
+- (a) state the applicant’s full name; and
+- (b) state the applicant’s date and place of birth; and
+- (c) state the details of the applicant’s passport or certificate of identity; and
+- (d) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant’s knowledge.
+
+(6) In order to complete the making of the application, the applicant must—
+
+- (a) give the applicant’s passport or certificate of identity and evidence of any visa that the applicant holds to an immigration officer; or
+- (b) give the applicant’s passport and evidence of any visa that the applicant holds to an automated electronic system.
+
+(7) An immigration officer or automated electronic system processing the application may, in order for the application to be determined, require the applicant to—
+
+- (a) be interviewed by an immigration officer:
+- (b) produce further information or evidence (including photographs) that the officer thinks necessary in order to determine the application:
+- (c) undergo a medical examination or another medical examination, as the case may be.
+
+(8) An application under this regulation may be completed in English or any other language enabled by the electronic form referred to in subclause (4)(b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24A: inserted, on 21 June 2023, by [regulation 10](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839480) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 
 </details>
 
@@ -1768,11 +1870,13 @@ The following people who arrive in New Zealand at an immigration control area ar
 - (b) members of the Armed Forces (including Civil Staff) acting in the ordinary course of their duty or employment who arrive on a military craft:
 - (c) crew members of a military craft carrying members of the Armed Forces (including Civil Staff):
 - (d) a person who complies with [regulation 8(2)(e)(ii)](#DLM3148128), [11(1)(e)(ii)](#DLM3148132), or [24(2)(e)(ii)](#DLM3148148), unless the automated electronic system indicates that the person must present himself or herself to an immigration officer.
+- (da) a person who complies with a requirement in [regulation 23AA(5C)](#DLM6682179), [23A(4C)](#DLM6090115), or [24A(6)(b)](#LMS863024) to give their passport to an automated electronic system, unless the automated electronic system indicates that the person must present himself or herself to an immigration officer:
 - (e) a New Zealand citizen who complies with [regulation 28B(1)(b) or (2)(b)](#DLM3463816), unless the automated electronic system indicates that the person must present himself or herself to an immigration officer.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28C: inserted, at 2 am on 29 November 2010, by [regulation 27](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317341) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 28C(da): inserted, on 21 June 2023, by [regulation 11](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839481) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023 (SL 2023/77).
 
 </details>
 
@@ -2825,6 +2929,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839465) (SL 2023/77)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2022](../2022/234-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS731441) (SL 2022/234)
 
