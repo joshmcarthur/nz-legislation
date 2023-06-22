@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Health and Safety in Employment (Pipelines) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/350/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/350/en/2023-06-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 22 June 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 11th day of October 1999
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Pursuant to [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -97,12 +97,14 @@ In these regulations, unless the context otherwise requires,—
   - (vi) any pipeline 150 mm in diameter or less that is not associated with the production of electricity and that contains geothermal fluids; or
   - (vii) any pipelines solely used for the purposes of conveying water
 
-**pipeline operation** means any work in connection with a pipeline, including its design, construction, operation, maintenance, and abandonment
+**pipeline operation** means any work in connection with a pipeline, including its design, construction, operation, maintenance, suspension, and abandonment
 
 **pipeline worker**—
 
 - (a) means any person employed or engaged in any capacity in or around a pipeline operation; and
-- (b) includes any contractor or subcontractor engaged to carry out any work relating to the operation, and the employees of any such contractor or subcontractor.
+- (b) includes any contractor or subcontractor engaged to carry out any work relating to the operation, and the employees of any such contractor or subcontractor
+
+**safe work instrument** means a safe work instrument approved under [section 227](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977229) of the Act.
 
 <details><summary>Amendment history</summary>
 
@@ -111,6 +113,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 2 **certifying authority**: revoked, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 2 **inspection body**: inserted, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 2 **inspection body**: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 2 **pipeline operation**: amended, on 22 June 2023, by [regulation 4(1)](../2023/95-health-and-safety-in-employment-pipelines-amendment-regulations-2023.md#LMS840943) of the Health and Safety in Employment (Pipelines) Amendment Regulations 2023 (SL 2023/95).
+- Regulation 2 **safe work instrument**: inserted, on 22 June 2023, by [regulation 4(2)](../2023/95-health-and-safety-in-employment-pipelines-amendment-regulations-2023.md#LMS840943) of the Health and Safety in Employment (Pipelines) Amendment Regulations 2023 (SL 2023/95).
 
 </details>
 
@@ -202,24 +206,24 @@ An employer must, so far as is reasonably practicable, ensure that the location 
 
 #### 8 Design, construction, operation, maintenance, suspension, and abandonment standards
 
-(1) Subject to subclause (2), an employer must, so far as is reasonably practicable, ensure that the pipeline operation is designed, constructed, operated, and maintained, and suspended or abandoned (as the case may be), in accordance with the appropriate part or parts of—
+(1) Subject to subclause (2), an employer must, so far as is reasonably practicable, ensure that the pipeline operation is designed, constructed, operated, and maintained, and suspended or abandoned (as the case may be), in accordance with the appropriate part or parts of a relevant safe work instrument.
 
-- (a) NZS/AS 2885, Pipelines-Gas and Liquid Petroleum, comprising—
-  - (i) 2885 1 Part 1: Design and Construction, 1997; and
-  - (ii) 2885 2 Part 2: Welding, 1995; and
-  - (iii) 2885 3 Part 3: Operation and Maintenance, 1997; or
-- (b) NZS 5223, Code of Practice for High Pressure Gas and Petroleum Liquids Pipelines 1987; or
-- (c) the provisions of ANSI B 31, American National Standards Institute Code for Pressure Piping, comprising—
-  - (i) ASME B 31.3:1999, Chemical Plant and Petroleum Refinery Piping, 1990; and
-  - (ii) ASME B 31.4:1998, Liquid Transportation Systems for Hydrocarbons, Liquid Petroleum Gas, Anhydrous Ammonia, and Alcohols, 1989; and
-  - (iii) ASME B 31.8:1995, Gas Transmission and Distribution Systems, 1989; or
-- (d) the Institute of Petroleum Pipeline Safety Code (IP Part 6), 1982.
+- (a) *\[Revoked\]*
+- (b) *\[Revoked\]*
+- (c) *\[Revoked\]*
+- (d) *\[Revoked\]*
 
-(2) If the documents referred to in subclause (1) are not applicable to any part of the pipeline operation, the employer must, so far as is reasonably practicable, ensure that that part of the pipeline operation is designed, constructed, operated, and maintained, and suspended or abandoned (as the case may be), in accordance with generally accepted and appropriate industry practice.
+(2) If the safe work instrument referred to in subclause (1) is not applicable to any part of the pipeline operation, the employer must, so far as is reasonably practicable, ensure that that part of the pipeline operation is designed, constructed, operated, and maintained, and suspended or abandoned (as the case may be), in accordance with generally accepted and appropriate industry practice.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8(1): amended, on 22 June 2023, by [regulation 5(1)](../2023/95-health-and-safety-in-employment-pipelines-amendment-regulations-2023.md#LMS840944) of the Health and Safety in Employment (Pipelines) Amendment Regulations 2023 (SL 2023/95).
 - Regulation 8(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 8(1)(a): revoked, on 22 June 2023, by [regulation 5(2)](../2023/95-health-and-safety-in-employment-pipelines-amendment-regulations-2023.md#LMS840944) of the Health and Safety in Employment (Pipelines) Amendment Regulations 2023 (SL 2023/95).
+- Regulation 8(1)(b): revoked, on 22 June 2023, by [regulation 5(2)](../2023/95-health-and-safety-in-employment-pipelines-amendment-regulations-2023.md#LMS840944) of the Health and Safety in Employment (Pipelines) Amendment Regulations 2023 (SL 2023/95).
+- Regulation 8(1)(c): revoked, on 22 June 2023, by [regulation 5(2)](../2023/95-health-and-safety-in-employment-pipelines-amendment-regulations-2023.md#LMS840944) of the Health and Safety in Employment (Pipelines) Amendment Regulations 2023 (SL 2023/95).
+- Regulation 8(1)(d): revoked, on 22 June 2023, by [regulation 5(2)](../2023/95-health-and-safety-in-employment-pipelines-amendment-regulations-2023.md#LMS840944) of the Health and Safety in Employment (Pipelines) Amendment Regulations 2023 (SL 2023/95).
+- Regulation 8(2): amended, on 22 June 2023, by [regulation 5(3)](../2023/95-health-and-safety-in-employment-pipelines-amendment-regulations-2023.md#LMS840944) of the Health and Safety in Employment (Pipelines) Amendment Regulations 2023 (SL 2023/95).
 - Regulation 8(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
@@ -596,25 +600,29 @@ Date
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 October 1999.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment (Pipelines) Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Health and Safety in Employment (Pipelines) Regulations 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Health and Safety in Employment (Pipelines) Amendment Regulations 2023](../2023/95-health-and-safety-in-employment-pipelines-amendment-regulations-2023.md#LMS840934) (SL 2023/95)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
