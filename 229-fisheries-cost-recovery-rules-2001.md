@@ -10,9 +10,9 @@ gazetted: "2001-09-12"
 
 # Fisheries (Cost Recovery) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2023-06-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 22 June 2023
 
 Silvia Cartwright, Governor-General
 
@@ -76,6 +76,8 @@ These rules come into force on the day after the date of their notification in t
 
 **MHR** means the monthly harvest return required by the [Fisheries (Reporting) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
 
+**monitored vessel** means a vessel to which the definition of monitored fishing in the [Fisheries (Electronic Monitoring on Vessels) Regulations 2017](../2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md#DLM7329211) applies (*see* [regulation 3A](../2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md#LMS791190) and [clause 1](../2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md#LMS237959) of Schedule 1 of those regulations)
+
 **monitoring harvest levels** means services to monitor the quantity and quality of data received from the reporting of fishing activity under the Act
 
 **pelagic fisheries resources** includes albacore, jack mackerel, kahawai, skipjack tuna, southern bluefin tuna, kingfish (yellowtail), and other game fish species
@@ -110,8 +112,21 @@ These rules come into force on the day after the date of their notification in t
 - Rule 3(1) **coastal permit**: revoked, on 1 July 2022, by [rule 4(2)](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691889) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
 - Rule 3(1) **deepwater benthic research**: inserted, on 13 September 2007, by [rule 4](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445187) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
 - Rule 3(1) **fish-farm licence**: inserted, on 1 July 2022, by [rule 4(1)](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691889) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
+- Rule 3(1) **monitored vessel**: inserted, on 22 June 2023, by [rule 4](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823077) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
 - Rule 3(1) **registered fish farmer**: inserted, on 1 January 2006, by [rule 3](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360823) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
 - Rule 3(1) **resource consent**: inserted, on 1 July 2022, by [rule 4(1)](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691889) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
+
+</details>
+
+<a id="LMS861292"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS861335) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3A: inserted, on 22 June 2023, by [rule 5](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823079) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
 
 </details>
 
@@ -125,13 +140,19 @@ These rules are to be followed so far as reasonably practicable in setting any l
 
 #### 5 Proportion of costs to be recovered from industry
 
-The proportion of costs to be recovered from the commercial fishing industry for the fisheries or conservation services specified in the first column of the Schedule is the proportion set out in the second column of that schedule.
+The proportion of costs to be recovered from the commercial fishing industry for the fisheries or conservation services specified in the first column of [Schedule 2](#DLM69547) is the proportion set out in the second column of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5: amended, on 22 June 2023, by [rule 6](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823080) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+
+</details>
 
 <a id="DLM69523"></a>
 
 #### 6 Who must pay levies, and basis for levy
 
-(1) The persons who must pay levies in respect of the fisheries and conservation services specified in the Schedule are, as appropriate,—
+(1) The persons who must pay levies in respect of the fisheries and conservation services specified in [Schedule 2](#DLM69547) are, as appropriate,—
 
 - (a) quota owners, on the basis of the quota weight equivalent in relation to their quota share:
 - (b) ICE holders, on the basis of the amount of ICE held:
@@ -153,6 +174,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Rule 6(1): amended, on 22 June 2023, by [rule 7](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823081) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
 - Rule 6(1)(d): replaced, on 1 July 2022, by [rule 5](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691890) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
 - Rule 6(1)(e): replaced, on 1 July 2022, by [rule 5](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691890) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
 
@@ -164,11 +186,11 @@ where—
 
 (1) This rule applies to the following services:
 
-- (a) the services specified in item 1 of the [Schedule](#DLM69547) (which relates to monitoring and offence detection):
-- (b) the services specified in items 2 and 3 of the [Schedule](#DLM69547) (which relate to protected species research):
-- (c) the services specified in items 4, 4A, and 4B of the [Schedule](#DLM69547) (which relate to mitigation, etc, of effects of commercial fishing on the aquatic environment or biological diversity):
-- (d) the services specified in item 9 of the [Schedule](#DLM69547) (which relates to the monitoring of harvest levels):
-- (e) the services specified in item 10 of the [Schedule](#DLM69547) (which relates to administration and registry services).
+- (a) the services specified in item 1 of [Schedule 2](#DLM69547) (which relates to monitoring and offence detection):
+- (b) the services specified in items 2 and 3 of [Schedule 2](#DLM69547) (which relate to protected species research):
+- (c) the services specified in items 4, 4A, and 4B of [Schedule 2](#DLM69547) (which relate to mitigation, etc, of effects of commercial fishing on the aquatic environment or biological diversity):
+- (d) the services specified in item 9 of [Schedule 2](#DLM69547) (which relates to the monitoring of harvest levels):
+- (e) the services specified in item 10 of [Schedule 2](#DLM69547) (which relates to administration and registry services).
 
 (2) The percentage of the costs to be recovered from each stock in respect of the services listed in subclause (1) is to be determined in accordance with the following formula:
 
@@ -180,14 +202,20 @@ where—
 
 *b* is the total value of all stocks, derived by—<br>- (a) multiplying the total TACC, ICE, or estimated catch for each stock by its relevant port price; and<br>- (b) adding all the results.
 
-(3) If, in the case of the services specified in items 2, 3, 4, 4A, and 4B of the [Schedule](#DLM69547), the chief executive identifies particular stocks as risk exacerbators in all or any areas to which the services relate, then—
+(3) If, in the case of the services specified in items 2, 3, 4, 4A, and 4B of [Schedule 2](#DLM69547), the chief executive identifies particular stocks as risk exacerbators in all or any areas to which the services relate, then—
 
 - (a) the costs of those services in these areas are not to be recovered from other stocks; and
 - (b) the costs to be recovered in those areas from the identified stocks are to be determined in accordance with the formula in subclause (2) as if item b related only to the total value of those stocks identified as exacerbators.
 
 <details><summary>Amendment history</summary>
 
+- Rule 7(1)(a): amended, on 22 June 2023, by [rule 8](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823082) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+- Rule 7(1)(b): amended, on 22 June 2023, by [rule 8](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823082) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+- Rule 7(1)(c): amended, on 22 June 2023, by [rule 8](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823082) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
 - Rule 7(1)(c): amended, on 1 April 2008, by [rule 4(1)](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166307) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
+- Rule 7(1)(d): amended, on 22 June 2023, by [rule 8](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823082) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+- Rule 7(1)(e): amended, on 22 June 2023, by [rule 8](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823082) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+- Rule 7(3): amended, on 22 June 2023, by [rule 8](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823082) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
 - Rule 7(3): amended, on 1 April 2008, by [rule 4(2)](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166307) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
 - Rule 7(3): amended, on 13 September 2007, by [rule 5](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445192) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
 
@@ -219,7 +247,7 @@ where—
 
 #### 8 Allocation of costs between stocks for observer coverage services
 
-In respect of the observer coverage services specified in item 8 of the [Schedule](#DLM69547), the percentage of costs to be recovered from each stock is to be determined in accordance with the following formula:
+In respect of the observer coverage services specified in item 8 of [Schedule 2](#DLM69547), the percentage of costs to be recovered from each stock is to be determined in accordance with the following formula:
 
 c ÷ d
 
@@ -229,11 +257,17 @@ where—
 
 *d* is the total number of observer sea days during that year or period.
 
+<details><summary>Amendment history</summary>
+
+- Rule 8: amended, on 22 June 2023, by [rule 9](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823083) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+
+</details>
+
 <a id="DLM69535"></a>
 
 #### 9 Allocation of costs for stock assessment research
 
-(1) In respect of the stock assessment research services specified in items 5, 6, and 7 of the [Schedule](#DLM69547),—
+(1) In respect of the stock assessment research services specified in items 5, 6, and 7 of [Schedule 2](#DLM69547),—
 
 - (a) the costs of services attributable to a single stock are to be recovered from that stock:
 - (b) where the services relate to more than 1 stock, the costs are to be recovered from each stock to which the services relate in accordance with—
@@ -266,11 +300,13 @@ where—
 
 *g* is the total value of all the stocks to which the services relate (other than stocks for which an allocation has been made under subclause (2)), derived by—<br>- (a) multiplying the total TAC, ICE, or estimated catch for each stock (other than stocks for which an allocation has been made under subclause (2)) by its relevant port price; and<br>- (b) adding all the results
 
-*h* is the percentage of costs to be recovered from the particular stock, as indicated in the second column of item 5 or the second column of item 6 of the [Schedule](#DLM69547) (whichever is relevant).
+*h* is the percentage of costs to be recovered from the particular stock, as indicated in the second column of item 5 or the second column of item 6 of [Schedule 2](#DLM69547) (whichever is relevant).
 
 <details><summary>Amendment history</summary>
 
 - Rule 9: substituted, on 26 July 2002, by [rule 3](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137192) of the Fisheries (Cost Recovery) Amendment Rules 2002 (SR 2002/212).
+- Rule 9(1): amended, on 22 June 2023, by [rule 10](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823084) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+- Rule 9(3) formula: amended, on 22 June 2023, by [rule 10](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823084) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
 
 </details>
 
@@ -278,7 +314,7 @@ where—
 
 #### 10 Allocation of costs for aquaculture services
 
-In respect of the aquaculture services specified in item 11 of the [Schedule](#DLM69547), costs are to be recovered from—
+In respect of the aquaculture services specified in item 11 of [Schedule 2](#DLM69547), costs are to be recovered from—
 
 - (a) fish farmers (being persons undertaking fish farming under fish-farm licences), on the basis of the number of fish-farm licences held by a fish farmer:
 - (b) fish farmers (being registered fish farmers), on the basis of the number of resource consents, certificates of compliance, or other authorisations held by a fish farmer in relation to a fish farm.
@@ -286,6 +322,7 @@ In respect of the aquaculture services specified in item 11 of the [Schedule](#D
 <details><summary>Amendment history</summary>
 
 - Rule 10: replaced, on 1 July 2022, by [rule 6](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691892) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
+- Rule 10: amended, on 22 June 2023, by [rule 11](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823085) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
 
 </details>
 
@@ -307,15 +344,104 @@ Before 1 October in each year, the chief executive must survey the port prices f
 
 The Fisheries (Crown Contribution) Order 1999 (SR 1999/381) is revoked.
 
+<a id="LMS861335"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#LMS861292)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 22 June 2023, by [rule 12](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823086) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+
+</details>
+
+<a id="LMS861334"></a>
+
+## Part 1 Provisions relating to cost recovery for certain services in 2023/2024 and 2024/2025 fishing years
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 22 June 2023, by [rule 12](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823086) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+
+</details>
+
+<a id="LMS861331"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**fishing year** means each of the following:
+
+- (a) the 2023/2024 fishing year:
+- (b) the 2024/2025 fishing year
+
+**hardware services** means installing and maintaining on-board cameras and other equipment on monitored vessels
+
+**monitored area** means an area—
+
+- (a) described in the third column of [clause 1(1)](../2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md#LMS237959) of the table in Schedule 1 of the Fisheries (Electronic Monitoring on Vessels) Regulations 2017; and
+- (b) in relation to which the requirements of those regulations apply, or have started to apply, in a fishing year (*see* the first column of that table).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 22 June 2023, by [rule 12](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823086) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+
+</details>
+
+<a id="LMS861333"></a>
+
+#### 2 Allocation of costs for 2023/2024 and 2024/2025 fishing years
+
+(1) The proportion of costs to be recovered from the commercial fishing industry for hardware services for each fishing year is 100%.
+
+(2) The costs are to be recovered—
+
+- (a) from quota owners; and
+- (b) in relation to stocks taken—
+  - (i) using monitored vessels; and
+  - (ii) in a monitored area; and
+- (c) on a stock-specific basis.
+
+(3) The percentage of costs to be recovered in relation to each stock is to be determined in accordance with the following formula:
+
+a ÷ b
+
+where—
+
+*a* is the value of the particular stock, derived by multiplying the total estimated catch for the stock taken using monitored vessels by the port price for that stock
+
+*b* is the total value of all stocks taken using monitored vessels, derived by—<br>- (a) multiplying the total estimated catch for each stock taken using monitored vessels by its relevant port price; and<br>- (b) adding all the results.
+
+(4) However, if the chief executive identifies particular stocks as risk exacerbators in all or any fishery area,—
+
+- (a) the costs of hardware services in those areas are not to be recovered from other stocks; and
+- (b) the costs to be recovered in those areas from the identified stocks are to be determined in accordance with the formula in subclause (3) as if item b related only to the total value of those stocks identified as exacerbators.
+
+(5) For the purposes of this clause, the chief executive may only identify a stock as a risk exacerbator if the stock contributes to 2% or more of the value of the total catch for all stocks taken using monitored vessels in that fishery area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 22 June 2023, by [rule 12](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823086) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+
+</details>
+
 <a id="DLM69547"></a>
 
-## Schedule Apportionment of costs of fisheries and conservation services
+## Schedule 2 Apportionment of costs of fisheries and conservation services
 
 [rr 6](#DLM69523), [8](#DLM69532)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule number: replaced, on 22 June 2023, by [rule 13(1)](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823087) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+
+</details>
+
 |  | **Services** | **Percentage of costs to be borne by industry** | **Allocation between stocks** |
 | --- | --- | --- | --- |
-| 1 | Monitoring and offence detection of commercial fishing activities | 100% | As in [rule 7(2)](#DLM69529) |
+| 1 | Monitoring and offence detection of commercial fishing activities (except services related in any way to electronic monitoring equipment on monitored vessels) | 100% | As in [rule 7(2)](#DLM69529) |
 | 2 | Research relating to protected species populations where risk to those populations by human intervention has been estimated | a ÷ b<br>, expressed as a percentage, where—<br>- (a) is the risk to the populations posed by commercial fishing in New Zealand fisheries waters:<br>- (b) is the total risk of human interventions on the populations | As in [rule 7(2) or (3)](#DLM69529) |
 | 3 | Research relating to protected species populations where risk to those populations by human intervention has not been estimated | 50% | As in [rule 7(2) or (3)](#DLM69529) |
 | 4 | Services (including research, other than deepwater benthic research) provided to avoid, remedy, or mitigate that portion of the risk to, or adverse effect on, the aquatic environment or biological diversity of the aquatic environment caused by commercial fishing | 100% | As in [rule 7(2) or (3)](#DLM69529) |
@@ -331,12 +457,13 @@ The Fisheries (Crown Contribution) Order 1999 (SR 1999/381) is revoked.
 
 <details><summary>Amendment history</summary>
 
-- Schedule item 2: amended, on 1 October 2004, by [rule 3](../2004/290-fisheries-cost-recovery-amendment-rules-2004.md#DLM285342) of the Fisheries (Cost Recovery) Amendment Rules 2004 (SR 2004/290).
-- Schedule item 4: amended, on 13 September 2007, by [rule 6(1)](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445193) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
-- Schedule item 4A: substituted, on 1 April 2008, by [rule 6](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166312) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
-- Schedule item 4B: inserted, on 1 April 2008, by [rule 6](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166312) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
-- Schedule item 6: amended, on 26 July 2002, by [rule 4](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137196) of the Fisheries (Cost Recovery) Amendment Rules 2002 (SR 2002/212).
-- Schedule item 8: amended, on 1 July 2016, by [rule 4](../2016/134-fisheries-cost-recovery-amendment-rules-2016.md#DLM6864462) of the Fisheries (Cost Recovery) Amendment Rules 2016 (LI 2016/134).
+- Schedule 2 item 1: amended, on 22 June 2023, by [rule 13(2)](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823087) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+- Schedule 2 item 2: amended, on 1 October 2004, by [rule 3](../2004/290-fisheries-cost-recovery-amendment-rules-2004.md#DLM285342) of the Fisheries (Cost Recovery) Amendment Rules 2004 (SR 2004/290).
+- Schedule 2 item 4: amended, on 13 September 2007, by [rule 6(1)](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445193) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
+- Schedule 2 item 4A: substituted, on 1 April 2008, by [rule 6](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166312) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
+- Schedule 2 item 4B: inserted, on 1 April 2008, by [rule 6](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166312) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
+- Schedule 2 item 6: amended, on 26 July 2002, by [rule 4](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137196) of the Fisheries (Cost Recovery) Amendment Rules 2002 (SR 2002/212).
+- Schedule 2 item 8: amended, on 1 July 2016, by [rule 4](../2016/134-fisheries-cost-recovery-amendment-rules-2016.md#DLM6864462) of the Fisheries (Cost Recovery) Amendment Rules 2016 (LI 2016/134).
 
 </details>
 
@@ -363,6 +490,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Cost Recovery) Amendment Rules 2023](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823069) (SL 2023/105)
 
 [Fisheries (Cost Recovery) Amendment Rules 2022](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691876) (SL 2022/163)
 
