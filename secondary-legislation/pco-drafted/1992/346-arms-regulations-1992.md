@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2023-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2023-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2023
+**Version as at:** 24 June 2023
 
 Catherine A Tizard, Governor-General
 
@@ -268,7 +268,8 @@ An applicant for a dealer’s licence must, in addition to providing the informa
 - (d) in relation to the place at which the gun show is to be conducted, details of—
   - (i) the security of that place; and
   - (ii) the facilities available for the secure display of arms items and ammunition for sale; and
-  - (iii) the facilities available for the secure storage of arms items and ammunition when not displayed for sale.
+  - (iii) the facilities available for the secure storage of arms items and ammunition when not displayed for sale; and
+- (e) the types and quantities of arms items that the dealer is taking to the show.
 
 (3) *\[Revoked\]*
 
@@ -277,6 +278,7 @@ An applicant for a dealer’s licence must, in addition to providing the informa
 - Regulation 6(1): replaced, on 17 January 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 6(1A): replaced, on 1 February 2022, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 6(2)(d): inserted, on 1 February 2022, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 6(2)(e): inserted, on 24 June 2023, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 6(3): revoked, on 17 January 2019, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 
 </details>
@@ -298,10 +300,10 @@ An applicant for a dealer’s licence must, in addition to providing the informa
     - (B) model; and
     - (C) action type; and
     - (D) calibre or gauge; and
-    - (E) identification number; and
+    - (E) identification marking; and
     - (F) magazine capacity (for firearms with a non-detachable magazine):
-  - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
-  - (iii) for a major firearm part not integrated into a firearm, its identification number:
+  - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification marking:
+  - (iii) for a major firearm part not integrated into a firearm, its identification marking:
   - (iv) for ammunition, its type and quantity; and
 - (b) the date the item was received; and
 - (c) the name and address of the person from whom the item is received, unless the item is an airgun or a firearm, pistol, pistol carbine conversion kit, prohibited item, or restricted weapon and within 5 working days of receiving the item the licensed dealer surrenders it to a member of the Police; and
@@ -317,10 +319,10 @@ An applicant for a dealer’s licence must, in addition to providing the informa
     - (B) model; and
     - (C) action type; and
     - (D) calibre or gauge; and
-    - (E) identification number; and
+    - (E) identification marking; and
     - (F) magazine capacity (for firearms with a non-detachable magazine):
-  - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
-  - (iii) for a major firearm part not integrated into a firearm, its identification number; and
+  - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification marking:
+  - (iii) for a major firearm part not integrated into a firearm, its identification marking; and
 - (b) the date on which the item's manufacture is completed.
 
 (4) Every licensed dealer must record, in respect of every item to which this regulation applies delivered by the licensed dealer,—
@@ -331,10 +333,10 @@ An applicant for a dealer’s licence must, in addition to providing the informa
     - (B) model; and
     - (C) action type; and
     - (D) calibre or gauge; and
-    - (E) identification number; and
+    - (E) identification marking; and
     - (F) magazine capacity (for firearms with a non-detachable magazine):
-  - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
-  - (iii) for a major firearm part not integrated into a firearm, its identification number:
+  - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification marking:
+  - (iii) for a major firearm part not integrated into a firearm, its identification marking:
   - (iv) for ammunition, its type and quantity; and
 - (b) the date on which the item is delivered; and
 - (c) the name and address of the person to whom the item is delivered; and
@@ -374,15 +376,24 @@ An applicant for a dealer’s licence must, in addition to providing the informa
 - Regulation 7 heading: replaced, on 1 February 2022, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(1): replaced, on 1 February 2022, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(2)(a): replaced, on 1 February 2022, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(2)(a)(i)(E): amended, on 24 June 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 7(2)(a)(ii): amended, on 24 June 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 7(2)(a)(iii): replaced, on 15 December 2022, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 7(2)(a)(iii): amended, on 24 June 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 7(2)(c): replaced, on 21 June 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 7(2)(c): amended, on 15 December 2022, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 - Regulation 7(2)(c): amended, on 1 February 2022, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(2)(d): replaced, on 21 June 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 7(3)(a): replaced, on 1 February 2022, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(3)(a)(i)(E): amended, on 24 June 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 7(3)(a)(ii): amended, on 24 June 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 7(3)(a)(iii): replaced, on 15 December 2022, by [regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 7(3)(a)(iii): amended, on 24 June 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 7(4)(a): replaced, on 1 February 2022, by [regulation 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(4)(a)(i)(E): amended, on 24 June 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 7(4)(a)(ii): amended, on 24 June 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 7(4)(a)(iii): replaced, on 15 December 2022, by [regulation 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 7(4)(a)(iii): amended, on 24 June 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 7(4)(e): replaced, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 7(4)(e): amended, on 1 February 2022, by [regulation 8(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(4AAA): inserted, on 1 February 2022, by [regulation 8(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
@@ -409,15 +420,18 @@ An applicant for a dealer’s licence must, in addition to providing the informa
   - (ii) model; and
   - (iii) action type; and
   - (iv) calibre; and
-  - (v) identification number (if any); and
+  - (v) identification marking (if any); and
   - (vi) magazine capacity (for a firearm with a non-detachable magazine):
-- (b) if the item is a magazine, its type and capacity and, in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
-- (c) if the item is a major firearm part, its identification number.
+- (b) if the item is a magazine, its type and capacity and, in the case of a prohibited magazine (whether detachable or non-detachable), its identification marking:
+- (c) if the item is a major firearm part, its identification marking.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7A: inserted, on 1 February 2022, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7A(2)(a)(v): amended, on 24 June 2023, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 7A(2)(b): amended, on 24 June 2023, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 7A(2)(c): replaced, on 15 December 2022, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 7A(2)(c): amended, on 24 June 2023, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 
 </details>
 
@@ -535,9 +549,15 @@ A licensed dealer who hires out any arms item for use by a broadcaster, or a bon
 
 (4) Each entry must be made at or immediately following the time of the transaction to which it relates.
 
+(5) The relevant records in the dealer’s book must be made available to the Police in the form and manner, and as frequently as, prescribed by the Commissioner.
+
+(6) However, once [regulation 42(1)](#LMS851280) applies in relation to an arms item or ammunition, a dealer is exempt from recording in their record books the information about the item that would otherwise be required by [regulation 7(2)(b) or (4)(b), (c), or (e)](#DLM169108).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 7F: inserted, on 1 February 2022, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7F(5): inserted, on 24 June 2023, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 7F(6): inserted, on 24 June 2023, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 
 </details>
 
@@ -835,16 +855,19 @@ A dealer’s licence is issued subject to the condition that the licensed dealer
 
 #### 9I Record kept by ammunition sellers
 
-In their book that records the details required by [section 22E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, an ammunition seller must also record—
+(1) In their book that records the details required by [section 22E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, an ammunition seller must also record—
 
 - (a) the quantity and type of ammunition the seller receives in the course of their business, and the date on which it is received; and
 - (b) the name and address of the supplier (which must include the overseas supplier, if the ammunition is imported); and
 - (c) the number of the supplier’s firearms licence, if the supplier is in New Zealand; and
 - (d) the date on which the seller delivers ammunition sold by the seller.
 
+(2) The relevant records in the ammunition seller’s book must be made available to the Police in the form and manner, and as frequently as, prescribed by the Commissioner.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 9I: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 9I(2): inserted, on 24 June 2023, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 
 </details>
 
@@ -942,9 +965,9 @@ In their book that records the details required by [section 22E](https://github.
 - (a) the full name of the applicant; and
 - (b) the address and occupation of the applicant; and
 - (c) a description of the arms item, blank-firing gun, pistol carbine conversion kit, air pistol carbine conversion kit, or ammunition that is to be imported and—
-  - (i) if the item is a firearm, pistol, pistol carbine conversion kit, air pistol carbine conversion kit, restricted airgun, restricted weapon, or blank-firing gun, the make, model, action type, calibre, identification number (if known at time of application), and, in the case of a firearm with a non-detachable magazine, magazine capacity; and
-  - (ii) if the item is a magazine, the type and capacity, and, in the case of a prohibited magazine (whether detachable or non-detachable), its identification number; and
-  - (iii) if the item is a major firearm part, the make, model, and (if known at the time of application) identification number; and
+  - (i) if the item is a firearm, pistol, pistol carbine conversion kit, air pistol carbine conversion kit, restricted airgun, restricted weapon, or blank-firing gun, the make, model, action type, calibre, identification marking (if known at time of application), and, in the case of a firearm with a non-detachable magazine, magazine capacity; and
+  - (ii) if the item is a magazine, the type and capacity, and, in the case of a prohibited magazine (whether detachable or non-detachable), its identification marking; and
+  - (iii) if the item is a major firearm part, the make, model, and (if known at the time of application) identification marking; and
   - (iv) if the item is ammunition, the type; and
 - (d) in relation to each item described,—
   - (i) its country of origin; and
@@ -968,6 +991,9 @@ In their book that records the details required by [section 22E](https://github.
 <details><summary>Amendment history</summary>
 
 - Regulation 10: replaced, on 1 February 2022, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 10(4)(c)(i): amended, on 24 June 2023, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 10(4)(c)(ii): amended, on 24 June 2023, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 10(4)(c)(iii): amended, on 24 June 2023, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 
 </details>
 
@@ -985,38 +1011,51 @@ In their book that records the details required by [section 22E](https://github.
 
 <a id="DLM169114"></a>
 
-#### 12 Identification numbers
+#### 12 Identification markings
 
-(1) A person who imports into New Zealand a firearm, pistol, pistol carbine conversion kit, prohibited firearm, restricted airgun, blank-firing gun, restricted weapon, or major firearm part that does not bear an identification number must stamp or engrave, or cause to be stamped or engraved, in clear view on the frame or receiver, or upper and lower receiver, of that item, within 30 days after the day on which it is imported, a number by which that item may be identified.
+(1) A person who imports into New Zealand a firearm, pistol, pistol carbine conversion kit, prohibited firearm, restricted airgun, blank-firing gun, restricted weapon, or major firearm part that does not bear an identification marking must stamp or engrave, or cause to be stamped or engraved, in clear view on the frame or receiver, or upper and lower receiver, of that item, within 30 days after the day on which it is imported, a marking by which that item may be identified.
 
-(2) A person who manufactures a firearm, pistol, pistol carbine conversion kit, restricted airgun, blank-firing gun, restricted weapon, or major firearm part must stamp, cast, or engrave an identification number on it at the time of its manufacture.
+(2) A person who manufactures a firearm, pistol, pistol carbine conversion kit, restricted airgun, blank-firing gun, restricted weapon, or major firearm part must stamp, cast, or engrave an identification marking on it at the time of its manufacture.
 
-(3) A person who imports into New Zealand a prohibited magazine that does not bear an identification number must, within 30 days after the day on which it is imported, stamp or engrave, or cause to be stamped or engraved, in clear view on that magazine, a number by which the magazine may be identified.
+(3) A person who imports into New Zealand a prohibited magazine that does not bear an identification marking must, within 30 days after the day on which it is imported, stamp or engrave, or cause to be stamped or engraved, in clear view on that magazine, a marking by which the magazine may be identified.
 
-(4) A dealer who receives a firearm, pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, restricted airgun, blank-firing gun, restricted weapon, or major firearm part that does not bear an identification number must, within 30 days after the day on which it is received, stamp or engrave or cause to be stamped or engraved in clear view (which must be on the frame or receiver, or upper receiver and lower receiver, of the item if it is a firearm, restricted airgun, pistol, pistol carbine conversion kit, or restricted weapon) a number by which the item may be identified.
+(4) A dealer who receives a firearm, pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, restricted airgun, blank-firing gun, restricted weapon, or major firearm part that does not bear an identification marking must, within 30 days after the day on which it is received, stamp or engrave or cause to be stamped or engraved in clear view (which must be on the frame or receiver, or upper receiver and lower receiver, of the item if it is a firearm, restricted airgun, pistol, pistol carbine conversion kit, or restricted weapon) a marking by which the item may be identified.
 
-(5) Subclauses (1), (2), and (4) do not apply to—
+(5) Subclauses (1), (2), (4), and (5A) do not apply to—
 
 - (a) a firearm, pistol, prohibited firearm, or restricted weapon that is an antique firearm; or
-- (b) a major firearm part that is an integrated part of a firearm and the firearm has an identification number; or
+- (b) a major firearm part that is an integrated part of a firearm and the firearm has an identification marking; or
 - (c) a restricted airgun designed for use in airsoft or paintball sports.
 
+(5A) From the commencement of this subclause, all arms items possessed by firearms licence holders (other than those already marked in accordance with subclauses (1) to (4)) must have identification markings in accordance with the relevant guidance notice (if any) issued by the Commissioner under [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
 (6) A person who contravenes any of subclauses (1) to (4) commits an offence and is liable on conviction to a fine not exceeding $400.
+
+(7) A person who, without reasonable excuse, contravenes subclause (5A) commits an offence and is liable on conviction to a fine not exceeding $400.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12: replaced, on 1 February 2022, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 12 heading: amended, on 24 June 2023, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 12(1): amended, on 24 June 2023, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 12(2): amended, on 24 June 2023, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 12(2): amended, on 15 December 2022, by [regulation 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 12(3): amended, on 24 June 2023, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 12(4): amended, on 24 June 2023, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 12(4): amended, on 15 December 2022, by [regulation 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 12(5): amended, on 24 June 2023, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 12(5): amended, on 24 June 2023, by [regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 12(5A): inserted, on 24 June 2023, by [regulation 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 12(6): amended, on 15 December 2022, by [regulation 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 12(7): inserted, on 24 June 2023, by [regulation 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 
 </details>
 
 <a id="LMS642535"></a>
 
-#### 12A Power to grant exemptions in respect of identification numbers
+#### 12A Power to grant exemptions in respect of identification markings
 
-(1) A commissioned officer of Police may, by writing, exempt a dealer from compliance with any of the requirements set out in [regulation 12](#DLM169114) if the officer is satisfied that, in the circumstances, alternative means of uniquely identifying an arms item can be implemented, including (but not limited to) stamping or engraving the identification number on a non-visible area of the frame, receiver, upper receiver, or lower receiver or by causing a tag with the identification number to be firmly attached to the arms item.
+(1) A commissioned officer of Police may, by writing, exempt a dealer or firearms licence holder from compliance with any of the requirements set out in [regulation 12](#DLM169114) if the officer is satisfied that, in the circumstances, alternative means of uniquely identifying an arms item can be implemented, including (but not limited to) stamping or engraving the identification marking on a non-visible area of the frame, receiver, upper receiver, or lower receiver or by causing a tag with the identification marking to be firmly attached to the arms item.
 
 (2) An exemption under subclause (1) may at any time in the same way be revoked by a commissioned officer of Police.
 
@@ -1025,6 +1064,9 @@ In their book that records the details required by [section 22E](https://github.
 <details><summary>Amendment history</summary>
 
 - Regulation 12A: inserted, on 1 February 2022, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 12A heading: amended, on 24 June 2023, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 12A(1): amended, on 24 June 2023, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 12A(1): amended, on 24 June 2023, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 
 </details>
 
@@ -1040,14 +1082,15 @@ In their book that records the details required by [section 22E](https://github.
 (1A) Every person to whom this regulation applies must, within 30 days after the date on which the item is imported, notify the Police of the matters specified in subclause (2) by—
 
 - (a) delivering a notice in writing in hard copy form approved by the Commissioner to the Police Station from which the permit was issued if the application for the permit to import the item was made in writing in hard copy form; or
-- (b) lodging a notice electronically through an Internet site if the application for the permit to import the item was made electronically through an Internet site.
+- (b) lodging a notice electronically through an Internet site if the application for the permit to import the item was made electronically through an Internet site; or
+- (c) providing the information in a manner or form approved by the Commissioner for the purposes of the registry.
 
 (2) The matters that must be notified are—
 
 - (a) the full name of the applicant; and
 - (b) the address and occupation of the applicant; and
 - (c) the quantity imported; and
-- (d) the description and country of origin of the item imported, including the identification number of the item; and
+- (d) the description and country of origin of the item imported, including the identification marking of the item; and
 - (e) the name of the manufacturer of the firearm, pistol, pistol carbine conversion kit, air pistol carbine conversion kit, restricted airgun, blank-firing gun, restricted weapon, magazine, prohibited part, or ammunition; and
 - (f) the place at which the firearm, pistol, pistol carbine conversion kit, air pistol carbine conversion kit, restricted airgun, blank-firing gun, restricted weapon, magazine, prohibited part, or ammunition was landed in New Zealand; and
 - (g) the date of importation; and
@@ -1062,9 +1105,11 @@ In their book that records the details required by [section 22E](https://github.
 - Regulation 13(1)(b): replaced, on 1 February 2022, by [regulation 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 13(1A): inserted, on 17 January 2019, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 13(1A)(a): amended, on 1 February 2022, by [regulation 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 13(1A)(c): inserted, on 24 June 2023, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 13(1A)(a): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Regulation 13(2): amended, on 17 January 2019, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 13(2)(d): replaced, on 17 January 2019, by [regulation 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 13(2)(d): amended, on 24 June 2023, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 13(2)(d): amended, on 1 February 2022, by [regulation 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 13(2)(e): replaced, on 1 February 2022, by [regulation 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 13(2)(f): replaced, on 1 February 2022, by [regulation 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
@@ -1192,15 +1237,18 @@ For the purposes of [section 24A(1)(n)](https://github.com/joshmcarthur/nz-legis
 
 #### 18 Action on death of licensee
 
-Where the holder of a firearms licence in respect of a pistol, prohibited firearm, prohibited magazine, or restricted weapon dies, the personal representative of the holder of the firearms licence or any other person who obtains possession of the pistol, prohibited firearm, prohibited magazine, or restricted weapon, shall forthwith notify the Police of—
+(1) Where the holder of a firearms licence in respect of a pistol, prohibited firearm, prohibited magazine, or restricted weapon dies, the personal representative of the holder of the firearms licence or any other person who obtains possession of the pistol, prohibited firearm, prohibited magazine, or restricted weapon, shall forthwith notify the Police of—
 
 - (a) the death; and
 - (b) the location of the pistol, prohibited firearm, prohibited magazine, or restricted weapon.
 
+(2) *See also* [regulation 43](#LMS851288) for the duty of executors, administrators, and holders of powers of attorney in relation to the property of incapacitated persons to provide information for the registry.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 18: amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 18(b): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 18(1): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 18(1)(b): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 18(2): inserted, on 24 June 2023, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 
 </details>
 
@@ -1521,8 +1569,8 @@ that endorsement shall be subject to the condition that that person shall not un
   - (iii) provided that application number to the person intending to hand over possession of the item; and
 - (b) after receiving the application number, the person intending to hand over possession of the item has agreed to complete the transaction through the Internet site by doing the following through that site:
   - (i) checking the information that the person intending to take possession of the item has provided under [regulation 24(1)(d) to (g)](#DLM169132) and confirming that it is correct; and
-  - (ii) providing a description of the item, including the make, model, calibre, and identification number (if it has one at that time) of the item; and
-  - (iii) confirming that they agree to provide through the Internet site the date of transfer of the item and the identification number of the item transferred (if that number has not already been provided under subparagraph (ii)) not later than 7 days after the date of the transfer.
+  - (ii) providing a description of the item, including the make, model, calibre, and identification marking (if it has one at that time) of the item; and
+  - (iii) confirming that they agree to provide through the Internet site the date of transfer of the item and the identification marking of the item transferred (if that marking has not already been provided under subparagraph (ii)) not later than 7 days after the date of the transfer.
 
 <details><summary>Amendment history</summary>
 
@@ -1537,7 +1585,9 @@ that endorsement shall be subject to the condition that that person shall not un
 - Regulation 23A(2): amended, on 21 June 2019, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 23A(2): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 23A(2)(a)(i): amended, on 21 June 2019, by [regulation 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 23A(2)(b)(ii): amended, on 24 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 23A(2)(b)(ii): amended, on 1 February 2022, by [regulation 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 23A(2)(b)(iii): amended, on 24 June 2023, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 23A(2)(b)(iii): amended, on 1 February 2022, by [regulation 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
@@ -1616,7 +1666,7 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 (2) The person handing over possession of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon—
 
 - (a) shall forthwith write on the permit—
-  - (i) a description of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon, including the make, model, calibre, and identification number; and
+  - (i) a description of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon, including the make, model, calibre, and identification marking; and
   - (ii) the date of delivery of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon; and
   - (iii) his or her signature; and
   - (iv) the number of his or her firearms licence; and
@@ -1642,6 +1692,7 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 - Regulation 26(1A): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 26(2): amended, on 1 February 2022, by [regulation 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26(2): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 26(2)(a)(i): amended, on 24 June 2023, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 26(2)(a)(i): amended, on 1 February 2022, by [regulation 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26(2)(a)(i): amended, on 1 February 2022, by [regulation 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26(2)(a)(i): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
@@ -1663,16 +1714,16 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 - (a) the parties to an intended transfer of possession of a pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon have completed the process set out in [regulation 23A(2)](#LMS153545); and
 - (b) the person intending to take possession of the item is issued with a permit to possess that item and takes possession of it under the permit.
 
-(2) The person handing over possession of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon must notify the Police, through the Internet site, of the date of the transfer and the identification number of the item transferred (if that number has not already been provided under [regulation 23(2)(b)(ii)](#DLM169130)) not later than 7 days after the date of the transfer.
+(2) The person handing over possession of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon must notify the Police, through the Internet site, of the date of the transfer and the identification marking of the item transferred (if that marking has not already been provided under [regulation 23(2)(b)(ii)](#DLM169130)) not later than 7 days after the date of the transfer.
 
 (3) The person taking possession of the item must—
 
 - (a) notify the Police, through the Internet site, of the date on which the person took possession of the item, not later than 7 days after taking possession; and
 - (b) present it to the Police for inspection.
 
-(4) The item must be presented by displaying it to a member of the Police by means of a video telecommunications (or other) system recognised by the Police, in a manner that enables the member of the Police to determine whether it is the same as the item described in the person’s application for a permit to possess and verify the identification number provided to the Police by the person handing over possession.
+(4) The item must be presented by displaying it to a member of the Police by means of a video telecommunications (or other) system recognised by the Police, in a manner that enables the member of the Police to determine whether it is the same as the item described in the person’s application for a permit to possess and verify the identification marking provided to the Police by the person handing over possession.
 
-(5) However, if the member of the Police is unable to confirm to their satisfaction that the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon that they are inspecting is the same as the item described, or unable to verify the identification number to their satisfaction,—
+(5) However, if the member of the Police is unable to confirm to their satisfaction that the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon that they are inspecting is the same as the item described, or unable to verify the identification marking to their satisfaction,—
 
 - (a) the member of the Police may require the person to present the item for inspection at a specified Police station within 7 days; and
 - (b) the person obtaining possession must comply with that requirement.
@@ -1685,12 +1736,15 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 - Regulation 26A(1)(a): amended, on 21 June 2019, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 26A(1)(a): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 26A(1)(b): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 26A(2): amended, on 24 June 2023, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 26A(2): amended, on 1 February 2022, by [regulation 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26A(2): amended, on 1 February 2022, by [regulation 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26A(2): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 26A(3)(a): amended, on 21 June 2019, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 26A(4): amended, on 24 June 2023, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74)
 - Regulation 26A(4): amended, on 1 February 2022, by [regulation 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26A(4): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 26A(5): amended, on 24 June 2023, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 26A(5): amended, on 1 February 2022, by [regulation 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26A(5): amended, on 1 February 2022, by [regulation 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26A(5): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
@@ -1711,7 +1765,7 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 
 (2) The applicant must immediately,—
 
-- (a) if no identification number of the item was stated under [regulation 24(1B)](#DLM169132), write on the permit the identification number of the item and return the permit to a member of the Police; and
+- (a) if no identification marking of the item was stated under [regulation 24(1B)](#DLM169132), write on the permit the identification marking of the item and return the permit to a member of the Police; and
 - (b) if directed to do so by a member of the Police, present the item to a member of the Police for inspection.
 
 <details><summary>Amendment history</summary>
@@ -1720,6 +1774,7 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 - Regulation 26B(1)(a): amended, on 1 February 2022, by [regulation 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26B(1)(a)(ii): replaced, on 29 November 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
 - Regulation 26B(2)(a): replaced, on 1 February 2022, by [regulation 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 26B(2)(a): amended, on 24 June 2023, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 
 </details>
 
@@ -1736,15 +1791,15 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 
 (2) The applicant must,—
 
-- (a) if no identification number of the item was stated under [regulation 24(1B)](#DLM169132), notify the Police, through the Internet site, of the identification number of the item, not later than 7 days after the issue of the permit to possess it; and
+- (a) if no identification marking of the item was stated under [regulation 24(1B)](#DLM169132), notify the Police, through the Internet site, of the identification marking of the item, not later than 7 days after the issue of the permit to possess it; and
 - (b) present the item to a member of the Police for inspection in the manner described in subclause (3).
 
 (3) The item must be presented by displaying it to a member of the Police by means of a video telecommunications (or other) system recognised by the Police, in a manner that enables the member of the Police to—
 
 - (a) determine whether it is the same as the item described in the applicant’s application for a permit to possess; and
-- (b) verify the identification number of the item.
+- (b) verify the identification marking of the item.
 
-(4) However, if a member of the Police is unable to confirm to their satisfaction that the item that they are inspecting is the same as the item described, or is unable to verify to their satisfaction the identification number of the item,—
+(4) However, if a member of the Police is unable to confirm to their satisfaction that the item that they are inspecting is the same as the item described, or is unable to verify to their satisfaction the identification marking of the item,—
 
 - (a) the member of the Police may require the applicant to present, within 7 days, the item for inspection at a specified Police station; and
 - (b) the applicant must comply with that requirement.
@@ -1755,40 +1810,49 @@ An application for a permit to possess a pistol, pistol carbine conversion kit, 
 - Regulation 26C(1)(a): amended, on 1 February 2022, by [regulation 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26C(1)(a)(ii): replaced, on 29 November 2019, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
 - Regulation 26C(2)(a): replaced, on 1 February 2022, by [regulation 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 26C(2)(a): amended, on 24 June 2023, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 26C(3)(b): replaced, on 1 February 2022, by [regulation 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 26C(3)(b): amended, on 24 June 2023, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 26C(4): amended, on 24 June 2023, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 26C(4): amended, on 1 February 2022, by [regulation 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
 <a id="DLM169135"></a>
 
-#### 27 Identification numbers
+#### 27 Identification markings
 
 (1) This regulation applies in respect of an item that is a pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon and that—
 
 - (a) is not an antique firearm; and
-- (b) does not bear an identification number.
+- (b) does not bear an identification marking.
 
 (2) A person who is handing over possession of the item to a person who holds a permit to possess the item must, before handing over the item,—
 
-- (a) in the case of an item that is a pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of the item, a number by which it may be identified:
-- (b) in the case of an item that is a prohibited magazine, stamp or engrave, or cause to be stamped or engraved, in clear view on the item, a number by which it may be identified.
+- (a) in the case of an item that is a pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of the item, a marking by which it may be identified:
+- (b) in the case of an item that is a prohibited magazine, stamp or engrave, or cause to be stamped or engraved, in clear view on the item, a marking by which it may be identified.
 
 (3) A person who obtains a permit to possess an item in the circumstances set out in [regulation 23A(1B)](#LMS153545) must, within 7 days of the issue of the permit,—
 
-- (a) in the case of an item that is a pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of the item, a number by which it may be identified:
-- (b) in the case of an item that is a prohibited magazine, stamp or engrave, or cause to be stamped or engraved, in clear view on the item, a number by which it may be identified.
+- (a) in the case of an item that is a pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of the item, a marking by which it may be identified:
+- (b) in the case of an item that is a prohibited magazine, stamp or engrave, or cause to be stamped or engraved, in clear view on the item, a marking by which it may be identified.
 
 (4) A person commits an offence and is liable on conviction to a fine not exceeding $400 who contravenes subclause (2) or (3).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 27: replaced, on 21 June 2019, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 27 heading: amended, on 24 June 2023, by [regulation 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 27(1): amended, on 1 February 2022, by [regulation 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 27(1)(b): replaced, on 1 February 2022, by [regulation 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 27(1)(b): amended, on 24 June 2023, by [regulation 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 27(2)(a): amended, on 24 June 2023, by [regulation 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 27(2)(a): amended, on 1 February 2022, by [regulation 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 27(2)(b): amended, on 24 June 2023, by [regulation 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 27(3): amended, on 15 December 2022, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 27(3)(a): amended, on 24 June 2023, by [regulation 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 27(3)(a): amended, on 1 February 2022, by [regulation 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 27(3)(b): amended, on 24 June 2023, by [regulation 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 
 </details>
 
@@ -2080,6 +2144,26 @@ Despite [regulations 28G](#LMS802484) and [28GA](#LMS802487), an applicant need 
 <details><summary>Amendment history</summary>
 
 - Regulation 28GB: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+
+</details>
+
+### Information for registry
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 June 2023, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851178"></a>
+
+#### 28GBA When shooting clubs may enter information in registry digitally
+
+Information required by the Act or these regulations to be provided by or on behalf of a shooting club to the Police may be entered in the registry digitally by or on behalf of the club when the Commissioner allows.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GBA: inserted, on 24 June 2023, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 
 </details>
 
@@ -2787,6 +2871,26 @@ A certification granted in respect of a shooting range is subject to the conditi
 
 </details>
 
+### Information for registry
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 June 2023, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851182"></a>
+
+#### 28GZG When shooting ranges may enter information in registry digitally
+
+Information required by the Act or these regulations to be provided by or on behalf of a shooting range operator to the Police may be entered in the registry digitally by or on behalf of the shooting range operator when the Commissioner allows.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZG: inserted, on 24 June 2023, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
 <a id="LMS799688"></a>
 
 ## Part 7 Compensation
@@ -2884,7 +2988,7 @@ The amount of compensation payable in respect of a prohibited item under these r
   - (iii) the name and contact details of the person who delivered the item; and
   - (iv) the name and contact details of the owner of the item, if the person who delivered the item was not the owner of the item; and
   - (v) the number of the owner’s firearm licence, if a licence is required in respect of the item; and
-  - (vi) the particulars of the item (including, in the case of a firearm, the firearm’s identification number, calibre, make, and model); and
+  - (vi) the particulars of the item (including, in the case of a firearm, the firearm’s identification marking, calibre, make, and model); and
   - (vii) the bank account details of the owner of the item; and
   - (viii) any other information, including photographs, that the Commissioner may require to be recorded for the purposes of determining an application for compensation; and
 - (b) be satisfied as to the identity of the person who delivered the item and record the evidence relied on to establish the person’s identity.
@@ -2892,7 +2996,7 @@ The amount of compensation payable in respect of a prohibited item under these r
 (3) If a person who delivers a prohibited item to an approved licensed dealer advises the dealer that an application for compensation is not intended to be made in respect of the item, the dealer must record, in the manner directed by the Commissioner,—
 
 - (a) the date the item was delivered; and
-- (b) the particulars of the item (including, in the case of a firearm, the firearm’s identification number, calibre, make, and model).
+- (b) the particulars of the item (including, in the case of a firearm, the firearm’s identification marking, calibre, make, and model).
 
 (4) Subclauses (2) and (3) override [regulation 7(2)](#DLM169108).
 
@@ -2907,7 +3011,9 @@ The amount of compensation payable in respect of a prohibited item under these r
 <details><summary>Amendment history</summary>
 
 - Regulation 28J: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 28J(2)(a)(vi): amended, on 24 June 2023, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 28J(2)(a)(vi): amended, on 1 February 2022, by [regulation 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 28J(3)(b): amended, on 24 June 2023, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 28J(3)(b): amended, on 1 February 2022, by [regulation 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
@@ -4062,6 +4168,227 @@ The fees prescribed by these regulations are inclusive of goods and services tax
 
 The Arms Regulations 1984 (SR 1984/121) and the Arms Regulations 1984, Amendment No 1 (SR 1988/40) are hereby revoked.
 
+<a id="LMS851187"></a>
+
+## Part 9 Arms registry
+
+<details><summary>Amendment history</summary>
+
+- Part 9: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851189"></a>
+
+#### 36 Interpretation
+
+(1) In this Part and [Schedule 1B](#LMS851297), **arms item**—
+
+- (a) means any firearm (including a prohibited firearm), prohibited magazine, major firearm part, restricted weapon, or pistol carbine conversion kit; but
+- (b) does not include an antique firearm.
+
+(2) In this Part and [Schedule 1B](#LMS851297), a dealer or an ammunition seller must be treated as an individual firearms licence holder in relation to any arms items or ammunition in their possession that are primarily for their personal use.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851191"></a>
+
+#### 37 How to provide information for purposes of registry
+
+(1) Except as otherwise provided in the Act or these regulations, information that the Act or these regulations require to be provided to the Police for the purposes of entry in the registry must be provided in a manner or form determined by the Commissioner.
+
+(2) Until [regulation 42(1)](#LMS851280) applies in relation to a dealer, [regulation 7F](#LMS642379) applies in relation to keeping records.
+
+(3) Until [regulation 42(3)](#LMS851280) applies in relation to an ammunition seller, the ammunition seller must continue to record, in accordance with [section 22E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, the relevant details of their sales of ammunition.
+
+(4) To avoid doubt, if the transfer of an arms item by a dealer or firearm’s licence holder or the sale of ammunition by a dealer or an ammunition seller to a firearms licence holder is made by mail order or over the Internet, the applicable provisions in [sections 35 to 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act apply.
+
+(5) However, for the purposes of [regulation 41](#LMS851206), a person must be treated as having provided the relevant information specified in [Parts 1](#LMS851299) and [2](#LMS851300) of Schedule 1B for the registry if the information is already held by the Police.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851200"></a>
+
+#### 38 Information relating to firearms licence holders
+
+A firearms licence holder must provide to the Police the relevant details specified in [Part 1](#LMS851299) of Schedule 1B in the time frame specified in [Part 5](#LMS799186) of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851202"></a>
+
+#### 39 Information relating to dealer’s licence holders
+
+A dealer’s licence holder must provide to the Police relevant details specified in [Part 2](#LMS851300) of Schedule 1B in the time frame specified in [Part 5](#LMS851306) of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851203"></a>
+
+#### 40 Arms items to be recorded in registry
+
+(1) All arms items must be recorded in the registry.
+
+(2) Firearms licence holders who possess arms items, firearms licence holders who possess arms items on behalf of a shooting club or shooting range, and dealer’s licence holders who possess arms items must provide to the Police the relevant details specified in [Part 3](#LMS799184) of Schedule 1B.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851206"></a>
+
+#### 41 Initial obligation to provide information for registry if activating circumstance occurs
+
+(1) This regulation applies if a person is a licence holder under the Act immediately before subclause (3) or (4) applies, and, on or after that date, the person—
+
+- (a) applies for a licence or an endorsement under the Act; or
+- (b) has a change to the information relating to the circumstances specified in [Part 1](#LMS851299) or [2](#LMS851300) of Schedule 1B that is relevant to the person; or
+- (c) has responsibility in relation to any event specified in [Part 4](#LMS851304) of Schedule 1B; or
+- (d) is subject to compliance or enforcement action by the Police under the Act, including inspections of storage security and arms items, warnings, improvement notices, temporary suspensions of licences, and criminal charges under the Act; or
+- (e) purchases ammunition after 24 June 2025.
+
+(2) On the first instance of any of those things (the **activating circumstance**) occurring, the person must provide to the Police in accordance with subclauses (3) to (7)—
+
+- (a) the information relating to the licence holder that is required by [regulation 38](#LMS851200) or [39](#LMS851202); and
+- (b) the particulars of all arms items in their possession in accordance with [regulation 40](#LMS851203) and [Part 3](#LMS851302) of Schedule 1B; and
+- (c) the relevant details about the event referred to in subclause (1)(c) that is specified in [Part 4](#LMS799185) of Schedule 1B (if applicable and known).
+
+(3) In the case of an individual firearms licence holder, the obligation in subclause (2) applies to an activating circumstance that occurs on or after 24 June 2023 and the licence holder must provide the relevant information specified in subclause (2)—
+
+- (a) within the time frame specified in [Part 5](#LMS851306) of Schedule 1B (if applicable); or
+- (b) in any other case, within 30 days after the date of the activating circumstance.
+
+(4) In the case of a dealer’s licence holder, the obligation in subclause (2) applies to an activating circumstance that occurs on or after a date determined by the Commissioner for that dealer or 24 June 2025, whichever occurs earlier, and the licence holder must provide the relevant information specified in subclause (2)—
+
+- (a) within the time frame specified in [Part 5](#LMS851306) of Schedule 1B (if applicable); or
+- (b) in any other case, within 30 days after the date of the activating circumstance.
+
+(5) The Commissioner may, in relation to an individual firearms licence holder, extend the time frames in subclause (3) for providing the information to a later date no more than 60 days after the date of the activating circumstance, except where [regulation 13](#DLM169115) applies.
+
+(6) If no activating circumstance occurs before 24 June 2028 in relation to a person who is a licence holder under the Act immediately before subclause (3) or (4) applies, they must, not later than 31 August 2028, provide to the Police for entry in the registry the information and particulars specified in subclause (2)(a) and (b).
+
+(7) To avoid doubt, once the obligation to provide information for the registry is activated and a person complies with that obligation in that instance, the person is not required to provide any further information under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851280"></a>
+
+#### 42 Obligation to update licence holder information and record events relating to arms items and ammunition in the registry
+
+(1) A licence holder must provide to the Police for entry in the registry—
+
+- (a) details of any change in the information recorded about the person under [regulation 38](#LMS851200) or [39](#LMS851202), as soon as practicable after the change occurs; and
+- (b) relevant details of any event specified in [Part 4](#LMS851304) of Schedule 1B for which the person is responsible, within the time frame specified in [Part 5](#LMS851306) of that schedule.
+
+(2) A person who is a licence holder under the Act immediately before [regulation 41(3) or (4)](#LMS851206) applies must provide the information specified in subclause (1) in addition to the information required by regulation 41(2), and continue to comply with this regulation from the time at which they are required to comply with regulation 41(2).
+
+(3) On and from a date determined by the Commissioner or 24 June 2025, whichever occurs earlier, ammunition sellers must provide to the Police for entry in the registry sales of ammunition in accordance with the relevant details specified in [Part 4](#LMS851304) of Schedule 1B and the time frame specified in [Part 5](#LMS851306) of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851288"></a>
+
+#### 43 Information to be provided by executors, administrators, and persons with power of attorney
+
+(1) This regulation applies if a person—
+
+- (a) becomes an executor or administrator of the estate of a deceased person who was in possession of an arms item or items; or
+- (b) holds a power of attorney in relation to the property of an incapacitated person who is in possession of an arms item or items.
+
+(2) The executor, administrator, or holder of the power of attorney must provide to the Police for entry in the registry,—
+
+- (a) in relation to an executor or administrator, their name and bona fides and a photocopy or electronically scanned copy or photograph of the death certificate; and
+- (b) in relation to a holder of a power of attorney, their name and bona fides; and
+- (c) details of any identification markings on the arms item or items (such as a serial number); and
+- (d) the relevant details specified in item (1)(a)(i), (ii), and (iii) of [Part 4](#LMS799185) of Schedule 1B about any transfer of the arms item or items to a licensed dealer or firearms licence holder.
+
+(3) The information must be provided as soon as practicable after the relevant event specified in subclause (1)(a) or (b) occurs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851290"></a>
+
+#### 44 When information required to be provided to Police
+
+(1) If these regulations require a person to provide information to the Police for entry in the registry, the person must provide the information within the time specified or indicated (as applicable)—
+
+- (a) in [regulation 41(3)(b) or (4)(b)](#LMS851206); or
+- (b) in [Part 5](#LMS799186) of Schedule 1B.
+
+(2) Arms items owned by the Department of Conservation must be recorded in the registry on and from a date agreed to in writing by the Commissioner and the Director-General of Conservation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851292"></a>
+
+#### 45 Who may access registry information
+
+(1) The following persons are entitled to access the registry information:
+
+- (a) members of the Police may access the registry information while acting for the purpose of carrying out the lawful functions of the Police:
+- (b) when the Commissioner makes the capability available,—
+  - (i) holders of firearms licences and holders of dealer’s licences may access the registry information for the purposes of—
+    - (A) viewing their own information; and
+    - (B) confirming or verifying the licence, endorsement, and permit status of any person from whom they are buying or to whom they are selling an arms item or items:
+  - (ii) holders of dealer’s licences, employees of dealers registered under item 8 of [Part 2](#LMS851300) of Schedule 1B, and ammunition sellers may access the registry information for the purposes of confirming or verifying the licence of any person to whom they are selling ammunition:
+  - (iii) employees of dealers registered under item 8 of [Part 2](#LMS851300) of Schedule 1B may access the registry information for the purposes of—
+    - (A) viewing the dealer’s information relating to details of arms items; and
+    - (B) confirming or verifying the licence, endorsement, and permit status of any person from whom they are buying or to whom they are selling arms items on behalf of the dealer.
+
+(2) Nothing in this regulation prevents any person from accessing the registry information under a right or an arrangement under any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851294"></a>
+
+#### 46 Duration of records in registry
+
+Records in the registry in respect of an individual firearms licence holder must be kept for 3 years after the lifetime of the licence holder, even if their licence was no longer in force at the time of their death.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
 <a id="DLM169157"></a>
 
 ## Schedule 1 Fees for licence applications and matters
@@ -4126,6 +4453,87 @@ The Arms Regulations 1984 (SR 1984/121) and the Arms Regulations 1984, Amendment
 |  | - (c) a clay target shooting range (skeet, trap, sporting): | 400 |
 |  | - (d) a one-time-use shooting range | 250 |
 | 6 | Application for renewal of certification if no significant change to circumstances of shooting range in previous 5 years | 200 |
+
+<a id="LMS851297"></a>
+
+## Schedule 1B Relevant details for registry
+
+[rr 38–44](#LMS851200)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B: inserted, on 24 June 2023, by [regulation 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+
+</details>
+
+<a id="LMS851299"></a>
+
+### Part 1 Information relating to individual firearms licence holders
+
+- (1) Their full name, date of birth, contact phone number, email address, residential address, and (if different from their residential address) postal address.
+- (2) The number and date of expiry of their firearms licence.
+- (3) The date of expiry of every endorsement on the licence.
+- (4) Every condition on the licence and endorsements additional to conditions imposed by the Act or these regulations.
+- (5) Whether the holder is an ammunition seller.
+- (6) Details of the locations approved by the Police for the secure storage of arms items and ammunition that the licence holder possesses, including for any that the licence holder is responsible for on behalf of a shooting club or shooting range.
+
+<a id="LMS851300"></a>
+
+### Part 2 Information relating to dealer’s licence holders
+
+- (1) Their full name, date of birth, contact phone number, email address, residential address, and (if different from their residential address) postal address.
+- (2) The number and date of expiry of their dealer’s licence.
+- (3) The date of expiry of every endorsement on the licence.
+- (4) Every condition on the licence and endorsements additional to conditions imposed by the Act or these regulations.
+- (5) The registered name of the business (if it is a body corporate), the trading name (if any), and its New Zealand Business Number (if any).
+- (6) The dealer’s business address and, if the dealer is operating from more than 1 place of business, the addresses of each of those places.
+- (7) The address of any separate warehousing or storage facilities they operate.
+- (8) The names of their employees who handle or have access to arms items or ammunition at the dealer’s place of business, and the firearms licence numbers and endorsements (if any) of those employees.
+
+<a id="LMS851302"></a>
+
+### Part 3 Details of arms items
+
+|  | **Arms item** | **Relevant details for registry** |
+| --- | --- | --- |
+| 1 | Firearm, including a prohibited firearm, but not an antique firearm | - (a) make and model:<br>- (b) identifying marking (for example, a serial number) in accordance with the relevant guidance notice (if any) issued by the Commissioner:<br>- (c) type:<br>- (d) action:<br>- (e) calibre or gauge:<br>- (f) whether the firearm has a non-detachable magazine and, if it does, its capacity:<br>- (g) if requested, a photograph of the firearm in accordance with the relevant guidance notice (if any) issued by the Commissioner. |
+| 2 | Restricted weapon | - (a) make and model:<br>- (b) identifying marking (for example, a serial number) in accordance with the relevant guidance notice (if any) issued by the Commissioner:<br>- (c) type:<br>- (d) action:<br>- (e) calibre or gauge (as appropriate):<br>- (f) if requested, a photograph of the restricted weapon in accordance with the relevant guidance notice (if any) issued by the Commissioner. |
+| 3 | Prohibited magazine | - (a) make and model:<br>- (b) identifying marking (for example, a serial number) in accordance with the relevant guidance notice (if any) issued by the Commissioner:<br>- (c) type:<br>- (d) calibre or gauge (as appropriate):<br>- (e) capacity:<br>- (f) if requested, a photograph of the prohibited magazine in accordance with the relevant guidance notice (if any) issued by the Commissioner. |
+| 4 | Major firearm part | - (a) make and model:<br>- (b) description of the part (the frame, receiver, or upper receiver or lower receiver of a firearm, the frame of a pistol, or the calibre conversion component or kit of a pistol):<br>- (c) identifying marking (for example, a serial number) in accordance with the relevant guidance notice (if any) issued by the Commissioner, unless it is incorporated or integrated into a firearm:<br>- (d) if requested, a photograph of the major firearm part in accordance with the relevant guidance notice (if any) issued by the Commissioner. |
+| 5 | Pistol carbine conversion kit | - (a) make and model:<br>- (b) identifying marking (for example, a serial number) in accordance with the relevant guidance notice (if any) issued by the Commissioner:<br>- (c) if requested, a photograph of the pistol carbine conversion kit in accordance with the relevant guidance notice (if any) issued by the Commissioner. |
+
+<a id="LMS851304"></a>
+
+### Part 4 Details of events
+
+|  | **Event** | **Relevant details for registry** |
+| --- | --- | --- |
+| 1 | Transfer of an arms item by sale, supply, purchase, or receipt (excluding a temporary transfer as defined in section 95(4) of the Act) | - (a) for the sale or supply of an arms item,—<br>- (i) the date on which the seller hands over or dispatches the item; and<br>- (ii) the name and licence number of the person to whom the item was delivered; and<br>- (iii) in addition, in the case of a pistol, prohibited firearm, prohibited magazine, pistol carbine conversion kit, or restricted weapon delivered to a person who requires a permit to possess it, the number of the permit; and<br>- (iv) the relevant details specified for the item in Part 3 of this schedule:<br>- (b) for the purchase or receipt of an arms item,—<br>- (i) the date on which the item comes into the possession of the purchaser or receiver; and<br>- (ii) the name and firearms licence number of the person from whom the item was received (unless the arms item was surrendered within 5 working days by a licensed dealer to a member of the Police in accordance with [section 59A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act); and<br>- (iii) the relevant details specified for the item in [Part 3](#LMS851302) of this schedule. |
+| 2 | Importation of an arms item | Details of the arms item (as specified in [Part 3](#LMS851302) of this schedule). |
+| 3 | Exportation of an arms item | If an export control permit is required by the Ministry of Foreign Affairs and Trade, details of the arms item (as specified in [Part 3](#LMS851302) of this schedule), the export control permit number, and the date on which the arms item is sent or is taken out of New Zealand. |
+| 4 | Manufacture of an arms item | Details of the arms item (as specified in [Part 3](#LMS851302) of this schedule) and the date of completion of manufacture. |
+| 5 | Loss, theft, or destruction of an arms item | The date of the occurrence, details of the arms item (as specified in [Part 3](#LMS851302) of this schedule), and its last known location. |
+| 6 | Importation of ammunition | The type, quantity, and relevant details specified in [regulation 13(2)](#DLM169115). |
+| 7 | Sale of ammunition by dealer or ammunition seller to firearms licence holder | Details of sales of ammunition, including the date on which the seller hands over or dispatches the ammunition, the type and quantity of ammunition sold, and the name and firearms licence number of the purchaser or the person supervising the purchaser. |
+| 8 | Modification of a prohibited firearm to a non-prohibited firearm | Details of the firearm before and after modification, and a certification from a person authorised by the Police that the modification has been properly carried out and the firearm is permanently modified. |
+
+<a id="LMS851306"></a>
+
+### Part 5 Time within which information must be provided to Police
+
+|  | **Matter** | **Information must be provided** |
+| --- | --- | --- |
+| 1 | Details about individual firearms licence holder | When applying for firearms licence, endorsement, or permit. |
+| 2 | Details about dealer’s licence holder | When applying for dealer’s licence, endorsement, or permit, or renewal of dealer’s licence. |
+| 3 | Sale or supply of an arms item | When sale or supply occurs or immediately after the sale or supply. |
+| 4 | Sale of ammunition | When the sale occurs or immediately after the sale. |
+| 5 | Purchase or receipt of an arms item | As soon as practicable, but not later than 30 days after the purchase or receipt of the arms item. |
+| 6 | Manufacture, modification, or destruction of an arms item | Within 5 days after the date of manufacture, modification, or destruction. |
+| 7 | Importation of an arms item | Within 30 days after the date on which the item is released to the importer by the New Zealand Customs Service. |
+| 8 | Exportation of an arms item | Within 5 days after the date of exportation. |
+| 9 | Loss or theft of an arms item | Immediately after the loss or theft is known to have occurred. |
+| 10 | Executors, administrators, and holders of powers of attorney in relation to the property of incapacitated persons | *See* [regulation 43(3)](#LMS851288). |
+| 11 | Other matters | As determined by the Commissioner or otherwise provided in these regulations. |
 
 <a id="LMS452465"></a>
 
@@ -5010,6 +5418,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Arms Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) (SL 2023/74)
 
 [Arms (Extension of Licences and Endorsements) Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) (SL 2023/55)
 
