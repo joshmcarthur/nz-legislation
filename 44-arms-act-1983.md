@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2023-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 24 June 2023
 
 **Assent:** 29 November 1983
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the New Zealand Police.
+This Act is administered by the Ministry of Justice.
 
 Title
 
@@ -217,7 +217,7 @@ Title
 
 **public place** has the meaning given to it by [section 2](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981
 
-**registry** means the registry kept and operated under section 93
+**registry** means the registry kept and operated under [section 93](#LMS853640)
 
 **restricted airgun** means an airgun that,—
 
@@ -3249,6 +3249,218 @@ The Commissioner may cancel certification in respect of a shooting range if the 
 
 *\[Repealed\]*
 
+<a id="LMS853063"></a>
+
+## Part 7 Direct access by certain government agencies to registry
+
+<details><summary>Amendment history</summary>
+
+- Part 7: inserted, on 24 June 2023, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853065"></a>
+
+#### 38Y Interpretation
+
+In this Part,—
+
+**accessing agency** means—
+
+- (a) the Department of Conservation; and
+- (b) the Ministry of Foreign Affairs and Trade; and
+- (c) the New Zealand Customs Service
+
+**arms item** has the meaning given in [section 2(1)](#DLM72627) and includes, as an additional class of item, ammunition
+
+**direct access**, in relation to the registry, means to do either or both of the following (whether remotely or otherwise):
+
+- (a) search the registry:
+- (b) copy any information stored in the registry
+
+**import and export information**, in relation to a licence holder, means details relating to—
+
+- (a) any permit to import issued to the licence holder under [section 18(2) or (4)](#DLM72906):
+- (b) any class or classes of arms items exported by the licence holder
+
+**licence holder** means—
+
+- (a) a person who is the holder of a firearms licence; and
+- (b) a person who at any time held a firearms licence
+
+**licence information**, in relation to a licence holder, means—
+
+- (a) the licence holder’s—
+  - (i) name; and
+  - (ii) date of birth; and
+  - (iii) residential address; and
+- (b) the following details about the licence holder’s firearms licence:
+  - (i) the firearms licence number; and
+  - (ii) the date of expiry of the firearms licence; and
+  - (iii) any endorsements on the firearms licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 38Y: inserted, on 24 June 2023, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853068"></a>
+
+#### 38Z Relationship between this Part and other law
+
+This Part does not prevent or limit the collection, use, or disclosure of information that—
+
+- (a) is authorised or required by or under any enactment; or
+- (b) is permitted under any enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 38Z: inserted, on 24 June 2023, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853549"></a>
+
+#### 38ZA Direct access to licence information
+
+(1) The Department of Conservation may have direct access to a licence holder’s licence information recorded in the registry.
+
+(2) The purpose of the direct access is to provide administrative assistance to the Director-General of Conservation in relation to the issue, under [section 38](../1987/65-conservation-act-1987.md#DLM106639) of the Conservation Act 1987, of permits for hunting.
+
+<details><summary>Amendment history</summary>
+
+- Section 38ZA: inserted, on 24 June 2023, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853551"></a>
+
+#### 38ZB Direct access to import and export information recorded in registry
+
+(1) The Ministry of Foreign Affairs and Trade and the New Zealand Customs Service may have direct access to a licence holder’s import and export information recorded in the registry.
+
+(2) The purpose of the direct access is to assist the agencies in performing or exercising their functions, duties, and powers in relation to the movement of lawfully permitted and lawfully possessed arms items.
+
+<details><summary>Amendment history</summary>
+
+- Section 38ZB: inserted, on 24 June 2023, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853553"></a>
+
+#### 38ZC Direct access must be in accordance with direct access agreement
+
+All direct access authorised by [section 38ZA](#LMS853549) or [38ZB](#LMS853551) must be in accordance with a written direct access agreement entered into between—
+
+- (a) the Minister responsible for the accessing agency; and
+- (b) the Minister of Police.
+
+<details><summary>Amendment history</summary>
+
+- Section 38ZC: inserted, on 24 June 2023, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853575"></a>
+
+#### 38ZD Matters to which Ministers must have regard before entering into direct access agreement
+
+Before entering into a direct access agreement, the Ministers referred to in [section 38ZC](#LMS853553) must be satisfied—
+
+- (a) that—
+  - (i) in the case of direct access authorised by [section 38ZA](#LMS853549), the direct access will enable the Director-General of Conservation to more effectively or efficiently issue permits for hunting; or
+  - (ii) in the case of direct access authorised by [section 38ZB](#LMS853551), the direct access will enable the Ministry of Foreign Affairs and Trade or the New Zealand Customs Service to perform and exercise their functions, duties, and powers more effectively or efficiently; and
+- (b) that there are adequate safeguards to protect the privacy of individuals, including that the proposed compliance and audit requirements for the direct access, use, disclosure, and retention of the information are sufficient; and
+- (c) that the agreement includes appropriate procedures for direct access, use, disclosure, and retention of the information.
+
+<details><summary>Amendment history</summary>
+
+- Section 38ZD: inserted, on 24 June 2023, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853581"></a>
+
+#### 38ZE Consultation before entering into direct access agreement
+
+(1) Before entering into a direct access agreement, the Ministers referred to in [section 38ZC](#LMS853553) must consult and invite comment on the proposed agreement from—
+
+- (a) the Privacy Commissioner; and
+- (b) the advisory group established under [section 88](#LMS368866).
+
+(2) When consulted on a direct access agreement, the Privacy Commissioner must have particular regard to the matters that the Ministers need to be satisfied of before entering into the agreement that are specified in [section 38ZD(b) and (c)](#LMS853575).
+
+(3) The Ministers must have regard to any comment received from the Privacy Commissioner and the advisory group on the proposed agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 38ZE: inserted, on 24 June 2023, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853588"></a>
+
+#### 38ZF Content of direct access agreements
+
+A direct access agreement must specify—
+
+- (a) the particular information in relation to licence holders that may be accessed:
+- (b) the particular purpose or purposes for which the information may be accessed:
+- (c) the particular function, duty, or power being, or to be, performed or exercised by the accessing agency for which the information is required:
+- (d) the mechanism by which the information is to be accessed:
+- (e) the position or designation of the person or persons in the accessing agency who may access the information:
+- (f) the records to be kept in relation to each occasion on which the registry is accessed:
+- (g) the safeguards that are to be applied for protecting information:
+- (h) the requirements relating to storage and disposal of information obtained from the registry:
+- (i) that the accessing agency may use the information only in accordance with the purposes for which it was accessed:
+- (j) the requirements for reviewing the agreement:
+- (k) the requirement to regularly audit access to the registry.
+
+<details><summary>Amendment history</summary>
+
+- Section 38ZF: inserted, on 24 June 2023, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853600"></a>
+
+#### 38ZG Variation of direct access agreement
+
+[Sections 38ZD](#LMS853575) and [38ZE](#LMS853581) apply with any necessary modifications in respect of a proposal to enter into an agreement varying a direct access agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 38ZG: inserted, on 24 June 2023, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853602"></a>
+
+#### 38ZH Publication of direct access agreements
+
+(1) An agreement, and all variations to the agreement, must be published on—
+
+- (a) an Internet site maintained by or on behalf of the accessing agency; and
+- (b) an Internet site maintained by or on behalf of the Police.
+
+(2) However, subsection (1) does not apply to—
+
+- (a) an agreement or a variation of an agreement that may be withheld on a request made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784):
+- (b) a provision of an agreement or a variation of an agreement that may be withheld on a request made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+(3) If, in reliance on subsection (2)(a), an agreement or a variation of an agreement is not published, a summary of the agreement or variation of the agreement must be published on—
+
+- (a) an Internet site maintained by or on behalf of the accessing agency; and
+- (b) an Internet site maintained by or on behalf of the Police.
+
+<details><summary>Amendment history</summary>
+
+- Section 38ZH: inserted, on 24 June 2023, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 <a id="LMS784687"></a>
 
 ## Part 7A Firearms prohibition orders
@@ -4297,6 +4509,26 @@ When an offence against this Act punishable by imprisonment (whether or not it i
 
 </details>
 
+<a id="LMS853636"></a>
+
+#### 58A Offences relating to registry
+
+(1) A person commits an offence who, without reasonable excuse, fails to provide information to the Police in accordance with [section 95](#LMS853644).
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $10,000.
+
+(3) A person commits an offence if the person intentionally fails to provide information to the Police in accordance with [section 95](#LMS853644).
+
+(4) A person commits an offence if the person provides information to the Police for inclusion in the registry, knowing the information to be false or misleading in a material respect.
+
+(5) A person who commits an offence against subsection (3) or (4) is liable on conviction to a term of imprisonment not exceeding 2 years, or to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 58A: inserted, on 24 June 2023, by [section 84](../2020/23-arms-legislation-act-2020.md#LMS256802) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 <a id="DLM73309"></a>
 
 #### 59 Unsafe firearms or pistols
@@ -5202,7 +5434,7 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
     - (D) a permit to possess under [section 35A](#LMS187287):
   - (iv) impose different requirements for different kinds of licences, conditions, or endorsements:
 - (pb) without limiting paragraph (pa)(i), requiring specified persons to provide specified information to the Police in accordance with the regulations in relation to firearms, parts, and magazines that are not required to be marked with identifying markings (for example, antique firearms and firearms exempted from or not covered by regulations made under paragraph (l)):
-- (pc) requiring specified particulars to be recorded in the registry for the purpose of section 94(1)(f):
+- (pc) requiring specified particulars to be recorded in the registry for the purpose of [section 94(1)(f)](#LMS853642):
 - (q) conferring or providing for exemptions from any provision of any regulation made under this Act:
 - (r) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $2,000:
 - (ra) providing, for the purposes of the orderly implementation of any Order in Council made under [section 74A](#DLM5829962), for—
@@ -5862,6 +6094,83 @@ The Minister of Police may recommend that regulations be made under [section 86]
 
 </details>
 
+### Registration of firearms and dealings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 June 2023, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853640"></a>
+
+#### 93 Commissioner to keep registry
+
+The Commissioner must keep and operate a registry for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 93: inserted, on 24 June 2023, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853642"></a>
+
+#### 94 Content of registry
+
+(1) The following particulars must be recorded in the registry:
+
+- (a) the number and date of expiry of every type of licence held by a person under this Act:
+- (b) every licence holder’s full name, date of birth, and address:
+- (c) every endorsement on a licence:
+- (d) every condition on a licence or an endorsement that is additional to conditions imposed by this Act or regulations made under [section 74](#DLM73366):
+- (e) the particulars of the make, model, and identifying markings of every firearm, restricted weapon, and prohibited magazine possessed by a licence holder, and of the location of the firearm, restricted weapon, and prohibited magazine, if the particulars are held by the Police:
+- (f) every particular that regulations made under [section 74](#DLM73366) require to be recorded in the registry.
+
+(2) The registry may include—
+
+- (a) photographs provided under [section 34A](#DLM72956); and
+- (b) any other information that the Commissioner considers necessary or desirable—
+  - (i) to ensure that the registry is complete and accurate; or
+  - (ii) for the administration of this Act and regulations made under it; and
+- (c) any other photographs that the Commissioner considers necessary or desirable.
+
+<details><summary>Amendment history</summary>
+
+- Section 94: inserted, on 24 June 2023, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853644"></a>
+
+#### 95 Obligation to provide information to registry
+
+(1) This section applies to the following persons:
+
+- (a) every holder of a firearms licence:
+- (b) every holder of a dealer’s licence:
+- (c) every other person who is or intends to be in possession of a firearm or other item regulated by or under this Act.
+
+(2) This section also applies to the following events in relation to any firearm or other item regulated by or under this Act:
+
+- (a) its sale or supply, excluding a temporary transfer:
+- (b) its purchase or receipt, excluding a temporary transfer:
+- (c) its importation:
+- (d) its exportation:
+- (e) its manufacture:
+- (f) its theft, loss, or destruction:
+- (g) any other event specified for the purpose of this section in regulations made under [section 74](#DLM73366).
+
+(3) Every person to whom this section applies, and every person who has responsibilty in relation to any event to which this section applies, must provide the relevant details to the Police in accordance with the time and any other requirements prescribed by regulations made under [section 74](#DLM73366).
+
+(4) In this section, **temporary transfer** means a transfer of possession of the firearm (not being a pistol, restricted weapon, prohibited magazine, or prohibited firearm) or other item for less than 30 days.
+
+<details><summary>Amendment history</summary>
+
+- Section 95: inserted, on 24 June 2023, by [section 104](../2020/23-arms-legislation-act-2020.md#LMS256863) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 ### Review of operation of this Act
 
 <details><summary>Amendment history</summary>
@@ -6270,6 +6579,31 @@ The Minister of Police may recommend that regulations be made under [section 86]
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 13: inserted, on 24 June 2022, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS853663"></a>
+
+#### 14 Obligations relating to registry
+
+(1) This clause applies if a person is a licence or permit holder under this Act immediately before the date of commencement of [section 95](#LMS853644) or is a prescribed person for the purposes of this clause.
+
+(2) In subclause (1), **prescribed person** means any person who belongs to a class of persons declared by regulations made under [section 74D](#LMS368770) to be prescribed persons for the purposes of subclause (1).
+
+(3) The person must provide the Police with the relevant information within the time and in accordance with any other requirements prescribed by regulations made under [section 74](#DLM73366) or [74D](#LMS368770) (as the case may be) if the person—
+
+- (a) is applying for a licence or an endorsement; or
+- (b) is notifying a change in circumstances (such as a change of address); or
+- (c) has responsibility in relation to an event referred to in [section 95(2)](#LMS853644); or
+- (d) is subject to compliance or enforcement action by the Police under this Act.
+
+(4) If none of the circumstances in subclause (3) apply to the person within 5 years after the registry starts operating, the person must, from the close of that 5-year period, provide the Police with the relevant information in accordance with regulations made under [section 74](#DLM73366).
+
+(5) If none of the circumstances in subclause (3) apply to a licence holder within 5 years after the registry starts operating and the holder no longer possesses a firearm, part, magazine, or ammunition at the end of that 5-year period, the holder must notify the Police of that fact as soon as practicable after that period ends.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 24 June 2023, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
