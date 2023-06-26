@@ -10,9 +10,9 @@ gazetted: "2022-06-09"
 
 # Local Government Members (2022/23) Determination 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/178/en/2023-04-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/178-local-government-members-2022-23-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/178/en/2023-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 April 2023
+**Version as at:** 26 June 2023
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -4351,7 +4351,7 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
-| Chairperson | 107,503 | 15 October 2022 |
+| Mayor | 107,503 | 15 October 2022 |
 | Deputy Mayor | 32,416 | 9 November 2022 |
 | Chairperson Stratford Sport NZ Rural Travel Fund | 24,081 | 9 November 2022 |
 | Chairperson Farm and Aerodrome Committee | 26,628 | 9 November 2022 |
@@ -4954,6 +4954,7 @@ The [Local Government Members (2021/22) Determination 2021](https://github.com/j
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2: amended (with effect on 15 October 2022), on 26 June 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/144-local-government-members-2022-23-amendment-determination-no-4-2023.md) of the Local Government Members (2022/23) Amendment Determination (No 4) 2023 (SL 2023/144).
 - Schedule 2 Part 2: amended (with effect on 30 March 2023), on 27 April 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/58-local-government-members-2022-23-amendment-determination-no-3-2023.md) of the Local Government Members (2022/23) Amendment Determination (No 3) 2023 (SL 2023/58).
 - Schedule 2 Part 2: amended (with effect on 3 November 2022), on 16 March 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/31-local-government-members-2022-23-amendment-determination-no-2-2023.md) of the Local Government Members (2022/23) Amendment Determination (No 2) 2023 (SL 2023/31).
 - Schedule 2 Part 2: amended (with effect on 14 October 2022), on 2 March 2023, by [clause 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/19-local-government-members-2022-23-amendment-determination-2023.md) of the Local Government Members (2022/23) Amendment Determination 2023 (SL 2023/19).
@@ -5273,6 +5274,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government Members (2022/23) Amendment Determination (No 4) 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/144-local-government-members-2022-23-amendment-determination-no-4-2023.md) (SL 2023/144)
 
 [Local Government Members (2022/23) Amendment Determination (No 3) 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/58-local-government-members-2022-23-amendment-determination-no-3-2023.md) (SL 2023/58)
 
