@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2023
+**Version as at:** 28 June 2023
 
 Patsy Reddy, Governor-General
 
@@ -16779,6 +16779,216 @@ The Minister has accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS864298"></a>
+
+## Schedule 89 Rotokauri Greenway and Minor Arterial Transport Corridor
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 89: inserted, on 28 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023 (SL 2023/145).
+
+</details>
+
+<a id="LMS864282"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023 (SL 2023/145).
+
+</details>
+
+<a id="LMS864284"></a>
+
+#### 1 Name of project
+
+The name of the project is Rotokauri Greenway and Minor Arterial Transport Corridor (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 89 clause 1: inserted, on 28 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023 (SL 2023/145).
+
+</details>
+
+<a id="LMS864285"></a>
+
+#### 2 Authorised persons
+
+The authorised persons for the project are Hounsell Holdings Limited and Hamilton City Council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 89 clause 2: inserted, on 28 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023 (SL 2023/145).
+
+</details>
+
+<a id="LMS864286"></a>
+
+#### 3 Description of project
+
+The scope of the project is to do the following on land in Rotokauri, Hamilton:
+
+- (a) construct a stormwater management corridor that is approximately 4.7 kilometres long, including by—
+  - (i) constructing artificial wetlands; and
+  - (ii) landscaping and planting; and
+  - (iii) installing or constructing three waters infrastructure (for example, a water main, a wastewater pipeline, and a pump station):
+- (b) construct a transport corridor that includes—
+  - (i) an arterial road that is approximately 3.8 kilometres long (including an underpass that crosses under State Highway 1); and
+  - (ii) a collector road (including an underpass) that connects to the arterial road.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 89 clause 3: inserted, on 28 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023 (SL 2023/145).
+
+</details>
+
+<a id="LMS864287"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) removing vegetation:
+- (b) carrying out earthworks (including earthworks that disturb potentially contaminated soil):
+- (c) constructing artificial wetlands:
+- (d) constructing roads:
+- (e) constructing or installing other infrastructure or structures, including—
+  - (i) infrastructure for three waters services; and
+  - (ii) a culvert in a watercourse:
+- (f) taking and diverting groundwater and discharging it onto land or into water:
+- (g) diverting surface water and discharging it onto land or into water:
+- (h) landscaping and planting, including in the riparian margins of Lake Waiwhakareke and Lake Rotokauri:
+- (i) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (h); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS864286) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 89 clause 4: inserted, on 28 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023 (SL 2023/145).
+
+</details>
+
+<a id="LMS864290"></a>
+
+#### 5 Approximate geographical location
+
+(1) The project will occur on land (the **project site**) in Rotokauri, Hamilton that is comprised in the following:
+
+- (a) Lot 3 Deposited Plan 468484:
+- (b) Lot 53 Deposited Plan 471831:
+- (c) Part Lot 1 Deposited Plan 30552:
+- (d) Lot 2000 Deposited Plan 519305:
+- (e) Lots 1 and 2 Deposited Plan 540282:
+- (f) Lot 3 Deposited Plan South Auckland 62700:
+- (g) Lot 6 Deposited Plan 359488:
+- (h) Part Lot 7 Deposited Plan South Auckland 15255:
+- (i) Lots 1, 2, and 3 Deposited Plan 535335:
+- (j) Sections 7 and 12 Survey Office Plan 464504:
+- (k) Lot 2 Deposited Plan 567367:
+- (l) Lot 190 Deposited Plan 541928:
+- (m) Sections 6-7 and 8 Survey Office Plan 478480:
+- (n) Section 2 Survey Office Plan 511350:
+- (o) Lot 1 Deposited Plan South Auckland 73878:
+- (p) Lot 2 Deposited Plan 12201:
+- (q) Lot 1 Deposited Plan South Auckland 75261:
+- (r) Lot 2 Deposited Plan 62537:
+- (s) Lot 5 Deposited Plan 359488.
+
+(2) The project site is shown edged red at Attachment 1 of the section 17 report.
+
+(3) In this clause, **section 17 report** means the report, on the application for the referral of the project, that was obtained under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 89 clause 5: inserted, on 28 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023 (SL 2023/145).
+
+</details>
+
+<a id="LMS864291"></a>
+
+#### 6 Further information to be submitted
+
+The following information must be submitted to the panel with any consent application or notice of requirement relating to the project (in addition to the information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) or [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) proposed offsetting and compensation measures to address any adverse effects on ecological and freshwater values; and
+- (b) information on any discussions held, and any agreements made, between the authorised person and other people about those offsetting and compensation measures.
+
+  **Example**
+
+  **Examples**
+
+  Examples of those other people are experts, affected landowners, and members of community groups.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 89 clause 6: inserted, on 28 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023 (SL 2023/145).
+
+</details>
+
+<a id="LMS864292"></a>
+
+#### 7 Persons who must be invited to comment on project
+
+The panel must invite comments on any consent application or notice of requirement relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the New Zealand Transport Agency:
+- (b) Te Ha o Te Whenua o Kirikiriroa Limited:
+- (c) representatives of Ngaati Wairere.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 89 clause 7: inserted, on 28 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023 (SL 2023/145).
+
+</details>
+
+<a id="LMS864293"></a>
+
+#### 8 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 89 clause 8: inserted, on 28 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023 (SL 2023/145).
+
+</details>
+
+<a id="LMS864294"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023 (SL 2023/145).
+
+</details>
+
+<a id="LMS864295"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- Hamilton City Council:
+- Waikato Regional Council:
+- Waikato District Council:
+- the New Zealand Transport Agency.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate the following over a 5-year design and construction period:
+    - approximately 273 full-time equivalent jobs (**FTE jobs**) that are associated with the proposed stormwater management corridor (the Rotokauri Greenway); and
+    - approximately 194 FTE jobs that are associated with the proposed transport corridor; and
+  - it has the potential to provide infrastructure in order to improve economic, employment, and environmental outcomes (including freshwater quality); and
+  - it has the potential to strengthen environmental resilience and manage risk from natural hazards, including from flooding; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -16803,9 +17013,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) (SL 2023/133)
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) (SL 2023/145)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) (SL 2023/132)
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) (SL 2023/133)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Ōtaki Māori Racecourse Development) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/118-covid-19-recovery-fast-track-consenting-referred-projects-otaki-maori.md) (SL 2023/118)
 
