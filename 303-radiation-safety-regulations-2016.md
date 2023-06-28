@@ -10,9 +10,9 @@ gazetted: "2016-12-15"
 
 # Radiation Safety Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/303/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/303/en/2023-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2018
+**Version as at:** 28 June 2023
 
 Patsy Reddy, Governor-General
 
@@ -22,16 +22,16 @@ At Wellington this 12th day of December 2016
 
 Present:<br>The Right Hon Bill English presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Health.
 
-These regulations are made under [sections 91 to 93](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339749) of the Radiation Safety Act 2016—
+These regulations are made under [sections 91 to 93](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339749) of the [Radiation Safety Act 2016](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339500)—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister of Health in accordance with [sections 91(5)](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339749) and [92(3)](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6560515) of that Act and after the requirements of section 92(4) of the Act have been satisfied.
+- (b) on the recommendation of the Minister of Health in accordance with [sections 91(5)](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339749) and [92(3)](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6560515) of that Act and after the requirements of [section 92(4)](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6560515) of the Act have been satisfied.
 
 **Regulations**
 
@@ -61,7 +61,7 @@ These regulations come into force on 7 March 2017.
 - (b) a use licence:
 - (c) a consent
 
-**authorisation year**, in relation to calculating the fees payable on an application for an authorisation or a renewal of an authorisation, means each 12-month period in the term of the authorisation that is requested by the applicant under [regulation 6(2)(g)](#DLM7048704) (*see also* subclause (2))
+**authorisation year**, in relation to  an authorisation or a renewal of an authorisation, means each 12-month period in the term of the authorisation that is requested by the applicant under [regulation 6(2)(g)](#DLM7048704) (*see also* subclause (2))
 
 **compliance monitoring category**, in relation to a source licence or a renewal of a source licence, means a category set out in column 1 of [Schedule 2](#DLM7048706)
 
@@ -69,13 +69,11 @@ These regulations come into force on 7 March 2017.
 
 **high-activity radioactive material**, in relation to any radioactive material listed in column 1 of [Schedule 4](#DLM7049001), means material with an activity that equals or exceeds the corresponding activity in column 2 of that schedule
 
-**inspection period**, in relation to calculating the fees payable on an application for a source licence or a renewal of a source licence, means the period determined under [regulation 16](#DLM7049003)
-
 **low-activity radioactive material** means radioactive material that is not high-activity radioactive material
 
 **scope of practice** has the same meaning as in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003.
 
-(2) For the purposes of [regulations 15 to 19](#DLM7049006), if the term of the authorisation that is requested by the applicant under [regulation 6(2)(g)](#DLM7048704) includes a part of a 12-month period, the number of authorisation years must be rounded up to the nearest whole 12-month period.
+(2) If the term of the authorisation that is requested by the applicant under [regulation 6(2)(g)](#DLM7048704) includes a part of a 12-month period, the number of authorisation years must be rounded up to the nearest whole 12-month period.
 
 **Example**
 
@@ -83,13 +81,23 @@ These regulations come into force on 7 March 2017.
 
 **Example 1**
 
-The applicant requests that a licence be granted for a period of 8 months. For the purposes of calculating fees, that period is treated as 1 authorisation year.
+The applicant requests that a licence be granted for a period of 8 months. That period is treated as 1 authorisation year.
 
 **Example 2**
 
-The applicant requests that a licence be granted for a period of 2 years and 3 months. For the purposes of calculating fees, that period is treated as 3 authorisation years.
+The applicant requests that a licence be granted for a period of 2 years and 3 months. That period is treated as 3 authorisation years.
 
 (3) In these regulations, a reference to the Chiropractic Board, Dental Council, Medical Council of New Zealand, or the Medical Radiation Technologists Board is a reference to the body of that name that is continued or established under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **authorisation year**: amended, on 28 June 2023, by [regulation 4(1)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818472) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 3(1) **inspection period**: revoked, on 28 June 2023, by [regulation 4(2)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818472) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 3(2): amended, on 28 June 2023, by [regulation 4(3)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818472) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 3 example 1: amended, on 28 June 2023, by [regulation 4(4)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818472) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 3 example 2: amended, on 28 June 2023, by [regulation 4(4)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818472) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
 
 <a id="DLM7049367"></a>
 
@@ -122,15 +130,22 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - (b) the address of the applicant’s principal place of business:
 - (c) the particulars of the radiation sources to which the application relates (*see* [regulation 7](#DLM7049012)):
 - (d) in the case of—
-  - (i) a source licence or a renewal of a source licence, the locations (and, if required under [regulation 16(4)](#DLM7049003), the sub-locations) from which the applicant will manage or control radiation sources under the source licence:
+  - (i) a source licence or a renewal of a source licence, the locations  from which the applicant will manage or control radiation sources under the source licence:
   - (ii) any other authorisation or renewal of an authorisation, the places where the radiation sources referred to in paragraph (c) will be dealt with:
 - (e) in relation to the activities that the applicant will carry out with the radiation sources referred to in paragraph (c),—
   - (i) the nature of those activities; and
-  - (ii) in the case of a source licence or a renewal of a source licence, the compliance monitoring category that applies under regulation 16 for each location or sub-location:
+  - (ii) in the case of a source licence or a renewal of a source licence, the compliance monitoring category that applies under regulation 16 for each location:
 - (f) the applicant’s knowledge and experience of radiation safety and security:
 - (g) the requested period for the authorisation (*see* [regulation 8](#DLM7049015) for the maximum periods for which an authorisation may be granted and [regulation 3(2)](#DLM7049017) for a provision that applies if the period includes a part-year).
 
 (3) Subclause (2)(g) does not limit the power of the Director to determine the period for which an authorisation is in force.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2)(d)(i): amended, on 28 June 2023, by [regulation 5(1)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818473) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 6(2)(e)(ii): amended, on 28 June 2023, by [regulation 5(2)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818473) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
 
 <a id="DLM7049012"></a>
 
@@ -202,17 +217,25 @@ Every person who deals with hydrogen-3 is, in accordance with [section 91(1)(a)(
 
 <a id="DLM7049372"></a>
 
-#### 13 Exemption for dealing with irradiating apparatus used for X-ray fluorescence or X-ray diffraction
+#### 13 Exemption for dealing with enclosed irradiating apparatus used for X-ray fluorescence or X-ray diffraction
 
-Every person who deals with an irradiating apparatus is, in accordance with [section 91(1)(a)(iii)(A)](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339749) of the Act, exempted from [subparts 2](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339627) and [3](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339653) of Part 1 of the Act in respect of that apparatus if—
+Every person who deals with an irradiating apparatus is, in accordance with [section 91(1)(a)(iii)(A)](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339749) of the Act, exempted from [subpart 2](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339627) of Part 1 of the Act in respect of that apparatus if—
 
 - (a) the irradiating apparatus is used for X-ray fluorescence or X-ray diffraction; and
-- (b) the irradiating apparatus is completely and permanently enclosed to prevent access of any part of the body to the primary X-ray beam; and
+- (b) while the primary X-ray beam is activated, the irradiating apparatus is completely and permanently enclosed to prevent access of any part of the body to the beam; and
 - (c) the enclosure is interlocked with the X-ray generator so that disassembly of the enclosure would prevent the production of X-rays; and
 - (d) the source is shielded sufficiently to limit the instantaneous dose rate to 2.5 microsieverts per hour at a distance of 5 cm from any accessible point on the surface of the enclosure; and
 - (e) the enclosure is clearly labelled with a warning to the following effect:
 
   Do not disassemble. This unit produces ionising radiation when energised.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13 heading: amended, on 28 June 2023, by [regulation 6(1)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818474) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 13: amended, on 28 June 2023, by [regulation 6(2)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818474) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 13(b): replaced, on 28 June 2023, by [regulation 6(3)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818474) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
 
 <a id="DLM7049373"></a>
 
@@ -230,63 +253,67 @@ Every person who deals with a radiation source (other than nuclear material) is,
 
 #### 15 Fee payable on application for source licence
 
-(1) The fees payable under this regulation are payable for each location (or sub-location) from which the applicant will manage or control radiation sources under a source licence.
+(1) The fees payable under this regulation are payable for each location  from which the applicant will manage or control radiation sources under a source licence.
+
+(2) If a person applies for a source licence, the fee payable in respect of a location in a given compliance monitoring category is,—
+
+- (a) for the first authorisation year, the fee specified for the category in column 2 of [Schedule 2](#DLM7048706); and
+- (b) for each of the second and third authorisation years, if any, the fee specified for the category in column 3 of [Schedule 2](#DLM7048706).
+
+(3) If a person applies for a renewal of a source licence, the fee payable in respect of a location in a given compliance monitoring category, and for each authorisation year, is the fee specified for the category in column 3 of [Schedule 2](#DLM7048706).
 
 **Example**
 
 **Example**
 
-On 1 March 2020, an applicant applies for a licence that will cover a location in Auckland and a location in Wellington. Under [regulation 6(2)(g)](#DLM7048704), the applicant requests that the licence be granted for 2 years (that is, there are 2 authorisation years). The fees in subclause (2) are payable for each of those authorisation years.
+On 1 March 2024, an applicant applies for a new licence that will cover a location in Auckland and a location in Wellington. Under [regulation 6(2)(g)](#DLM7048704), the applicant requests that the licence be granted for 3 years (that is, there are 3 authorisation years). For each location,—
 
-For the Auckland location, an inspection period of 2 years is determined under [regulation 16](#DLM7049003). The fee for that location is $1,436 ($718 × 2).
+- the fee under subclause (2)(a) is payable for the first authorisation year; and
+- the fee under subclause (2)(b) is payable twice, once for each of the second and third authorisation years.
 
-For the Wellington location, 2 separate sub-locations need to be identified under [regulation 16(4)](#DLM7049003). For one of those sub-locations, an inspection period of 3 years is determined. The fee for that sub-location is $1,044 ($522 × 2). For the other sub-location, an inspection period of 4 years is determined. The fee for that sub-location is $844 ($422 × 2).
+For the Auckland location, the compliance monitoring category determined under [regulation 16](#DLM7049003) is a category in [Schedule 2](#DLM7048706) that specifies a fee of $1,931 for the first authorisation year and a fee of $1,695 for each other authorisation year. The application fee as it relates to the Auckland location is $5,321 = $1,931 + ($1,695 × 2).
 
-The total fee payable on applying for the source licence is $3,324 ($1,436 + $1,044 + $844) plus goods and services tax. [Section 14](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339630) of the Act requires this fee to accompany the application for the source licence.
+For the Wellington location, 2 separate sub-locations need to be identified under [regulation 16(4)](#DLM7049003). For one of those sub-locations, the category determined under [regulation 16](#DLM7049003) has the same fees as for the Auckland location. The application fee as it relates to that sub-location is $5,321. For the other sub-location, the category determined under [regulation 16](#DLM7049003) is a category in [Schedule 2](#DLM7048706) that specifies a fee of $993 for the first authorisation year and a fee of $757 for each other authorisation year. The application fee as it relates to that sub-location is $2,507 = $993 + ($757 × 2).
 
-(2) The fee payable for each authorisation year by a person who applies for a source licence, or a renewal of a source licence, before 7 March 2023 is—
+So the total fee payable on applying for the source licence is $13,149 ($5,321 + $5,321 + $2,507) plus goods and services tax. [Section 14](#DLM7049373) of the Act requires the fee to accompany the application for the source licence.
 
-- (a) $1,309, if the inspection period is 1 year:
-- (b) $718, if the inspection period is 2 years:
-- (c) $522, if the inspection period is 3 years:
-- (d) $422, if the inspection period is 4 years:
-- (e) $361, if the inspection period is 5 years.
+<details><summary>Amendment history</summary>
 
-(3) The fee payable for each authorisation year by a person who applies for a source licence, or a renewal of a source licence, on or after 7 March 2023 is—
+- Regulation 15(1): amended, on 28 June 2023, by [regulation 7(1)(a)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818475) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 15(1) example: revoked, on 28 June 2023, by [regulation 7(1)(b)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818475) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 15(2): replaced, on 28 June 2023, by [regulation 7(2)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818475) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 15(3): replaced, on 28 June 2023, by [regulation 7(2)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818475) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
 
-- (a) $1,505, if the inspection period is 1 year:
-- (b) $825, if the inspection period is 2 years:
-- (c) $600, if the inspection period is 3 years:
-- (d) $485, if the inspection period is 4 years:
-- (e) $415, if the inspection period is 5 years.
+</details>
 
 <a id="DLM7049003"></a>
 
-#### 16 Determining inspection period for purpose of calculating fees for source licences
+#### 16 Determining compliance monitoring category for purpose of calculating fees for source licences
 
-(1) This regulation must be applied to determine the inspection period for the purpose of calculating fees under [regulation 15](#DLM7049006).
+(1) This regulation must be applied to determine the compliance monitoring category for the purpose of calculating fees under [regulation 15](#DLM7049006).
 
-(2) This regulation must be applied for each location (or sub-location) from which the applicant will manage or control radiation sources under the source licence.
+(2) This regulation must be applied for each location  from which the applicant will manage or control radiation sources under the source licence.
 
 (3) If all practices carried out from the location are—
 
-- (a) fully described in only 1 compliance monitoring category, the inspection period is the period in column 2 of [Schedule 2](#DLM7048706) that applies to that category:
-- (b) fully described in each of 2 or more compliance monitoring categories, the inspection period is the longest of the periods in column 2 of [Schedule 2](#DLM7048706) that apply to the categories.
+- (a) fully described in only 1 compliance monitoring category, the location is in that category:
+- (b) fully described in each of 2 or more compliance monitoring categories, the location is in whichever of those categories has the lowest fees specified in [Schedule 2](#DLM7048706).
 
   **Example**
 
   **Example**
 
-  The practices to be carried out under a particular licence are fully described in a category that has a 2-year inspection period under [Schedule 2](#DLM7048706).
+  The practices to be carried out under a particular new licence are fully described in a category in [Schedule 2](#DLM7048706) that specifies a fee of $1,931 for the first authorisation year.
 
-  The practices are also fully described in a separate category with a 4-year inspection period.
+  The practices are also fully described in a separate category that specifies a fee of $1,097 for the first authorisation year.
 
-  The inspection period is 4 years for the purpose of calculating fees.
+  So the location is in a category that specifies a fee of $1,097 for the first authorisation year.
 
 (4) If there is no single compliance monitoring category that fully describes all practices carried out from the location,—
 
 - (a) separate sub-locations must be identified and the practices must be assigned to those sub-locations so that at least 1 compliance monitoring category fully describes the practices carried out from each sub-location; and
-- (b) subclause (3) must be applied for each sub-location (as if it were a location) to determine the inspection period applicable to each sub-location.
+- (b) subclause (3) must be applied for each sub-location (as if it were a location) to determine which category each sub-location is in; and
+- (c) each sub-location must be treated as a location under the rest of these regulations.
 
 **Example**
 
@@ -296,17 +323,71 @@ The practices to be carried out at a hospital under a particular licence cannot 
 
 The applicant identifies 2 sub-locations from which the practices are to be carried out (a radiotherapy sub-location and a radiology sub-location).
 
-The inspection period for the radiotherapy sub-location is 1 year because there is a single category (medical therapy) that fully describes all practices to be carried out within that sub-location. The inspection period for the radiology sub-location is 2 years because there is a single category (medical or dental diagnosis) that fully describes all practices to be carried out from that sub-location.
+The radiotherapy sub-location is in the category of medical therapy because that is the single category that fully describes all practices to be carried out from that sub-location. The radiology sub-location is in the category of medical diagnosis (excluding the use of radioactive material) because that is the single category that fully describes all practices to be carried out from that sub-location.
 
-Fees are payable under [regulation 15](#DLM7049006) in respect of both of those sub-locations.
+The sub-locations are treated as locations under these regulations and so fees are payable under [regulation 15](#DLM7049006) in respect of both of them.
 
-(5) Nothing in these regulations limits the power of the Director to impose a condition on a source licence that provides for a different inspection period from the period that applies under [Schedule 2](#DLM7048706).
+(5) To avoid doubt, this regulation does not limit the power of the Director to—
+
+- (a) impose conditions on a source licence as described by [regulation 16A(1)(b)](#LMS864488) or [19(2)(a)](#DLM7049377); or
+- (b) vary a source licence as described by [regulation 19A(1)](#LMS864501).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16 heading: amended, on 28 June 2023, by [regulation 8(1)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818480) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 16(1): amended, on 28 June 2023, by [regulation 8(2)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818480) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 16(2): amended, on 28 June 2023, by [regulation 8(3)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818480) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 16(3): replaced, on 28 June 2023, by [regulation 8(4)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818480) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 16(4)(b): replaced, on 28 June 2023, by [regulation 8(5)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818480) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 16(4)(c): inserted, on 28 June 2023, by [regulation 8(5)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818480) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 16(4) example: replaced, on 28 June 2023, by [regulation 8(6)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818480) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 16(5): replaced, on 28 June 2023, by [regulation 8(7)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818480) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
+
+<a id="LMS864488"></a>
+
+#### 16A Additional fee payable for application for source licence
+
+(1) This regulation applies if—
+
+- (a) a person applies for a source licence, or for a renewal of a source licence, in respect of a location in any compliance monitoring category (the **original category**); and
+- (b) the Director proposes to impose any conditions in relation to the location so that compliance with the radiation safety requirements is monitored on the same basis as for a higher compliance monitoring category.
+
+(2) Before the Director may grant or renew the licence,—
+
+- (a) the Director must give written notice to the applicant requiring the payment of an additional fee; and
+- (b) the applicant must pay the additional fee.
+
+(3) The additional fee is the difference between—
+
+- (a) the fee that would have been payable if the location were in the higher compliance monitoring category; and
+- (b) the fee that was paid in respect of the location.
+
+(4) In this regulation, **higher compliance monitoring category** means a compliance monitoring category for which the fees specified in [Schedule 2](#DLM7048706) are higher than those specified for the original category.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16A: inserted, on 28 June 2023, by [regulation 9](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818479) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
 
 <a id="DLM7049375"></a>
 
 #### 17 Fee payable on application for use licence
 
-The fee payable by a person who applies for a use licence, or a renewal of a use licence, is $95 for each authorisation year.
+(1) The fee payable by a person who applies for a use licence is—
+
+- (a) $408, for the first authorisation year; and
+- (b) $250, for each of the second and third authorisation years, if any.
+
+(2) The fee payable by a person who applies for a renewal of a use licence is $250 for each authorisation year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: replaced, on 28 June 2023, by [regulation 10](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818482) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
 
 <a id="DLM7049376"></a>
 
@@ -314,34 +395,127 @@ The fee payable by a person who applies for a use licence, or a renewal of a use
 
 The fee payable by a person who applies for a consent, or a renewal of a consent, is—
 
-- (a) $300, if the consent is for the import or export of high-activity radioactive material on a single occasion:
-- (b) $80, if the consent is for the import or export of low-activity radioactive material on a single occasion:
-- (c) $400, if the consent is for the import or export of unsealed radioactive material that is low-activity radioactive material on 2 or more occasions during the period of the consent.
+- (a) $233, if the consent is for the import or export of high-activity radioactive material on a single occasion:
+- (b) $163, if the consent is for the import or export of low-activity radioactive material on a single occasion:
+- (c) $163, if the consent is for the import or export of unsealed radioactive material that is low-activity radioactive material on 2 or more occasions during the period of the consent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(a): amended, on 28 June 2023, by [regulation 11(1)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818483) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 18(b): amended, on 28 June 2023, by [regulation 11(2)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818483) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+- Regulation 18(c): amended, on 28 June 2023, by [regulation 11(3)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818483) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
 
 <a id="DLM7049377"></a>
 
-#### 19 Refunds
+#### 19 Partial refund on application for source licence
 
-(1) The Director must refund the whole or a part of a fee that has been paid if—
+(1) This regulation applies if a person applies for the grant or renewal of a source licence in respect of a location in any compliance monitoring category (the **original category**).
 
-- (a) the Director imposes a condition on a source licence that provides for a longer inspection period than the period that applies under [Schedule 2](#DLM7048706):
-- (b) the Director imposes a condition on a source licence that provides that no inspection period applies in relation to a location or sub-location:
-- (c) an application for an authorisation is declined.
+(2) The Director must partly refund the fee paid for the application in respect of the location if they—
 
-(2) In the case of subclause (1)(a), the amount of the refund is the difference between the fee that was paid and the fee that would have been payable using the inspection period that applies under the condition.
+- (a) grant or renew the source licence with any conditions so that compliance with the radiation safety requirements, in relation to the location,—
+  - (i) is monitored on the same basis as for a lower compliance monitoring category; or
+  - (ii) is not monitored; or
+- (b) decline the application.
 
-(3) In the case of subclause (1)(b), the amount of the refund in respect of a location or sub-location is the difference between the fee that was paid in respect of the location or sub-location and the following amount that is applicable:
+**Lower compliance monitoring**
 
-- (a) $126, if the application is made before 7 March 2023:
-- (b) $145, if the application is made on or after 7 March 2023.
+(3) For subclause (2)(a)(i), the amount of the refund is the difference between—
 
-(4) In the case of subclause (1)(c), the amount of the refund is the whole amount of the fee that has been paid.
+- (a) the fee that was paid in respect of the location; and
+- (b) the fee that would have been payable if the location were in the lower compliance monitoring category.
+
+**No compliance monitoring**
+
+(4) For subclause (2)(a)(ii), the amount of the refund is the difference between—
+
+- (a) the fee that was paid in respect of the location; and
+- (b) either of the following:
+  - (i) $588, if the application is for a source licence:
+  - (ii) $353, if the application is for a renewal of a source licence.
+
+**Declined application**
+
+(5) For subclause (2)(b), the amount of the refund is the difference between—
+
+- (a) the fee that was paid in respect of the location; and
+- (b) either of the following:
+  - (i) $405, if the application is for a source licence:
+  - (ii) $305, if the application is for a renewal of a source licence.
+
+**Meaning of lower compliance monitoring category**
+
+(6) In this regulation and [regulation 19A](#LMS864501), **lower compliance monitoring category** means a compliance monitoring category for which the fees specified in [Schedule 2](#DLM7048706) are lower than those specified for the original category.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: replaced, on 28 June 2023, by [regulation 12](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818491) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
+
+<a id="LMS864501"></a>
+
+#### 19A Partial refund on variation of source licence
+
+(1) This regulation applies if—
+
+- (a) the Director varies a source licence in respect of a location in any compliance monitoring category (the **original category**); and
+- (b) as a result of the variation, the location is in a lower compliance monitoring category.
+
+(2) If there are 1 or more remaining authorisation years, the Director must partly refund the fee paid for the application, in respect of the location, for the most recent grant or renewal of the source licence.
+
+(3) The amount of the refund is the difference between—
+
+- (a) the fee that was paid in respect of the location and the remaining authorisation years; and
+- (b) the fee that would have been payable in respect of the remaining authorisation years if the location were in the lower compliance monitoring category.
+
+(4) In this regulation, **remaining authorisation year** means each of the licence’s authorisation years (if any) that has not started when—
+
+- (a) the holder requests a variation of the source licence, if the variation results from the request; or
+- (b) the licence is varied, if the variation is made without a request.
+
+**Example**
+
+**Example**
+
+A new source licence is granted for a single location for 3 authorisation years. The application fees were $1,931 for the first authorisation year and $1,695 for each other authorisation year. The licence is varied during the first authorisation year, so there are 2 remaining authorisation years. As a result of the variation, the location is in a lower compliance monitoring category. The fees that would have been payable for the second and third years of the lower compliance monitoring category are $861 for each year. The amount of the refund is $1,668, which is the difference between—
+
+- $3,390 = $1,695 × 2; and
+- $1,722 = $861 × 2.
+
+The $1,931 fee paid for the first authorisation year is not refunded.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19A: inserted, on 28 June 2023, by [regulation 12](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818491) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
+
+<a id="LMS864504"></a>
+
+#### 19B Refund on application for use licence or consent
+
+The Director must fully refund the fee paid for an application for the grant or renewal of a use licence or a consent if they decline the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19B: inserted, on 28 June 2023, by [regulation 12](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818491) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
 
 <a id="DLM7049378"></a>
 
 #### 20 Fees exclusive of GST
 
-The fees prescribed by these regulations are exclusive of goods and services tax.
+The fees or other amounts prescribed by these regulations are exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: amended, on 28 June 2023, by [regulation 13](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818492) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
 
 ### Miscellaneous
 
@@ -371,29 +545,56 @@ A warrant of appointment issued to an enforcement officer under [section 36](../
 
 There are no transitional, savings, or related provisions relating to these regulations as made.
 
+<a id="LMS864509"></a>
+
+## Part 2 Provisions relating to Radiation Safety Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 28 June 2023, by [regulation 14(a)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818493) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
+
+<a id="LMS864508"></a>
+
+#### 1 Existing applications
+
+If, before 28 June 2023, a person applied for anything for which a fee was payable under these regulations, the application must be dealt with in accordance with these regulations as they were when the application was made (including in respect of any fees payable or to be refunded).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 28 June 2023, by [regulation 14(a)](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818493) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
+
 <a id="DLM7048706"></a>
 
-## Schedule 2 Compliance monitoring categories and inspection periods
+## Schedule 2 Source licences: compliance monitoring categories and fees
 
-[rr 3](#DLM7049017), [16](#DLM7049003)
+[rr 3](#DLM7049017), [15](#DLM7049006), [16](#DLM7049003), [16A](#LMS864488), [19](#DLM7049377)
 
-| **Column 1**<br>**Compliance monitoring category** |  | **Column 2**<br>**Inspection period (years)** |
+<details><summary>Amendment history</summary>
+
+- Schedule 2: replaced, on 28 June 2023, by [regulation 15](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818494) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
+
+</details>
+
+| **Column 1**<br>**Compliance monitoring category** | **Column 2**<br>**Fee for first authorisation year of new authorisation ($)** | **Column 3**<br>**Fee for each other authorisation year ($)** |
 | --- | --- | --- |
-|  | **Medical** |  |
-| Medical 1 | Medical therapy | 1 |
-| Medical 2 | Medical or dental diagnosis | 2 |
-| Medical 3 | Nuclear medicine | 2 |
-| Medical 4 | Medical diagnosis (excluding interventional radiology, computed tomography, and the use of unsealed radioactive material) | 4 |
-| Medical 5 | Dental diagnosis (excluding cone beam computed tomography) | 5 |
-| Medical 6 | Sentinel node biopsy, low-dose-rate brachytherapy, and bone densitometry | 5 |
-|  |  |  |
-|  | **Non-medical** |  |
-| Non-medical 1 | Industrial radiography and any non-medical practice involving high-activity radioactive material | 1 |
-| Non-medical 2 | Production of unsealed radioactive material using a cyclotron | 1 |
-| Non-medical 3 | Any non-medical practice involving irradiating apparatus or low-activity radioactive material or both (excluding industrial radiography and the production of unsealed radioactive material using a cyclotron) | 2 |
-| Non-medical 4 | Any non-medical practice involving irradiating apparatus or low-activity radioactive material that is sealed radioactive material, or both (excluding industrial radiography, veterinary, well logging, and the production of unsealed radioactive material using a cyclotron) | 3 |
-| Non-medical 5 | Veterinary diagnosis (excluding the use of radioactive material) | 4 |
-| Non-medical 6 | Any non-medical practice involving irradiating apparatus or low-activity radioactive material that is sealed radioactive material, or both (excluding industrial radiography, veterinary, well logging, nuclear density meters, and the production of unsealed radioactive material using a cyclotron) | 5 |
+| **Medical** |  |  |
+| Medical therapy | 3,744 | 3,508 |
+| Medical diagnosis (excluding the use of radioactive material) | 1,931 | 1,695 |
+| Nuclear medicine | 1,931 | 1,695 |
+| Medical diagnosis (excluding interventional radiology, interventional cardiology, computed tomography, and the use of radioactive material) or dental diagnosis | 1,097 | 861 |
+| Dental diagnosis (excluding computed tomography) | 993 | 757 |
+| Sentinel node biopsy, low-dose-rate brachytherapy, and bone densitometry | 993 | 757 |
+| **Non-medical** |  |  |
+| Industrial radiography, the practice of X-ray irradiation, and any non-medical practice involving high-activity radioactive material | 3,744 | 3,508 |
+| Production of unsealed radioactive material using a cyclotron | 3,744 | 3,508 |
+| Any non-medical practice involving irradiating apparatus or low-activity radioactive material, or both (excluding industrial radiography using radioactive material, X-ray irradiation, and the production of unsealed radioactive material using a cyclotron) | 1,931 | 1,695 |
+| Any non-medical practice involving irradiating apparatus or low-activity radioactive material that is sealed radioactive material, or both (excluding industrial radiography, X-ray irradiation, the production of unsealed radioactive material using a cyclotron, veterinary diagnosis or practice, well logging, and the use of particle accelerators) | 1,328 | 1,092 |
+| Veterinary diagnosis (excluding the use of radioactive material) | 1,097 | 861 |
+| Any non-medical practice involving irradiating apparatus (excluding industrial radiography, X-ray irradiation, veterinary diagnosis or practice, well logging, the use of particle accelerators, human imaging, and the use of pulse-generated portable security inspection systems) | 993 | 757 |
 
 <a id="DLM7049020"></a>
 
@@ -427,11 +628,12 @@ There are no transitional, savings, or related provisions relating to these regu
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Medical Radiation Technologists Board in the scope of practice of medical imaging technologist; and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for medical diagnostic purposes |
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Medical Radiation Technologists Board in the scope of practice of nuclear medicine technologist; and<br>- (b) holds a current practising certificate | Administration of radiopharmaceuticals and use of irradiating apparatus and radioactive material for nuclear medicine purposes |
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Medical Radiation Technologists Board in the scope of practice of radiation therapist; and<br>- (b) holds a current practising certificate | Use of radiation sources for the delivery of radiation treatment for medical therapeutic purposes |
-| A veterinarian within the meaning of the Veterinarians Act 2005 | Use of irradiating apparatus for veterinary purposes |
+| A veterinarian within the meaning of the Veterinarians Act 2005 | Use of irradiating apparatus in general radiography for veterinary diagnostic purposes |
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Chiropractic Board in the scope of practice of chiropractor; and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for chiropractic purposes |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 28 June 2023, by [regulation 16](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818495) of the Radiation Safety Amendment Regulations 2023 (SL 2023/70).
 - Schedule 3: amended, on 18 January 2018, by [regulation 4(1)](../2017/308-radiation-safety-amendment-regulations-2017.md#DLM7493729) of the Radiation Safety Amendment Regulations 2017 (LI 2017/308).
 - Schedule 3: amended, on 18 January 2018, by [regulation 4(2)](../2017/308-radiation-safety-amendment-regulations-2017.md#DLM7493729) of the Radiation Safety Amendment Regulations 2017 (LI 2017/308).
 
@@ -520,24 +722,28 @@ Director for Radiation Safety
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 15 December 2016.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Radiation Safety Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Radiation Safety Regulations 2016 that incorporates the amendments made to the regulations so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Radiation Safety Amendment Regulations 2023](../2023/70-radiation-safety-amendment-regulations-2023.md#LMS818464) (SL 2023/70)
 
 [Radiation Safety Amendment Regulations 2017](../2017/308-radiation-safety-amendment-regulations-2017.md#DLM7493721) (LI 2017/308)
