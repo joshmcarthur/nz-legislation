@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2023
+**Version as at:** 29 June 2023
 
 Patsy Reddy, Governor-General
 
@@ -16989,6 +16989,437 @@ The Minister has accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS864650"></a>
+
+## Schedule 90 Taheke Geothermal Project
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 90: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864631"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864633"></a>
+
+#### 1 Name of project
+
+The name of the project is the Taheke Geothermal Project (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 90 clause 1: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864634"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Roopu Whakarite Mahi Limited Partnership.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 90 clause 2: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864635"></a>
+
+#### 3 Description of project
+
+The scope of the project is to do the following on land at or near the Taheke geothermal field, Okere Falls, Rotorua:
+
+- (a) construct, operate, and maintain a power station that generates electricity by using approximately 10,000 tonnes of geothermal fluid per day from the geothermal field:
+- (b) construct, install, or upgrade the following infrastructure:
+  - (i) underground and overhead transmission lines that are connected to a switchyard for the purpose of supplying electricity to the national grid:
+  - (ii) roads and other accessways for vehicles:
+  - (iii) infrastructure for three waters services:
+- (c) construct or install other infrastructure or structures, including—
+  - (i) approximately 14 wells within the geothermal field; and
+  - (ii) a pipeline that extends across or under State Highway 33; and
+  - (iii) other pipelines.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 90 clause 3: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864636"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) carrying out earthworks:
+- (b) removing vegetation:
+- (c) taking and using geothermal fluid and discharging it onto land or into water:
+- (d) taking and using surface water and groundwater:
+- (e) discharging groundwater, stormwater, and contaminants onto land or into water:
+- (f) discharging contaminants into the air:
+- (g) constructing, operating, and maintaining a geothermal power station:
+- (h) constructing, installing, or upgrading the following infrastructure:
+  - (i) infrastructure for transmitting electricity:
+  - (ii) roads and other accessways for vehicles:
+  - (iii) infrastructure for three waters services:
+- (i) constructing or installing other infrastructure or structures, including the following:
+  - (i) infrastructure for taking, reinjecting, and transmitting geothermal fluid:
+  - (ii) pipelines:
+- (j) landscaping and planting, including for screening:
+- (k) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (j); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS864635) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 90 clause 4: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864639"></a>
+
+#### 5 Approximate geographical location
+
+(1) The project will occur on land (the **project site**) at or near the Taheke geothermal field, Okere Falls, Rotorua.
+
+(2) The project site is generally shown at Attachment 3 of the section 17 report.
+
+(3) In this clause, **section 17 report** means the report, on the application for referral of the project, that was obtained under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 90 clause 5: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864641"></a>
+
+#### 6 Further information to be submitted
+
+(1) The following information must be submitted to the panel with any consent application relating to the project (in addition to the information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) an assessment of the effects of taking and using geothermal fluid on the geothermal resource of the Taheke geothermal field (and, if applicable, any other geothermal field), including—
+  - (i) modelling and analysis of the geothermal reservoir (including reservoir geochemistry and geophysics); and
+  - (ii) an assessment of effects on other users of the geothermal field or fields:
+- (b) a flood hazard assessment, including—
+  - (i) modelling that accounts for the effects of climate change; and
+  - (ii) information as to whether the project site is subject to flooding in a 1% annual exceedance probability (**AEP**) or 0.2% AEP flood event; and
+  - (iii) an assessment of whether the geothermal power station will be able to operate during and after a flood event:
+- (c) an assessment of the greenhouse gas emissions that may be generated by the power station using geothermal energy, compared with other methods of generating electricity that are currently used in New Zealand:
+- (d) an aeronautical study of the effects of discharges into the air that includes—
+  - (i) modelling of well-testing plumes and steam plumes from cooling towers; and
+  - (ii) an assessment of whether the velocity of discharges into the air will require the Director of Civil Aviation to be notified under rules made under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
+
+    **Example**
+
+    **Guidance note**
+
+    *See* rule 77.7 of the Civil Aviation Rules, which are available at https://aviation.govt.nz/rules
+
+(2) The aeronautical study is to be prepared in consultation with the following persons:
+
+- (a) Bay of Plenty Regional Council:
+- (b) Rotorua Regional Airport Limited:
+- (c) the Civil Aviation Authority of New Zealand:
+- (d) Air New Zealand Limited:
+- (e) Airways Corporation of New Zealand Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 90 clause 6: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864642"></a>
+
+#### 7 Persons who must be invited to comment on project
+
+(1) The panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Minister of Energy and Resources:
+- (b) the Minister of Agriculture:
+- (c) the Minister for Māori Development:
+- (d) Rotorua Regional Airport Limited:
+- (e) the New Zealand Transport Agency:
+- (f) Transpower New Zealand Limited:
+- (g) the Civil Aviation Authority of New Zealand:
+- (h) Air New Zealand Limited:
+- (i) Airways Corporation of New Zealand Limited:
+- (j) the members of Te Maru o Kaituna/the Kaituna River Authority established under [section 114](../../../act/public/2014/15-tapuika-claims-settlement-act-2014.md#DLM5993122) of the Tapuika Claims Settlement Act 2014:
+- (k) the trustees, acting in their capacity as trustees, of Ngāti Pikiao Iwi Trust:
+- (l) Te Arawa Lakes Trust:
+- (m) the trustees, acting in their capacity as trustees, of the Tapuika Iwi Authority:
+- (n) representatives of the Te Maru o Ngāti Rangiwewehi Iwi Authority.
+
+(2) To avoid doubt, a person or persons referred to in subclause (1) includes anyone who is appointed to represent the person or persons in any material respect (for example, anyone appointed as the appropriate contact for matters relating to the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 90 clause 7: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864643"></a>
+
+#### 8 Time frame for processing application
+
+(1) The panel must issue its final decision, no later than 50 working days after the date specified for receiving comments under [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act.
+
+(2) However, if the scale or nature of the proposal is such that the panel is unable to complete its decision within the time specified in subclause (1), the panel may extend the period for issuing its final decision by up to a further 50 working days.
+
+(3) This clause applies instead of [clause 37(2)(b)(i) and (3)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 90 clause 8: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864644"></a>
+
+#### 9 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 90 clause 9: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864645"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864646"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister of Energy and Resources:
+- the Minister for Māori Development:
+- Rotorua District Council:
+- Bay of Plenty Regional Council:
+- Rotorua Regional Airport Limited:
+- the New Zealand Transport Agency:
+- Transpower New Zealand Limited.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate—
+    - approximately 120 direct full-time equivalent jobs (**FTE jobs**) over a 5-year design and construction period; and
+    - approximately 10 ongoing FTE jobs; and
+  - it has the potential to provide infrastructure that will contribute to improving economic and employment outcomes; and
+  - it has the potential to contribute to New Zealand’s efforts to mitigate climate change and transition more quickly to a low-emissions economy by generating renewable energy; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+<a id="LMS864630"></a>
+
+## Schedule 91 Te Rere Hau Wind Farm—Aokautere Extension
+
+[cl 5](#LMS864622)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 91: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864616"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864618"></a>
+
+#### 1 Name of project
+
+The name of the project is the Te Rere Hau Wind Farm—Aokautere Extension (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 91 clause 1: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864619"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is NZ Windfarms Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 91 clause 2: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864620"></a>
+
+#### 3 Description of project
+
+The scope of the project is to do the following on land at Aokautere, Palmerston North:
+
+- (a) further expand the Te Rere Hau Wind Farm by—
+  - (i) installing up to 9 triple-bladed turbines that will stand up to 162 metres high; and
+  - (ii) installing or constructing other infrastructure and structures, including transmission lines that are connected to a switchyard for the purpose of supplying electricity to the national grid:
+- (b) remove 8 turbines from the wind farm:
+- (c) widen and upgrade roads:
+- (d) construct, upgrade, and widen other accessways for vehicles.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 91 clause 3: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864621"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) removing vegetation:
+- (b) carrying out earthworks:
+- (c) removing infrastructure, including the existing turbines:
+- (d) discharging stormwater (which may contain contaminants) onto land:
+- (e) taking and diverting groundwater and discharging it onto land:
+- (f) constructing and installing infrastructure or structures, including—
+  - (i) hardstand areas; and
+  - (ii) foundations and building pads; and
+  - (iii) turbines; and
+  - (iv) transmission lines; and
+  - (v) culverts:
+- (g) widening and upgrading roads:
+- (h) constructing, widening, and upgrading other accessways for vehicles:
+- (i) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (h); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS864620) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 91 clause 4: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864622"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur on the following land at Aokautere, Palmerston North:
+
+- (a) land at Forest Hill Road that is comprised in—
+  - (i) Section 27 Block II Mangahao SD; and
+  - (ii) Section 34 Block II Mangahao SD; and
+  - (iii) Section 25 Block II Mangahao SD; and
+  - (iv) Section 22 Block II Mangahao SD; and
+  - (v) Section 3 Block II Mangahao SD; and
+  - (vi) Section 5 Block II Mangahao SD; and
+  - (vii) Section 7 Block II Mangahao SD; and
+  - (viii) Section 2 Block II Mangahao SD; and
+  - (ix) Subdivision 3 Sec 26 Block II Mangahao SD; and
+  - (x) Section 36 Block I Mangahao SD; and
+  - (xi) Section 18 Block II Mangahao SD; and
+  - (xii) Part Section 363 Town of Fitzherbert; and
+  - (xiii) Section 2 SO 556274:
+- (b) the road reserve of North Range Road.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 91 clause 5: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864623"></a>
+
+#### 6 Persons who must be invited to comment on project
+
+(1) The panel must invite comments on any consent application relating to the project from the following persons (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the Minister of Energy and Resources:
+- (b) the New Zealand Transport Agency:
+- (c) Transpower New Zealand Limited:
+- (d) Ngā Kaitiaki o Ngāti Kauwhata Incorporated.
+
+(2) To avoid doubt, a person or persons referred to in subclause (1) includes anyone who is appointed to represent the person or persons in any material respect (for example, anyone appointed as the appropriate contact for matters relating to the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 91 clause 6: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864624"></a>
+
+#### 7 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 91 clause 7: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864625"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023 (SL 2023/146).
+
+</details>
+
+<a id="LMS864626"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- the Minister of Energy and Resources:
+- Palmerston North City Council:
+- Manawatū–Whanganui Regional Council:
+- Tararua District Council:
+- Transpower New Zealand Limited.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 271 full-time equivalent jobs (**FTE jobs**) during construction and 30 ongoing FTE jobs after construction is completed; and
+  - it has the potential to provide infrastructure to improve economic, employment and environmental outcomes; and
+  - it has the potential to contribute to New Zealand’s efforts to mitigate climate change and to transition more quickly to a low emissions economy; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -17013,11 +17444,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) (SL 2023/146)
+
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Rotokauri Greenway and Minor Arterial Transport Corridor) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/145-covid-19-recovery-fast-track-consenting-referred-projects-rotokauri-greenway.md) (SL 2023/145)
 
-[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) (SL 2023/132)
-
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Wairau Housing Development) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/133-covid-19-recovery-fast-track-consenting-referred-projects-wairau-housing.md) (SL 2023/133)
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) (SL 2023/132)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Ōtaki Māori Racecourse Development) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/118-covid-19-recovery-fast-track-consenting-referred-projects-otaki-maori.md) (SL 2023/118)
 
