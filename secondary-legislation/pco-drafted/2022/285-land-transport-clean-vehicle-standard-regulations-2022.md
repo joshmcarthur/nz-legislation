@@ -10,9 +10,9 @@ gazetted: "2022-11-01"
 
 # Land Transport (Clean Vehicle Standard) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2023-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2022
+**Version as at:** 30 June 2023
 
 Cindy Kiro, Governor-General
 
@@ -401,11 +401,11 @@ If the calculation results in a negative number, there are no carbon dioxide cre
 
 (4) If an account holder elects not to make credits in their account available for offsetting against charges, the account holder will be liable for the full extent of the charges.
 
-(5) Subclause (6) applies if a category 2 light vehicle importer imports vehicles in the period starting on 1 January 2023 and ending on 31 May 2023 (the **period**).
+(5) *\[Revoked\]*
 
-(6) Before any transfer of credits in respect of vehicles imported in the period is effected under [section 184](../../../act/public/1998/110-land-transport-act-1998.md#LMS649435) of the Act and [regulation 17](#LMS773928), the account holder must make the credits available for offsetting, and the Director may offset the credits against any charges payable by the importer in respect of other vehicles imported in the period.
+(6) *\[Revoked\]*
 
-(7) Subclauses (5) and (6) and this subclause are revoked on 30 June 2023.
+(7) *\[Revoked\]*
 
 2023-06-30
 
@@ -415,9 +415,9 @@ see 14(7) revoke 14(5),(6) and (7)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14(5): inserted, on 26 November 2022, by [section 10](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788080) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
-- Regulation 14(6): inserted, on 26 November 2022, by [section 10](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788080) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
-- Regulation 14(7): inserted, on 26 November 2022, by [section 10](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788080) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+- Regulation 14(5): revoked, on 30 June 2023, by regulation 14(7).
+- Regulation 14(6): revoked, on 30 June 2023, by regulation 14(7).
+- Regulation 14(7): revoked, on 30 June 2023, by regulation 14(7).
 
 </details>
 
@@ -708,11 +708,11 @@ An approval as a category 1 light vehicle importer is granted subject to—
 - (c) any compliance plan provided by an account holder:
 - (d) any information the disclosure of which would be inconsistent with any of the privacy principles set out in [section 22](../../../act/public/2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
-(3) Subclause (1) does not apply before 1 June 2023.
+(3) *\[Revoked\]*
 
-(4) Before the information described in subclause (1) is made publicly available, any person who wishes to receive that information must apply to the Director via the Agency’s Internet site in accordance with [regulation 29](#LMS773955).
+(4) *\[Revoked\]*
 
-(5) Subclauses (3) and (4) and this subclause are revoked on 30 June 2023.
+(5) *\[Revoked\]*
 
 2023-06-30
 
@@ -722,9 +722,9 @@ see r 28(5) revokes 28(3), (4) and (5)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28(3): inserted, on 26 November 2022, by [section 11](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788081) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
-- Regulation 28(4): inserted, on 26 November 2022, by [section 11](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788081) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
-- Regulation 28(5): inserted, on 26 November 2022, by [section 11](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788081) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
+- Regulation 28(3): revoked, on 30 June 2023, by regulation 28(5).
+- Regulation 28(4): revoked, on 30 June 2023, by regulation 28(5).
+- Regulation 28(5): revoked, on 30 June 2023, by regulation 28(5).
 
 </details>
 
@@ -805,4 +805,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64): [Part 2](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788083)
+Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64): [section 12](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788082)
+
+Land Transport (Clean Vehicle Standard) Regulations 2022 (SL 2022/285): [regulations 14(7)](#LMS773924), [28(5)](#LMS773954)
