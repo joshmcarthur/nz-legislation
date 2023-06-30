@@ -10,9 +10,9 @@ gazetted: "2018-06-26"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2022-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2023-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2022
+**Version as at:** 30 June 2023
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -77,7 +77,14 @@ The following legislative instruments are revoked:
 
 ## Part 1 Bodies corporate and body corporate managers
 
-- (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt all bodies corporate, created under the [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160400) (the **UT Act)** or created under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and continued under the UT Act, from all the provisions of the Act in relation to any relevant services provided in carrying out any management, financial, or administrative functions relating to the body corporate and the unit title development in accordance with the UT Act or the [Unit Titles Regulations 2011](../2011/122-unit-titles-regulations-2011.md#DLM3695700) (the **UT Regulations**).
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 1: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
+
+- (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt all bodies corporate, created under the [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160400) (the **UT Act**) or created under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and continued under the UT Act, from all the provisions of the Act in relation to any relevant services provided in carrying out any management, financial, or administrative functions relating to the body corporate and the unit title development in accordance with the UT Act or the [Unit Titles Regulations 2011](../2011/122-unit-titles-regulations-2011.md#DLM3695700) (the **UT Regulations**).
 - (2) I also exempt any persons contracted or otherwise engaged by a body corporate as a body corporate manager or body corporate secretary (collectively referred to as **body corporate managers**) from [sections 10 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) of the Act in relation to any relevant services provided whilst carrying out management, financial, or administrative functions and services on behalf of a body corporate. This includes lawyers and accountants carrying out these services. The scope of this exemption for body corporate managers covers only those functions and services that a body corporate would otherwise provide to its constituent owners in accordance with the UT Act or the UT Regulations.
 - (3) The exemption provided to bodies corporate in clause 1 is not subject to any conditions.
 - (4) The exemption provided to body corporate managers in clause 2 is made subject to the following condition: a body corporate manager, in carrying out any functions and services on behalf of a body corporate, must adhere to all duties and other requirements contained in the UT Act, the UT Regulations, and any other relevant legislation as if the body corporate manager were acting as the body corporate itself.
@@ -92,8 +99,8 @@ The following legislative instruments are revoked:
   - (h) where the amount levied is in excess of the amount required for the year’s outgoings, the surplus is usually credited to a long-term maintenance fund or offset against the next year’s levies:
   - (i) individual unit owners have no control or ability to move money once it is received by the body corporate or body corporate manager:
   - (j) there is no automatic right of withdrawal or ability to use funds once levies are paid. Any surplus at the end of the financial year is usually minimal, and those amounts are not usually returned to unit owners, but retained in the manner set out above.
-- (6) This exemption comes into force on 30 June 2018.
-- (7) This exemption will expire on 30 June 2023.
+- (6) This exemption comes into force on 30 June 2023.
+- (7) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -101,9 +108,22 @@ The following legislative instruments are revoked:
 
 Part 1 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
+2024-12-31
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+
+Part 1 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
 <a id="LMS52482"></a>
 
 ## Part 2 Public Trust, Māori Trustee, and trustee companies
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 2: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
 
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt Public Trust, the Māori Trustee, and each trustee company within the meaning of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179) (collectively referred to as the **statutory trustee corporations**) in respect of the classes of transactions listed at clause 2 below from the following provisions of the Act:
   - (a) [sections 5 to 38](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727); and
@@ -132,8 +152,8 @@ Part 1 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
     - (ii) the court, when requiring the statutory trustee corporations to provide services by court order, subjects the engagement of services to a unique supervisory element; and
     - (iii) the continued imposition of suspicious activity reporting obligations will adequately address the risk of money laundering and terrorism financing in the circumstances; and
   - (b) the obligations imposed on the statutory trustee corporations would be disproportionate given the low risk of money laundering or terrorism financing in the circumstances outlined in this exemption.
-- (6) This exemption comes into force on 30 June 2018.
-- (7) This exemption will expire on 30 June 2023.
+- (6) This exemption comes into force on 30 June 2023.
+- (7) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -141,9 +161,22 @@ Part 1 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 2 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
+2024-12-31
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+
+Part 2 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
 <a id="LMS52500"></a>
 
 ## Part 3 Services provided in relation to certain retirement schemes
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 3: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
 
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt the manager of a specified retirement scheme from [sections 10 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) of the Act in relation to services provided in respect of the specified retirement scheme.
 - (2) For the purposes of this ministerial exemption,—
@@ -159,26 +192,24 @@ Part 2 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (a) a retirement scheme in respect of which the provision of relevant services would be exempt from the Act pursuant to [regulation 20A](../2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5314219) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011 but for the fact that the retirement scheme allows—
     - (i) transfers from equivalent overseas retirement schemes (as described in [regulation 82(3)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293238) of the Financial Markets Conduct Regulations 2014) and other retirement schemes that are not superannuation schemes and so does not comply with paragraph (b)(ii) of the definition of limited employer superannuation scheme in [regulation 20A(2)](../2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5314219) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011:
     - (ii) regular leave of absence contributions and so does not comply with paragraph (d) of the definition of limited employer superannuation scheme in [regulation 20A(2)](../2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5314219) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011; and
-  - (b) the following retirement schemes on and after 30 June 2018:
+  - (b) the following retirement schemes:
     - (i) AMP (NMLA) New Zealand Superannuation Scheme (SCH11057):
     - (ii) BP New Zealand Retirement Plan (SCH11078):
     - (iii) Dairy Industry Superannuation Scheme (SCH10871):
     - (iv) Defence Force Superannuation Scheme (SCH11069):
     - (v) Employee Retirement Plan (SCH11190):
     - (vi) MISS Scheme (SCH10889):
-    - (vii) Opus Downer Retirement Scheme (SCH11472):
+    - (vii) WSP Downer Retirement Scheme (SCH11472):
     - (viii) New Zealand Steel Pension Fund (SCH10529):
     - (ix) Ports Retirement Plan (SCH10801):
-    - (x) UniSaver New Zealand (SCH10656); and
-  - (c) the following retirement schemes on and after 1 July 2020:
-    - (i) Fletcher Building Retirement Plan (SCH10825):
-    - (ii) Maritime KiwiSaver Scheme (SCH10500):
-    - (iii) Maritime Retirement Scheme (SCH10493); and
-  - (d) the following retirement schemes on and after 1 December 2022:
-    - (i) Baptist Union Superannuation Scheme (SCH11086):
-    - (ii) The New Zealand Anglican Church Pension Fund (SCH10835):
-    - (iii) The Presbyterian Church of Aotearoa New Zealand Beneficiary Fund (SCH11511):
-    - (iv) The Supernumerary Fund of the Methodist Church of New Zealand (SCH10904)
+    - (x) UniSaver New Zealand (SCH10656):
+    - (xi) Fletcher Building Retirement Plan (SCH10825):
+    - (xii) Maritime KiwiSaver Scheme (SCH10500):
+    - (xiii) Maritime Retirement Scheme (SCH10493):
+    - (xiv) Baptist Union Superannuation Scheme (SCH11086):
+    - (xv) The New Zealand Anglican Church Pension Fund (SCH10835):
+    - (xvi) The Presbyterian Church of Aotearoa New Zealand Beneficiary Fund (SCH11511):
+    - (xvii) The Supernumerary Fund of the Methodist Church of New Zealand (SCH10904)
 
   **specified voluntary contributions** means voluntary contributions to the retirement scheme that are either—
 
@@ -205,7 +236,7 @@ Part 2 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (b) [sections 39A to 48](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407616); and
   - (c) [sections 48A to 48C](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325023); and
   - (d) [section 49](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904).
-- (9) A retirement scheme covered by paragraph (a)(i) of the definition of specified retirement scheme in clause 2 cannot, in practice, accept any transfers from international sources other than Australian superannuation transfers. If, in the case of a retirement scheme covered by paragraph (a)(ii), (b), (c), or (d) of that definition, any transfers are made from international sources, with the exception of Australian superannuation transfers, the following sections of the Act apply to those transfers:
+- (9) A retirement scheme covered by paragraph (a)(i) of the definition of specified retirement scheme in clause 2 cannot, in practice, accept any transfers from international sources other than Australian superannuation transfers. If, in the case of a retirement scheme covered by paragraph (a)(ii),(b),(c), or (d) of that definition, any transfers are made from international sources, with the exception of Australian superannuation transfers, the following sections of the Act apply to those transfers:
   - (a) [sections 10 to 36](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841); and
   - (b) [sections 39A to 48](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407616); and
   - (c) [sections 48A to 48C](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325023); and
@@ -220,8 +251,8 @@ Part 2 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (b) any risks posed by voluntary contributions outside of payroll, transfers from international sources, and withdrawals have been addressed by the conditions; and
   - (c) due to the low money laundering and terrorism financing risks raised by the specified retirement schemes and the significant compliance costs that would arise from not granting this exemption, I consider that any benefits of requiring compliance with the Act are not justified by the associated costs; and
   - (d) this exemption is consistent with (and has no effect on the purpose or intent of) the Act, the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md), and New Zealand's international obligations as a member of the Financial Action Task Force and the Asia/Pacific Group on Money Laundering.
-- (12) This exemption comes into force on 30 June 2018.
-- (13) This exemption will expire on 30 June 2023.
+- (12) This exemption comes into force on 30 June 2023.
+- (13) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -229,9 +260,22 @@ Part 2 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 3 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
+2024-12-31
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+
+Part 3 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
 <a id="LMS52506"></a>
 
 ## Part 4 PAYE intermediaries
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 4: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 4: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
 
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt all PAYE intermediaries, only with respect to authorised transactions, from the following provisions of the Act:
   - (a) [sections 11 to 39](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611):
@@ -242,7 +286,7 @@ Part 3 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
   **authorised transaction** means any transaction that satisfies the requirements of [section RP 2(2)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520503), [RP 6](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520511), [RP 14](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520529), [RP 15](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520531), or [RP 16](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520533) of the Income Tax Act 2007 or that fulfils the obligations of a PAYE intermediary under any of those provisions
 
-  **PAYE intermediary** means a person who is approved as a PAYE intermediary under [section 15D](../../../act/public/1994/166-tax-administration-act-1994.md#DLM2459371) of the Tax Administration Act 1994 (and includes a PAYE intermediary who is approved as a listed PAYE intermediary under [section 15G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM1247636) of that Act).
+  **PAYE intermediary** means a person who is approved as a PAYE intermediary under [section 124I](../../../act/public/1994/166-tax-administration-act-1994.md#DLM2459371) of the Tax Administration Act 1994.
 
 - (3) This exemption is made subject to the following conditions:
   - (a) the exemption applies only to transfers between New Zealand bank accounts and does not extend to any transfer from or to a foreign bank account:
@@ -257,8 +301,8 @@ Part 3 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
     - (vi) the tasks performed by PAYE intermediaries in the manipulation and transfer of funds are limited to the deduction and transfer of income tax and other specific deductions:
     - (vii) any risks present within the authorised transactions conducted by PAYE intermediaries are dealt with by the conditions of the exemption:
   - (b) any benefits of requiring compliance with the Act are not justified given the associated costs owing to the low money laundering and terrorism financing risks raised by the authorised transactions conducted by PAYE intermediaries and the significant compliance costs that would arise in the absence of this exemption.
-- (5) This exemption comes into force on 30 June 2018.
-- (6) This exemption will expire on 30 June 2023.
+- (5) This exemption comes into force on 30 June 2023.
+- (6) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -266,44 +310,57 @@ Part 3 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 4 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
+2024-12-31
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+
+Part 4 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
 <a id="LMS52512"></a>
 
 ## Part 5 Reporting entities whose customers are licensed managing intermediaries
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 5: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 5: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
+
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt those reporting entities whose customers include licensed managing intermediaries and LMI customers from carrying out the following requirements in respect of those customers:
   - (a) the requirement to conduct standard customer due diligence under [sections 14 to 17](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act:
-  - (b) the requirement, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence, to carry out the identification and verification requirements under [sections 23 and 24(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act on any beneficial owner of the customer:
+  - (b) the requirement, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence, to carry out the identification and verification requirements under [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act on any beneficial owner of the customer:
   - (c) the requirement to conduct enhanced customer due diligence, under [sections 23 to 25](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act, in circumstances where—
     - (i) the customer is a trust; and
     - (ii) the reporting entity is only required to conduct enhanced customer due diligence because [section 22(1)(a)(i) or (b)(i)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act applies.
 - (2) In this exemption,—
 
-  **financial advice provider** has the same meaning as in [section 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+  **financial advice provider** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
   **licensed managing intermediary** means any of the following:
 
   - (a) an NBDT (as defined in [section 5](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013) holding an NBDT licence granted under [section 17](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919009) of that Act:
   - (b) a registered scheme (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
   - (c) a person, other than a financial advice provider, who holds, or is authorised to provide services under, a licence under [Part 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091561) of the Financial Markets Conduct Act 2013:
-  - (ca) a financial advice provider who—
+  - (d) a financial advice provider who—
     - (i) holds, or is authorised to provide services under, a licence under [Part 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091561) of the Financial Markets Conduct Act 2013; and
     - (ii) is a reporting entity under [regulation 16](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845867) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011:
-  - (d) a supervisor or statutory supervisor holding a licence under [section 10](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651172) of the Financial Markets Supervisors Act 2011:
-  - (e) an FMA appointee (as defined in [sections 22(2)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651192) and [37(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651242) of the Financial Markets Supervisors Act 2011)
+  - (e) a supervisor or statutory supervisor holding a licence under [section 10](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651172) of the Financial Markets Supervisors Act 2011:
+  - (f) an FMA appointee (as defined in [sections 22(2)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651192) and [37(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651242) of the Financial Markets Supervisors Act 2011)
 
   **LMI customer** means a person—
 
   - (a) that is a customer of a licensed managing intermediary; and
   - (b) on whose behalf a transaction is conducted by the licensed managing intermediary giving instructions to the reporting entity (whether alone or together with the person); and
   - (c) to whom the reporting entity provides a facility in the name of the person for the purposes of acting on those instructions.
-- (2A) If a customer of a reporting entity is a licensed managing intermediary that is exempt from any of [sections 10 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) of the Act, this exemption does not apply to the reporting entity to the extent of that exemption.
-- (3) In respect of a customer that is a licensed managing intermediary, this exemption is made subject to the following conditions:
+- (3) If a customer of a reporting entity is a licensed managing intermediary that is exempt from any of [sections 10 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) of the Act, this exemption does not apply to the reporting entity to the extent of that exemption.
+- (4) In respect of a customer that is a licensed managing intermediary, this exemption is made subject to the following conditions:
   - (a) the reporting entity must conduct simplified customer due diligence on the licensed managing intermediary in respect of which the exemption is relied on; and
-  - (b) the reporting entity must, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence on a customer in respect of which the exemption is relied on, carry out the identification and verification requirements under [sections 23 and 24(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act on those beneficial owners of the customer that have effective control, or own more than 25%, of the customer; and
+  - (b) the reporting entity must, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence on a customer in respect of which the exemption is relied on, carry out the identification and verification requirements under [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act on those beneficial owners of the customer that have effective control, or own more than 25%, of the customer; and
   - (c) the reporting entity must conduct enhanced customer due diligence on a customer in accordance with [section 22A(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350) of the Act if the customer conducts a transaction to which section 22A of the Act applies; and
   - (d) the reporting entity must take reasonable steps to verify that a customer in respect of which this exemption is relied on is a licensed managing intermediary (for example, by checking a register kept by the Registrar of Financial Service Providers); and
   - (e) the reporting entity must comply with any request from its AML/CFT supervisor for the name of 1 or more customers in respect of which the exemption is relied on.
-- (4) In respect of an LMI customer, this exemption is made subject to the following conditions:
+- (5) In respect of an LMI customer, this exemption is made subject to the following conditions:
   - (a) the reporting entity must conduct simplified customer due diligence on a licensed managing intermediary that provides 1 or more financial services to the LMI customer in connection with the services provided by the reporting entity to the LMI customer, as if the licensed managing intermediary were the customer of the reporting entity in relation to those services; and
   - (b) the reporting entity must conduct enhanced customer due diligence on an LMI customer in accordance with [section 22A(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350) of the Act if the reporting entity is instructed to conduct a transaction in respect of an LMI customer to which section 22A of the Act applies; and
   - (c) the reporting entity—
@@ -311,14 +368,15 @@ Part 4 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
     - (ii) must obtain written confirmation that the licensed managing intermediary has undertaken customer due diligence on the LMI customer as required under the Act; but
     - (iii) is not required to verify a written confirmation obtained under subparagraphs (i) and (ii) unless there are reasonable grounds for the reporting entity to doubt the adequacy or veracity of the written confirmation; and
   - (d) the reporting entity must comply with any requests from its AML/CFT supervisors for the name of 1 or more LMI customers in respect of which the exemption is relied on.
-- (5) This exemption has been made for the following reasons:
+- (6) This exemption has been made for the following reasons:
   - (a) there is a low risk of money laundering or terrorism financing in respect of transactions relating to licensed managing intermediaries and LMI customers because licensed managing intermediaries operate within a heavily regulated environment; and
   - (b) the requirement for a reporting entity to conduct standard customer due diligence on a licensed managing intermediary or an LMI customer may lead to duplication of customer due diligence obligations; and
   - (c) the requirement for a reporting entity to conduct customer due diligence on all beneficial owners of a licensed managing intermediary—
     - (i) has associated costs, may give rise to privacy concerns, and may deter international investment; and
     - (ii) is out of proportion to the risk of money laundering and terrorism financing posed by licensed managing intermediaries.
-- (6) This exemption comes into force on 30 June 2018.
-- (7) This exemption will expire on 30 June 2023.
+- (7) This exemption comes into force on 30 June 2023.
+- (8) This exemption will cease to apply to reporting entities in respect of customers who are LMI customers on 31 December 2023.
+- (9) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -326,18 +384,22 @@ Part 4 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 5 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-<details><summary>Amendment history</summary>
+2024-12-31
 
-- Schedule Part 5 clause 2 **financial advice provider**: inserted, on 15 March 2021, by [clause 4(3)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule, Part 5 clause 2 paragraph (c) **licensed managing intermediary**: amended, on 15 March 2021, by [clause 4(1)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 5 clause 2 paragraph (ca) **licensed managing intermediary**: inserted, on 15 March 2021, by [clause 4(2)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 5 clause 2A: inserted, on 15 March 2021, by [clause 4(4)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-</details>
+Part 5 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 <a id="LMS52527"></a>
 
 ## Part 6 Reporting entities whose customers are specified managing intermediaries
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 6: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 6: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
 
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt those reporting entities whose customers include specified managing intermediaries and SMI customers from carrying out the following requirements in respect of those customers:
   - (a) the requirement to conduct customer due diligence, under [section 11(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) of the Act, on any beneficial owner of a customer:
@@ -384,7 +446,7 @@ Part 5 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
     - (iii) a managed investment scheme, the manager or a trustee of which is a person described in subparagraph (i) or (ii); but
   - (b) excludes a licensed managing intermediary.
 - (3) In respect of a customer that is a specified managing intermediary, this exemption is made subject to the following conditions:
-  - (a) clause (1)(a) and (b) must not be relied on in respect of a beneficial owner that has effective control, or owns more than 25%, of the customer; and
+  - (a) clause 1(a) and (b) must not be relied on in respect of a beneficial owner that has effective control, or owns more than 25%, of the customer; and
   - (b) the reporting entity must conduct enhanced customer due diligence on the customer in accordance with [section 22A(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350) of the Act if the customer conducts a transaction to which section 22A of the Act applies; and
   - (c) the reporting entity—
     - (i) must obtain written confirmation, signed by a senior manager of the customer, to the effect that the customer (or, if the customer is a managed investment scheme, the specified managing intermediary that is the manager or a trustee of that scheme)—
@@ -395,7 +457,7 @@ Part 5 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
     - (ii) is not required to verify a written confirmation obtained under subparagraph (i) unless there are reasonable grounds for the reporting entity to doubt the adequacy or veracity of the written confirmation; and
   - (d) the reporting entity must comply with any request from its AML/CFT supervisor for the name of 1 or more customers in respect of which the exemption is relied on.
 - (4) In respect of an SMI customer, this exemption is made subject to the following conditions:
-  - (a) clause (1)(a) and (b) may not be relied on in respect of an SMI customer that has effective control, or owns more than 25%, of the specified managing intermediary; and
+  - (a) clause 1(a) and (b) may not be relied on in respect of an SMI customer that has effective control, or owns more than 25%, of the specified managing intermediary; and
   - (b) the reporting entity must conduct enhanced due diligence on an SMI customer in accordance with [section 22A(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350) of the Act if the SMI customer conducts a transaction to which section 22A of the Act applies; and
   - (c) the reporting entity—
     - (i) must obtain written confirmation, signed by a senior manager of the specified managing intermediary, to the effect that the specified managing intermediary—
@@ -409,8 +471,10 @@ Part 5 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (a) may lead to duplication of customer due diligence obligations; and
   - (b) has associated costs, may give rise to privacy concerns, and may deter international investment; and
   - (c) is out of proportion to the risk of money laundering and terrorism financing posed.
-- (6) This exemption comes into force on 30 June 2018.
-- (7) This exemption will expire on 30 June 2023.
+- (6) This exemption comes into force on 30 June 2023.
+- (7) This exemption will cease to apply to reporting entities in respect of customers who are SMI customers on 31 December 2023.
+- (8) The exemption from carrying out the requirements in clause 1(a) and (b) will cease to apply to reporting entities in respect of customers who are specified managing intermediaries on 31 December 2023.
+- (9) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -418,14 +482,27 @@ Part 5 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 6 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
+2024-12-31
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+
+Part 6 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
 <a id="LMS52530"></a>
 
 ## Part 7 Shared compliance officer for members of a designated business group
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 7: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 7: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
+
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt reporting entities that are members of the same designated business group, or are in the process of electing to become members of the same designated business group, from the following provisions of the Act:
   - (a) [section 56(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140912); and
   - (b) [section 56(4)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140912).
-- (2) For the purposes of this exemption, the process of electing to become members of the same designated business group means the process by which a group of 2 or more persons that are eligible to be members of the same designated business group have decided to become members and is concluded by providing a form in writing to the AML/CFT supervisor in accordance with [regulation 6](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845848) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011.
+- (2) For the purposes of this exemption, the **process of electing to become members of the same designated business group** means the process by which a group of 2 or more persons that are eligible to be members of the same designated business group have decided to become members and is concluded by providing a form in writing to the AML/CFT supervisor in accordance with [regulation 6](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845848) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011.
 - (3) This exemption may be relied upon by reporting entities that are eligible to be members of the same designated business group (as defined in the Act).
 - (4) The exemption may also be relied upon by an entity incorporated and resident in Australia that is subject to AML/CFT requirements in New Zealand in respect of its New Zealand activities.
 - (5) This exemption is made subject to the following conditions:
@@ -435,8 +512,8 @@ Part 6 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (d) the shared compliance officer must administer and maintain the AML/CFT programmes of each member of the designated business group that is a reporting entity and has appointed the shared compliance officer; and
   - (e) the shared compliance officer must report to a senior manager of each member of the designated business group that has appointed the shared compliance officer.
 - (6) The exemption has been granted for the following reason: allowing members of a designated business group to share a compliance officer is consistent with the policy principle of reducing regulatory burden (where possible and in the circumstances where it is appropriate to do so).
-- (7) This exemption comes into force on 30 June 2018.
-- (8) This exemption will expire on 30 June 2023.
+- (7) This exemption comes into force on 30 June 2023.
+- (8) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -444,14 +521,27 @@ Part 6 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 7 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
+2024-12-31
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+
+Part 7 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
 <a id="LMS52550"></a>
 
 ## Part 8 Financial advice providers arranging for relevant services to be provided for retirement schemes
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 8: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 8: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
+
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt all financial advice providers who arrange for a manager of a retirement scheme to provide relevant services to a customer or an intended customer of the retirement scheme from [sections 10 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) of the Act.
 - (2) For the purposes of this exemption,—
 
-  **financial advice provider** has the same meaning as in [section 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+  **financial advice provider** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
   **managed investment product** has the same meaning as in [section 8(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
@@ -476,8 +566,8 @@ Part 7 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (a) financial advice providers act on behalf of retirement scheme managers to undertake anti-money laundering and countering financing of terrorism obligations:
   - (b) there is a low risk of money laundering or financing of terrorism in relation to retirement schemes:
   - (c) the exemption reduces the compliance burden for financial advice providers that only provide advice on retirement schemes and removes any duplication of costs relating to customer due diligence and transaction reporting that must be carried out by retirement scheme managers in relation to the same customers.
-- (6) This exemption comes into force on 30 June 2018.
-- (7) This exemption will expire on 30 June 2023.
+- (6) This exemption comes into force on 30 June 2023.
+- (7) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -485,31 +575,22 @@ Part 7 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 8 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-<details><summary>Amendment history</summary>
+2024-12-31
 
-- Schedule Part 8 heading: amended, on 15 March 2021, by [clause 4(5)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 1: amended, on 15 March 2021, by [clause 4(6)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 2 **DIMS licensee**: revoked, on 15 March 2021, by [clause 4(7)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 2 **financial advice provider**: inserted, on 15 March 2021, by [clause 4(8)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 2 **financial adviser**: revoked, on 15 March 2021, by [clause 4(7)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 2 **financial adviser service**: revoked, on 15 March 2021, by [clause 4(7)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 2 **financial product**: revoked, on 15 March 2021, by [clause 4(7)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 2 **investment-linked contract of insurance**: revoked, on 15 March 2021, by [clause 4(7)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 2 **relevant product**: inserted, on 15 March 2021, by [clause 4(8)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 3: replaced, on 15 March 2021, by [clause 4(9)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 4 paragraph (a): amended, on 15 March 2021, by [clause 4(10)(a)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 4 paragraph (b): amended, on 15 March 2021, by [clause 4(10)(b)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 4 paragraph (b)(i): amended, on 15 March 2021, by [clause 4(10)(c)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 4 paragraph (b)(ii): amended, on 15 March 2021, by [clause 4(10)(d)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 4 paragraph (b)(iv): amended, on 15 March 2021, by [clause 4(10)(e)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 5 paragraph (a): amended, on 15 March 2021, by [clause 4(11)(a)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
-- Schedule Part 8 clause 5 paragraph (c): amended, on 15 March 2021, by [clause 4(11)(b)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-</details>
+Part 8 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 <a id="LMS52570"></a>
 
 ## Part 9 Specified employee security purchase schemes
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 9: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 9: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
 
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt relevant persons from [sections 10 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) of the Act where relevant persons carry out relevant services in respect of a specified employee security purchase scheme.
 - (2) For the purposes of this exemption,—
@@ -543,7 +624,7 @@ Part 8 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
   **specified employee security purchase scheme** means a scheme under which specified securities may be offered to an eligible person
 
-  **specified security** means an equity security or a managed investment product (each as defined in [section 8(2) and (3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013) in the entity or managed investment scheme to which it relates, or an option or a right to acquire such an equity security or managed investment product, that is offered to eligible persons under a specified employee security purchase scheme
+  **specified security** means an equity security or a managed investment product (each as defined in [section 8(2) and (3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090911)of the Financial Markets Conduct Act 2013) in the entity or managed investment scheme to which it relates, or an option or a right to acquire such an equity security or managed investment product, that is offered to eligible persons under a specified employee security purchase scheme
 
   **subsidiary** has the same meaning as in [section 5](../../../act/public/1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993.
 
@@ -553,8 +634,8 @@ Part 8 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (b) the obligations imposed on relevant persons would be disproportionate given the low risk of money laundering and financing of terrorism:
   - (c) money laundering and financing of terrorism risks are further mitigated by the condition that offers of specified securities must be made as part of the remuneration arrangements of eligible persons:
   - (d) the exemption is consistent with the Act and New Zealand’s obligations as a member of the Financial Action Task Force, and there is a low risk of the exemption having an adverse impact on the integrity of, and compliance with, the Act.
-- (5) This exemption comes into force on 30 June 2018.
-- (6) This exemption will expire on 30 June 2023.
+- (5) This exemption comes into force on 30 June 2023.
+- (6) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -562,9 +643,22 @@ Part 8 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 9 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
+2024-12-31
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+
+Part 9 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
 <a id="LMS52586"></a>
 
 ## Part 10 Specified securities investment schemes
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 10: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 10: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
 
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt relevant persons from [sections 10 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) of the Act where relevant persons carry out relevant services in respect of a specified securities investment scheme.
 - (2) For the purposes of this exemption,—
@@ -609,8 +703,8 @@ Part 9 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (b) the obligations imposed on relevant persons administering the specified securities investment schemes would be disproportionate given the low risk of money laundering and financing of terrorism:
   - (c) money laundering and financing of terrorism risks are further mitigated by the conditions of this exemption, which mean that the specified investor cannot pay cash for the acquisition of specified securities:
   - (d) the exemption is consistent with the Act and New Zealand’s obligations as a member of the Financial Action Task Force, and there is a low risk of the exemption having an adverse impact on the integrity of, and compliance with, the Act.
-- (5) This exemption comes into force on 30 June 2018.
-- (6) This exemption will expire on 30 June 2023.
+- (5) This exemption comes into force on 30 June 2023.
+- (6) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -618,13 +712,26 @@ Part 9 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 10 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
+2024-12-31
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+
+Part 10 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
 <a id="LMS52589"></a>
 
 ## Part 11 Casino loyalty schemes
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 11: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 11: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
+
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt casinos, in relation to their loyalty schemes, cards, or instruments, from the following provisions of the Act:
   - (a) [sections 14(1)(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852), [22(1)(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613), and [26(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353125); and
-  - (b) subject to [clause 5](#LMS52472) of this notice, [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875).
+  - (b) subject to clause 5 of this Part, [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875).
 - (2) For the purposes of this exemption, **casino loyalty scheme** means a scheme operating in a casino that—
   - (a) generates points or credit exclusively through any of the following:
     - (i) gambling:
@@ -655,8 +762,8 @@ Part 10 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (a) the money laundering risk associated with casino loyalty schemes is lowered by the criteria listed in clause 2(b); and
   - (b) the conditions set out in clause 6 sufficiently mitigate any negative impact on the prevention, detection, investigation, and prosecution of offences this exemption may have; and
   - (c) the compliance burden that casinos would be subject to, in the absence of this exemption, is disproportionate to the risk of money laundering associated with casino loyalty schemes.
-- (8) This exemption comes into force on 30 June 2018.
-- (9) This exemption will expire on 30 June 2023.
+- (8) This exemption comes into force on 30 June 2023.
+- (9) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -664,16 +771,29 @@ Part 10 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 11 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
+2024-12-31
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+
+Part 11 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
 <a id="LMS52593"></a>
 
 ## Part 12 Statutory supervisors of retirement villages
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 12: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 12: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
+
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt statutory supervisors of retirement villages from [sections 11 to 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) of the Act for services provided in relation to repayable funds accepted in accordance with the [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220364) (the **RV Act**).
 - (2) For the purposes of this exemption, **recipient** means a person who is entitled to a refund under the RV Act and, for the avoidance of doubt, is a customer for the purposes of the Act.
-- (3) This exemption only applies to members of the Trustee Corporations Association of New Zealand Incorporated that are licensed under the [Financial Markets Supervisors Act 2011](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) to act as a statutory supervisor in respect of retirement villages.
+- (3) This exemption only applies to members of the Corporate Trustees Association Incorporated that are licensed under the [Financial Markets Supervisors Act 2011](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) to act as a statutory supervisor in respect of retirement villages.
 - (4) This exemption is made subject to the following conditions:
-  - (a) a statutory supervisor is required, in accordance with [sections 14 to 17](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act, to undertake standard customer due diligence on the recipient of any refunded monies when—
-    - (i) an occupation right agreement is cancelled in accordance with [section 29(2)](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220866) of the RV Act; and
+  - (a) a statutory supervisor is required, in accordance with [sections 14 to 17](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act, to undertake standard customer due diligence on the recipient of any refunded moneys when—
+    - (i) an occupation right agreement is cancelled in accordance with [section 29(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140869) of the RV Act; and
     - (ii) the statutory supervisor is required to refund moneys over the threshold value of $9,999.99:
   - (b) a statutory supervisor is required, in accordance with [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act, to undertake enhanced customer due diligence on the recipient referred to in paragraph (a) if the statutory supervisor is required to report the cancellation and refund to the Commissioner as an activity, or suspicious activity, under [section 40(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140892) of the Act.
 - (5) The exemption has been made for the following reason: there is a low risk of money laundering or terrorism financing through the statutory supervisors when they provide services in relation to repayable funds accepted in accordance with the RV Act because—
@@ -684,8 +804,8 @@ Part 11 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 - (6) The exemption is made subject to the conditions set out in clause 4 because—
   - (a) any money paid in respect of an occupation right agreement can be refunded during the 15-working-day cooling-off period as a matter of right; and
   - (b) although unusual, some operators receive a high proportion of the purchase price during the cooling-off period and progress payments are also often received during that period (any progress payments received must be held by the statutory supervisor until settlement or cancellation of the occupation right agreement).
-- (7) This exemption comes into force on 30 June 2018.
-- (8) This exemption will expire on 30 June 2023.
+- (7) This exemption comes into force on 30 June 2023.
+- (8) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -693,9 +813,22 @@ Part 11 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 12 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
+2024-12-31
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+
+Part 12 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
 <a id="LMS52609"></a>
 
 ## Part 13 Designated issuers that issue debt securities to specified subscribers through intermediaries
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 13: inserted, on 30 June 2023, by [clause 4](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843579) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023 (SL 2023/109).
+- Schedule Part 13: revoked, on 30 June 2023, by [clause 3(2)](#LMS52470).
+
+</details>
 
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt from [sections 10 to 26](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) and [37](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140885) of the Act transactions where a designated issuer issues debt securities to specified subscribers through intermediaries.
 - (2) For the purposes of this exemption,—
@@ -709,7 +842,7 @@ Part 12 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (a) is a reporting entity under the Act; and
   - (b) receives an allocation of debt securities for distribution to its clients in relation to the offer of the debt securities by a designated issuer
 
-  **NZX Participant** means a Market Participant (as defined in the NZX Participant Rules issued by NZX Limited and dated 1 December 2017, as amended or replaced from time to time)
+  **NZX Participant** means a Market Participant (as defined in the NZX Participant Rules issued by NZX Limited and dated 10 December 2020, as amended or replaced from time to time)
 
   **registered bank** has the same meaning as in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
 
@@ -729,8 +862,8 @@ Part 12 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (a) the low level of risk of money laundering or financing of terrorism associated with issuing debt securities to specified subscribers means that requiring designated issuers to comply with their obligations under [sections 10 to 26](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) and [37](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140885) of the Act is of little benefit:
   - (b) the regulatory burden of compliance would be disproportionate to the benefits in this context:
   - (c) each specified subscriber for debt securities must be a customer of an intermediary through which that customer applies for debt securities, and each intermediary must be a reporting entity for the purposes of the Act (requiring the designated issuer to conduct customer due diligence on specified subscribers may lead to duplication of customer due diligence obligations).
-- (5) This exemption comes into force on 30 June 2018.
-- (6) This exemption will expire on 30 June 2023.
+- (5) This exemption comes into force on 30 June 2023.
+- (6) This exemption will expire on 31 December 2024.
 
 2023-06-30
 
@@ -738,11 +871,11 @@ Part 12 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 13 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-<details><summary>Amendment history</summary>
+2024-12-31
 
-- Schedule Part 13 clause 2 **registered bank**: amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-</details>
+Part 13 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 <a id="LMS462855"></a>
 
@@ -1304,12 +1437,12 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843573) (SL 2023/109)
+
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2022](../2022/239-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS737384) (SL 2022/239)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2022](../2022/214-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS717976) (SL 2022/214)
 
-Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
-
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436707) (LI 2021/39)
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456182) (LI 2021/38)
+Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018 (LI 2018/101): [clause 3(2)](#LMS52470)
