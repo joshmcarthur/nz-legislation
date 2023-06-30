@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2023
+**Version as at:** 30 June 2023
 
 Patsy Reddy, Governor-General
 
@@ -9939,7 +9939,7 @@ The name of the project is the Whenuapai Green (the **project**).
 
 <a id="LMS689160"></a>
 
-#### 2 Authorised person
+#### 2 Authorised persons
 
 The authorised persons for the project are Neil Construction Limited and Maraetai Land Development Limited.
 
@@ -13421,7 +13421,7 @@ The Minister has accepted this application for the following reasons:
 
 <a id="LMS839959"></a>
 
-## Schedule 70 Upload Road Retirement Village
+## Schedule 70 Upland Road Retirement Village
 
 [cl 5](#LMS404910)
 
@@ -17420,6 +17420,176 @@ The Minister has accepted this application for the following reasons:
   - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
 - any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
 
+<a id="LMS865580"></a>
+
+## Schedule 92 Arawhata Wetland
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 92: inserted, on 30 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023 (SL 2023/147).
+
+</details>
+
+<a id="LMS865564"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023 (SL 2023/147).
+
+</details>
+
+<a id="LMS865566"></a>
+
+#### 1 Name of project
+
+The name of the project is Arawhata Wetland (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 92 clause 1: inserted, on 30 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023 (SL 2023/147).
+
+</details>
+
+<a id="LMS865567"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Manawatū–Whanganui Regional Council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 92 clause 2: inserted, on 30 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023 (SL 2023/147).
+
+</details>
+
+<a id="LMS865568"></a>
+
+#### 3 Description of project
+
+The scope of the project is to do the following, as part of the Lake Horowhenua Water Quality Interventions Project, on approximately 119 hectares of land in the Arawhata Stream catchment of Lake Horowhenua:
+
+- (a) construct a wetland:
+- (b) construct or install associated infrastructure or structures:
+- (c) maintain the wetland, including by operating and from time to time modifying the associated infrastructure or structures.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 92 clause 3: inserted, on 30 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023 (SL 2023/147).
+
+</details>
+
+<a id="LMS865569"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) carrying out earthworks (including earthworks that disturb potentially contaminated soil):
+- (b) constructing or installing infrastructure or structures, including culverts, weirs, bunds, and stopbanks:
+- (c) modifying and upgrading that infrastructure or those structures:
+- (d) damming and diverting water (including water containing contaminants) and discharging it into water and onto land:
+- (e) taking and diverting groundwater and discharging it into water or onto land:
+- (f) landscaping and planting:
+- (g) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (f); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS865568) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 92 clause 4: inserted, on 30 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023 (SL 2023/147).
+
+</details>
+
+<a id="LMS865571"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur on the following land (the **project site**) in Levin:
+
+- (a) 269 and 308 Hokio Beach Road:
+- (b) 217 Arawhata Road:
+- (c) land comprised in Section 4 Survey Office Plan 465440:
+- (d) the road reserves of Hokio Beach Road and Arawhata Road.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 92 clause 5: inserted, on 30 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023 (SL 2023/147).
+
+</details>
+
+<a id="LMS865573"></a>
+
+#### 6 Further information to be submitted
+
+The following information must be submitted to the panel with any consent application or notice of requirement relating to the project (in addition to the information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) or [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) the measures to be put in place to ensure that the activities involved in the project and the wetland itself do not interfere with the following (the **relevant matters**):
+  - (i) the safe and continuing operation by First Gas Limited of the gas transmission line that crosses the project site:
+  - (ii) First Gas Limited’s access to the transmission line:
+- (b) information on discussions held, and any agreements made, between the authorised person and First Gas Limited about the relevant matters.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 92 clause 6: inserted, on 30 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023 (SL 2023/147).
+
+</details>
+
+<a id="LMS865574"></a>
+
+#### 7 Persons who must be invited to comment on project
+
+The panel must invite comments on any consent application or notice of requirement relating to the project from First Gas Limited (in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 92 clause 7: inserted, on 30 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023 (SL 2023/147).
+
+</details>
+
+<a id="LMS865575"></a>
+
+#### 8 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 92 clause 8: inserted, on 30 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023 (SL 2023/147).
+
+</details>
+
+<a id="LMS865576"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023 (SL 2023/147).
+
+</details>
+
+<a id="LMS865577"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment (the **Minister**) has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the following:
+
+- the relevant Ministers listed in [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act:
+- Manawatū–Whanganui Regional Council:
+- First Gas Limited.
+
+The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act because—
+  - it has the potential to generate approximately 45 full-time equivalent jobs over a 3-year design and construction period; and
+  - it has the potential to improve environmental outcomes for freshwater quality and indigenous biodiversity; and
+  - it is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for any adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -17443,6 +17613,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Arawhata Wetland) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/147-covid-19-recovery-fast-track-consenting-referred-projects-arawhata-wetland.md) (SL 2023/147)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Taheke Geothermal Project and Te Rere Hau Wind Farm Extension) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/146-covid-19-recovery-fast-track-consenting-referred-projects-taheke-geothermal.md) (SL 2023/146)
 
