@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2023
+**Version as at:** 1 July 2023
 
 **Assent:** 3 December 1985
 
@@ -425,6 +425,8 @@ where—
 
 **tax invoice** means a document provided pursuant to [sections 24](#DLM83975) and [24BA](#DLM1198226)
 
+**tax law** has the meaning set out in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
 **tax payable** means an amount of tax calculated in accordance with [section 19C](#DLM83461) and [section 20](#DLM83479); and includes—
 
 - (a) any amount referred to in [section 17(2)](#DLM83435) or [section 51B](#DLM84834):
@@ -617,6 +619,7 @@ where—
 - Section 2(1) **tax file number**: inserted, on 23 September 1997, by [section 109](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412952) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 2(1) **tax file number**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **tax invoice**: amended, on 19 December 2007, by [section 271(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172269) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 2(1) **tax law**: inserted, on 1 July 2023, by [section 121(8)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749830) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) **tax payable**: amended, on 1 April 1991, by section 2(4) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 2(1) **tax payable** paragraph (a): amended, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 144(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326441) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 2(1) **tax payable** paragraph (b): substituted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(6)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
@@ -1061,6 +1064,28 @@ that payment shall be deemed to be consideration for a supply of goods and servi
 
 (6EB) An order under subsection (6E)(a)(ii) or (b)(iii) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
+(6EC) A charge, including a fee or a levy, payable under legislation is deemed to be consideration for a supply of goods and services.
+
+(6ED) Subsection (6EC) does not apply to a charge—
+
+- (a) listed in the [schedule](#LMS853210):
+- (b) that is, or is in the nature of,—
+  - (i) a fine:
+  - (ii) a penalty:
+  - (iii) interest:
+  - (iv) a general tax.
+
+(6EE) For the purposes of subsection (6ED), a general tax means a charge in the nature of a tax imposed by a tax law where the revenue is not earmarked in legislation for a particular purpose or function.
+
+**Example**
+
+**Examples**
+
+For the purposes of [section 5(6ED) and (6EE](#DLM81877)), an example of a charge that is—
+
+- a general tax is income tax:
+- not a general tax is a levy used to fund the performance of regulatory functions.
+
 (6F) For the purposes of this Act, the amount payable by the Crown or the agency under the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) under a reimbursement agreement or a tailored agreement under that Act is treated as consideration for the supply of accommodation in a dwelling by way of hire.
 
 (7) For the purposes of this Act—
@@ -1304,6 +1329,9 @@ the amount recovered is deemed to be consideration received for a supply of serv
 - Section 5(6E)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 5(6E)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 5(6EB): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(6EC): inserted, on 1 July 2023, by [section 124(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) (and see [section 124(13)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6ED): inserted, on 1 July 2023, by [section 124(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) (and see [section 124(13)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6EE): inserted, on 1 July 2023, by [section 124(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) (and see [section 124(13)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(6F): inserted, on 28 May 2015, by [section 4](../2015/51-taxation-social-housing-reform-act-2015.md#DLM6485427) of the Taxation (Social Housing Reform) Act 2015 (2015 No 51).
 - Section 5(6F): amended (with effect on 28 May 2015), on 23 March 2020, by [section 242](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260249) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 5(6F): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
