@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2022-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2022
+**Version as at:** 1 July 2023
 
 Silvia Cartwright, Governor-General
 
@@ -141,13 +141,13 @@ These regulations come into force on 9 September 2004.
 
 Refunds of excise duty, excise-equivalent duty, and goods and services tax to which persons are entitled under [regulation 5](#DLM277702) are payable at the following rates:
 
-- (a) in respect of motor spirits, at the rate of 51.7776 cents per litre:
+- (a) in respect of motor spirits, at the rate of 80.5276 cents per litre:
 - (b) in respect of liquefied petroleum gas, at the rate of 11.96 cents per litre:
 - (c) in respect of compressed natural gas, at the rate of $3.65 per gigajoule.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(a): replaced, on 15 March 2022, by [regulation 4](../2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS659513) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 (SL 2022/64).
+- Regulation 6(a): replaced, on 1 July 2023, by [regulation 5](../2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS659514) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 (SL 2022/64).
 - Regulation 6(b): amended, on 1 October 2010, by [regulation 4(1)](../2010/286-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM3184707) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations (No 2) 2010 (SR 2010/286).
 - Regulation 6(c): amended, on 1 October 2010, by [regulation 4(2)](../2010/286-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM3184707) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations (No 2) 2010 (SR 2010/286).
 
