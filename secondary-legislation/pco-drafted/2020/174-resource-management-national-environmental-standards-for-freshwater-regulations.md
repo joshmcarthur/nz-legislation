@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2023-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 January 2023
+**Version as at:** 1 July 2023
 
 Patsy Reddy, Governor-General
 
@@ -992,32 +992,35 @@ A farm is managed as a single operation on 50 ha of land, comprising 2 parts: 20
 - (a) nitrogen, as a component of the synthetic nitrogen fertiliser, were applied to the land in pastoral land use in a contiguous landholding at the highest rate that does not exceed the nitrogen cap; and
 - (b) the synthetic nitrogen fertiliser were applied to the land in pastoral land use in the contiguous landholding using the good practices set out in the practitioner’s report.
 
-**Alternative requirement for granting resource consent**
+(6) *\[Revoked\]*
 
-(6) As an alternative to subclause (2), a resource consent may be granted for the non-complying activity if (in addition to section 104D of the Act being satisfied) the consent authority is satisfied that the applicant has provided it with a synthetic nitrogen reduction plan.
+(7) *\[Revoked\]*
 
-(7) A **synthetic nitrogen reduction plan** must demonstrate how the applicant will reduce their use of synthetic nitrogen fertiliser (year by year) so that, on and from 1 July 2023, their application of nitrogen, as a component of the fertiliser, to the land in pastoral land use in each relevant contiguous landholding does not exceed the nitrogen cap.
+(8) *\[Revoked\]*
 
-**Conditions required in resource consent**
+(9) *\[Revoked\]*
 
-(8) A resource consent granted for a non-complying activity under subclause (6) must impose conditions requiring its holder to—
-
-- (a) comply with their synthetic nitrogen reduction plan; and
-- (b) report their use of synthetic nitrogen fertiliser to the consent authority each year.
-
-**Term of resource consent**
-
-(9) A resource consent granted for a non-complying activity under subclause (6) must be for a term that ends before 1 July 2023.
-
-**Revocation of alternative**
-
-(10) Subclauses (6) to (10), and the headings above those subclauses, are revoked on 1 July 2023.
+(10) *\[Revoked\]*
 
 2023-07-01
 
 [Resource Management (National Environmental Standards for Freshwater) Regulations 2020](#LMS364098)
 
 Regulation 34(6) to (10) and their headings revoked on 1 July 2023.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(6) heading: revoked, on 1 July 2023, by regulation 34(10).
+- Regulation 34(6): revoked, on 1 July 2023, by regulation 34(10).
+- Regulation 34(7): revoked, on 1 July 2023, by regulation 34(10).
+- Regulation 34(8) heading: revoked, on 1 July 2023, by regulation 34(10).
+- Regulation 34(8): revoked, on 1 July 2023, by regulation 34(10).
+- Regulation 34(9) heading: revoked, on 1 July 2023, by regulation 34(10).
+- Regulation 34(9): revoked, on 1 July 2023, by regulation 34(10).
+- Regulation 34(10) heading: revoked, on 1 July 2023, by regulation 34(10).
+- Regulation 34(10): revoked, on 1 July 2023, by regulation 34(10).
+
+</details>
 
 <a id="LMS377564"></a>
 
@@ -2990,4 +2993,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395954) (LI 2020/228)
 
-Resource Management (National Environmental Standards for Freshwater) Regulations 2020 (LI 2022/174): [regulation 29(7)](#LMS378623)
+Resource Management (National Environmental Standards for Freshwater) Regulations 2020 (LI 2020/174): [regulations 29(7)](#LMS378623), [34(10)](#LMS364250)
