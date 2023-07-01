@@ -10,9 +10,9 @@ gazetted: "1996-12-05"
 
 # Oranga Tamariki (Residential Care) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 1 July 2023
 
 **Former title:** Children, Young Persons, and Their Families (Residential Care) Regulations 1996
 
@@ -384,7 +384,7 @@ In these regulations, unless the context otherwise requires,—
 - (i) any barrister or solicitor appointed under [section 160](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151086) of the Act to assist the court in any proceedings relating to the child or young person:
 - (j) any care and protection co-ordinator or youth justice co-ordinator:
 - (k) any Ombudsman, or any member of staff of the Office of the Ombudsman:
-- (l) a Human Rights Commissioner, the Privacy Commissioner, the Children's Commissioner, the Health and Disability Commissioner, or any member of staff of their respective offices:
+- (l) a Human Rights Commissioner, the Privacy Commissioner, a board member of the Children and Young People’s Commission, the Health and Disability Commissioner, or any member of staff of their respective offices:
 - (m) any person involved in the operation of the grievance procedures established within the residence, including—
   - (i) an advocate nominated or appointed under [regulation 16](#DLM226413); and
   - (ii) any member of the grievance panel; and
@@ -411,7 +411,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10(1)(l): amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
+- Regulation 10(1)(l): amended, on 1 July 2023, by [section 41](../../../act/public/2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Regulation 10(1)(l): amended, on 1 January 2002, by [section 71(2)](../../../act/public/2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 </details>
@@ -803,7 +803,7 @@ It shall be the duty of the chief executive to provide—
 
 - (a) the Principal Youth Court Judge; and
 - (b) the Principal Family Court Judge; and
-- (c) the Children's Commissioner.
+- (c) the Children and Young People’s Commission.
 
 (3) In appointing members of a grievance panel for a residence, the Minister shall, so far as practicable, appoint persons who are, by reason of personality, cultural background, training, and experience, suitable to act as members of a grievance panel and able to relate to children and young persons.
 
@@ -812,7 +812,7 @@ It shall be the duty of the chief executive to provide—
 <details><summary>Amendment history</summary>
 
 - Regulation 29(2): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Regulation 29(2)(c): amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
+- Regulation 29(2)(c): amended, on 1 July 2023, by [section 41](../../../act/public/2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 
 </details>
 
@@ -862,7 +862,7 @@ It shall be the duty of the chief executive to provide—
 - (a) the chief executive; and
 - (b) the Principal Youth Court Judge; and
 - (c) the Principal Family Court Judge; and
-- (d) the Children's Commissioner; and
+- (d) the Children and Young People’s Commission; and
 - (e) the Chief Ombudsman; and
 - (f) the Independent Monitor of the Oranga Tamariki System.
 
@@ -875,7 +875,7 @@ It shall be the duty of the chief executive to provide—
 <details><summary>Amendment history</summary>
 
 - Regulation 31(5)(a): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Regulation 31(5)(d): amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
+- Regulation 31(5)(d): amended, on 1 July 2023, by [section 41](../../../act/public/2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Regulation 31(5)(e): inserted, on 1 May 2023, by [section 78](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591566) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Regulation 31(5)(f): inserted, on 1 May 2023, by [section 78](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591566) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 
@@ -1002,7 +1002,7 @@ A community liaison committee shall have the following functions:
 - (b) details of any circumstances or matter in respect of which, in the opinion of that person, there has been a failure to comply with these regulations, the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), or [sections 384B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) to [384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act; and
 - (c) any recommendations in relation to any such circumstances or matter.
 
-(6) Every person who furnishes a report to the chief executive under subclause (4) in respect of a residence shall forthwith supply a copy of that report to the manager, and to the Children's Commissioner.
+(6) Every person who furnishes a report to the chief executive under subclause (4) in respect of a residence shall forthwith supply a copy of that report to the manager, and to the Children and Young People’s Commission.
 
 <details><summary>Amendment history</summary>
 
@@ -1014,7 +1014,7 @@ A community liaison committee shall have the following functions:
 - Regulation 37(5)(a): amended, on 18 July 2002, by [regulation 9(2)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131711) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 37(5)(b): amended, on 1 July 2019, by [regulation 7(2)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57207) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 - Regulation 37(5)(b): amended, on 18 July 2002, by [regulation 9(3)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131711) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
-- Regulation 37(6): amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
+- Regulation 37(6): amended, on 1 July 2023, by [section 41](../../../act/public/2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Regulation 37(6): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -1557,14 +1557,14 @@ The following regulations are hereby revoked:
   - (b) the manager; and
   - (c) the chief executive, in the case of a complaint about a decision or action of the manager.
 - (3) In the case of a review requested pursuant to clause 7(3), the manager shall ensure that the child or young person who made the complaint is also advised orally of the decision.
-- (4) Where it appears to the manager that the child or young person is not satisfied with the outcome of the review by the grievance panel, the manager shall inform the child or young person of his or her right to request the Children’s Commissioner or an Ombudsman to investigate—
+- (4) Where it appears to the manager that the child or young person is not satisfied with the outcome of the review by the grievance panel, the manager shall inform the child or young person of his or her right to request an Ombudsman to investigate—
   - (a) the manager’s or, as the case may require, the panel’s decision on the complaint; or
   - (b) the appropriateness of the action that the manager proposes to take.
 
 <details><summary>Amendment history</summary>
 
 - Schedule clause 10(2)(c): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Schedule clause 10(4): amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children’s Commissioner Act 2003 (2003 No 121).
+- Schedule clause 10(4): amended, on 1 July 2023, by [section 40](../../../act/public/2022/44-children-and-young-peoples-commission-act-2022.md#LMS733239) of the Children and Young People's Commission Act 2022 (2022 No 44).
 
 </details>
 
@@ -1611,6 +1611,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Children and Young People's Commission Act 2022 (2022 No 44): [sections 40](../../../act/public/2022/44-children-and-young-peoples-commission-act-2022.md#LMS733239), [41](../../../act/public/2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
+
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [section 78](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591566)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
@@ -1624,8 +1626,6 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
 Public Records Act 2005 (2005 No 40): [section 67(2)](../../../act/public/2005/40-public-records-act-2005.md#DLM346105)
-
-Children's Commissioner Act 2003 (2003 No 121): [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
