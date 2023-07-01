@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 1 July 2023
 
 **Assent:** 18 December 1991
 
@@ -100,8 +100,6 @@ Title
 **Commissioner** means the Commissioner of Inland Revenue as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
 **Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
-
-**COVID-19 New Zealanders Stranded Overseas Support Programme** means the welfare programme of that name approved and established under [section 101](../2018/32-social-security-act-2018.md#DLM6783311) of the Social Security Act 2018 on 17 April 2020
 
 **domestic maintenance** means any payment required to be made under this Act by any person towards the support of another person under [section 58(2)](#DLM254094) or [section 68(2)](#DLM254321)
 
@@ -199,17 +197,7 @@ Title
 
 **social security beneficiary** means a person who is in receipt of a social security benefit
 
-**social security benefit** means—
-
-- (a) sole parent support under [section 29](../2018/32-social-security-act-2018.md#DLM6783166) of the Social Security Act 2018:
-- (b) an unsupported child’s benefit under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of that Act:
-- (c) any of the following benefits under that Act, but only if granted to a sole parent (within the meaning of that Act):
-  - (i) a supported living payment under [section 34](../2018/32-social-security-act-2018.md#DLM6783175) on the ground of restricted work capacity or total blindness:
-  - (ii) jobseeker support (other than jobseeker support under [section 25(3) or (4)](../2018/32-social-security-act-2018.md#DLM6783157) of that Act):
-  - (iii) young parent payment:
-- (d) an emergency benefit under [section 63](../2018/32-social-security-act-2018.md#DLM6783236) of that Act, but only if granted to a sole parent (within the meaning of that Act):
-- (e) special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to a benefit of a kind specified in paragraph (a), (c), or (d), but only if granted to a sole parent (within the meaning of that Act):
-- (f) special assistance under that programme that corresponds to a benefit of the kind specified in paragraph (b)
+**social security benefit** means any benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **source deduction payment** means a PAYE income payment (as defined in [section RD 3](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007)
 
@@ -217,11 +205,15 @@ Title
 
 **tax year** has the meaning in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**UCB beneficiary**, in respect of a child, means a person who is in receipt of an unsupported child’s benefit for the child
+
 **unincorporated body of persons** includes—
 
 - (a) a partnership:
 - (b) a joint venture:
 - (c) the trustees of a trust
+
+**unsupported child’s benefit** means unsupported child’s benefit under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of the Social Security Act 2018
 
 **withholding income** means—
 
@@ -259,7 +251,7 @@ Title
 - Section 2(1) **Commissioner**: amended, on 23 September 1997, by [section 2(1)](../1997/76-child-support-amendment-act-no-3-1997.md#DLM413131) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
 - Section 2(1) **Commissioner**: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) **Consumers Price Index**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
-- Section 2(1) **COVID-19 New Zealanders Stranded Overseas Support Programme**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 25(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340966) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(1) **COVID-19 New Zealanders Stranded Overseas Support Programme**: repealed, on 1 July 2023, by [section 4(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825250) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 2(1) **domestic maintenance**: inserted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **election period**: repealed, on 1 April 2015, by [section 206](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736327) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) **eligible applicant**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -310,15 +302,15 @@ Title
 - Section 2(1) **relevant average weekly earnings amount**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **shared custody child**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **social security beneficiary**: inserted (with effect on 26 November 2018), on 24 March 2021, by [section 4(2)](../2021/6-child-support-amendment-act-2021.md#LMS301931) of the Child Support Amendment Act 2021 (2021 No 6).
-- Section 2(1) **social security benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 2(1) **social security benefit** paragraph (e): inserted (with effect on 20 April 2020), on 30 April 2020, by [section 25(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340966) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
-- Section 2(1) **social security benefit** paragraph (f): inserted (with effect on 20 April 2020), on 30 April 2020, by [section 25(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340966) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(1) **social security benefit**: replaced, on 1 July 2023, by [section 4(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825250) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 2(1) **source deduction payment**: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **spousal maintenance**: repealed, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **step-parent**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **substantially equal sharing of ongoing daily care**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **tax year**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **taxable income**: repealed, on 1 April 2022, by [section 4(3)](../2021/6-child-support-amendment-act-2021.md#LMS301931) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 2(1) **UCB beneficiary**: inserted, on 1 July 2023, by [section 4(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825250) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 2(1) **unsupported child’s benefit**: inserted, on 1 July 2023, by [section 4(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825250) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 2(1) **withholding income**: added (with effect on 1 April 2001), on 7 November 2001, by [section 3(1)(b)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) **withholding income** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **withholding income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -571,72 +563,67 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 <a id="DLM253531"></a>
 
-#### 9 Social security beneficiaries must apply for formula assessment
+#### 9 UCB beneficiaries must apply for formula assessment
+
+**Person to whom section applies**
 
 (1) This section applies to a person who is a carer of a qualifying child (other than a child to whom [section 8(2)](#DLM253527) applies) and—
 
-- (a) is a social security beneficiary; and
-- (b) provides, or considers that he or she provides, at least 35% of ongoing daily care to the child; and
+- (a) is a UCB beneficiary; and
+- (b) provides, or considers that the person provides, at least 35% of ongoing daily care to the child; and
 - (c) is not already a receiving carer in respect of the child (but *see* subsection (4)).
 
-(2) A person to whom this section applies must apply for a formula assessment of child support in relation to every parent of the child unless subsection (5B) applies.
+**Person must apply for formula assessment**
 
-(3) A social security beneficiary who is required under subsection (2) to apply for a formula assessment of child support in relation to a parent of the child, must make the application—
+(2) A person to whom this section applies must apply for a formula assessment of child support in relation to every parent of the child unless subsection (5) applies.
 
-- (a) at the same time as an application for social security benefit is made:
-- (b) at a time other than when an application for social security benefit is made, when notified by the Commissioner that an application for a formula assessment is required in relation to the qualifying child.
+**When UCB beneficiary must make application for formula assessment**
 
-(4) If a person who is or becomes a social security beneficiary receives child support pursuant to an order under [Part 4](#DLM254319) that relates to an overseas order (as referred to in [section 67(b)](#DLM254320)),—
+(3) A UCB beneficiary who is required under subsection (2) to apply for a formula assessment of child support in relation to a parent of the child must make the application—
+
+- (a) at the same time as an application for unsupported child’s benefit is made:
+- (b) at a time other than when an application for unsupported child’s benefit is made, when notified by the Commissioner that an application for a formula assessment is required in relation to the qualifying child.
+
+**If UCB beneficiary receives child support pursuant to order under Part 4 that relates to overseas order**
+
+(4) If a person who is or becomes a UCB beneficiary receives child support pursuant to an order under [Part 4](#DLM254319) that relates to an overseas order (as referred to in [section 67(b)](#DLM254320)),—
 
 - (a) the person is deemed not to be a receiving carer for the purpose of this section; and
-- (b) the person is deemed to have made, on the date on which he or she becomes a social security beneficiary, an election under [section 70](#DLM254328) that the order be one to which [Part 4](#DLM254319) does not apply; and
-- (c) if the person ceases to be a social security beneficiary, or ceases to provide at least 35% of ongoing daily care to the child,—
+- (b) the person is deemed to have made, on the date on which the person becomes a UCB beneficiary, an election under [section 70](#DLM254328) that the order be one to which Part 4 does not apply; and
+- (c) if the person ceases to be a UCB beneficiary, or ceases to provide at least 35% of ongoing daily care to the child,—
   - (i) any formula assessment applying at that time ceases to apply; and
   - (ii) the election under [section 70](#DLM254328) is deemed to be revoked (despite section 70(4)) on the following day.
 
-(5) If the person is in receipt of an unsupported child's benefit in respect of 1 or more children, but is not in receipt of any other social security benefit, subsection (2) applies only in relation to the child or children in respect of whom the unsupported child's benefit is paid.
+**When UCB beneficiary not required to apply for formula assessment**
 
-(5B) A social security beneficiary is not required to apply for a formula assessment in relation to a parent of the child if either the Commissioner or the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) is satisfied that—
+(5) A UCB beneficiary is not required to apply for a formula assessment in relation to a parent of the child if either the Commissioner or the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) is satisfied that all or any of the following applies:
 
 - (a) there is insufficient evidence available to establish who in law that parent is:
-- (b) if the beneficiary made an application for a formula assessment of child support or took steps to make an application for a formula assessment of child support in relation to that parent, there would be a risk of violence—
-  - (i) to the beneficiary:
-  - (ii) if the beneficiary is a sole parent, to any of the beneficiary’s children:
-  - (iii) if the beneficiary is in receipt of an unsupported child’s benefit, to the beneficiary’s partner, the beneficiary’s children, the qualifying child, a parent of the qualifying child, or a sibling of the qualifying child:
-- (c) that parent died before the application for social security benefit was made:
+- (b) there would be a risk of violence to a specified person if the UCB beneficiary were to do 1 or both of the following:
+  - (i) make an application for a formula assessment of child support in relation to that parent:
+  - (ii) take steps to make an application for a formula assessment of child support in relation to that parent:
+- (c) that parent died before the application for unsupported child’s benefit was made:
 - (d) the child was conceived as a result of incest or sexual violation:
-- (e) the beneficiary cannot make an application for a formula assessment of child support in relation to that parent because of a compelling circumstance, other than a circumstance mentioned elsewhere in this subsection.
+- (e) the UCB beneficiary cannot make an application for a formula assessment of child support in relation to that parent because of a compelling circumstance, other than a circumstance mentioned elsewhere in this subsection.
 
-(6) *\[Repealed\]*
+**Meanings in subsection (5)(b) of specified person and violence**
 
-(6B) *\[Repealed\]*
+(6) In subsection (5)(b),—
 
-(7) *\[Repealed\]*
+**specified person**, for a UCB beneficiary, means any of the following:
 
-(8) In this section,—
-
-**sole parent** has the same meaning as in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
-
-**unsupported child’s benefit** includes special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to an unsupported child’s benefit under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of the Social Security Act 2018
+- (a) the UCB beneficiary:
+- (b) the UCB beneficiary’s spouse or partner:
+- (c) the UCB beneficiary’s children:
+- (d) the qualifying child:
+- (e) a parent of the qualifying child:
+- (f) a sibling of the qualifying child
 
 **violence** has the same meaning as in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018.
 
 <details><summary>Amendment history</summary>
 
-- Section 9: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 9(1)(c): amended, on 1 April 2015, by [section 207](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736328) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 9(2): amended, on 2 June 2016, by [section 220(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 9(3): replaced, on 2 June 2016, by [section 220(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 9(5B): inserted, on 2 June 2016, by [section 220(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 9(5B): amended, on 1 April 2020, by [section 16](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206323) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
-- Section 9(5B): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 9(6): repealed, on 1 April 2020, by [section 14(2)(a)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206317) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
-- Section 9(6B): repealed, on 1 April 2020, by [section 14(2)(a)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206317) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
-- Section 9(7): repealed, on 1 April 2020, by [section 14(2)(a)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206317) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
-- Section 9(8): inserted, on 2 June 2016, by [section 220(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 9(8) **sole parent**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 9(8) **unsupported child’s benefit**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 26](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340969) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
-- Section 9(8) **violence**: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 9: replaced, on 1 July 2023, by [section 5](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825257) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -696,19 +683,22 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 <a id="DLM253538"></a>
 
-#### 12 Deemed application by beneficiary
+#### 12 Deemed application by UCB beneficiary
 
-(1) This section applies if a social security beneficiary is entitled to child support payments under a voluntary agreement but child support payments then cease to be payable under the agreement because—
+(1) This section applies if a UCB beneficiary is entitled to child support payments under a voluntary agreement but child support payments then cease to be payable under the agreement because—
 
 - (a) the agreement expires; or
 - (b) the amount payable by the liable parent is less than the amount that would be payable by the liable parent under a formula assessment; or
 - (c) an election under [section 64](#DLM254311) (to terminate liability under the voluntary agreement) takes effect.
 
-(2) If this section applies, on the day after the date on which the child support payments cease to be payable under the agreement, the Commissioner is deemed to have received from the beneficiary a properly completed application for a formula assessment for child support, as required by [section 9](#DLM253531), in relation to the same child or children, the same liable parent, and the same carer, as the voluntary agreement related to.
+(2) If this section applies, on the day after the date on which the child support payments cease to be payable under the agreement, the Commissioner is deemed to have received from the UCB beneficiary a properly completed application for a formula assessment for child support, as required by [section 9](#DLM253531), in relation to the same child or children, the same liable parent, and the same carer, as the voluntary agreement related to.
 
 <details><summary>Amendment history</summary>
 
+- Section 12 heading: amended, on 1 July 2023, by [section 6(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825258) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 12: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 12(1): amended, on 1 July 2023, by [section 6(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825258) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 12(2): amended, on 1 July 2023, by [section 6(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825258) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -1101,10 +1091,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 - (a) person P is a recognised carer of child C by virtue of subsection (6)(a); and
 - (b) every other recognised carer of child C (if any) agrees to the election.
 
-(4) However, the election does not qualify for acceptance if a recognised carer of child C is, or is expected to be, on the day referred to in [section 25(5)(a) or (b)](#DLM253561) (as the case may be),—
-
-- (a) a social security beneficiary by virtue of paragraph (a), (c), (d), or (e) of the definition of social security benefit in section 2(1); or
-- (b) a social security beneficiary by virtue of paragraph (b) or (f) of that definition where the unsupported child’s benefit or special assistance is granted in respect of child C.
+(4) However, the election does not qualify for acceptance if a recognised carer of child C is, or is expected to be, on the day referred to in [section 25(5)(a) or (b)](#DLM253561), a UCB beneficiary in respect of child C.
 
 (5) In determining whether to accept the election, the Commissioner—
 
@@ -1123,7 +1110,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 - (a) under Part 6, on an objection to the acceptance made under [section 90(1)(bb)](#DLM255121); or
 - (b) under Part 7, on an appeal against the Commissioner’s disallowance of an objection to the acceptance made under [section 90(1)(bb)](#DLM255121).
 
-(9) The Commissioner may overturn the acceptance if a person whom the Commissioner regarded as being a recognised carer of child C when accepting the election is a social security beneficiary of the kind referred to in subsection (4)(a) or (b) on the day referred to in [section 25(5)(a) or (b)](#DLM253561) (as the case may be).
+(9) The Commissioner may overturn the acceptance if a person whom the Commissioner regarded as being a recognised carer of child C when accepting the election is a UCB beneficiary in respect of child C on the day referred to in [section 25(5)(a) or (b)](#DLM253561) (as the case may be).
 
 (10) Without affecting the acceptance, subsequent changes may be made to the receiving carers or liable parents, or to their entitlements or liabilities, under the formula assessment in respect of times before the day referred to in [section 25(5)(a) or (b)](#DLM253561) (as the case may be) (and the acceptance does not prevent a person applying for a new formula assessment in respect of child C).
 
@@ -1134,9 +1121,8 @@ Child Support (Assessment) Act 1989 s 151 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 27: replaced, on 25 February 2016, by [section 11](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391526) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 27(4)(a): amended (with effect on 20 April 2020), on 30 April 2020, by [section 27(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340970) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
-- Section 27(4)(b): amended (with effect on 20 April 2020), on 30 April 2020, by [section 27(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340970) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
-- Section 27(4)(b): amended (with effect on 20 April 2020), on 30 April 2020, by [section 27(3)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340970) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 27(4): replaced, on 1 July 2023, by [section 7(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825259) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 27(9): amended, on 1 July 2023, by [section 7(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825259) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -1374,7 +1360,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 (2) The amount of living allowance is as follows:
 
 - (a) for a person not identified in paragraph (b), the rate set out in clause 1 of [Part 2](../2018/32-social-security-act-2018.md#DLM6784854) of Schedule 4 of the Social Security Act 2018 (ignoring the reference to Income Test 1):
-- (b) for a person granted a supported living payment under [subpart 4](../2018/32-social-security-act-2018.md#DLM6783173) of Part 2 of the Social Security Act 2018 who is, for the purposes of that benefit, a single beneficiary with 1 or more dependent children, special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to such a payment, or both, the rate set out in clause 1(c) of [Part 3](../2018/32-social-security-act-2018.md#DLM6784861) of Schedule 4 of that Act (ignoring the reference to Income Test 1).
+- (b) for a person granted a supported living payment under [subpart 4](../2018/32-social-security-act-2018.md#DLM6783173) of Part 2 of the Social Security Act 2018 who is, for the purposes of that benefit, a single beneficiary with 1 or more dependent children, the rate set out in clause 1(c) of [Part 3](../2018/32-social-security-act-2018.md#DLM6784861) of Schedule 4 of that Act (ignoring the reference to Income Test 1).
 
 (3) The version of the appropriate schedule of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) that applies in a child support year is the version in force on 1 January in the immediately preceding child support year.
 
@@ -1386,6 +1372,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 - Section 35A(1)(a): amended, on 1 April 2021, by [section 11(1)](../2021/6-child-support-amendment-act-2021.md#LMS310176) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 35A(2): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 35A(2)(b): replaced (with effect on 20 April 2020), on 30 April 2020, by [section 28](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340971) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 35A(2)(b): amended, on 1 July 2023, by [section 8](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825261) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 35A(2)(b): amended, on 1 April 2021, by [section 11(2)](../2021/6-child-support-amendment-act-2021.md#LMS310176) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 35A(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
@@ -2187,17 +2174,24 @@ shall not qualify for acceptance by the Commissioner under this Act unless—
 
 <a id="DLM254080"></a>
 
-#### 50 Exception where payee is social security beneficiary
+#### 50 Exception where payee is UCB beneficiary
 
 Any voluntary agreement that provides for payments—
 
 - (a) that are towards the support of a qualifying child; and
-- (b) that are to be made to a person who is, or will be on the day on which the liability to make any such payment commences in terms of [section 59](#DLM254096), in receipt of a social security benefit,—
+- (b) that are to be made to a person who is, or will be on the day on which the liability to make any such payment commences in terms of [section 59](#DLM254096), in receipt of an unsupported child’s benefit for the qualifying child,—
 
 shall not qualify for acceptance by the Commissioner under this Act unless the annual rate at which those payments are to be made under the agreement is equal to or exceeds the annual rate that would be payable—
 
 - (c) if the liability were assessed under a formula assessment; and
 - (d) if the person by whom the payments are to be made were not entitled, under the formula assessment procedure, to make an election under [section 40](#DLM254018).
+
+<details><summary>Amendment history</summary>
+
+- Section 50 heading: amended, on 1 July 2023, by [section 9(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825263) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 50(b): amended, on 1 July 2023, by [section 9(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825263) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM254081"></a>
 
@@ -3269,8 +3263,6 @@ In this Part, unless the context otherwise requires,—
 - (a) for an exemption from child support payable under a formula assessment or under an order under [section 109](#DLM255362), the minimum annual rate for that year under [section 72(1)(a)](#DLM254334):
 - (b) for an exemption from any other child support payable under this Act or from domestic maintenance, $520
 
-**social security benefit** means any benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018.
-
 <details><summary>Amendment history</summary>
 
 - Section 89B: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
@@ -3280,7 +3272,7 @@ In this Part, unless the context otherwise requires,—
 - Section 89B **income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 89B **period of illness**: inserted, on 26 October 2021, by [section 23(3)](../2021/6-child-support-amendment-act-2021.md#LMS301947) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 89B **prisoner** paragraph (c): inserted, on 26 October 2021, by [section 23(4)](../2021/6-child-support-amendment-act-2021.md#LMS301947) of the Child Support Amendment Act 2021 (2021 No 6).
-- Section 89B **social security benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 89B **social security benefit**: repealed, on 1 July 2023, by [section 10](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825266) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -4864,8 +4856,8 @@ If the Commissioner decides to start proceedings under this Part, the Commission
 
 (2) A relevant person may elect to discontinue proceedings in relation to a formula assessment of child support that was or will become payable, except that—
 
-- (a) a receiving carer who was a social security beneficiary during a particular period may not elect to discontinue proceedings in respect of child support that was payable during that period; and
-- (b) a receiving carer who is a social security beneficiary may not elect to discontinue proceedings in respect of child support that will become payable.
+- (a) a receiving carer who was a UCB beneficiary during a particular period may not elect to discontinue proceedings in respect of child support that was payable during that period; and
+- (b) a receiving carer who is a UCB beneficiary may not elect to discontinue proceedings in respect of child support that will become payable.
 
 (3) If a relevant person makes an election under subsection (1) or (2), the election must be—
 
@@ -4894,6 +4886,8 @@ If the Commissioner decides to start proceedings under this Part, the Commission
 - Section 96Y(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96Y(2): replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96Y(2): amended, on 25 February 2016, by [section 33(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(2)(a): amended, on 1 July 2023, by [section 11](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825268) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 96Y(2)(b): amended, on 1 July 2023, by [section 11](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825268) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 96Y(3): amended, on 25 February 2016, by [section 33(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Y(3)(b): amended, on 25 February 2016, by [section 33(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Y(4): amended, on 25 February 2016, by [section 33(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -6106,23 +6100,25 @@ Where a court is considering an appeal under this Act against the disallowance b
 
 <a id="DLM256002"></a>
 
-#### 122 Social security beneficiary to be compellable witness against liable parent
+#### 122 UCB beneficiary is compellable witness against liable parent
 
-(1) Notwithstanding any rule of law to the contrary, in any proceeding under this Act a person—
+(1) This section applies, in a proceeding under this Act, to a person (**person A**) who is—
 
-- (a) who is a parent or carer of a qualifying child; and
-- (b) who is in receipt of a social security benefit at any time during any period to which the proceeding relates,—
+- (a) a carer of a qualifying child; and
+- (b) in receipt of an unsupported child’s benefit at any time during a period to which the proceeding relates.
 
-shall be a compellable witness for the Commissioner against the person who, in relation to that eligible applicant, is the liable parent, and for the liable parent against the Commissioner.
+(2) Person A is a compellable witness—
 
-(2) *\[Repealed\]*
+- (a) for the Commissioner against a person who, in relation to person A, is a liable parent; and
+- (b) for a liable parent against the Commissioner.
+
+(3) This section applies despite any rule of law to the contrary.
 
 1964 No 136 s 27R(6); 1980 No 157 s 7
 
 <details><summary>Amendment history</summary>
 
-- Section 122(1)(a): replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 122(2): repealed, on 1 April 2020, by [section 14(2)(b)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206317) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 122: replaced, on 1 July 2023, by [section 12](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825272) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -6143,7 +6139,7 @@ shall be a compellable witness for the Commissioner against the person who, in r
 
 (4) *\[Repealed\]*
 
-1964 No 136 s 27U; 1980 No 94 [s 159](../1980/94-family-proceedings-act-1980.md#DLM41830); 1980 No 157 s 7
+1964 No 136 [s 27U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 1980 No 94 [s 159](../1980/94-family-proceedings-act-1980.md#DLM41830); 1980 No 157 s 7
 
 <details><summary>Amendment history</summary>
 
@@ -6287,19 +6283,15 @@ Where any person makes default in any payment of financial support under this Ac
 
 #### 131 Social security beneficiaries to pay financial support by automatic deduction
 
-Where any person who is required to pay financial support under this Act is in receipt of any benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014, or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923),—
+Where any person who is required to pay financial support under this Act is in receipt of any social security benefit,—
 
 - (a) [section 129](#DLM256013) of this Act shall not apply; and
-- (b) payments of financial support shall be payable by way of automatic deduction under [Part 10](#DLM256550) of this Act from any instalment of any benefit to which the person is or may become entitled under that Act.
+- (b) payments of financial support shall be payable by way of automatic deduction under [Part 10](#DLM256550) of this Act from any instalment of any social security benefit to which the person is or may become entitled.
 
 <details><summary>Amendment history</summary>
 
-- Section 131: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 131: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 131: amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 131: amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 131: amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 131: amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 131: amended, on 1 July 2023, by [section 13(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825274) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 131(b): amended, on 1 July 2023, by [section 13(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825274) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -6921,166 +6913,96 @@ the Commissioner shall, despite any direction given by or on behalf of the perso
 
 <a id="DLM256507"></a>
 
-#### 141 Payment to receiving carers who are not social welfare beneficiaries
+#### 141 Payment to receiving carers who are not UCB beneficiaries
 
-All money received by the Commissioner by way of child support in respect of a qualifying child shall, if the receiving carer of that child is not a recipient of a social security benefit, be paid to the receiving carer in accordance with this Part.
+(1) This section applies to money received by the Commissioner if—
+
+- (a) the money is by way of child support in respect of a qualifying child; and
+- (b) the receiving carer of that child is not a UCB beneficiary for that child.
+
+(2) The money must be paid to the receiving carer in accordance with this Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 141 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 141: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 141: replaced, on 1 July 2023, by [section 14](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825283) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
 <a id="DLM256508"></a>
 
-#### 142 Payment of formula assessment child support to receiving carers who are social security beneficiaries
+#### 142 Payment of formula assessment child support to receiving carers who are UCB beneficiaries
 
-(1) Where—
+**When section applies**
 
-- (a) the receiving carer of 1 or more children is a recipient of a social security benefit; and
-- (b) the Commissioner receives money by way of child support in respect of that child or those children; and
-- (c) that money is paid by a liable parent or parents under 1 or more formula assessments; and
-- (d) the Commissioner does not receive money in respect of that child or those children from any person under a voluntary agreement,—
+(1) This section applies only if—
 
-the Commissioner shall—
+- (a) a person is the receiving carer of 1 or more children (the **child support child or children**); and
+- (b) the person is also a UCB beneficiary in respect of 1 or more children (the **UCB child or children**); and
+- (c) the child support child or children is or are either the same as, or different from, the UCB child or children; and
+- (d) the Commissioner receives money by way of child support in respect of the UCB child or children; and
+- (e) that money is paid by a liable parent or parents under 1 or more formula assessments; and
+- (f) the Commissioner does not receive money in respect of the UCB child or children from any person under a voluntary agreement.
 
-- (ea) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent for the periods when the receiving carer is not a recipient of a social security benefit; and
-- (e) aggregate all remaining payments of child support payable to that receiving carer; and
-- (f) deduct an amount equal to whichever is the lesser of the following amounts:
-  - (i) the net of tax amount of social security benefit receivable by the receiving carer; or
-  - (ii) the aggregate of all payments of child support received by the Commissioner that are payable to the receiving carer (after any deductions have been made in accordance with paragraph (ea)); and
-- (g) pay any remaining child support to the receiving carer.
+**Duty in respect of each child for whom an unsupported child’s benefit is payable**
 
-(2) Where a receiving carer of more than 1 child receives an unsupported child's benefit in respect of 1 or more children, then subsection (1) shall not apply and the Commissioner shall,—
+(2) If this section applies, the Commissioner must, in respect of each child for whom an unsupported child’s benefit is payable,—
 
-- (a) in respect of each child for whom an unsupported child's benefit is payable,—
-  - (ia) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent in respect of the child for periods when the receiving carer is not a recipient of an unsupported child's benefit in respect of the child; and
-  - (i) aggregate all remaining payments of child support payable to the receiving carer in respect of each such child; and
-  - (ii) deduct an amount equal to whichever is the lesser of the following amounts:
-    - (A) the net of tax amount of the unsupported child's benefit; or
-    - (B) the aggregate of all payments of child support received by the Commissioner that are payable to the receiving carer in respect of that child (after any deductions have been made in accordance with subparagraph (ia)); and
-  - (iii) pay any remaining child support in respect of that child to the receiving carer; and
-- (b) in respect of any other child or children,—
-  - (ia) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent in respect of that child or those children for the periods when the receiving carer is not a recipient of a social security benefit; and
-  - (i) aggregate all remaining payments of child support payable to the receiving carer in respect of that child or children; and
-  - (ii) deduct an amount equal to whichever is the lesser of the following amounts:
-    - (A) the net of tax amount of social security benefit (other than unsupported child's benefit) receivable by the receiving carer; or
-    - (B) the aggregate of all payments of child support received by the Commissioner in respect of that child or children that are payable to the receiving carer (after any deductions have been made in accordance with subparagraph (ia)); and
-  - (iii) pay any remaining child support in respect of that child or children to the receiving carer.
+- (a) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer by that liable parent in respect of the child for periods when the receiving carer is not a recipient of an unsupported child’s benefit in respect of the child; and
+- (b) aggregate all remaining payments of child support payable to the receiving carer in respect of each such child; and
+- (c) deduct an amount equal to whichever is the lesser of the following amounts:
+  - (i) the net of tax amount of the unsupported child’s benefit; or
+  - (ii) the aggregate of all payments of child support received by the Commissioner that are payable to the receiving carer in respect of that child (except for any amount the Commissioner is required to pay under paragraph (a)); and
+- (d) pay any remaining child support in respect of that child to the receiving carer.
+
+**Interaction with section 137 (order in which payments to be applied by Commissioner)**
 
 (3) This section does not limit the application of [section 137](#DLM256098) to the liable parent.
 
-(4) In this section and [section 143](#DLM256521), **unsupported child’s benefit** includes special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to an unsupported child’s benefit under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of the Social Security Act 2018.
-
 <details><summary>Amendment history</summary>
 
-- Section 142 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 142(1)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 142(1)(ea): inserted, on 1 December 2006, by [section 33(1)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(1)(ea): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 142(1)(e): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 142(1)(e): amended, on 1 December 2006, by [section 33(2)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(1)(f): amended, on 15 July 1994, by [section 8(1)](../1994/74-child-support-amendment-act-1994.md#DLM332917) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 142(1)(f)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 142(1)(f)(ii): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 142(1)(f)(ii): amended, on 1 December 2006, by [section 33(3)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(1)(g): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 142(2): added (with effect on 1 July 1992), on 15 July 1994, by [section 8(2)](../1994/74-child-support-amendment-act-1994.md#DLM332917) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 142(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 142(2)(a)(ia): inserted, on 1 December 2006, by [section 33(4)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2)(a)(ia): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 142(2)(a)(i): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 142(2)(a)(i): amended, on 1 December 2006, by [section 33(5)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2)(a)(ii)(B): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 142(2)(a)(ii)(B): amended, on 1 December 2006, by [section 33(6)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2)(a)(iii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 142(2)(b)(ia): inserted, on 1 December 2006, by [section 33(7)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2)(b)(ia): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 142(2)(b)(i): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 142(2)(b)(i): amended, on 1 December 2006, by [section 33(8)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2)(b)(ii)(A): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 142(2)(b)(ii)(B): amended, on 1 April 2015, by [section 214](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736336) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 142(2)(b)(ii)(B): amended, on 1 December 2006, by [section 33(9)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2)(b)(iii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 142(3): added, on 1 December 2006, by [section 33(10)](../2006/42-child-support-amendment-act-2006.md#DLM381357) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(4): inserted (with effect on 20 April 2020), on 30 April 2020, by [section 29](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340973) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 142: replaced, on 1 July 2023, by [section 14](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825283) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
 <a id="DLM256521"></a>
 
-#### 143 Payment of voluntary agreement child support to receiving carers who are social security beneficiaries
+#### 143 Payment of voluntary agreement child support to receiving carers who are UCB beneficiaries
 
-(1) Where—
+**When section applies**
 
-- (a) the receiving carer of 1 or more children is a recipient of a social security benefit; and
-- (b) the Commissioner receives money by way of child support in respect of that child or those children; and
-- (c) any of that money is paid by a liable parent or parents under 1 or more voluntary agreements,—
+(1) This section applies only if—
 
-the Commissioner shall—
+- (a) a person is the receiving carer of 1 or more children (the **child support child or children**); and
+- (b) the person is also a UCB beneficiary in respect of 1 or more children (the **UCB child or children**); and
+- (c) the child support child or children is or are either the same as, or different from, the UCB child or children; and
+- (d) the Commissioner receives money by way of child support in respect of the UCB child or children; and
+- (e) any of that money is paid by a liable parent or parents under 1 or more voluntary agreements.
 
-- (da) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent for the periods when the receiving carer is not a recipient of a social security benefit; and
-- (d) in respect of each child for whom money is paid under a voluntary agreement, pay to the receiving carer the amount by which that money exceeds the payment that would have been made under a formula assessment of child support (except to the extent that the amount has already been paid under paragraph (da)); and
-- (e) aggregate all remaining payments of child support payable to the receiving carer; and
-- (f) deduct an amount equal to whichever is the lesser of the following amounts:
-  - (i) the net of tax amount of social security benefit receivable by the receiving carer; or
-  - (ii) the aggregate of all payments of child support received by the Commissioner that are payable to the receiving carer (after any deductions have been made in accordance with paragraphs (da) and (d)); and
-- (g) pay any remaining child support to the receiving carer.
+**Duty in respect of each child for whom money is paid under a voluntary agreement**
 
-(1A) If a receiving carer of more than 1 child receives an unsupported child's benefit in respect of 1 or more children, then subsection (1) does not apply and the Commissioner must,—
+(2) If this section applies, the Commissioner must, in respect of each child for whom money is paid under a voluntary agreement, pay to the receiving carer—
 
-- (a) in respect of each child for whom money is paid under a voluntary agreement, pay to the receiving carer—
-  - (i) the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent in respect of the child for periods when the receiving carer is not a recipient of a social security benefit; and
-  - (ii) the amount by which the money paid under the voluntary agreement in respect of the child exceeds the payment that would have been made under a formula assessment of child support (except to the extent that the amount has already been paid under subparagraph (i)); and
-- (b) in respect of each child for whom an unsupported child's benefit is payable,—
-  - (i) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent in respect of the child for periods when the receiving carer is not a recipient of an unsupported child's benefit in respect of the child (except to the extent that the amount has already been paid under paragraph (a)); and
-  - (ii) aggregate all remaining payments of child support payable to the receiving carer in respect of each such child; and
-  - (iii) deduct an amount equal to whichever is the lesser of the following amounts:
-    - (A) the net of tax amount of the unsupported child's benefit; or
-    - (B) the aggregate of all payments of child support received by the Commissioner that are payable to the receiving carer in respect of that child (after any deductions have been made in accordance with paragraphs (a) and (b)(i)); and
-  - (iv) pay any remaining child support in respect of that child to the receiving carer; and
-- (c) in respect of any other child or children,—
-  - (i) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer and is payable by that liable parent in respect of that child or those children for the periods when the receiving carer is not a recipient of a social security benefit (except to the extent that the amount has already been paid under paragraph (a)); and
-  - (ii) aggregate all remaining payments of child support payable to the receiving carer in respect of that child or children; and
-  - (iii) deduct an amount equal to whichever is the lesser of the following amounts:
-    - (A) the net of tax amount of social security benefit (other than unsupported child's benefit) receivable by the receiving carer; or
-    - (B) the aggregate of all payments of child support received by the Commissioner in respect of that child or children that are payable to the receiving carer (after any deductions have been made in accordance with paragraphs (a) and (c)(i)); and
-  - (iv) pay any remaining child support in respect of that child or children to the receiving carer.
+- (a) the amount of child support paid by a liable parent that is payable to the receiving carer by that liable parent in respect of the child for periods when the receiving carer is not a recipient of an unsupported child’s benefit in respect of the child; and
+- (b) the amount by which the money paid under the voluntary agreement in respect of the child (except for any amount that the Commissioner is required to pay under paragraph (a)) exceeds the payment that would have been made under a formula assessment of child support.
 
-(2) For the purposes of calculating under subsection (1)(d) or subsection (1A)(a) the payments that would have been made under a formula assessment, the child support income amount of a liable parent who made the payment under a voluntary agreement shall be the amount that would apply if no election under [section 40](#DLM254018) could be made.
+**Duty in respect of each child for whom an unsupported child’s benefit is payable**
 
-(3) This section does not limit the application of [section 137](#DLM256098) to the liable parent.
+(3) If this section applies, the Commissioner must also, in respect of each child for whom an unsupported child’s benefit is payable,—
+
+- (a) pay to the receiving carer the amount of child support paid by a liable parent that is payable to the receiving carer by that liable parent in respect of the child for periods when the receiving carer is not a recipient of an unsupported child’s benefit in respect of the child (except for any amount the Commissioner is required to pay under subsection (2)); and
+- (b) aggregate all remaining payments of child support payable to the receiving carer in respect of each such child; and
+- (c) deduct an amount equal to whichever is the lesser of the following amounts:
+  - (i) the net of tax amount of the unsupported child’s benefit; or
+  - (ii) the aggregate of all payments of child support received by the Commissioner that are payable to the receiving carer in respect of that child (except for any amount the Commissioner is required to pay under subsection (2) or under paragraph (a) of this subsection); and
+- (d) pay any remaining child support in respect of that child to the receiving carer.
+
+**Interaction with section 137 (order in which payments to be applied by Commissioner)**
+
+(4) This section does not limit the application of section 137 to the liable parent.
 
 <details><summary>Amendment history</summary>
 
-- Section 143 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1)(da): inserted, on 1 December 2006, by [section 34(1)](../2006/42-child-support-amendment-act-2006.md#DLM381358) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 143(1)(da): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1)(d): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1)(d): amended, on 1 December 2006, by [section 34(2)](../2006/42-child-support-amendment-act-2006.md#DLM381358) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 143(1)(e): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1)(f): amended, on 15 July 1994, by [section 9(1)](../1994/74-child-support-amendment-act-1994.md#DLM332918) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 143(1)(f)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1)(f)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1)(f)(ii): amended, on 1 December 2006, by [section 34(3)](../2006/42-child-support-amendment-act-2006.md#DLM381358) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 143(1)(g): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A): substituted, on 1 December 2006, by [section 34(4)](../2006/42-child-support-amendment-act-2006.md#DLM381358) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 143(1A): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A)(a)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A)(b)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A)(b)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A)(b)(iii)(B): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A)(b)(iv): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A)(c)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A)(c)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A)(c)(iii)(A): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A)(c)(iii)(B): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(1A)(c)(iv): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 143(2): amended (with effect on 1 July 1992), on 15 July 1994, by [section 9(3)](../1994/74-child-support-amendment-act-1994.md#DLM332918) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 143(3): added, on 1 December 2006, by [section 34(5)](../2006/42-child-support-amendment-act-2006.md#DLM381358) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 143: replaced, on 1 July 2023, by [section 14](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825283) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -7310,7 +7232,7 @@ In any case where—
 
 (1A) The Commissioner may at any time offset one amount against the other if the Commissioner is satisfied that it would be just and equitable to do so.
 
-(2) However, the Commissioner cannot exercise this power in respect of any amount in respect of a period if during that period the other parent is expected to be a social security beneficiary (as defined in [section 2(1)](#DLM253157)).
+(2) However, the Commissioner cannot exercise this power in respect of any amount in respect of a period if during that period the other parent is expected to be a UCB beneficiary).
 
 (3) Subsection (4) applies if—
 
@@ -7325,6 +7247,7 @@ In any case where—
 - Section 152B(1): replaced, on 26 October 2021, by [section 55(1)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 152B(1): amended (with effect on 26 October 2021), on 30 March 2022, by [section 241](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544270) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 152B(1A): inserted, on 26 October 2021, by [section 55(1)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 152B(2): amended, on 1 July 2023, by [section 15](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825284) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 152B(2): amended, on 26 October 2021, by [section 55(2)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 152B(2): amended, on 25 February 2016, by [section 49](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6643901) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 152B(3): inserted, on 26 October 2021, by [section 55(3)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
@@ -7806,7 +7729,7 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
 
 #### 179A Waiver of right to payment
 
-(1) A payee who is a non-parent receiving carer of a qualifying child (other than a payee who is in receipt of an unsupported child's benefit for that child, or in receipt of any other social security benefit) may, by notice to the Commissioner, waive their right to receive the child support payments yet to be paid by a liable parent.
+(1) A payee who is a non-parent receiving carer of a qualifying child (other than a payee who is in receipt of an unsupported child's benefit for that child) may, by notice to the Commissioner, waive their right to receive the child support payments yet to be paid by a liable parent.
 
 (2) The notice takes effect as a waiver on the date specified in the notice; but if no date is specified, it takes effect on the date on which the notice is received by the Commissioner.
 
@@ -7817,14 +7740,16 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
 - (a) the date specified in the notice:
 - (b) the date on which the notice is received by the Commissioner.
 
-(5) A waiver under this section is deemed to be revoked if, and on the date that, the payee begins to receive an unsupported child's benefit for the child to whom the waiver relates, or begins to receive any other social security benefit.
+(5) A waiver under this section is deemed to be revoked if, and on the date that, the payee begins to receive an unsupported child's benefit for the child to whom the waiver relates.
 
 (6) If a waiver is revoked, the liable parent must pay the child support due in relation to the child from the date the revocation takes effect, and must pay it within 30 days after the date on which the notice of revocation is given to the liable parent.
 
 <details><summary>Amendment history</summary>
 
 - Section 179A: inserted, on 1 April 2015, by [section 29](../2013/12-child-support-amendment-act-2013.md#DLM4837646) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 179A(1): amended, on 1 July 2023, by [section 16(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825286) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 179A(1): amended, on 1 April 2015, by [section 215(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736337) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 179A(5): amended, on 1 July 2023, by [section 16(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825286) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 179A(5): amended, on 1 April 2015, by [section 215(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736337) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
@@ -7840,9 +7765,9 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
 
 (2) This section does not entitle an election to be made in relation to an amount of child support payable to a payee, other than pursuant to a lump sum order made under [section 109](#DLM255362),—
 
-- (a) under subsection (1)(a), if the amount of child support was payable in respect of a period during which the payee was a social security beneficiary (as defined in [section 2(1)](#DLM253157)); or
-- (b) under subsection (1)(b), if the payee is a social security beneficiary (as so defined) at the time of the making of the election; or
-- (c) under subsection (1)(b), if the payee is not a social security beneficiary (as so defined) at the time of the making of the election, unless, at that time,—
+- (a) under subsection (1)(a), if the amount of child support was payable in respect of a period during which the payee was a UCB beneficiary); or
+- (b) under subsection (1)(b), if the payee is a UCB beneficiary at the time of the making of the election; or
+- (c) under subsection (1)(b), if the payee is not a UCB beneficiary at the time of the making of the election, unless, at that time,—
   - (i) the Commissioner has accepted an election under [section 27](#DLM253566) that covers the liability of the liable parent to pay child support; or
   - (ii) the payee elects that the liability of the liable parent to pay child support is to end under [section 64](#DLM254311) or [70](#DLM254328).
 
@@ -7859,6 +7784,9 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
 - Section 180: substituted, on 24 July 1999, by [section 31](../1999/81-child-support-amendment-act-1999.md#DLM31261) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 180(1): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 180(2): replaced, on 1 April 2016, by [section 59](../2013/12-child-support-amendment-act-2013.md#DLM5047413) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 65 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1)).
+- Section 180(2)(a): amended, on 1 July 2023, by [section 17(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825287) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 180(2)(b): amended, on 1 July 2023, by [section 17(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825287) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 180(2)(c): amended, on 1 July 2023, by [section 17(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825287) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 180(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 180(4): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
@@ -7866,20 +7794,23 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
 
 <a id="DLM6803475"></a>
 
-#### 180A Commissioner may write off benefit component of child support debt if receiving carer was social security beneficiary and recovery would cause serious hardship or be inefficient use of Commissioner's resources
+#### 180A Commissioner may write off benefit component of child support debt if receiving carer was UCB beneficiary and recovery would cause serious hardship or be inefficient use of Commissioner's resources
 
 (1) The Commissioner may write off some or all of the benefit component of an amount of child support that is payable by the liable person to the Crown under this Act, and that is unpaid and in arrear, if—
 
-- (a) the amount of child support was payable in respect of a period during which the receiving carer was a social security beneficiary (as defined in [section 2(1)](#DLM253157)); and
+- (a) the amount of child support was payable in respect of a period during which the receiving carer was a UCB beneficiary); and
 - (b) the Commissioner is satisfied that recovery of that part or, as the case requires, all, of the benefit component of the amount of child support would do either or both of the following:
   - (i) place the liable person in serious hardship (as defined in [section 135G(3)](#DLM256049)):
   - (ii) involve an inefficient use of the Commissioner's resources.
 
-(2) The **benefit component** of an amount of child support, in subsection (1), means the proportion of that amount that is deductible under [section 142](#DLM256508) or [143](#DLM256521) in respect of social security benefit or unsupported child’s benefit (or any lesser amount that would be deductible in lieu of that proportion under those sections).
+(2) The **benefit component** of an amount of child support, in subsection (1), means the proportion of that amount that is deductible under [section 142](#DLM256508) or [143](#DLM256521) in respect of  unsupported child’s benefit (or any lesser amount that would be deductible in lieu of that proportion under those sections).
 
 <details><summary>Amendment history</summary>
 
 - Section 180A: inserted, on 1 April 2016, by [section 60](../2013/12-child-support-amendment-act-2013.md#DLM4071911) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 66(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1)).
+- Section 180A heading: amended, on 1 July 2023, by [section 18(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825288) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 180A(1)(a): amended, on 1 July 2023, by [section 18(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825288) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 180A(2): amended, on 1 July 2023, by [section 18(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825288) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -10625,6 +10556,85 @@ The amendment to [section 152B](#DLM6439592) made by [section 241](../2022/10-ta
 
 </details>
 
+<a id="LMS867091"></a>
+
+## Part 7 Provisions relating to Child Support (Pass On) Acts Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 7: inserted, on 1 July 2023, by [section 19(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825290) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867085"></a>
+
+#### 29 Application of amendments
+
+(1) In this clause, **amendments** means the amendments made to this Act by subpart 1 of [Part 1](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825303) of the Child Support (Pass On) Acts Amendment Act 2023.
+
+(2) The amendments apply only to child support in respect of a period (whether all, or any part, of a child support year) that starts on or after 1 July 2023.
+
+(3) That child support includes, but is not limited to, child support under a formula assessment or a voluntary agreement or an order of the court made or entered into before 1 July 2023.
+
+(4) Child support in respect of a period (whether all, or any part, of a child support year) that starts before 1 July 2023 is subject to this Act as in force at the relevant time before 1 July 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 29: inserted, on 1 July 2023, by [section 19(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825290) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867087"></a>
+
+#### 30 Election by receiving carer to discontinue proceedings
+
+(1) Old section 96Y(2)(a) continues to apply on and after 1 July 2023 to proceedings in respect of child support that was payable—
+
+- (a) in respect of a particular period before that date; and
+- (b) to a receiving carer who was a social security beneficiary (as defined in old section 2(1)) during that particular period.
+
+(2) Subclause (1) applies whether the proceedings were or are commenced before, on, or after 1 July 2023.
+
+(3) In this clause, a reference to an **old** provision is a reference to that provision as in force immediately before 1 July 2023.
+
+(4) This clause does not limit the generality of [clause 29(4)](#LMS867085).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 30: inserted, on 1 July 2023, by [section 19(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825290) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867089"></a>
+
+#### 31 Social security beneficiary to be compellable witness against liable parent
+
+(1) Old section 122 continues to apply on and after 1 July 2023 to any proceeding under this Act to the extent that the proceeding relates to any period before that date.
+
+(2) Subclause (1) applies whether the proceeding was or is commenced before, on, or after 1 July 2023.
+
+(3) In this clause, a reference to an **old** provision is a reference to that provision as in force immediately before 1 July 2023.
+
+(4) This clause does not limit the generality of [clause 29(4)](#LMS867085).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 31: inserted, on 1 July 2023, by [section 19(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825290) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867090"></a>
+
+#### 32 Regulations for transitional and savings purposes
+
+[Clauses 29 to 31](#LMS867085) may be added to or displaced by transitional provisions or savings provisions prescribed by regulations made under [clause 98(1)](../2018/32-social-security-act-2018.md#DLM6783293) of Schedule 1 of the Social Security Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 32: inserted, on 1 July 2023, by [section 19(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825290) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
 <a id="DLM6439599"></a>
 
 ## Schedule 2 Care cost percentage
@@ -11199,6 +11209,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 1 [subpart 1](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825291)
+
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [sections 234–244](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544261)
@@ -11219,11 +11231,7 @@ COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 108–113](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137025)
 
-Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23): [sections 14](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206317), [16](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206323)
-
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 323–326](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55671)
-
-Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
@@ -11244,8 +11252,6 @@ Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-a
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 220–222](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281)
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 4–55](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516)
-
-Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [sections 206–215](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736327)
 
@@ -11286,8 +11292,6 @@ Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur
 Supreme Court Act 2003 (2003 No 53): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
-
-War Pensions Amendment Act 2003 (2003 No 18): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md)
 
 [Child Support Amendment Act 2003](../2003/8-child-support-amendment-act-2003.md#DLM187165) (2003 No 8)
 
