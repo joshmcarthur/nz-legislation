@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 1 July 2023
 
 **Assent:** 28 September 2018
 
@@ -2262,16 +2262,22 @@ An obligation applies from the time that the benefit in question is paid, except
 
 #### 113 Beneficiary must notify change of circumstances
 
+**Obligation to notify without delay change of circumstances**
+
 (1) A beneficiary must without delay notify MSD of a change in the beneficiary’s circumstances if—
 
 - (a) the change affects the beneficiary’s entitlement to receive a benefit; or
 - (b) the change affects the rate of a benefit the beneficiary receives.
+
+**Examples of change of circumstances**
 
 (2) Examples of a change in a beneficiary’s circumstances include—
 
 - (a) a change in the beneficiary’s relationship status, number of children, income, accommodation, or employment:
 - (b) a change in the relationship status, income, accommodation, or employment of the beneficiary’s spouse or partner:
 - (c) the beneficiary or his or her spouse or partner becoming entitled to an overseas pension.
+
+**Meaning of change in beneficiary’s relationship status**
 
 (3) In subsection (2)(a), a **change in the beneficiary’s relationship status** means the beneficiary’s—
 
@@ -2280,7 +2286,56 @@ An obligation applies from the time that the benefit in question is paid, except
 - (c) ceasing to live together (as a couple in a relationship in the nature of marriage or civil union) with, or separating from, a de facto partner; or
 - (d) ceasing to be in a marriage, civil union, or de facto relationship, because it has ended by reason of an event not specified in paragraph (b) or (c) (for example, by dissolution, or on a spouse’s or partner’s death).
 
+**How subsection (1) is satisfied for information share child support payment**
+
+(4) Subsection (1) is satisfied for a change in a beneficiary’s circumstances that is an information share child support payment made to a beneficiary if the payment is disclosed to MSD under a specified approved information sharing agreement.
+
+(5) In this section,—
+
+**information share child support payment**—
+
+- (a) has the meaning given to it in [Schedule 2](#DLM6784375); and therefore
+- (b) excludes a general provisions child support payment (as that term is defined in [Schedule 2](#DLM6784375))
+
+**specified approved information sharing agreement** has the meaning given to it in [Schedule 2](#DLM6784375).
+
+**Exception if person does not notify without delay change that is review ground**
+
+(6) However, subsection (4) does not apply if—
+
+- (a) MSD has in some way notified the beneficiary of the income charging of the payment under [Schedule 3](#DLM6784812) (*see* the examples given in subsection (7)); and
+- (b) the beneficiary does not notify MSD without delay of a change in the beneficiary’s circumstances that relates to the payment and that is or may be all or any of the review grounds specified in [section 304A(1)(a) to (g)](#LMS867384).
+
+**Examples of MSD notifying beneficiary of income charging of payment**
+
+(7) For the purposes of subsection (6)(a), examples of MSD in some way notifying the beneficiary of the income charging under Schedule 3 of the payment include MSD notifying the beneficiary—
+
+- (a) that information share child support payments are, or will be, charged as income of the beneficiary under [Schedule 3](#DLM6784812); or
+- (b) of a change in amounts or timing of information share child support payments; or
+- (c) of a change in how information share child support payments are charged as income of the beneficiary under [Schedule 3](#DLM6784812).
+
+**Review grounds include any additional grounds prescribed by regulations**
+
+(8) For the purposes of subsection (6)(b), the review grounds specified in [section 304A(1)(a) to (g)](#LMS867384) include, without limitation, any 1 or more additional grounds prescribed by regulations made under [section 418(1)(ja)](#DLM6783988).
+
 1964 No 136 [s 80A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 113(1) heading: inserted, on 1 July 2023, by [section 30(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(2) heading: inserted, on 1 July 2023, by [section 30(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(3) heading: inserted, on 1 July 2023, by [section 30(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(4) heading: inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(4): inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(5): inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(6) heading: inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(6): inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(7) heading: inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(7): inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(8) heading: inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(8): inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 ### Specific obligations: notification of absence from New Zealand
 
@@ -5371,9 +5426,16 @@ This Part contains provisions on the following matters:
 - (b) reviews by MSD of a beneficiary’s past or current entitlement to a benefit or rate of benefit:
 - (c) how a benefit commences (for example, after a stand-down period), ends, and may expire and be regranted:
 - (d) how a benefit is paid, tax on benefits, and how debts can be recovered (including by way of deductions):
+- (da) the use of automated electronic systems to make decisions, exercise powers, comply with obligations, and take related actions:
 - (e) notices and communications, services, and preferred suppliers:
 - (f) reciprocity agreements with other countries:
 - (g) prosecutions for offences, debt-recovery proceedings, and maintenance proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 296(da): inserted, on 1 July 2023, by [section 31](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825309) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM6783762"></a>
 
@@ -5494,12 +5556,26 @@ MSD must, after a claim for a benefit is made (and, if applicable, inquired into
 
 #### 304 Review of entitlement and rate payable
 
+**Review under subpart**
+
 (1) MSD may review a benefit that has been granted to ascertain all or any of the following:
 
 - (a) whether the beneficiary is, or remains, entitled to receive the benefit, or rate of benefit, that is being paid to the beneficiary:
 - (b) whether the beneficiary was not entitled to receive the benefit, or rate of benefit, that was paid to the beneficiary.
 
+**Review under subpart of information share child support payments**
+
+(1A) MSD may review under this subpart whether a person’s information share child support payment is or was all or any of their weekly income under [Part 3A](#LMS867964) of Schedule 3, but only on all or any of the review grounds specified in [section 304A(1)(a) to (g)](#LMS867384) for the purposes of this subsection.
+
+**Review grounds include any additional grounds prescribed by regulations**
+
+(1B) For the purposes of subsection (1A), the review grounds specified in [section 304A(1)(a) to (g)](#LMS867384) for the purposes of subsection (1A) include, without limitation, any 1 or more additional grounds prescribed by regulations made under [section 418(1)(ja)](#DLM6783988).
+
+**Subpart applies to special assistance**
+
 (2) This subpart applies, so far as applicable and with all necessary modifications, to special assistance granted under a programme approved under [section 100](#DLM6783310) or [101](#DLM6783311).
+
+**Review of, or appeal against, decision on review under subpart**
 
 (3) Rights to seek a review of, or to appeal against, a decision on a review under this subpart are given by the following subparts of [Part 7](#DLM6783925):
 
@@ -5511,6 +5587,49 @@ MSD must, after a claim for a benefit is made (and, if applicable, inquired into
 (4) Subsection (3) is by way of explanation only.
 
 1964 No 136 [ss 81(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [124(2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 304(1) heading: inserted, on 1 July 2023, by [section 32(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825310) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 304(1A) heading: inserted, on 1 July 2023, by [section 32(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825310) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 304(1A): inserted, on 1 July 2023, by [section 32(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825310) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 304(1B) heading: inserted, on 1 July 2023, by [section 32(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825310) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 304(1B): inserted, on 1 July 2023, by [section 32(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825310) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 304(2) heading: inserted, on 1 July 2023, by [section 32(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825310) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 304(3) heading: inserted, on 1 July 2023, by [section 32(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825310) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867384"></a>
+
+#### 304A Grounds for review of whether person’s information share child support payment is or was their weekly income
+
+(1) For the purposes of [section 304(1A)](#DLM6783774), the specified grounds are that MSD is satisfied of all or any of the following:
+
+- (a) the person did not receive all or any of the payment before or on the deemed receipt (as defined in [clause 15D](#LMS867953) of Schedule 3):
+- (b) the person is or was unable to access all or any of the payment for reasons that are or include exceptional circumstances:
+- (c) MSD has charged under [Part 3A](#LMS867964) of Schedule 3 an amount of weekly income that is not the correct amount for reasons that are or include all or any of the following:
+  - (i) the information share is incorrect due to an error by the Commissioner or an officer of the Department (as those terms are defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)):
+  - (ii) the information share is correct but read incorrectly by an automated electronic system:
+  - (iii) the information share is correct but due to a person’s error is inputted incorrectly into a system used by MSD:
+- (d) a person has been incorrectly identified, or not identified, as the proper recipient of the payment (whether that mis- or non-identification was by an automated electronic system or a person):
+- (e) for reasons that are or include a disruption to an automated electronic system, information about the payment is not shared with MSD on the transaction date (as defined in [clause 15C](#LMS867950) of Schedule 3), with the result that the payment is charged as weekly income under [Part 3A](#LMS867964) of Schedule 3 after an affected benefit payment, or other assistance payment, has been made:
+- (f) the person to whom the payment was made has died, and their benefit—
+  - (i) is specified in [section 326(1)(a) to (h)](#DLM6783803); and
+  - (ii) will end, or has ended, under [section 326(2) or (3)](#DLM6783803):
+- (g) any 1 or more additional grounds prescribed, for the purposes of this paragraph, by regulations made under [section 418(1)(ja)](#DLM6783988).
+
+(2) In this section,—
+
+**automated electronic system** means an automated electronic system used under [subpart 5A](#LMS867399)
+
+**disruption**, to an automated electronic system, includes, without limitation, a disruption to disclosure to MSD of all or any information used in or by the system.
+
+<details><summary>Amendment history</summary>
+
+- Section 304A: inserted, on 1 July 2023, by [section 33](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825316) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM6783775"></a>
 
@@ -6515,6 +6634,149 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
 - (b) any other law relating to payment by or under mistake.
 
 1964 No 136 [s 86(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<a id="LMS867399"></a>
+
+### Subpart 5A Use of automated electronic systems in respect of information share child support payments
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5A: inserted, on 1 July 2023, by [section 34](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825327) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867394"></a>
+
+#### 363A Use of automated electronic systems to make decisions, exercise powers, comply with obligations, and take related actions
+
+**MSD may approve use**
+
+(1) MSD may approve the use of an automated electronic system by a specified person to make any decision, exercise any power, comply with any obligation, or take any other related action under any specified provision.
+
+**Meanings of specified person and specified provision**
+
+(2) In this subpart,—
+
+**specified person** means any of the following performing or exercising a duty, function, or power under a specified provision:
+
+- (a) the chief executive of the responsible department:
+- (b) a public service employee, or other person, acting under a delegation (direct or indirect) from that chief executive
+
+**specified provision** has the same meaning as in [clause 11](#DLM6784827) of Schedule 3.
+
+**Specified provision must be about effect of child support income**
+
+(3) The specified provision must be about how an information share child support payment is or affects any person’s assets, income, or other means of any kind (however described), for the purposes of, or for any purpose related to,—
+
+- (a) a benefit; or
+- (b) any other assistance under this Act.
+
+**Requirements for approval**
+
+(4) MSD may approve the use of an automated electronic system only if—
+
+- (a) the system is under the responsible department’s control; and
+- (b) MSD is satisfied that the system has the capacity to make the decision, exercise the power, comply with the obligation, or take the related action with reasonable reliability; and
+- (c) MSD is satisfied that the use of the system is consistent with the approved standard for MSD’s use of automated electronic systems (*see* subsections (5) and (6)); and
+- (d) 1 or more persons are always available, as an alternative, to make the decision, exercise the power, comply with the obligation, or take the related action.
+
+**Approved standard for MSD’s use of automated electronic systems**
+
+(5) MSD must ensure that there is in force at all times after the commencement of this section an approved standard for MSD’s use of automated electronic systems.
+
+(6) The standard, and any amendment, revocation, or replacement of the standard, must be—
+
+- (a) approved by MSD, in consultation with the Privacy Commissioner appointed under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); and
+- (b) reviewed at least once every 3 years; and
+- (c) published in the *Gazette*; and
+- (d) published on an Internet site that—
+  - (i) is maintained by, or on behalf of, the responsible department; and
+  - (ii) is publicly available free of charge.
+
+**Effect of use of approved system**
+
+(7) A decision that is made, a power that is exercised, an obligation that is complied with, or a related action that is taken using an automated electronic system under this section must be treated for all purposes as if it were made, exercised, complied with, or taken (as the case may be) by a specified person authorised or required by the specified provision to make the decision, exercise the power, comply with the obligation, or take the related action.
+
+2018 No 4 [ss 295](4-customs-and-excise-act-2018.md#DLM7039632), [296](4-customs-and-excise-act-2018.md#DLM7039637)
+
+<details><summary>Amendment history</summary>
+
+- Section 363A: inserted, on 1 July 2023, by [section 34](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825327) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867395"></a>
+
+#### 363B Publication of details of arrangements for use of automated electronic systems
+
+(1) MSD must ensure that details of any arrangements to use an automated electronic system, and any variation or revocation of the arrangements, are published as soon as practicable—
+
+- (a) in the *Gazette*; and
+- (b) on an Internet site that—
+  - (i) is maintained by, or on behalf of, the responsible department; and
+  - (ii) is publicly available free of charge.
+
+(2) Those details must identify—
+
+- (a) the relevant decision, power, obligation, or related action to be made, exercised, complied with, or taken under the specified provision; and
+- (b) the automated electronic system that is to make, exercise, comply with, or take that decision, power, obligation, or related action.
+
+(3) The use of an automated electronic system is not made invalid by reason only of a failure to publish details of it or any variation to it as soon as practicable in accordance with subsection (1).
+
+2018 No 4 [s 297](4-customs-and-excise-act-2018.md#DLM7039638)
+
+<details><summary>Amendment history</summary>
+
+- Section 363B: inserted, on 1 July 2023, by [section 34](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825327) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867397"></a>
+
+#### 363C Variation and substitution of decisions made by automated electronic systems
+
+(1) This section applies to a decision made by an automated electronic system (the **relevant decision**).
+
+(2) A specified person may—
+
+- (a) vary, or add to, the terms or conditions of the relevant decision; or
+- (b) substitute a decision for the relevant decision if the specified person is satisfied that the new decision—
+  - (i) could have been made under the same specified provision as the relevant decision; and
+  - (ii) is more favourable to the affected person.
+
+(3) A specified person is not obliged to exercise any power in subsection (2) in respect of the relevant decision.
+
+2018 No 4 [s 298](4-customs-and-excise-act-2018.md#DLM7039639)
+
+<details><summary>Amendment history</summary>
+
+- Section 363C: inserted, on 1 July 2023, by [section 34](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825327) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867398"></a>
+
+#### 363D Appeals and reviews unaffected
+
+**General rule**
+
+(1) A person has the same rights of appeal or right to apply for administrative or judicial review (if any) in relation to a decision made, power exercised, obligation complied with, or other action taken by an automated electronic system as the person would have had if the decision, power, obligation, or other action had been made, exercised, complied with, or taken by a specified person.
+
+**Review under subpart 3 of Part 6 of information share child support payments**
+
+(2) However, this section is subject to [sections 304(1A)](#DLM6783774) and [304A](#LMS867384) (under which MSD may review under subpart 3 of Part 6 whether a person’s information share child support payment is or was all or any of their weekly income under [Part 3A](#LMS867964) of Schedule 3, but only on all or any of the review grounds specified in [section 304A(1)(a) to (g)](#LMS867384)).
+
+**Review grounds include any additional grounds prescribed by regulations**
+
+(3) For the purposes of subsection (2), the review grounds specified in [section 304A(1)(a) to (g)](#LMS867384) include, without limitation, any 1 or more additional grounds prescribed by regulations made under [section 418(1)(ja)](#DLM6783988).
+
+2018 No 4 [s 299](4-customs-and-excise-act-2018.md#DLM7039640)
+
+<details><summary>Amendment history</summary>
+
+- Section 363D: inserted, on 1 July 2023, by [section 34](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825327) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM6783867"></a>
 
@@ -7666,6 +7928,7 @@ This Part contains provisions on the following matters:
 
 **Part 6—Administration**
 
+- (ja) [section 304A(1)(g)](#LMS867384) (additional grounds for review of whether person’s information share child support payment is or was all or any of their weekly income):
 - (k) [sections 341(1) and (3)(d)](#DLM6783826) and [342(1)(b)](#DLM6783829) (which relate to youth support payments):
 - (l) [section 344(2)](#DLM6783831) (young person beneficiaries may elect money management):
 - (m) [section 373(1)(a)(ii) and (b)](#DLM6783883) (administration service providers: contracts):
@@ -7673,6 +7936,7 @@ This Part contains provisions on the following matters:
 
 **Schedules**
 
+- (na) paragraph (j) of the definition of general provisions child support payment in [Schedule 2](#DLM6784375) (additional kinds of payments that are general provisions child support payments):
 - (o) [clause 11](#DLM6784827) of Schedule 3, definition of appropriate number of weeks, paragraph (b) (calculation of income: interpretation):
 - (p) [clause 10(3)](#DLM6784919) of Schedule 6 (code of conduct: relationship with [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) code of practice):
 - (q) [clause 20(2)](#DLM6784936) of Schedule 6 (disclosure of information about people to whom service provider’s contract applies).
@@ -7698,6 +7962,8 @@ This Part contains provisions on the following matters:
 <details><summary>Amendment history</summary>
 
 - Section 418(1)(i): repealed, on 1 April 2020, by [section 7](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206292) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Subpart 418(1)(ja): inserted, on 1 July 2023, by [section 35(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825329) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Subpart 418(1)(na): inserted, on 1 July 2023, by [section 35(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825329) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 418(1)(p): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 418(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -9093,12 +9359,6 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 1964 No 136 [s 61H(1), (1A), (2), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Schedule 32, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-2024-07-01
-
-[Social Security (Rates of Benefits and Allowances) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md)
-
-This order must be confirmed by an Act of Parliament before the close of 30 June 2024. If it is not confirmed, it will be revoked on the close of that date.
-
 **Example**
 
 |  |  |  |
@@ -9918,7 +10178,7 @@ Approvals of activities, if given under [section 123B](https://github.com/joshmc
 
 (2) Appeals begun under [section 12K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and not withdrawn or finally determined at the changeover must be completed under [subpart 3](#DLM6783937) of Part 7.
 
-(3) Every appeal authority established by or under [section 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [12D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and existing at the changeover continues as if it were established by or under Schedule 8.
+(3) Every appeal authority established by or under [section 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [12D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and existing at the changeover continues as if it were established by or under [Schedule 8](#DLM6784949).
 
 (4) Despite subclause (3), members of a special appeal authority under [section 12D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 who hold office at the changeover—
 
@@ -10716,6 +10976,164 @@ The amendments apply, after the commencement, only to—
 
 </details>
 
+<a id="LMS867533"></a>
+
+## Part 9 Provisions relating to Child Support (Pass On) Acts Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 9: inserted, on 1 July 2023, by [section 36(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825331) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867525"></a>
+
+#### 95 Application of amendments
+
+(1) In this clause,—
+
+**amendments** means the amendments made to this Act by [subpart 1](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825425) of Part 2 of the Child Support (Pass On) Acts Amendment Act 2023
+
+**formula assessment** has the meaning in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991.
+
+(2) The amendments apply only to—
+
+- (a) use on or after 1 July 2023 of automated electronic systems to make decisions, exercise powers, comply with obligations, and take related actions; and
+- (b) income based on child support in respect of a period (whether all, or any part, of a child support year) that starts on or after 1 July 2023; and
+- (c) abatement on or after 1 July 2023 of youth payment or young parent payment.
+
+(3) The child support referred to in subclause (2)(b) includes, but is not limited to, child support under a formula assessment or a voluntary agreement or an order of a court made or entered into before 1 July 2023.
+
+(4) Child support in respect of a period (whether all, or any part, of a child support year) that starts before 1 July 2023 is subject to this Act as in force at the relevant time before 1 July 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 95: inserted, on 1 July 2023, by [section 36(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825331) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867530"></a>
+
+#### 96 MSD must exclude as income specified child support notified to MSD
+
+(1) In this clause,—
+
+**changeover**, for a person, means—
+
+- (a) the start of 31 July 2023, if the person is in receipt of a benefit or other assistance payable in instalments of 1 week’s benefit or other assistance; or
+- (b) the start of 2 August 2023, if the person is in receipt of a benefit or other assistance payable in instalments of 2 weeks’ benefit or other assistance
+
+**income**, of a person, means income of the person for the purposes of this Act.
+
+(2) This clause applies to child support that is money received by a person if—
+
+- (a) MSD is notified of the person’s receipt of the child support (for example, as a change of circumstances notified under [section 113](#DLM6783340)) before 1 July 2023; and
+- (b) the child support is income of the person for a period or periods before 1 July 2023; and
+- (c) MSD expects the child support to continue to be received by the person for a period or periods on or after 1 July 2023; and
+- (d) MSD would, if this clause had not been enacted, also treat the child support as income of the person for a period or periods on or after the changeover.
+
+(3) MSD must, after the changeover, treat the child support as if it were not the person’s income after the changeover.
+
+(4) MSD must remove, from MSD records of the person’s income, child support treated by MSD under this clause as if it were not the person’s income after the changeover.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 96: inserted, on 1 July 2023, by [section 36(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825331) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867531"></a>
+
+#### 97 MSD must ensure beneficiary’s allowable costs for temporary additional support or special benefit during specified period include certain child support liability
+
+(1) This clause applies if, on or after 1 July 2023 and before or on 29 September 2023, MSD becomes aware in any way, from information made available to MSD by or on behalf of the beneficiary, that—
+
+- (a) a beneficiary was receiving, for all or any of that period, a benefit that is—
+  - (i) temporary additional support; or
+  - (ii) a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as that section is saved by [clause 19](#DLM6784319) of this schedule); and
+- (b) the beneficiary’s allowable costs for that benefit did not include, but should have included, at all or any times during that period, child support required to be paid by them for the week or weeks concerned under a formula assessment under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150).
+
+(2) MSD must review under [section 304](#DLM6783774) whether, for the reason specified in subclause (1)(b), the beneficiary was not entitled to receive that benefit, or the rate of that benefit, that was paid to the beneficiary for all or any of that period.
+
+(3) If satisfied because of the review that the beneficiary’s allowable costs for that benefit did not include, but should have included, at all or any times during that period, child support of the kind referred to in subclause (1)(b), MSD must—
+
+- (a) ensure that the beneficiary’s relevant allowable costs for that benefit include that support from the later of 1 July 2023 or when that support started; and
+- (b) suspend, cancel, or vary the rate of that benefit accordingly from a date that is within that period and that MSD reasonably determines.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 97: inserted, on 1 July 2023, by [section 36(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825331) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867532"></a>
+
+#### 98 Regulations for transitional and savings purposes
+
+**Power to make regulations on recommendation of relevant Minister**
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the relevant Minister, make regulations prescribing transitional provisions, savings provisions, or both, related to amendments made by the [Child Support (Pass On) Acts Amendment Act 2023](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825219) to the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), this Act, or the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427).
+
+**Regulations must be for specified transitional or savings purposes**
+
+(2) The regulations must be for either or both of the following purposes:
+
+- (a) facilitating, or ensuring the orderliness of, the transition to those amendments being brought into operation:
+- (b) ensuring that existing rights or obligations continue as part of, or despite, that transition.
+
+**Requirements for recommendation of relevant Minister**
+
+(3) The relevant Minister who may recommend the making of regulations made under subclause (1) is—
+
+- (a) the Minister (as defined in [Schedule 2](#DLM6784375) for provisions of this Act), to the extent that the regulations relate to amendments made to provisions of this Act:
+- (b) the Minister of Revenue, to the extent that the regulations relate to amendments made to the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
+- (c) the Minister of Housing, to the extent that the regulations relate to amendments made to the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427).
+
+(4) The relevant Minister must not recommend the making of regulations made under subclause (1) unless satisfied that those regulations—
+
+- (a) are reasonably necessary for either or both of the purposes in subclause (2)(a) and (b); and
+- (b) are consistent with the purposes of those amendments.
+
+**Provisions prescribed may be in addition to or instead of specified clauses**
+
+(5) The transitional provisions or savings provisions prescribed by regulations made under subclause (1) may be provisions in addition to or instead of all or any of the following clauses:
+
+- (a) [clauses 29 to 31](../1991/142-child-support-act-1991.md#LMS867085) of Schedule 1 of the Child Support Act 1991 as inserted by the [Child Support (Pass On) Acts Amendment Act 2023](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825219):
+- (b) [clauses 95 to 97](#LMS867525) of this Part of this schedule of this Act as inserted by the [Child Support (Pass On) Acts Amendment Act 2023](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825219):
+- (c) [clause 22](../1992/76-housing-restructuring-act-1992.md#LMS867200) of Schedule 4 of the Public and Community Housing Management Act 1992 as inserted by the [Child Support (Pass On) Acts Amendment Act 2023](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825219).
+
+**What prescribed transitional provisions or savings provisions may do**
+
+(6) The transitional provisions or savings provisions prescribed by regulations made under subclause (1) may do all or any of the following:
+
+- (a) provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions (including definitions) of the relevant Act amended do not apply, or apply with modifications or additions:
+- (b) provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions repealed, amended, or revoked by those amendments are to continue to apply, or apply with modifications or additions, as if they had not been repealed, amended, or revoked:
+- (c) provide for any other matter necessary for either or both of the purposes in subclause (2)(a) and (b).
+
+**Secondary legislation**
+
+(7) Regulations under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Power ends at, and any regulations made are revoked at, start of 1 July 2026**
+
+(8) Regulations made under this clause cannot be made after, and are revoked by this clause at, the start of 1 July 2026.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 98: inserted, on 1 July 2023, by [section 36(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825331) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -10785,6 +11203,8 @@ In this Act, unless the context otherwise requires,—
 - (b) until the commencement of the first regulations made under that section, refer to the terms defined in clause 8 of [Part 7](#DLM6784877) of Schedule 4
 
 **assessable estate** is defined in [section 90(2)](#DLM6783287) for the purposes of [subpart 15](#DLM6783286) of Part 2 (funeral grants)
+
+**automated electronic system** is defined in [section 304A](#LMS867384) for the purposes of that section
 
 **average ordinary time weekly earnings** is defined in [section 452A(6)](#LMS209600) for the purposes of section 452A
 
@@ -10877,7 +11297,25 @@ In this Act, unless the context otherwise requires,—
 - (b) is defined in [section 32(4)](#LMS6632) for the purposes of section 32 (sole parent support: situation of split care); and
 - (c) is defined in [section 90(2)](#DLM6783287) for the purposes of [subpart 15](#DLM6783286) of Part 2 (funeral grants)
 
+**child support** has the meaning given to it in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991
+
+**child support debt recovery by reduced further payments of child support**, for a person who owes an amount of child support as a debt due to the Crown, means any recovery of the amount of the debt due to the Crown—
+
+- (a) under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
+- (b) by reduced further payments of child support that the person is entitled to receive (for example, under [section 151(3)](../1991/142-child-support-act-1991.md#DLM256544) or [151AA(8)](../1991/142-child-support-act-1991.md#DLM6803455) of that Act)
+
+**child support deduction**, for a receiving carer who is a UCB beneficiary, means any money received by the Commissioner of Inland Revenue by way of child support that is not required to be paid to the receiving carer under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) because that money is a deduction made under [section 142(2)(c)](../1991/142-child-support-act-1991.md#DLM256508) or [143(3)(c)](../1991/142-child-support-act-1991.md#DLM256521) of that Act
+
+**child support excess payment**, for a receiving carer who is a UCB beneficiary, means a payment to that receiving carer that is—
+
+- (a) money received by the Commissioner of Inland Revenue by way of child support and that is required to be paid to the receiving carer under [section 142(2)(d)](../1991/142-child-support-act-1991.md#DLM256508) of the Child Support Act 1991; or
+- (b) a mixed child support payment
+
+**child support year** has the same meaning as in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991
+
 **child with a serious disability** is defined in [section 79](#DLM6783270) for the purposes of [subpart 13](#DLM6783266) of Part 2
+
+**Commissioner of Inland Revenue** means the Commissioner of Inland Revenue as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
 **community spouse or partner**,—
 
@@ -10939,6 +11377,8 @@ In this Act, unless the context otherwise requires,—
 - (b) the Accident Compensation Corporation (continued by [section 259](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103134) of the Accident Compensation Act 2001) or an accredited employer (as defined in [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of that Act) in respect of weekly compensation payable to the debtor under that Act:
 - (c) a department (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020) or an interdepartmental venture (as defined in section 5 of that Act) in respect of salary or wages payable to a debtor as an employee of the department or interdepartmental venture
 
+**deemed receipt**, of an information share child support payment, has the meaning given to it in [clause 15D](#LMS867953) of Schedule 3
+
 **de facto partner** and **de facto relationship** have the same meanings as in [sections 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) and [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999
 
 **dependent child**,—
@@ -10957,6 +11397,8 @@ In this Act, unless the context otherwise requires,—
 - (b) for the purposes of clause 1(a) and (b) of [Part 8](#LMS4728) of Schedule 4 (rates of winter energy payment), has the meaning given to it by clause 2 of Part 8 of Schedule 4
 
 **disability** is defined in [section 84](#DLM6783278) for the purposes of [subpart 14](#DLM6783277) of Part 2
+
+**disruption**, to an automated electronic system, is defined in [section 304A](#LMS867384) for the purposes of that section
 
 **document** means any of the following:
 
@@ -11036,6 +11478,13 @@ In this Act, unless the context otherwise requires,—
 
 **friendly society** means a friendly society, or a friendly society’s branch, registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731)
 
+**foreign child support payment**, for a person, and in relation to a country or territory outside New Zealand, means a payment that is—
+
+- (a) made to the person; and
+- (b) required under the laws of the country or territory; and
+- (c) of the same nature as child support; and
+- (d) the subject of an agreement (as defined in [section 214](../1991/142-child-support-act-1991.md#DLM257090) of the Child Support Act 1991) made between the government of the country or territory and the Government of New Zealand
+
 **full employment** or **full-time employment**, in relation to any person, means—
 
 - (a) employment under a contract of service or an apprenticeship, and that requires the person to work, whether on time or piece rates, no less than an average of 30 hours each week; or
@@ -11060,6 +11509,26 @@ In this Act, unless the context otherwise requires,—
   - (i) the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350); or
   - (ii) corresponding replacement regulations made under all or any of [sections 645](../2020/38-education-and-training-act-2020.md#LMS202230) and [646](../2020/38-education-and-training-act-2020.md#LMS202236) and [clause 3](../2020/38-education-and-training-act-2020.md#LMS276101) of Schedule 9 of the Education and Training Act 2020; or
 - (b) who, during an academic year that has just ended or is about to end, was so enrolled, and who intends to so enrol in the next academic year
+
+**general provisions child support payment**, for the purposes of this Act (for example, in [clause 7A(6)](#LMS867819) of Schedule 3), and for a person, means a payment that is money received by the person that is child support and that is all or any of the following:
+
+- (a) paid to the person in a manner other than by direct credit to a bank account nominated by the person under [section 148](../1991/142-child-support-act-1991.md#DLM256538) of the Child Support Act 1991:
+- (b) paid to the person when, and only to the extent that, the benefit, or other assistance under this Act, that the person is receiving is—
+  - (i) payable before the time of MSD’s decision to grant the benefit or other assistance under this Act; and
+  - (ii) subject to testing based on any person’s assets, income, or other means of any kind (however described):
+- (c) a child support excess payment (which includes, without limitation, a mixed child support payment):
+- (d) a payment made under [section 143(2)(b) or (3)(d)](../1991/142-child-support-act-1991.md#DLM256521) of the Child Support Act 1991:
+- (e) a payment made under an order made by the Family Court under [section 109](../1991/142-child-support-act-1991.md#DLM255362) of the Child Support Act 1991 (orders for provision of child support in form of lump sum):
+- (f) a foreign child support payment:
+- (g) a payment made to a receiving carer who is a person being paid, while that person is absent from New Zealand, a benefit that is any of the following:
+  - (i) New Zealand superannuation being paid overseas under [section 26](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001 (*see* [section 29(4A)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114266) of that Act):
+  - (ii) New Zealand superannuation payable to a person resident in a specified Pacific country under [section 31](../2001/84-new-zealand-superannuation-act-2001.md#DLM114270) of the New Zealand Superannuation and Retirement Income Act 2001 (*see* [section 35(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114279) of that Act):
+  - (iii) a veteran’s pension being paid overseas under [section 182](../2014/56-veterans-support-act-2014.md#DLM5650812) of the Veterans’ Support Act 2014 (*see* [section 189(3)](../2014/56-veterans-support-act-2014.md#DLM5537702) of that Act):
+  - (iv) a veteran’s pension payable to a person resident in a specified Pacific country under [section 191](../2014/56-veterans-support-act-2014.md#DLM5537707) of the Veterans’ Support Act 2014 (see [section 195(2)](../2014/56-veterans-support-act-2014.md#DLM5537718) of that Act):
+  - (v) a benefit payable under any reciprocity agreement with another country adopted by an order made under [section 380](#DLM6783894):
+- (h) a payment after 30 June 2023 of child support in respect of a period (whether all, or any part, of a child support year) before 1 July 2023:
+- (i) a payment that is not disclosed to MSD under a specified approved information sharing agreement (as that term is defined in this schedule):
+- (j) a child support payment of any other kind that is specified for the purposes of this paragraph by regulations made under [section 418(1)(na)](#DLM6783988)
 
 **goods or services**, in [sections 339](#DLM6783824), [341](#DLM6783826), [366 to 372](#DLM6783873), and [442](#DLM6784014), [clause 41(7)](#DLM6784343) of Schedule 1, and this schedule, includes goods and services
 
@@ -11143,6 +11612,11 @@ In this Act, unless the context otherwise requires,—
 
 **Income Test 4** means that the applicable rate of benefit must be reduced by 35 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $160 a week
 
+**information share child support payment**, for the purposes of this Act (for example, in [clause 7A(5)](#LMS867819) of Schedule 3), and for a person, means a payment that is—
+
+- (a) money received by the person that is child support; and
+- (b) not a general provisions child support payment (as that term is defined in this schedule)
+
 **institution for the treatment of alcoholism or drug addiction** is defined in [section 208(3)](#DLM6783550) for the purposes of section 208(1)
 
 **institutional care** is defined in [section 40(3)](#DLM6783188) for the purposes of [subpart 4](#DLM6783173) of Part 2 (supported living payment)
@@ -11150,6 +11624,8 @@ In this Act, unless the context otherwise requires,—
 **job-search activity** means an activity undertaken by a work-tested beneficiary for the purpose of seeking or obtaining employment
 
 **lawyer** is defined in [clause 4(7)](#DLM6784905) of Schedule 6 for the purposes of clauses 4 and [9](#DLM6784917) of Schedule 6
+
+**liable parent** has the same meaning as in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991
 
 **living with a parent** is defined in clause 8 of, for the purposes of clause 1(a)(i) of, [Part 1](#DLM6784850) of Schedule 4 (rates of jobseeker support)
 
@@ -11172,6 +11648,18 @@ In this Act, unless the context otherwise requires,—
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister**, for the provisions of this Act, means (except so far as any other enactment overrides this definition) the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions
+
+**mixed child support payment**, made to a receiving carer who is a UCB beneficiary, means money received by the receiving carer that is child support if—
+
+- (a) the receiving carer is—
+  - (i) a UCB beneficiary for a child or children (the **UCB child or children**); and
+  - (ii) caring for 1 or more children for each of whom an unsupported child’s benefit is not payable (the **non-UCB child or children**); and
+- (b) the same liable parent is liable to pay the receiving carer child support for both of the following:
+  - (i) the UCB child or children:
+  - (ii) the non-UCB child or children; and
+- (c) the child support is from that liable parent, and may be child support for 1 or both of the following:
+  - (i) the UCB child or children:
+  - (ii) the non-UCB child or children
 
 **money management manner of payment**, in relation to payment of a benefit, means a manner of payment, prescribed in regulations made under [section 418(1)(k)](#DLM6783988), that is designed to assist certain young people to manage their money effectively
 
@@ -11225,6 +11713,11 @@ In this Act, unless the context otherwise requires,—
 
 - (a) is defined in [section 210](#DLM6783557) for the purposes of [section 209](#DLM6783555); and
 - (b) is defined in [section 214](#DLM6783568) for the purposes of [section 213](#DLM6783566)
+
+**offset child support payment**, for a person, means an amount of child support that another person is liable to pay to the person, but that is not paid, or required to be paid, to the person because—
+
+- (a) the amount is offset under [section 152B](../1991/142-child-support-act-1991.md#DLM6439592) of the Child Support Act 1991; and
+- (b) the offsetting of the amount has not been reversed
 
 **open employment** means employment that is—
 
@@ -11338,6 +11831,8 @@ In this Act, unless the context otherwise requires,—
 
 **reasonable cause** is defined in [clause 9(2)](#DLM6784917) of Schedule 6 for the purposes of clause 9(1)(b) of Schedule 6
 
+**receiving carer** has the same meaning as in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991
+
 **reciprocity agreement** is defined in [section 382](#DLM6783897) for the purposes of [subpart 7](#DLM6783202) of Part 6
 
 **recognised voluntary work** means work—
@@ -11430,7 +11925,12 @@ In this Act, unless the context otherwise requires,—
 
 **specified abatement exemptions** is defined in [section 17A](#LMS789869) for the purposes of that section (which is a guide to specified abatement exemptions)
 
-**specified beneficiary** is defined in [section 169](#DLM6783446) for the purposes of sections [164 to 167](#DLM6783433), [268](#DLM6783696), and [344(3)(a)](#DLM6783831)
+**specified approved information sharing agreement**, for the purposes of [section 113(4)](#DLM6783340) and of the definitions in this schedule of information share child support payment and general provisions child support payment, means an approved information sharing agreement (as defined in [section 138](../2020/31-privacy-act-2020.md#LMS23568) of the Privacy Act 2020) between—
+
+- (a) the Inland Revenue Department (as the department responsible for the administration of the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)); and
+- (b) the responsible department (as the department responsible for the administration of provisions of this Act)
+
+**specified beneficiary** is defined in [section 169](#DLM6783446) for the purposes of [sections 164 to 167](#DLM6783433), [268](#DLM6783696), and [344(3)(a)](#DLM6783831)
 
 **specified benefit**—
 
@@ -11442,10 +11942,15 @@ In this Act, unless the context otherwise requires,—
 
 **specified offence** is defined in [section 291(5)](#DLM6783751) for the purposes of section 291(4)(b)
 
+**specified person** is defined in [section 363A(2)](#LMS867394) for the purposes of [subpart 5A](#LMS867399) of Part 6
+
 **specified provision**,—
 
 - (a) in relation to a source deduction payment, is defined in [section 349](#DLM6783836) for the purposes of [sections 349](#DLM6783836), [350](#DLM6783843), [351](#DLM6783844), and [352](#DLM6783845); and
-- (b) in relation to a reference to income for a period, is defined in [clause 11](#DLM6784827) of Schedule 3 for the purposes of [clauses 12 to 14](#DLM6784832) of Schedule 3
+- (b) in relation to use of automated electronic systems to make decisions, exercise powers, comply with obligations, and take related actions, is defined in [section 363A(2)](#LMS867394) for the purposes of [subpart 5A](#LMS867399) of Part 6; and
+- (c) in relation to a reference to income for a period,—
+  - (i) is defined in [clause 11](#DLM6784827) of Schedule 3 for the purposes of [clauses 12 to 14](#DLM6784832) of Schedule 3; and
+  - (ii) is defined in [clause 15C](#LMS867950) of Schedule 3 for the purposes of [Part 3A](#LMS867964) of Schedule 3
 
 **specified termination payments** means any of the following payments that a person receives in relation to the termination of the person’s employment:
 
@@ -11499,6 +12004,8 @@ In this Act, unless the context otherwise requires,—
 - (b) is defined in [section 268](#DLM6783696) for the purposes of [subpart 3](#DLM6783694) of Part 5
 
 **trust account** is defined in [clause 4(7)](#DLM6784905) of Schedule 6 for the purposes of clause 4 of Schedule 6
+
+**UCB beneficiary** has the same meaning as in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991
 
 **union** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
 
@@ -11608,14 +12115,25 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 **automated electronic system**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **average ordinary time weekly earnings**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **child support**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **child support debt recovery by reduced further payments of child support**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **child support deduction**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **child support excess payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **child support year**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **Commissioner of Inland Revenue**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **community spouse or partner**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Schedule 2 **COVID-19 income relief payment**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **COVID-19 Income Relief Payment Programme**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **debtor’s payer** paragraph (c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 2 **deemed receipt**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **disruption**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **earner levies**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **financially independent** paragraph (b)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 2 **foreign child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **full-time student** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 2 **general provisions child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **hospital** paragraph (b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 **incentive payment**: amended, on 6 June 2019, by [section 11(2)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **Income Test 1** paragraph (a): amended, on 1 April 2021, by [clause 3(1)(a)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
@@ -11630,17 +12148,27 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **Income Test 4**: amended, on 1 April 2021, by [clause 3(7)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 - Schedule 2 **income-tested benefit**: repealed, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 2 **information-matching programme**: repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Schedule 2 **information share child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **liable parent**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **main benefit under this Act** or **main benefit**: replaced, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 2 **mixed child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 2 **offset child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **principal temporary caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Schedule 2 **receiving carer**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **residential care services** paragraph (g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **specified abatement exemptions**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Schedule 2 **specified approved information sharing agreement**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified benefit** paragraph (aa): inserted, on 9 November 2020, by [section 42(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242839) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Schedule 2 **specified person**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **specified provision** paragraph (b): replaced, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **specified provision** paragraph (c): inserted, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **standard tax**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **temporary OB or UCB caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Schedule 2 **UCB beneficiary**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **working day** paragraph (a)(i): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
@@ -11662,10 +12190,19 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 This schedule contains provisions on the following matters:
 
 - (a) the ranking of income provisions in and outside this schedule:
-- (b) what, for the purposes of this Act, is income:
-- (c) how income is calculated:
+- (b) what, for the purposes of this Act, is income (including an overview of how child support may be income for the purposes of this Act):
+- (c) general provisions on how income is calculated:
+- (ca) special provisions on how weekly income is calculated if that income is information share child support payments:
 - (d) what may happen if an applicant for a benefit deprives the applicant of income, property, or both:
 - (e) how insurance payments to or for a person affect liabilities for the purposes of various benefits.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1(b): replaced, on 1 July 2023, by [section 38](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825372) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 1(c): replaced, on 1 July 2023, by [section 38](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825372) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 1(ca): inserted, on 1 July 2023, by [section 38](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825372) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM6784815"></a>
 
@@ -11766,11 +12303,76 @@ A person’s income includes the following payments made to the person:
 
 1964 No 136 [s 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of income, paragraph (e)
 
+<a id="LMS867819"></a>
+
+#### 7A Overview of how child support may be income
+
+**Interests acquired**
+
+(1) Under [clause 8(m)](#DLM6784823), child support that is an interest acquired by a person (rather than money received by (a payment made to) a person) is not income of the person. Examples are—
+
+- (a) an interest acquired that is an offset child support payment; or
+- (b) an interest acquired by way of any child support debt recovery by reduced further payments of child support.
+
+**Deductions**
+
+(2) Under [clause 8(n)](#DLM6784823), child support that is a child support deduction for a receiving carer who is a UCB beneficiary is not income of that person.
+
+**Money received (payments)**
+
+(3) Child support that is money received by a person is income of the person for the purposes of this Act unless it is—
+
+**Court-ordered lump sums MSD determines are capital are not income**
+
+- (a) a payment that is ordered by the Family Court under [section 109](../1991/142-child-support-act-1991.md#DLM255362) of the Child Support Act 1991 (orders for provision of child support in form of lump sum) and that MSD determines, under [clause 3(b)](#DLM6784817) of this schedule, is an interest in capital received or acquired by the person; or
+
+**Child support excess payments are not income**
+
+- (b) a child support excess payment (which includes, without limitation, a mixed child support payment) that, under [clause 8(na)](#DLM6784823), is not income of the person; or
+
+**Payments covered by income exemption regulations are not income**
+
+- (c) a payment that, under [clause 9](#DLM6784824) and income exemption regulations made under [section 422](#DLM6783992), is not income of the person.
+
+(4) A child support payment is 1 of the following (as defined in [Schedule 2](#DLM6784375))—
+
+- (a) an information share child support payment; or
+- (b) a general provisions child support payment.
+
+**How information share child support payments are charged as income**
+
+(5) An information share child support payment that is income is subject to—
+
+- (a) general annual income provisions in [Part 3](#DLM6784826) of this schedule (*see* [clauses 12](#DLM6784832) and [14](#DLM6784834) (how annual income is calculated)); and
+- (b) special weekly income provisions in [Part 3A](#LMS867964) of this schedule.
+
+**How general provisions child support payments are charged as income**
+
+(6) A general provisions child support payment that is income is subject to—
+
+- (a) general annual income provisions in [Part 3](#DLM6784826) of this schedule (*see* [clauses 12](#DLM6784832) and [14](#DLM6784834) (how annual income is calculated)); and
+- (b) general weekly income provisions in [Part 3](#DLM6784826) of this schedule (*see* [clauses 13](#DLM6784833) and [14](#DLM6784834) (how weekly income is calculated)).
+
+**Special provisions about cash assets or income for particular purposes**
+
+(7) This overview is about income for the purposes of the Act, and so does not affect special provisions about cash assets or income for particular purposes, for example,—
+
+- (a) accommodation supplement (*see* regulations made under [section 423](#DLM6783993)):
+- (b) childcare assistance (*see* regulations made under [section 424](#DLM6783994)):
+- (c) temporary additional support (*see* regulations made under [section 428](#DLM6783998)):
+- (d) a benefit’s stand-down period (*see* regulations made under [section 440](#DLM6784012)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 7A: inserted, on 1 July 2023, by [section 39](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825374) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
 <a id="DLM6784823"></a>
 
-#### 8 Income excludes specified benefits, etc
+#### 8 Income excludes specified benefits, payments, interests acquired, etc
 
-A person’s income excludes the following payments:
+A person’s income excludes the following amounts or payments:
 
 - (a) any benefit, grant, allowance, or concession received by the person under this Act, [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014, or [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001:
 - (b) any pension or allowance (other than weekly income compensation or weekly compensation) under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) received by any person because of the person’s own disablement:
@@ -11781,15 +12383,18 @@ A person’s income excludes the following payments:
 - (g) a participation allowance received by the person:
 - (h) any money paid in respect of any military decoration and received by the person as a recipient of that decoration:
 - (i) any money received by the person by way of an independence allowance under section 54 of the Accident Rehabilitation and Compensation Insurance Act 1992 or Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, or any impairment lump sum received under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001:
-- (j) any money received by the person under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) in respect of the care of a child or young person (as those terms are defined in that Act), including financial assistance received by a young person (including a young adult), a caregiver, or other person under section 386AAG or 386B of that Act:
+- (j) any money received by the person under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) in respect of the care of a child or young person (as those terms are defined in that Act), including financial assistance received by a young person (including a young adult), a caregiver, or other person under [section 386AAG](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of that Act:
 - (k) any income-related rent (within the meaning of the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427)):
 - (l) any tax credit or amount received by the person under—
   - (i) [subparts MA to MG](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
   - (ii) [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004; or
   - (iii) subpart KD of the Income Tax Act 1994; or
   - (iv) Part 11A of the Income Tax Act 1976:
-- (m) any money received by the Commissioner of Inland Revenue by way of child support which is not required to be paid to the person under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
-- (n) any money received by the Commissioner of Inland Revenue by way of child support which is paid to the person under [section 142](../1991/142-child-support-act-1991.md#DLM256508) of the Child Support Act 1991:
+- (m) child support that is an interest acquired by the person, for example,—
+  - (i) an interest acquired that is an offset child support payment; or
+  - (ii) an interest acquired by way of child support debt recovery by reduced further payments of child support:
+- (n) a child support deduction for a receiving carer who is a UCB beneficiary:
+- (na) a child support excess payment (which includes, without limitation, a mixed child support payment):
 - (o) any amount of output tax charged in respect of a supply of goods and services made by that person:
 - (p) any amount of goods and services tax payable by the Commissioner of Inland Revenue to that person.
 
@@ -11797,8 +12402,13 @@ A person’s income excludes the following payments:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 8 heading: replaced, on 1 July 2023, by [section 40(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8: amended, on 1 July 2023, by [section 40(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 3 clause 8(a): amended, on 11 February 2021, by [clause 80(3)](#LMS353711) of Schedule 1.
 - Schedule 3 clause 8(k): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Schedule 3 clause 8(m): replaced, on 1 July 2023, by [section 40(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(n): replaced, on 1 July 2023, by [section 40(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(na): inserted, on 1 July 2023, by [section 40(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -11840,7 +12450,13 @@ In considering, in respect of a person, whether a payment, credit, or service is
 
 <a id="DLM6784826"></a>
 
-## Part 3 Calculation of income
+## Part 3 General provisions on calculation of income
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 heading: amended, on 1 July 2023, by [section 41](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825376) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM6784827"></a>
 
@@ -11853,7 +12469,7 @@ In [clauses 12 to 14](#DLM6784832),—
 - (a) must not exceed 52; and
 - (b) is specified, for the benefit concerned, in regulations made under [section 418(1)(o)](#DLM6783988)
 
-**specified provision** means a provision that is all or a portion of all or any of the following:
+**specified provision** means a provision that is all or a portion of legislation in or made under all or any of the following:
 
 - (a) this Act (for example, a schedule of this Act):
 - (b) the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
@@ -11861,19 +12477,34 @@ In [clauses 12 to 14](#DLM6784832),—
 
 1964 No 136 [s 64(1), (2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 11 **specified provision**: amended, on 1 July 2023, by [section 42](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825379) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
 <a id="DLM6784832"></a>
 
-#### 12 How annual income calculated
+#### 12 How annual income is calculated
 
 (1) A person’s annual income, for the rate of benefit, or as referred to in a specified provision, is (unless the context otherwise requires) the person’s estimated income for the 52 weeks commencing on the date on which the benefit (if granted, or regranted) will commence.
 
 (2) The estimated annual income for the 52 weeks specified in subclause (1) is an amount equal to the income received by the person for the 52 weeks ending on the day preceding the date on which the benefit, if granted or regranted, will commence as MSD determines.
 
+(3) The income received by the person for the 52 weeks specified in subclause (2) is or includes any information share child support payment that is charged as weekly income of the person under [Part 3A](#LMS867964) of this schedule for all or any of those weeks.
+
 1964 No 136 [s 64(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 12 heading: replaced, on 1 July 2023, by [section 43(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825380) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 12(3): inserted, on 1 July 2023, by [section 43(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825380) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM6784833"></a>
 
-#### 13 How weekly income calculated
+#### 13 How weekly income is calculated: general
 
 (1) A person’s weekly income, for the rate of benefit, or as referred to in a specified provision, is (unless the context otherwise requires) the person’s weekly income calculated by dividing the person’s total income over the appropriate number of weeks by that number of weeks.
 
@@ -11885,7 +12516,16 @@ In [clauses 12 to 14](#DLM6784832),—
 
 (3) MSD’s determination under subclause (2) is not limited to, or by, the exact time or times of the relevant earning, entitlement, receipt, acquisition, payment, provision, or supply, referred to in subclause (2)(a) to (c).
 
+(4) Nothing in this clause applies to any information share child support payment (*see* [Part 3A](#LMS867964) of this schedule).
+
 1964 No 136 [s 64(2A), (2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 13 heading: replaced, on 1 July 2023, by [section 44(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825381) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 13(4): inserted, on 1 July 2023, by [section 44(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825381) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM6784834"></a>
 
@@ -11915,6 +12555,8 @@ The estimated income for the period for which the calculation under [clause 12(1
     - (C) a director, a shareholder, and an employee:
   - (vi) people otherwise engaged in business or trade; and
 - (b) prescribing the circumstances in which those rules apply.
+
+(1A) However, neither subclause (1) nor rules made under subclause (1) apply to any information share child support payment (*see* [Part 3A](#LMS867964) of this schedule).
 
 (2) Rules made under subclause (1) may prescribe for the purposes of this Act all or any of the following:
 
@@ -11963,7 +12605,355 @@ The estimated income for the period for which the calculation under [clause 12(1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 15(1A): inserted, on 1 July 2023, by [section 45](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825382) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 3 clause 15(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS867964"></a>
+
+## Part 3A Special provisions on calculation of weekly income that is information share child support payment
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3A: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+### How payment is charged as weekly income
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867933"></a>
+
+#### 15A How payment is charged as weekly income
+
+**What this Part does**
+
+(1) This Part sets out how a person’s information share child support payment is all or any of their weekly income—
+
+- (a) for the rate of benefit; or
+- (b) for a specified provision (as defined in [clause 15C](#LMS867950)).
+
+**Key steps in charging payment as weekly income**
+
+(2) The key steps in charging the payment as weekly income are as follows:
+
+- (a) the payment is taken to be received at deemed receipt:
+- (b) deemed receipt is used to identify when income charging starts and ends:
+- (c) the payment amount is divided by the number of weeks the payment is charged to produce equal amounts of weekly income for each of those weeks.
+
+**Exceptions**
+
+(3) Under the exception in [clause 15H](#LMS867962) (terminal benefit), which applies when the person has died, and their benefit will end, or has ended, under [section 326(2) or (3)](#DLM6783803), the payment is not charged as the person’s weekly income.
+
+(4) Under the exception in [clause 15I](#LMS867963) (transfer to new benefit paid in different instalments), MSD may charge the payment amount—
+
+- (a) as income for other weeks; and
+- (b) as equal or unequal amounts of weekly income for each of those other weeks.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15A: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867934"></a>
+
+#### 15B Effect of non-payment of benefit or other assistance
+
+**Part applies even if benefit or other assistance not payable**
+
+(1) This Part applies to a person and an income-charging period even if the person’s benefit or other assistance under this Act is not payable at all or any of the following times:
+
+- (a) at or after the time of disclosure to MSD of a payment that could be charged as income in the period:
+- (b) at the start or end of, or at any other time or times in, the period.
+
+**Example**
+
+**Examples of benefit or other assistance not payable**
+
+The person’s benefit or other assistance under this Act—
+
+- is not payable at the start of the period; but
+- is payable again later in the period.
+
+The person’s benefit or other assistance under this Act—
+
+- is payable at the start of the period; but
+- is not payable, then is payable again, later in the period.
+
+(2) Subclause (1) applies whether or not the person’s benefit or other assistance under this Act changes at the start or end of, or at any other time or times in, the period.
+
+(3) But subclause (1)(a) does not apply (despite subclause (4)) to a person’s benefit or other assistance under this Act that is not payable because it has been cancelled.
+
+**Meaning of not payable**
+
+(4) For the purposes of subclause (1), a person’s benefit or other assistance under this Act is not payable (subject to subclause (3)) if all or any of the following apply:
+
+- (a) the benefit or other assistance under this Act is, in connection with a review under section 304 or otherwise, suspended, or otherwise not payable, in connection with decisions MSD has made, or is to make, about whether the person is, or remains, entitled to—
+  - (i) the benefit or other assistance under this Act; or
+  - (ii) the rate of benefit or other assistance under this Act that was paid to the person:
+- (b) the person is subject to legislation in or made under this Act that provides for the suspension, or other non-payment, in certain circumstances, of that person’s benefit or other assistance under this Act.
+
+**Legislation providing for suspension or other non-payment**
+
+(5) The legislation mentioned in subclause (4)(b) includes, without limitation,—
+
+- (a) [section 213](#DLM6783566) (immediate suspension of benefit at request of New Zealand Police):
+- (b) [section 219](#DLM6783585) (general rule: benefit not payable while beneficiary absent from New Zealand):
+- (c) [section 237](#DLM6783632) (sanction for second failure: suspension of main benefit):
+- (d) [section 270](#DLM6783715) (sanction for first or second failure: suspension of in-hand allowance and incentive payments):
+- (e) [section 280](#DLM6783728) (sanction for first or second failure: suspension of in-hand allowance and incentive payments):
+- (f) [sections 331 to 336](#DLM6783809) (expiry and regrant of specified benefits):
+- (g) regulations made under [section 436](#DLM6784008) (regulations: factors affecting benefits: absence from New Zealand):
+- (h) regulations made under [section 441(1)](#DLM6784013) (regulations: expiry and regrant of benefits).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15B: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+### Definitions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867950"></a>
+
+#### 15C Interpretation
+
+In this Part,—
+
+**business day**, for an information share child support payment, means a day of the week other than—
+
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) Christmas Day, Boxing Day, New Year’s Day, and 2 January; and
+- (d) if Christmas Day or 1 January falls on a Friday, the following Monday; and
+- (e) if Christmas Day or 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday
+
+**expected date of the next in-cycle payment**, for an in-cycle payment made on the second business day after the 19th day of a month, means the third business day after the 19th day of the next month
+
+**in-cycle payment** means an information share child support payment that is made—
+
+- (a) by the Commissioner of Inland Revenue to the receiving carer; and
+- (b) on the second business day after the 19th day of a month
+
+**out-of-cycle payment** means an information share child support payment that is not an in-cycle payment
+
+**specified provision** has the same meaning as in [clause 11](#DLM6784827) of this schedule
+
+**standard income-charging period** means,—
+
+- (a) if the relevant benefit or other assistance is paid in instalments of 1 week’s benefit or other assistance, a period that—
+  - (i) starts on a Monday; and
+  - (ii) ends at the close of the first Sunday after that Monday; and
+- (b) if the relevant benefit or other assistance is paid in instalments of 2 weeks’ benefit or other assistance, a period that—
+  - (i) starts on a Wednesday; and
+  - (ii) ends at the close of the second Tuesday after that Wednesday
+
+**transaction date**, for an information share child support payment to a person, means the date of the business day on which a bank is to make the payment to the person by direct credit to a bank account nominated by the person under [section 148](../1991/142-child-support-act-1991.md#DLM256538) of the Child Support Act 1991, as the date of that business day is—
+
+- (a) stated in the Commissioner of Inland Revenue’s instructions to the bank; and
+- (b) disclosed to MSD under the specified approved information sharing agreement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15C: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+### Receipt
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867953"></a>
+
+#### 15D Deemed receipt: general rule
+
+In this Part, the **deemed receipt** of a person’s information share child support payment is,—
+
+- (a) at the start of the first business day after the transaction date, if MSD makes no determination under [clause 15E](#LMS867954); or
+- (b) if MSD makes a determination under [clause 15E](#LMS867954), at the start of the date determined under that clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15D: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867954"></a>
+
+#### 15E Deemed receipt: exception
+
+(1) MSD may determine that a person’s information share child support payment is, for the purposes of this Part, taken to be received—
+
+- (a) not at the start of the first business day after the transaction date (under the general rule in [clause 15D(a)](#LMS867953)); but instead
+- (b) at the start of a later date.
+
+(2) MSD must consider the day on which the person actually received the payment, and any advantage to the person of the general rule in [clause 15D(a)](#LMS867953) not applying to the person, if, and when, MSD decides—
+
+- (a) whether to make a determination under this clause; and
+- (b) the terms of a determination made under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15E: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+### Payment charged as income: general rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867957"></a>
+
+#### 15F When income charging starts: general rule
+
+**In-cycle payment or out-of-cycle payment**
+
+For a person’s in-cycle payment or out-of-cycle payment, income charging starts as set out in item 1 or 2 of the following table:
+
+| **Item** | **If the relevant benefit or other assistance is paid ...** | **income charging starts ...** |
+| --- | --- | --- |
+| 1 | in instalments of 1 week’s benefit or other assistance | at the start of a standard income-charging period, if deemed receipt falls in that period |
+|  |  |  |
+| 2 | in instalments of 2 weeks’ benefit or other assistance | at the start of a standard income-charging period, if deemed receipt falls in week 1 of that period<br>*or*<br>at the start of the next standard income-charging period, if deemed receipt falls in week 2 of a standard income-charging period |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15F: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867960"></a>
+
+#### 15G When income charging ends: general rule
+
+**In-cycle payment**
+
+(1) For a person’s in-cycle payment, income charging ends as set out in item 1 or 2 of the following table:
+
+| **Item** | **If the relevant benefit or other assistance is paid ...** | **income charging ends ...** |
+| --- | --- | --- |
+| 1 | in instalments of 1 week’s benefit or other assistance | at the end of the standard income-charging period immediately before the expected date of the next in-cycle payment |
+| 2 | in instalments of 2 weeks’ benefit or other assistance | at the end of the 4 weeks that start on the day on which the payment starts to be charged as the person’s income |
+
+**Out-of-cycle payment**
+
+(2) For a person’s out-of-cycle payment, income charging ends as set out in item 1 or 2 of the following table:
+
+| **Item** | **If the relevant benefit or other assistance is paid ...** | **income charging ends ...** |
+| --- | --- | --- |
+| 1 | in instalments of 1 week’s benefit or other assistance | at the end of the first Sunday before the day that— |
+| (a) is in the month after the month of deemed receipt; and |  |  |
+| (b) corresponds to the day of deemed receipt |  |  |
+| *or* |  |  |
+| at the end of the first day of the second month after the month of deemed receipt, if the month after the month of deemed receipt contains no day that corresponds to the day of deemed receipt |  |  |
+|  |  |  |
+| 2 | in instalments of 2 weeks’ benefit or other assistance | at the end of the 4 weeks that start on the day on which the payment starts to be charged as the person’s income |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15G: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+### Exceptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867962"></a>
+
+#### 15H Terminal benefit
+
+**When clause applies to payment**
+
+(1) This clause applies to the person’s information share child support payment (whether an in-cycle payment or an out-of-cycle payment) if—
+
+- (a) the person has died, and their benefit—
+  - (i) is specified in any of paragraphs (a) to (h) of [section 326(1)](#DLM6783803); and
+  - (ii) will end, or has ended, under [section 326(2) or (3)](#DLM6783803); and
+- (b) the payment’s deemed receipt is after the person’s death.
+
+**Payment is not charged as weekly income**
+
+(2) The payment is not charged as the person’s weekly income.
+
+**Relationship with clauses 15F and 15G**
+
+(3) This clause overrides [clauses 15F](#LMS867957) and [15G](#LMS867960).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15H: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867963"></a>
+
+#### 15I Transfer to new benefit paid in different instalments
+
+**Transfer from weekly-instalment benefit to fortnightly-instalment benefit**
+
+(1) This clause applies to a person who transfers—
+
+- (a) from a benefit or other assistance that is payable in instalments of 1 week’s benefit or other assistance; and
+- (b) to a benefit or other assistance that is payable in instalments of 2 weeks’ benefit or other assistance.
+
+**Transfer from fortnightly-instalment benefit to weekly-instalment benefit**
+
+(2) This clause also applies to a person who transfers—
+
+- (a) from a benefit or other assistance that is payable in instalments of 2 weeks’ benefit or other assistance; and
+- (b) to a benefit or other assistance that is payable in instalments of 1 week’s benefit or other assistance.
+
+**MSD may determine that payment is charged as income for other weeks**
+
+(3) MSD may determine that the person’s information share child support payment is charged as the person’s weekly income for a period that—
+
+- (a) MSD identifies; and
+- (b) is after the deemed receipt; and
+- (c) is 3 or more weeks, but not more than 6 weeks; and
+- (d) does not start or end as required by [clauses 15F](#LMS867957) and [15G](#LMS867960).
+
+(4) In making a determination under this clause, MSD may charge the payment amount as equal or unequal amounts of weekly income.
+
+**Mandatory relevant consideration**
+
+(5) MSD must consider how MSD can best charge the payment as weekly income reasonably and conveniently if, and when, MSD decides—
+
+- (a) whether to make a determination under this clause; and
+- (b) the terms of a determination made under this clause.
+
+**Relationship with clauses 15F and 15G**
+
+(6) This clause overrides [clauses 15F](#LMS867957) and [15G](#LMS867960).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15I: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -11981,6 +12971,23 @@ The estimated income for the period for which the calculation under [clause 12(1
   - (i) an applicant for a benefit has, directly or indirectly, deprived the applicant of income, property, or both:
   - (ii) the spouse or partner of an applicant for a benefit has, directly or indirectly, deprived the spouse or partner of income, property, or both; and
 - (b) the deprivation results in the applicant’s qualifying for that benefit, any other benefit, or an increased rate of benefit.
+
+(1A) For the purposes of this clause and of rules under [clause 17](#DLM6784842), deprivation of income, property, or both, by a person who is an applicant for a benefit, or the spouse or partner of that applicant, excludes that person doing all or any of—
+
+- (a) not applying for a formula assessment of child support payable in respect of a qualifying child under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
+- (b) electing to end a formula assessment of child support payable in respect of a qualifying child under that Act:
+- (c) choosing not to enter into a voluntary agreement for child support in respect of a qualifying child under that Act (whether or not that voluntary agreement—
+  - (i) is a voluntary agreement that, under [section 48](../1991/142-child-support-act-1991.md#DLM254078) of that Act, qualifies for acceptance by the Commissioner of Inland Revenue; and so
+  - (ii) is a qualifying voluntary agreement (as defined in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of that Act)):
+- (d) making under that Act an election to terminate liability under a qualifying voluntary agreement that, under [section 48](../1991/142-child-support-act-1991.md#DLM254078) of that Act, has been accepted by the Commissioner of Inland Revenue:
+- (e) not making, or making, any other arrangement (for example, one in respect of a qualifying child and that is not a qualifying voluntary agreement (as those terms are defined in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of that Act)) that does or may affect whether or what child support is payable in respect of a qualifying child under that Act.
+
+(1B) Subclause (1A) does not apply to, and does not limit the application of [section 9](#DLM6783127) (UCB beneficiaries must apply for formula assessment) of the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) to,—
+
+- (a) an applicant for an unsupported child’s benefit; or
+- (b) the spouse or partner of that applicant; or
+- (c) a UCB beneficiary; or
+- (d) the spouse or partner of that UCB beneficiary.
 
 (2) MSD may refuse to grant a benefit, cancel or reduce a benefit already granted, or grant a benefit at a reduced rate.
 
@@ -12007,6 +13014,13 @@ The estimated income for the period for which the calculation under [clause 12(1
 
 1964 No 136 [s 74(1)(d), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 16(1A): inserted, on 1 July 2023, by [section 47](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825418) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 16(1B): inserted, on 1 July 2023, by [section 47](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825418) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
 <a id="DLM6784842"></a>
 
 #### 17 Rules on how MSD determines deprivation of income or property
@@ -12015,6 +13029,8 @@ The estimated income for the period for which the calculation under [clause 12(1
 
 - (a) relating to the deprivation of income, property, or both; and
 - (b) prescribing the circumstances in which the rules apply.
+
+(1A) Rules under this clause are subject to [clause 16(1A)](#DLM6784837) (under which deprivation of income, property, or both, excludes specified conduct by a person who is an applicant for a benefit, or the spouse or partner of that applicant).
 
 (2) Rules under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -12032,6 +13048,7 @@ The estimated income for the period for which the calculation under [clause 12(1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 17(1A): inserted, on 1 July 2023, by [section 48](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825419) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 3 clause 17(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -12388,12 +13405,12 @@ The estimated income for the period for which the calculation under [clause 12(1
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| - (1) For a single young person without dependent children |  | $294.18 a week subject to clause 11 |  |
-| - (2) For a single young person who—<br>- is aged 16 to 17 years; and<br>- is living with or being financially supported by a parent or guardian; and<br>- has a dependent child or children |  | $272.74 a week subject to clause 11 |  |
-| - (3) For any other single young person with a dependent child or children |  | $472.79 a week subject to clause 11 |  |
-| - (4) For a young person who is in a relationship and is without dependent children |  | $287.35 a week subject to clause 12 |  |
-| - (5) For a young person who is in a relationship and has a dependent child or children |  | (a) | $303.43 a week subject to clause 12 if the young person’s spouse or partner is not receiving a main benefit under this Act; or |
-|  | (b) | $303.43 a week subject to clause 12 if the young person’s spouse or partner is receiving a main benefit under this Act |  |
+| - (1) For a single young person without dependent children |  | $294.18 a week subject to clauses 11 and 11A |  |
+| - (2) For a single young person who—<br>- is aged 16 to 17 years; and<br>- is living with or being financially supported by a parent or guardian; and<br>- has a dependent child or children |  | $272.74 a week subject to clauses 11 and 11A |  |
+| - (3) For any other single young person with a dependent child or children |  | $472.79 a week subject to clauses 11 and 11A |  |
+| - (4) For a young person who is in a relationship and is without dependent children |  | $287.35 a week subject to clauses 12 and 12A |  |
+| - (5) For a young person who is in a relationship and has a dependent child or children |  | (a) | $303.43 a week subject to clauses 12 and 12A if the young person’s spouse or partner is not receiving a main benefit under this Act; or |
+|  | (b) | $303.43 a week subject to clauses 12 and 12A if the young person’s spouse or partner is receiving a main benefit under this Act |  |
 | - (6) In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |  |  |
 
 <a id="DLM6784871"></a>
@@ -12420,20 +13437,35 @@ The estimated income for the period for which the calculation under [clause 12(1
 
 |  |
 | --- |
-| - (11) The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $258.08, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $308.08. |
-| - (12) The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and the young person’s spouse or partner that exceeds $258.08, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $358.08. |
-| - (13) For the purposes of clause 11 or 12 and a rate of young parent payment, MSD may disregard up to $20 a week of the personal earnings of the young person used to meet the costs of childcare for any of the person’s dependent children (*see* clause 6). |
+| - (11) The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income (excluding any 1 or more information share child support payments) that exceeds $258.08, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income (excluding any 1 or more information share child support payments) exceeds $308.08. |
+| - (11A) If, after complying with clause 11, an amount of youth payment or young parent payment or incentive payment is payable, the applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must also be reduced by $1 for every $1 of any of the young person’s relevant weekly income (as defined in clause 11B). |
+| - (11B) In clause 11A, the **young person’s relevant weekly income** means their weekly income—<br>- that is 1 or more information share child support payments; and<br>- that exceeds $258.08 of their weekly income that is 1 or both of—<br>- any weekly income (excluding any 1 or more information share child support payments):<br>- any 1 or more information share child support payments. |
+| - (12) The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and the young person’s spouse or partner (excluding any 1 or more information share child support payments) that exceeds $258.08, but no amount of youth payment or young parent payment or incentive payment is payable if that combined weekly income (excluding any 1 or more information share child support payments) exceeds $358.08. |
+| - (12A) If, after complying with clause 12, an amount of youth payment or young parent payment or incentive payment is payable, the applicable rate of youth payment or young parent payment in clause 4 or 5 must also be reduced by 50 cents for every $1 of the relevant combined weekly income of the young person and the young person’s spouse or partner (as defined in clause 12B) that exceeds $258.08. |
+| - (12B) In clause 12A, the **relevant combined weekly income of the young person and the young person’s spouse or partner** means their combined weekly income—<br>- that is 1 or more information share child support payments; and<br>- that exceeds $258.08 of their combined weekly income that is 1 or both of—<br>- any weekly income (excluding any 1 or more information share child support payments):<br>- any 1 or more information share child support payments. |
+| - (13) For the purposes of clause 11, 11A, 12, or 12A and a rate of young parent payment, MSD may disregard up to $20 a week of the personal earnings of the young person (excluding any that are the young person’s weekly income that is 1 or more information share child support payments) used to meet the costs of childcare for any of the person’s dependent children (*see* clause 6). |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Part 6 clause 1: amended, on 1 July 2023, by [section 49(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 4 Part 6 clause 1: amended, on 1 April 2023 (immediately after being amended by clause 5), by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) of the Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38).
+- Schedule 4 Part 6 clause 2: amended, on 1 July 2023, by [section 49(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 4 Part 6 clause 2: amended, on 1 April 2023 (immediately after being amended by clause 5), by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) of the Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38).
+- Schedule 4 Part 6 clause 3: amended, on 1 July 2023, by [section 49(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 4 Part 6 clause 3: amended, on 1 April 2023 (immediately after being amended by clause 5), by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) of the Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38).
+- Schedule 4 Part 6 clause 4: amended, on 1 July 2023, by [section 49(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 4 Part 6 clause 4: amended, on 1 April 2023 (immediately after being amended by clause 5), by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) of the Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38).
+- Schedule 4 Part 6 clause 5(a): amended, on 1 July 2023, by [section 49(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 4 Part 6 clause 5(a): amended, on 1 April 2023 (immediately after being amended by clause 5), by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) of the Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38).
+- Schedule 4 Part 6 clause 5(b): amended, on 1 July 2023, by [section 49(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 4 Part 6 clause 5(b): amended, on 1 April 2023 (immediately after being amended by clause 5), by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) of the Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38).
-- Schedule 4 Part 6 clause 11: amended, on 1 April 2023, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) of the Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38).
-- Schedule 4 Part 6 clause 12: amended, on 1 April 2023, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) of the Social Security (Rates of Benefits and Allowances) Order 2023 (SL 2023/38).
+- Schedule 4 Part 6 clause 11: replaced, on 1 July 2023, by [section 49(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 4 Part 6 clause 11A: inserted, on 1 July 2023, by [section 49(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 4 Part 6 clause 11B: inserted, on 1 July 2023, by [section 49(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 4 Part 6 clause 12: replaced, on 1 July 2023, by [section 49(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 4 Part 6 clause 12A: inserted, on 1 July 2023, by [section 49(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 4 Part 6 clause 12B: inserted, on 1 July 2023, by [section 49(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 4 Part 6 clause 13: replaced, on 1 July 2023, by [section 49(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825424) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -15201,7 +16233,7 @@ In the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [125A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Section 373(1)(a)(ii) and (b)](#DLM6783883) require prescription by regulations of only the specified services in relation to young people, and not also the specified services in relation to people other than young people. Section 373(1)(b) contemplates the latter services may, but need not, be prescribed by regulations made under [section 418(1)(m)](#DLM6783988). |
 | [131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (and related regulations made under [132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) | [Parts 6](#DLM6783759) and [8](#DLM6783982) do not re-enact provisions on declarations (and enabling the making of related regulations). *See also* the consequential repeal (by [section 459](#DLM6784038) and [Schedule 10](#DLM6784972)) of [section 9(a)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351965) of the Family Benefits (Home Ownership) Act 1964. |
 | *1990 Act* | *[2018 Act](#DLM6783102)* |
-| 2(1), [19A(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [19C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [19D(3)(c), (d), (4)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) | [Section 450](#DLM6784023) provides for regulations about reciprocity agreements with mutual assistance provisions, and adverse action if a discrepancy is shown by information from another country. |
+| [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [19A(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [19C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [19D(3)(c), (d), (4)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) | [Section 450](#DLM6784023) provides for regulations about reciprocity agreements with mutual assistance provisions, and adverse action if a discrepancy is shown by information from another country. |
 
 <a id="DLM6785173"></a>
 
@@ -16236,6 +17268,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): [Part 2](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825504)
 
 [Social Security (Rates of Benefits and Allowances) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) (SL 2023/38)
 
