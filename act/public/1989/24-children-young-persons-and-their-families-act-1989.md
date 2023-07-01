@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 1 July 2023
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -111,7 +111,7 @@ Title
 - (n) any organisation or class of organisation designated as a child welfare and protection agency by regulations made under [section 447(1)(ga)(i)](#DLM155080):
 - (o) the Māori Health Authority
 
-**Commissioner** means the Children's Commissioner continued under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003
+**Children and Young People’s Commission** means the Children and Young People’s Commission established by [section 11](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733194) of the Children and Young People’s Commission Act 2022
 
 **community service** means any service approved by the chief executive as a community service pursuant to [section 403](#DLM154574)
 
@@ -315,7 +315,8 @@ but nothing in this subsection shall—
 - Section 2(1) **child welfare and protection agency** paragraph (j): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **child welfare and protection agency** paragraph (l): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **child welfare and protection agency** paragraph (o): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 2(1) **Commissioner**: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) **Children and Young People’s Commission**: inserted, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 2(1) **Commissioner**: repealed, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Section 2(1) **community service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **convene**: inserted, on 8 January 1995, by [section 2(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -2667,7 +2668,7 @@ If a child welfare and protection agency or an independent person proposes to di
 (1) As soon as practicable after the commencement of this section but before the Minister issues a draft Code, the Minister must consult the following persons about the content and form of the Code:
 
 - (a) the Privacy Commissioner:
-- (b) the Children’s Commissioner:
+- (b) the Children and Young People’s Commission:
 - (c) any organisations or individuals who the Minister is satisfied represent the interests of—
   - (i) child welfare and protection agencies; and
   - (ii) independent persons; and
@@ -2688,6 +2689,7 @@ If a child welfare and protection agency or an independent person proposes to di
 <details><summary>Amendment history</summary>
 
 - Section 66M: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 66M(1)(b): amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 
 </details>
 
@@ -14560,7 +14562,7 @@ Any warrant issued under any provision of this Act may be issued or executed at 
     - (G) how the costs of undertaking the review are to be apportioned:
     - (H) any other matters that are necessary or desirable to establish or operate the review process.
 - (g) conferring rights of review of any decision or determination made or any requirements or conditions imposed under regulations made pursuant to this section:
-- (ga) designating, after consultation with the Privacy Commissioner, the Children’s Commissioner, and persons representing the affected organisations,—
+- (ga) designating, after consultation with the Privacy Commissioner, the Children and Young People’s Commission, and persons representing the affected organisations,—
   - (i) organisations or classes of organisations as child welfare and protection agencies:
   - (ii) persons or classes of persons as independent persons:
 - (gb) prescribing transitional arrangements in relation to standards of care for children and young persons and any other matters provided for in regulations:
@@ -14607,6 +14609,7 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - Section 447(1)(fa)(v): replaced, on 1 May 2023, by [section 69](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591552) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 447(1)(fb): inserted, on 14 July 2017, by [section 134(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(1)(ga): inserted, on 14 July 2017, by [section 134(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 447(1)(ga): amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Section 447(1)(gb): inserted, on 14 July 2017, by [section 134(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(2): inserted, on 14 July 2017, by [section 134(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -15933,6 +15936,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Oranga Tamariki Amendment Act 2022](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597593) (2022 No 81)
 
+Children and Young People's Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
+
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [sections 65–71](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591548)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
@@ -16032,8 +16037,6 @@ Policing Act 2008 (2008 No 72): [sections 116(a)(i), (ii), (b), (d)](../2008/72-
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
-
-Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
 Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-children-act-2004.md#DLM317988)
 
