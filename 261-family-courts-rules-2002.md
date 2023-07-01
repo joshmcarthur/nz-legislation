@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 1 July 2023
 
 **Former title:** Family Courts Rules 2002
 
@@ -648,7 +648,7 @@ For the purposes of [rule 20(1)(c)](#DLM144174),—
 
 - (a) applicants for an adoption order must file with the documents to be filed to make their application, or file before any hearing of their application, an affidavit that complies with [rule 244](#DLM147530):
 - (b) applicants under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) who make certain applications without notice, or who make certain applications on notice, must file with the other documents to be filed to make their application an affidavit in support (*see* [rules 257](#DLM147553) and [258](#DLM147554)):
-- (c) applicants for an urgent maintenance order under [section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381) of the Child Support Act 1991 must file with the other documents to be filed to make their application an affidavit of financial means and their sources (*see* [rule 260](#DLM147556)):
+- (c) *\[Revoked\]*
 - (d) applicants (and other parties) under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) must, at least 10 working days before the hearing of the application, file an affidavit of financial means and their sources (*see* [rule 266(1)](#DLM147562)):
 - (e) applicants for a protection order or for a property order (as defined in [rule 304](#DLM148211)) under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) must file with the other documents to be filed to make their application an affidavit of the kind referred to in [rule 309(1)(b)](#DLM148222):
 - (f) applicants under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) who make certain applications without notice must file with the other documents to be filed to make their application an affidavit in support (*see* [rule 336](#DLM148265)):
@@ -658,6 +658,7 @@ For the purposes of [rule 20(1)(c)](#DLM144174),—
 
 <details><summary>Amendment history</summary>
 
+- Rule 21(c): revoked, on 1 July 2023, by [section 25](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825298) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Rule 21(e): replaced, on 1 July 2019, by [rule 9](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193978) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 21(f): amended, on 31 March 2014, by [rule 9](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884217) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 21(g): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -6174,9 +6175,15 @@ SR 1992/58 [r 16(5)](../1992/58-child-support-rules-1992.md#DLM153239)
 
 #### 258 Affidavits in support to be filed to make certain applications on notice
 
-Applicants under the Act who make an application on notice (except an application for an urgent maintenance order under [section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381) of the Act) must file with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit made by the applicant or some other person deposing to the matters on which the application is based.
+Applicants under the Act who make an application on notice must file with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit made by the applicant or some other person deposing to the matters on which the application is based.
 
 SR 1992/58 [r 13(1)](../1992/58-child-support-rules-1992.md#DLM153236)
+
+<details><summary>Amendment history</summary>
+
+- Rule 258: amended, on 1 July 2023, by [section 26](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825299) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM147555"></a>
 
@@ -6193,9 +6200,13 @@ SR 1992/58 [r 13(2)](../1992/58-child-support-rules-1992.md#DLM153236)
 
 #### 260 Affidavit of financial means and their sources to be filed to make application under section 116 of Act
 
-Applicants for an urgent maintenance order must file with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit in [form CS 28](#DLM2512543) (affidavit of financial means and their sources).
+<details><summary>Amendment history</summary>
 
-SR 1992/58 [r 19](../1992/58-child-support-rules-1992.md#DLM153242)
+- Rule 260: revoked, on 1 July 2023, by [section 27](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825300) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM147557"></a>
 
@@ -13537,31 +13548,11 @@ On application made to it under [section 113](../../../act/public/1991/142-child
 
 [r 255](#DLM147551)
 
-[Section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381), Child Support Act 1991
+<details><summary>Amendment history</summary>
 
-###### (Front page—Form G 1)
+- Schedule 3 form CS 21: revoked, on 1 July 2023, by [section 28(1)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825301) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
-I applied to the Commissioner on \[*date*\] for formula assessment of child support in respect of \[*full name(s) of child(ren)*\]. The respondent is the person from whom the application sought payment of child support. Attached is a copy of that application.
-
-I am not a social security beneficiary.
-
-**Take notice** that I intend to apply to the Family Court for an order that the respondent pay periodic or other amounts towards the maintenance of \[*full name(s) of child(ren)*\]. I apply for an order \[*state precisely the nature of the order sought*\].
-
-\[*Full name(s) of child(ren)*\] is (*or* are) in urgent need of financial assistance because—
-
-\[*set out sufficient information to inform the court of the facts relied on in support of the application*\].
-
-\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
-
-###### To the Registrar
-
-Family Court at \[*place*\]
-
-**and**
-
-**To** the respondent
-
-This application is filed by \[*full name*\], whose address for service is \[*address*\].
+</details>
 
 <a id="DLM2512537"></a>
 
@@ -13569,20 +13560,11 @@ This application is filed by \[*full name*\], whose address for service is \[*ad
 
 [r 255](#DLM147551)
 
-[Section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381), Child Support Act 1991
+<details><summary>Amendment history</summary>
 
-###### (General heading—Form G 2)
+- Schedule 3 form CS 22: revoked, on 1 July 2023, by [section 28(1)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825301) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
-On application to it, the court orders that the respondent pay $\[*specify*\] per week (*or* per month) (*or* \[*specify the amount(s) to be paid*\]) towards the maintenance of \[*full name(s) of child(ren)*\].
-
-The order applies for the period of time beginning on \[*date*\] and ending with \[*date*\]—
-
-**except** that the order does not apply after—
-
-- (a) a final determination under the Act that child support is not payable for the child; or
-- (b) if a determination is made under the Act that child support is payable for the child, the receipt by the applicant of, or on account of, the first payment of that child support.
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+</details>
 
 <a id="DLM2512538"></a>
 
@@ -13836,7 +13818,7 @@ The person intervening now becomes a party to the proceedings.
 
 ### CS 28 Affidavit of financial means and their sources
 
-[r 260](#DLM147556)
+[rr 139(3)(c)](#DLM145670), [266(1)(a)](#DLM147562)
 
 [Section 234(2)(d)](../../../act/public/1991/142-child-support-act-1991.md#DLM257348), Child Support Act 1991
 
@@ -13881,6 +13863,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form CS 28 heading: amended, on 1 July 2023, by [section 28(2)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825301) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 3 form CS 28: amended, on 1 July 2004, by [rule 7(1)](../2004/165-family-courts-amendment-rules-2004.md#DLM264706) of the Family Courts Amendment Rules 2004 (SR 2004/165).
 
 </details>
@@ -22899,6 +22882,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 1 [subpart 3](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825302)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
