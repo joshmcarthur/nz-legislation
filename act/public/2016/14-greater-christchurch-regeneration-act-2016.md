@@ -9,9 +9,9 @@ assent: "2016-04-07"
 
 # Greater Christchurch Regeneration Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 July 2023
 
 **Assent:** 7 April 2016
 
@@ -29,7 +29,13 @@ The Parliament of New Zealand enacts as follows:
 
 #### 1 Title
 
-This Act is the Greater Christchurch Regeneration Act 2016.
+<details><summary>Amendment history</summary>
+
+- Section 1: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579206"></a>
 
@@ -47,140 +53,83 @@ This Act is the Greater Christchurch Regeneration Act 2016.
 
 ## Part 1 Preliminary provisions
 
+<details><summary>Amendment history</summary>
+
+- Part 1: repealed, on the close of 30 June 2023, pursuant to [section 151(3)](#DLM6743948).
+
+</details>
+
 <a id="DLM6579208"></a>
 
 #### 3 Purposes
 
-(1) This Act supports the regeneration of greater Christchurch through the following purposes:
-
-- (a) enabling a focused and expedited regeneration process:
-- (b) facilitating the ongoing planning and regeneration of greater Christchurch:
-- (c) *\[Repealed\]*
-- (d) *\[Repealed\]*
-- (e) enabling the Crown to efficiently and effectively manage, hold, and dispose of land acquired by the Crown under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) or this Act.
-
-(2) In this Act,—
-
-**regeneration** means—
-
-- (a) rebuilding, in response to the Canterbury earthquakes or otherwise, including—
-  - (i) extending, repairing, improving, subdividing, or converting land:
-  - (ii) extending, repairing, improving, converting, or removing infrastructure, buildings, and other property:
-- (b) improving the environmental, economic, social, and cultural well-being, and the resilience, of communities through—
-  - (i) urban renewal and development:
-  - (ii) restoration and enhancement (including residual recovery activity)
-
-**urban renewal** means the revitalisation or improvement of an urban area, and includes—
-
-- (a) rebuilding:
-- (b) the provision and enhancement of community facilities and public open space.
-
-2011 No 12 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 3(1)(c): repealed, on the close of 30 June 2021, by [section 19](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312455) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 3(1)(d): repealed, on the close of 30 June 2021, by [section 19](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312455) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 3: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579209"></a>
 
 #### 4 Interpretation
 
-In this Act, unless the context otherwise requires,—
-
-**agreement** includes any contract, arrangement, or understanding
-
-**chief executive**, in relation to a provision of this Act, means the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of that provision
-
-**Christchurch central city** means the area bounded by Bealey Avenue, Fitzgerald Avenue, Moorhouse Avenue, Deans Avenue, and Harper Avenue
-
-**council** means Canterbury Regional Council, Christchurch City Council, Selwyn District Council, or Waimakariri District Council
-
-**council organisation** has the same meaning as in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002
-
-**enactment** has the same meaning as in [section 13](../2019/58-legislation-act-2019.md#DLM7298197) of the Legislation Act 2019 and includes any plan, programme, bylaw, or rule made under any Act
-
-**greater Christchurch** means the area described in [clause 1](#DLM6610037) of [Schedule 2](#DLM6610036)
-
-**land** includes an interest in land
-
-**Minister** means, in relation to any provision of this Act, the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of that provision
-
-**regeneration** has the meaning given to it in [section 3(2)](#DLM6579208)
-
-**requiring authority** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
-
-**urban renewal** has the meaning given to it in [section 3(2)](#DLM6579208)
-
-**working day** means a day of the week other than—
-
-- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
-- (b) the day the anniversary of Canterbury is observed in greater Christchurch; and
-- (c) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
-- (d) a day in the period commencing on 20 December in any year and ending with 10 January in the following year.
-
 <details><summary>Amendment history</summary>
 
-- Section 4 **Christchurch district**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **dangerous building**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **enactment**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 4 **Hagley Park Management Plan**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **heritage protection authority**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **Lyttleton Port Recovery Plan**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **Plan**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **Recovery Plan**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **Regenerate Christchurch**: repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **Regeneration Plan**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **RMA document**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **strategic partners**: repealed, on the close of 30 June 2021, by [section 20](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312456) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **successor organisation**: repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 4 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+- Section 4: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579258"></a>
 
 #### 5 Transitional, savings, and related provisions
 
-The transitional, savings, and related provisions (if any) set out in [Schedule 1](#DLM6579405) have effect according to their terms.
+<details><summary>Amendment history</summary>
+
+- Section 5: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579259"></a>
 
 #### 6 Act binds the Crown
 
-This Act binds the Crown.
+<details><summary>Amendment history</summary>
+
+- Section 6: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579260"></a>
 
 #### 7 Application of Ngāi Tahu Claims Settlement Act 1998
 
-(1) Nothing in this Act affects the operation of the [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089).
+<details><summary>Amendment history</summary>
 
-(2) To avoid doubt, if a Minister or, as the case may be, a chief executive wishes to exercise his or her power under this Act to dispose of land or to amalgamate land to which the [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) applies, he or she must do so in accordance with the Ngāi Tahu Claims Settlement Act 1998.
+- Section 7: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
-(3) For the purpose of the [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089), an amalgamation of land under this Act is a disposition of land.
+</details>
 
-2011 No 12 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6604600"></a>
 
 #### 8 Geographical application of Act
 
-(1) *\[Repealed\]*
-
-(2) Between 1 July 2021 and the repeal date determined under [section 151(3)](#DLM6743948), the provisions listed in that subsection apply only in respect of land in the Ōtākaro Avon River Corridor.
-
-(3) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 8(1): repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
-- Section 8(2): inserted, on 30 June 2020, by [section 21](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312457) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 8(3): repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+- Section 8: repealed, on the close of 30 June 2023, pursuant to [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6607546"></a>
 
@@ -198,33 +147,35 @@ This Act binds the Crown.
 
 #### 10 Effect of Act on other powers
 
-If powers are available under this Act to a Minister or a chief executive,—
+<details><summary>Amendment history</summary>
 
-- (a) the Minister or chief executive, as the case may be, may, in his or her complete discretion, elect to use any other power available to the Minister or chief executive, whether under any other enactment or otherwise; and
-- (b) nothing in this Act applies to the exercise of that other power.
+- Section 10: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579265"></a>
 
 #### 11 Conditions applying to exercise of powers by Minister or chief executive
 
-(1) A Minister or a chief executive must ensure that, when he or she exercises or claims his or her powers, rights, and privileges under this Act, he or she does so in accordance with 1 or more of the purposes of the Act.
-
-(2) A Minister or a chief executive may exercise or claim a power, right, or privilege under this Act where he or she reasonably considers it necessary.
-
-(3) This section is subject to [sections 91](#DLM6579325), [92](#DLM6579326), [93](#DLM6579314), [94](#DLM6581020), and [107](#DLM6579332).
-
-2011 No 12 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 11(3): amended, on the close of 30 June 2021, by [section 22(a)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312458) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 11(3): amended, on the close of 30 June 2021, by [section 22(b)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312458) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 11: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579261"></a>
 
 ## Part 2 Functions, powers, and processes relating to regeneration of greater Christchurch
+
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on the close of 30 June 2023, pursuant to [section 151(3)](#DLM6743948).
+
+</details>
 
 <a id="DLM6579266"></a>
 
@@ -1048,6 +999,12 @@ If powers are available under this Act to a Minister or a chief executive,—
 
 ### Subpart 2 Dealing with land and other property
 
+<details><summary>Amendment history</summary>
+
+- Subpart 2: repealed, on the close of 30 June 2023, pursuant to [section 151(3)](#DLM6743948).
+
+</details>
+
 ### Surveys
 
 <details><summary>Amendment history</summary>
@@ -1072,51 +1029,25 @@ If powers are available under this Act to a Minister or a chief executive,—
 
 #### 75 New surveys
 
-(1) This section applies if there is a legal requirement to notify any adjoining owners that a cadastral survey dataset is to be deposited under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
-
-(2) The chief executive may direct the Registrar-General of Land to seek the consent of the adjoining owners to the new survey definition.
-
-(3) If the adjoining owners give their consent, the Registrar-General of Land may deposit the cadastral survey dataset and issue new records of title accordingly.
-
-(4) If an adjoining owner fails to respond within 10 working days (or any further period allowed by the chief executive) after the date of service of the request for consent or refuses to consent, the chief executive may direct the Registrar-General of Land, upon deposit of the cadastral survey dataset, to issue a record of title qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
-
-(5) The chief executive may direct the Registrar-General of Land to disapply the application of [section 207](../2017/30-land-transfer-act-2017.md#DLM6731403) of the Land Transfer Act 2017 in respect of any qualified record of title issued in accordance with subsection (4), and the Registrar-General of Land must remove the qualification as to title.
-
-(6) Subsection (5) is subject to any relevant determination by a court under [subpart 4](#DLM6579344).
-
-(7) *\[Repealed\]*
-
-2011 No 12 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 75(1): replaced, on the close of 30 June 2021, by [section 23(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312459) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 75(3): amended, on the close of 30 June 2021, by [section 23(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312459) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 75(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 75(4): amended, on the close of 30 June 2021, by [section 23(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312459) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 75(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 75(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 75(6): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 75(7): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 75: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579307"></a>
 
 #### 76 Disputes
 
-(1) If an adjoining owner wishes to dispute a survey definition determined under [section 75](#DLM6579306), the dispute must be heard and determined in accordance with [section 119](#DLM6579346) and treated as an appeal against a direction under [section 75(5)](#DLM6579306).
-
-(2) Any dispute against the lodgement of a caveat under [section 207](../2017/30-land-transfer-act-2017.md#DLM6731403) of the Land Transfer Act 2017 against a qualified record of title issued in accordance with a direction under [section 75(4)](#DLM6579306) must be heard and determined in accordance with [section 119](#DLM6579346) and treated as an appeal.
-
-2011 No 12 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 76(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 76(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 76: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 ### Building works, etc
 
@@ -1258,32 +1189,13 @@ If powers are available under this Act to a Minister or a chief executive,—
 
 #### 87 Prohibiting and restricting public access, closing and stopping roads, etc
 
-(1) *\[Repealed\]*
-
-(2) *\[Repealed\]*
-
-(3) The chief executive may, by giving notice in the *Gazette* and in a newspaper circulating in greater Christchurch, stop any road or part of a road in greater Christchurch.
-
-(4) The stopping of a road under subsection (3) has effect as if the road had been stopped in accordance with [section 342](../1974/66-local-government-act-1974.md#DLM420607) and [Schedule 10](../1974/66-local-government-act-1974.md#DLM425592) of the Local Government Act 1974 and as if the chief executive were a council within the meaning of that section.
-
-(5) The chief executive must consult the relevant road controlling authority—
-
-- (a) before stopping a road or part of a road under this section:
-- (b) if practicable, before exercising any other power under this section in relation to a road.
-
-(6) To avoid doubt,—
-
-- (a) there is no right of appeal or objection against a decision made under subsection (3):
-- (b) nothing in [section 345](../1974/66-local-government-act-1974.md#DLM420626) of the Local Government Act 1974 applies to the disposal of land resulting from a stopping of a road under this section.
-
-2011 No 12 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 87(1): repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
-- Section 87(2): repealed, on the close of 30 June 2021, by [section 151(1)](#DLM6743948).
+- Section 87: repealed, on the close of 30 June 2023, pursuant to [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579318"></a>
 
@@ -1331,147 +1243,151 @@ If powers are available under this Act to a Minister or a chief executive,—
 
 ### Acquisition and other dealing with property
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
 <a id="DLM6579325"></a>
 
 #### 91 Acquisition and other dealing with property
 
-(1) The chief executive may, in the name of the Crown,—
+<details><summary>Amendment history</summary>
 
-- (a) purchase or otherwise acquire land:
-- (b) hold, mortgage, and lease land acquired by the Crown under this Act or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
+- Section 91: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
-(2) The Minister’s approval is required for the following actions of the chief executive under subsection (1):
+</details>
 
-- (a) the purchase or other acquisition of land:
-- (b) the granting of a lease of land that, including rights of renewal, is or could be for a term of 2 years or more.
-
-(3) Nothing in [section 11](#DLM6579265) applies to the exercise of a power under this section.
-
-2011 No 12 [s 53(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 ### Other dealing with land
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
 
 <a id="DLM6579326"></a>
 
 #### 92 Declarations by Minister concerning land
 
-(1) The Minister may, by notice in the *Gazette*, declare land acquired by the Crown under this Act or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) to be set apart for a public work in terms of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
+<details><summary>Amendment history</summary>
 
-(2) The Minister may, by notice in the *Gazette*, declare land acquired by the Crown under this Act or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) to be land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) and not this Act.
+- Section 92: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
-(3) A declaration under subsection (2) is subject to the chief executive confirming that any requirements under [sections 107 to 109](#DLM6579332) to offer the land back that would apply if the land was to be disposed of have been complied with.
+</details>
 
-(4) The Minister may, by notice in the *Gazette*, declare land held for a public work in terms of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (whether held by the Crown or otherwise) to be held under this Act.
-
-(5) Nothing in [section 11](#DLM6579265) applies to the exercise of powers under this section.
-
-2011 No 12 [s 53(4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6579314"></a>
 
 #### 93 Subdividing land, etc
 
-(1) The chief executive may subdivide, resubdivide, improve, and develop all or any land acquired by the Crown under this Act (including land amalgamated under [section 94](#DLM6581020)) or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
+<details><summary>Amendment history</summary>
 
-(2) Nothing in [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to any subdivision under this section.
+- Section 93: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
-(3) Nothing in [section 11](#DLM6579265) applies to the exercise of powers under this section.
+</details>
 
-2011 No 12 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6581020"></a>
 
 #### 94 Amalgamation of land
 
-(1) The Minister may, in accordance with [sections 95 to 101](#DLM6607547), amalgamate all or any land acquired by the Crown under this Act or the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) with all or any land described in subsection (2).
+<details><summary>Amendment history</summary>
 
-(2) The land referred to in subsection (1) is—
+- Section 94: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
-- (a) land owned by the Crown:
-- (b) land owned by a council, if the council has consented to the vesting of the land in the Crown.
+</details>
 
-(3) Nothing in [section 11](#DLM6579265) applies to the amalgamation of land under this section.
-
-(4) Nothing in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applies to any amalgamation under this section.
+*\[Repealed\]*
 
 <a id="DLM6607547"></a>
 
 #### 95 Minister must consult Minister of Conservation in certain cases
 
-The Minister must, before publishing a notice under [section 96](#DLM6581022), consult the Minister of Conservation if any piece of land that the Minister intends to be amalgamated is subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or is a conservation area (as defined in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987) and the Minister intends that the reserve or conservation status of that land will be extinguished by the amalgamation.
+<details><summary>Amendment history</summary>
+
+- Section 95: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6581022"></a>
 
 #### 96 Notice of intention to vest land in the Crown
 
-If the Minister intends to amalgamate land as described in [section 94](#DLM6581020) and 1 or more pieces of land to be amalgamated are owned by a council, the Minister must publish a notice in the *Gazette* containing the following:
+<details><summary>Amendment history</summary>
 
-- (a) a description of each piece of land to be vested in the Crown; and
-- (b) either,—
-  - (i) in relation to each piece of land, details of any estate or interest in the land, or any status, restriction, charge, or any other encumbrance that applies to the land, that is intended to be extinguished by the amalgamation; or
-  - (ii) a statement that any estate or interest in, or any status, restriction, charge, or any other encumbrance that applies to, any piece of land to be vested will be extinguished when the land vests in the Crown; and
-- (c) the name of the current owner of each piece of land; and
-- (d) the date on which the vesting will take effect.
+- Section 96: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6581023"></a>
 
 #### 97 Effect of notice of intention to vest land in the Crown
 
-On the date specified in the *Gazette* notice under [section 96](#DLM6581022),—
+<details><summary>Amendment history</summary>
 
-- (a) the land specified in the notice is vested in fee simple in the Crown; and
-- (b) each estate, interest, status, restriction, charge, or any other encumbrance referred to in the notice in accordance with [section 96(b)(i) or (ii)](#DLM6581022) is extinguished.
+- Section 97: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6601216"></a>
 
 #### 98 Notice of intention to amalgamate land
 
-If the Minister intends to amalgamate land as described in [section 94](#DLM6581020), the Minister must publish a notice in the *Gazette* containing the following:
+<details><summary>Amendment history</summary>
 
-- (a) a description of each piece of land to be amalgamated; and
-- (b) either,—
-  - (i) in relation to each piece of land, details of any estate or interest in the land, or any status, restriction, charge, or any other encumbrance that applies to the land, that is intended to be extinguished by the amalgamation; or
-  - (ii) a statement that any estate or interest in, or any status, restriction, charge, or any other encumbrance that applies to, any piece of land to be vested will be extinguished when the land vests in the Crown; and
-- (c) the date on which the amalgamation will take effect.
+- Section 98: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6607548"></a>
 
 #### 99 Effect of notice of intention to amalgamate land
 
-On the date specified in the *Gazette* notice under [section 98](#DLM6601216),—
+<details><summary>Amendment history</summary>
 
-- (a) the land specified in the notice is amalgamated; and
-- (b) each estate, interest, status, restriction, charge, or any other encumbrance referred to in the notice in accordance with [section 98(b)(i) or (ii)](#DLM6601216) is extinguished.
+- Section 99: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6607549"></a>
 
 #### 100 Minister may publish vesting notice and amalgamation notice together
 
-The Minister may publish the information required by [sections 96](#DLM6581022) and [98](#DLM6601216) relating to the same piece of land in a single *Gazette* notice.
+<details><summary>Amendment history</summary>
+
+- Section 100: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6584100"></a>
 
 #### 101 Notice to be registered
 
-(1) The Minister may lodge a *Gazette* notice under [section 96](#DLM6581022) or [98](#DLM6601216) with the Registrar-General of Land, who must register it without fee against the appropriate record of title or records of title.
-
-(2) The Registrar-General of Land may require the deposit of a survey plan of any piece of land being amalgamated.
-
-(3) The Registrar-General of Land may do all things that may be necessary to give effect to the notice, including—
-
-- (a) cancelling any record of title:
-- (b) issuing 1 or more records of title:
-- (c) removing any estate, interest, status, restriction, charge, or other encumbrance.
-
-2011 No 12 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 101(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 101(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 101(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 101: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 ### Compulsory acquisition of land
 
@@ -1543,66 +1459,47 @@ The Minister may publish the information required by [sections 96](#DLM6581022) 
 
 ### Disposal of land
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
 <a id="DLM6579332"></a>
 
 #### 107 Disposal of land
 
-(1) Subject to the Minister’s approval, the chief executive may, if he or she thinks fit, in accordance with [sections 108](#DLM6601207) and [109](#DLM6579333) if applicable, dispose of land held by the Crown under this Act or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
-
-(2) *\[Repealed\]*
-
-(3) To avoid doubt, except as provided in [sections 108](#DLM6601207) and [109](#DLM6579333), nothing in [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies to the disposal of the land.
-
-(4) Nothing in [section 11](#DLM6579265) applies to the disposal of land to which this section applies.
-
-(5) This section and [sections 108](#DLM6601207) and [109](#DLM6579333) are subject to [section 7(2)](#DLM6579260).
-
-(6) In this section and [sections 108 and 109](#DLM6601207), the granting of a lease of land that, including rights of renewal, is or could be for a term of more than 35 years is a disposal of the land.
-
 <details><summary>Amendment history</summary>
 
-- Section 107(2): repealed, on the close of 30 June 2021, by [section 24](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312460) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 107: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6601207"></a>
 
 #### 108 Certain land to be disposed of under section 107 subject to offer back provisions in Public Works Act 1981
 
-Any requirements to offer land back under the Public Works Act 1981 continue to apply to land to which [section 107](#DLM6579332) applies if the land—
+<details><summary>Amendment history</summary>
 
-- (a) was declared in accordance with [section 92(4)](#DLM6579326) to be land held under this Act; or
-- (b) was declared under [section 53(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 to be land held under that Act.
+- Section 108: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6579333"></a>
 
 #### 109 Certain compulsorily acquired land to be disposed of under section 107 must be offered back
 
-(1) This section applies if land to which [section 107](#DLM6579332) applies—
+<details><summary>Amendment history</summary>
 
-- (a) is land in greater Christchurch outside the Christchurch central city, or residential land in the Christchurch central city, that was compulsorily acquired under [section 104](#DLM6579329); and
-- (b) has not been used for the purpose for which it was acquired or for any other purpose under this Act; and
-- (c) was not compulsorily acquired for the purpose of disposal or for purposes that included disposal.
+- Section 109: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
-(2) Before disposing of the land, the chief executive must offer to sell the land by private contract to the person from whom it was acquired or that person's successor—
+</details>
 
-- (a) at the current market value of the land as determined by a valuation carried out by a registered valuer; or
-- (b) if the chief executive considers it reasonable to do so, at any lesser price.
-
-(3) Subsection (2) does not apply if—
-
-- (a) the chief executive considers that—
-  - (i) to offer the land back would be impracticable, unreasonable, or unfair; or
-  - (ii) there has been a significant change in the character of the land in connection with the purpose for which it was acquired; or
-- (b) the land is to be set apart for a public work under [section 92(1)](#DLM6579326).
-
-(4) [Section 40(2A), (4), and (5)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies with all necessary modifications to an offer back under this section.
-
-(5) If any offer to sell land under subsection (2) has not been accepted within 20 working days of the receipt of the offer, this section ceases to apply and the land may be disposed of under [section 107](#DLM6579332).
-
-(6) To avoid doubt, the disposal of land in the Christchurch central city other than residential land is not subject to this section or [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981.
-
-2011 No 12 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="DLM6579334"></a>
 
@@ -1714,85 +1611,47 @@ Any requirements to offer land back under the Public Works Act 1981 continue to 
 
 ### Subpart 4 Appeal rights
 
+<details><summary>Amendment history</summary>
+
+- Subpart 4: repealed, on the close of 30 June 2023, pursuant to [section 151(3)](#DLM6743948).
+
+</details>
+
 <a id="DLM6579345"></a>
 
 #### 118 Appeal
 
-(1) There is no right of appeal against a decision of the Minister or the chief executive acting, or purporting to act, under this Act, except as provided in [sections 119](#DLM6579346) and [120](#DLM6579347).
-
-(2) A proceeding must not be brought, and a court must not hear any proceeding, that is in breach of this section.
-
-(3) To avoid doubt, there is no right of appeal, whether under this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), against any decision under [section 93](#DLM6579314) or [94](#DLM6581020).
-
-2011 No 12 [s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 118(3): amended, on the close of 30 June 2021, by [section 25](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312461) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 118: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579346"></a>
 
 #### 119 Exceptions to exclusion of appeals
 
-(1) Any person referred to in subsection (2) may appeal to the High Court—
-
-- (a) *\[Repealed\]*
-- (b) *\[Repealed\]*
-- (c) in respect of any dispute referred to in [section 76](#DLM6579307).
-- (d) *\[Repealed\]*
-- (e) *\[Repealed\]*
-
-(2) The persons who may appeal under subsection (1) are,—
-
-- (a) *\[Repealed\]*
-- (b) *\[Repealed\]*
-- (c) in the case of an appeal under subsection (1)(c), any adjoining owner who disputes the survey concerned or the lodgement of the caveat.
-- (d) *\[Repealed\]*
-- (e) *\[Repealed\]*
-
-(3) For the purposes of hearing an appeal under subsection (1), the court may appoint 1 or more suitably qualified persons (including an Environment Commissioner or other expert) to assist it by giving advice if the court considers that it is desirable to have expert assistance.
-
-(4) The advisers must give their advice in the manner that the court may direct during the proceeding on any question referred to them.
-
-(5) The advice is information provided to the court, and may be given the weight that the court thinks fit.
-
-(6) Any decision to which an appeal relates has full effect unless and until set aside by a court.
-
-2011 No 12 [s 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 119(1)(a): repealed, on the close of 30 June 2021, by [section 26(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 119(1)(b): repealed, on the close of 30 June 2021, by [section 26(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 119(1)(d): repealed, on the close of 30 June 2021, by [section 26(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 119(1)(e): repealed, on the close of 30 June 2021, by [section 26(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 119(2)(a): repealed, on the close of 30 June 2021, by [section 26(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 119(2)(b): repealed, on the close of 30 June 2021, by [section 26(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 119(2)(d): repealed, on the close of 30 June 2021, by [section 26(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 119(2)(e): repealed, on the close of 30 June 2021, by [section 26(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312462) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579347"></a>
 
 #### 120 Appeal from High Court and in some cases from Court of Appeal
 
-(1) An appeal to the Court of Appeal may, with the leave of that court, be brought against a decision of the High Court in a case referred to in section [119](#DLM6579346) on a question of law or on any other question.
-
-(2) The decision of the Court of Appeal is final.
-
-(3) *\[Repealed\]*
-
-2011 No 12 [s 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 120(2): amended, on the close of 30 June 2021, by [section 27(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312463) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 120(3): repealed, on the close of 30 June 2021, by [section 27(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312463) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 120: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6607552"></a>
 
@@ -2138,28 +1997,23 @@ Any requirements to offer land back under the Public Works Act 1981 continue to 
 
 ### Subpart 7 Miscellaneous provisions
 
+<details><summary>Amendment history</summary>
+
+- Subpart 7: repealed, on the close of 30 June 2023, pursuant to [section 151(3)](#DLM6743948).
+
+</details>
+
 <a id="DLM6579350"></a>
 
 #### 145 Protection from liability
 
-(1) Except as otherwise provided in this Act, no action lies against the Crown, or an officer or employee or a Minister of the Crown, or against any other person,—
+<details><summary>Amendment history</summary>
 
-- (a) to recover any damages or other amount for any loss, damage, or adverse effect that is due directly or indirectly to any action taken under this Act; or
-- (b) to require any work to be carried out or other action to be taken in order to remedy or mitigate any loss, damage, or adverse effect that results directly or indirectly from any action taken under this Act.
+- Section 145: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
-(2) No person who takes any action under this Act is liable under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for any fine, costs, or expenses in respect of that action, except as otherwise provided in this Act.
+</details>
 
-(3) Subsection (1) applies whether the loss, damage, or adverse effect is caused by any person taking any action or failing to take any action, so long as the act or omission occurred in the exercise or performance, or intended exercise or intended performance, of his or her functions, duties, or powers under this Act.
-
-(4) No person is exempted from liability under subsection (1) for any act or omission to act that constitutes bad faith or gross negligence on the part of that person.
-
-(5) If, under this Act, the Minister or the chief executive becomes a party to any agreement entered into by a council for the purposes of carrying out demolition or other works, the Minister or chief executive is entitled to the full benefit of any provision in the agreement that limits or excludes any liability of the council (such as liability for damage caused by, or for the costs of, demolition work) under the agreement.
-
-(6) If a council assumes any liability of the Minister or chief executive in relation to demolition or other works under this Act, the council is entitled to the full benefit of any provision in an agreement that limits or excludes any liability of the Minister or the chief executive (such as liability for damage caused by, or for the costs of, demolition work) under the agreement.
-
-(7) In this section, references to this Act include Orders in Council made under or continued by this Act.
-
-2011 No 12 [s 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 ### Repeal of Canterbury Earthquake Recovery Act 2011 and related matters
 
@@ -2257,19 +2111,6 @@ Any requirements to offer land back under the Public Works Act 1981 continue to 
 
 #### 151 Repeal of this Act and revocations
 
-(1) This Act, except for the provisions listed in subsections (2) and (3), is repealed on the close of 30 June 2021.
-
-(2) [Subpart 6](#DLM6616805) of Part 2 is repealed on the close of 30 June 2022.
-
-(3) This section and [sections 1](#DLM6579205), [3 to 7](#DLM6579208), [8(2)](#DLM6604600), [10](#DLM6610022), [11](#DLM6579265), [75](#DLM6579306), [76](#DLM6579307), [87(3), (4), (5), and (6)](#DLM6579317), [91 to 101](#DLM6579325), [107 to 109](#DLM6579332), [118](#DLM6579345), [119](#DLM6579346), [120](#DLM6579347), and [145](#DLM6579350) and the cross-headings above [sections 91](#DLM6579325), [92](#DLM6579326), and [107](#DLM6579332) are repealed at the earlier of—
-
-- (a) the close of 30 June 2023; and
-- (b) a date set by Order in Council, made by the Governor-General on the recommendation of the Minister.
-
-(4) At the close of 30 June 2021, every Order in Council continued by [section 147](#DLM6579356) that is in force is revoked.
-
-(5) An order under subsection (3)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
 2021-07-01
 
 [Greater Christchurch Regeneration Act 2016](#DLM6579200)
@@ -2288,22 +2129,13 @@ refer s 151(2)
 
 refer s 151(3); earlier date can be set by Order in Council
 
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 151: replaced, on 30 June 2020, by [section 28](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312465) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 151(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 151: repealed, on the close of 30 June 2023, by [section 151(3)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6579365"></a>
 
@@ -3823,12 +3655,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
-
-Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
-
 [Greater Christchurch Regeneration Amendment Act 2020](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312429) (2020 No 27)
 
-Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
-
-Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 151(1), (2)](#DLM6743948)
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 151(1), (2), (3)](#DLM6743948)
