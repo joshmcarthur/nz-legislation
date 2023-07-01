@@ -10,9 +10,9 @@ gazetted: "2022-11-01"
 
 # Land Transport (Clean Vehicle Standard) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2023-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2023
+**Version as at:** 1 July 2023
 
 Cindy Kiro, Governor-General
 
@@ -70,6 +70,11 @@ In these regulations, unless the context otherwise requires,—
 
 **Director** means the Director of Land Transport appointed under [section 104A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS475458) of the Land Transport Management Act 2003
 
+**disability vehicle** means a light vehicle that is used for the transportation of a person with a disability and is modified to do either or both of the following:
+
+- (a) enable a person in a wheelchair to safely enter and exit the vehicle and enable the person and the wheelchair to be safely restrained while the vehicle is moving:
+- (b) provide a person in a wheelchair or of limited mobility with assistance to enter and exit the vehicle through the use of a swivel or swing-out seat
+
 **expiry date**, in relation to a carbon dioxide credit, means the date, 3 years from the end of the year in which the credits accrue, on which the carbon dioxide credit expires under [section 178(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649426) or [183(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649434) of the Act
 
 **imported** has the meaning given in [section 173](../../../act/public/1998/110-land-transport-act-1998.md#LMS649415) of the Act
@@ -84,7 +89,10 @@ In these regulations, unless the context otherwise requires,—
 
 **Type A vehicle** has the meaning given in [section 172(1)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649413) of the Act
 
-**Type B vehicle** has the meaning given in [section 172(1)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649413) of the Act
+**Type B vehicle** means—
+
+- (a) a Type B vehicle within the meaning given in [section 172(1)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649413) of the Act:
+- (b) a disability vehicle
 
 **used**, in relation to a light vehicle, has the meaning given in [section 172(1)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649413) of the Act
 
@@ -94,6 +102,13 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) for the purpose of the reference period within the meaning of [regulation 9(2)(a)](#LMS773913), unladen weight as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act; and
 - (b) for the purpose of the reference periods within the meaning of [regulation 9(2)(b) to (d)](#LMS773913), the unladen mass of a vehicle determined in accordance with Schedule 3 of Land Transport Rule: Vehicle Efficiency and Emissions Data 2022.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **disability vehicle**: inserted, on 1 July 2023, by [regulation 4(1)](../2023/94-land-transport-clean-vehicle-standard-amendment-regulations-2023.md#LMS841740) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2023 (SL 2023/94).
+- Regulation 3 **Type B vehicle**: replaced, on 1 July 2023, by [regulation 4(2)](../2023/94-land-transport-clean-vehicle-standard-amendment-regulations-2023.md#LMS841740) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2023 (SL 2023/94).
+
+</details>
 
 <a id="LMS773900"></a>
 
@@ -804,6 +819,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Clean Vehicle Standard) Amendment Regulations 2023](../2023/94-land-transport-clean-vehicle-standard-amendment-regulations-2023.md#LMS841729) (SL 2023/94)
 
 Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64): [section 12](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788082)
 
