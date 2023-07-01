@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Food Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2023-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2023
+**Version as at:** 1 July 2023
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -590,6 +590,29 @@ The operator must ensure that food-related accessories—
 <details><summary>Amendment history</summary>
 
 - Regulation 27(3): replaced, on 1 July 2022, by [regulation 5](../2021/402-food-amendment-regulations-2021.md#LMS598707) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
+
+<a id="LMS864810"></a>
+
+#### 27A Simulated recall of food or food-related accessory
+
+(1) The operator must conduct a simulated recall of food and food-related accessories at least every 12 months—
+
+- (a) after a simulated recall; or
+- (b) after a genuine recall, if the recall demonstrated the traceability and recall procedures to be effective.
+
+(2) A simulated recall must demonstrate the effectiveness of the operator’s traceability and recall procedures.
+
+(3) In this regulation, **effectiveness** is measured by—
+
+- (a) the proportion of food or food-related accessories that was or would have been successfully traced and recalled; and
+- (b) the time taken to trace and recall affected food or food-related accessories; and
+- (c) any other matters set out in a notice under [section 405](../../../act/public/2014/32-food-act-2014.md#DLM2996554) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27A: inserted, on 1 July 2023, by [regulation 6](../2021/402-food-amendment-regulations-2021.md#LMS598710) of the Food Amendment Regulations 2021 (SL 2021/402).
 
 </details>
 
@@ -1263,6 +1286,29 @@ The operator must ensure that food-related accessories—
 <details><summary>Amendment history</summary>
 
 - Regulation 72(3): replaced, on 1 July 2022, by [regulation 8](../2021/402-food-amendment-regulations-2021.md#LMS598712) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
+
+<a id="LMS864814"></a>
+
+#### 72A Simulated recall of food or food-related accessory
+
+(1) The operator must conduct a simulated recall of food and food-related accessories at least every 12 months—
+
+- (a) after a simulated recall; or
+- (b) after a genuine recall, if the recall demonstrated the traceability and recall procedures to be effective.
+
+(2) A simulated recall must demonstrate the effectiveness of the operator’s traceability and recall procedures.
+
+(3) In this regulation, **effectiveness** is measured by—
+
+- (a) the proportion of food or food-related accessories that was or would have been successfully traced and recalled; and
+- (b) the time taken to trace and recall affected food or food-related accessories; and
+- (c) any other matters set out in a notice under [section 405](../../../act/public/2014/32-food-act-2014.md#DLM2996554) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72A: inserted, on 1 July 2023, by [regulation 9](../2021/402-food-amendment-regulations-2021.md#LMS598715) of the Food Amendment Regulations 2021 (SL 2021/402).
 
 </details>
 
@@ -2490,6 +2536,29 @@ A registered importer must, before the food arrives in New Zealand, take all rea
 
 </details>
 
+<a id="LMS864819"></a>
+
+#### 126A Simulated recalls
+
+(1) A registered importer must conduct a simulated recall of food at least every 12 months—
+
+- (a) after a simulated recall; or
+- (b) after a genuine recall, if the recall demonstrated the traceability and recall procedures to be effective.
+
+(2) A simulated recall must demonstrate the effectiveness of the operator’s traceability and recall procedures.
+
+(3) In this regulation, **effectiveness** is measured by—
+
+- (a) the proportion of food or food-related accessories that was or would have been successfully traced and recalled; and
+- (b) the time taken to trace and recall affected food or food-related accessories; and
+- (c) any other matters set out in a notice under [section 405](../../../act/public/2014/32-food-act-2014.md#DLM2996554) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 126A: inserted, on 1 July 2023, by [regulation 13](../2021/402-food-amendment-regulations-2021.md#LMS598722) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
+
 <a id="DLM6684491"></a>
 
 #### 127 Information that must be provided to Joint Border Management System or food safety officer
@@ -2743,6 +2812,29 @@ This Part applies to any person or food business that—
 <details><summary>Amendment history</summary>
 
 - Regulation 137C: inserted, on 1 July 2022, by [regulation 14](../2021/402-food-amendment-regulations-2021.md#LMS598727) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
+
+<a id="LMS864854"></a>
+
+#### 137D Simulated recall of exported food
+
+(1) An exporter to whom this Part applies must conduct a simulated recall of food at least every 12 months—
+
+- (a) after a simulated recall; or
+- (b) after a genuine recall, if the recall demonstrated the traceability and recall procedures to be effective.
+
+(2) A simulated recall must demonstrate the effectiveness of the operator’s traceability and recall procedures.
+
+(3) In this regulation, **effectiveness** is measured by—
+
+- (a) the proportion of food or food-related accessories that was or would have been successfully traced and recalled; and
+- (b) the time taken to trace and recall affected food or food-related accessories; and
+- (c) any other matters set out in a notice under [section 405](../../../act/public/2014/32-food-act-2014.md#DLM2996554) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 137D: inserted, on 1 July 2023, by [regulation 15](../2021/402-food-amendment-regulations-2021.md#LMS598730) of the Food Amendment Regulations 2021 (SL 2021/402).
 
 </details>
 
