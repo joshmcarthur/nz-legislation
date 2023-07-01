@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2023
 
 **Former title:** Ministry of Energy (Abolition) Act 1989
 
@@ -303,6 +303,8 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 (2A) Despite subsections (1) and (2), levies recovered under [sections 23](#DLM195026) and [24](#DLM195028) may be applied for the purpose of meeting a portion of the costs of the EECA, in performing its functions and exercising its powers and duties under the [Energy Efficiency and Conservation Act 2000](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM54947), where the size of the portion to be met by each levy under this Act is determined by the Minister.
 
+(2B) Levies recovered under [section 24](#DLM195028) may also be applied for the purpose of meeting the reasonable costs and expenses of the Crown in promoting resilience of engine fuel supplies in New Zealand.
+
 (3) Levies recovered under [section 24](#DLM195028) may be applied for the purpose of meeting the reasonable costs and expenses incurred by the Crown for the purpose set out in subsection (2)(ba) on and from 1 July 2013, even though subsection (2)(ba) commences after that date.
 
 (4) In this section, **International Energy Agreement** has the meaning given in [section 2](../1976/155-international-energy-agreement-act-1976.md#DLM440515) of the International Energy Agreement Act 1976.
@@ -316,6 +318,7 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 - Section 14(1)(c): amended, on 1 November 2010, by [section 159](../2010/116-electricity-industry-act-2010.md#DLM2634599) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 14(2)(ba): inserted, on 24 February 2015, by [section 4(1)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720914) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 - Section 14(2A): inserted, on 1 July 2017, by [section 11](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005037) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 14(2B): inserted, on 1 July 2023, by [section 4](../2023/23-energy-fuels-levies-and-references-amendment-act-2023.md#LMS842168) of the Energy (Fuels, Levies, and References) Amendment Act 2023 (2023 No 23).
 - Section 14(3): inserted, on 24 February 2015, by [section 4(2)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720914) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 - Section 14(4): inserted, on 24 February 2015, by [section 4(2)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720914) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 
@@ -1961,6 +1964,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Energy (Fuels, Levies, and References) Amendment Act 2023](../2023/23-energy-fuels-levies-and-references-amendment-act-2023.md#LMS842156) (2023 No 23)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
