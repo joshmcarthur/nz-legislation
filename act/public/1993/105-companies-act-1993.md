@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2023
+**Version as at:** 1 July 2023
 
 **Assent:** 28 September 1993
 
@@ -14921,11 +14921,11 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 (3B) If the Registrar, under [section 24(1)](#DLM320128), requires a company to change its name, no fee is payable in respect of an application for the reservation of a name or an application to change the name of the company.
 
-(3C) Regulations made under this section may authorise a fee, or a portion of a fee, payable under this section to be used to recover the costs, or a share of the costs, of the Registrar of New Zealand Business Numbers in the performance or exercise of the Registrar’s functions, powers, and duties under the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
+(3C) *\[Repealed\]*
 
-(3D) The costs recovered in accordance with subsection (3C), and the functions, powers, and duties in relation to which those costs were incurred, need not be related, directly or indirectly, to the company or companies from which the fee is collected.
+(3D) *\[Repealed\]*
 
-(3E) Subsections (3C) and (3D) and this subsection are repealed on 1 July 2023.
+(3E) *\[Repealed\]*
 
 (4) Any fee or amount payable to the Registrar is recoverable by the Registrar in any court of competent jurisdiction as a debt due to the Crown.
 
@@ -14955,9 +14955,9 @@ s 372(3C), (3D), and (3E) are repealed — see s 372(3E).
 - Section 372(2): amended, on 6 June 2019, by [section 4(2)](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203584) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
 - Section 372(3A): inserted, on 1 July 1994, by section 45 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 372(3B): inserted, on 1 July 1994, by section 45 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Section 372(3C): inserted, on 6 June 2019, by [section 4(3)](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203584) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
-- Section 372(3D): inserted, on 6 June 2019, by [section 4(3)](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203584) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
-- Section 372(3E): inserted, on 6 June 2019, by [section 4(3)](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203584) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+- Section 372(3C): repealed, on 1 July 2023, by section 372(3E).
+- Section 372(3D): repealed, on 1 July 2023, by section 372(3E).
+- Section 372(3E): repealed, on 1 July 2023, by section 372(3E).
 - Section 372(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -19150,6 +19150,6 @@ Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82)
 
 Companies Act 1993 Amendment Act 1994 (1994 No 6)
 
-Companies Act 1993 (1993 No 105): [sections 138B](#LMS348187), [395A](#LMS349139)
+Companies Act 1993 (1993 No 105): [sections 138B](#LMS348187), [372(3E)](#DLM323228), [395A](#LMS349139)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
