@@ -10,7 +10,13 @@ gazetted: "2023-06-22"
 
 # Local Government Members (2023/24) Determination 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/142-local-government-members-2023-24-determination-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/142-local-government-members-2023-24-determination-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/142-local-government-members-2023-24-determination-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/142/en/2023-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/142-local-government-members-2023-24-determination-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/142-local-government-members-2023-24-determination-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/142-local-government-members-2023-24-determination-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/142/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2023
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This determination is made by the Remuneration Authority under the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and [clauses 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) and [7A](../../../act/public/2002/84-local-government-act-2002.md#DLM4929927) of Schedule 7 of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule.
 
@@ -1998,7 +2004,7 @@ The [Local Government Members (2022/23) Determination 2022](https://github.com/j
 
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
-| Chairperson | 107,503 |
+| Mayor | 107,503 |
 | Deputy Mayor | 32,416 |
 | Chairperson Stratford Sport NZ Rural Travel Fund | 24,081 |
 | Chairperson Farm and Aerodrome Committee | 26,628 |
@@ -2599,6 +2605,12 @@ The [Local Government Members (2022/23) Determination 2022](https://github.com/j
 | Councillor with no additional responsibilities | 57,022 |
 | Councillor (minimum allowable remuneration) | 53,850 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2: amended, on 1 July 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/143-local-government-members-2023-24-amendment-determination-2023.md) of the Local Government Members (2023/24) Amendment Determination 2023 (SL 2023/143).
+
+</details>
+
 Dated at Wellington this 20th day of June 2023.
 
 Geoff Summers,<br>Chairperson.
@@ -2610,6 +2622,10 @@ Vern Walsh,<br>Member.
 <a id="LMS860392"></a>
 
 ## Explanatory memorandum
+
+**Note: the following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Members (2023/24) Amendment Determination 2023**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -2723,6 +2739,30 @@ This table below sets out the local government governance remuneration pools, wh
 
 However, if a council has delegated significant powers and functions to a community board and as a consequence proposes an increase to the remuneration of community board members, the additional funds will come out of the council’s governance remuneration pool.
 
+**Note: the preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Members (2023/24) Amendment Determination 2023**
+
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 June 2023.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Local Government Members (2023/24) Determination 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Local Government Members (2023/24) Amendment Determination 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/143-local-government-members-2023-24-amendment-determination-2023.md) (SL 2023/143)
