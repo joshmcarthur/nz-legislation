@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 1 July 2023
 
 **Assent:** 21 December 2004
 
@@ -3357,20 +3357,11 @@ The statement of responsibility must—
 - (a) audit the statements and information referred to in subsection (1)(a); and
 - (b) provide an audit report to the Crown entity within 4 months after the end of each financial year.
 
-**Extension of time limit for 2020/21 and 2021/22 audits**
-
-(3) Despite the time limit in subsection (2)(b),—
-
-- (a) in relation to the financial year ending with 30 June 2021, the audit report referred to in that subsection must be provided by the Auditor-General no later than the close of 31 December 2021; and
-- (b) in relation to the financial year ending with 30 June 2022, the audit report referred to in that subsection must be provided by the Auditor-General no later than the close of 31 December 2022.
-
-(4) However, subsection (3) applies to an entity only if its financial year ends with 30 June.
-
-(5) Subsections (3) and (4), the heading above subsection (3), and this subsection are repealed at the close of 30 June 2023.
-
 (3) *\[Repealed\]*
 
 (4) *\[Repealed\]*
+
+(5) *\[Repealed\]*
 
 2021-07-01
 
@@ -3387,13 +3378,10 @@ See s 156(5) (inserted on 13 July 2021)
 <details><summary>Amendment history</summary>
 
 - Section 156: replaced, on 1 July 2014, by [section 66](../2013/51-crown-entities-amendment-act-2013.md#DLM5327140) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 156(3) heading: inserted, on 13 July 2021, by [section 4](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517869) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
-- Section 156(3) heading: repealed, at the close of 30 June 2021, by section 156(4).
-- Section 156(3): inserted, on 13 July 2021, by [section 4](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517869) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
-- Section 156(3): repealed, at the close of 30 June 2021, by section 156(4).
-- Section 156(4): inserted, on 13 July 2021, by [section 4](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517869) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
-- Section 156(4): repealed, at the close of 30 June 2021, by section 156(4).
-- Section 156(5): inserted, on 13 July 2021, by [section 4](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517869) of the Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29).
+- Section 156(3) heading: repealed, at the close of 30 June 2023, by section 156(5).
+- Section 156(3): repealed, at the close of 30 June 2023, by section 156(5).
+- Section 156(4): repealed, at the close of 30 June 2023, by section 156(5).
+- Section 156(5): repealed, at the close of 30 June 2023, by section 156(5).
 
 </details>
 
@@ -4437,7 +4425,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | **Name** | **Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
 | Broadcasting Standards Authority |  |  |  |  |  |
-| Children's Commissioner |  |  |  |  |  |
+| Children and Young People’s Commission |  |  |  |  |  |
 | Climate Change Commission |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |
 | Criminal Cases Review Commission |  |  |  |  |  |
@@ -4461,6 +4449,8 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 - Schedule 1 Part 3 table heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Schedule 1 Part 3 Children and Young People’s Commission: inserted, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Schedule 1 Part 3 Children’s Commissioner: repealed, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Schedule 1 Part 3 Climate Change Commission: inserted, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Schedule 1 Part 3 Criminal Cases Review Commission: inserted, on 3 April 2020, by [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680) of the Criminal Cases Review Commission Act 2019 (2019 No 66).
 - Schedule 1 Part 3 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
@@ -5303,11 +5293,11 @@ Statutes Amendment Act 2022 (2022 No 75): [Part 10](../2022/75-statutes-amendmen
 
 [Crown Entities (Auckland Light Rail Limited) Order 2022](../../../secondary-legislation/pco-drafted/2022/271-crown-entities-auckland-light-rail-limited-order-2022.md#LMS758027) (SL 2022/271)
 
+Children and Young People's Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
+
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
-
-Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29): [Part 1](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517870)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
