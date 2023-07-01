@@ -9,17 +9,17 @@ assent: "1989-11-13"
 
 # Crimes of Torture Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/106-crimes-of-torture-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/106/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/106-crimes-of-torture-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/106/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2018
+**Version as at:** 1 July 2023
 
 **Assent:** 13 November 1989
 
 **Commencement:** 13 November 1989
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -59,7 +59,7 @@ but does not include any act or omission arising only from, or inherent in, or i
 
 **public official** means—
 
-- (a) any person in the service of Her Majesty in right of New Zealand, including—
+- (a) any person in the service of the Sovereign in right of New Zealand, including—
   - (i) a member of any of the Armed Forces of New Zealand; and
   - (ii) a judicial officer and a law enforcement officer within the meaning of [Part 6](../1961/43-crimes-act-1961.md#DLM328728) of the Crimes Act 1961; and
   - (iii) an officer within the meaning of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848); and
@@ -75,6 +75,7 @@ but does not include any act or omission arising only from, or inherent in, or i
 - Section 2(1) **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **Fugitive Offenders Act 1881**: repealed, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
 - Section 2(1) **New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) **public official** paragraph (a): editorial change, made by the PCO, on 31 July 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **public official** paragraph (a)(iii): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **public official** paragraph (a)(iiia): inserted, on 1 March 1995, by section 31 of the Penal Institutions Amendment Act 1994 (1994 No 120).
 - Section 2(1) **public official** paragraph (a)(iiia): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -306,7 +307,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) an Ombudsman holding office under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983):
 - (b) the Independent Police Conduct Authority:
-- (c) the Children's Commissioner:
+- (c) the Children and Young People’s Commission:
 - (d) the Registrar of the Court Martial of New Zealand appointed under [section 79](../2007/101-court-martial-act-2007.md#DLM1002042) of the Court Martial Act 2007:
 - (e) any other person, body or agency that is designated a National Preventive Mechanism
 
@@ -331,6 +332,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 16: added, on 5 December 2006, by [section 7](../2006/68-crimes-of-torture-amendment-act-2006.md#DLM393100) of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 - Section 16  **National Preventive Mechanism** paragraph (b): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 16 **National Preventive Mechanism** paragraph (c): amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Section 16 **National Preventive Mechanism** paragraph (d): substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 16 **place of detention** paragraph (da): inserted, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 16 **place of detention** paragraph (f): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -1427,21 +1429,25 @@ When visiting a State Party, the members of the Subcommittee on Prevention shall
 - (1.) The present Protocol, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations.
 - (2.) The Secretary-General of the United Nations shall transmit certified copies of the present Protocol to all States.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Crimes of Torture Act 1989 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Crimes of Torture Act 1989 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Children and Young People's Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
