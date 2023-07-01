@@ -10,9 +10,9 @@ gazetted: "1977-03-09"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2023-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 June 2023
+**Version as at:** 1 July 2023
 
 Denis Blundell, Governor-General
 
@@ -1794,6 +1794,14 @@ Temazepam
 
 Triazolam
 
+Zopiclone
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A Zopiclone: inserted, on 1 July 2023, by [regulation 18(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784040) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+
+</details>
+
 <a id="DLM5461161"></a>
 
 ## Schedule 1B Controlled drugs that designated prescriber pharmacists may prescribe
@@ -1835,6 +1843,15 @@ A reference in this schedule to a substance is a reference to the substance in e
 - (23) Temazepam
 - (24) Tetrahydrocannabinol when a Class B1 controlled drug
 - (25) Triazolam
+- (26) Zolpidem
+- (27) Zopiclone
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B item 26: inserted, on 1 July 2023, by [regulation 19(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784041) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Schedule 1B item 27: inserted, on 1 July 2023, by [regulation 19(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784041) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+
+</details>
 
 <a id="DLM6198245"></a>
 
