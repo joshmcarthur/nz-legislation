@@ -10,9 +10,9 @@ gazetted: "2022-03-03"
 
 # Land Transport (Clean Vehicle Discount Scheme Charges) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/52/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/52/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2022
+**Version as at:** 1 July 2023
 
 Cindy Kiro, Governor-General
 
@@ -111,11 +111,11 @@ The following vehicles are declared to be excluded vehicles for the purposes of 
 
 #### 7 Carbon dioxide emissions-based charges payable on first registration of eligible light vehicles
 
-(1) The person who registers, for the first time, any new or used eligible light vehicle with carbon dioxide emissions of 192 grams or more per kilometre must pay the charge calculated in accordance with subclause (2) or (3) (whichever applies).
+(1) The person who registers, for the first time, any new or used eligible light vehicle with carbon dioxide emissions of 150 grams or more per kilometre must pay the charge calculated in accordance with subclause (2) or (3) (whichever applies).
 
-(2) The charge for a new eligible light vehicle (excluding goods and services tax) is $4,500 or the amount calculated in accordance with the following formula (whichever is the lesser):
+(2) The charge for a new eligible light vehicle (excluding goods and services tax) is $6,000 or the amount calculated in accordance with the following formula (whichever is the lesser):
 
-c = (e – 186) × 50<br>
+c = 500 + ((e – 150) × 50)<br>
 
 where—
 
@@ -123,9 +123,9 @@ where—
 
 *e* is the carbon dioxide emissions in grams based on WLTP.
 
-(3) The charge for a used eligible light vehicle (excluding goods and services tax) is $2,500 or the amount calculated in accordance with the following formula (whichever is the lesser):
+(3) The charge for a used eligible light vehicle (excluding goods and services tax) is $3,000 or the amount calculated in accordance with the following formula (whichever is the lesser):
 
-c = (e – 186) × 37.5<br>
+c = 250 + ((e – 150) × 25)<br>
 
 where—
 
@@ -134,6 +134,14 @@ where—
 *e* is the carbon dioxide emissions in grams based on WLTP.
 
 (4) The charge (including applicable goods and services tax) must be paid to the Registrar of Motor Vehicles at the same time as the person pays for the registration of the vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 1 July 2023, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md) of the Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023 (SL 2023/93).
+- Regulation 7(2): replaced, on 1 July 2023, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md) of the Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023 (SL 2023/93).
+- Regulation 7(3): replaced, on 1 July 2023, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md) of the Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023 (SL 2023/93).
+
+</details>
 
 <a id="LMS643196"></a>
 
@@ -159,7 +167,59 @@ Charges paid under [regulation 7](#LMS643195) are land transport revenue for the
 
 ## Part 1 Provision relating to these regulations as made
 
+<a id="LMS866272"></a>
+
+#### 1
+
 Where a vehicle was first certified for entry under the Act before 1 April 2022, the Land Transport Rule: Vehicle Efficiency and Emissions Data 2022 applies to the extent necessary to determine the carbon dioxide emissions of the vehicle for the purposes of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1 number: inserted, on 1 July 2023, by [regulation 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md) of the Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023 (SL 2023/93).
+
+</details>
+
+<a id="LMS866285"></a>
+
+## Part 2 Provisions relating to Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2 : inserted, on 1 July 2023, by [regulation 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md) of the Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023 (SL 2023/93).
+
+</details>
+
+<a id="LMS866283"></a>
+
+#### 2 Interpretation
+
+In [clause 3](#LMS866284),—
+
+**commencement date** means 1 July 2023
+
+**new law relating to carbon dioxide emissions-based charges**  means [regulation 7](#LMS643195) of these regulations (as in force immediately after the commencement date)
+
+**old law relating to carbon dioxide emissions-based charges**  means [regulation 7](#LMS643195) of these regulations (as in force immediately before the commencement date).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 July 2023, by [regulation 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md) of the Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023 (SL 2023/93).
+
+</details>
+
+<a id="LMS866284"></a>
+
+#### 3 Changes to charges relating to date of first vehicle registration
+
+(1) The old law relating to carbon dioxide emissions-based charges continues to apply in respect of the first registration of an eligible vehicle that occurs on a date before the commencement date.
+
+(2) The new law relating to carbon-dioxide emissions-based charges applies in respect of the first registration of an eligible vehicle that occurs on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 1 July 2023, by [regulation 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md) of the Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023 (SL 2023/93).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -203,5 +263,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md) (SL 2023/93)
 
 Secondary Legislation Confirmation Act 2022 (2022 No 82): [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md)
