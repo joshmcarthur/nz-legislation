@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 1 July 2023
 
 **Assent:** 29 August 2006
 
@@ -279,7 +279,7 @@ In this Act, unless the context otherwise requires,—
 
 **other investigating authority**, in relation to a death, means an authority (other than a coroner) permitted or required by law to investigate the death; and includes, without limitation, any of the following authorities:
 
-- (a) the Commissioner as defined in [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003:
+- (a) *\[Repealed\]*
 - (b) the Civil Aviation Authority of New Zealand established by [section 72A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (c) the Corporation as defined in [section 39](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100961) of the Accident Compensation Act 2001:
 - (d) the Director or a Deputy Director or a district inspector as defined in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
@@ -349,6 +349,7 @@ In this Act, unless the context otherwise requires,—
 - Section 9 **Justice**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **listed pathologist**: repealed, on 21 July 2016, by [section 7(7)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **medical procedure**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **other investigating authority** paragraph (a): repealed, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Section 9 **other investigating authority** paragraph (c): amended, on 21 July 2016, by [section 7(5)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **other investigating authority** paragraph (g): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 9 **other investigating authority** paragraph (h): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -4196,6 +4197,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Coroners Amendment Act 2023](../2023/8-coroners-amendment-act-2023.md#LMS737255) (2023 No 8)
+
+Children and Young People's Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
 
 [Coroners (Coronial Cap) Amendment Act 2022](../2022/29-coroners-coronial-cap-amendment-act-2022.md#LMS694259) (2022 No 29)
 
