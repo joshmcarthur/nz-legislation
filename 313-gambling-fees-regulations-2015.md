@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Gambling (Fees) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/313/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/313/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 1 July 2023
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 7th day of December 2015
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Department of Internal Affairs.
 
@@ -164,38 +164,57 @@ a × b × c
 
 where—
 
-*a* is the number of whole months in any one financial year for which the licence is valid; and
+*a* is the number of whole months in any full or part financial year for which the licence is valid; and
 
 *b* is the relevant monthly rate of annual fee (specified in the fourth column of [Part 2](#DLM6673440) of Schedule 2) for that financial year; and
 
-*c* is the number of gaming machines specified in the licence.
+*c* is the number of gaming machines connected to the electronic monitoring system.
 
 (3) If a class 4 venue annual fee has been paid under [regulation 8(1)(c)](#DLM6673445) and the fee payable for the period for which the licence is renewed differs from the amount paid (whether because the renewal of the licence is to be granted for a period other than 12 months, or for some other reason), the difference between the fee already paid and the fee calculated in accordance with this regulation—
 
 - (a) is payable by the applicant (if a higher fee is payable than the fee already paid); or
 - (b) may be refunded by the Secretary to the applicant (if a lower fee is payable than the fee already paid).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2) formula item a: amended, on 1 July 2023, by [regulation 4(1)](../2023/86-gambling-fees-amendment-regulations-2023.md#LMS839187) of the Gambling (Fees) Amendment Regulations 2023 (SL 2023/86).
+- Regulation 9(2) formula item c: amended, on 1 July 2023, by [regulation 4(2)](../2023/86-gambling-fees-amendment-regulations-2023.md#LMS839187) of the Gambling (Fees) Amendment Regulations 2023 (SL 2023/86).
+
+</details>
+
 <a id="DLM6673620"></a>
 
 #### 10 Additional fee payable if number of gaming machines increases
 
-(1) An additional amount of class 4 venue annual fee is payable if, during the term of a class 4 venue licence, the licence is amended to include additional gaming machines.
+(1) An additional amount of class 4 venue annual fee is payable if, during the term of a class 4 venue licence, additional gaming machines to those taken into account under item c of the formula in regulation 9(2) are connected to the electronic monitoring system.
 
 (2) The amount of additional fee payable by the licence holder is the difference between—
 
-- (a) the amount payable by the licence holder under the amended licence for the whole months for which the licence remains valid after the date of the amendment; and
-- (b) the amount paid by the licence holder for the whole months for which the licence remains valid after the date of the amendment.
+- (a) the amount payable by the licence holder for the whole months for which the licence remains valid after the date on which the additional gaming machines are connected to the electronic monitoring system; and
+- (b) the amount paid by the licence holder for the whole months for which the licence remains valid after the date on which the additional gaming machines are connected to the electronic monitoring system.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: replaced, on 1 July 2023, by [regulation 5](../2023/86-gambling-fees-amendment-regulations-2023.md#LMS839190) of the Gambling (Fees) Amendment Regulations 2023 (SL 2023/86).
+
+</details>
 
 <a id="DLM6673621"></a>
 
 #### 11 Refund of fee if number of gaming machines reduced
 
-(1) The Secretary may refund to the holder of a class 4 venue licence any class 4 venue annual fee paid by the holder if the licence has been amended to specify a number of gaming machines that is fewer than the number of gaming machines specified in the licence immediately before the amendment.
+(1) The Secretary may refund to the holder of a class 4 venue licence any class 4 venue annual fee paid by the holder if gaming machines taken into account under item c of the formula in regulation 9(2) are disconnected from the electronic monitoring system.
 
 (2) The amount the Secretary may refund is the difference between—
 
-- (a) the amount paid by the licence holder for the whole months for which the licence remains valid after the date of the amendment; and
-- (b) the amount payable by the licence holder under the amended licence for the whole months for which the licence remains valid after the date of the amendment.
+- (a) the amount paid by the licence holder for the whole months for which the licence remains valid after the date on which the gaming machines are disconnected from the electronic monitoring system; and
+- (b) the amount payable by the licence holder for the whole months for which the licence remains valid after the date on which the gaming machines are disconnected from the electronic monitoring system.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 1 July 2023, by [regulation 5](../2023/86-gambling-fees-amendment-regulations-2023.md#LMS839190) of the Gambling (Fees) Amendment Regulations 2023 (SL 2023/86).
+
+</details>
 
 <a id="DLM6673622"></a>
 
@@ -803,6 +822,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Gambling (Fees) Amendment Regulations 2023](../2023/86-gambling-fees-amendment-regulations-2023.md#LMS839181) (SL 2023/86)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230)
 
