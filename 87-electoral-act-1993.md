@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 1 July 2023
 
 **Assent:** 17 August 1993
 
@@ -9205,7 +9205,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a party secretary:
 - (b) a candidate:
 - (c) a registered promoter:
-- (d) an unregistered promoter who does not incur advertising expenses exceeding $14,700 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
+- (d) an unregistered promoter who does not incur advertising expenses exceeding $15,700 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
 
 (2) The amount in subsection (1)(d) is inclusive of goods and services tax.
 
@@ -9216,7 +9216,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 204B: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 204B(1)(d): amended, on 1 July 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) of the Electoral (Expenditure Limit) Order 2022 (SL 2022/153).
+- Section 204B(1)(d): amended, on 1 July 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/96-electoral-expenditure-limit-order-2023.md) of the Electoral (Expenditure Limit) Order 2023 (SL 2023/96).
 
 </details>
 
@@ -9749,8 +9749,8 @@ Every person is guilty of—
 
 (1) The total election expenses of a candidate in respect of any regulated period must not exceed—
 
-- (a) $30,600 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
-- (b) $61,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
+- (a) $32,600 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
+- (b) $65,200 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
 
 (2) The amounts in subsection (1) are inclusive of goods and services tax.
 
@@ -9759,8 +9759,8 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 205C: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 205C(1)(a): amended, on 1 July 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) of the Electoral (Expenditure Limit) Order 2022 (SL 2022/153).
-- Section 205C(1)(b): amended, on 1 July 2022, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) of the Electoral (Expenditure Limit) Order 2022 (SL 2022/153).
+- Section 205C(1)(a): amended, on 1 July 2023, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/96-electoral-expenditure-limit-order-2023.md) of the Electoral (Expenditure Limit) Order 2023 (SL 2023/96).
+- Section 205C(1)(b): amended, on 1 July 2023, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/96-electoral-expenditure-limit-order-2023.md) of the Electoral (Expenditure Limit) Order 2023 (SL 2023/96).
 
 </details>
 
@@ -10182,10 +10182,10 @@ Every person is guilty of—
 
 (1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed—
 
-- (a) $1,301,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
-- (b) $30,600 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
+- (a) $1,388,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
+- (b) $32,600 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
 
-(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $30,600 for each electoral district contested by a candidate for the party.
+(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $32,600 for each electoral district contested by a candidate for the party.
 
 (3) The amounts in subsections (1) and (2) are inclusive of goods and services tax.
 
@@ -10194,9 +10194,9 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206C: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206C(1)(a): amended, on 1 July 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) of the Electoral (Expenditure Limit) Order 2022 (SL 2022/153).
-- Section 206C(1)(b): amended, on 1 July 2022, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) of the Electoral (Expenditure Limit) Order 2022 (SL 2022/153).
-- Section 206C(2): amended, on 1 July 2022, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) of the Electoral (Expenditure Limit) Order 2022 (SL 2022/153).
+- Section 206C(1)(a): amended, on 1 July 2023, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/96-electoral-expenditure-limit-order-2023.md) of the Electoral (Expenditure Limit) Order 2023 (SL 2023/96).
+- Section 206C(1)(b): amended, on 1 July 2023, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/96-electoral-expenditure-limit-order-2023.md) of the Electoral (Expenditure Limit) Order 2023 (SL 2023/96).
+- Section 206C(2): amended, on 1 July 2023, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/96-electoral-expenditure-limit-order-2023.md) of the Electoral (Expenditure Limit) Order 2023 (SL 2023/96).
 
 </details>
 
@@ -10711,14 +10711,14 @@ Every person is guilty of—
 
 #### 206V Maximum amount of registered promoter's total election expenses
 
-(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $367,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
+(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $391,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
 
 (2) The amount in subsection (1) is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Section 206V: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206V(1): amended, on 1 July 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) of the Electoral (Expenditure Limit) Order 2022 (SL 2022/153).
+- Section 206V(1): amended, on 1 July 2023, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/96-electoral-expenditure-limit-order-2023.md) of the Electoral (Expenditure Limit) Order 2023 (SL 2023/96).
 
 </details>
 
@@ -15196,13 +15196,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Electoral (Expenditure Limit) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/96-electoral-expenditure-limit-order-2023.md) (SL 2023/96)
+
 [Electoral Amendment Act 2022](../2022/80-electoral-amendment-act-2022.md#LMS722393) (2022 No 80)
 
 Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62): [Part 1](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704193)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
-
-[Electoral (Expenditure Limit) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/153-electoral-expenditure-limit-order-2022.md) (SL 2022/153)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
