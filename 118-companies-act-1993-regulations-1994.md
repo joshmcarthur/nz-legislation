@@ -10,9 +10,9 @@ gazetted: "1994-06-16"
 
 # Companies Act 1993 Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2019-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2019
+**Version as at:** 1 July 2023
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 13th day of June 1994
 
 Present:<br>The Right Hon D C McKinnon presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -119,9 +119,9 @@ The office of each District Registrar shall be open to the public for the transa
 - (a) the statements and reports have been lodged under [section 461H](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027081) of the Financial Markets Conduct Act 2013; and
 - (b) a fee has been paid under [regulation 9](../2014/110-financial-markets-conduct-fees-regulations-2014.md#DLM6356500) of the Financial Markets Conduct (Fees) Regulations 2014 on the lodgement of the statements and reports.
 
-(2A) A portion of any fee set out in [Schedule 2](#DLM190880) may be used to recover the costs, or a share of the costs, of the Registrar of New Zealand Business Numbers in the performance or exercise of the Registrar’s functions, powers, and duties under the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
+(2A) *\[Revoked\]*
 
-(2B) Subclause (2A) and this subclause are revoked on 1 July 2023.
+(2B) *\[Revoked\]*
 
 (3) The fees prescribed by subclause (1) are inclusive of goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
@@ -134,8 +134,8 @@ r 5(2A) and (2B) — see r 5(2B).
 <details><summary>Amendment history</summary>
 
 - Regulation 5(2): replaced, on 1 July 2017, by [regulation 4](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297520) of the Companies Act 1993 Amendment Regulations 2017 (LI 2017/140).
-- Regulation 5(2A): inserted, on 6 June 2019, by [section 6(2)](../../../act/public/2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203587) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
-- Regulation 5(2B): inserted, on 6 June 2019, by [section 6(2)](../../../act/public/2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203587) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+- Regulation 5(2A): revoked, on 1 July 2023, by regulation 5(2B).
+- Regulation 5(2B): revoked, on 1 July 2023, by regulation 5(2B).
 
 </details>
 
@@ -1066,7 +1066,7 @@ Fax No (if any):
 |  |
 | --- |
 | **Important Information** |
-| - Refer to sections 186 to 193 of the Companies Act 1993.<br>- A company must have a registered office and an address for service in New Zealand.<br>- The address for service may be the company's registered office or another place, but it must not be a postal centre or document exchange address.<br>- If the registered office or the address for service is at the offices of any firm of chartered accountants, barristers and solicitors, or any other person, you must state that the company's registered office or its address for service is at the offices of that firm or person and also state the particulars of the location in any building of those offices.<br>- If the registered office or the address for service is not at the offices of any such firm or person but is located in a building occupied by persons other than the company, you must state the particulars of its location in the building. |
+| - Refer to [sections 186 to 193](../../../act/public/1993/105-companies-act-1993.md#DLM320858) of the Companies Act 1993.<br>- A company must have a registered office and an address for service in New Zealand.<br>- The address for service may be the company's registered office or another place, but it must not be a postal centre or document exchange address.<br>- If the registered office or the address for service is at the offices of any firm of chartered accountants, barristers and solicitors, or any other person, you must state that the company's registered office or its address for service is at the offices of that firm or person and also state the particulars of the location in any building of those offices.<br>- If the registered office or the address for service is not at the offices of any such firm or person but is located in a building occupied by persons other than the company, you must state the particulars of its location in the building. |
 | **Note:** The change in registered office or the change in address for service takes effect on a date stated in this notice not being a date that is earlier than 5 working days after this notice is registered. |
 |  |
 |  |
@@ -1763,7 +1763,7 @@ Name of signatory:
 |  |  |  |
 |  |  |  |
 | The following documents must accompany this application: |  |  |
-| - 1 A certified copy of the certificate of incorporation of the overseas company or any other similar document that evidences the incorporation of the overseas company.<br>- 2 A certified copy of the documents defining the constitution of the overseas company.<br>- 3 A statutory declaration by a director or authorised person that the overseas company is not prevented from being registered as a company under the Companies Act 1993 by either section 346 or section 347 of that Act.<br>- 4 A completed application to register a company under the Companies Act 1993.<br>- 5 If any document referred to above is not in English, a translation of the document certified in accordance with the Companies Act 1993 Regulations 1994. |  |  |
+| - 1 A certified copy of the certificate of incorporation of the overseas company or any other similar document that evidences the incorporation of the overseas company.<br>- 2 A certified copy of the documents defining the constitution of the overseas company.<br>- 3 A statutory declaration by a director or authorised person that the overseas company is not prevented from being registered as a company under the Companies Act 1993 by either [section 346](../../../act/public/1993/105-companies-act-1993.md#DLM322887) or [section 347](../../../act/public/1993/105-companies-act-1993.md#DLM322888) of that Act.<br>- 4 A completed application to register a company under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569).<br>- 5 If any document referred to above is not in English, a translation of the document certified in accordance with the Companies Act 1993 Regulations 1994. |  |  |
 | Signature of director: |  |  |
 | Date: |  |  |
 | Full legal name of director: |  |  |
@@ -1807,7 +1807,7 @@ Name of signatory:
 |  |  |
 |  |  |
 | The following documents must accompany this application: |  |
-| - 1 A copy of the special resolution approving the making of this application.<br>- 2 A copy of the public notice that complies with section 353 of the Companies Act 1993 and particulars of its publication.<br>- 3 A statutory declaration by a director of the company that—<br>- (a) the company is not in liquidation and, to the best of his or her knowledge, an application under section 241 of the Companies Act 1993 has not been made to put the company into liquidation:<br>- (b) no receiver or manager has been appointed in relation to any of the property of the company:<br>- (c) the company has not entered into a compromise with its creditors or a class of creditors under Part 14 of the Companies Act 1993, and that no such compromise has been proposed in relation to the property of the company:<br>- (d) the court has not approved a compromise under Part 15 of the Companies Act 1993 in relation to the company and, to the best of his or her knowledge, an application to the court to approve such a compromise has not been made:<br>- (e) the company would, immediately before it is removed from the register, satisfy the solvency test.<br>- 4 Written notice from the Commissioner of Inland Revenue stating that the Commissioner has no objection to the company being removed from the New Zealand register.<br>- 5 A copy of the certificate of incorporation of the company or a similar document that evidences its incorporation under the law in force in, or in any part of, the other country.<br>- 6 If any document referred to in paragraph 5 above is not in English, a translation of the document certified in accordance with the Companies Act 1993 Regulations 1994. |  |
+| - 1 A copy of the special resolution approving the making of this application.<br>- 2 A copy of the public notice that complies with [section 353](../../../act/public/1993/105-companies-act-1993.md#DLM322895) of the Companies Act 1993 and particulars of its publication.<br>- 3 A statutory declaration by a director of the company that—<br>- (a) the company is not in liquidation and, to the best of his or her knowledge, an application under [section 241](../../../act/public/1993/105-companies-act-1993.md#DLM321678) of the Companies Act 1993 has not been made to put the company into liquidation:<br>- (b) no receiver or manager has been appointed in relation to any of the property of the company:<br>- (c) the company has not entered into a compromise with its creditors or a class of creditors under [Part 14](../../../act/public/1993/105-companies-act-1993.md#DLM321160) of the Companies Act 1993, and that no such compromise has been proposed in relation to the property of the company:<br>- (d) the court has not approved a compromise under [Part 15](../../../act/public/1993/105-companies-act-1993.md#DLM321178) of the Companies Act 1993 in relation to the company and, to the best of his or her knowledge, an application to the court to approve such a compromise has not been made:<br>- (e) the company would, immediately before it is removed from the register, satisfy the solvency test.<br>- 4 Written notice from the Commissioner of Inland Revenue stating that the Commissioner has no objection to the company being removed from the New Zealand register.<br>- 5 A copy of the certificate of incorporation of the company or a similar document that evidences its incorporation under the law in force in, or in any part of, the other country.<br>- 6 If any document referred to in paragraph 5 above is not in English, a translation of the document certified in accordance with the Companies Act 1993 Regulations 1994. |  |
 | Signature of director/authorised person: |  |
 | Date: |  |
 | Full name of director/authorised person: |  |
@@ -2200,27 +2200,27 @@ Fax No (if any):
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104)
 
 Date of notification in *Gazette*: 16 June 1994.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Companies Act 1993 Regulations 1994 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Companies Act 1993 Regulations 1994 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
-
-New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25): [section 6](../../../act/public/2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203587)
+### 4 Amendments incorporated in this consolidation
 
 [Companies Act 1993 Amendment Regulations 2017](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297512) (LI 2017/140)
 
@@ -2239,3 +2239,5 @@ New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (201
 [Companies Act 1993 Amendment Regulations 2001](../2001/361-companies-act-1993-amendment-regulations-2001.md#DLM94520) (SR 2001/361)
 
 Companies Act 1993 Regulations 1994, Amendment No 1 (SR 1996/34)
+
+Companies Act 1993 Regulations 1994 (SR 1994/118): [regulation 5(2B)](#DLM190593)
