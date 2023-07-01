@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2023-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2023
+**Version as at:** 1 July 2023
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -6486,7 +6486,7 @@ SR 1996/196 r 26
 
 #### 250 Penalties and interest due to Corporation in respect of unpaid levies
 
-(1) This section applies if any levy payable under this Act or any former Act is unpaid on the day that is 30 days after the date on which payment is due.
+(1) This section applies if any levy payable under this Act or any former Act is unpaid on the day  after the date on which payment is due.
 
 (2) The due date for payment may not be less than 30 days after the date of the notice advising that the levy is payable.
 
@@ -6518,7 +6518,7 @@ SR 1996/196 r 26
 
 <details><summary>Amendment history</summary>
 
-- Section 250(1): amended, on 1 August 2008, by [section 25(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107526) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 250(1): amended, on 1 July 2023, by [section 13](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564303) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Section 250(2): amended, on 1 August 2008, by [section 25(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107526) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 250(4): amended, on 1 August 2008, by [section 25(3)(a)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107526) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 250(4): amended, on 1 August 2008, by [section 25(3)(b)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107526) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
