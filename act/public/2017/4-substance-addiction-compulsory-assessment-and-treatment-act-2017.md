@@ -9,9 +9,9 @@ assent: "2017-02-21"
 
 # Substance Addiction (Compulsory Assessment and Treatment) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/4/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/4/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2023
 
 **Assent:** 21 February 2017
 
@@ -1014,7 +1014,7 @@ Every patient is entitled to the company of others.
 - (d) the Privacy Commissioner:
 - (e) the Health and Disability Commissioner:
 - (f) a Human Rights Commissioner:
-- (g) in the case of a patient who is a child or young person, the Children’s Commissioner:
+- (g) in the case of a patient who is a child or young person, a board member of the Children and Young People’s Commission:
 - (h) the Director-General of Health:
 - (i) the Director:
 - (j) a district inspector:
@@ -1022,6 +1022,12 @@ Every patient is entitled to the company of others.
 - (l) an approved specialist from whom the patient has sought a second opinion about the patient's condition.
 
 1992 No 46 [s 123(3)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264226)
+
+<details><summary>Amendment history</summary>
+
+- Section 63(2)(g): amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+
+</details>
 
 <a id="DLM6609212"></a>
 
@@ -2247,6 +2253,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Children and Young People’s Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
