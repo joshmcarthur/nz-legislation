@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Residential Care and Disability Support Services Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 1 July 2023
 
 **Assent:** 28 September 2018
 
@@ -1277,7 +1277,7 @@ Regulations may be made under [section 74](#LMS41682) that provide for payment o
 
 #### 75 Annual adjustments for increase in Consumers Price Index
 
-(1) The applicable asset thresholds set out in [Part 1](#LMS41536) of Schedule 2 must be increased on 1 July 2019, and on every following 1 July, by an amount that reflects the upwards movement (if any) in the index number of the Consumers Price Index (all groups) for the year ending on the previous 31 March.
+(1) The applicable asset thresholds set out in [Part 1](#LMS41706) of Schedule 2 must be increased on 1 July 2019, and on every following 1 July, by an amount that reflects the upwards movement (if any) in the index number of the Consumers Price Index (all groups) for the year ending on the previous 31 March.
 
 (2) The income-from-assets exemption (as defined in [Part 3](#LMS41721) of Schedule 2) must be increased on 1 July 2019, and on every following 1 July, by an amount that reflects the upwards movement (if any) in the index number of the Consumers Price Index (all groups) for the year ending on the previous 31 March.
 
@@ -1444,21 +1444,21 @@ Regulations made under [section 132D](https://github.com/joshmcarthur/nz-legisla
 - (a) the year 1 July 2018 to 30 June 2019; and
 - (b) all later years beginning on 1 July.
 
-(2) Threshold A is $256,554 and applies to every qualifying person or special case person (**P**)—
+(2) Threshold A is $273,628 and applies to every qualifying person or special case person (**P**)—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a qualifying person or special case person; or
 - (c) whose spouse or partner is not a qualifying person or special case person but who has elected, under [clause 2](#LMS41704), to have Threshold A apply to P rather than Threshold B.
 
-(3) Threshold B is $140,495 and applies to every qualifying person or special case person (**P**)—
+(3) Threshold B is $149,845 and applies to every qualifying person or special case person (**P**)—
 
 - (a) whose spouse or partner is not a qualifying person or special case person; and
 - (b) who has not elected, under [clause 2](#LMS41704), to have Threshold A apply to R.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1(2): amended, on 1 July 2022, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692680) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
-- Schedule 2 clause 1(3): amended, on 1 July 2022, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692680) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
+- Schedule 2 clause 1(2): amended, on 1 July 2023, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2023/88-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS841593) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2023 (SL 2023/88).
+- Schedule 2 clause 1(3): amended, on 1 July 2023, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2023/88-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS841593) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2023 (SL 2023/88).
 
 </details>
 
@@ -1532,15 +1532,15 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or any other amount or amounts as may be prescribed by regulations made under [section 74](#LMS41682)):
 
-- (a) $1,114, if the person is single; or
-- (b) $2,228, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $3,341 if the person's spouse or partner is not a resident assessed as requiring care.
+- (a) $1,188, if the person is single; or
+- (b) $2,376, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $3,564 if the person's spouse or partner is not a resident assessed as requiring care.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2022, by [regulation 4(3)(a)](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692680) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2022, by [regulation 4(3)(b)](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692680) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2022, by [regulation 4(3)(c)](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692680) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2023, by [regulation 4(3)(a)](../../../secondary-legislation/pco-drafted/2023/88-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS841593) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2023 (SL 2023/88).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2023, by [regulation 4(3)(b)](../../../secondary-legislation/pco-drafted/2023/88-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS841593) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2023 (SL 2023/88).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2023, by [regulation 4(3)(c)](../../../secondary-legislation/pco-drafted/2023/88-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS841593) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2023 (SL 2023/88).
 
 </details>
 
@@ -1634,9 +1634,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
+[Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/88-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS841586) (SL 2023/88)
 
-[Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692673) (SL 2022/149)
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) (2022 No 30)
 
