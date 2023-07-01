@@ -10,9 +10,9 @@ gazetted: "2018-09-27"
 
 # Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 July 2023
 
 **Former title:** Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
@@ -66,7 +66,12 @@ These regulations come into force on 1 October 2018.
 
 **Act** means the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
 
-**cash assets** has the same meaning as in [section 68(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783259) of the Social Security Act 2018
+**cash assets**,—
+
+- (a) has the same meaning as in [section 68(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783259) of the Social Security Act 2018; but
+- (b) despite paragraph (a), includes a child support payment to which—
+  - (i) item 23 of [clause 1](202-social-security-regulations-2018.md#LMS96992) and [clause 62](202-social-security-regulations-2018.md#LMS866711) of Schedule 8 of the Social Security Regulations 2018 applies; or
+  - (ii) item 24 of [clause 1](202-social-security-regulations-2018.md#LMS96992) and [clause 62](202-social-security-regulations-2018.md#LMS866711) of Schedule 8 of the Social Security Regulations 2018 applies
 
 **Crown** means all or any of the following:
 
@@ -95,7 +100,7 @@ These regulations come into force on 1 October 2018.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **Act**: amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Regulation 3(1) **cash assets**: amended, on 30 November 2018, by [regulation 4(1)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
+- Regulation 3(1) **cash assets**: replaced, on 1 July 2023, by [section 69](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS840010) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 3(1) **COVID-19 income relief payment**: revoked, on 11 February 2021, by [clause 2(2)](#LMS353424) of the Schedule.
 - Regulation 3(1) **COVID-19 Income Relief Payment Programme**: revoked, on 11 February 2021, by [clause 2(2)](#LMS353424) of the Schedule.
 - Regulation 3(1) **Crown** paragraph (b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -203,15 +208,20 @@ For the purpose of [section 110(1)(a)](../../../act/public/1992/76-housing-restr
 
 <a id="LMS84484"></a>
 
-#### 14 Certain payments not to be income
+#### 14 Certain amounts or payments not to be income
 
 For the purpose of [section 110(1)(b)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6090033), a person’s weekly income does not include—
 
 - (a) an amount or a payment—
   - (i) received as a benefit, an allowance, or other payment under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) not referred to in [regulation 13(a)](#LMS84482); or
   - (ii) received as a parental tax credit, child tax credit, in-work tax credit, or Best Start tax credit under [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
-  - (iii) of a kind stated in any of [clause 8(b) to (j) and (m) to (p)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784823) of Schedule 3 of the Social Security Act 2018; or
-  - (iv) of a kind stated in [clause 4](202-social-security-regulations-2018.md#LMS97001) of Schedule 8 of the Social Security Regulations 2018; or
+  - (iii) of a kind stated in any of [clause 8(b) to (j) and (m) to (p)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784823) of Schedule 3 of the Social Security Act 2018 (for example,—
+    - (A) in that [clause 8(m)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784823), an amount of child support that is an interest acquired by the person (for example, an interest acquired that is an offset child support payment or an interest acquired by way of any child support debt recovery by reduced further payments of child support):
+    - (B) in that [clause 8(n)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784823), a child support deduction for a receiving carer who is a UCB beneficiary:
+    - (C) in that [clause 8(na)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784823), a child support excess payment, which includes, without limitation, a mixed child support payment); or
+  - (iv) of a kind stated in [clause 4](202-social-security-regulations-2018.md#LMS97001) of Schedule 8 of the Social Security Regulations 2018, except for a child support payment to which—
+    - (A) item 30 of [clause 4](202-social-security-regulations-2018.md#LMS97001) and [clause 63](202-social-security-regulations-2018.md#LMS866718) of Schedule 8 of the Social Security Regulations 2018 applies; or
+    - (B) item 31 of [clause 4](202-social-security-regulations-2018.md#LMS97001) and [clause 64](202-social-security-regulations-2018.md#LMS866720) of Schedule 8 of the Social Security Regulations 2018 applies; or
 - (b) for a person with a disability (**A**),—
   - (i) the value of any regular disability support services supplied to A:
   - (ii) any direct payment of disability support made by or on behalf of the Crown to A, or a person on A’s behalf, for the purposes of purchasing or obtaining disability support services for A; or
@@ -221,9 +231,10 @@ For the purpose of [section 110(1)(b)](../../../act/public/1992/76-housing-restr
 
 <details><summary>Amendment history</summary>
 
+- Regulation 14 heading: amended, on 1 July 2023, by [section 70(1)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825500) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 14(a)(i): amended, on 30 November 2018, by [regulation 5(1)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130124) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
-- Regulation 14(a)(iii): amended, on 30 November 2018, by [regulation 5(2)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130124) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
-- Regulation 14(a)(iv): inserted, on 30 November 2018, by [regulation 5(3)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130124) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
+- Regulation 14(a)(iii): replaced, on 1 July 2023, by [section 70(2)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825500) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Regulation 14(a)(iv): replaced, on 1 July 2023, by [section 70(2)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825500) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -323,6 +334,38 @@ The revocation of [regulation 13(a)(ia)](#LMS84482) does not affect its operatio
 
 </details>
 
+<a id="LMS867337"></a>
+
+## Part 3 Provisions relating to Child Support (Pass On) Acts Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3: inserted, on 1 July 2023, by [section 71(a)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825502) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867336"></a>
+
+#### 4 Application of amendments
+
+(1) In this clause,—
+
+**amendments** means the amendments made to these regulations by [subpart 4](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825503) of Part 2 of the Child Support (Pass On) Acts Amendment Act 2023
+
+**child support**, **child support year**, and **formula assessment** have the meanings in [section 2(1)](../../../act/public/1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991.
+
+(2) The amendments apply only to child support payments based on child support in respect of a period (whether all, or any part, of a child support year) that starts on or after 1 July 2023.
+
+(3) The child support referred to in subclause (2) includes, but is not limited to, child support under a formula assessment or a voluntary agreement or an order of the court made or entered into before 1 July 2023.
+
+(4) Child support in respect of a period (whether all, or any part, of a child support year) that starts before 1 July 2023 is subject to these regulations as in force at the relevant time before 1 July 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 4: inserted, on 1 July 2023, by [section 71(a)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825502) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -346,6 +389,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 2 [subpart 4](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825503)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
