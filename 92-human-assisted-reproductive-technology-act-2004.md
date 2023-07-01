@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 1 July 2023
 
 **Assent:** 21 November 2004
 
@@ -891,7 +891,7 @@ The Minister must establish a committee to be known as the Advisory Committee on
 - (f) 1 or more members with expertise in relevant areas of the law; and
 - (g) 1 or more members with the ability to articulate the interests of children.
 
-(5) Any person appointed by virtue of subsection (4)(g) must at the time of his or her appointment hold the office of Children's Commissioner or be a representative or employee of the person who holds that office.
+(5) Any person appointed by virtue of subsection (4)(g) must at the time of his or her appointment be a board member, representative, or employee of the Children and Young People’s Commission.
 
 (6) At least half the members of the advisory committee must be laypersons.
 
@@ -900,6 +900,12 @@ The Minister must establish a committee to be known as the Advisory Committee on
 - (a) is a health practitioner within the meaning of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311); or
 - (b) is involved in health research; or
 - (c) is employed by or associated with, or has a pecuniary interest in, a provider.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(5): amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+
+</details>
 
 <a id="DLM319348"></a>
 
@@ -2007,6 +2013,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Children and Young People's Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
