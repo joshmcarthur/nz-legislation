@@ -10,9 +10,9 @@ gazetted: "1992-03-26"
 
 # Child Support Rules 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/58/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/58/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 1 July 2023
 
 Catherine A Tizard, Governor-General
 
@@ -256,7 +256,7 @@ SR 1981/261 [r 14](../1981/261-family-proceedings-rules-1981.md#DLM76049)
 
 #### 13 Affidavit to accompany certain applications
 
-(1) Every application on notice (except an application for an urgent maintenance order under [section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381) of the Act) shall be accompanied by an affidavit made by the applicant or some other person deposing to the matters on which the application is based.
+(1) Every application on notice shall be accompanied by an affidavit made by the applicant or some other person deposing to the matters on which the application is based.
 
 (2) Every affidavit accompanying a notice of appeal under [section 100](../../../act/public/1991/142-child-support-act-1991.md#DLM255328) or [section 101](../../../act/public/1991/142-child-support-act-1991.md#DLM255329) or [section 102](../../../act/public/1991/142-child-support-act-1991.md#DLM255330) or [section 103](../../../act/public/1991/142-child-support-act-1991.md#DLM255331) of the Act shall exhibit—
 
@@ -264,6 +264,12 @@ SR 1981/261 [r 14](../1981/261-family-proceedings-rules-1981.md#DLM76049)
 - (b) a copy of the Commissioner's notice of disallowance.
 
 (3) Every affidavit shall, where the application is to be served, be served with that application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 13(1): amended, on 1 July 2023, by [section 21](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825293) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM153237"></a>
 
@@ -358,11 +364,13 @@ SR 1981/261 [r 17](../1981/261-family-proceedings-rules-1981.md#DLM76075)
 
 #### 19 Declaration of financial means
 
-(1) Every application under [section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381) of the Act shall be accompanied by a statutory declaration in [form CS 37](#DLM153678).
+<details><summary>Amendment history</summary>
 
-(2) Every such declaration shall be served with that application.
+- Rule 19: revoked, on 1 July 2023, by [section 22](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825294) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
-SR 1981/261 [r 20](../1981/261-family-proceedings-rules-1981.md#DLM76086)
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM153243"></a>
 
@@ -2139,58 +2147,25 @@ Signature:
 
 ### CS 21 Application for urgent maintenance order
 
-[Section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381), Child Support Act 1991
+<details><summary>Amendment history</summary>
 
-###### (General heading—Form CS 1)
+- Schedule 1 form CS 21: revoked, on 1 July 2023, by [section 23(1)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825295) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
-I applied to the Commissioner on \[*date*\] for formula assessment of child support in respect of \[*full name of child(ren)*\]. The respondent is the person from whom the application sought payment of child support. Attached is a copy of that application.
+</details>
 
-I am not a social security beneficiary.
-
-**Take** notice that I intend to apply to the District Court for an order that the respondent pay periodic or other amounts towards the maintenance of \[*full name of child(ren)*\]. I apply for an order \[*state precisely the nature of the order sought*\].
-
-\[*Full name of child(ren)*\] is (*or* are) in urgent need of financial assistance because—
-
-\[*Set out sufficient information to inform the court of the facts relied upon in support of the application*\].
-
-Signature of applicant:
-
-Date:
-
-**To** the Registrar
-
-District Court
-
-\[*place*\]
-
-and
-
-**To** the Respondent.
-
-This application is filed by \[*name*\], whose address for service is at \[*address*\].
+*\[Revoked\]*
 
 <a id="DLM153646"></a>
 
 ### CS 22 Urgent maintenance order
 
-[Section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381), Child Support Act 1991
+<details><summary>Amendment history</summary>
 
-###### (General heading—Form CS 1)
+- Schedule 1 form CS 22: revoked, on 1 July 2023, by [section 23(1)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825295) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
-Upon application to it, the court orders that the respondent pay $\[*amount*\] per week (*or* per month) (*or* \[*specify the amount(s) to be paid*\]) towards the maintenance of \[*full name of child(ren)*\].
+</details>
 
-The order shall apply for the period of time beginning on \[*date*\] and ending with \[*date*\]—
-
-**Except** that the order shall not apply after—
-
-- (a) the final determination under the Act that child support is not payable for the child; or
-- (b) if a determination is made under the Act that child support is payable for the child, the receipt by the applicant of, or on account of, the first payment of such child support.
-
-Date:
-
-Signature:
-
-(Registrar)
+*\[Revoked\]*
 
 <a id="DLM153648"></a>
 
@@ -2745,7 +2720,7 @@ Signature:
 
 ### CS 37 Declaration of financial means and their sources
 
-[rr 19(1)](#DLM153242), [38(2)(a)](#DLM153266)
+[r 38(2)(a)](#DLM153266)
 
 [Section 234(2)(d)](../../../act/public/1991/142-child-support-act-1991.md#DLM257348), Child Support Act 1991
 
@@ -2824,6 +2799,12 @@ Declared at \[*place, date*\]
 Signature:
 
 (solicitor *or* Justice of the Peace \[*or other person authorised to take a statutory declaration*\])
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CS 37 heading: amended, on 1 July 2023, by [section 23(2)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825295) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM153682"></a>
 
@@ -3298,6 +3279,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 1 [subpart 2](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825296)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
