@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 1 July 2023
 
 **Assent:** 10 October 1975
 
@@ -3363,6 +3363,8 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Ethylone**
 
+**Fentanyl**
+
 **JWH-018**
 
 **MDMA** (2-methylamino-1-(3,4-methylenedioxyphenyl) propane)
@@ -3406,6 +3408,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 - Schedule 2 Part 1 clause 1 **Cocaine**: repealed, on 13 January 1988, by section 9(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Schedule 2 Part 1 clause 1 **N-ethyl pentylone**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **Ethylone**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+- Schedule 2 Part 1 clause 1 **Fentanyl**: inserted, on 1 July 2023, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **JWH-018**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **MDMA**: inserted, on 9 September 2005, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 - Schedule 2 Part 1 clause 1 **MDMB-CHMICA**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
@@ -3662,8 +3665,6 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Etoxeridine** (1-\[2-(2-hydroxyethoxy)ethyl\]-4-phenylpiperidine-4-carboxylic acid ethyl ester)
 
-**Fentanyl** (1-phenethyl-4-(*N*-propionylanilino)piperidine)
-
 ***p*****-fluorofentanyl** (4′-fluoro-*N*-1-(phenethyl-4-piperidyl) propionanilide)
 
 **Furethidine** (1-(2-tetrahydrofurfuryloxyethyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester)
@@ -3804,6 +3805,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 - Schedule 2 Part 3 clause 1 **Acetyl-α-methylfentanyl**: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 2 Part 3 clause 1 **Alfentanil**: inserted, on 6 November 1986, by section 4 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
+- Schedule 2 Part 3 clause 1 **Fentanyl** (1-phenethyl-4-(*N*-propionylanilino)piperidine): repealed, on 1 July 2023, by [clause 5(3)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 3 clause 1 **p-fluorofentanyl**: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 2 Part 3 clause 1 **β-hydroxyfentanyl**: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 2 Part 3 clause 1 **β-hydroxy-3-methylfentanyl**: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
@@ -4218,6 +4220,10 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Triazolam**.
 
+**Zolpidem**
+
+**Zopiclone**
+
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Part 5 clause 1 **Alprazolam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
@@ -4261,6 +4267,8 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 - Schedule 3 Part 5 clause 1 **Temazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Tetrazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Triazolam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
+- Schedule 3 Part 5 clause 1 **Zolpidem**: inserted, on 1 July 2023, by [clause 6(3)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643105) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+- Schedule 3 Part 5 clause 1 **Zopiclone**: inserted, on 1 July 2023, by [clause 6(3)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643105) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 </details>
 
