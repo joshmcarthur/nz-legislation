@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Public and Community Housing Management Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 July 2023
 
 **Former title:** Housing Restructuring and Tenancy Matters Act 1992
 
@@ -106,10 +106,10 @@ Title
 
 **calculate** includes ascertain
 
-**calculation mechanism**,—
+**calculation mechanism** means—
 
-- (a) before the commencement of the regulations first made under [section 114](#DLM6090043), means [sections 107 to 113](#DLM6090030) and the provisions of [Schedule 2](#DLM270302); and
-- (b) after that commencement, means [sections 107 to 113](#DLM6090030) and the regulations for the time being in force under [section 114](#DLM6090043)
+- (a) [sections 107 to 113](#DLM6090030); and
+- (b) the regulations for the time being in force under [section 114](#DLM6090043)
 
 **code of conduct**,—
 
@@ -216,7 +216,7 @@ Title
 - Section 2(1) **authority**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **board**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) **calculate**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Section 2(1) **calculation mechanism**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **calculation mechanism**: replaced, on 1 July 2023, by [section 63](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825489) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 2(1) **code of conduct**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **community housing**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **community housing provider**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -2891,6 +2891,23 @@ The assessable income of an applicable person is the agency's estimate of the pe
 - (a) an applicable person has directly or indirectly deprived himself or herself of any income or property; and
 - (b) as a consequence of the deprivation, an income-related rent of any social housing in respect of which the person is an applicable person is (or but for this section would be) lower than it would otherwise be.
 
+(1A) For the purposes of this section, deprivation of income, property, or both, by an applicable person excludes that applicable person doing all or any of—
+
+- (a) not applying for a formula assessment of child support payable in respect of a qualifying child under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
+- (b) electing to end a formula assessment of child support payable in respect of a qualifying child under that Act:
+- (c) choosing not to enter into a voluntary agreement for child support in respect of a qualifying child under that Act (whether or not that voluntary agreement—
+  - (i) is a voluntary agreement that, under [section 48](../1991/142-child-support-act-1991.md#DLM254078) of that Act, qualifies for acceptance by the Commissioner of Inland Revenue; and so
+  - (ii) is a qualifying voluntary agreement (as defined in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of that Act)):
+- (d) making under that Act an election to terminate liability under a qualifying voluntary agreement that, under [section 48](../1991/142-child-support-act-1991.md#DLM254078) of that Act, has been accepted by the Commissioner of Inland Revenue:
+- (e) not making, or making, any other arrangement (for example, one in respect of a qualifying child and that is not a qualifying voluntary agreement (as those terms are defined in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of that Act)) that does or may affect whether or what child support is payable in respect of a qualifying child under that Act.
+
+(1B) Subsection (1A) does not apply to, and does not limit the application of [section 9](../1991/142-child-support-act-1991.md#DLM253531) (UCB beneficiaries must apply for formula assessment) of the Child Support Act 1991 to,—
+
+- (a) an applicant for an unsupported child’s benefit; or
+- (b) the spouse or partner of that applicant; or
+- (c) a UCB beneficiary (as defined in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991); or
+- (d) the spouse or partner of that UCB beneficiary.
+
 (2) The agency may treat the person's assessable income as having been increased to the extent the agency thinks necessary to reflect the deprivation, or any lesser extent.
 
 (3) Subsection (2) overrides [sections 107(1)](#DLM6090030) and [113](#DLM6090042).
@@ -2904,6 +2921,8 @@ The assessable income of an applicable person is the agency's estimate of the pe
 <details><summary>Amendment history</summary>
 
 - Section 112: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 112(1A): inserted, on 1 July 2023, by [section 64](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825491) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 112(1B): inserted, on 1 July 2023, by [section 64](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825491) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -3012,6 +3031,59 @@ For the purposes of [section 108](#DLM6090031), a person's weekly income is the 
 
 - Section 115: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 115(2): brought into force, on 14 April 2016, by [section 2(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200612) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="LMS867163"></a>
+
+#### 115A How duty to advise satisfied for information share child support payment made to person
+
+**How section 115(1), (2), or (3) is satisfied for payment**
+
+(1) [Section 115(1), (2), or (3)](#DLM6091001) is satisfied for a change in a person’s circumstances that is an information share child support payment made to the person if the payment is disclosed to the agency under an approved information sharing agreement (as defined in [section 138](../2020/31-privacy-act-2020.md#LMS23568) of the Privacy Act 2020) between—
+
+- (a) the Inland Revenue Department (as the department responsible for the administration of the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)); and
+- (b) the agency (as the department, departmental agency, or Crown entity responsible for the administration of provisions of this Act).
+
+**Exception if person does not promptly advise of matter relevant to review**
+
+(2) However, subsection (1) does not apply if—
+
+- (a) the agency has in some way notified the person that the payment has been disclosed to the agency under an approved information sharing agreement (*see* the examples given in subsection (3)); and
+- (b) the person does not promptly advise the agency of a change in the person’s circumstances that relates to the payment, and that is or may be relevant to a review under all or any of—
+  - (i) [section 116](#DLM6091003) (reviews of income-related rents):
+  - (ii) [section 117](#DLM6091004) (agency may review housing eligibility):
+  - (iii) [section 118](#DLM6091005) (agency may review housing needs of tenant).
+
+  **Example**
+
+  **Examples of change in circumstances that relates to payment**
+
+  Examples of a change in the person’s circumstances that relates to the payment include that—
+
+  - the person did not receive all or any of the payment:
+  - the payment as received by the person is of a smaller amount than the amount of the payment as disclosed to the agency under an approved information sharing agreement:
+  - the person has been incorrectly identified as the proper recipient of the payment.
+
+**Examples of agency notifying person that payment disclosed to agency**
+
+(3) For the purposes of subsection (2)(a), examples of the agency in some way notifying the person that the payment has been disclosed to the agency under an approved information sharing agreement include the agency notifying the person—
+
+- (a) that information share child support payments are, or will be, disclosed to the agency under an approved information sharing agreement; or
+- (b) that 1 or more particular information share child support payments disclosed to the agency under an approved information sharing agreement are or may be relevant to—
+  - (i) a review proposed to be conducted under all or any of [sections 116 to 118](#DLM6091003); or
+  - (ii) any outcome (for example, any proposed outcome) of a review conducted under all or any of [sections 116 to 118](#DLM6091003).
+
+**Meaning of information share child support payment**
+
+(4) In this section, **information share child support payment**—
+
+- (a) has the same meaning as in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018; and therefore
+- (b) excludes a general provisions child support payment (as that term is defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018).
+
+<details><summary>Amendment history</summary>
+
+- Section 115A: inserted, on 1 July 2023, by [section 65](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS832739) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -5099,224 +5171,185 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: added, on 9 August 2000, by [section 6](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57866) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Schedule 2: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
 ### Prescribed proportions, thresholds, and amounts
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
 <a id="DLM270305"></a>
 
 #### 1 Proportion of income up to threshold
 
-The proportion of 25% is prescribed for the purposes of [section 107(2)(a)](#DLM6090030).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1: amended, on 14 April 2014, by [section 23(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 1: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM270306"></a>
 
 #### 2 Thresholds
 
-The following thresholds are prescribed for the purposes of paragraphs (a) and (b) of [section 107(2)](#DLM6090030):
-
-- (a) in the case of a sole tenant who has no spouse or partner and no dependent children (as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018), is the rate stated in clause 1(a) of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax; and
-- (b) in every other case, is the rate stated in clause 1(c) of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax, multiplied by 2.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 2: amended, on 14 April 2014, by [section 23(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 2(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Schedule 2 clause 2(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Schedule 2 clause 2(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Schedule 2 clause 2(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Schedule 2 clause 2(b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Schedule 2 clause 2(b): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Schedule 2 clause 2: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM270312"></a>
 
 #### 3 Proportion of income above threshold
 
-The proportion of 50% is prescribed for the purposes of [section 107(2)(b)](#DLM6090030).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 3: amended, on 14 April 2014, by [section 23(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 3: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM270313"></a>
 
 #### 4 Proportion of family tax credit
 
-The proportion of 25% is prescribed for the purposes of [sections 107(2)(c)](#DLM6090030) and 107(3)(b).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 4 heading: amended (with effect on 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Schedule 2 clause 4: amended, on 14 April 2014, by [section 23(2)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 4: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM270314"></a>
 
 #### 5 Prescribed amount of family tax credit
 
-The maximum rate of family tax credit payable under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 in respect of an eldest dependent child who is under 16 is prescribed for the purposes of [sections 107(2)(c)(ii)](#DLM6090030) and 107(3)(b)(ii).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 5 heading: amended (with effect on 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Schedule 2 clause 5: amended, on 14 April 2014, by [section 23(3)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 5: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 2 clause 5: amended (with effect on 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 2 clause 5: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM270316"></a>
 
 #### 6 Proportion of benefit
 
-The proportion of 25% is prescribed for the purposes of [section 107(3)(a)](#DLM6090030).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 6: amended, on 14 April 2014, by [section 23(4)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 6: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
+*\[Repealed\]*
+
 ### Contributions by additional residents
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM270318"></a>
 
 #### 7 Application
 
-This clause applies to social housing if, and only if, in the agency's opinion, the applicable persons' principal source of income is contributions from additional residents.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 7: amended, on 14 April 2014, by [section 23(5)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 7: amended, on 14 April 2014, by [section 23(6)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 7: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM270319"></a>
 
 #### 8 Extent to which contributions included in income
 
-For the purposes of [section 109(2)](#DLM6090032),—
-
-- (a) if [clause 7](#DLM270318) applies to social housing, the weekly income of the applicable persons includes all contributions from additional residents:
-- (b) if [clause 7](#DLM270318) does not apply to social housing and the applicable persons receive contributions from fewer than 3 additional residents, their weekly income does not include any contributions from additional residents:
-- (c) if [clause 7](#DLM270318) does not apply to social housing and the applicable persons receive contributions from 3 or more additional residents, their weekly income—
-  - (i) does not include any contributions from the 2 additional residents making the greatest contributions; and
-  - (ii) includes only 62% of the sum of the contributions from the other additional resident or residents.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 8: amended, on 14 April 2014, by [section 23(7)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 8(a): amended, on 14 April 2014, by [section 23(8)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 8(b): amended, on 14 April 2014, by [section 23(8)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 8(c): amended, on 14 April 2014, by [section 23(8)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 8: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
+*\[Repealed\]*
+
 ### Payments included in or excluded from income
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM270321"></a>
 
 #### 9 Certain payments to be income
 
-For the purposes of [section 110(1)(a)](#DLM6090033), a person's weekly income includes—
-
-- (a) the appropriate weekly proportion of every amount or payment received as—
-  - (ia) a specified benefit (as defined in [section 198(3)](../2018/32-social-security-act-2018.md#DLM6783521) of the Social Security Act 2018) other than an orphan’s benefit or an unsupported child’s benefit; or
-  - (i) an income-tested benefit (within the meaning of [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) other than an orphan's benefit or an unsupported child's benefit; or
-  - (ii) New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014; or
-  - (iii) a study grant; and
-- (b) amounts received from Accident Compensation Corporation or an insurer under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) as weekly compensation for loss of earnings or potential earning capacity; and
-- (c) any minimum family tax credit the person is eligible for under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 9: amended, on 14 April 2014, by [section 23(9)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 9(a)(ia): inserted, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Schedule 2 clause 9(a)(ii): substituted, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Schedule 2 clause 9(a)(ii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
-- Schedule 2 clause 9(a)(ii): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Schedule 2 clause 9(b): amended, on 14 April 2014, by [section 23(10)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 9(b): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Schedule 2 clause 9(b): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Schedule 2 clause 9(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 2 clause 9(c): amended (with effect on 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 2 clause 9: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM270327"></a>
 
 #### 10 Certain payments not to be income
 
-For the purposes of [section 110(1)(b)](#DLM6090033), a person's weekly income does not include—
-
-- (a) an amount or payment—
-  - (i) received as a benefit, allowance, or other payment under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) not referred to in [clause 9(a)](#DLM270321); or
-  - (ii) received as a parental tax credit, child tax credit, in-work tax credit, or Best Start tax credit under [subparts MA to MG](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
-  - (iii) of a kind stated in any of [clauses 8(b) to (j)](../2018/32-social-security-act-2018.md#DLM6784823) and [9](../2018/32-social-security-act-2018.md#DLM6784824) of Schedule 3, and regulations made under [section 422](../2018/32-social-security-act-2018.md#DLM6783992), of the Social Security Act 2018; or
-- (b) in the case of a person with a disability, the value of any regular disability support services supplied to the person; or
-- (c) the value of any regular disability support services supplied to any dependent child of the person who—
-  - (i) is residing in the social housing concerned; and
-  - (ii) is a person with a disability.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 10: amended, on 14 April 2014, by [section 23(11)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 10(a)(i): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Schedule 2 clause 10(a)(ii): replaced, on 1 July 2018, by [section 41](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512392) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Schedule 2 clause 10(a)(iii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Schedule 2 clause 10(c)(i): amended, on 14 April 2014, by [section 23(12)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 10: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM270330"></a>
 
 #### 11 Assessable assets
 
-(1) For the purposes of [section 111(2)](#DLM6090035), **assessable assets**,—
-
-- (a) in the case of a person with a spouse or partner or a single person with a dependent child or children, means any cash assets (as defined in [section 68](../2018/32-social-security-act-2018.md#DLM6783259) of the Social Security Act 2018) in excess of $5,400:
-- (b) in any other case, means any cash assets (as defined in [section 68](../2018/32-social-security-act-2018.md#DLM6783259) of the Social Security Act 2018) in excess of $2,700.
-
-(2) If, on or after the date this subclause comes into force, a person receives an impairment lump sum under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001 or a lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, then for the period of 12 months following the receipt of that lump sum payment, the applicable amount in subclause (1)(a) or (b) is considered to be increased by the amount of that payment.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 11: amended, on 14 April 2014, by [section 23(13)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 11(1)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Schedule 2 clause 11(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Schedule 2 clause 11(1)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Schedule 2 clause 11(2): added, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Schedule 2 clause 11(2): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Schedule 2 clause 11: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
+*\[Repealed\]*
+
 ### Period for estimating income
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="DLM270334"></a>
 
 #### 12 Period for estimating income
 
-The period of 52 weeks is prescribed for the purposes of [section 113](#DLM6090042).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 12: amended, on 14 April 2014, by [section 23(14)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 12: repealed, on 1 July 2023, by [section 66](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825493) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM270335"></a>
 
@@ -5838,6 +5871,50 @@ Every reference in any enactment and in any document to the Housing Restructurin
 
 </details>
 
+<a id="LMS867202"></a>
+
+## Part 5 Provisions relating to Child Support (Pass On) Acts Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 5: inserted, on 1 July 2023, by [section 67(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825495) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867200"></a>
+
+#### 22 Application of amendments
+
+(1) In this clause,—
+
+**amendments** means the amendments made to this Act by [subpart 3](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825496) of Part 2 of the Child Support (Pass On) Acts Amendment Act 2023
+
+**child support**, **child support year**, and **formula assessment** have the meanings in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991.
+
+(2) The amendments apply only to income based on child support in respect of a period (whether all, or any part, of a child support year) that starts on or after 1 July 2023.
+
+(3) The child support referred to in subclause (2) includes, but is not limited to, child support under a formula assessment or a voluntary agreement or an order of a court made or entered into before 1 July 2023.
+
+(4) Child support in respect of a period (whether all, or any part, of a child support year) that starts before 1 July 2023 is subject to this Act as in force at the relevant time before 1 July 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 22: inserted, on 1 July 2023, by [section 67(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825495) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS867201"></a>
+
+#### 23 Regulations for transitional and savings purposes
+
+[Clause 22](#LMS867200) may be added to or displaced by transitional provisions or savings provisions prescribed by regulations made under [clause 98(1)](../2018/32-social-security-act-2018.md#DLM6783293) of Schedule 1 of the Social Security Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 23: inserted, on 1 July 2023, by [section 67(a)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825495) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
 **Housing New Zealand Limited Vesting Order 1993**
 
 Catherine A Tizard, Governor-General
@@ -5886,6 +5963,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 2 [Subpart 3](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825496)
+
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -5906,8 +5985,6 @@ Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363)
 
-Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 41](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512392)
-
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
@@ -5916,29 +5993,13 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 
 [Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481202) (2015 No 50)
 
-Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
-
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 [Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602) (2013 No 97)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
-Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
-
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333)
-
-Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
-
-New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
-
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
-
-War Pensions Amendment Act 2003 (2003 No 18): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md)
-
-New Zealand Superannuation Act 2001 (2001 No 84): section 77
-
-Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [sections 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117), [339(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104119)
 
 Housing Corporation Amendment Act 2001 (2001 No 37): [sections 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md), [25(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
