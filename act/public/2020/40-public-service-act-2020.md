@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2023-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2023
+**Version as at:** 1 July 2023
 
 **Assent:** 6 August 2020
 
@@ -1305,7 +1305,7 @@ In relation to the functions, duties, and powers of an interdepartmental venture
   - (viii) [clause 2](#LMS219507) of Schedule 8 (acting appointments); and
   - (ix) [clause 3](#LMS219508) of Schedule 8 (evidence of appointments); and
   - (x) [clause 4](#LMS356995) of Schedule 8 (obligation to notify appointments); and
-  - (xi) [clause 6](#LMS175507) of Schedule 8 (medical examinations); and
+  - (xi) [clause 6](#LMS359131) of Schedule 8 (medical examinations); and
   - (xii) [clause 7](#LMS359132) of Schedule 8 (application of collective agreements to employees following reorganisations); and
   - (xiii) [clauses 8 to 11](#LMS359134) of Schedule 8 (application of employee provisions to transfers of functions between Crown entities and public service agencies); and
 - (b) not having those rights, duties, and powers in relation to those employees.
@@ -2836,12 +2836,14 @@ The Treasury
 |  |  | New Zealand Police |  |
 |  |  | Oranga Tamariki—Ministry for Children |  |
 |  |  | Public Service Commission |  |
-| Strategic Planning Reform Board |  | Department of Conservation | Ministry for the Environment |
+| Spatial Planning Board |  | Department of Conservation | Ministry for the Environment |
 |  | Department of Internal Affairs |  |  |
 |  |  | Ministry for Culture and Heritage |  |
 |  |  | Ministry for Primary Industries |  |
 |  |  | Ministry for the Environment |  |
 |  |  | Ministry of Business, Innovation, and Employment |  |
+|  |  | Ministry of Education |  |
+|  |  | Ministry of Health |  |
 |  |  | Ministry of Housing and Urban Development |  |
 |  |  | Ministry of Māori Development—Te Puni Kōkiri |  |
 |  |  | Ministry of Transport |  |
@@ -2850,11 +2852,11 @@ The Treasury
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 3: amended, on 1 July 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/72-public-service-spatial-planning-board-order-2023.md#LMS825887) of the Public Service (Spatial Planning Board) Order 2023 (SL 2023/72).
 - Schedule 2 Part 3: amended, on 12 May 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md#LMS819862) of the Public Service (Climate Change Chief Executives Board) Order 2023 (SL 2023/51).
 - Schedule 2 Part 3: amended, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/227-public-service-digital-executive-board-order-2022.md#LMS726961) of the Public Service (Digital Executive Board) Order 2022 (SL 2022/227).
 - Schedule 2 Part 3: amended, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/197-public-service-climate-change-chief-executives-board-order-2022.md#LMS706231) of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
 - Schedule 2 Part 3: amended, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635892) of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
-- Schedule 2 Part 3: amended, on 29 April 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/54-public-service-strategic-planning-reform-board-order-2021.md#LMS465242) of the Public Service (Strategic Planning Reform Board) Order 2021 (LI 2021/54).
 - Schedule 2 Part 3: amended, on 11 January 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436111) of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
 
 </details>
@@ -4131,6 +4133,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Public Service (Spatial Planning Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/72-public-service-spatial-planning-board-order-2023.md#LMS825880) (SL 2023/72)
+
 [Public Service (Climate Change Chief Executives Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md#LMS819855) (SL 2023/51)
 
 [Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/32-public-service-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) (SL 2023/32)
@@ -4150,8 +4154,6 @@ Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-or
 [Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635886) (SL 2022/25)
 
 [Public Service (Ministry for Ethnic Communities) Order 2021](../../../secondary-legislation/pco-drafted/2021/75-public-service-ministry-for-ethnic-communities-order-2021.md#LMS474747) (LI 2021/75)
-
-[Public Service (Strategic Planning Reform Board) Order 2021](../../../secondary-legislation/pco-drafted/2021/54-public-service-strategic-planning-reform-board-order-2021.md#LMS465236) (LI 2021/54)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
