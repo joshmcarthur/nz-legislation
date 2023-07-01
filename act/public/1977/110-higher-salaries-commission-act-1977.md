@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2023-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2023
+**Version as at:** 1 July 2023
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -1279,6 +1279,8 @@ Any determination of the salaries and allowances of members of Parliament that i
 
 The adjudicator of the Motor Vehicle Disputes Tribunal appointed under [section 83](../2003/12-motor-vehicle-sales-act-2003.md#DLM188858) of the Motor Vehicle Sales Act 2003
 
+The board members of the Children and Young People’s Commission
+
 The chair of the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529)
 
 The Chairperson and Deputy Chairpersons of the Human Rights Review Tribunal
@@ -1300,8 +1302,6 @@ The Chief Executive of the Parliamentary Service
 The Chief of Navy
 
 The Chief Parliamentary Counsel
-
-The Children's Commissioner
 
 The Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives
 
@@ -1379,6 +1379,7 @@ The Solicitor-General
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Schedule 4: amended, on 7 June 2023, by [section 94](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716140) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Schedule 4: amended, on 1 December 2022, by [section 4(1)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563722) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 - Schedule 4: amended, on 1 December 2022, by [section 4(2)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563722) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
@@ -1572,6 +1573,8 @@ Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): [secti
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Remuneration Authority Legislation Act 2022 (2022 No 74): [Part 1](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563723)
+
+Children and Young People's Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
