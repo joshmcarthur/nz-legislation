@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 1 July 2023
 
 **Assent:** 26 June 1975
 
@@ -1294,7 +1294,7 @@ Treasury
 | Climate Change Chief Executives Board | Ministry for the Environment |
 | Digital Executive Board | Department of Internal Affairs |
 | Executive Board for the Elimination of Family Violence and Sexual Violence | Ministry of Justice |
-| Strategic Planning Reform Board | Ministry for the Environment |
+| Spatial Planning Board | Ministry for the Environment |
 
 <details><summary>Amendment history</summary>
 
@@ -1302,7 +1302,8 @@ Treasury
 - Schedule 1 Part 1B Climate Change Chief Executives Board: inserted, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/205-ombudsmen-climate-change-chief-executives-board-order-2022.md#LMS706295) of the Ombudsmen (Climate Change Chief Executives Board) Order 2022 (SL 2022/205).
 - Schedule 1 Part 1B Digital Executive Board: inserted, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/229-ombudsmen-digital-executive-board-order-2022.md#LMS726939) of the Ombudsmen (Digital Executive Board) Order 2022 (SL 2022/229).
 - Schedule 1 Part 1B Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/43-ombudsmen-executive-board-for-the-elimination-of-family-violence-and-sexual.md#LMS641483) of the Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/43).
-- Schedule 1 Part 1B Strategic Planning Reform Board: inserted, on 29 April 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/55-ombudsmen-strategic-planning-reform-board-order-2021.md#LMS464609) of the Ombudsmen (Strategic Planning Reform Board) Order 2021 (LI 2021/55).
+- Schedule 1 Part 1B Spatial Planning Board: inserted, on 1 July 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md#LMS825955) of the Ombudsmen (Spatial Planning Board) Order 2023 (SL 2023/73).
+- Schedule 1 Part 1B Strategic Planning Reform Board: repealed, on 1 July 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md#LMS825955) Ombudsmen (Spatial Planning Board) Order 2023 (SL 2023/73).
 
 </details>
 
@@ -1364,7 +1365,7 @@ Care or custody providers within the meaning of [section 8(1)](../2022/43-oversi
 
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
 
-Children's Commissioner
+Children and Young People’s Commission
 
 Civil Aviation Authority of New Zealand
 
@@ -1666,7 +1667,8 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Casino Control Authority: repealed, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Schedule 1 Part 2 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council: inserted, on 1 July 2002, by [section 69(1)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145116) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
-- Schedule 1 Part 2 Children's Commissioner: inserted, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
+- Schedule 1 Part 2 Children and Young People’s Commission: inserted, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People’s Commission Act 2022 (2022 No 44).
+- Schedule 1 Part 2 Children's Commissioner: repealed, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People’s Commission Act 2022 (2022 No 44).
 - Schedule 1 Part 2 Children's Health Camps Board: repealed, on 1 April 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Schedule 1 Part 2 Civil Aviation Authority of New Zealand: inserted, on 10 August 1992, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Schedule 1 Part 2 Climate Change Commission: inserted, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
@@ -2260,11 +2262,15 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Ombudsmen (Spatial Planning Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md#LMS825948) (SL 2023/73)
+
 [Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/33-ombudsmen-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) (SL 2023/33)
 
 [Ombudsmen (Auckland Light Rail Limited) Order 2022](../../../secondary-legislation/pco-drafted/2022/272-ombudsmen-auckland-light-rail-limited-order-2022.md#LMS758097) (SL 2022/272)
 
 Electricity Industry Amendment Act 2022 (2022 No 46): [section 55](../2022/46-electricity-industry-amendment-act-2022.md#LMS543488)
+
+Children and Young People’s Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
 
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [sections 62](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591542), [63](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591543)
 
@@ -2289,8 +2295,6 @@ Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 [Ombudsmen (Ministry for Ethnic Communities) Order 2021](../../../secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md#LMS474731) (LI 2021/79)
-
-[Ombudsmen (Strategic Planning Reform Board) Order 2021](../../../secondary-legislation/pco-drafted/2021/55-ombudsmen-strategic-planning-reform-board-order-2021.md#LMS464603) (LI 2021/55)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
