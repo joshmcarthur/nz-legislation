@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2023-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2023
+**Version as at:** 1 July 2023
 
 Patsy Reddy, Governor-General
 
@@ -569,11 +569,12 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 
 **total income**, in relation to a child’s caregiver, means the sum of—
 
-- (a) the caregiver’s income; and
+- (a) the caregiver’s income as defined in [Part 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784816) of Schedule 3 of the Act (including, without limitation, a payment that is weekly income of the caregiver under [clauses 3](../../../act/public/2018/32-social-security-act-2018.md#DLM6784817) and [8](../../../act/public/2018/32-social-security-act-2018.md#DLM6784823) and [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act because it is an information share child support payment); and
+- (aa) a child support excess payment, which includes, without limitation, a mixed child support payment (*see* [clause 8(na)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784823) of Schedule 3 of the Act); and
 - (b) the amount of any benefit received by the caregiver other than any of the following:
   - (i) any benefit received by the caregiver on or after 26 November 2017 that is childcare assistance, a child disability allowance, an orphan’s benefit, an unsupported child’s benefit, or a winter energy payment:
-  - (ii) any benefit received by the caregiver on or after 1 July 2021 that is an accommodation supplement, temporary additional support, a special benefit, a disability allowance, a special disability allowance, or an incentive payment; and
-- (c) the amount of any child support received under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) by the caregiver; but
+  - (ii) any benefit received by the caregiver on or after 1 July 2021 that is an accommodation supplement, temporary additional support, a special benefit, a disability allowance, a special disability allowance, or an incentive payment; but
+- (c) *\[Revoked\]*
 - (d) does not include the following allowances under [Part 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784865) or [5](../../../act/public/2018/32-social-security-act-2018.md#LMS6013) of Schedule 4 of the Act:
   - (i) a clothing allowance received by the caregiver on or after 1 July 2018; or
   - (ii) a holiday allowance or birthday allowance received by the caregiver on or after 1 December 2021
@@ -592,8 +593,11 @@ SR 2004/268 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 20(1) **household income**: replaced, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Regulation 20(1) **other caregiver** paragraph (a): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Regulation 20(1) **tertiary educational institution**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 20(1) **total income** paragraph (a): replaced, on 1 July 2023, by [section 51(1)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825432) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Regulation 20(1) **total income** paragraph (aa): inserted, on 1 July 2023, by [section 51(1)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825432) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 20(1) **total income** paragraph (b): replaced, on 1 July 2021, by [regulation 4](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS486921) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
-- Regulation 20(1) **total income** paragraph (c): amended, on 1 July 2021, by [section 10(1)](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489726) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 20(1) **total income** paragraph (b)(ii): amended, on 1 July 2023, by [section 51(2)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825432) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Regulation 20(1) **total income** paragraph (c): revoked, on 1 July 2023, by [section 51(3)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825432) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 20(1) **total income** paragraph (d): inserted, on 1 July 2021, by [section 10(2)](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489726) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 
 </details>
@@ -1727,13 +1731,12 @@ SR 2005/334 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (c) any parental leave payment payable to the person under [Part 7A](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987:
 - (d) any pension or allowance payable under the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772):
 - (e) the rate of any New Zealand superannuation payable to the person under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or any veteran’s pension payable to the person under the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772):
-- (f) income as defined in [Part 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784816) of Schedule 3 of the Act:
+- (f) income as defined in [Part 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784816) of Schedule 3 of the Act (including, without limitation, a payment that is weekly income under [clauses 3](../../../act/public/2018/32-social-security-act-2018.md#DLM6784817) and [8](../../../act/public/2018/32-social-security-act-2018.md#DLM6784823) and [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act because it is an information share child support payment):
+- (fa) a child support excess payment, which includes, without limitation, a mixed child support payment (*see* [clause 8(na)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784823) of Schedule 3 of the Act):
 - (g) the amount of any periodical payments (for example, those included by subclause (4)(a))—
   - (i) of special assistance payable to the person under [section 101(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act under any welfare programme; and
   - (ii) that, in the opinion of MSD, are for the purpose of replacing lost income or maintaining or supplementing the person’s income and not for the purposes of paying or reimbursing specified costs of the person:
-- (h) the amount of any child support payments,—
-  - (i) in the case of a non-beneficiary, payable to the person under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150); or
-  - (ii) in the case of a beneficiary, payable to the person by the Commissioner of Inland Revenue under [section 142](../../../act/public/1991/142-child-support-act-1991.md#DLM256508) or [143](../../../act/public/1991/142-child-support-act-1991.md#DLM256521) of that Act:
+- (h) *\[Revoked\]*
 - (i) the amount of any accommodation benefit, basic grant, or independent circumstances grant payable to the person under the [Student Allowances Regulations 1998](../1998/277-student-allowances-regulations-1998.md#DLM259350):
 - (j) the living-costs component of any student loan payable to the person.
 
@@ -1763,6 +1766,9 @@ SR 2005/334 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <details><summary>Amendment history</summary>
 
+- Regulation 69(3)(f): replaced, on 1 July 2023, by [section 52(1)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825434) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Regulation 69(3)(fa): inserted, on 1 July 2023, by [section 52(1)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825434) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Regulation 69(3)(h): revoked, on 1 July 2023, by [section 52(2)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825434) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 69(5)(h): inserted, on 1 April 2020, by [regulation 5](../2020/15-social-security-amendment-regulations-2020.md#LMS312260) of the Social Security Amendment Regulations 2020 (LI 2020/15).
 - Regulation 69(5)(i): inserted, on 1 April 2021, by [regulation 5](../2021/17-social-security-amendment-regulations-2021.md#LMS452791) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Regulation 69(5)(j): inserted, on 1 July 2021, by [regulation 7](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS486931) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
@@ -1834,7 +1840,8 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 - (m) telephone rental costs (as defined in subclause (11)) for an applicant for whom, in the opinion of MSD, a telephone is a necessity—
   - (i) because of the applicant’s special family circumstances (for example, to enable an applicant living in a rural location to be contacted by the school that the applicant’s children attend); or
   - (ii) to help to ensure the applicant’s personal safety or security (for example, a frail person living alone, or a separated person with a protection order against a spouse or partner); or
-  - (iii) because of the applicant’s employment conditions (for example, an electrical worker on call 24 hours per day).
+  - (iii) because of the applicant’s employment conditions (for example, an electrical worker on call 24 hours per day):
+- (n) any child support required to be paid by a person for the week concerned under a formula assessment under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) (regardless of whether, and, if so, how that support must under that Act be paid to, or otherwise dealt with to improve the position of, a receiving carer).
 
 (4) An item is **acquired** in accordance with this subclause for the purposes of subclauses (2), (3)(c) and (i), and (10) if,—
 
@@ -1895,6 +1902,7 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Regulation 71(3)(d): amended, on 1 April 2023, by [regulation 5(3)](../2023/37-social-security-amendment-regulations-2023.md#LMS821715) of the Social Security Amendment Regulations 2023 (SL 2023/37).
 - Regulation 71(3)(h): amended, on 1 April 2023, by [regulation 5(4)](../2023/37-social-security-amendment-regulations-2023.md#LMS821715) of the Social Security Amendment Regulations 2023 (SL 2023/37).
 - Regulation 71(3)(i): amended, on 1 April 2023, by [regulation 5(4)](../2023/37-social-security-amendment-regulations-2023.md#LMS821715) of the Social Security Amendment Regulations 2023 (SL 2023/37).
+- Regulation 71(3)(n): inserted, on 1 July 2023, by [section 53](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825435) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 71(5)(b)(iii): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Regulation 71(5)(c): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 - Regulation 71(5)(d): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
@@ -4065,8 +4073,13 @@ In this regulation and [regulations 183 to 185](#LMS96720),—
 
 **dependent child** means a person who was a dependent child of the applicant for the benefit at any time during the average income calculation period
 
-**income**, for a person, includes—
+**income**, for a person, excludes any child support that is an interest acquired by the person (for example, an interest acquired that is an offset child support payment, or an interest acquired by way of any child support debt recovery by reduced further payments of child support), but includes—
 
+- (aa) any money received by the person that is child support and—
+  - (i) is not a payment that is ordered by the Family Court under [section 109](../../../act/public/1991/142-child-support-act-1991.md#DLM255362) of the Child Support Act 1991 (orders for provision of child support in form of lump sum) and that MSD determines, under [clause 3(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784817) of Schedule 3 of the Act, is an interest in capital received or acquired by the person; and
+  - (ii) may, but need not, be a child support excess payment (which includes, without limitation, a mixed child support payment) that, under [clause 8(na)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784823) of Schedule 3 of the Act, is not income of the person; and
+  - (iii) may, but need not, be a payment that, under [clause 9](../../../act/public/2018/32-social-security-act-2018.md#DLM6784824) of Schedule 3 of the Act and [regulation 294](#LMS96966) (income exemptions), is not income of the person; and
+  - (iv) is an information share child support payment or a general provisions child support payment:
 - (a) the amounts received by the person of any of the following benefits:
   - (i) jobseeker support:
   - (ii) sole parent support:
@@ -4113,6 +4126,8 @@ In this regulation and [regulations 183 to 185](#LMS96720),—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 182 **income**: amended, on 1 July 2023, by [section 54(1)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825439) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Regulation 182 **income** paragraph (aa): inserted, on 1 July 2023, by [section 54(2)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825439) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 182 **relevant survey** paragraph (b): replaced, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
@@ -4667,6 +4682,8 @@ The following sums are debts due to the Crown:
 (1) MSD’s duty under [section 362](../../../act/public/2018/32-social-security-act-2018.md#DLM6783865) of the Act to recover debts is subject to—
 
 - (a) [regulation 208](#LMS96767) (debts caused wholly or partly by errors to which debtors did not intentionally contribute):
+- (aa) [regulation 208A](#LMS866677) (debts caused by disruption to automated electronic system):
+- (ab) [regulation 208B](#LMS866739) (debts caused by specified errors identified through information share child support payment reviews):
 - (b) [subpart 11](#LMS96850) (debt recovery suspension) of this Part, or any other regulations (providing for remittance or suspension of debt) made under [section 444](../../../act/public/2018/32-social-security-act-2018.md#DLM6784017) of the Act:
 - (c) a determination (about debts that it is uneconomic to recover) made under subclause (2):
 - (d) an authorisation (about debts that are to be written off) of the kind specified in subclause (3).
@@ -4679,6 +4696,13 @@ The following sums are debts due to the Crown:
 - (b) that specifies any 1 or more classes, descriptions, or kinds of debts as debts that are to be written off.
 
 1964 No 136 [s 86(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 207(1)(aa): inserted, on 1 July 2023, by [section 55](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825441) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Regulation 207(1)(ab): inserted, on 1 July 2023, by [section 55](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825441) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="LMS96767"></a>
 
@@ -4702,6 +4726,45 @@ The following sums are debts due to the Crown:
 (3) In subclause (2), **MSD** includes a contracted service provider whose action or inaction is under [section 377(c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783888) of the Act treated as if it were action or inaction by MSD.
 
 1964 No 136 [ss 86(9A), (9B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [125G(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<a id="LMS866677"></a>
+
+#### 208A Debts caused by disruption to automated electronic system
+
+(1) MSD cannot recover under the Act a sum comprising a debt, or that part of a debt, that was caused wholly or partly by a disruption to an automated electronic system.
+
+(2) In this regulation,—
+
+**automated electronic system** means an automated electronic system used under [subpart 5A](../../../act/public/2018/32-social-security-act-2018.md#LMS867399) of Part 6 of the Act
+
+**disruption**, to an automated electronic system, includes, without limitation, a disruption to disclosure to MSD of all or any information used in or by the system.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 208A: inserted, on 1 July 2023, by [section 56](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825452) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS866739"></a>
+
+#### 208B Debts caused by specified errors identified through information share child support payment reviews
+
+(1) MSD cannot recover under the Act a sum comprising a debt, or that part of a debt, that was caused wholly or partly by a specified error identified through an information share child support payment review.
+
+(2) In this regulation,—
+
+**information share child support payment review** means a review under [section 304(1A)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) of the Act of whether a person’s information share child support payment is or was all or any of their weekly income
+
+**specified error** means 1 or both of the following:
+
+- (a) MSD has charged an amount of income that is not the correct amount (*see* [section 304A(1)(c)](../../../act/public/2018/32-social-security-act-2018.md#LMS867384) of the Act):
+- (b) a person has been incorrectly not identified as the proper recipient of the payment (whether that non-identification was by an automated electronic system or a person) (*see* [section 304A(1)(d)](../../../act/public/2018/32-social-security-act-2018.md#LMS867384) of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 208B: inserted, on 1 July 2023, by [section 56](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825452) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
 
 <a id="LMS96768"></a>
 
@@ -6811,6 +6874,38 @@ The amendments apply, after the commencement, only to—
 
 </details>
 
+<a id="LMS866688"></a>
+
+## Part 9 Provisions relating to Child Support (Pass On) Acts Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 9: inserted, on 1 July 2023, by [section 57(a)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825454) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS866687"></a>
+
+#### 15 Application of amendments
+
+(1) In this clause,—
+
+**amendments** means the amendments made to these regulations by [subpart 2](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825482) of Part 2 of the Child Support (Pass On) Acts Amendment Act 2023
+
+**formula assessment** has the meaning in [section 2(1)](../../../act/public/1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991.
+
+(2) The amendments apply only to child support payments based on child support in respect of a period (whether all, or any part, of a child support year) that starts on or after 1 July 2023.
+
+(3) The child support referred to in subclause (2) includes, but is not limited to, child support under a formula assessment or a voluntary agreement or an order of a court made or entered into before 1 July 2023.
+
+(4) Child support in respect of a period (whether all, or any part, of a child support year) that starts before 1 July 2023 is subject to these regulations as in force at the relevant time before 1 July 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 1 July 2023, by [section 57(a)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825454) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -7002,6 +7097,8 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 20 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 21 | A lump sum residential care subsidy refund to which [clause 56](#LMS505895) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 22 | A cost of living payment to which [clause 58](#LMS732267) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 23 | A child support payment to which [clause 62](#LMS96404) applies | Not cash assets of the person to whom the payment was made | Only for the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
+| 24 | A child support payment to which [clause 62](#LMS96404) applies if the person to whom the payment was made was in exceptional circumstances (as defined in [clause 61](#LMS96401)) at all or any times in the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income | Not cash assets of the person to whom the payment was made | Only for 28 days after the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
 
 <details><summary>Amendment history</summary>
 
@@ -7015,6 +7112,8 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 - Schedule 8 clause 1 item 20: inserted, on 17 October 2019, by [regulation 4(1)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
 - Schedule 8 clause 1 item 21: inserted, on 11 June 2021, by [regulation 4(1)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
 - Schedule 8 clause 1 item 22: inserted, on 1 August 2022, by [regulation 4(1)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
+- Schedule 8 clause 1 item 23: inserted, on 1 July 2023, by [section 58](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825457) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 8 clause 1 item 24: inserted, on 1 July 2023, by [section 58](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825457) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -7054,6 +7153,8 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 21 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 22 | A lump sum residential care subsidy refund to which [clause 56](#LMS505895) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 23 | A cost of living payment to which [clause 58](#LMS732267) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 24 | A child support payment to which [clause 62](#LMS96404) applies | Not cash assets of the person to whom the payment was made | Only for the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
+| 25 | A child support payment to which [clause 62](#LMS96404) applies if the person to whom it was made was in exceptional circumstances (as defined in [clause 61](#LMS96401)) at all or any times in the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income | Not cash assets of the person to whom the payment was made | Only for 28 days after the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
 
 <details><summary>Amendment history</summary>
 
@@ -7067,6 +7168,8 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 - Schedule 8 clause 2 item 21: inserted, on 17 October 2019, by [regulation 4(2)](../2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md#LMS250435) of the Social Security (Cash Assets and Income Exemptions—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/215).
 - Schedule 8 clause 2 item 22: inserted, on 11 June 2021, by [regulation 4(2)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
 - Schedule 8 clause 2 item 23: inserted, on 1 August 2022, by [regulation 4(2)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
+- Schedule 8 clause 2 item 24: inserted, on 1 July 2023, by [section 59](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825459) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 8 clause 2 item 25: inserted, on 1 July 2023, by [section 59](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825459) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -7151,6 +7254,8 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 | 27 | A lump sum residential care subsidy refund and any income to which [clause 56](#LMS505895) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 28 | A cost of living payment to which [clause 58](#LMS96394) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 29 | A Kāinga Ora energy subsidy to which [clause 60](#LMS96399) applies | Not income for the person in relation to whom the subsidy was paid |  |
+| 30 | An information share child support payment to which [clause 63](#LMS96406) applies | Not income for the person to whom the payment was made |  |
+| 31 | A general provisions child support payment to which [clause 64](#LMS96414) applies | Not income for the person to whom the payment was made |  |
 
 <details><summary>Amendment history</summary>
 
@@ -7165,6 +7270,8 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 - Schedule 8 clause 4 item 27: inserted, on 11 June 2021, by [regulation 4(4)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
 - Schedule 8 clause 4 item 28: inserted, on 1 August 2022, by [regulation 4(4)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
 - Schedule 8 clause 4 item 29: inserted, on 12 May 2023, by [regulation 4(1)](../2023/63-social-security-cash-assets-and-income-exemptionskainga-ora-energy-subsidy.md#LMS836549) of the Social Security (Cash Assets and Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/63).
+- Schedule 8 clause 4 item 30: inserted, on 1 July 2023, by [section 60](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825461) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 8 clause 4 item 31: inserted, on 1 July 2023, by [section 60](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825461) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
 
@@ -8244,6 +8351,162 @@ This clause applies to a Kāinga Ora energy subsidy.
 
 </details>
 
+<a id="LMS866712"></a>
+
+## Part 35 Child support payments: cash assets exemptions (accommodation supplement and temporary additional support)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 35: inserted, on 1 July 2023, by [section 61](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825481) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS866710"></a>
+
+#### 61 Interpretation
+
+**Definition of child support payment**
+
+(1) In this Part, **child support payment** means money received by a person by way of child support (as defined in [section 2(1)](../../../act/public/1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991) that is—
+
+- (a) an information share child support payment; and
+- (b) charged as all or any of the weekly income of the person under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act.
+
+**Definition of exceptional circumstances**
+
+(2) For the purposes of item 24 of [clause 1](#LMS96992) and of item 25 of [clause 2](#LMS96995), a person is in **exceptional circumstances** if all or any of the following apply or applies to the person:
+
+**Bereavement**
+
+- (a) a member of the person’s immediate family has died:
+
+**Serious illness, serious injury, or serious sickness**
+
+- (b) the person, or a member of the person’s immediate family, is suffering from a serious illness, a serious injury, or a serious sickness:
+
+**Patient in hospital care**
+
+- (c) the person, or a member of the person’s immediate family, is a patient in hospital care:
+
+**Victim of crime**
+
+- (d) the person is a victim:
+
+**Area affected by emergency, disease, or other exceptional adverse event**
+
+- (e) the person resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (f) the person resides in, or is present in and cannot reasonably leave, an area that is or may be affected by an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006:
+- (g) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by any exceptional adverse event other than those prescribed by paragraphs (e) and (f).
+
+(3) In this Part, unless the context otherwise requires,—
+
+**crime** means an offence for which the offender—
+
+- (a) is liable on conviction to imprisonment for life or to imprisonment for more than 3 months; or
+- (b) would have been liable on conviction to imprisonment for life or to imprisonment for more than 3 months but for circumstances (for example, the offender has died)
+
+**hospital care** means hospital care within the meaning of [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001
+
+**immediate family**, in relation to a person,—
+
+- (a) means a member of the person’s family, whānau, or other culturally recognised family group, who is in a close relationship with the person at the time of the death; and
+- (b) to avoid doubt, includes—
+  - (i) a spouse, civil union partner, or de facto partner:
+  - (ii) a child or stepchild:
+  - (iii) a brother, sister, stepbrother, or stepsister:
+  - (iv) a parent or step-parent:
+  - (v) a grandparent
+
+**victim** means—
+
+- (a) a person against whom a crime has been committed by another person; and
+- (b) a person who, through (or by means of) a crime committed by another person, has suffered physical or emotional harm, or loss of, or damage to, property; and
+- (c) a parent or legal guardian of a child, or of a young person, who falls within paragraph (a) or (b), unless that parent or guardian is charged with the commission of, is convicted or found guilty of, or pleads guilty to, the crime concerned; and
+- (d) a member of the immediate family of a person who, as a result of a crime committed by another person, has died, unless that member is charged with the commission of, is convicted or found guilty of, or pleads guilty to, the crime concerned.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 61: inserted, on 1 July 2023, by [section 61](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825481) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS866711"></a>
+
+#### 62 Payments
+
+This clause applies to a child support payment made to a person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 62: inserted, on 1 July 2023, by [section 61](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825481) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS866719"></a>
+
+## Part 36 Information share child support payments if transfer to new benefit paid in different instalments: income exemptions (for purposes of Act)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 36: inserted, on 1 July 2023, by [section 61](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825481) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS866718"></a>
+
+#### 63 Information share child support payment if transfer to new benefit paid in different instalments and payment income before date new benefit commences
+
+**Transfer from weekly-instalment benefit to fortnightly-instalment benefit**
+
+(1) This clause applies to an information share child support payment made to a person if—
+
+- (a) the person transfers—
+  - (i) from a benefit paid in instalments of 1 week’s benefit (the **former benefit**); and
+  - (ii) to a benefit paid in instalments of 2 weeks’ benefit (the **new benefit**); and
+- (b) the payment’s deemed receipt is on or after the commencement date of the new benefit; and
+- (c) the payment starts to be charged as all or any of the weekly income of the person under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act before the commencement date of the new benefit.
+
+**Transfer from fortnightly-instalment benefit to weekly-instalment benefit**
+
+(2) This clause also applies to an information share child support payment made to a person if—
+
+- (a) the person transfers—
+  - (i) from a benefit paid in instalments of 2 weeks’ benefit (the **former benefit**); and
+  - (ii) to a benefit paid in instalments of 1 week’s benefit (the **new benefit**); and
+- (b) the payment’s deemed receipt is on or after the commencement date of the new benefit; and
+- (c) the payment starts to be charged as all or any of the weekly income of the person under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act before the commencement date of the new benefit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 63: inserted, on 1 July 2023, by [section 61](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825481) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS866721"></a>
+
+## Part 37 General provisions child support payments when benefit or other assistance paid on backdated basis: income exemptions (for purposes of Act)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 37: inserted, on 1 July 2023, by [section 61](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825481) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
+<a id="LMS866720"></a>
+
+#### 64 General provisions child support payments when benefit or other assistance paid on backdated basis
+
+This clause applies to a general provisions child support payment that is paid to the person when, and only to the extent that, the benefit, or other assistance under the Act, that the person is receiving is—
+
+- (a) payable before the time of MSD’s decision to grant the benefit or other assistance under the Act; and
+- (b) subject to testing based on any person’s assets, income, or other means of any kind (however described).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 64: inserted, on 1 July 2023, by [section 61](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825481) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -8267,6 +8530,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 2 [subpart 2](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825482)
 
 [Social Security (Cash Assets and Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023](../2023/63-social-security-cash-assets-and-income-exemptionskainga-ora-energy-subsidy.md#LMS836542) (SL 2023/63)
 
