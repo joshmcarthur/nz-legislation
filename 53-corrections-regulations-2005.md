@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2023-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 6 July 2023
 
 Silvia Cartwright, Governor-General
 
@@ -65,6 +65,8 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) the analyst in charge of a specified laboratory; or
 - (b) a person working in a specified laboratory who is authorised by the analyst in charge of the laboratory to act as analyst for the purposes of these regulations; either generally or in any particular case
+
+**at height** means any place from which, if no precautions were taken, a person could fall a distance likely to cause injury
 
 **cell confinement** means confinement in a cell as a penalty imposed under [section 133(3)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [section 137(3)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act
 
@@ -153,6 +155,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **at height**: inserted, on 6 July 2023, by [regulation 4](../2023/110-corrections-amendment-regulations-2023.md#LMS848864) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 - Regulation 3 **at risk**: revoked, on 17 September 2017, by [regulation 4](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395260) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Regulation 3 **designated collection officer**: amended, on 22 September 2011, by [regulation 4(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 3 **drinking water standards**: inserted, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
@@ -161,6 +164,18 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **shared cell**: inserted, on 1 January 2010, by [regulation 4](../2009/374-corrections-amendment-regulations-2009.md#DLM2577707) of the Corrections Amendment Regulations 2009 (SR 2009/374).
 - Regulation 3 **specified laboratory** paragraph (a): amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Regulation 3 **specified laboratory** paragraph (a): amended, on 22 September 2011, by [regulation 4(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+
+</details>
+
+<a id="LMS867538"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS867689) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 6 July 2023, by [regulation 5](../2023/110-corrections-amendment-regulations-2023.md#LMS848866) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 
 </details>
 
@@ -1594,7 +1609,9 @@ SR 2000/81 r 155
 
 (2) Where there is doubt about whether a prisoner is male or female, the chief executive must determine whether the prisoner is a male or female prisoner for the purpose of subclause (1).
 
-(3) If a prisoner supplies a copy of the prisoner's birth certificate that records the prisoner's sex as female or male, the determination under subclause (2) must be made in accordance with that sex.
+(2A) In making a determination under subclause (2), the chief executive may consider the matters in [regulation 65C(3)](#DLM5922410) and any other matters that the chief executive considers relevant.
+
+(3) *\[Revoked\]*
 
 (4) If a prisoner supplies a copy of the prisoner's birth certificate that records the prisoner's sex as indeterminate, or records no sex, the chief executive must—
 
@@ -1606,6 +1623,8 @@ SR 2000/81 r 155
 <details><summary>Amendment history</summary>
 
 - Regulation 65: replaced, on 10 February 2014, by [regulation 4](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811437) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
+- Regulation 65(2A): inserted, on 6 July 2023, by [regulation 6(1)](../2023/110-corrections-amendment-regulations-2023.md#LMS848867) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Regulation 65(3): revoked, on 6 July 2023, by [regulation 6(2)](../2023/110-corrections-amendment-regulations-2023.md#LMS848867) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 
 </details>
 
@@ -1663,25 +1682,27 @@ In [regulations 65B to 65D](#DLM5922409),—
 
 (3) In reviewing a determination, the chief executive must consider the following matters:
 
-- (a) the prisoner's nominated sex; and
-- (b) any evidence provided by the prisoner about whether, and, if so, for how long, the prisoner has lived as a person of the nominated sex; and
-- (c) any evidence provided by the prisoner about whether the prisoner intends to live permanently as a person of the nominated sex; and
-- (d) the advice of—
+- (a) the prisoner’s nominated sex; and
+- (b) the safety and well-being of the prisoner; and
+- (c) any evidence provided by the prisoner about whether, and if so, for how long, the prisoner has lived as a person of the nominated sex; and
+- (d) any evidence provided by the prisoner about whether the prisoner intends to live permanently as a person of the nominated sex; and
+- (e) the prisoner’s birth certificate, if a copy of the birth certificate is supplied by the prisoner; and
+- (f) any evidence provided by the prisoner about whether the prisoner has undergone, or is undergoing, medical treatment to acquire a physical conformation that accords with the gender identity of a person of the nominated sex; and
+- (g) any other matters raised by the prisoner; and
+- (h) any advice from a medical practitioner who has seen the prisoner; and
+- (i) the advice of—
   - (i) a senior employee of the department who has responsibility for custodial services; and
   - (ii) a senior employee of the department who has responsibility for health services for prisoners; and
   - (iii) any other person that the chief executive considers has relevant expertise; and
-- (e) any advice from a medical practitioner who has seen the prisoner; and
-- (f) any evidence provided by the prisoner about whether the prisoner has undergone, or is undergoing, medical treatment to acquire a physical conformation that accords with the gender identity of a person of the nominated sex; and
-- (g) the safety and well-being of the prisoner; and
-- (h) the safety and well-being of other prisoners (of either sex) with whom the prisoner may be accommodated; and
-- (i) the security of the prison; and
-- (j) whether any determination could make it more likely that the prisoner will be segregated from other prisoners in accordance with [section 57 to 60](../../../act/public/2004/50-corrections-act-2004.md#DLM295472) of the Act; and
-- (k) the likely effect of any determination on the prisoner's rehabilitation, including the prisoner's access to special treatment programmes; and
-- (l) any other matters raised by the prisoner.
+- (j) the safety and well-being of other prisoners (of either sex) with whom the prisoner may be accommodated; and
+- (k) the security of the prison; and
+- (l) whether any determination could make it more likely that the prisoner will be segregated from other prisoners in accordance with [section 57 to 60](../../../act/public/2004/50-corrections-act-2004.md#DLM295472) of the Act; and
+- (m) the likely effect of any determination on the prisoner’s rehabilitation, including the prisoner’s access to special treatment programmes.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 65C: inserted, on 10 February 2014, by [regulation 4](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811437) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
+- Regulation 65C(3): replaced, on 6 July 2023, by [regulation 7](../2023/110-corrections-amendment-regulations-2023.md#LMS848868) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 
 </details>
 
@@ -1707,7 +1728,7 @@ In [regulations 65B to 65D](#DLM5922409),—
 
 (2) However, if the determination was made under [regulation 65C(2)(b)](#DLM5922410) following an application for a review under [regulation 65B](#DLM5922409), the chief executive must revoke the determination if—
 
-- (a) the prisoner supplies a copy of the prisoner's birth certificate and requests to be recognised in accordance with the sex (if male or female) recorded on the birth certificate; or
+- (a) *\[Revoked\]*
 - (b) the prisoner is charged with a serious sexual offence against a person of the same sex as the prisoner's nominated sex; or
 - (c) the chief executive determines, on reasonable grounds, that 1 or more of the factors on which the determination was based have changed to such an extent that the determination is no longer appropriate.
 
@@ -1717,6 +1738,7 @@ In [regulations 65B to 65D](#DLM5922409),—
 
 - Regulation 65E: inserted, on 10 February 2014, by [regulation 4](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811437) of the Corrections Amendment Regulations (No 2) 2013 (SR 2013/489).
 - Regulation 65E(2): amended, on 6 December 2019, by [regulation 4](../2019/260-corrections-amendment-regulations-2019.md#LMS265501) of the Corrections Amendment Regulations 2019 (LI 2019/260).
+- Regulation 65E(2)(a): revoked, on 6 July 2023, by [regulation 8](../2023/110-corrections-amendment-regulations-2023.md#LMS848869) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 
 </details>
 
@@ -2840,6 +2862,18 @@ These regulations, in respect of their application to the use of force by staff 
 
 SR 2000/81 r 7
 
+<a id="LMS867586"></a>
+
+#### 118A De-escalation techniques to be employed before use of physical force
+
+A staff member or security officer may only use physical force against a prisoner after techniques to de-escalate behaviour have been employed with the prisoner, unless the use of de-escalation techniques is not reasonably practicable in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 118A: inserted, on 6 July 2023, by [regulation 9](../2023/110-corrections-amendment-regulations-2023.md#LMS848871) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+
+</details>
+
 <a id="DLM316280"></a>
 
 #### 119 Conditions attached to use of physical hold
@@ -2867,6 +2901,18 @@ SR 2000/81 r 146
 <details><summary>Amendment history</summary>
 
 - Regulation 119A: inserted, on 1 April 2022, by [regulation 5](../2022/23-corrections-amendment-regulations-2022.md#LMS639511) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+
+</details>
+
+<a id="LMS867588"></a>
+
+#### 119B Warning before use of non-lethal weapon
+
+Before using a non-lethal weapon against a prisoner, an officer or a staff member must, unless it is not reasonably practicable in the circumstances to do so, warn the prisoner of the proposed use and give the prisoner the opportunity to become compliant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 119B: inserted, on 6 July 2023, by [regulation 10](../2023/110-corrections-amendment-regulations-2023.md#LMS848873) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 
 </details>
 
@@ -2907,9 +2953,16 @@ In these regulations, a **baton** means a blunt object that is designed to be us
 
 (4) Staff members trained to use batons must undergo refresher courses, approved by the chief executive, in the use of batons at least once a year.
 
+(5) For the purpose of subclause (3)(b), **adequate training in the use of the baton** includes training in—
+
+- (a) de-escalation techniques; and
+- (b) using a baton in a way that minimises causing pain or injury to a prisoner; and
+- (c) any conditions or restrictions imposed on baton use under [regulation 123(3)](#DLM316285).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 121: replaced, on 2 November 2012, by [regulation 5](../2012/310-corrections-amendment-regulations-2012.md#DLM4770209) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+- Regulation 121(5): inserted, on 6 July 2023, by [regulation 11](../2023/110-corrections-amendment-regulations-2023.md#LMS848875) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 
 </details>
 
@@ -2941,9 +2994,12 @@ In these regulations, a **baton** means a blunt object that is designed to be us
 
 (2) A staff member must use the baton in a way that minimises pain or injury to the prisoner, as far as it is consistent with protecting prison security or the safety of any person.
 
+(3) The use of a baton must also comply with any further conditions or restrictions imposed by the chief executive.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 123: replaced, on 2 November 2012, by [regulation 5](../2012/310-corrections-amendment-regulations-2012.md#DLM4770209) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+- Regulation 123(3): inserted, on 6 July 2023, by [regulation 12](../2023/110-corrections-amendment-regulations-2023.md#LMS848876) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 
 </details>
 
@@ -2986,13 +3042,28 @@ In these regulations, a **baton** means a blunt object that is designed to be us
 - (a) there is a serious threat to prison security or to the safety of any person; and
 - (b) the use of pepper spray will reduce or eliminate the serious threat.
 
+(3B) Before directing the issue of pepper spray contained in a deployment mechanism of a type described in [regulation 123A(2)(b) or (c)](#DLM4868903), the manager must be satisfied that reasonable steps have been taken to—
+
+- (a) consult a registered health professional on whether there are any matters (such as underlying injuries, mental health issues, respiratory conditions, or pregnancy) that could place any prisoners against whom the use of pepper spray is being considered at particular risk of harm from the effects of pepper spray; and
+- (b) ensure that any risk of harm identified under paragraph (a) is minimised to the extent that is reasonably practicable; and
+- (c) ensure to the extent that is reasonably practicable that, if pepper spray is to be used, it does not contaminate prisoners other than the prisoners against whom it is used.
+
 (4) The issuing of pepper spray must comply with any further conditions or restrictions imposed by the chief executive.
+
+(5) For the purpose of subclause (1), **adequate training in the use of pepper spray** includes training in—
+
+- (a) de-escalation techniques; and
+- (b) minimising the risk of contaminating persons other than those against whom pepper spray is being used; and
+- (c) decontamination procedures; and
+- (d) any conditions or restrictions imposed on the drawing and use of pepper spray under [regulation 123C(5)](#DLM4868905).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 123B: replaced, on 1 July 2017, by [regulation 5](../2017/113-corrections-amendment-regulations-2017.md#DLM7263609) of the Corrections Amendment Regulations 2017 (LI 2017/113).
 - Regulation 123B(3): replaced, on 1 April 2022, by [regulation 7](../2022/23-corrections-amendment-regulations-2022.md#LMS639515) of the Corrections Amendment Regulations 2022 (SL 2022/23).
 - Regulation 123B(3A): inserted, on 1 April 2022, by [regulation 7](../2022/23-corrections-amendment-regulations-2022.md#LMS639515) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+- Regulation 123B(3B): inserted, on 6 July 2023, by [regulation 13(1)](../2023/110-corrections-amendment-regulations-2023.md#LMS848878) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Regulation 123B(5): inserted, on 6 July 2023, by [regulation 13(2)](../2023/110-corrections-amendment-regulations-2023.md#LMS848878) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 
 </details>
 
@@ -3001,6 +3072,8 @@ In these regulations, a **baton** means a blunt object that is designed to be us
 #### 123C Drawing and use of pepper spray
 
 (1) An officer who has been issued pepper spray may draw or use it while performing the officer’s functions in relation to a prisoner under the Act, these regulations, or any other enactment, while inside or outside a prison.
+
+(2) However, to minimise the risk of injury from falling, an officer must not use pepper spray against a prisoner if the prisoner is at height.
 
 (2) *\[Revoked\]*
 
@@ -3014,6 +3087,7 @@ In these regulations, a **baton** means a blunt object that is designed to be us
 
 - Regulation 123C: replaced, on 1 July 2017, by [regulation 5](../2017/113-corrections-amendment-regulations-2017.md#DLM7263609) of the Corrections Amendment Regulations 2017 (LI 2017/113).
 - Regulation 123C(1): replaced, on 17 September 2017, by [regulation 16](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395284) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Regulation 123C(2): inserted, on 6 July 2023, by [regulation 14](../2023/110-corrections-amendment-regulations-2023.md#LMS848879) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 - Regulation 123C(2): revoked, on 1 April 2022, by [regulation 8](../2022/23-corrections-amendment-regulations-2022.md#LMS639516) of the Corrections Amendment Regulations 2022 (SL 2022/23).
 
 </details>
@@ -3029,6 +3103,36 @@ In these regulations, a **baton** means a blunt object that is designed to be us
 <details><summary>Amendment history</summary>
 
 - Regulation 123D: inserted, on 1 July 2017, by [regulation 5](../2017/113-corrections-amendment-regulations-2017.md#DLM7263609) of the Corrections Amendment Regulations 2017 (LI 2017/113).
+
+</details>
+
+<a id="LMS867650"></a>
+
+#### 123E Observation and monitoring of prisoner during and after use of pepper spray
+
+(1) An officer must continuously observe a prisoner at all times during which pepper spray is used against the prisoner by the officer or another officer.
+
+(2) An officer must monitor a prisoner every 15 minutes following the use of pepper spray against the prisoner until a registered health professional examines the prisoner under [section 83(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act.
+
+(3) A prison manager must ensure that a registered health professional is present during every use of pepper spray contained in a deployment mechanism of a type described in [regulation 123A(2)(b) or (c)](#DLM4868903).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 123E: inserted, on 6 July 2023, by [regulation 15](../2023/110-corrections-amendment-regulations-2023.md#LMS848882) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+
+</details>
+
+<a id="LMS867660"></a>
+
+#### 123F Decontamination of prisoner and clothing after pepper spray used against prisoner
+
+(1) A prisoner against whom pepper spray has been used must, as soon as is reasonably practicable, be given the opportunity to be decontaminated.
+
+(2) A prison manager must ensure that equipment to decontaminate prisoners and their clothing is available and easily accessible throughout the prison and in any vehicle used to transport prisoners against whom pepper spray may be used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 123F: inserted, on 6 July 2023, by [regulation 15](../2023/110-corrections-amendment-regulations-2023.md#LMS848882) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 
 </details>
 
@@ -4280,10 +4384,7 @@ A prisoner, including any accused prisoner, under the age of 18 years must not b
 
 #### 180 Chief executive may approve mixing of young and adult prisoners
 
-(1) If the chief executive is satisfied that it is in the best interests of the prisoners concerned, the chief executive may, in respect of a prison, approve the mixing of a prisoner or class of prisoners—
-
-- (a) who are under 18 years with a prisoner or class of prisoners who are 18 years or older:
-- (b) who are between 18 years and 20 years with a prisoner or class of prisoners who are under 18 years.
+(1) If the chief executive is satisfied that it is in the best interests of a young prisoner or class of young prisoners, the chief executive may, in respect of a prison, approve the mixing of the young prisoner or class of young prisoners with a prisoner or class of prisoners who are 18 years or older.
 
 (2) The chief executive may not approve the mixing of accused prisoners with other prisoners under subclause (1) unless [regulation 186](#DLM317070) applies.
 
@@ -4293,6 +4394,7 @@ SR 2000/81 r 133
 
 <details><summary>Amendment history</summary>
 
+- Regulation 180(1): replaced, on 6 July 2023, by [regulation 16](../2023/110-corrections-amendment-regulations-2023.md#LMS848883) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 - Regulation 180(3): inserted, on 22 September 2011, by [regulation 29](../2011/284-corrections-amendment-regulations-2011.md#DLM3952152) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
 </details>
@@ -4556,6 +4658,78 @@ The rates of remuneration for work done by Visiting Justices who are not Distric
 
 The schedules set out further provisions and forms for the purposes of these regulations.
 
+<a id="LMS867689"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS867538)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 6 July 2023, by [regulation 17](../2023/110-corrections-amendment-regulations-2023.md#LMS848884) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+
+</details>
+
+<a id="LMS867688"></a>
+
+## Part 1 Provisions relating to Corrections Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 6 July 2023, by [regulation 17](../2023/110-corrections-amendment-regulations-2023.md#LMS848884) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+
+</details>
+
+<a id="LMS867685"></a>
+
+#### 1 Interpretation for this Part
+
+For the purposes of this Part,—
+
+**2023 regulations** means the [Corrections Amendment Regulations 2023](../2023/110-corrections-amendment-regulations-2023.md#LMS848856)
+
+**commencement date** means 6 July 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 6 July 2023, by [regulation 17](../2023/110-corrections-amendment-regulations-2023.md#LMS848884) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+
+</details>
+
+<a id="LMS867686"></a>
+
+#### 2 Continuation of Part E of Schedule 2 in relation to cell existing immediately before commencement date
+
+(1) Despite [regulation 18](../2023/110-corrections-amendment-regulations-2023.md#LMS848885) of the 2023 regulations, [Part E of Schedule 2](#DLM317094) as it read immediately before the commencement date continues to apply to a cell that existed immediately before the commencement date.
+
+(2) This clause expires on the fifth anniversary of the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 6 July 2023, by [regulation 17](../2023/110-corrections-amendment-regulations-2023.md#LMS848884) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+
+</details>
+
+<a id="LMS867687"></a>
+
+#### 3 Continuation of Part A of Schedule 6 in relation to cell existing immediately before commencement date
+
+(1) Despite [regulation 20](../2023/110-corrections-amendment-regulations-2023.md#LMS848889) of the 2023 regulations, [Part A of Schedule 6](#DLM317573) as it read immediately before the commencement date continues to apply to a cell that existed immediately before the commencement date.
+
+(2) This clause expires on the fifth anniversary of the commencement date.
+
+2028-07-06
+
+[Corrections Regulations 2005](#DLM315416)
+
+Clause 2 and 3 expire
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 6 July 2023, by [regulation 17](../2023/110-corrections-amendment-regulations-2023.md#LMS848884) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+
+</details>
+
 <a id="DLM317086"></a>
 
 ## Schedule 1 Authorised property
@@ -4650,15 +4824,21 @@ Located close to the prison's health centre
 
 ### Part E Items and features of cells for assessment of prisoners’ mental health
 
-A window that allows a complete view of the cell from a vantage point outside the cell door.
-
-Artificial lighting that is controlled only from outside the cell.
+A window that allows a staff member to view the cell from a vantage point outside the cell door, excluding an area of the cell that is concealed by privacy screening.
 
 Furniture and fittings within the cell that are free from features that could facilitate self-harm (in particular hanging or garrotting).
 
 Intercom, alarm, or call button.
 
-No privacy screening or any other barrier that prevents a full view of the cell from the door window.
+Privacy screening consistent with safe custodial management.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part E: amended, on 6 July 2023, by [regulation 18(a)](../2023/110-corrections-amendment-regulations-2023.md#LMS848885) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Schedule 2 Part E: amended, on 6 July 2023, by [regulation 18(b)](../2023/110-corrections-amendment-regulations-2023.md#LMS848885) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Schedule 2 Part E: amended, on 6 July 2023, by [regulation 18(c)](../2023/110-corrections-amendment-regulations-2023.md#LMS848885) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+
+</details>
 
 <a id="DLM317500"></a>
 
@@ -5317,13 +5497,42 @@ Handcuffs for general use must not be fitted so as to impede circulation.
 
 Handcuffs for emergency use—
 
-- (a) may be used only in emergency situations and if handcuffs for general use are not available; and
+- (a) may be used only in emergency situations; and
+- (aa) may be used only if—
+  - (i) handcuffs for general use are not available; or
+  - (ii) the prison manager has directed the issue of the handcuffs for emergency use under [clause 13A](#LMS867751); and
 - (b) must be regularly checked to ensure that circulation is not being impeded; and
 - (c) must, as soon as practicable, be removed and replaced with handcuffs for general use.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 13: replaced, on 17 September 2017, by [regulation 21(4)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Schedule 5 clause 13(a): replaced, on 6 July 2023, by [regulation 19(1)](../2023/110-corrections-amendment-regulations-2023.md#LMS848888) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Schedule 5 clause 13(aa): inserted, on 6 July 2023, by [regulation 19(1)](../2023/110-corrections-amendment-regulations-2023.md#LMS848888) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+
+</details>
+
+<a id="LMS867751"></a>
+
+#### 13A
+
+A prison manager may direct the issue of rigid bar handcuffs (also known as speed cuffs) to respond to an emergency situation at height if the manager has reasonable grounds to believe that the use of rigid bar handcuffs will reduce the risks to officers or prisoners from being at height.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 13A: inserted, on 6 July 2023, by [regulation 19(2)](../2023/110-corrections-amendment-regulations-2023.md#LMS848888) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+
+</details>
+
+<a id="LMS867756"></a>
+
+#### 13B
+
+Rigid bar handcuffs may only be used under [clause 13A](#LMS867751) by an officer who is trained in their use to respond to emergency situations at height.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 13B: inserted, on 6 July 2023, by [regulation 19(2)](../2023/110-corrections-amendment-regulations-2023.md#LMS848888) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 
 </details>
 
@@ -5470,9 +5679,9 @@ In this schedule,—
 
 ### Part A Mandatory items and features
 
-A window that allows a complete view of the inside of the cell from a vantage point outside the door
+A window that allows a staff member to view the cell from a vantage point outside the cell door, excluding an area of the cell that is concealed by privacy screening
 
-Artificial lighting that is controlled only from the outside of the cell
+Artificial lighting
 
 Automatic fire detector
 
@@ -5482,11 +5691,19 @@ Heating as appropriate for climatic conditions
 
 Natural lighting
 
-No privacy screening or any other barrier that prevents a full view of the cell from the door window
+Privacy screening consistent with safe custodial management
 
 Raised sleeping platform
 
 Fresh or conditioned air
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part A: amended, on 6 July 2023, by [regulation 20(a)](../2023/110-corrections-amendment-regulations-2023.md#LMS848889) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Schedule 6 Part A: amended, on 6 July 2023, by [regulation 20(b)](../2023/110-corrections-amendment-regulations-2023.md#LMS848889) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Schedule 6 Part A: amended, on 6 July 2023, by [regulation 20(c)](../2023/110-corrections-amendment-regulations-2023.md#LMS848889) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+
+</details>
 
 <a id="DLM317575"></a>
 
@@ -6373,6 +6590,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Corrections Amendment Regulations 2023](../2023/110-corrections-amendment-regulations-2023.md#LMS848856) (SL 2023/110)
 
 [Corrections Amendment Regulations 2022](../2022/23-corrections-amendment-regulations-2022.md#LMS639503) (SL 2022/23) (as amended by [Corrections Amendment Regulations 2022 Amendment Regulations 2022](../2022/79-corrections-amendment-regulations-2022-amendment-regulations-2022.md#LMS657808) (SL 2022/77))
 
