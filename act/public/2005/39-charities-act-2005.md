@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2023-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2022
+**Version as at:** 6 July 2023
 
 **Assent:** 20 April 2005
 
@@ -243,7 +243,7 @@ This Act binds the Crown.
 
 #### 8 Establishment, functions, duties, and powers of Board
 
-(1) A Board comprising 3 members appointed by the Minister is established.
+(1) A Board comprising 5 members appointed by the Minister is established.
 
 (2) The Minister must notify in the *Gazette*—
 
@@ -266,6 +266,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 8(1): amended, on 6 July 2023, by [section 5](../2023/34-charities-amendment-act-2023.md#LMS757433) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -491,13 +492,13 @@ The name of an entity complies with this section if—
 - (b) the entity is incorporated under that name under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795); or
 - (c) the entity is incorporated under that name under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
 - (d) the entity is established, or constituted, by an Act under that name; or
-- (e) in any other case, in the opinion of the Board, the name is not—
+- (e) in any other case, if the Board decides that the name is not—
   - (i) offensive; or
   - (ii) liable to mislead the public.
 
 <details><summary>Amendment history</summary>
 
-- Section 15(e): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 15(e): amended, on 6 July 2023, by [section 9](../2023/34-charities-amendment-act-2023.md#LMS757439) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -743,12 +744,15 @@ The purpose of the register is—
 
 (2) The register must contain any other information or documents prescribed by regulations.
 
+(2A) The register may contain any other information or documents provided by a charitable entity that support the purpose of the register.
+
 (3) This section is subject to [section 25](#DLM345039).
 
 <details><summary>Amendment history</summary>
 
 - Section 24(1)(g): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 24(2): amended, on 25 February 2012, by [section 7](../2012/4-charities-amendment-act-2012.md#DLM4013612) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 24(2A): inserted, on 6 July 2023, by [section 13](../2023/34-charities-amendment-act-2023.md#LMS757443) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -761,7 +765,13 @@ The purpose of the register is—
 - (a) the charitable entity is removed from the register; or
 - (b) the chief executive considers, in the public interest, that the information or documents should not form part of the register.
 
-(2) The chief executive may, on a request from an entity or on its own motion, prevent or restrict public access to any information or documents that relate to the entity if the chief executive considers, in the public interest, that public access to that information or those documents should be prevented or restricted.
+(2) The chief executive may, on a request from a charitable entity or an individual referred to in paragraph (b) or (c) or on the chief executive’s own motion, prevent or restrict public access to any information that relates to—
+
+- (a) the entity if the chief executive considers, in the public interest, that public access to that information should be prevented or restricted; or
+- (b) an individual if the chief executive considers that public access to that information would be likely to prejudice the privacy or personal safety of any person; or
+- (c) an individual if the individual is—
+  - (i) a protected person in relation to a protection order under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300); or
+  - (ii) a person for whose benefit a suppression provision or order applies under any legislation.
 
 (3) For the purposes of subsection (2), the chief executive may prevent or restrict access subject to any terms and conditions that it thinks fit.
 
@@ -772,7 +782,7 @@ The purpose of the register is—
 - Section 25 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 25(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 25(1)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 25(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 25(2): replaced, on 6 July 2023, by [section 14](../2023/34-charities-amendment-act-2023.md#LMS826285) of the Charities Amendment Act 2023 (2023 No 34).
 - Section 25(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
@@ -785,6 +795,7 @@ The chief executive may, at any time, make any amendments to the register that a
 
 - (a) to reflect any changes in the information that relates to a charitable entity; or
 - (b) to correct a mistake caused by any error or omission on the part of the chief executive; or
+- (ba) to correct a mistake caused by any error or omission on the part of a charitable entity that the chief executive is satisfied was an honest and genuine mistake or omission; or
 - (c) for the purposes of [section 25](#DLM345039); or
 - (d) to comply with any order made under [section 60](#DLM345092) or [section 61](#DLM345093).
 
@@ -792,6 +803,7 @@ The chief executive may, at any time, make any amendments to the register that a
 
 - Section 26: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 26(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 26(ba): inserted, on 6 July 2023, by [section 15](../2023/34-charities-amendment-act-2023.md#LMS757444) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -1114,7 +1126,9 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 (2) The annual return of a charitable entity must—
 
 - (a) be in the form, contain the particulars, and comply with the directions as to the preparation of those returns that are prescribed by the chief executive under [section 42](#DLM345065); and
-- (b) be accompanied by a copy of the financial statements of the charitable entity (or, in the case of [section 46(1A)(b)](#DLM345073), of each entity that forms part of the single entity) for the most recently completed accounting period.
+- (b) be accompanied by—
+  - (i) a copy of the financial statements of the charitable entity (or, in the case of [section 46(1A)(b)](#DLM345073), of each entity that forms part of the single entity) for the most recently completed accounting period (unless an exemption under [section 42AC(1)](#LMS868074) applies); and
+  - (ii) the fee prescribed by regulations for the application (if any).
 
 (3) For the purposes of this Act,—
 
@@ -1140,6 +1154,7 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 - Section 41(1)(c): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 41(2): replaced, on 1 April 2015, by [section 19](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739948) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 41(2)(b): replaced, on 6 July 2023, by [section 20](../2023/34-charities-amendment-act-2023.md#LMS757454) of the Charities Amendment Act 2023 (2023 No 34).
 - Section 41(5)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 41(5)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 41(6): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
@@ -1191,6 +1206,52 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 <details><summary>Amendment history</summary>
 
 - Section 42A: inserted, on 1 April 2015, by [section 20](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739949) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="LMS868068"></a>
+
+#### 42AB Meaning of minimum financial information and qualifying financial entity
+
+(1) In this section and [section 42AC](#LMS868074),—
+
+**minimum financial information** means financial information prescribed by regulations, and may include information about a charitable entity’s income, expenditure, assets, liabilities, mortgages, charges, other security interests, related party transactions, and donations
+
+**qualifying charitable entity** means a charitable entity whose total assets and total operating expenditure both remain at all times below the maximum financial thresholds prescribed by regulations made on the recommendation of the Minister.
+
+(2) Before recommending the making of regulations prescribing maximum financial thresholds for the purposes of the definition of qualifying charitable entity in subsection (1), the Minister must have regard to the purpose of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 42AB: inserted, on 6 July 2023, by [section 21](../2023/34-charities-amendment-act-2023.md#LMS757461) of the Charities Amendment Act 2023 (2023 No 34).
+
+</details>
+
+<a id="LMS868074"></a>
+
+#### 42AC Chief executive may exempt class of qualifying charitable entities from providing financial statements
+
+(1) The chief executive may, by notice, exempt a class of qualifying charitable entities from complying with [section 41(2)(b)](#DLM345064).
+
+(2) Before granting an exemption under subsection (1), the chief executive must have regard to the purpose of this Act.
+
+(3) A qualifying charitable entity that is exempt from complying with [section 41(2)(b)](#DLM345064) must, when it sends or delivers its annual return to the chief executive, report to the chief executive in the form (if any) prescribed by the chief executive on its minimum financial information.
+
+(4) An exemption granted under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 42AC: inserted, on 6 July 2023, by [section 21](../2023/34-charities-amendment-act-2023.md#LMS757461) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -1676,17 +1737,20 @@ In considering whether to revoke an entity's status as forming part of a single 
 
 #### 56 Notices
 
-(1) Any notice given under this Act by the chief executive is sufficiently given if—
+(1) Any notice given under this Act is sufficiently given if—
 
 - (a) it is in writing; and
-- (b) it is signed by the chief executive or a person authorised by him or her for the purpose; and
+- (b) it is signed by a member of the Board, the chief executive, or a person authorised by the Board or the chief executive for the purpose; and
 - (c) it is served or given in accordance with [section 57](#DLM345087) on or to the person or persons primarily concerned or on or to any person considered by the chief executive or authorised person to represent the person or persons primarily concerned.
 
-(2) In all courts and in all proceedings under this Act, notices given under this Act that purport to be signed by, or on behalf of, the chief executive must be treated as having been signed with due authority in accordance with subsection (1)(b) unless the contrary is proved.
+(2) In all courts and in all proceedings under this Act, notices given under this Act that purport to be signed by, or on behalf of, a member of the Board or the chief executive must be treated as having been signed with due authority in accordance with subsection (1)(b) unless the contrary is proved.
 
 <details><summary>Amendment history</summary>
 
 - Section 56: replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 56(1): amended, on 6 July 2023, by [section 26(1)](../2023/34-charities-amendment-act-2023.md#LMS757478) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 56(1)(b): replaced, on 6 July 2023, by [section 26(2)](../2023/34-charities-amendment-act-2023.md#LMS757478) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 56(2): amended, on 6 July 2023, by [section 26(3)](../2023/34-charities-amendment-act-2023.md#LMS757478) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -1694,13 +1758,14 @@ In considering whether to revoke an entity's status as forming part of a single 
 
 #### 57 Service of notices
 
-(1) If this Act authorises the chief executive to serve a notice on, or give a notice to, any person, the notice may be served or given by—
+(1) If this Act authorises the Board or the chief executive to serve a notice on, or give a notice to, any person, the notice may be served or given by—
 
 - (a) delivering it to that person; or
 - (b) leaving it at—
   - (i) the person's usual or last known place of residence or business; or
-  - (ii) the address specified by the person in any notice, application, or other document made, given, or tendered to the chief executive under this Act; or
-- (c) posting it by letter addressed to the person at that place of residence or business or at that address.
+  - (ii) the address specified by the person in any notice, application, or other document made, given, or tendered to the Board or the chief executive under this Act; or
+- (c) posting it by letter addressed to the person at that place of residence or business or at that address; or
+- (d) serving or giving the notice in electronic form and by means of an electronic communication.
 
 (2) If any notice is sent to any person by registered letter, then,—
 
@@ -1710,13 +1775,15 @@ In considering whether to revoke an entity's status as forming part of a single 
 (3) If the notice is required to be served on, or given to, an entity,—
 
 - (a) the notice may be served on, or given to, an officer or any other person holding a similar position in the entity; and
-- (b) service on the entity must, unless otherwise directed by the chief executive, be treated as service on all persons who are officers of the entity, or who are represented on the entity by those officers.
+- (b) service on the entity must, unless otherwise directed by the Board or the chief executive, be treated as service on all persons who are officers of the entity, or who are represented on the entity by those officers.
 
 <details><summary>Amendment history</summary>
 
+- Section 57(1): amended, on 6 July 2023, by [section 27(1)](../2023/34-charities-amendment-act-2023.md#LMS757479) of the Charities Amendment Act 2023 (2023 No 34).
 - Section 57(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 57(1)(b)(ii): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 57(3)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 57(1)(b)(ii): amended, on 6 July 2023, by [section 27(1)](../2023/34-charities-amendment-act-2023.md#LMS757479) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 57(1)(d): inserted, on 6 July 2023, by [section 27(2)](../2023/34-charities-amendment-act-2023.md#LMS757479) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 57(3)(b): amended, on 6 July 2023, by [section 27(1)](../2023/34-charities-amendment-act-2023.md#LMS757479) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -2044,7 +2111,11 @@ OIC Estate 2008-07-01
   - (ii) access to that register:
   - (iii) the location of, and hours of access to, that register:
 - (f) declaring any class or classes of persons to be, or not to be, officers for the purposes of this Act:
-- (g) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+- (g) providing the procedure for appeals under this Act:
+- (h) prescribing the fees to be paid in respect of the filing of an appeal to an Authority under this Act:
+- (i) prescribing the circumstances in which any fees paid or to be paid in respect of the filing of an appeal under this Act may be refunded, remitted, or waived, in whole or in part:
+- (j) providing for anything this Act says may or must be provided for by regulations:
+- (k) providing for anything incidental that is necessary for carrying out, or giving full effect to, this Act.
 
 (2) *\[Repealed\]*
 
@@ -2056,7 +2127,7 @@ OIC Estate 2008-07-01
 
 (6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(7) If the regulations authorise the chief executive to refund or waive a fee in relation to any class of persons under subsection (4),—
+(7) If the regulations authorise the Board or the chief executive to refund or waive a fee in relation to any class of persons under subsection (4),—
 
 - (a) the instrument refunding or waiving the fee is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
 - (b) the regulations must contain a statement to that effect.
@@ -2087,6 +2158,11 @@ OIC Estate 2008-07-01
 - Section 73(1)(b): repealed, on 25 February 2012, by [section 15(1)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
 - Section 73(1)(c): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 73(1)(d): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 73(1)(g): replaced, on 6 July 2023, by [section 30(1)](../2023/34-charities-amendment-act-2023.md#LMS757510) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 73(1)(h): inserted, on 6 July 2023, by [section 30(1)](../2023/34-charities-amendment-act-2023.md#LMS757510) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 73(1)(i): inserted, on 6 July 2023, by [section 30(1)](../2023/34-charities-amendment-act-2023.md#LMS757510) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 73(1)(j): inserted, on 6 July 2023, by [section 30(1)](../2023/34-charities-amendment-act-2023.md#LMS757510) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 73(1)(k): inserted, on 6 July 2023, by [section 30(1)](../2023/34-charities-amendment-act-2023.md#LMS757510) of the Charities Amendment Act 2023 (2023 No 34).
 - Section 73(2): repealed, on 25 February 2012, by [section 15(2)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
 - Section 73(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 73(3): amended, on 25 February 2012, by [section 15(3)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
@@ -2095,6 +2171,7 @@ OIC Estate 2008-07-01
 - Section 73(5): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 73(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 73(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 73(7): amended, on 6 July 2023, by [section 30(2)](../2023/34-charities-amendment-act-2023.md#LMS757510) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -2157,7 +2234,15 @@ The enactments in the [Schedule](#DLM345522) are amended in the manner indicated
 
 </details>
 
-### Provisions relating to Charities Amendment Act 2014
+<a id="LMS873110"></a>
+
+## Part 1 Provisions relating to Charities Amendment Act 2014
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1 heading: replaced, on 6 July 2023, by [section 31(b)](../2023/34-charities-amendment-act-2023.md#LMS757511) of the Charities Amendment Act 2023(2023 No 34).
+
+</details>
 
 <a id="DLM6440705"></a>
 
@@ -2167,7 +2252,7 @@ In [clause 2](#DLM6440710),—
 
 **2014 Amendment Act** means the [Charities Amendment Act 2014](../2014/63-charities-amendment-act-2014.md#DLM6187700)
 
-**principal Act** means the Charities Act 2005.
+**principal Act** means the [Charities Act 2005](#DLM344367).
 
 <a id="DLM6440710"></a>
 
@@ -2176,6 +2261,65 @@ In [clause 2](#DLM6440710),—
 (1) The principal Act, as amended by the 2014 Amendment Act, applies to a charitable entity in relation to accounting periods that commence on or after the commencement of this clause.
 
 (2) The principal Act, as in force before the commencement of this clause, continues to apply to a charitable entity in relation to accounting periods that commenced before the commencement of this clause as if the 2014 Amendment Act had not been enacted.
+
+<a id="LMS873121"></a>
+
+## Part 2 Provisions relating to Charities Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 6 July 2023, by [section 31(a)](../2023/34-charities-amendment-act-2023.md#LMS757511) of the Charities Amendment Act 2023(2023 No 34).
+
+</details>
+
+<a id="LMS873118"></a>
+
+#### 3 Interpretation
+
+In this Part,—
+
+- (a) **Amendment Act** means the [Charities Amendment Act 2023](../2023/34-charities-amendment-act-2023.md#LMS757416)
+- (b) **principal Act** means the [Charities Act 2005](#DLM344367).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 6 July 2023, by [section 31(a)](../2023/34-charities-amendment-act-2023.md#LMS757511) of the Charities Amendment Act 2023(2023 No 34).
+
+</details>
+
+<a id="LMS873119"></a>
+
+#### 4 Provisions relating to decisions of Board or chief executive
+
+The principal Act, as in force before the commencement of this clause, continues to apply to the following as if the amendment Act had not been enacted:
+
+- (a) an application for registration under [section 17](#DLM345029) made before the commencement of this clause; and
+- (b) any process for the removal of an entity from the register where the chief executive issued a notice under [section 33](#DLM345051) before the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 6 July 2023, by [section 31(a)](../2023/34-charities-amendment-act-2023.md#LMS757511) of the Charities Amendment Act 2023(2023 No 34).
+
+</details>
+
+<a id="LMS873120"></a>
+
+#### 5 Certain proceedings, etc, in progress continue
+
+(1) This clause applies to a proceeding that, immediately before the commencement of [sections 28](#DLM345043) and [29](#DLM345044) of the amendment Act, is pending or in progress—
+
+- (a) in the High Court, on an appeal under [section 59](#DLM345091) of the principal Act:
+- (b) in the Court of Appeal, on an appeal under [section 60(5)](#DLM345092) of the principal Act.
+
+(2) A proceeding to which this clause applies may be continued and completed as if [sections 59 to 61](#DLM345091) of the principal Act had not been repealed by the amendment Act.
+
+(3) To avoid doubt, [section 60(5)](#DLM345092) of the principal Act applies in respect of a proceeding continued in the High Court under subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 6 July 2023, by [section 31(a)](../2023/34-charities-amendment-act-2023.md#LMS757511) of the Charities Amendment Act 2023(2023 No 34).
+
+</details>
 
 <a id="DLM345522"></a>
 
@@ -2230,9 +2374,15 @@ In [clause 2](#DLM6440710),—
 
 #### 2 Membership of Board and criteria for appointment
 
-(1) The Board comprises 3 members (*see* [section 8(1)](#DLM345011)).
+(1) The Board comprises 5 members (*see* [section 8(1)](#DLM345011)).
 
 (2) The Minister may only appoint as a member a person who, in the Minister's opinion, has the appropriate knowledge, skills, and experience to assist the Board to perform its functions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2(1): amended, on 6 July 2023, by [section 32](../2023/34-charities-amendment-act-2023.md#LMS757512) of the Charities Amendment Act 2023 (2023 No 34).
+
+</details>
 
 <a id="DLM4572447"></a>
 
@@ -2770,6 +2920,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Charities Amendment Act 2023 (2023 No 34): [Part 1](../2023/34-charities-amendment-act-2023.md#LMS757513)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
