@@ -10,7 +10,9 @@ gazetted: "2008-09-11"
 
 # Evidence Amendment Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/297/en/2008-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/297/en/2023-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 July 2023
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,19 @@ At Wellington this 8th day of September 2008
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Pursuant to [section 201](../../../act/public/2006/69-evidence-act-2006.md#DLM394532) of the Evidence Act 2006 and, in relation to preliminary hearings, pursuant also to [section 212](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314098) of the Summary Proceedings Act 1957, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Evidence Amendment Regulations 2008: revoked, on 6 July 2023, pursuant to [regulation 60](../2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md#LMS701899) of the Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023 (SL 2023/111).
+
+</details>
+
+Pursuant to [section 201](../../../act/public/2006/69-evidence-act-2006.md#DLM394532) of the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) and, in relation to preliminary hearings, pursuant also to [section 212](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314098) of the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -90,8 +104,6 @@ The definition of **interview** in [regulation 3](https://github.com/joshmcarthu
 >
 > SR 1990/164 r 4(2)
 
-.
-
 <a id="DLM1595414"></a>
 
 #### 8 Interpreter may be present
@@ -108,15 +120,11 @@ The definition of **interview** in [regulation 3](https://github.com/joshmcarthu
 
 > - (c) subject to any contrary direction by a Judge, in the case of a witness who is of or over the age of 12 years, that person making a promise to tell the truth (in any form, provided the overall effect is a promise to tell the truth); and
 
-.
-
 (2) [Regulation 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) is amended by omitting “complainant” in each place it appears and substituting in each case “witness”.
 
 (3) [Regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) is amended by revoking paragraph (e) and substituting the following paragraph:
 
 > - (e) any interpreter present promising to accurately and completely translate the words of the witness; and
-
-.
 
 <a id="DLM1595416"></a>
 
@@ -129,8 +137,6 @@ The definition of **interview** in [regulation 3](https://github.com/joshmcarthu
 > A person present at an interview to support a witness must be clearly visible throughout the video recording of the interview.
 >
 > SR 1990/164 r 5(4)
-
-.
 
 <a id="DLM1595418"></a>
 
@@ -196,8 +202,26 @@ Currently, in the case of a complainant of or over 12 years of age, [regulation 
 
 Currently [regulation 8(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) requires the video record to show any interpreter present taking an oath or making an affirmation. A *new regulation 8(e)* is substituted which requires that the video record show any interpreter present promising to accurately and completely translate the words of the witness.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 11 September 2008.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Evidence Amendment Regulations 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023 (SL 2023/111): [regulation 60](../2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md#LMS701899)
