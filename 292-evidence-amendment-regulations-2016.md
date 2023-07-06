@@ -10,7 +10,9 @@ gazetted: "2016-12-08"
 
 # Evidence Amendment Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/292/en/2016-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/292/en/2023-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 July 2023
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 5th day of December 2016
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [section 201](../../../act/public/2006/69-evidence-act-2006.md#DLM394532) of the Evidence Act 2006 on the advice and with the consent of the Executive Council.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Evidence Amendment Regulations 2016: revoked, on 6 July 2023, pursuant to [regulation 60](../2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md#LMS701899) of the Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023 (SL 2023/111).
+
+</details>
+
+These regulations are made under [section 201](../../../act/public/2006/69-evidence-act-2006.md#DLM394532) of the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) on the advice and with the consent of the Executive Council.
 
 **Regulations**
 
@@ -493,10 +507,28 @@ Michael Webster,<br>Clerk of the Executive Council.
 
 *This note is not part of the regulations, but is intended to indicate their general effect.*
 
-These regulations amend the [Evidence Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) (the **principal regulations**) and come into force on 9 January 2017. The changes set out in *[regulations 4](#DLM7046630), [6 to 19](#DLM7046632), and [21](#DLM7046634)* are made to align the principal regulations with amendments made to the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) (the **Act**) by the [Evidence Amendment Act 2016](../../../act/public/2016/44-evidence-amendment-act-2016.md#DLM6488702). The change set out in *[regulation 5](#DLM7046638)* provides that the principal regulations (apart from [regulation 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) and Part 4) apply to certain proceedings in which the provisions of the Evidence Act 2006 relating to video record evidence are applied under the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062) or the [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001889). The changes set out in *[regulation 20](#DLM7046644)* are made to enable the use of certain mobile video records in criminal proceedings that concern allegations of domestic violence.
+These regulations amend the [Evidence Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) (the **principal regulations**) and come into force on 9 January 2017. The changes set out in *[regulations 4](#DLM7046630), [6 to 19](#DLM7046632), and [21](#DLM7046634)* are made to align the principal regulations with amendments made to the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) (the **Act**) by the [Evidence Amendment Act 2016](../../../act/public/2016/44-evidence-amendment-act-2016.md#DLM6488702). The change set out in *[regulation 5](#DLM7046638)* provides that the principal regulations (apart from [regulation 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) and [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md)) apply to certain proceedings in which the provisions of the Evidence Act 2006 relating to video record evidence are applied under the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062) or the [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001889). The changes set out in *[regulation 20](#DLM7046644)* are made to enable the use of certain mobile video records in criminal proceedings that concern allegations of domestic violence.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 December 2016.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Evidence Amendment Regulations 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023 (SL 2023/111): [regulation 60](../2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md#LMS701899)
