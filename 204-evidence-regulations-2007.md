@@ -10,9 +10,9 @@ gazetted: "2007-07-26"
 
 # Evidence Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2022-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2023-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 June 2022
+**Version as at:** 6 July 2023
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Evidence Regulations 2007: revoked, on 6 July 2023, by [regulation 60](../2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md#LMS701899) of the Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023 (SL 2023/111).
+
+</details>
 
 Pursuant to [sections 200](../../../act/public/2006/69-evidence-act-2006.md#DLM394529) and [201](../../../act/public/2006/69-evidence-act-2006.md#DLM394532) of the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) and, in relation to preliminary hearings, pursuant also to [section 212](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314098) of the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -1658,6 +1664,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023 (SL 2023/111): [regulation 60](../2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md#LMS701899)
 
 [Evidence (Digital Video Records) Amendment Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/135-evidence-digital-video-records-amendment-regulations-2022.md) (SL 2022/135)
 
