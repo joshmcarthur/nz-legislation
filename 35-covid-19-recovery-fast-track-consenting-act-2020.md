@@ -9,9 +9,9 @@ assent: "2020-07-08"
 
 # COVID-19 Recovery (Fast-track Consenting) Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/35/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/35/en/2023-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 8 July 2023
 
 **Assent:** 8 July 2020
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Recovery (Fast-track Consenting) Act 2020: repealed, on 8 July 2023, by [section 3(1)](#LMS346387).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2270,11 +2276,11 @@ If a consent application is made under this schedule for a coastal permit to und
 
 #### 18 General provisions relating to invitations given under clause 17(2)
 
-(1) A panel must specify in its invitation that written comments on a consent application or notice of requirement must be received by the EPA on behalf of the panel on a specified date (which must be 10 working days after the date on which the invitation is given under [clause 17(2)](#LMS348378)).
+(1) A panel must specify in its invitation that written comments on a consent application or notice of requirement must be received by the EPA on behalf of the panel on a specified date (which must be 10 working days after the date on which the invitation is given under [clause 17(2)](#LMS363378)).
 
 (2) The invitation must include notice of the consent application or notice of requirement, with details as to how to access the consent application or notice of requirement.
 
-(3) An iwi authority invited to provide comments under [clause 17(2)](#LMS348378) may—
+(3) An iwi authority invited to provide comments under [clause 17(2)](#LMS363378) may—
 
 - (a) share the consent application or notice of requirement with hapū whose rohe is in the project area proposed in the application or notice; and
 - (b) choose to include comments from that hapū with the comments provided to the panel by the iwi authority.
@@ -2988,3 +2994,5 @@ Statutes Amendment Act 2022 (2022 No 75): [Part 9](../2022/75-statutes-amendment
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 3 [Part 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558117)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
+
+COVID-19 Recovery (Fast-track Consenting) Act 2020 (2020 No 35): [section 3(1)](#LMS346387)
