@@ -10,7 +10,9 @@ gazetted: "2020-11-26"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 3) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/285-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/285-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/285-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/285/en/2020-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/285-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/285-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/285-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/285/en/2023-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 July 2023
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,18 @@ Patsy Reddy, Governor-General
 At Wellington this 23rd day of November 2020
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 3) 2020: revoked, on 8 July 2023, by Schedule 1 [clause 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the COVID-19 Recovery (Fast-track Consenting) Act 2020 (2020 No 35).
+
+</details>
 
 This order is made under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) on the advice and with the consent of the Executive Council and on the recommendation of the Minister for the Environment.
 
@@ -106,12 +120,12 @@ After [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 >
 > ###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
 >
-> Having considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and having sought and considered written comments from the relevant Ministers and the relevant local authority, the Minister for the Environment has accepted this application for referral for the following reasons:
+> Having considered the application against the criteria in the COVID-19 Recovery (Fast-track Consenting) Act 2020 (the **Act**) and the Act’s purpose, and having sought and considered written comments from the relevant Ministers and the relevant local authority, the Minister for the Environment has accepted this application for referral for the following reasons:
 >
 > - the project will help to achieve the Act’s purpose; and
 > - the project offers employment opportunities, providing the equivalent of 28 jobs during the 1-year development period; and
 > - the project seeks to develop sections for future housing in an area that has a significant housing demand; and
-> - any adverse effects arising from the activities that are to occur under the project or from any mitigation measures can be tested by an expert consenting panel, having regard to Part 2 of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and the purpose of the Act.
+> - any adverse effects arising from the activities that are to occur under the project or from any mitigation measures can be tested by an expert consenting panel, having regard to Part 2 of the Resource Management Act 1991 and the purpose of the Act.
 >
 > ## Schedule 7 Dominion Road Mixed-use Development
 >
@@ -192,12 +206,12 @@ After [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 >
 > ###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
 >
-> Having considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and having sought and considered written comments from the relevant Ministers and the relevant local authority, the Minister for the Environment has accepted this application for referral for the following reasons:
+> Having considered the application against the criteria in the COVID-19 Recovery (Fast-track Consenting) Act 2020 (the **Act**) and the Act’s purpose, and having sought and considered written comments from the relevant Ministers and the relevant local authority, the Minister for the Environment has accepted this application for referral for the following reasons:
 >
 > - the project will help to achieve the Act’s purpose; and
 > - the project offers employment opportunities, with up to 220 construction jobs during the construction phase and an additional 150 to 185 full-time equivalent permanent jobs in the supermarket and associated retail sectors. Both the construction and retail sectors have been adversely impacted by COVID-19; and
 > - the project will contribute to a well-functioning environment by redeveloping a large site for mixed uses in an area of Auckland well serviced by public transport; and
-> - any adverse effects arising from the application or from mitigation measures can be tested by an expert consenting panel, having regard to Part 2 of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and the purpose of the Act.
+> - any adverse effects arising from the application or from mitigation measures can be tested by an expert consenting panel, having regard to Part 2 of the Resource Management Act 1991 and the purpose of the Act.
 >
 > ## Schedule 8 Ohinewai Foam Factory
 >
@@ -303,13 +317,13 @@ After [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 >
 > ###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
 >
-> Having considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and having sought and considered written comments from the relevant Ministers, Waka Kotahi NZ Transport Agency, KiwiRail Holdings Limited, and the relevant local authorities and iwi authorities, the Minister for the Environment has accepted this application for referral for the following reasons:
+> Having considered the application against the criteria in the COVID-19 Recovery (Fast-track Consenting) Act 2020 (the **Act**) and the Act’s purpose, and having sought and considered written comments from the relevant Ministers, Waka Kotahi NZ Transport Agency, KiwiRail Holdings Limited, and the relevant local authorities and iwi authorities, the Minister for the Environment has accepted this application for referral for the following reasons:
 >
 > - the project will help to achieve the purpose of the Act; and
 > - the project offers the prospect of short- and long-term employment for Huntly and North Waikato, including up to 2,100 construction jobs and 50 permanent factory jobs; and
 > - the project will enable construction to begin earlier by bringing the consenting process forward by 3 to 15 months; and
 > - the project has the potential for economic benefits to the area, including through diversifying the economy of the Waikato region, possibly encouraging further industrial development in the area, and creating the opportunity for the development and employment of a skilled workforce; and
-> - any adverse effects arising from the project or from mitigation measures can be tested by an expert consenting panel, having regard to Part 2 of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and the purpose of the Act.
+> - any adverse effects arising from the project or from mitigation measures can be tested by an expert consenting panel, having regard to Part 2 of the Resource Management Act 1991 and the purpose of the Act.
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -331,8 +345,26 @@ The effect of the referral is to authorise—
 
 The expert consenting panels will be appointed under [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act and must make decisions in accordance with [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 November 2020.
 
-This order is administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 3) 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+COVID-19 Recovery (Fast-track Consenting) Act 2020 (2020 No 35): Schedule 1 [clause 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
