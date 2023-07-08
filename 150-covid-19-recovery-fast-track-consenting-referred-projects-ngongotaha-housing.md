@@ -10,7 +10,9 @@ gazetted: "2023-06-27"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects (Ngongotahā Housing Development and Lincoln Retirement Village) Amendment Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/150-covid-19-recovery-fast-track-consenting-referred-projects-ngongotaha-housing.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/150-covid-19-recovery-fast-track-consenting-referred-projects-ngongotaha-housing.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/150-covid-19-recovery-fast-track-consenting-referred-projects-ngongotaha-housing.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/150/en/2023-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/150-covid-19-recovery-fast-track-consenting-referred-projects-ngongotaha-housing.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/150-covid-19-recovery-fast-track-consenting-referred-projects-ngongotaha-housing.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/150-covid-19-recovery-fast-track-consenting-referred-projects-ngongotaha-housing.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/150/en/2023-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 July 2023
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,18 @@ Cindy Kiro, Governor-General
 At Wellington this 26th day of June 2023
 
 Present:<br>The Hon Carmel Sepuloni presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Recovery (Fast-track Consenting) Referred Projects (Ngongotahā Housing Development and Lincoln Retirement Village) Amendment Order 2023: revoked, on 8 July 2023, by Schedule 1 [clause 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the COVID-19 Recovery (Fast-track Consenting) Act 2020 (2020 No 35).
+
+</details>
 
 This order is made under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) on the advice and with the consent of the Executive Council and on the recommendation of the Minister for the Environment.
 
@@ -52,7 +66,7 @@ This order amends the [COVID-19 Recovery (Fast-track Consenting) Referred Projec
 
 After the last schedule,—
 
-- (a) insert the schedules set out in the Schedule of this order; and
+- (a) insert the schedules set out in the [Schedule](#LMS861181) of this order; and
 - (b) make all necessary consequential amendments.
 
 <a id="LMS861181"></a>
@@ -251,4 +265,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 27 June 2023.
 
-This order is administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Ngongotahā Housing Development and Lincoln Retirement Village) Amendment Order 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+COVID-19 Recovery (Fast-track Consenting) Act 2020 (2020 No 35): Schedule 1 [clause 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
