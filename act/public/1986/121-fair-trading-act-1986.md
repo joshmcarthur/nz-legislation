@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2023-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2022
+**Version as at:** 10 July 2023
 
 **Assent:** 17 December 1986
 
@@ -130,6 +130,8 @@ Title
   - (iv) gas and electricity:
   - (v) to avoid doubt, water and computer software
 
+**grocery supply contract** has the meaning given in [section 26C](#LMS736912)
+
 **infringement fee**, **infringement notice**, and **infringement offence** have the meanings given in [section 40B](#DLM6156675)
 
 **layby sale agreement** has the meaning given in [section 36B](#DLM6156621)
@@ -170,9 +172,11 @@ but does not include rights or benefits in the form of the supply of goods or th
 
 **small trade contract** has the meaning given in [section 26C](#LMS736912)
 
+**specified trade contract** has the meaning given in [section 26C](#LMS736912)
+
 **standard form consumer contract** means a consumer contract that a court, in the course of proceedings for a declaration under [section 46I](#DLM6410738), and in accordance with [section 46J](#DLM6410739), determines is a standard form contract
 
-**standard form small trade contract** means a small trade contract that a court, in the course of proceedings for a declaration under [section 46I](#DLM6410738), and in accordance with [section 46J](#DLM6410739), determines is a standard form contract
+**standard form trade contract** means a specified trade contract that a court, in the course of proceedings for a declaration under [section 46I](#DLM6410738), and in accordance with [section 46J](#DLM6410739), determines is a standard form contract
 
 **supply**—
 
@@ -190,7 +194,7 @@ and **supply** as a noun, **supplied**, and **supplier** have corresponding mean
 - (c) is presented clearly; and
 - (d) is readily available to any party affected by the term
 
-**unfair contract term** means a term in a consumer contract or small trade contract that a court has declared, under [section 46I](#DLM6410738), is an unfair contract term
+**unfair contract term** means a term in a consumer contract or specified trade contract that a court has declared, under [section 46I](#DLM6410738), is an unfair contract term
 
 **uninvited direct sale agreement** has the meaning given in [section 36K](#DLM6156638)
 
@@ -223,6 +227,7 @@ and **supply** as a noun, **supplied**, and **supplier** have corresponding mean
 - Section 2(1) **court**: repealed, on 18 December 2013, by [section 6(1)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **extended warranty agreement**: inserted, on 18 December 2013, by [section 6(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **goods**: substituted, on 8 July 2003, by [section 3(1)](../2003/34-fair-trading-amendment-act-no-2-2003.md#DLM198934) of the Fair Trading Amendment Act (No 2) 2003 (2003 No 34).
+- Section 2(1) **grocery supply contract**: inserted, on 10 July 2023, by [section 203(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748240) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 2(1) **infringement fee**, **infringement notice**, and **infringement offence**: inserted, on 18 December 2013, by [section 6(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **layby sale agreement**: inserted, on 18 December 2013, by [section 6(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **Ministry**: inserted, on 18 December 2013, by [section 6(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
@@ -235,10 +240,13 @@ and **supply** as a noun, **supplied**, and **supplier** have corresponding mean
 - Section 2(1) **residential premises**: inserted, on 16 August 2022, by [section 4(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297902) of the Fair Trading Amendment Act 2021 (2021 No 32).
 - Section 2(1) **services** paragraph (a)(iv): added, on 8 July 2003, by [section 3(2)](../2003/34-fair-trading-amendment-act-no-2-2003.md#DLM198934) of the Fair Trading Amendment Act (No 2) 2003 (2003 No 34).
 - Section 2(1) **small trade contract**: inserted, on 16 August 2022, by [section 4(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297902) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 2(1) **specified trade contract**: inserted, on 10 July 2023, by [section 203(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748240) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 2(1) **standard form consumer contract**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
-- Section 2(1) **standard form small trade contract**: inserted, on 16 August 2022, by [section 4(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297902) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 2(1) **standard form small trade contract**: repealed, on 10 July 2023, by [section 203(1)](../2023/31-grocery-industry-competition-act-2023.md#LMS748240) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 2(1) **standard form trade contract**: inserted, on 10 July 2023, by [section 203(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748240) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 2(1) **transparent**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **unfair contract term**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 2(1) **unfair contract term**: amended, on 10 July 2023, by [section 203(3)](../2023/31-grocery-industry-competition-act-2023.md#LMS748240) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 2(1) **unfair contract term**: amended, on 16 August 2022, by [section 4(2)](../2021/32-fair-trading-amendment-act-2021.md#LMS297902) of the Fair Trading Amendment Act 2021 (2021 No 32).
 - Section 2(1) **uninvited direct sale agreement**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **unsolicited goods**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
@@ -1095,44 +1103,58 @@ No provision of this Part limits or affects any other provision of this Part.
 
 <a id="LMS736908"></a>
 
-#### 26B Unfair contract terms in standard form small trade contracts
+#### 26B Unfair contract terms in standard form trade contracts
 
-If a court has declared, under [section 46I](#DLM6410738), that a term in a standard form small trade contract is an unfair contract term, a person must not—
+If a court has declared, under [section 46I](#DLM6410738), that a term in a standard form trade contract is an unfair contract term, a person must not—
 
 - (a) include the unfair contract term in a standard form contract (unless the term is included in a way that complies with the terms (if any) of the decision of the court); or
 - (b) apply, enforce, or rely on the unfair contract term in a standard form contract.
 
 <details><summary>Amendment history</summary>
 
+- Section 26B heading: amended, on 10 July 2023, by [section 204(1)](../2023/31-grocery-industry-competition-act-2023.md#LMS748241) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 26B: amended, on 10 July 2023, by [section 204(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748241) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 26B: inserted, on 16 August 2022, by [section 7](../2021/32-fair-trading-amendment-act-2021.md#LMS297920) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
 <a id="LMS736912"></a>
 
-#### 26C Definition of small trade contract
+#### 26C Definition of specified trade contract
 
-(1) In this Act, unless the context otherwise requires, a contract is a **small trade contract** if—
+(1) In this Act, unless the context otherwise requires, a contract is a **specified trade contract** if subsection (2) or (3) applies to the contract.
+
+(2) This subsection applies to a contract (a **small trade contract**) if—
 
 - (a) each party to it is engaged in trade; and
 - (b) it is not a consumer contract; and
 - (c) it does not comprise or form part of a trading relationship that exceeds the annual value threshold when the relationship first arises.
 
-(2) If a party to a proceeding alleges that a contract is a small trade contract, the contract is presumed to be a small trade contract unless any other party to the proceeding proves otherwise.
+(3) This subsection applies to a contract (a **grocery supply contract**) if—
 
-(3) This section is subject to [section 26E](#LMS737084).
+- (a) each party to it is engaged in trade; and
+- (b) it is not a consumer contract; and
+- (c) it is a contract between—
+  - (i) at least 1 regulated grocery retailer (within the meaning of [Part 2](../2023/31-grocery-industry-competition-act-2023.md#LMS743729) of the Grocery Industry Competition Act 2023); and
+  - (ii) at least 1 supplier; and
+- (d) it relates to the acquisition of goods in respect of which the end-user is a consumer; and
+- (e) it does not comprise or form part of a trading relationship that exceeds the annual value threshold when the relationship first arises.
+
+(4) If a party to a proceeding alleges that a contract is a specified trade contract, the contract is presumed to be a specified trade contract unless any other party to the proceeding proves otherwise.
+
+(5) This section is subject to [section 26E](#LMS737084).
 
 <details><summary>Amendment history</summary>
 
-- Section 26C: inserted, on 16 August 2022, by [section 7](../2021/32-fair-trading-amendment-act-2021.md#LMS297920) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 26C: replaced, on 10 July 2023, by [section 205](../2023/31-grocery-industry-competition-act-2023.md#LMS748246) of the Grocery Industry Competition Act 2023 (2023 No 31).
 
 </details>
 
 <a id="LMS736914"></a>
 
-#### 26D Small trade contracts: trading relationship, annual value threshold, and other definitions
+#### 26D Specified trade contracts: trading relationship, annual value threshold, and other definitions
 
-(1) This section applies for the purposes of [section 26C(1)(c)](#LMS736912).
+(1) This section applies for the purposes of [section 26C](#LMS736912).
 
 (2) **Trading relationship**, in relation to a contract, means a relationship consisting of—
 
@@ -1142,9 +1164,9 @@ If a court has declared, under [section 46I](#DLM6410738), that a term in a stan
 (3) A trading relationship—
 
 - (a) **first arises** when the first or only contract of the relationship is entered into; and
-- (b) **exceeds the annual value threshold when the relationship first arises** if, at that time,—
-  - (i) it includes a transparent term or transparent terms providing for consideration (including GST, if applicable) of $250,000 or more to be paid under it, in relation to any annual period, for the goods, services, or interest in land concerned; or
-  - (ii) consideration (including GST, if applicable) worth $250,000 or more is more likely than not to become payable under the relationship, in relation to any annual period, for the goods, services, or interest in land concerned.
+- (b) **exceeds an annual value threshold when the relationship first arises**, in relation to the specified amount, if, at that time,—
+  - (i) it includes a transparent term or transparent terms providing for consideration (including GST, if applicable) of at least the specified amount to be paid under it, in relation to any annual period, for the goods, services, or interest in land concerned; or
+  - (ii) consideration (including GST, if applicable) of at least the specified amount is more likely than not to become payable under the relationship, in relation to any annual period, for the goods, services, or interest in land concerned.
 
 (4) In this section,—
 
@@ -1154,7 +1176,10 @@ If a court has declared, under [section 46I](#DLM6410738), that a term in a stan
 - (b) **annual period**, in relation to a trading relationship, means a period—
   - (i) beginning with the date on which the relationship first arises or an anniversary of that date; and
   - (ii) ending 12 months later; and
-- (c) **GST** means goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+- (c) **GST** means goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034); and
+- (d) **specified amount**,—
+  - (i) in relation to a small trade contract, means $250,000; and
+  - (ii) in relation to a grocery supply contract, means $1 million.
 
 **Example**
 
@@ -1162,7 +1187,7 @@ If a court has declared, under [section 46I](#DLM6410738), that a term in a stan
 
 A and B enter into a contract on 1 December 2022. The contract includes a transparent term under which A is to pay B $253,000 ($220,000 plus GST) for services to be provided before 1 December 2023. On 1 November 2023, A and B enter into a contract on substantially similar terms. The second contract includes a transparent term for A to pay B $57,500 ($50,000 plus GST) for services to be provided in 2024.
 
-Neither contract is a small trade contract because the annual value threshold is exceeded when the trading relationship first arises.
+Neither contract is a small trade contract because the annual value threshold of $250,000 is exceeded when the trading relationship first arises.
 
 **Example**
 
@@ -1172,7 +1197,7 @@ C and D are both engaged in trade. They enter into 2 contracts for C to buy frui
 
 The parties’ expectation when entering into the first contract is that C will spend approximately $120,000 per year under it and that from 2024 it will also spend $180,000 per year under the second contract.
 
-Neither contract is a small trade contract because, despite the different subject matter, they form part of the same trading relationship and the annual value threshold is exceeded when the trading relationship first arises.
+Neither contract is a small trade contract because, despite the different subject matter, they form part of the same trading relationship and the annual value threshold of $250,000 is exceeded when the trading relationship first arises.
 
 **Example**
 
@@ -1182,22 +1207,29 @@ On 1 May 2024, E and F, who are both engaged in trade, enter into an open-ended 
 
 The contract does not include transparent terms setting out the consideration to be paid, but based on their previous interactions the parties expect that F will spend $100,000 under it each year. However, after several years F is purchasing significantly more stationery than originally anticipated. E is now supplying $300,000 worth of stationery to F each year. There has been no variation of the contract.
 
-The contract starts as and remains a small trade contract because the annual value threshold is not exceeded when the trading relationship first arises.
+The contract starts as and remains a small trade contract because the annual value threshold of $250,000 is not exceeded when the trading relationship first arises.
 
 <details><summary>Amendment history</summary>
 
 - Section 26D: inserted, on 16 August 2022, by [section 7](../2021/32-fair-trading-amendment-act-2021.md#LMS297920) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 26D heading: amended, on 10 July 2023, by [section 206(1)](../2023/31-grocery-industry-competition-act-2023.md#LMS748249) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 26D(1): amended, on 10 July 2023, by [section 206(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748249) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 26D(3)(b): replaced, on 10 July 2023, by [section 206(3)](../2023/31-grocery-industry-competition-act-2023.md#LMS748249) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 26D(4)(d): inserted, on 10 July 2023, by [section 206(4)](../2023/31-grocery-industry-competition-act-2023.md#LMS748249) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 26D(4) example 1: amended, on 10 July 2023, by [section 206(5)](../2023/31-grocery-industry-competition-act-2023.md#LMS748249) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 26D(4) example 2: amended, on 10 July 2023, by [section 206(5)](../2023/31-grocery-industry-competition-act-2023.md#LMS748249) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 26D(4) example 3: amended, on 10 July 2023, by [section 206(5)](../2023/31-grocery-industry-competition-act-2023.md#LMS748249) of the Grocery Industry Competition Act 2023 (2023 No 31).
 
 </details>
 
 <a id="LMS737084"></a>
 
-#### 26E Regulations relating to definition of small trade contract
+#### 26E Regulations relating to definition of specified trade contract
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the following purposes:
 
-- (a) providing for any class of contract that is not a consumer contract and that is between parties engaged in trade to be treated as a small trade contract under [section 26C](#LMS736912); or
-- (b) excluding any class of contract from being a small trade contract under [section 26C](#LMS736912), and prescribing the terms and conditions (if any) applying to the exclusion.
+- (a) providing for any class of contract that is not a consumer contract and that is between parties engaged in trade to be treated as a small trade contract or grocery supply contract under [section 26C](#LMS736912); or
+- (b) excluding any class of contract from being a small trade contract or grocery supply contract under [section 26C](#LMS736912), and prescribing the terms and conditions (if any) applying to the exclusion.
 
 (2) The Minister must not make a recommendation unless—
 
@@ -1223,6 +1255,9 @@ The contract starts as and remains a small trade contract because the annual val
 <details><summary>Amendment history</summary>
 
 - Section 26E: inserted, on 16 August 2022, by [section 7](../2021/32-fair-trading-amendment-act-2021.md#LMS297920) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 26E heading: amended, on 10 July 2023, by [section 207(1)](../2023/31-grocery-industry-competition-act-2023.md#LMS748250) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 26E(1)(a): amended, on 10 July 2023, by [section 207(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748250) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 26E(1)(b): amended, on 10 July 2023, by [section 207(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748250) of the Grocery Industry Competition Act 2023 (2023 No 31).
 
 </details>
 
@@ -2845,7 +2880,7 @@ Any bid at an auction may be withdrawn before the end of the auction.
 - (d) applications for orders under [section 46B](#DLM5838503) to enforce an undertaking involving a sum that, in total, exceeds $350,000 or, if greater, the amount specified in [section 74](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016:
 - (e) appeals from any order of the District Court under [section 46B](#DLM5838503):
 - (f) appeals from any order or decision of the District Court under [section 46C](#DLM5838505) or [46G](#DLM5838509):
-- (g) applications by the Commission for a declaration under [section 46I](#DLM6410738).
+- (g) applications  for a declaration under [section 46I](#DLM6410738).
 
 (2) *See also* [section 100A](5-commerce-act-1986.md#DLM89946) of the Commerce Act 1986, under which the Commission may state a case for the opinion of the High Court on any question of law arising in any matter before it under this Act.
 
@@ -2861,6 +2896,7 @@ Any bid at an auction may be withdrawn before the end of the auction.
 - Section 37(1)(f): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 37(1)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 37(1)(g): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 37(1)(g): amended, on 10 July 2023, by [section 208](../2023/31-grocery-industry-competition-act-2023.md#LMS748251) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 37(2): inserted, on 17 August 2021, by [section 11](../2021/32-fair-trading-amendment-act-2021.md#LMS297925) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
@@ -2875,7 +2911,7 @@ Any bid at an auction may be withdrawn before the end of the auction.
 - (b) applications for orders under [sections 40A](#DLM96996), [42](#DLM97302), and [43](#DLM97304):
 - (c) applications for orders under [section 46B](#DLM5838503) to enforce an undertaking involving a sum that, in total, does not exceed $350,000 or, if greater, the amount specified in [section 74](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016:
 - (d) applications under [sections 46C](#DLM5838505) and [46G](#DLM5838509):
-- (e) applications by the Commission for a declaration under [section 46I](#DLM6410738).
+- (e) applications  for a declaration under [section 46I](#DLM6410738).
 
 (2) This section is subject to [section 43B](#DLM5837788).
 
@@ -2888,6 +2924,7 @@ Any bid at an auction may be withdrawn before the end of the auction.
 - Section 38(1)(c): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 38(1)(d): inserted, on 18 December 2013, by [section 25(1)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673056) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 38(1)(e): inserted, on 18 December 2013, by [section 25(1)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673056) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 38(1)(e): amended, on 10 July 2023, by [section 209](../2023/31-grocery-industry-competition-act-2023.md#LMS748252) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 38(2): inserted, on 18 December 2013, by [section 25(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673056) of the Fair Trading Amendment Act 2013 (2013 No 143).
 
 </details>
@@ -3560,17 +3597,22 @@ A person who breaches a management banning order made against him or her commits
 
 <a id="DLM6410737"></a>
 
-#### 46H Application by Commission for declaration of unfair contract term
+#### 46H Application for declaration of unfair contract term
 
-(1) The Commission may apply to the High Court or the District Court (at the choice of the Commission) for a declaration under [section 46I](#DLM6410738) that a term in a standard form consumer contract or standard form small trade contract is an unfair contract term.
+(1) The Commission may apply to the High Court or the District Court (at the choice of the Commission) for a declaration under [section 46I](#DLM6410738) that a term in a standard form consumer contract or standard form trade contract is an unfair contract term.
 
 (2) Any person may ask the Commission to apply to a court for a declaration under [section 46I](#DLM6410738) in relation to a contract to which the person is a party.
+
+(3) Any person may apply to the High Court or the District Court (at their choice) for a declaration under [section 46I](#DLM6410738) that a term in a grocery supply contract that is a standard form trade contract is an unfair contract term.
 
 <details><summary>Amendment history</summary>
 
 - Section 46H: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46H heading: amended, on 10 July 2023, by [section 210(1)](../2023/31-grocery-industry-competition-act-2023.md#LMS748253) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 46H(1): amended, on 10 July 2023, by [section 210(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748253) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 46H(1): amended, on 16 August 2022, by [section 15](../2021/32-fair-trading-amendment-act-2021.md#LMS297931) of the Fair Trading Amendment Act 2021 (2021 No 32).
 - Section 46H(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 46H(3): inserted, on 10 July 2023, by [section 210(3)](../2023/31-grocery-industry-competition-act-2023.md#LMS748253) of the Grocery Industry Competition Act 2023 (2023 No 31).
 
 </details>
 
@@ -3578,12 +3620,15 @@ A person who breaches a management banning order made against him or her commits
 
 #### 46I Declaration of unfair contract terms
 
-(1) The High Court or the District Court may, on application by the Commission, declare that a term in a standard form consumer contract or standard form small trade contract is an unfair contract term.
+(1) The High Court or the District Court may,—
+
+- (a) on application by the Commission, declare that a term in a standard form consumer contract or standard form trade contract is an unfair contract term; or
+- (b) on application by any person, declare that a term in a grocery supply contract that is a standard form trade contract is an unfair contract term.
 
 (2) The court may make the declaration only if it is satisfied that—
 
-- (a) the term is in a contract that is a consumer contract or small trade contract; and
-- (b) the consumer contract or small trade contract is a standard form contract (as determined in accordance with [section 46J](#DLM6410739)); and
+- (a) the term is in a contract that is a consumer contract or specified trade contract; and
+- (b) the consumer contract or specified trade contract is a standard form contract (as determined in accordance with [section 46J](#DLM6410739)); and
 - (c) the declaration is not prohibited by [section 46K(1)](#DLM6410740); and
 - (d) the term is unfair in the sense described in [section 46L](#DLM6410742).
 
@@ -3595,9 +3640,10 @@ A person who breaches a management banning order made against him or her commits
 <details><summary>Amendment history</summary>
 
 - Section 46I: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
-- Section 46I(1): amended, on 16 August 2022, by [section 16(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297932) of the Fair Trading Amendment Act 2021 (2021 No 32).
-- Section 46I(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 46I(1): replaced, on 10 July 2023, by [section 211(1)](../2023/31-grocery-industry-competition-act-2023.md#LMS748254) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 46I(2)(a): amended, on 10 July 2023, by [section 211(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748254) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 46I(2)(a): amended, on 16 August 2022, by [section 16(2)](../2021/32-fair-trading-amendment-act-2021.md#LMS297932) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 46I(2)(b): amended, on 10 July 2023, by [section 211(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748254) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 46I(2)(b): amended, on 16 August 2022, by [section 16(3)](../2021/32-fair-trading-amendment-act-2021.md#LMS297932) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
@@ -3628,7 +3674,7 @@ A person who breaches a management banning order made against him or her commits
 
 #### 46K Terms that may not be declared to be unfair contract terms
 
-(1) A court may not declare a term in a standard form consumer contract or standard form small trade contract to be an unfair contract term to the extent that the term—
+(1) A court may not declare a term in a standard form consumer contract or standard form trade contract to be an unfair contract term to the extent that the term—
 
 - (a) defines the main subject matter of the contract; or
 - (b) sets the upfront price payable under the contract; or
@@ -3639,26 +3685,27 @@ A person who breaches a management banning order made against him or her commits
 <details><summary>Amendment history</summary>
 
 - Section 46K: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46K(1): amended, on 10 July 2023, by [section 212](../2023/31-grocery-industry-competition-act-2023.md#LMS748255) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 46K(1): amended, on 16 August 2022, by [section 17](../2021/32-fair-trading-amendment-act-2021.md#LMS297933) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
 
 <a id="DLM6410742"></a>
 
-#### 46L When term in consumer contract or small trade contract is unfair
+#### 46L When term in consumer contract or specified trade contract is unfair
 
-(1) A term in a consumer contract or small trade contract is unfair if the court is satisfied that the term—
+(1) A term in a consumer contract or specified trade contract is unfair if the court is satisfied that the term—
 
 - (a) would cause a significant imbalance in the parties' rights and obligations arising under the contract; and
 - (b) is not reasonably necessary in order to protect the legitimate interests of the party who would be advantaged by the term; and
 - (c) would cause detriment (whether financial or otherwise) to a party if it were applied, enforced, or relied on.
 
-(2) In determining whether a term of a consumer contract or small trade contract is unfair, the court may take into account any matters it thinks relevant, but must take into account—
+(2) In determining whether a term of a consumer contract or specified trade contract is unfair, the court may take into account any matters it thinks relevant, but must take into account—
 
 - (a) the extent to which the term is transparent; and
 - (b) the contract as a whole.
 
-(3) For the purpose of subsection (1)(b), a term in a consumer contract or small trade contract must be presumed not to be reasonably necessary in order to protect the legitimate interests of the party who would be advantaged by the term, unless that party proves otherwise.
+(3) For the purpose of subsection (1)(b), a term in a consumer contract or specified trade contract must be presumed not to be reasonably necessary in order to protect the legitimate interests of the party who would be advantaged by the term, unless that party proves otherwise.
 
 (4) For the purpose of subsection (1)(b), and despite anything in [section 46M](#DLM6410749), in relation to contracts of insurance only, the following terms must be taken to be terms that are reasonably necessary in order to protect the legitimate interests of the insurer:
 
@@ -3681,9 +3728,13 @@ A person who breaches a management banning order made against him or her commits
 <details><summary>Amendment history</summary>
 
 - Section 46L: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46L heading: amended, on 10 July 2023, by [section 213(1)](../2023/31-grocery-industry-competition-act-2023.md#LMS748256) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 46L heading: amended, on 16 August 2022, by [section 18(1)](../2021/32-fair-trading-amendment-act-2021.md#LMS297934) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 46L(1): amended, on 10 July 2023, by [section 213(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748256) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 46L(1): amended, on 16 August 2022, by [section 18(2)](../2021/32-fair-trading-amendment-act-2021.md#LMS297934) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 46L(2): amended, on 10 July 2023, by [section 213(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748256) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 46L(2): amended, on 16 August 2022, by [section 18(3)](../2021/32-fair-trading-amendment-act-2021.md#LMS297934) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Section 46L(3): amended, on 10 July 2023, by [section 213(2)](../2023/31-grocery-industry-competition-act-2023.md#LMS748256) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 46L(3): amended, on 16 August 2022, by [section 18(4)](../2021/32-fair-trading-amendment-act-2021.md#LMS297934) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
@@ -3692,7 +3743,7 @@ A person who breaches a management banning order made against him or her commits
 
 #### 46M Examples of unfair contract terms
 
-Without limiting [section 46I](#DLM6410738), the following are examples of the kind of terms that, if in a consumer contract or small trade contract, may be unfair contract terms:
+Without limiting [section 46I](#DLM6410738), the following are examples of the kind of terms that, if in a consumer contract or specified trade contract, may be unfair contract terms:
 
 - (a) a term that permits, or has the effect of permitting, one party (but not another party) to avoid or limit performance of the contract:
 - (b) a term that permits, or has the effect of permitting, one party (but not another party) to terminate the contract:
@@ -3711,6 +3762,7 @@ Without limiting [section 46I](#DLM6410738), the following are examples of the k
 <details><summary>Amendment history</summary>
 
 - Section 46M: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46M: amended, on 10 July 2023, by [section 214](../2023/31-grocery-industry-competition-act-2023.md#LMS748257) of the Grocery Industry Competition Act 2023 (2023 No 31).
 - Section 46M: amended, on 16 August 2022, by [section 19](../2021/32-fair-trading-amendment-act-2021.md#LMS297935) of the Fair Trading Amendment Act 2021 (2021 No 32).
 
 </details>
@@ -4561,6 +4613,45 @@ Nothing in [sections 48B to 48L](#DLM4854605) or any co-operation arrangement pr
 
 </details>
 
+<a id="LMS872842"></a>
+
+## Part 2 Provision relating to Grocery Industry Competition Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 10 July 2023, by [section 215(a)](../2023/31-grocery-industry-competition-act-2023.md#LMS748258) of the Grocery Industry Competition Act 2023 (2023 No 31).
+
+</details>
+
+<a id="LMS872841"></a>
+
+#### 2 Unfair contract terms in standard form trade contracts
+
+(1) New sections 26B to 26E do not apply to the following contracts:
+
+- (a) a contract entered into before the commencement date and not varied or renewed on or after that date:
+- (b) a relevant insurance agreement.
+
+(2) In addition, old sections 26B to 26E continue to apply to a contract if those sections applied to the contract immediately before the commencement date.
+
+(3) If a contract entered into before the commencement date is varied or renewed on or after that date and is not a relevant insurance agreement, the contract (as varied or renewed) must be treated for the purposes of new sections 26B to 26E as a new contract entered into on the date of the variation or renewal.
+
+(4) In this clause,—
+
+**commencement date** means the date on which [sections 202 to 215](../2023/31-grocery-industry-competition-act-2023.md#LMS748045) of the Grocery Industry Competition Act 2023 come into force
+
+**new**, in relation to a provision of this Act, means the provision as in force on and after the commencement date
+
+**old**, in relation to a provision of this Act, means the provision as in force immediately before the commencement date
+
+**relevant insurance agreement** has the same meaning as in [clause 1](#LMS737841) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 10 July 2023, by [section 215(a)](../2023/31-grocery-industry-competition-act-2023.md#LMS748258) of the Grocery Industry Competition Act 2023 (2023 No 31).
+
+</details>
+
 <a id="DLM97352"></a>
 
 ## Schedule 1 Enactment amended
@@ -4737,6 +4828,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Grocery Industry Competition Act 2023 (2023 No 31): [sections 203–215](../2023/31-grocery-industry-competition-act-2023.md#LMS748240)
 
 Commerce Amendment Act 2022 (2022 No 11): [section 45](../2022/11-commerce-amendment-act-2022.md#LMS441501)
 
