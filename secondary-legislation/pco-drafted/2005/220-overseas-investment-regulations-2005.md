@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2023-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2023-07-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2023
+**Version as at:** 12 July 2023
 
 Silvia Cartwright, Governor-General
 
@@ -3382,17 +3382,6 @@ In this subpart, **Singaporean investor**—
 
 (1) In this Part, unless the context otherwise requires,—
 
-**Brunei branch** means a branch of an enterprise if the branch—
-
-- (a) is located in the Brunei territory; and
-- (b) is carrying out business activities in the Brunei territory
-
-**Brunei enterprise** means an enterprise constituted or organised under the law of Brunei Darussalam
-
-**Brunei individual** means a natural person who is a national of Brunei Darussalam under its laws
-
-**Brunei territory** means the territory of Brunei Darussalam as defined by the definition of territory in Annex 2.A of the P4 Agreement
-
 **China branch** means a branch of an enterprise if the branch—
 
 - (a) is located in the China customs territory; and
@@ -3463,6 +3452,7 @@ In this subpart, **Singaporean investor**—
 
 - (a) any of the following parties to the CPTPP Agreement:
   - (i) Australia:
+  - (ia) Brunei Darussalam:
   - (ii) Canada:
   - (iia) Chile:
   - (iii) Japan:
@@ -3479,6 +3469,7 @@ In this subpart, **Singaporean investor**—
 
 - (a) a national of any of the following parties to the CPTPP Agreement as defined by the definition of natural person who has the nationality of a Party in Annex 1-A of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) as incorporated into the CPTPP Agreement by Article 1.1 of that agreement:
   - (i) Australia:
+  - (ia) Brunei Darussalam:
   - (ii) Canada:
   - (iia) Chile:
   - (iii) Japan:
@@ -3496,6 +3487,7 @@ In this subpart, **Singaporean investor**—
 
 - (a) the territory for any of the following parties to the CPTPP Agreement as defined by the definition of territory in Annex 1-A of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) as incorporated into the CPTPP Agreement by Article 1.1 of that agreement:
   - (i) Australia:
+  - (ia) Brunei Darussalam:
   - (ii) Canada:
   - (iia) Chile:
   - (iii) Japan:
@@ -3517,6 +3509,10 @@ In this subpart, **Singaporean investor**—
 - Regulation 85: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 - Regulation 85(1) **ANZTEC**: revoked, on 31 May 2023, by [section 17(4)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 85(1) **Australian CER Investment Protocol**: revoked, on 31 May 2023, by [section 17(4)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1) **Brunei branch**: revoked, on 12 July 2023, by [regulation 4(1)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853681) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
+- Regulation 85(1) **Brunei enterprise**: revoked, on 12 July 2023, by [regulation 4(1)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853681) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
+- Regulation 85(1) **Brunei individual**: revoked, on 12 July 2023, by [regulation 4(1)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853681) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
+- Regulation 85(1) **Brunei territory**: revoked, on 12 July 2023, by [regulation 4(1)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853681) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 85(1) **Chile branch**: revoked, on 21 February 2023, by [regulation 4(1)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **Chile enterprise**: revoked, on 21 February 2023, by [regulation 4(1)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **Chile individual**: revoked, on 21 February 2023, by [regulation 4(1)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
@@ -3528,16 +3524,19 @@ In this subpart, **Singaporean investor**—
 - Regulation 85(1) **non-NZ government investor**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
 - Regulation 85(1) **P4 Agreement**: revoked, on 31 May 2023, by [section 17(4)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 85(1) **relevant government enterprise**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 85(1) **type A enterprise** paragraph (a)(ia): inserted, on 12 July 2023, by [regulation 4(2)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853681) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 85(1) **type A enterprise** paragraph (a)(iia): inserted, on 21 February 2023, by [regulation 4(2)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **type A enterprise** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(1)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
 - Regulation 85(1) **type A enterprise** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(1)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A enterprise** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(1)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
 - Regulation 85(1) **type A enterprise** paragraph (d): inserted, on 31 May 2023, by [section 17(1)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1) **type A individual** paragraph (a)(ia): inserted, on 12 July 2023, by [regulation 4(3)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853681) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 85(1) **type A individual** paragraph (a)(iia): inserted, on 21 February 2023, by [regulation 4(3)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **type A individual** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(2)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
 - Regulation 85(1) **type A individual** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(2)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A individual** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(2)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
 - Regulation 85(1) **type A individual** paragraph (e): inserted, on 31 May 2023, by [section 17(2)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1) **type A territory** paragraph (a)(ia): inserted, on 12 July 2023, by [regulation 4(4)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853681) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 85(1) **type A territory** paragraph (a)(iia): inserted, on 21 February 2023, by [regulation 4(4)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **type A territory** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(3)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
 - Regulation 85(1) **type A territory** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(3)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
@@ -3574,8 +3573,8 @@ In this subpart, **Singaporean investor**—
 (2) In subclause (1), **qualifying individual** means—
 
 - (a) an NZ individual or a type A individual, if this regulation is being applied for the purposes of [regulation 90(a)(ii)(B) or (iii)(B)](#LMS151295); or
-- (b) an NZ individual, a type A individual, a Hong Kong individual, or a Brunei individual, if this regulation is being applied for the purposes of [regulation 92(1)(a)(ii)(B) or (iii)(B)](#LMS151306); or
-- (c) an NZ individual, a type A individual, a Hong Kong individual, a China individual, or a Brunei individual, if this regulation is being applied for the purposes of [regulation 94(1)(a)(ii)(B) or (iii)(B)](#LMS151319); or
+- (b) an NZ individual, a type A individual, or a Hong Kong individual, if this regulation is being applied for the purposes of [regulation 92(1)(a)(ii)(B) or (iii)(B)](#LMS151306); or
+- (c) an NZ individual, a type A individual, a Hong Kong individual, or a China individual, if this regulation is being applied for the purposes of [regulation 94(1)(a)(ii)(B) or (iii)(B)](#LMS151319); or
 - (d) an NZ individual, a type A individual, or a China individual, if this regulation is being applied for the purposes of [regulation 96(1)(a)(ii)(B) or (iii)(B)](#LMS151326); or
 - (e) an NZ individual or an Australian individual (as defined in [regulation 98(1)](#LMS151348)), if this regulation is being applied for the purposes of [regulation 100(a)(ii)(B) or (iii)(B)](#LMS151355).
 
@@ -3600,8 +3599,8 @@ In this subpart, **Singaporean investor**—
 <details><summary>Amendment history</summary>
 
 - Regulation 86: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
-- Regulation 86(2)(b): amended, on 21 February 2023, by [regulation 5](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812994) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
-- Regulation 86(2)(c): amended, on 21 February 2023, by [regulation 5](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812994) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
+- Regulation 86(2)(b): amended, on 12 July 2023, by [regulation 5(1)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853682) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
+- Regulation 86(2)(c): amended, on 12 July 2023, by [regulation 5(2)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853682) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 
 </details>
 
@@ -3753,12 +3752,12 @@ In this Part, **type 1 investor**—
 (1) In this Part, **type 2 investor**—
 
 - (a) means any of the following who is also a type 2 service supplier:
-  - (i) a type A individual or a Hong Kong individual or a Brunei individual:
-  - (ii) a type A enterprise or a Hong Kong enterprise or a Brunei enterprise if the enterprise—
-    - (A) has substantial business activities in a type A territory or the Hong Kong area or the Brunei territory; or
+  - (i) a type A individual or a Hong Kong individual :
+  - (ii) a type A enterprise or a Hong Kong enterprise  if the enterprise—
+    - (A) has substantial business activities in a type A territory or the Hong Kong area ; or
     - (B) meets the ownership and control test:
-  - (iii) a non-NZ enterprise that is acting through a type A branch or a Hong Kong branch or a Brunei branch of the enterprise if—
-    - (A) the branch has substantial business activities in a type A territory or the Hong Kong area or the Brunei territory; or
+  - (iii) a non-NZ enterprise that is acting through a type A branch or a Hong Kong branch  of the enterprise if—
+    - (A) the branch has substantial business activities in a type A territory or the Hong Kong area ; or
     - (B) the enterprise meets the ownership and control test; but
 - (b) does not include—
   - (i) a non-NZ government investor; or
@@ -3773,19 +3772,24 @@ In this Part, **type 1 investor**—
 
 (3) In subclause (2),—
 
-**commercial presence** means any type of business or professional establishment, including through the constitution, acquisition, or maintenance of an enterprise, including a representative office within the Hong Kong area or the Brunei territory for the purpose of supplying a service
+**commercial presence** means any type of business or professional establishment, including through the constitution, acquisition, or maintenance of an enterprise, including a representative office within the Hong Kong area  for the purpose of supplying a service
 
 **supply**, in relation to a service, includes the production, distribution, marketing, sale, and delivery of a service.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 92: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+- Regulation 92(1)(a)(i): amended, on 12 July 2023, by [regulation 6(1)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853684) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 92(1)(a)(i): amended, on 21 February 2023, by [regulation 6(1)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812996) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
+- Regulation 92(1)(a)(ii): amended, on 12 July 2023, by [regulation 6(2)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853684) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 92(1)(a)(ii): amended, on 21 February 2023, by [regulation 6(2)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812996) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
+- Regulation 92(1)(a)(ii)(A): amended, on 12 July 2023, by [regulation 6(3)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853684) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 92(1)(a)(ii)(A): amended, on 21 February 2023, by [regulation 6(3)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812996) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
+- Regulation 92(1)(a)(iii): amended, on 12 July 2023, by [regulation 6(4)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853684) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 92(1)(a)(iii): amended, on 21 February 2023, by [regulation 6(4)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812996) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
+- Regulation 92(1)(a)(iii)(A): amended, on 12 July 2023, by [regulation 6(5)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853684) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 92(1)(a)(iii)(A): amended, on 21 February 2023, by [regulation 6(5)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812996) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
-- Regulation 92(3) **commercial presence**: amended, on 21 February 2023, by [regulation 6(6)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812996) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
+- Regulation 92(3): amended, on 12 July 2023, by [regulation 6(6)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853684) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 
 </details>
 
@@ -3829,12 +3833,12 @@ In this Part, **type 1 investor**—
 (1) In this Part, **type 3 investor**—
 
 - (a) means any of the following who is also a type 3 service supplier:
-  - (i) a type A individual, a Hong Kong individual, a China individual, or a Brunei individual:
-  - (ii) a type A enterprise, a Hong Kong enterprise, a China enterprise, or a Brunei enterprise if the enterprise—
-    - (A) has substantial business activities in a type A territory, the Hong Kong area, the China customs territory, or the Brunei territory; or
+  - (i) a type A individual, a Hong Kong individual, or a China individual:
+  - (ii) a type A enterprise, a Hong Kong enterprise, or a China enterprise if the enterprise—
+    - (A) has substantial business activities in a type A territory, the Hong Kong area, or the China customs territory; or
     - (B) meets the ownership and control test:
-  - (iii) a non-NZ enterprise that is acting through a type A branch, a Hong Kong branch, a China branch, or a Brunei branch of the enterprise if—
-    - (A) the branch has substantial business activities in a type A territory, the Hong Kong area, the China customs territory, or the Brunei territory; or
+  - (iii) a non-NZ enterprise that is acting through a type A branch, a Hong Kong branch, or a China branch of the enterprise if—
+    - (A) the branch has substantial business activities in a type A territory, the Hong Kong area, or the China customs territory; or
     - (B) the enterprise meets the ownership and control test; but
 - (b) does not include—
   - (i) a non-NZ government investor; or
@@ -3858,11 +3862,11 @@ In this Part, **type 1 investor**—
 <details><summary>Amendment history</summary>
 
 - Regulation 94: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
-- Regulation 94(1)(a)(i): amended, on 21 February 2023, by [regulation 7(1)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812997) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
-- Regulation 94(1)(a)(ii): amended, on 21 February 2023, by [regulation 7(2)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812997) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
-- Regulation 94(1)(a)(ii)(A): amended, on 21 February 2023, by [regulation 7(3)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812997) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
-- Regulation 94(1)(a)(iii): amended, on 21 February 2023, by [regulation 7(4)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812997) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
-- Regulation 94(1)(a)(iii)(A): amended, on 21 February 2023, by [regulation 7(5)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812997) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
+- Regulation 94(1)(a)(i): amended, on 12 July 2023, by [regulation 7(1)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853685) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
+- Regulation 94(1)(a)(ii): amended, on 12 July 2023, by [regulation 7(2)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853685) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
+- Regulation 94(1)(a)(ii)(A): amended, on 12 July 2023, by [regulation 7(3)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853685) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
+- Regulation 94(1)(a)(iii): amended, on 12 July 2023, by [regulation 7(4)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853685) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
+- Regulation 94(1)(a)(iii)(A): amended, on 12 July 2023, by [regulation 7(5)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853685) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 
 </details>
 
@@ -5513,6 +5517,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853668) (SL 2023/127)
 
 [Overseas Investment (CPTPP—Chile) Amendment Regulations 2023](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812980) (SL 2023/4)
 
