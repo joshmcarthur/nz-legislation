@@ -10,7 +10,9 @@ gazetted: "2019-12-12"
 
 # Trade in Endangered Species Order 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/313/en/2019-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/313/en/2023-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 July 2023
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,18 @@ Patsy Reddy, Governor-General
 At Wellington this 9th day of December 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Department of Conservation.
+
+<details><summary>Amendment history</summary>
+
+- Trade in Endangered Species Order 2019: revoked, on 13 July 2023, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md) of the Trade in Endangered Species Order 2023 (SL 2023/139).
+
+</details>
 
 This order is made under [section 53](../../../act/public/1989/18-trade-in-endangered-species-act-1989.md#DLM147041) of the [Trade in Endangered Species Act 1989](../../../act/public/1989/18-trade-in-endangered-species-act-1989.md#DLM145965) on the advice and with the consent of the Executive Council.
 
@@ -1719,8 +1733,26 @@ This order updates the schedules of the [Trade in Endangered Species Act 1989](.
 
 Most of the changes come into force on 9 January 2020. Some threatened species of sea cucumbers and cedars are inserted into [Schedule 2](../../../act/public/1989/18-trade-in-endangered-species-act-1989.md#DLM147056) of the Act on 28 August 2020. Some exploited species of West Indian cedar are removed from [Schedule 3](../../../act/public/1989/18-trade-in-endangered-species-act-1989.md#DLM147065) of the Act on 28 August 2020. The timing of these changes depends on when the related changes to the Convention take effect.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 December 2019.
 
-This order is administered by the Department of Conservation.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Trade in Endangered Species Order 2019 that incorporates the amendments made to the order so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Trade in Endangered Species Order 2023 (SL 2023/139): [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md)
