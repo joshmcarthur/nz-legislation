@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Freedom Camping Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2023-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2023-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2023
+**Version as at:** 13 July 2023
 
 **Assent:** 29 August 2011
 
@@ -93,7 +93,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 In this Act, unless the context requires another meaning,—
 
-**certificate of self-containment** means a certificate of self-containment issued under section 87U of the Plumbers, Gasfitters, and Drainlayers Act 2006
+**certificate of self-containment** means a certificate of self-containment issued under [section 87U](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926493) of the Plumbers, Gasfitters, and Drainlayers Act 2006
 
 **chief executive** means the chief executive of LINZ
 
@@ -166,7 +166,7 @@ In this Act, unless the context requires another meaning,—
 
 **rental company** means the holder of a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
-**self-contained**, in relation to a motor vehicle, means that the vehicle has a valid certificate of self-containment issued in accordance with section 87U(3)(d) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (but *see* [subpart 1](#LMS856028) of Part 1 of Schedule 1AA for the meaning of self-contained during the transitional period)
+**self-contained**, in relation to a motor vehicle, means that the vehicle has a valid certificate of self-containment issued in accordance with [section 87U(3)(d)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926493) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (but *see* [subpart 1](#LMS856028) of Part 1 of Schedule 1AA for the meaning of self-contained during the transitional period)
 
 **transport Act** means any one of the transport Acts
 
@@ -181,7 +181,7 @@ In this Act, unless the context requires another meaning,—
 
 **vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
-**warrant card** means the warrant card referred to in section 87X(1)(b) of the Plumbers, Gasfitters, and Drainlayers Act 2006
+**warrant card** means the warrant card referred to in [section 87X(1)(b)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926497) of the Plumbers, Gasfitters, and Drainlayers Act 2006
 
 **waste** means any kind of waste, including human waste
 
@@ -250,7 +250,7 @@ In this Act, unless the context requires another meaning,—
 - (a) a track specified in [Schedule 1](#DLM3742914); and
 - (b) any other track specified by Order in Council made under [section 44](#DLM3742905) as a Great Walks Track
 
-**immigration instructions** has the same meaning as in [section 4](#DLM3742822) of the Immigration Act 2009
+**immigration instructions** has the same meaning as in [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
 
 **residential accommodation** includes accommodation in a dwelling house, flat, hotel, motel, boarding house, or camping ground.
 
@@ -392,11 +392,14 @@ This Act binds the Crown.
 - (b) in the case of a self-contained motor vehicle, by the limit placed on the maximum number of people for which the vehicle is certified; or
 - (c) under any other legislation.
 
+(4) A person must display a warrant card in a motor vehicle if the person is using the motor vehicle to freedom camp in a local authority area, other than a local authority area defined in a bylaw made under [section 11A](#LMS854514).
+
 (5) *See* [subpart 3](#LMS856246) of Part 1 of Schedule 1AA for the applicable law during the transitional period.
 
 <details><summary>Amendment history</summary>
 
 - Section 10: replaced, on 7 June 2023, by [section 10](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737509) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 10(4): inserted, on 13 July 2023, by [section 10](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737509) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 
 </details>
 
@@ -508,7 +511,7 @@ This Act binds the Crown.
 - (b) in the case of a bylaw made under [section 11](#DLM3742864), an area where freedom camping is restricted or prohibited:
 - (c) in the case of a bylaw made under [section 11A](#LMS854514), an area where camping in a motor vehicle that is not self-contained is permitted
 
-**publicly notified**, in relation to a resolution, means a resolution given in accordance with the requirements of the definition of public notice in [section 5(1)](#DLM3742849) of the Local Government Act 2002.
+**publicly notified**, in relation to a resolution, means a resolution given in accordance with the requirements of the definition of public notice in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
 
 <details><summary>Amendment history</summary>
 
@@ -590,17 +593,20 @@ Repeal of section 13A
 
 #### 15 Where freedom camping on conservation land permitted
 
-Freedom camping is permitted on any conservation land unless freedom camping is restricted or prohibited on the land—
+(1) Freedom camping is permitted on any conservation land unless freedom camping is restricted or prohibited on the land—
 
 - (a) *\[Repealed\]*
 - (b) in accordance with a notice made under [section 17](#DLM3742870); or
 - (c) under a conservation Act or any other enactment.
 
+(2) A person must display a warrant card in a motor vehicle if the person is using the motor vehicle to freedom camp on conservation land on which freedom camping in a motor vehicle is restricted to self-contained motor vehicles.
+
 <details><summary>Amendment history</summary>
 
 - Section 15 heading: replaced, on 7 June 2023, by [section 14(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737519) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
-- Section 15(a): repealed, on 1 April 2012, by [section 8](#DLM3742859).
-- Section 15(b): amended, on 7 June 2023, by [section 14(2)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737519) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 15(1)(a): repealed, on 1 April 2012, by [section 8](#DLM3742859).
+- Section 15(1)(b): amended, on 7 June 2023, by [section 14(2)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737519) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 15(2): inserted, on 13 July 2023, by [section 14(3)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737519) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 
 </details>
 
@@ -726,11 +732,14 @@ The Director-General must exercise the powers conferred on him or her under this
 
 #### 19A Where freedom camping on LINZ land permitted
 
-Freedom camping is not permitted on LINZ land except in accordance with a notice made under [section 19B](#LMS854972).
+(1) Freedom camping is not permitted on LINZ land except in accordance with a notice made under [section 19B](#LMS854972).
+
+(2) A person must display a warrant card in a motor vehicle if the person is using the motor vehicle to freedom camp on LINZ land on which freedom camping in a motor vehicle is permitted on the condition that the motor vehicle is self-contained.
 
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 7 June 2023, by [section 17](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737526) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 19A(2): inserted, on 13 July 2023, by [section 17](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737526) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 
 </details>
 
@@ -753,7 +762,7 @@ Freedom camping is not permitted on LINZ land except in accordance with a notice
 
 (4) The chief executive may, by notice published in accordance with [section 19D](#LMS855003), define LINZ land where freedom camping is permitted and the restrictions and conditions, if any, that apply to freedom camping on that land.
 
-(5) A notice published under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+(5) A notice published under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -835,6 +844,7 @@ Freedom camping is not permitted on LINZ land except in accordance with a notice
 
 - (a) freedom camps in a local authority area in breach of any prohibition or restriction specified in a bylaw made under [section 11](#DLM3742864) or [11A](#LMS854514) that applies to the area; or
 - (b) freedom camps in a local authority area, other than a local authority area defined in a bylaw made under [section 11A](#LMS854514) as permitting motor vehicles that are not self-contained, using a motor vehicle that is not self-contained; or
+- (c) fails to display a warrant card in a motor vehicle that the person is using to freedom camp in a local authority area, other than a local authority area defined in a bylaw made under [section 11A](#LMS854514); or
 - (d) freedom camps in a local authority area in a self-contained motor vehicle with more people than the vehicle is certified for; or
 - (e) while freedom camping in a local authority area,—
   - (i) interferes with or damages the area, its flora or fauna, or any structure in the area; or
@@ -852,6 +862,7 @@ Freedom camping is not permitted on LINZ land except in accordance with a notice
 <details><summary>Amendment history</summary>
 
 - Section 20: replaced, on 7 June 2023, by [section 18](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737539) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 20(1)(c): inserted, on 13 July 2023, by [section 18](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737539) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 
 </details>
 
@@ -862,6 +873,7 @@ Freedom camping is not permitted on LINZ land except in accordance with a notice
 A person commits an infringement offence if the person—
 
 - (a) freedom camps on conservation land in breach of any prohibition or restriction specified in a notice made under [section 17](#DLM3742870) that applies to the land; or
+- (b) fails to display a warrant card in a motor vehicle that the person is using to freedom camp on conservation land on which freedom camping is restricted to self-contained motor vehicles; or
 - (c) while freedom camping on conservation land,—
   - (i) interferes with or damages the land, its flora or fauna, or any structure on the land; or
   - (ii) deposits waste in or on the land (other than into an appropriate waste receptacle); or
@@ -871,6 +883,7 @@ A person commits an infringement offence if the person—
 <details><summary>Amendment history</summary>
 
 - Section 20A: inserted, on 7 June 2023, by [section 18](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737539) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 20A(b): inserted, on 13 July 2023, by [section 18](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737539) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 
 </details>
 
@@ -882,6 +895,7 @@ A person commits an infringement offence if the person—
 
 - (a) freedom camps on LINZ land, except to the extent that freedom camping is permitted on the land in accordance with a notice made under [section 19B](#LMS854972); or
 - (b) freedom camps on LINZ land in breach of any restriction or condition specified in a notice made under [section 19B](#LMS854972) that applies to the land; or
+- (c) fails to display a warrant card in a motor vehicle that the person is using to freedom camp on LINZ land on which freedom camping in a motor vehicle is permitted on the condition that the motor vehicle is self-contained; or
 - (d) while freedom camping on LINZ land,—
   - (i) interferes with or damages the land, its flora or fauna, or any structure on the land; or
   - (ii) deposits waste in or on the land (other than into an appropriate waste receptacle); or
@@ -892,6 +906,7 @@ A person commits an infringement offence if the person—
 <details><summary>Amendment history</summary>
 
 - Section 20B: inserted, on 7 June 2023, by [section 18](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737539) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 20B(c): inserted, on 13 July 2023, by [section 18](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737539) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 
 </details>
 
@@ -1850,7 +1865,7 @@ In this subpart,—
 
 (2) The end date of period 4 may be extended to a date that is no more than 4 years after the commencement date.
 
-(3) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+(3) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -1875,16 +1890,16 @@ In this subpart,—
 (1) Before recommending that an Order in Council be made under [clause 3(1)](#LMS856036), the Minister must—
 
 - (a) consider, if relevant,—
-  - (i) the number of persons who have to date been appointed as self-containment certification authorities under section 87C(3) of the Plumbers, Gasfitters, and Drainlayers Act 2006:
-  - (ii) the number of persons who have to date been appointed as motor vehicle inspectors under section 87T(1) of that Act:
-  - (iii) the number of motor vehicles that have to date been issued with a certificate of self-containment under section 87U(3)(d) of that Act:
+  - (i) the number of persons who have to date been appointed as self-containment certification authorities under [section 87C(3)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926467) of the Plumbers, Gasfitters, and Drainlayers Act 2006:
+  - (ii) the number of persons who have to date been appointed as motor vehicle inspectors under [section 87T(1)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926490) of that Act:
+  - (iii) the number of motor vehicles that have to date been issued with a certificate of self-containment under [section 87U(3)(d)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926493) of that Act:
   - (iv) any other matters the Minister considers relevant; and
 - (b) consult any persons or groups that the Minister considers necessary or desirable to assist the Minister to make an assessment under subclause (2).
 
 (2) The Minister may recommend that an order be made under [clause 3(1)](#LMS856036) only if the Minister is satisfied that the order is necessary or desirable to allow sufficient time for—
 
-- (a) persons (other than rental companies) who own a motor vehicle that has not yet been issued with a certificate of self-containment to apply for a certificate of self-containment under section 87U(1) of the Plumbers, Gasfitters, and Drainlayers Act 2006; and
-- (b) self-containment certification authorities to carry out their functions under section 87U(2) and (3) of that Act.
+- (a) persons (other than rental companies) who own a motor vehicle that has not yet been issued with a certificate of self-containment to apply for a certificate of self-containment under [section 87U(1)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926493) of the Plumbers, Gasfitters, and Drainlayers Act 2006; and
+- (b) self-containment certification authorities to carry out their functions under [section 87U(2) and (3)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926493) of that Act.
 
 <details><summary>Amendment history</summary>
 
