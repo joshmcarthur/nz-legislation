@@ -9,9 +9,9 @@ assent: "2022-03-11"
 
 # Russia Sanctions Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/6-russia-sanctions-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/6/en/2022-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/6-russia-sanctions-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/6/en/2023-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 May 2022
+**Version as at:** 21 July 2023
 
 **Assent:** 11 March 2022
 
@@ -242,7 +242,7 @@ Examples of a response are—
 
 (3) In this section, **holder** and **residence class visa** have the same meanings as in [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009.
 
-(4) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+(4) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -699,6 +699,7 @@ All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-ex
 - (ia) the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191):
 - (j) the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496):
 - (k) the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
+- (ka) the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
 - (l) the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
 - (m) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100):
 - (n) [Parts 1 to 7](../2017/10-intelligence-and-security-act-2017.md#DLM6920828) of the Intelligence and Security Act 2017:
@@ -719,6 +720,7 @@ All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-ex
 <details><summary>Amendment history</summary>
 
 - Section 31(3)(ia): inserted, on 17 May 2022, by [regulation 8(1)](../../../secondary-legislation/pco-drafted/2022/137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693176) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
+- Section 31(3)(ka): inserted, on 21 July 2023, by [regulation 8](../../../secondary-legislation/pco-drafted/2023/174-russia-sanctions-amendment-regulations-no-6-2023.md#LMS870018) of the Russia Sanctions Amendment Regulations (No 6) 2023 (SL 2023/174).
 - Section 31(3)(na): inserted, on 17 May 2022, by [regulation 8(2)](../../../secondary-legislation/pco-drafted/2022/137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693176) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
 
 </details>
@@ -740,7 +742,7 @@ All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-ex
 - (e) prescribing the information to be included in a formal warning issued under [section 20(2)(a)](#LMS652958) and the manner in which that warning must be issued:
 - (f) providing for anything incidental that is necessary for carrying out, or giving full effect to, this Act.
 
-(2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+(2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -829,5 +831,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Russia Sanctions Amendment Regulations (No 6) 2023 (SL 2023/174): [regulation 8](../../../secondary-legislation/pco-drafted/2023/174-russia-sanctions-amendment-regulations-no-6-2023.md#LMS870018)
 
 Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137): [regulation 8](../../../secondary-legislation/pco-drafted/2022/137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693176)
