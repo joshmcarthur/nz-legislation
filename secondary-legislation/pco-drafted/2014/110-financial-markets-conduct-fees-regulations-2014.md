@@ -10,9 +10,9 @@ gazetted: "2014-03-27"
 
 # Financial Markets Conduct (Fees) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2023-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 25 July 2023
 
 Jerry Mateparae, Governor-General
 
@@ -129,7 +129,8 @@ These regulations come into force on 1 April 2014.
 (6) This regulation does not apply if either or both of the applications are—
 
 - (a) an application for a transitional licence to be issued under [clause 71](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS189542) of Schedule 4 of the Act; or
-- (b) an application to be licensed for the market service of acting as a provider of a financial advice service.
+- (b) an application to be licensed for the market service of acting as a provider of a financial advice service; or
+- (c) an application to be licensed for the market service of acting as a financial institution.
 
 (7) An instrument granting a waiver or refund to a class of persons is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -146,6 +147,7 @@ These regulations come into force on 1 April 2014.
 <details><summary>Amendment history</summary>
 
 - Regulation 6(6): inserted, on 25 November 2019, by [regulation 4](../2019/253-financial-markets-conduct-fees-amendment-regulations-no-2-2019.md#LMS264577) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2019 (LI 2019/253).
+- Regulation 6(6)(c): inserted, on 25 July 2023, by [regulation 4](../2023/124-financial-markets-conduct-fees-amendment-regulations-2023.md#LMS829796) of the Financial Markets Conduct (Fees) Amendment Regulations 2023 (SL 2023/124).
 - Regulation 6(7): inserted, on 28 October 2021, by [regulation 91](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473424) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
@@ -242,6 +244,7 @@ The fees and charges prescribed by these regulations are inclusive of goods and 
 |  | - acting as a provider of a financial advice service within category 2‡ | $882.05 plus—<br>- fee charged on the hourly basis specified in [Part 2](#DLM6001512) for hours exceeding 3; and<br>- fee of $178.25 for each entity that is proposed in the application to be an authorised body under section 400 of the Act |
 |  | - acting as a provider of a financial advice service in any other circumstances | $1,060.30 plus—<br>- fee charged on the hourly basis specified in [Part 2](#DLM6001512) for hours exceeding 4; and<br>- fee of $178.25 for each entity that is proposed in the application to be an authorised body under section 400 of the Act |
 |  | - acting as an administrator of a financial benchmark | $115 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) |
+|  | - acting as a financial institution (*see* subpart 6A of [Part 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091561) of the Act) | $1,024.93 plus—<br>- fee charged on the hourly basis specified in [Part 2](#DLM6001512) for hours exceeding 6.75; and<br>- fee of $614.95 for each entity that is proposed in the application to be an authorised body under [section 400](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702235) of the Act |
 | 2 | Application under [section 404](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091585) of the Act to vary 1 or more conditions of a market services licence (except if the application is to vary 1 or more conditions of a market services licence so that the licence covers 1 or more types of market service in addition to the 1 or more types of market service already covered) | $115 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) |
 | 3 | Application under [section 404](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091585) of the Act to vary 1 or more conditions of a market services licence so that the licence covers 1 or more types of market service in addition to the 1 or more types of market service that it already covers | In respect of each additional type of market service, the same fee (including the fee charged on an hourly basis) as is payable under this Part for an application under [section 395](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091573) of the Act for a market services licence to cover that type of market service |
 | 4 | Application for an exemption under [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Act | $115 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) |
@@ -261,6 +264,7 @@ The fees and charges prescribed by these regulations are inclusive of goods and 
 - Schedule 1 Part 1: amended, on 15 March 2021, by [regulation 4(3)](../2020/320-financial-markets-conduct-fees-amendment-regulations-2020.md#LMS433067) of the Financial Markets Conduct (Fees) Amendment Regulations 2020 (LI 2020/320).
 - Schedule 1 Part 1: amended, on 29 June 2020, by [regulation 5(3)](../2019/253-financial-markets-conduct-fees-amendment-regulations-no-2-2019.md#LMS264585) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2019 (LI 2019/253).
 - Schedule 1 Part 1 item 1: replaced, on 29 June 2020, by [regulation 5(1)](../2019/253-financial-markets-conduct-fees-amendment-regulations-no-2-2019.md#LMS264585) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2019 (LI 2019/253).
+- Schedule 1 Part 1 item 1: amended, on 25 July 2023, by [regulation 5](../2023/124-financial-markets-conduct-fees-amendment-regulations-2023.md#LMS829798) of the Financial Markets Conduct (Fees) Amendment Regulations 2023 (SL 2023/124).
 - Schedule 1 Part 1 item 1: amended, on 15 March 2021, by [regulation 4(1)](../2020/320-financial-markets-conduct-fees-amendment-regulations-2020.md#LMS433067) of the Financial Markets Conduct (Fees) Amendment Regulations 2020 (LI 2020/320).
 - Schedule 1 Part 1 item 4A: inserted, on 17 December 2015, by [regulation 5](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644617) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
 - Schedule 1 Part 1 item 5: inserted, on 1 December 2014, by [regulation 6(2)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
@@ -468,6 +472,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Financial Markets Conduct (Fees) Amendment Regulations 2023](../2023/124-financial-markets-conduct-fees-amendment-regulations-2023.md#LMS829790) (SL 2023/124)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 91](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473424)
 
