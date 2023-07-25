@@ -9,11 +9,19 @@ assent: "2022-06-29"
 
 # Financial Markets (Conduct of Institutions) Amendment Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/36/en/2022-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/36/en/2023-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 July 2023
 
 **Assent:** 29 June 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -44,6 +52,12 @@ This Act is the Financial Markets (Conduct of Institutions) Amendment Act 2022.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): section 23 brought into force, on 25 July 2023, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2023/122-financial-markets-conduct-of-institutions-amendment-act-2022-commencement-order.md#LMS830587) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 Commencement Order 2023 (SL 2023/122).
+
+</details>
 
 <a id="LMS262955"></a>
 
@@ -1080,20 +1094,22 @@ After [section 202](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS287197
 >
 > If the Financial Markets Authority has asked for the Bank’s consent under section 409A or clause 91 of Schedule 4 of the Financial Markets Conduct Act 2013, the Bank must consider that request in accordance with that provision.
 
-**Legislative history**
+**Notes**
 
-2019-12-11 Introduction (Bill 203–1)
+### 1 General
 
-2020-02-12 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Financial Markets (Conduct of Institutions) Amendment Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2020-08-07 Reported from Finance and Expenditure Committee (Bill 203–2)
+### 2 Legal status
 
-2022-05-12 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-06-21 Committee of the whole House (Bill 203–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2022-06-28 Third reading
+### 3 Editorial and format changes
 
-2022-06-29 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 4 Amendments incorporated in this consolidation
+
+[Financial Markets (Conduct of Institutions) Amendment Act 2022 Commencement Order 2023](../../../secondary-legislation/pco-drafted/2023/122-financial-markets-conduct-of-institutions-amendment-act-2022-commencement-order.md#LMS830583) (SL 2023/122)
