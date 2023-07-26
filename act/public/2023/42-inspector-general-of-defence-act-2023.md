@@ -9,7 +9,7 @@ assent: "2023-07-26"
 
 # Inspector-General of Defence Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/42/en/2023-07-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/42/en/2023-07-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 26 July 2023
 
@@ -71,7 +71,7 @@ This Act is the Inspector-General of Defence Act 2023.
 
 **advisory panel** means a panel appointed under [section 48](#LMS717666)
 
-**assessment function** has the meaning given in [section 8(1)(b)](#LMS717629) and **assessment** has a corresponding meaning
+**assessment function** has the meaning given in [section 8(b)](#LMS717629) and **assessment** has a corresponding meaning
 
 **Auditor-General** means the Controller and Auditor-General appointed under [section 7](../2001/10-public-audit-act-2001.md#DLM88584) of the Public Audit Act 2001
 
@@ -97,7 +97,7 @@ This Act is the Inspector-General of Defence Act 2023.
 
 **Inspector-General** means the Inspector-General of Defence appointed under [section 7(2)](#LMS717622) (but *see also* [sections 12(2)](#LMS717663) and [52(4)(b)](#LMS767854), which provide for some references to the Inspector-General to be read as including references to the Deputy Inspector-General or a delegate)
 
-**investigation function** has the meaning given in [section 8(1)(a)](#LMS717629) and **investigation** has a corresponding meaning
+**investigation function** has the meaning given in [section 8(a)](#LMS717629) and **investigation** has a corresponding meaning
 
 **member of the Defence Force** has the meaning given in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
@@ -127,6 +127,13 @@ This Act is the Inspector-General of Defence Act 2023.
 **WorkSafe** means WorkSafe New Zealand established by [section 5](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302049) of the WorkSafe New Zealand Act 2013.
 
 (2) In this Act, unless the context otherwise requires, a reference to an activity, act, or omission of the Defence Force includes a reference to an activity, act, or omission of a person working for the Defence Force.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **assessment function**: editorial change made by the PCO, on 19 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 4(1) **investigation function**: editorial change made by the PCO, on 19 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS717618"></a>
 
@@ -294,12 +301,18 @@ The Inspector-General must, when performing the Inspector-General’s functions,
   - (vi) an estimated time frame for completing the investigation or assessment; and
 - (b) consult the Secretary of Defence and the Chief of Defence Force on the draft terms of reference; and
 - (c) finalise the terms of reference, having regard to any comments provided by the Secretary of Defence and the Chief of Defence Force; and
-- (d) notify the Minister, the Secretary of Defence, and the Chief of Defence Force of the Inspector-General’s intention to begin the investigation or assessment, unless it is in included in the Inspector-General’s annual work programme under [section 53](#LMS717630).
+- (d) notify the Minister, the Secretary of Defence, and the Chief of Defence Force of the Inspector-General’s intention to begin the investigation or assessment, unless it is included in the Inspector-General’s annual work programme under [section 53](#LMS717630).
 
 (2) A notification under subsection (1)(d) must include—
 
 - (a) the finalised terms of reference; and
 - (b) at least 5 working days’ notice of any public announcement of the investigation or assessment.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(d): editorial change made by the PCO, on 19 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS740696"></a>
 
@@ -1009,7 +1022,7 @@ This Act applies to incidents that occur before the commencement of its provisio
 
 (2) A person holding office as the Inspector-General may be reappointed for 1 further term of not more than 3 years.
 
-(3) A person holds office as the Deputy Inspector-General for an initial term (which must be not more than 3 years) that the Governor-General, on the recommendation of the House of Representatives, specifies in the person’s appointment.
+(3) A person holds office as the Deputy Inspector-General for an initial term (which must not be more than 3 years) that the Governor-General, on the recommendation of the House of Representatives, specifies in the person’s appointment.
 
 (4) A person holding office as the Deputy Inspector-General may be reappointed for 1 or more further terms of not more than 3 years each.
 
@@ -1021,6 +1034,12 @@ This Act applies to incidents that occur before the commencement of its provisio
 (6) The Inspector-General and Deputy Inspector-General may at any time resign by written notice to the Governor-General.
 
 (7) A notice of resignation under subclause (6) must state the date on which the resignation takes effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(3): editorial change made by the PCO, on 19 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(k) and (l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS770808"></a>
 
