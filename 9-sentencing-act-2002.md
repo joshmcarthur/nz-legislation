@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 27 July 2023
 
 **Assent:** 5 May 2002
 
@@ -7482,11 +7482,12 @@ For the purposes of determining the value of an instrument of crime, a court may
 
 #### 142I Determining ownership of property
 
-For the purpose of determining the nature and extent of any person’s interest in an instrument of crime, the court may apply the provisions of [section 58](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194) of the Criminal Proceeds (Recovery) Act 2009, which applies with all necessary modifications.
+For the purpose of determining the nature and extent of any person’s interest in an instrument of crime, the court may apply the provisions of section 17A of the Criminal Proceeds (Recovery) Act 2009, which applies with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 142I: inserted, on 1 December 2009, by [section 10](../2009/10-sentencing-amendment-act-2009.md#DLM1936325) of the Sentencing Amendment Act 2009 (2009 No 10).
+- Section 142I: amended, on 27 July 2023, by [section 53](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748191) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
 </details>
 
@@ -9055,7 +9056,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart 3](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754025)
+Criminal Activity Intervention Legislation Act 2023 (2023 No 7): [section 10](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754024)
+
+Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6): [section 53](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748191)
 
 Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): [section 21](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618404)
 
