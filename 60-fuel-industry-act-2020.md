@@ -9,9 +9,9 @@ assent: "2020-08-11"
 
 # Fuel Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/60-fuel-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/60-fuel-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/60-fuel-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/60/en/2022-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/60-fuel-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/60-fuel-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/60-fuel-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/60/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 May 2022
+**Version as at:** 27 July 2023
 
 **Assent:** 11 August 2020
 
@@ -86,6 +86,8 @@ In this Act, unless the context otherwise requires,—
 
 **Commission** means the Commerce Commission
 
+**competition** means workable or effective competition
+
 **dealer** means a reseller that sells and supplies engine fuel through its own retail fuel sites using a brand owned by another person that is not an interconnected body corporate of the reseller
 
 **distributor** means a reseller that is not a dealer
@@ -133,6 +135,12 @@ In this Act, unless the context otherwise requires,—
 **wholesale contract** means a contract between a wholesale supplier and a reseller for the sale and supply of engine fuel
 
 **wholesale supplier** means a person that sells and supplies engine fuel, as the whole or part of its business, to persons other than end users.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **competition**: inserted, on 27 July 2023, by [section 5](../2023/38-fuel-industry-amendment-act-2023.md#LMS784492) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
 
 <a id="LMS358115"></a>
 
@@ -186,6 +194,14 @@ This Act binds the Crown.
 (2) The wholesale supplier must comply with any requirements of regulations made under this subpart relating to publicly posting a terminal gate price.
 
 (3) The wholesale supplier may change the terminal gate price for a specified engine fuel at any time.
+
+(4) Subsection (3) is subject to [Part 2A](#LMS876887), if that Part applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(4): inserted, on 27 July 2023, by [section 6](../2023/38-fuel-industry-amendment-act-2023.md#LMS784493) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
 
 <a id="LMS321484"></a>
 
@@ -567,6 +583,439 @@ The chief executive or the Commission may,—
 
 </details>
 
+<a id="LMS876887"></a>
+
+## Part 2A Price regulation of terminal gate prices
+
+<details><summary>Amendment history</summary>
+
+- Part 2A: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876868"></a>
+
+### Subpart 1 Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876865"></a>
+
+#### 29A Interpretation and overview
+
+(1) In this Part, unless the context otherwise requires,—
+
+**price regulation** or **regulation** means regulation under this Part
+
+**regulated terminal gate price** means a terminal gate price that is declared to be regulated by an Order in Council under [section 29J](#LMS876877).
+
+(2) The process for imposing price regulation on particular terminal gate prices involves the following steps:
+
+- (a) the Commission holds an inquiry into whether to regulate the terminal gate prices, and then makes a recommendation to the Minister under [section 29G](#LMS876873):
+- (b) the Minister considers the Commission’s recommendation and decides whether to recommend to the Governor-General that price regulation be imposed:
+- (c) if the Minister decides to recommend price regulation, an Order in Council may be made under [section 29J](#LMS876877) that makes the terminal gate prices subject to that regulation:
+- (d) for each regulated terminal gate price (or group of regulated terminal gate prices), the Commission makes a determination under [section 29L](#LMS876881) specifying the pricing principles or pricing methodologies that apply.
+
+(3) This section is intended only as a guide to the general scheme and effect of this Part.
+
+1986 No 5 [s 52E](../1986/5-commerce-act-1986.md#DLM1685440)
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876866"></a>
+
+#### 29B Effect of terminal gate prices being subject to price regulation
+
+(1) If terminal gate prices are subject to price regulation, every wholesale supplier must comply with every determination made under [section 29L](#LMS876881) applying to those prices and the supplier.
+
+(2) [Sections 30 to 38](#LMS340548) (which relate to civil proceedings relating to contraventions of this Part) apply to a wholesale supplier on and from the date on which the wholesale supplier is obliged to comply with a relevant determination made under [section 29L](#LMS876881).
+
+(3) The Commission is entitled to exercise any of its powers under this Act and under the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) (as applied by this Act) for the purpose of monitoring compliance with price regulation.
+
+1986 No 5 [s 52F](../1986/5-commerce-act-1986.md#DLM1685441)
+
+<details><summary>Amendment history</summary>
+
+- Section 29B: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876867"></a>
+
+#### 29C When terminal gate prices may be regulated
+
+The Commission may make a recommendation that price regulation should be imposed on terminal gate prices only if it is satisfied that the relevant wholesale supplier has posted terminal gate prices, for the relevant specified engine fuel and bulk storage facility, that were above what would be expected in a competitive market.
+
+**Example**
+
+**Example**
+
+The Commission holds an inquiry into all terminal gate prices in New Zealand for diesel (in respect of all wholesale suppliers and all bulk storage facilities).
+
+However, if only 1 supplier at 1 bulk storage facility has posted terminal gate prices for diesel that were above what would be expected in a competitive market, the Commission may recommend regulation only in respect of the diesel terminal gate prices of that supplier at that facility (and not other prices).
+
+1986 No 5 [s 52G](../1986/5-commerce-act-1986.md#DLM1685442)
+
+<details><summary>Amendment history</summary>
+
+- Section 29C: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876883"></a>
+
+### Subpart 2 How price regulation may be imposed
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+### Commission inquiry
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876870"></a>
+
+#### 29D How inquiry triggered
+
+(1) The Commission—
+
+- (a) must hold an inquiry if required to do so by the Minister in writing; and
+- (b) may hold an inquiry on its own initiative.
+
+(2) In both cases, the Minister must specify a time frame within which the Commission must make a recommendation under [section 29G](#LMS876873) to the Minister.
+
+1986 No 5 [s 52H](../1986/5-commerce-act-1986.md#DLM1685444)
+
+<details><summary>Amendment history</summary>
+
+- Section 29D: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876871"></a>
+
+#### 29E Commission inquiry into particular terminal gate prices
+
+(1) In conducting an inquiry into particular terminal gate prices, the Commission must consider—
+
+- (a) whether the test in [section 29C](#LMS876867) is met in relation to the terminal gate prices; and
+- (b) if so, whether price regulation should be imposed on the terminal gate prices and for how long; and
+- (c) if so, how the terminal gate prices should be defined (that is, by reference to all or any of specified engine fuel, wholesale supplier, or bulk storage facility).
+
+(2) During an inquiry, the Commission may have regard to any other matters it considers necessary or desirable for the purpose of the inquiry.
+
+1986 No 5 [s 52I](../1986/5-commerce-act-1986.md#DLM1685445)
+
+<details><summary>Amendment history</summary>
+
+- Section 29E: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876872"></a>
+
+#### 29F Process of inquiry
+
+(1) At the start of an inquiry, the Commission must publish in the *Gazette* a notice setting out,—
+
+- (a) in the case of an inquiry required by the Minister, the Minister’s requirements; and
+- (b) in the case of an inquiry on the initiative of the Commission, the terms of reference for the inquiry.
+
+(2) The notice must set out indicative time frames and key steps.
+
+(3) Before making a recommendation under [section 29G](#LMS876873), the Commission must consult interested persons about the proposed recommendation (including the Commission’s reasons for proposing to make a recommendation).
+
+1986 No 5 [s 52J](../1986/5-commerce-act-1986.md#DLM1685446); 2022 No 21 [s 13](../2022/21-retail-payment-system-act-2022.md#LMS532143)
+
+<details><summary>Amendment history</summary>
+
+- Section 29F: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876873"></a>
+
+#### 29G Commission's recommendation following inquiry
+
+(1) At the end of an inquiry, having considered the matters in [section 29E](#LMS876871), the Commission must make a recommendation to the Minister on whether, in its opinion, price regulation should be imposed on all or any of the terminal gate prices that were the subject of the inquiry.
+
+(2) If the Commission recommends that price regulation should be imposed on particular terminal gate prices, the recommendation must state—
+
+- (a) which terminal gate prices should be regulated, by reference to all or any of the following:
+  - (i) the specified engine fuel or fuels:
+  - (ii) the wholesale supplier or suppliers:
+  - (iii) the bulk storage facility or facilities; and
+- (b) how long the regulation should be in place.
+
+(3) The Commission must make the recommendation publicly available as soon as practicable after making it, including a statement of its reasons for making the recommendation.
+
+(4) To avoid doubt, a recommendation by the Commission is not a determination of the Commission.
+
+1986 No 5 [s 52K](../1986/5-commerce-act-1986.md#DLM1685447)
+
+<details><summary>Amendment history</summary>
+
+- Section 29G: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+### Order in Council imposing regulation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876875"></a>
+
+#### 29H Minister's consideration
+
+(1) The Minister must consider any recommendation of the Commission made under [section 29G](#LMS876873).
+
+(2) As part of that consideration, the Minister—
+
+- (a) must consult the Minister of Commerce and Consumer Affairs and the Minister of Transport; and
+- (b) may request further information or advice from the Commission; and
+- (c) may request that the Commission reconsider any matter (for example, an error, an oversight, or a competing policy interest).
+
+(3) The Minister must make publicly available any request made under subsection (2)(c), and the Commission must make publicly available its advice given following that request.
+
+(4) If the Commission receives a request under subsection (2)(c), it may, at its discretion,—
+
+- (a) consult interested parties; or
+- (b) reopen its inquiry, in which case [section 29F](#LMS876872) applies with all necessary modifications.
+
+1986 No 5 [s 52L](../1986/5-commerce-act-1986.md#DLM1685449)
+
+<details><summary>Amendment history</summary>
+
+- Section 29H: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876876"></a>
+
+#### 29I Minister's decision and recommendation
+
+(1) Having considered the Commission’s recommendation in accordance with [section 29H](#LMS876875), the Minister must—
+
+- (a) decide whether, in the opinion of the Minister, price regulation should be imposed on all or any of the terminal gate prices recommended by the Commission; and
+- (b) make a recommendation to that effect, if so.
+
+(2) The Minister's decision may be—
+
+- (a) the same as the Commission’s recommendation under [section 29G](#LMS876873); or
+- (b) different from the Commission’s recommendation under [section 29G](#LMS876873) only to the extent that all or any of the terminal gate prices recommended by the Commission should be not regulated.
+
+**Example**
+
+**Example**
+
+After an inquiry, the Commission recommends that all diesel terminal gate prices that are posted by suppliers A and B should be regulated.
+
+The Minister may recommend the same or the Minister may recommend that regulation should apply only to all or some of supplier A’s diesel terminal gate prices and not supplier B’s (or vice versa). The Minister cannot recommend that regulation should apply to supplier C unless the Commission makes a separate recommendation to that effect.
+
+(3) If the Minister's decision is different from the Commission's recommendation, the Minister must set out the reasons for the decision and make the decision, with the reasons, publicly available.
+
+1986 No 5 [s 52M](../1986/5-commerce-act-1986.md#DLM1685450)
+
+<details><summary>Amendment history</summary>
+
+- Section 29I: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876877"></a>
+
+#### 29J Order in Council imposing regulation
+
+(1) The Governor-General may, on the recommendation of the Minister made under [section 29I](#LMS876876), make an Order in Council imposing regulation on particular terminal gate prices.
+
+(2) The order must declare that the terminal gate prices are regulated under this Part.
+
+(3) The order may identify the terminal gate prices it relates to by reference to all or any of—
+
+- (a) the specified engine fuel or fuels:
+- (b) the wholesale supplier or suppliers:
+- (c) the bulk storage facility or facilities.
+
+(4) The order must include an expiry date (which must be a date not later than 5 years after its commencement date) at the close of which the order is revoked.
+
+(5) Despite subsection (4), the order may be earlier revoked in the manner in which it was made.
+
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+1986 No 5 [s 52N](../1986/5-commerce-act-1986.md#DLM1685451)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 29J: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876879"></a>
+
+#### 29K Revocation or amendment of Order in Council
+
+(1) An Order in Council made under [section 29J](#LMS876877) in respect of particular terminal gate prices may not be revoked or significantly amended unless the Commission has held an inquiry into the terminal gate prices.
+
+(2) In subsection (1), **significantly amended** means amended in a way that materially alters the terminal gate prices to which the price regulation applies, so that—
+
+- (a) the terminal gate prices, or any of them, are no longer regulated; or
+- (b) terminal gate prices that were not identified in the original order are now subject to regulation.
+
+(3) An Order in Council made under [section 29J](#LMS876877) may be amended in any other material way only after the Commission has consulted with interested parties, but may be amended in a non-material way without prior consultation.
+
+1986 No 5 [s 52O](../1986/5-commerce-act-1986.md#DLM1685452)
+
+<details><summary>Amendment history</summary>
+
+- Section 29K: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+### Commission determination about how regulation applies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876881"></a>
+
+#### 29L Commission determination about how regulation applies
+
+(1) The Commission must make determinations under this section specifying how price regulation applies to wholesale suppliers and regulated terminal gate prices.
+
+(2) In considering whether the Act’s purpose is promoted in making a determination, the Commission must take into account the outcomes that would be expected in a competitive market, including wholesale suppliers’ incentives to invest to meet the demand of end users of engine fuel products.
+
+(3) Determinations must be made—
+
+- (a) only after consultation with interested parties on the draft pricing principle or pricing methodology that the Commission proposes to apply; and
+- (b) as soon as practicable after the Order in Council under [section 29J](#LMS876877) is made.
+
+(4) Determinations must—
+
+- (a) set out, for each regulated terminal gate price, the pricing principles or pricing methodologies that apply and the requirements that apply to each wholesale supplier; and
+- (b) set out any time frames that must be met or that apply.
+
+(5) It is not necessary for a single determination to address all matters relating to particular regulated terminal gate prices, or to a wholesale supplier of regulated terminal gate prices, and different parts of any determination may come into effect at different times.
+
+(6) A determination under this section may require a wholesale supplier to comply with the requirements set out in any other determination that has been made under this section in respect of regulated terminal gate prices of the same type.
+
+(7) The Commission must, as soon as practicable after making a determination under this section, give to each wholesale supplier to which the determination relates notice of the determination and where it is available.
+
+(8) Each wholesale supplier to which the determination relates must comply with the requirements imposed by the determination.
+
+(9) A determination under this section and an amendment to a determination are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+1986 No 5 [s 52P](../1986/5-commerce-act-1986.md#DLM1685455)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+|  | Subsection (7) must also be complied with |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 29L: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876882"></a>
+
+#### 29M Amendment of determination made under section 29L
+
+(1) A determination made under [section 29L](#LMS876881) may be amended in a material way only after the Commission has consulted with interested parties, but may be amended in a non-material way without prior consultation.
+
+(2) However, the Commission is not required to conduct an inquiry before amending a determination.
+
+(3) As soon as practicable after making an amendment, the Commission must give to each wholesale supplier to which the determination relates notice of the amendment and where it is available.
+
+1986 No 5 [s 52Q](../1986/5-commerce-act-1986.md#DLM1685456)
+
+<details><summary>Amendment history</summary>
+
+- Section 29M: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876886"></a>
+
+### Subpart 3 Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876884"></a>
+
+#### 29N Commerce Act 1986 not limited
+
+This Part does not limit [subpart 2](../1986/5-commerce-act-1986.md#DLM1685439) of Part 4 of the Commerce Act 1986, which allows for regulation to be imposed on particular goods or services.
+
+1986 No 5 [s 56N](../1986/5-commerce-act-1986.md#LMS117284)
+
+<details><summary>Amendment history</summary>
+
+- Section 29N: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS876885"></a>
+
+#### 29O Application of Commerce Act 1986 to this Part
+
+(1) The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) apply to this Part with any necessary modifications (including the following modifications):
+
+- (a) [section 26](../1986/5-commerce-act-1986.md#DLM88258) (Commission to have regard to economic policies of Government):
+- (b) [section 53N](../1986/5-commerce-act-1986.md#DLM1685618) (monitoring compliance with price-quality paths) as if each reference to a price-quality path were a reference to regulation under this Part:
+- (c) [section 53ZD](../1986/5-commerce-act-1986.md#DLM1685640) (powers of Commission under Part 4) as if section 53ZD(1)(b) referred to investigation as to the terminal gate prices that would be expected in a competitive market and how any pricing principles or pricing methodologies being considered by the Commission may be applied or have been applied:
+- (d) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence).
+
+(2) This section does not limit the application of other provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
+
+<details><summary>Amendment history</summary>
+
+- Section 29O: inserted, on 27 July 2023, by [section 4](../2023/38-fuel-industry-amendment-act-2023.md#LMS784488) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
 <a id="LMS340572"></a>
 
 ## Part 3 Proceedings and miscellaneous provisions
@@ -584,7 +1033,8 @@ The chief executive or the Commission may,—
 - (a) has contravened any of the following provisions:
   - (i) [section 9](#LMS358138) or [11](#LMS321485) (terminal gate pricing):
   - (ii) [section 15](#LMS321499), [16](#LMS324623), [18(2)](#LMS324640), or [19(1)](#LMS345491) (wholesale contractual terms):
-  - (iii) [section 22](#LMS328895) (consumer information requirements); or
+  - (iii) [section 22](#LMS328895) (consumer information requirements):
+  - (iv) requirements imposed by a determination made under [section 29L](#LMS876881) (which relates to [Part 2A](#LMS876887) price regulation of terminal gate prices); or
 - (b) has attempted to contravene any of those provisions; or
 - (c) has aided, abetted, counselled, or procured any other person to contravene any of those provisions; or
 - (d) has induced, or attempted to induce, any other person, whether by threats or promises or otherwise, to contravene any of those provisions; or
@@ -632,6 +1082,12 @@ The chief executive or the Commission may,—
 
 1986 No 5 [s 80](../1986/5-commerce-act-1986.md#DLM89442)
 
+<details><summary>Amendment history</summary>
+
+- Section 30(1)(a)(iv): inserted, on 27 July 2023, by [section 7](../2023/38-fuel-industry-amendment-act-2023.md#LMS784494) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
 <a id="LMS340549"></a>
 
 #### 31 Proceedings for pecuniary penalties
@@ -673,8 +1129,17 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 - (f) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
 - (g) [sections 98A](../1986/5-commerce-act-1986.md#DLM89919) and [98G](../1986/5-commerce-act-1986.md#DLM89932) (Commission’s powers of search and seizure):
 - (h) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
+- (ha) [sections 99B to 99P](../1986/5-commerce-act-1986.md#DLM4854102) (assistance to overseas regulators), as if—
+  - (i) references to an overseas regulator were references to an overseas body that has functions relating to the regulation of the fuel industry:
+  - (ii) references in those sections to the Minister were references to the Minister responsible for the administration of this Act:
 - (i) [section 100](../1986/5-commerce-act-1986.md#DLM89944) (powers of Commission to prohibit disclosure of information, documents, and evidence):
 - (j) [section 100A](../1986/5-commerce-act-1986.md#DLM89946) (Commission may state case for opinion of High Court).
+
+<details><summary>Amendment history</summary>
+
+- Section 33(ha): inserted, on 27 July 2023, by [section 8](../2023/38-fuel-industry-amendment-act-2023.md#LMS784495) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
 
 <a id="LMS345483"></a>
 
@@ -807,11 +1272,11 @@ In accordance with this subpart, the District Court must hear and determine the 
 
 <a id="LMS340567"></a>
 
-#### 42 Offences in respect of sections 98 and 98A of Commerce Act 1986
+#### 42 Offences in respect of provisions of Commerce Act 1986
 
 (1) A person must not,—
 
-- (a) without reasonable excuse, refuse or fail to comply with a notice under [section 98](../1986/5-commerce-act-1986.md#DLM89917) of the Commerce Act 1986; or
+- (a) without reasonable excuse, refuse or fail to comply with a notice under [sections 53N](../1986/5-commerce-act-1986.md#DLM1685618), [53ZD](../1986/5-commerce-act-1986.md#DLM1685640), and [98](../1986/5-commerce-act-1986.md#DLM89917) of the Commerce Act 1986; or
 - (b) in purported compliance with such a notice, provide information, or produce a document, or give evidence, or authorise the making of a statement in a document, knowing it to be false or misleading; or
 - (c) resist, obstruct, or delay an employee of the Commission acting under a warrant issued under [section 98A](../1986/5-commerce-act-1986.md#DLM89919) of the Commerce Act 1986.
 
@@ -830,6 +1295,13 @@ In accordance with this subpart, the District Court must hear and determine the 
 - (b) in any other case, a fine not exceeding $300,000.
 
 1986 No 5 [s 103](../1986/5-commerce-act-1986.md#DLM89951)
+
+<details><summary>Amendment history</summary>
+
+- Section 42 heading: replaced, on 27 July 2023, by [section 9(1)](../2023/38-fuel-industry-amendment-act-2023.md#LMS784496) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+- Section 42(1)(a): amended, on 27 July 2023, by [section 9(2)](../2023/38-fuel-industry-amendment-act-2023.md#LMS784496) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
 
 ### Other matters
 
@@ -863,11 +1335,18 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 - (a) [section 13](../1986/5-commerce-act-1986.md#DLM87997) (termination of appointment of members):
 - (b) [section 15](../1986/5-commerce-act-1986.md#DLM88206) (meetings of Commission):
 - (c) [section 16](../1986/5-commerce-act-1986.md#DLM88215) (chairperson may direct Commission to sit in Divisions):
+- (ca) [section 17](../1986/5-commerce-act-1986.md#DLM88221) (assent to determination):
 - (d) [section 25](../1986/5-commerce-act-1986.md#DLM88257) (functions of Commission in relation to dissemination of information):
 - (e) [sections 101](../1986/5-commerce-act-1986.md#DLM89948) (notices) and [102](../1986/5-commerce-act-1986.md#DLM89950) (service of notices):
 - (f) [section 106](../1986/5-commerce-act-1986.md#DLM89961) (proceedings privileged):
 - (g) [section 106A](../1986/5-commerce-act-1986.md#DLM89967) (judicial notice):
 - (h) [section 109](../1986/5-commerce-act-1986.md#DLM89981) (Commission may prescribe forms).
+
+<details><summary>Amendment history</summary>
+
+- Section 45(ca): inserted, on 27 July 2023, by [section 10](../2023/38-fuel-industry-amendment-act-2023.md#LMS784497) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
 
 <a id="LMS325545"></a>
 
@@ -994,6 +1473,48 @@ In this Part, **commencement**, in relation to a provision of this Act, means th
 
 (2) Until the close of 30 November 2020, [section 29(3) and (5)](#LMS321713) applies as if the references to the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193) were to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
+<a id="LMS877101"></a>
+
+## Part 2 Provisions relating to Fuel Industry Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 27 July 2023, by [section 11(a)](../2023/38-fuel-industry-amendment-act-2023.md#LMS784498) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS877099"></a>
+
+#### 4 Interpretation in this Part
+
+In this Part, **pre-commencement price** means a terminal gate price that was posted before the commencement of the [Fuel Industry Amendment Act 2023](../2023/38-fuel-industry-amendment-act-2023.md#LMS784445).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 27 July 2023, by [section 11(a)](../2023/38-fuel-industry-amendment-act-2023.md#LMS784498) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
+<a id="LMS877100"></a>
+
+#### 5 Application of new Part 2A to existing prices
+
+(1) The Commission must not consider whether a pre-commencement price has met the test in [section 29C](#LMS876867).
+
+(2) However, the Commission may take into account a pre-commencement price when considering whether a post-commencement price has met that test.
+
+**Example**
+
+**Example**
+
+A supplier posts an equal number of terminal gate prices before and after commencement. The prices that the Commission assesses against the test in [section 29C](#LMS876867) will be only the prices from after commencement (that is, half of them). However, in assessing those prices against the test, the Commission can base its assessment, at least in part, on data that pre-dates commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 27 July 2023, by [section 11(a)](../2023/38-fuel-industry-amendment-act-2023.md#LMS784498) of the Fuel Industry Amendment Act 2023 (2023 No 38).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -1011,6 +1532,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fuel Industry Amendment Act 2023](../2023/38-fuel-industry-amendment-act-2023.md#LMS784445) (2023 No 38)
 
 Commerce Amendment Act 2022 (2022 No 11): [section 47](../2022/11-commerce-amendment-act-2022.md#LMS449780)
 
