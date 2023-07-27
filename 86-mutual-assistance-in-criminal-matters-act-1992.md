@@ -9,9 +9,9 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 27 July 2023
 
 **Assent:** 25 September 1992
 
@@ -259,6 +259,15 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 - (a) tainted property (as defined in relation to [Part 2](#DLM274046)); or
 - (b) property of a person who has unlawfully benefited from significant criminal activity.
 
+(2A) An investigation certified by the Attorney-General to have commenced in New Zealand relating to the restraint or forfeiture of property must be treated as a criminal investigation for the purposes of [Part 2](#DLM274046) if the property—
+
+- (a) is, or is proposed to be, the subject of an application for—
+  - (i) a restraining order under section 24A of the Criminal Proceeds (Recovery) Act 2009 (the **CPR Act**); or
+  - (ii) a type 2 assets forfeiture order (within the meaning of the CPR Act); or
+- (b) is the subject of a restraining order under section 24A of the CPR Act.
+
+(2B) Subsection (2A) applies despite the related proceedings being civil in nature.
+
 (3) An investigation in a foreign country certified by the Central Authority for that country to have commenced in that country relating to the restraint or forfeiture of property that is, or is suspected on reasonable grounds to be or to be likely to be, any of the things referred to in subsection (4) must be treated as a criminal investigation for the purposes of [Part 3](#DLM274075) despite the related proceedings being civil in nature.
 
 (4) The things referred to in subsection (3) are—
@@ -273,6 +282,8 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 1 December 2009, by [section 6](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935972) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2A(2A): inserted, on 27 July 2023, by [section 50](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748187) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 2A(2B): inserted, on 27 July 2023, by [section 50](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748187) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
 </details>
 
@@ -286,6 +297,11 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 
 - (a) tainted property (as defined in relation to [Part 2](#DLM274046)); or
 - (b) property of a person who has unlawfully benefited from significant criminal activity.
+
+(2A) A proceeding certified by the Attorney-General to have been instituted in respect of the forfeiture or restraint of property by way of an application for any of the following orders must be treated as a criminal proceeding for the purposes of [Part 2](#DLM274046) despite being civil in nature:
+
+- (a) a restraining order under section 24A of the Criminal Proceeds (Recovery) Act 2009:
+- (b) a type 2 assets forfeiture order (within the meaning of that Act).
 
 (3) A proceeding certified by the Central Authority of the requesting country to have been instituted in respect of the forfeiture or restraint of property that is, or is suspected on reasonable grounds to be or to be likely to be, any of the things referred to in subsection (4) must be treated as a criminal proceeding despite being civil in nature.
 
@@ -301,6 +317,7 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 <details><summary>Amendment history</summary>
 
 - Section 2B: inserted, on 1 December 2009, by [section 6](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935972) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2B(2A): inserted, on 27 July 2023, by [section 51](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748188) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
 </details>
 
@@ -2005,6 +2022,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6): Part 2 [subpart 2](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748189)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
