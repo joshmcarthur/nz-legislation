@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2022-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2022
+**Version as at:** 27 July 2023
 
 **Assent:** 26 July 1989
 
@@ -6615,7 +6615,6 @@ This Part is repealed 4 years after the commencement date.
 | **Company** | **Sections of Crown Entities Act 2004 (relating to financial powers)**<br>**161** | **162** | **163** | **164** | **165** |
 | --- | --- | --- | --- | --- | --- |
 | City Rail Link Limited | ✓ | ✓ | ✓ | ✓ |  |
-| Crown Asset Management Limited |  | ✓ | ✓ | ✓ |  |
 | Crown Infrastructure Partners Limited |  |  |  |  |  |
 | Crown Regional Holdings Limited |  | ✓ |  | ✓ |  |
 | Education Payroll Limited | ✓ | ✓ | ✓ | ✓ |  |
@@ -6623,8 +6622,8 @@ This Part is repealed 4 years after the commencement date.
 | Kiwi Group Capital Limited |  |  |  |  |  |
 | New Zealand Green Investment Finance Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Ngāpuhi Investment Fund Limited |  | ✓ | ✓ | ✓ |  |
-| Ōtākaro Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Predator Free 2050 Limited | ✓ | ✓ | ✓ | ✓ |  |
+| Rau Paenga Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Research and Education Advanced Network New Zealand Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Southern Response Earthquake Services Limited | ✓ | ✓ |  | ✓ |  |
 | Tāmaki Redevelopment Company Limited | ✓ | ✓ | ✓ | ✓ |  |
@@ -6632,6 +6631,9 @@ This Part is repealed 4 years after the commencement date.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4A: amended, on 27 July 2023, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
+- Schedule 4A: amended, on 27 July 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
+- Schedule 4A: amended, on 27 July 2023, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
 - Schedule 4A: amended, on 16 December 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/333-public-finance-kiwi-group-capital-limited-order-2022.md#LMS791460) of the Public Finance (Kiwi Group Capital Limited) Order 2022 (SL 2022/333).
 - Schedule 4A: amended, on 5 August 2021, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
 - Schedule 4A: amended, on 5 August 2021, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
@@ -6819,6 +6821,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Finance (Schedule 4A) Amendment Order 2023](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848956) (SL 2023/153)
 
 [Public Finance (Kiwi Group Capital Limited) Order 2022](../../../secondary-legislation/pco-drafted/2022/333-public-finance-kiwi-group-capital-limited-order-2022.md#LMS791454) (SL 2022/333)
 
