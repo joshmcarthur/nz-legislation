@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 27 July 2023
 
 **Assent:** 17 July 1987
 
@@ -207,10 +207,24 @@ The question whether any official information is to be made available, where tha
 
 Good reason for withholding official information exists, for the purpose of [section 5](#DLM122285), if the making available of that information would be likely—
 
-- (a) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
-- (b) to endanger the safety of any person.
+- (a) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
+- (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by—
+  - (i) the Government of another country or an agency of that Government; or
+  - (ii) any international organisation (as defined in [section 2(1)](../1982/156-official-information-act-1982.md#DLM64790) of the Official Information Act 1982); or
+- (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
+- (d) to endanger the safety of any person.
 
-1982 No 156 [s 6(c), (d)](../1982/156-official-information-act-1982.md#DLM65366); 1987 No 8 [s 3](8-official-information-amendment-act-1987.md#DLM101327)
+1982 No 156 [s 6(a)–(d)](../1982/156-official-information-act-1982.md#DLM65366)
+
+<details><summary>Amendment history</summary>
+
+- Section 6(a): inserted, on 27 July 2023, by [section 11(2)](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748471) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 6(b): inserted, on 27 July 2023, by [section 11(2)](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748471) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 6(c) paragraph number: replaced, on 27 July 2023, by [section 11(1)](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748471) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 6(d) paragraph number: replaced, on 27 July 2023, by [section 11(1)](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748471) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 6 compare note: replaced, on 27 July 2023, by [section 11(3)](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748471) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+
+</details>
 
 <a id="DLM122287"></a>
 
@@ -231,7 +245,7 @@ Good reason for withholding official information exists, for the purpose of [sec
 - (d) avoid prejudice to measures protecting the health or safety of members of the public; or
 - (e) avoid prejudice to measures that prevent or mitigate material loss to members of the public; or
 - (f) maintain the effective conduct of public affairs through—
-  - (i) the free and frank expression of opinions by or between or to members or officers or employees of any local authority, or any persons to whom [section 2(5)](#DLM122247) applies, in the course of their duty; or
+  - (i) the free and frank expression of opinions by or between or to members or officers or employees of any local authority in the course of their duty; or
   - (ii) the protection of such members, officers, employees, and persons from improper pressure or harassment; or
 - (g) maintain legal professional privilege; or
 - (h) enable any local authority holding the information to carry out, without prejudice or disadvantage, commercial activities; or
@@ -243,6 +257,7 @@ Good reason for withholding official information exists, for the purpose of [sec
 <details><summary>Amendment history</summary>
 
 - Section 7(2)(ba): inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 7(2)(f)(i): amended, on 27 July 2023, by [section 12](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS826028) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 
 </details>
 
@@ -855,9 +870,20 @@ the Ombudsman shall, subject to subsection (2) of this section,—
 
 #### 31 Disclosure of certain information not to be recommended
 
-Where the Attorney-General certifies that the making available of any information would be likely to prejudice the prevention, investigation, or detection of offences, an Ombudsman shall not recommend that the information be made available, but may recommend that the making available of the information be given further consideration by the appropriate local authority.
+(1) An Ombudsman must not recommend that information be made available if—
+
+- (a) the Prime Minister certifies that making the information available would be likely to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
+- (b) the Attorney-General certifies that making the information available would be likely to prejudice the prevention, investigation, or detection of offences.
+
+(2) However, the Ombudsman may recommend that the appropriate local authority give further consideration to making the information available.
 
 1982 No 156 [s 31](../1982/156-official-information-act-1982.md#DLM65665)
+
+<details><summary>Amendment history</summary>
+
+- Section 31: replaced, on 27 July 2023, by [section 13](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748473) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+
+</details>
 
 <a id="DLM123045"></a>
 
@@ -2097,6 +2123,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41): [Part 2](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748489)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 23](../2022/75-statutes-amendment-act-2022.md#LMS600166)
 
