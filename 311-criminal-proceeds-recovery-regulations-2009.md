@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # Criminal Proceeds (Recovery) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/311/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/311/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 27 July 2023
 
 Anand Satyanand, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 19th day of October 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 173](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451404) of the Criminal Proceeds (Recovery) Act 2009, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 173](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451404) of the [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -52,7 +52,7 @@ These regulations come into force on 1 December 2009.
 
 (2) A reference in these regulations to a numbered form is a reference to the form with that number as set out in the [Schedule](#DLM2438602).
 
-(3) Words or expressions not defined in these regulations but defined in the [Act](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) have, in these regulations, the same meanings as in the Act.
+(3) Words or expressions not defined in these regulations but defined in the Act have, in these regulations, the same meanings as in the Act.
 
 ### Forms
 
@@ -62,15 +62,25 @@ These regulations come into force on 1 December 2009.
 
 (1) An application by the Commissioner, in accordance with [section 18(a)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451128) of the Act, of the kind specified in one of the following paragraphs must be in the form specified in that paragraph:
 
-- (a) an application under [section 21](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451132) of the Act for a restraining order on notice under [section 24](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451137) or [25](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451139) (or both) of the Act—[form 1](#DLM2438609):
-- (b) an application under [section 22](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451133) of the Act for a restraining order without notice under [section 24](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451137) or [25](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451139) (or both) of the Act—[form 2](#DLM2438614).
+- (a) an application under [section 21](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451132) of the Act for a restraining order on notice under [section 24](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451137), [24A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544), or [25](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451139) (or any combination of those sections) of the Act—[form 1](#DLM2438609) or [1A](#LMS876040) (as applicable):
+- (b) an application under [section 22](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451133) of the Act for a restraining order without notice under [section 24](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451137), [24A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544), or [25](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451139) (or any combination of those sections) of the Act—[form 2](#DLM2438614) or [2A](#LMS876041) (as applicable).
 
 (2) An application by a prosecutor, in accordance with [section 18(b)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451128) of the Act, of the kind specified in one of the following paragraphs must be in the form specified in that paragraph:
 
 - (a) an application under [section 21](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451132) of the Act for a restraining order on notice under [section 26](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451141) of the Act—[form 3](#DLM2438619):
 - (b) an application under [section 22](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451133) of the Act for a restraining order without notice under [section 26](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451141) of the Act—[form 4](#DLM2438623).
 
-(3) A restraining order made under [section 24](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451137), [25](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451139), or [26](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451141) of the Act must be in [form 5](#DLM2438629).
+(3) A restraining order made under [section 24](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451137), [24A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544), [25](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451139), or [26](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451141) of the Act must be in [form 5](#DLM2438629).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1)(a): amended, on 27 July 2023, by [regulation 4(1)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858514) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 4(1)(a): amended, on 27 July 2023, by [regulation 4(2)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858514) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 4(1)(b): amended, on 27 July 2023, by [regulation 4(3)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858514) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 4(1)(b): amended, on 27 July 2023, by [regulation 4(4)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858514) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 4(3): amended, on 27 July 2023, by [regulation 4(5)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858514) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
 
 <a id="DLM2474309"></a>
 
@@ -78,19 +88,30 @@ These regulations come into force on 1 December 2009.
 
 (1) An application of the kind specified in one of the following paragraphs must be in the form specified in that paragraph:
 
+- (aaa) an application by the Commissioner, under [section 17A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194) of the Act, to have the respondent’s effective control over property treated as an interest in property—[form 27](#DLM2438644):
 - (a) an application by a person, under [section 30](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451151) of the Act, to have that person’s severable interest in proposed restrained property or restrained property excluded from a proposed restraining order or restraining order—[form 6](#DLM2438632):
 - (b) an application by the Commissioner or a prosecutor, under [section 32](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451154) of the Act, to have a disposition or dealing set aside in relation to restrained property—[form 8](#DLM2438635):
 - (c) an application by a person specified in [section 33(1)(a) to (d)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451156), under section 33 of the Act, for a further order associated with a restraining order—[form 10](#DLM2438638):
 - (d) an application under [section 41](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451168) of the Act to extend the duration of a restraining order—[form 12](#DLM2438641):
-- (e) an application by the Commissioner, under [section 58](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194) of the Act, to have the respondent's effective control over property treated as an interest in property—[form 27](#DLM2438644).
+- (e) an application by the Commissioner, under [section 109A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877847) of the Act, to have the respondent to whom a restraining order under [section 24](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451137) of the Act relates give the Commissioner the source information—[form 31](#DLM2439333).
 
 (2) An order specified in one of the following paragraphs must be in the form specified in that paragraph:
 
+- (aaa) an order under [section 17A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194) of the Act that the respondent’s effective control over property be treated as an interest in property—[form 28](#DLM2438659):
 - (a) an order excluding a severable interest from proposed restrained property or restrained property, under [section 30](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451151) of the Act—[form 7](#DLM2438647):
 - (b) an order setting aside a disposition or dealing in relation to restrained property, under [section 32](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451154) of the Act—[form 9](#DLM2438650):
 - (c) a further order in relation to a restraining order, under [section 35](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451158) of the Act—[form 11](#DLM2438653):
 - (d) an order extending the duration of a restraining order, under [section 41](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451168) of the Act—[form 13](#DLM2438656):
-- (e) an order under [section 58](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194) of the Act that the respondent's effective control over property be treated as an interest in property—[form 28](#DLM2438659).
+- (e) an order under [section 109A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877847) of the Act that the respondent to whom a restraining order under [section 24](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451137) of the Act relates give the Commissioner the source information—[form 32](#DLM2439319).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1)(aaa): inserted, on 27 July 2023, by [regulation 5(1)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858515) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 5(1)(e): replaced, on 27 July 2023, by [regulation 5(2)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858515) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 5(2)(aaa): inserted, on 27 July 2023, by [regulation 5(3)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858515) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 5(2)(e): replaced, on 27 July 2023, by [regulation 5(4)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858515) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
 
 <a id="DLM2474310"></a>
 
@@ -98,7 +119,8 @@ These regulations come into force on 1 December 2009.
 
 (1) An application, by the Commissioner, of the kind specified in one of the following paragraphs must be in the form specified in that paragraph:
 
-- (a) an application under [sections 43](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451172), [44](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451173), and [49](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451182) of the Act for an assets forfeiture order—[form 14](#DLM2438664):
+- (a) an application under [sections 43](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451172), [44](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451173), and [49](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451182) of the Act for a type 1 assets forfeiture order—[form 14](#DLM2438664):
+- (aa) an application under [section 50A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877599) of the Act for a type 2 assets forfeiture order—[form 14A](#LMS876049):
 - (b) an application under [section 52](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451187) of the Act for a profit forfeiture order—[form 21](#DLM2438667).
 
 (2) If the Commissioner proposes under [section 47(1)(b)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451178) of the Act to request the High Court to amend an application for a civil forfeiture order the Commissioner must give notice of the request in [form 15](#DLM2438670).
@@ -107,8 +129,18 @@ These regulations come into force on 1 December 2009.
 
 - (a) an order under [section 48(2)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451179) of the Act to enter on the register a note of an application for a civil forfeiture order—[form 16](#DLM2438673):
 - (b) an order under [section 48(3)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451179) of the Act to cancel an entry made on the register under [section 48(2)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451179) of the Act—[form 17](#DLM2438677):
-- (c) an assets forfeiture order under [section 50](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451184) of the Act—[form 18](#DLM2438680):
+- (c) a type 1 assets forfeiture order under [section 50](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451184) of the Act—[form 18](#DLM2438680):
+- (ca) a type 2 assets forfeiture order under [section 50C](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877603) of the Act—[form 18A](#LMS876054):
 - (d) a profit forfeiture order under [section 55](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451191) of the Act—[form 22](#DLM2438683).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(a): amended, on 27 July 2023, by [regulation 6(1)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858516) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 6(1)(aa): inserted, on 27 July 2023, by [regulation 6(2)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858516) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 6(3)(c): amended, on 27 July 2023, by [regulation 6(3)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858516) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 6(3)(ca): amended, on 27 July 2023, by [regulation 6(4)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858516) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
 
 <a id="DLM2474311"></a>
 
@@ -121,18 +153,27 @@ These regulations come into force on 1 December 2009.
 
 (2) An application, by the Commissioner, of the kind specified in one of the following paragraphs must be in the form specified in that paragraph:
 
-- (a) an application under [section 54](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451190) of the Act to vary the maximum recoverable amount under a profit forfeiture order—[form 25](#DLM2438692):
-- (b) an application under [section 58](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194) of the Act to have the respondent's effective control over property treated as an interest in property—[form 27](#DLM2438644).
+- (a) an application under [section 17A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194) of the Act to have the respondent’s effective control over property treated as an interest in property—[form 27](#DLM2438644):
+- (b) an application under [section 54](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451190) of the Act to vary the maximum recoverable amount under a profit forfeiture order—[form 25](#DLM2438692).
 
 (3) An application under [section 61](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451199) or [62](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451200) of the Act by a person (other than the respondent) who claims an interest in the property sought to be forfeited, or to which a civil forfeiture order relates, for an order for relief under [section 66](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451204) or [67](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451205) of the Act must be in [form 29](#DLM2439300).
 
 (4) An order specified in one of the following paragraphs must be in the form specified in that paragraph:
 
+- (aaa) an order under [section 17A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194) of the Act that the respondent’s effective control over property be treated as an interest in property—[form 28](#DLM2438659):
 - (a) an order under [section 51](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451185) of the Act excluding property from an assets forfeiture order because of undue hardship—[form 20](#DLM2439303):
 - (b) an order under [section 56](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451192) of the Act excluding property from a profit forfeiture order because of undue hardship—[form 24](#DLM2439306):
 - (c) an order under [section 54](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451190) of the Act varying the maximum recoverable amount under a profit forfeiture order—[form 26](#DLM2439309):
-- (d) an order under [section 58](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194) of the Act that the respondent's effective control over property be treated as an interest in property—[form 28](#DLM2438659):
+- (d) *\[Revoked\]*
 - (e) an order under [section 66](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451204) or [67](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451205) of the Act granting relief from a civil forfeiture order—[form 30](#DLM2439316).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2): replaced, on 27 July 2023, by [regulation 7(1)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858517) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 7(4)(aaa): inserted, on 27 July 2023, by [regulation 7(2)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858517) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Regulation 7(4)(d): revoked, on 27 July 2023, by [regulation 7(3)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858517) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
 
 <a id="DLM2474312"></a>
 
@@ -185,14 +226,14 @@ A form prescribed by these regulations is used in accordance with them even if t
 
 #### 12 Court may dispense with service
 
-(1) This regulation applies to a court hearing or determining proceedings under the [Act](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242), or to which an application under the Act has been or is to be made, if the court is satisfied, on an application made to it for the purpose,—
+(1) This regulation applies to a court hearing or determining proceedings under the Act, or to which an application under the Act has been or is to be made, if the court is satisfied, on an application made to it for the purpose,—
 
-- (a) that reasonable efforts have been made to effect service of a document under the [Act](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) by any of the modes permitted or required by or under rules of court; and
+- (a) that reasonable efforts have been made to effect service of a document under the Act by any of the modes permitted or required by or under rules of court; and
 - (b) either that the document has come to the knowledge of the person to be served or that prompt personal service of the document cannot be effected.
 
 (2) A court to which this regulation applies may, subject to any conditions it thinks fit to impose,—
 
-- (a) dispense with service of the document on any person under the [Act](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); and
+- (a) dispense with service of the document on any person under the Act; and
 - (b) give leave to the party by whom the document is required to be served to proceed as if service of the document had been effected on that person under the Act.
 
 SR 1992/167 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/167-proceeds-of-crime-regulations-1992.md)
@@ -210,8 +251,8 @@ SR 1992/167 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) For the purposes of [section 87(1)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451238) of the Act, the costs that the Official Assignee is entitled to recover, in accordance with all or any of [sections 82(1)(a)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451229), [83(1)(a), 85(a)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451231), and [86(1)(a)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451236) of the Act, in respect of the exercise or performance by the Official Assignee or any delegate of the Official Assignee of functions or powers under the Act in respect of the property are—
 
-- (a) all costs, charges, and expenses properly incurred or payable by or on behalf of the Official Assignee in connection with the exercise or performance, by the Official Assignee or any delegate of the Official Assignee, of functions or powers under the [Act](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) in respect of the property:
-- (b) for work undertaken by the Official Assignee or any Deputy Official Assignee in connection with the exercise or performance of functions or powers under the [Act](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) in respect of the property, remuneration of $230 per hour or part of an hour.
+- (a) all costs, charges, and expenses properly incurred or payable by or on behalf of the Official Assignee in connection with the exercise or performance, by the Official Assignee or any delegate of the Official Assignee, of functions or powers under the Act in respect of the property:
+- (b) for work undertaken by the Official Assignee or any Deputy Official Assignee in connection with the exercise or performance of functions or powers under the Act in respect of the property, remuneration of $230 per hour or part of an hour.
 
 (3) This regulation also applies, in accordance with [section 51(e)](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM153319) of the Terrorism Suppression Act 2002, to property that is the subject of a direction under [section 48](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451179) of that Act—
 
@@ -294,11 +335,67 @@ Signature:
 | --- |
 | \*Select one. |
 
+<a id="LMS876040"></a>
+
+### 1A On-notice application for restraining order (before type 2 assets forfeiture order)
+
+[Section 24A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544), Criminal Proceeds (Recovery) Act 2009
+
+**To** the Registrar
+
+and
+
+**To** the respondent
+
+and
+
+\***To** \[*full name of any other person who, to the applicant's knowledge, has an interest in the proposed restrained property*\]
+
+|  |
+| --- |
+| \*Omit if, to the applicant's knowledge, no other person has an interest in the proposed restrained property. |
+
+and
+
+**To** the Official Assignee
+
+###### This document notifies you that—
+
+- (1) The applicant will on \[*date*\] apply to the court for an order that the property specified in paragraph 2—
+  - (a) is not to be disposed of, or dealt with, other than as is provided for in the restraining order; and
+  - (b) is to be under the Official Assignee's custody and control.
+- (2) The property referred to in paragraph 1 is as follows: \[*specify and, if there is more than 1 item of property, number (a), (b), etc, the proposed restrained property, including the full legal description where appropriate, and including the full name of every person who, to the applicant's knowledge, has an interest in the particular property (including, if applicable, the respondent), and the nature and extent of that interest, if known*\]
+- (3) The grounds on which the order is sought are as follows:
+  - (a) when the respondent acquired the property specified in paragraph 2, the respondent was an associate of 1 or more members of or participants in an organised criminal group:
+  - (b) all or any of those members or participants have, as members of or participants in the group,—
+    - (i) been involved in significant criminal activity at any time; or
+    - (ii) unlawfully benefited from significant criminal activity at any time:
+  - (c) the respondent’s convertible legitimate property for their acquisition of the property specified in paragraph 2 would have been insufficient to enable them to acquire the property at or near reasonable market value:
+  - (d) if this application relates to a single item of property, the amount calculated in accordance with the formula set out in [section 24A(2)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544) of the Criminal Proceeds (Recovery) Act 2009 is at least the threshold amount as defined in [section 5(1)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of that Act:
+  - (e) if this application relates to more than 1 item of property, the sum of the amounts calculated in accordance with the formula set out in [section 24A(2)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544) of the Criminal Proceeds (Recovery) Act 2009 for each item of specific property is at least the threshold amount as defined in [section 5(1)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of that Act.
+- (4) The application is to be made in reliance on [sections 21](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451132) and [24A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544) of the Criminal Proceeds (Recovery) Act 2009 \[*specify any particular provision of any other enactment, principle of law, or judicial decision relied on*\].
+
+Date:
+
+Signature:
+
+(solicitor for applicant/counsel for applicant/applicant\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 1A: inserted, on 27 July 2023, by [regulation 8](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858518) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
+
 <a id="DLM2438614"></a>
 
 ### 2 Without notice application for restraining order (prior to civil forfeiture order)
 
-[Sections 22](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451133), [24](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451133), and [25](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451133), Criminal Proceeds (Recovery) Act 2009
+[Sections 22](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451133), [24](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451137), and [25](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451139), Criminal Proceeds (Recovery) Act 2009
 
 **To** the Registrar
 
@@ -357,6 +454,52 @@ Signature:
 
 - Schedule form 2: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Schedule form 2: amended, on 1 July 2014, by [regulation 4](../2014/159-criminal-proceeds-recovery-amendment-regulations-2014.md#DLM5955613) of the Criminal Proceeds (Recovery) Amendment Regulations 2014 (LI 2014/159).
+
+</details>
+
+<a id="LMS876041"></a>
+
+### 2A Without-notice application for restraining order (before type 2 assets forfeiture order)
+
+[Section 24A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544), Criminal Proceeds (Recovery) Act 2009
+
+**To** the Registrar
+
+and
+
+**To** the Official Assignee
+
+###### This document notifies you that—
+
+- (1) The applicant applies to the court for an order that the property specified in paragraph 2—
+  - (a) is not to be disposed of, or dealt with, other than as is provided for in the restraining order; and
+  - (b) is to be in the Official Assignee's custody and control.
+- (2) The property referred to in paragraph 1 is as follows: \[*specify and, if there is more than 1 item of property, number (a), (b), etc, the proposed restrained property, including the full legal description where appropriate, and including the full name of every person who, to the applicant's knowledge, has an interest in the particular property (including, if applicable, the respondent), and the nature and extent of that interest, if known*\]
+- (3) The grounds on which the order is sought are as follows:
+  - (a) when the respondent acquired the property specified in paragraph 2, the respondent was an associate of 1 or more members of or participants in an organised criminal group:
+  - (b) all or any of those members or participants have, as members of or participants in the group,—
+    - (i) been involved in significant criminal activity at any time; or
+    - (ii) unlawfully benefited from significant criminal activity at any time:
+  - (c) the respondent’s convertible legitimate property for their acquisition of the property specified in paragraph 2 would have been insufficient to enable them to acquire the property at or near reasonable market value:
+  - (d) if this application relates to a single item of property, the amount calculated in accordance with the formula set out in [section 24A(2)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544) of the Criminal Proceeds (Recovery) Act 2009 is at least the threshold amount as defined in [section 5(1)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of that Act:
+  - (e) if this application relates to more than 1 item of property, the sum of the amounts calculated in accordance with the formula set out in [section 24A(2)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544) of the Criminal Proceeds (Recovery) Act 2009 for each item of specific property is at least the threshold amount as defined in [section 5(1)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of that Act.
+- (4) The application is made in reliance on [sections 22](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451133) and [24A](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544) of the Criminal Proceeds (Recovery) Act 2009 \[*specify any other enactment, principle of law, or judicial decision relied on*\].
+
+As required by [rule 19.10(1)(e)](../2016/225-high-court-rules-2016.md#DLM6952420) of the High Court Rules 2016, I certify that this application complies with the rules.
+
+Date:
+
+Signature:
+
+(solicitor for applicant/counsel for applicant/applicant\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 2A: inserted, on 27 July 2023, by [regulation 9](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858519) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
 
 </details>
 
@@ -605,7 +748,11 @@ and
 
   - the applicant has not unlawfully benefited from the significant criminal activity to which the application or restraining order relates.
 
-  **Statement B (for a restraining order made or to be made under [section 26](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451141) of the Act)**
+  **Statement B (for a restraining order made or to be made under section 24A of the Act)**
+
+  - the applicant has not unlawfully benefited from significant criminal activity in which any persons (as members of or participants in the organised criminal group that is referred to in [section 24A(1)(a)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544)) have been involved at any time.
+
+  **Statement C (for a restraining order made or to be made under [section 26](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451141) of the Act)**
 
   - the applicant was not involved in the qualifying instrument forfeiture offence to which the application or restraining order relates.
   - (c) *Omit this paragraph if the applicant intends only to rely on either of the statements in paragraph (b).*
@@ -623,6 +770,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 6: amended, on 27 July 2023, by [regulation 10](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858520) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
 
 <a id="DLM2438647"></a>
 
@@ -980,7 +1133,7 @@ Sealed: \[*date*\]
 
 <a id="DLM2438664"></a>
 
-### 14 Application for assets forfeiture order
+### 14 Application for type 1 assets forfeiture order
 
 [Sections 43](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451172), [44](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451173), and [49](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451182), Criminal Proceeds (Recovery) Act 2009
 
@@ -1024,6 +1177,76 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 14 heading: replaced, on 27 July 2023, by [regulation 11](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858522) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
+
+<a id="LMS876049"></a>
+
+### 14A Application for type 2 assets forfeiture order
+
+[Sections 43](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451172), [44](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451173), and 50A, Criminal Proceeds (Recovery) Act 2009
+
+**To** the Registrar
+
+and
+
+**To** the respondent(s)
+
+and
+
+**To** the Official Assignee
+
+and
+
+\***To** \[*full name of any other person who, to the Commissioner's knowledge, has an interest in the proposed forfeited property*\]
+
+|  |
+| --- |
+| \*Omit if, to the Commissioner's knowledge, no other person has an interest in the proposed forfeited property. |
+
+###### This document notifies you that—
+
+- (1) The Commissioner will on \[*date*\] apply to the court for an order that—
+  - (a) the reasonable market value of the property specified in paragraph 2, as determined by the Commissioner, was,—
+    - (i) on the date on which it was acquired by the respondent, \[*specify reasonable market value as determined by the Commissioner*\]; and
+    - (ii) on the date of this application, \[*specify market value as determined by the Commissioner*\]:
+  - (b) the following property was the respondent’s convertible legitimate property for the respondent’s acquisition of the property specified in paragraph 2 (*see* section 50B of the Criminal Proceeds (Recovery) Act 2009): \[*specify the respondent’s convertible legitimate property for the respondent’s acquisition of the property specified in paragraph 2*\]
+  - (c) the value of the property described in paragraph (b), as determined by the Commissioner, at the relevant time before the respondent acquired the property specified in paragraph 2, was: \[*specify the value of the property described in paragraph (b) as determined by the Commissioner*\]
+  - (d) the following property, as determined by the Commissioner, is excluded legitimate property: \[*specify excluded legitimate property as determined by the Commissioner*\]
+  - (e) the value of the property described in paragraph (d), as determined by the Commissioner, at the relevant time before the respondent acquired the property specified in paragraph 2, was: \[*specify the value of the property described in paragraph (d) as determined by the Commissioner*\]
+  - (f) the property specified in paragraph 2—
+    - (a) vests in the Crown absolutely to the extent of the interest specified in the order; and
+    - (b) is to be in the Official Assignee's custody and control.
+- (2) The property referred to in paragraph 1 is as follows: \[*specify the proposed forfeited property, including the full legal description where appropriate, and including the full name(s) of the respondent(s) (if any) and of every person who, to the Commissioner's knowledge, has an interest in the particular property and, if known, the nature and extent of that interest*\]
+- (3) The order is sought on the grounds that—
+  - (a) when the respondent acquired the property specified in paragraph 2, the respondent was an associate of 1 or more members of or participants in an organised criminal group:
+  - (b) all or any of those members or participants have, as members of or participants in the group,—
+    - (i) been involved in significant criminal activity at any time; or
+    - (ii) unlawfully benefited from significant criminal activity at any time:
+  - (c) the respondent’s convertible legitimate property for their acquisition of the property specified in paragraph 2 would have been insufficient to enable them to acquire the property at or near reasonable market value:
+  - (d) if this application relates to a single item of property, the amount calculated in accordance with the formula set out in section 50C(4) of the Criminal Proceeds (Recovery) Act 2009 is at least the threshold amount as defined in [section 5(1)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of that Act:
+  - (e) if this application relates to more than 1 item of property, the sum of the amounts calculated in accordance with the formula set out in section 50C(4) of the Criminal Proceeds (Recovery) Act 2009 for each item of specific property is at least the threshold amount as defined in [section 5(1)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of that Act.
+- (4) The application is made in reliance on [sections 43](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451172), [44](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451173), and 50A of the Criminal Proceeds (Recovery) Act 2009 \[*specify any other enactment, principle of law, or judicial decision relied on*\].
+
+Date:
+
+Signature:
+
+(solicitor for applicant/counsel for applicant/applicant\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 14A: inserted, on 27 July 2023, by [regulation 12](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858523) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
 
 <a id="DLM2438670"></a>
 
@@ -1121,7 +1344,7 @@ Sealed: \[*date*\]
 
 <a id="DLM2438680"></a>
 
-### 18 Assets forfeiture order
+### 18 Type 1 assets forfeiture order
 
 [Sections 50](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451184) and [59(1)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451196), Criminal Proceeds (Recovery) Act 2009
 
@@ -1139,7 +1362,7 @@ and
 
 **To** the Official Assignee
 
-- (1) The application for an assets forfeiture order made by the Commissioner on \[*date*\] was determined by the Honourable Justice \[*name*\] on \[*date*\].
+- (1) The application for a type 1 assets forfeiture order made by the Commissioner on \[*date*\] was determined by the Honourable Justice \[*name*\] on \[*date*\].
 - (2) *For this paragraph select the statement that applies.*
 
 **Statement A**
@@ -1174,6 +1397,77 @@ Signature:
 | \*Select one. |
 
 Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 18 heading: replaced, on 27 July 2023, by [regulation 13(1)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858525) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Schedule form 18: amended, on 27 July 2023, by [regulation 13(2)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858525) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
+
+<a id="LMS876054"></a>
+
+### 18A Type 2 assets forfeiture order
+
+Sections 50C and [59(1)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451196), Criminal Proceeds (Recovery) Act 2009
+
+**To** the Commissioner
+
+and
+
+\***To** \[*every other party who has given an address for service and any other person affected by the order*\]
+
+|  |
+| --- |
+| \*Omit if no other parties have given an address for service and no other person is affected by the order. |
+
+and
+
+**To** the Official Assignee
+
+- (1) The application for a type 2 assets forfeiture order made by the Commissioner on \[*date*\] was determined by the Honourable Justice \[*name*\] on \[*date*\].
+- (2) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- The determination was made following a hearing held on \[*date(s)*\] at which the following people appeared: \[*list names of counsel or solicitors who represented the respective parties at the hearing and state whether any party appeared in person at the hearing*\]
+
+**Statement B**
+
+- The determination was made without a hearing.
+
+**Statement C**
+
+- The determination was made with the consent of the parties.
+- (3) As a result of the determination, the High Court made the following order:
+- The property to which this order applies—
+  - (a) vests in the Crown absolutely to the extent of the interest specified in the order; and
+  - (b) is to be in the Official Assignee's custody and control.
+
+  This order applies to the following property: \[*specify in a comprehensive list the forfeited property, with description adequate to identify each asset*\]
+
+  The interest that vests in the Crown is: \[*specify the proportion of the value of the forfeited property that remains after excluding the exempt proportion (if any) of that property*\].
+
+- (4) *Include this paragraph only if the court makes any further declarations or directions not already set out above.*
+- The court made the following declarations or directions: \[*specify and, if more than 1, number (a), (b), etc, the further declarations or directions made in accordance with [section 59(1)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451196) of the Criminal Proceeds (Recovery) Act 2009*\]
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 18A: inserted, on 27 July 2023, by [regulation 14](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858526) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
 
 <a id="DLM2438686"></a>
 
@@ -1544,7 +1838,7 @@ Sealed: \[*date*\]
 
 ### 27 Application to have respondent's effective control over property treated as interest in property
 
-[Section 58](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194), Criminal Proceeds (Recovery) Act 2009
+Section 17A, Criminal Proceeds (Recovery) Act 2009
 
 **To** the Registrar
 
@@ -1574,8 +1868,8 @@ and
 
 ###### This document notifies you that—
 
-- (1) The Commissioner will on \[*date*\] apply to the High Court for an order under [section 58](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194) of the Criminal Proceeds (Recovery) Act 2009 that the following property be treated as though \[*full name*\] had the following interest in it: \[*specify the property that the applicant seeks to have included in any profit forfeiture order and in any restraining order because of the respondent’s effective control over that property, and the respondent's interest in it*\].
-- (2) The grounds on which the order under [section 58](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194) of the Criminal Proceeds (Recovery) Act 2009 is sought are as follows:
+- (1) The Commissioner will on \[*date*\] apply to the High Court for an order under section 17A of the Criminal Proceeds (Recovery) Act 2009 that the following property be treated as though \[*full name*\] had the following interest in it: \[*specify the property that the applicant seeks to have included in any profit forfeiture order, in any restraining order, and in any type 2 assets forfeiture order because of the respondent’s effective control over that property, and the respondent's interest in it*\].
+- (2) The grounds on which the order under section 17A of the Criminal Proceeds (Recovery) Act 2009 is sought are as follows:
   - (a) the High Court will be satisfied that \[*full name*\] has effective control over the property; and
   - (b) the Court should exercise its discretion to make the order because: \[*specify and, if more than 1, number (i), (ii), etc, the reasons*\].
 - (3) This application is also made in reliance on \[*specify any other enactment, principle of law, or judicial decision relied on*\].
@@ -1590,11 +1884,20 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 27: amended, on 27 July 2023, by [regulation 15(1)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858527) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Schedule form 27 paragraph 1: amended, on 27 July 2023, by [regulation 15(2)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858527) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Schedule form 27 paragraph 1: amended, on 27 July 2023, by [regulation 15(3)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858527) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+- Schedule form 27 paragraph 2: amended, on 27 July 2023, by [regulation 15(4)](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858527) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
+
 <a id="DLM2438659"></a>
 
 ### 28 Order that respondent's effective control over property be treated as interest in property
 
-[Section 58](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451194), Criminal Proceeds (Recovery) Act 2009
+Section 17A, Criminal Proceeds (Recovery) Act 2009
 
 **To** the Commissioner
 
@@ -1637,6 +1940,12 @@ Signature:
 | \*Select one. |
 
 Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 28: amended, on 27 July 2023, by [regulation 16](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858528) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
 
 <a id="DLM2439300"></a>
 
@@ -1694,7 +2003,7 @@ and
 - *Select the paragraph(s) that apply.*
   - (a) in accordance with [section 67](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451205) of the Criminal Proceeds (Recovery) Act 2009, the applicant—
     - (i) has an interest in the following property to which the application for a civil forfeiture order relates, namely, \[*specify the property and the applicant’s interest in it in respect of which relief is sought, including whether the interest is severable and, if it is not severable, its value*\]; and
-    - (ii) has not unlawfully benefited from the significant criminal activity to which the application for a civil forfeiture order relates:
+    - (ii) has not unlawfully benefited from any significant criminal activity to which the civil forfeiture order or proposed civil forfeiture order relates:
   - (b) in accordance with [section 68](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451206) of the Criminal Proceeds (Recovery) Act 2009, having regard to all of the circumstances, undue hardship is reasonably likely to be caused to the applicant if relief is not granted:
   - (c) even though the applicant who seeks relief appeared at the hearing of the application or amended application for the civil forfeiture order or was served with that application, special reasons exist that enable the Court to grant relief in accordance with [section 62(3)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451200) of the Criminal Proceeds (Recovery) Act 2009.
 - (3) The application is made in reliance on [sections 61 to 64](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451199) of the Criminal Proceeds (Recovery) Act 2009 \[*and specify any other enactment, principle of law, or judicial decision relied on*\].
@@ -1708,6 +2017,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 29: amended, on 27 July 2023, by [regulation 17](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858529) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
 
 <a id="DLM2439316"></a>
 
@@ -1760,6 +2075,127 @@ Signature:
 | \*Select one. |
 
 Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 30: inserted, on 27 July 2023, by [regulation 18](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858530) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
+
+<a id="LMS876068"></a>
+
+### 31 Application for disclosure of source order
+
+Section 109A, Criminal Proceeds (Recovery) Act 2009
+
+**To** the Registrar
+
+**This document notifies you that—**
+
+- (1) The Commissioner will on \[*date*\] apply to the court for a disclosure of source order against the respondent named in a restraining order made by this court under [section 24](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451137) of the Criminal Proceeds (Recovery) Act 2009.
+- (2) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- The grounds on which the order is sought are that the Commissioner has reason to believe that the respondent, \[*full name*\], is residing outside New Zealand (whether temporarily or permanently) or is absent from New Zealand.
+
+**Statement B**
+
+- The grounds on which the order is sought are that the Commissioner has reason to believe that the respondent, \[*full name*\], is a corporation that is incorporated outside New Zealand (other than an overseas company that is registered under [Part 18](../../../act/public/1993/105-companies-act-1993.md#DLM322860) of the Companies Act 1993).
+- (3) The disclosure of source order is sought to require \[*full name*\] to produce the source information by \[*specify period*\] after the date on which the order is made.
+- (4) The source information (as defined in section 109A of the Criminal Proceeds (Recovery) Act 2009) sought by the Commissioner is the following information in respect of each item of property specified in the restraining order identified in paragraph 1:
+  - (a) the name of each person who the respondent knows holds, or believes may hold, an interest in the property and the nature of that interest:
+  - (b) the circumstances in which the respondent acquired the property, including—
+    - (i) how they acquired it; and
+    - (ii) the source of any funds or other property used for that acquisition:
+  - (c) if the property is tangible and movable property that the respondent acquired outside New Zealand and, after that acquisition, was brought into New Zealand,—
+    - (i) the country or place in which they acquired the property; and
+    - (ii) any countries or places through which the property transited before being moved into New Zealand:
+
+  **Include this paragraph only if the Commissioner seeks other information in accordance with section 109A(4)(d) of the Criminal Proceeds (Recovery) Act 2009**
+
+  - (d) the following information: \[*specify any additional information sought to be produced*\]
+
+  **Include this paragraph only if the Commissioner seeks any documents of a specified kind to substantiate the information referred to in paragraph (a), (b), (c), or (d), as applicable**
+
+  - (e) documents of the following kind to substantiate the information referred to in paragraph (a), (b), (c), or (d), as applicable: \[*specify the kind of documents sought to be produced*\]
+- (5) The application is made in reliance on section 109A of the Criminal Proceeds (Recovery) Act 2009 \[*specify any other enactment, principle of law, or judicial decision relied on*\].
+- (6) The evidence relied on for the purpose of this application is as follows: \[*specify all matters relevant to this application or to any thing that must be established before the order may be issued*\]
+
+Date:
+
+Signature:
+
+(solicitor for applicant/counsel for applicant/applicant\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 31: inserted, on 27 July 2023, by [regulation 18](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858530) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
+
+<a id="LMS876071"></a>
+
+### 32 Disclosure of source order
+
+Section 109A, Criminal Proceeds (Recovery) Act 2009
+
+**To** the Commissioner
+
+and
+
+**To** \[*full name of person from whom disclosure of source is sought*\]
+
+- (1) The application for a disclosure of source order made by the Commissioner on \[*date*\] was determined by the Honourable Justice \[*name*\] on \[*date*\].
+- (2) The Judge has reasonable grounds to believe that—
+  - (a) you, \[*full name of person from whom disclosure of source is sought*\]—
+    - (i) are residing outside New Zealand (whether temporarily or permanently) or are absent from New Zealand; or
+    - (ii) are a corporation that is incorporated outside New Zealand (other than an overseas company that is registered under Part 18 of the Companies Act 1993); and
+  - (b) you, \[*full name of person from whom disclosure of source is sought*\], are the respondent named in a restraining order made by this court on \[*date*\] under section 24 of the Criminal Proceeds (Recovery) Act 2009.
+- (3) \[*Full name*\] is required by this order to produce to the Commissioner or to any constable the following source information (as defined in section 109A of the Criminal Proceeds (Recovery) Act 2009) in respect of each item of property specified in the restraining order identified in paragraph 2(b):
+  - (a) the name of each person who the respondent knows holds, or believes may hold, an interest in the property and the nature of that interest:
+  - (b) the circumstances in which the respondent acquired the property, including—
+    - (i) how they acquired it; and
+    - (ii) the source of any funds or other property used for that acquisition:
+  - (c) if the property is tangible and movable property that the respondent acquired outside New Zealand and, after that acquisition, was brought into New Zealand,—
+    - (i) the country or place in which they acquired the property; and
+    - (ii) any countries or places through which the property transited before being moved into New Zealand.
+
+**Include this paragraph only if the court orders the respondent to produce other information in accordance with section 109A(4)(d) of the Criminal Proceeds (Recovery) Act 2009**
+
+- (4) \[*Full name*\] is required by this order to produce to the Commissioner or to any constable the following information: \[*specify any additional information required to be produced*\]
+
+**Include this paragraph only if the court orders the respondent to produce any documents of a specified kind to substantiate the information referred to in paragraphs 3 and 4, as applicable**
+
+- (5) \[*Full name*\] is required by this order to produce to the Commissioner or to any constable any documents of the following kind to substantiate the information referred to in paragraphs 3 and 4, as applicable: \[*specify the kind of documents required to be produced*\]
+- (6) This disclosure of source order, made under section 109A of the Criminal Proceeds (Recovery) Act 2009, requires \[*full name*\] to produce the source information by \[*date*\].
+- (7) Non-compliance with this disclosure of source order—
+  - (a) may result in a rebuttable presumption that the property subject to the restraining order referred to in paragraph 2(b) is tainted property, and may risk being forfeited under section 50 of the Criminal Proceeds (Recovery) Act 2009:
+  - (b) may be liable for an offence under section 152 of the Criminal Proceeds (Recovery) Act 2009 for failure to comply with orders:
+  - (c) is not excused on the grounds that doing so may be incriminating, in accordance with section 163 of the Criminal Proceeds (Recovery) Act 2009.
+- However, compliance with this disclosure of source order that includes any self-incriminating statement is not admissible in any civil or criminal proceedings, in accordance with section 165A of the Criminal Proceeds (Recovery) Act 2009, except for proceedings under [section 10(1)](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451116) or [152](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451363) of the Criminal Proceeds (Recovery) Act 2009, or [section 109](../../../act/public/1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961 (which relates to perjury).
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 32: inserted, on 27 July 2023, by [regulation 18](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858530) of the Criminal Proceeds (Recovery) Amendment Regulations 2023 (SL 2023/163).
+
+</details>
 
 <a id="DLM2439333"></a>
 
@@ -1919,25 +2355,29 @@ Sealed: \[*date*\]
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 October 2009.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Criminal Proceeds (Recovery) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Criminal Proceeds (Recovery) Regulations 2009 that incorporates the amendments made to the regulations so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Criminal Proceeds (Recovery) Amendment Regulations 2023](../2023/163-criminal-proceeds-recovery-amendment-regulations-2023.md#LMS858508) (SL 2023/163)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
