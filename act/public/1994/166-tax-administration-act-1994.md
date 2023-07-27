@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2023
+**Version as at:** 27 July 2023
 
 **Assent:** 20 December 1994
 
@@ -22065,7 +22065,7 @@ The due date for payment, by a member of a large multinational group, of a penal
 (1B) No person who is a trustee of a foreign trust may be convicted of an offence against subsection (1)(a) for not keeping documents required to be kept under [section 22](#DLM350462) if the person proves that—
 
 - (a) the person did not know of the requirements of [section 22](#DLM350462):
-- (b) another trustee has been appointed under [section 22(2C)](#DLM350462) as agent of the resident foreign trustees for the purposes of section 22 and the Commissioner has been notified of the appointment.
+- (b) another trustee has been appointed under [section 22(2C)](#DLM350462) as agent of the trustees for the purposes of section 22 and the Commissioner has been notified of the appointment.
 
 (1C) No person who is a trustee of a foreign exemption trust may be convicted of an offence against subsection (1)(b) for not disclosing information required to be disclosed under [section 59B](#DLM351802) or [59D](#DLM7127021) if the person proves that the person did not know of the requirements of the section.
 
@@ -28158,6 +28158,21 @@ This schedule contains the following parts:
 
 </details>
 
+<a id="LMS876133"></a>
+
+#### 25B Business, Innovation, and Employment: Registrar of Business Payment Practices
+
+[Section 18](#DLM350412) does not prevent the Commissioner disclosing information to the Registrar of Business Payment Practices for the following purposes:
+
+- (a) establishing and maintaining the register under the [Business Payment Practices Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/40-business-payment-practices-act-2023.md):
+- (b) monitoring compliance with the requirements of that Act (under which certain entities must disclose their payment practices information).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 25B: inserted, on 27 July 2023, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/40-business-payment-practices-act-2023.md) of the Business Payment Practices Act 2023 (2023 No 40).
+
+</details>
+
 <a id="LMS185634"></a>
 
 #### 26 Agencies for workplace safety
@@ -30026,6 +30041,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Business Payment Practices Act 2023 (2023 No 40): [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/40-business-payment-practices-act-2023.md)
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [Part 4](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749961)
 
