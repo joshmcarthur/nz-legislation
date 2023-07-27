@@ -9,9 +9,9 @@ assent: "2022-06-14"
 
 # Pae Ora (Healthy Futures) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2023-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2023
+**Version as at:** 27 July 2023
 
 **Assent:** 14 June 2022
 
@@ -3805,13 +3805,16 @@ In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 1: inserted, on 13 January 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792376) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2022 (SL 2022/334).
+- Schedule 4 Part 1: replaced, on 27 July 2023, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
 
 </details>
 
-| **Iwi-Māori partnership board** | **Area covered by board** |
+|  |  |
 | --- | --- |
+| **Iwi-Māori partnership board** | **Area covered by board** |
 | Te Taumata Hauora o Te Kahu o Taonui | Tai Tokerau–Tāmaki |
+| Ngaa Pou Hauora oo Taamaki Makaurau | South Auckland |
+| Te Tiratū | Waikato–Tainui |
 | Te Moana a Toi | Mataatua |
 | Tairāwhiti Toitū Te Ora | Tairāwhiti |
 | Te Taura Ora o Waiariki | Te Arawa |
@@ -3822,6 +3825,8 @@ In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student
 | Te Pae Oranga o Ruahine o Tararua | Manawatū |
 | Te Karu o te Ika Poari Hauora | Wairarapa |
 | Ātiawa Toa | Te Upoko o te Ika Greater Wellington/Hutt |
+| Te Kāhui Hauora o Te Tau Ihu | Nelson–Marlborough |
+| Te Tauraki | Ngāi Tahu |
 
 <a id="LMS813354"></a>
 
@@ -3907,6 +3912,197 @@ The Tai Tokerau–Tāmaki area consists of—
 The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 2](#LMS813367), the description in clause 2 prevails.
 
 ![Map of Tai Tokerau–Tāmaki area](30-pae-ora-healthy-futures-act-2022/taitokerausch4g1v1.jpg)
+
+<a id="LMS878641"></a>
+
+#### Ngaa Pou Hauora oo Taamaki Makaurau
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+<a id="LMS878645"></a>
+
+#### 2A Description of South Auckland area
+
+The South Auckland area consists of—
+
+- (a) the local board areas of the following:
+  - (i) Franklin Local Board:
+  - (ii) Howick Local Board:
+  - (iii) Māngere–Ōtāhuhu Local Board:
+  - (iv) Manurewa Local Board:
+  - (v) Ōtara–Papatoetoe Local Board:
+  - (vi) Papakura Local Board; and
+- (b) the following statistical area 2 geographic areas (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Statistical Area 2 2018 dataset):
+  - (i) Aka Aka:
+  - (ii) Mangatangi:
+  - (iii) Onewhero:
+  - (iv) Pokeno:
+  - (v) Pokeno Rural:
+  - (vi) Tuakau North:
+  - (vii) Tuakau Rural:
+  - (viii) Tuakau South; and
+- (c) the following meshblocks (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Meshblock 2018 dataset):
+  - (i) 843600:
+  - (ii) 843700:
+  - (iii) 843800:
+  - (iv) 843900:
+  - (v) 844000:
+  - (vi) 844300:
+  - (vii) 845800:
+  - (viii) 845900:
+  - (ix) 846101:
+  - (x) 846200:
+  - (xi) 846300:
+  - (xii) 846401:
+  - (xiii) 846402:
+  - (xiv) 846500:
+  - (xv) 4000653:
+  - (xvi) 4000654:
+  - (xvii) 4000655:
+  - (xviii) 4000656:
+  - (xix) 4000657:
+  - (xx) 4001036:
+  - (xxi) 4001037:
+  - (xxii) 4002519:
+  - (xxiii) 4010816:
+  - (xxiv) 4010817:
+  - (xxv) 4010950:
+  - (xxvi) 4010951\.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2A: inserted, on 27 July 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+<a id="LMS878647"></a>
+
+##### Map of South Auckland area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 2A](#LMS878645), the description in clause 2A prevails.
+
+![Map of South Auckland area](30-pae-ora-healthy-futures-act-2022/sthakldsch4g1v1.jpg)
+
+<a id="LMS878656"></a>
+
+#### Te Tiratū
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+<a id="LMS878659"></a>
+
+#### 2B Description of Waikato–Tainui area
+
+The Waikato–Tainui area consists of—
+
+- (a) the districts of the following territorial authorities:
+  - (i) Hamilton City Council:
+  - (ii) Hauraki District Council:
+  - (iii) Matamata–Piako District Council:
+  - (iv) Ōtorohanga District Council:
+  - (v) South Waikato District Council:
+  - (vi) Thames–Coromandel District Council:
+  - (vii) Waipa District Council:
+  - (viii) Waitomo District Council; and
+- (b) the following statistical area 2 geographic areas (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Statistical Area 2 2018 dataset):
+  - (i) Eureka–Tauwhare:
+  - (ii) Hamilton Park:
+  - (iii) Horotiu:
+  - (iv) Horsham Downs:
+  - (v) Huntly East:
+  - (vi) Huntly Rural:
+  - (vii) Huntly West:
+  - (viii) Kainui–Gordonton:
+  - (ix) Maramarua:
+  - (x) National Park:
+  - (xi) Ngapuke:
+  - (xii) Ngaruawahia Central:
+  - (xiii) Ngaruawahia North:
+  - (xiv) Ngaruawahia South:
+  - (xv) Otangiwai–Ohura:
+  - (xvi) Pukemoremore:
+  - (xvii) Raglan:
+  - (xviii) Rangiriri:
+  - (xix) Rotokauri:
+  - (xx) Tamahere North:
+  - (xxi) Tamahere South:
+  - (xxii) Taumarunui Central:
+  - (xxiii) Taumarunui East:
+  - (xxiv) Taumarunui North:
+  - (xxv) Taupiri–Lake Kainui:
+  - (xxvi) Te Kauwhata:
+  - (xxvii) Te Kowhai:
+  - (xxviii) Te Uku:
+  - (xxix) Waerenga:
+  - (xxx) Whatawhata East:
+  - (xxxi) Whatawhata West:
+  - (xxxii) Whitikahu; and
+- (c) the following meshblocks (as determined by Statistics New Zealand in the Statistical standard for geographic areas 2018 and described in the Meshblock 2018 dataset):
+  - (i) 844200:
+  - (ii) 844400:
+  - (iii) 846601:
+  - (iv) 846602:
+  - (v) 846700:
+  - (vi) 846900:
+  - (vii) 847000:
+  - (viii) 847101:
+  - (ix) 847102:
+  - (x) 847200:
+  - (xi) 849001:
+  - (xii) 849002:
+  - (xiii) 849100:
+  - (xiv) 849200:
+  - (xv) 849300:
+  - (xvi) 849400:
+  - (xvii) 849500:
+  - (xviii) 849600:
+  - (xix) 852400:
+  - (xx) 852500:
+  - (xxi) 852600:
+  - (xxii) 852700:
+  - (xxiii) 852800:
+  - (xxiv) 852900:
+  - (xxv) 853100:
+  - (xxvi) 853201:
+  - (xxvii) 853300:
+  - (xxviii) 853400:
+  - (xxix) 853500:
+  - (xxx) 853600:
+  - (xxxi) 853700\.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2B: inserted, on 27 July 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+<a id="LMS878661"></a>
+
+##### Map of Waikato–Tainui area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 2B](#LMS878659), the description in clause 2B prevails.
+
+![Map of Waikato–Tainui area](30-pae-ora-healthy-futures-act-2022/waikatosch4g1v1.jpg)
 
 <a id="LMS813369"></a>
 
@@ -4374,6 +4570,92 @@ The following map is indicative only, and if there is any inconsistency between 
 
 ![Map of Te Upoko o te Ika Greater Wellington/Hutt area](30-pae-ora-healthy-futures-act-2022/teupokosch4g11v1.jpg)
 
+<a id="LMS878664"></a>
+
+#### Te Kāhui Hauora o Te Tau Ihu
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+<a id="LMS878666"></a>
+
+#### 13 Description of Nelson–Marlborough area
+
+The Nelson–Marlborough area consists of all the lands, islands, and coasts of Te Waipounamu north of a line—
+
+- (a) commencing in the Marlborough Land District at a point on the coastline of Cloudy Bay at the south-eastern end of Big Lagoon, north-west of White Bluffs, being on the production, in a north-easterly direction, of a right line between survey mark IP2 on SO Plan 5485 (Marlborough Land District) and the Trig station on Belvedere Peak situated in the Nelson Land District; then
+- (b) proceeding by a right line in a south-westerly direction, passing through the survey mark IP2 on SO Plan 5485 (Marlborough Land District), to the Trig station on Belvedere Peak situated in the Nelson Land District, being the source of the Clarence River; then
+- (c) proceeding generally in a westerly direction along the summit of the ridge of the Spenser Mountains, passing through Waiau Pass, to the peak of Mount Mahanga; then
+- (d) proceeding generally in a northerly direction along the summit of the ridge of the Mahanga Range to the peak of Mount Misery; then
+- (e) continuing by a right line in a north-north-westerly direction to the junction of the western bank of the D’Urville River with the shore of Lake Rotoroa; then
+- (f) proceeding generally in a north-westerly direction following the south-western shore of Lake Rotoroa to the south-east corner of Gowan Bridge, at the confluence of Lake Rotoroa and the Gowan River, being at position 5934547.5 metres north and 2476179.4 metres east (NZMG); then
+- (g) proceeding by a right line in a north-north-westerly direction to the Trig station on Mount Owen; then
+- (h) continuing in a north-north-westerly direction by a right line to the Trig station on Mount Patriarch; then
+- (i) proceeding generally in a north-easterly, northerly and again north-easterly direction along the summit of the ridge of the Arthur Range to the Trig station on Mount Arthur; then
+- (j) proceeding by a right line in a north-westerly direction to the Trig station on Mount Peel; then
+- (k) proceeding generally in a north-westerly direction along the summit of the ridge of the Peel Range, passing through the Trig station on Mount Ranolf, to the Trig station on Aorere Peak; then
+- (l) proceeding by a right line in a north-westerly direction to the Trig station on Mount Gouland; then
+- (m) continuing in a north-westerly direction by a right line to Trig Station Kahurangi No. 2 at Kahurangi Point and that line produced to a point on the coastline of the Tasman Sea.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 13: inserted, on 27 July 2023, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+<a id="LMS878668"></a>
+
+##### Map of Nelson–Marlborough area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 13](#LMS878666), the description in clause 13 prevails.
+
+![Map of Nelson–Marlborough area](30-pae-ora-healthy-futures-act-2022/nelsonmarlsch4g1v1.jpg)
+
+<a id="LMS878671"></a>
+
+#### Te Tauraki
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+<a id="LMS878673"></a>
+
+#### 14 Description of Ngāi Tahu area
+
+The Ngāi Tahu area consists of the area identified as the takiwā of Ngāi Tahu Whānui in [section 5](../../private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117230) of the Te Runanga o Ngai Tahu Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 14: inserted, on 27 July 2023, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+<a id="LMS878675"></a>
+
+##### Map of Ngāi Tahu area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845859) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2023 (SL 2023/156).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 14](#LMS878673), the description in clause 14 prevails.
+
+![Map of Ngāi Tahu area](30-pae-ora-healthy-futures-act-2022/ngaitahusch4g1v1.jpg)
+
 <a id="LMS575993"></a>
 
 ## Schedule 5 Provisions applying to mortality review committees
@@ -4675,5 +4957,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Pae Ora (Iwi-Māori Partnership Boards) Order 2023](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845853) (SL 2023/156)
 
 [Pae Ora (Iwi-Māori Partnership Boards) Order 2022](../../../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md#LMS792370) (SL 2022/334)
