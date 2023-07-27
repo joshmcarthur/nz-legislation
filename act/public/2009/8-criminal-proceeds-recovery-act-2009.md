@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2023
+**Version as at:** 27 July 2023
 
 **Assent:** 21 April 2009
 
@@ -96,7 +96,12 @@ This Act comes into force on 1 December 2009.
 
 **all or part of a respondent’s property** means all or part of the property in which an identifiable respondent has an interest
 
-**assets forfeiture order** means an order made under [section 50(1)](#DLM1451184)
+**assets forfeiture order** means—
+
+- (a) a type 1 assets forfeiture order; or
+- (b) a type 2 assets forfeiture order
+
+**associate**, in relation to a member of or participant in an organised criminal group, has the meaning given to it in [section 5A](#LMS877344)
 
 **benefit** includes proceeds and property
 
@@ -105,6 +110,8 @@ This Act comes into force on 1 December 2009.
 **Commissioner** means the Commissioner of Police
 
 **convert** means, in relation to property, to change it from one form to another, whether by sale or by some other means (for example, selling a car and buying a boat with the proceeds of the sale)
+
+**convertible legitimate property** of a respondent has the meaning given to it in [section 5B](#LMS877597)
 
 **dealing with**, in relation to property,—
 
@@ -117,6 +124,8 @@ This Act comes into force on 1 December 2009.
 
 **department** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
+**disclosure of source order** means an order made under [section 109A(1)](#LMS877847)
+
 **document**—
 
 - (a) means a document in any form (including, without limitation, a document in an electronic form); and
@@ -127,6 +136,8 @@ This Act comes into force on 1 December 2009.
   - (iv) labels, markings, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
   - (v) books, maps, plans, graphs, or drawings:
   - (vi) photographs, films, negatives, tapes, or any other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+
+**exempt proportion**, in relation to specific property of a respondent, has the meaning given to it in [section 5B](#LMS877597)
 
 **financial institution** means either a person within the meaning of financial institution as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 or as defined in [section 5](35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
@@ -165,9 +176,13 @@ This Act comes into force on 1 December 2009.
 
 **lawyer** means a lawyer within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
+**legitimate property** of a respondent has the meaning given to it in [section 5B](#LMS877597)
+
 **Official Assignee** means the Official Assignee of New Zealand
 
 **organisation** means an organisation listed in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975
+
+**organised criminal group** has the meaning given to it in [section 5A](#LMS877344)
 
 **profit forfeiture order** means an order made under [section 55](#DLM1451191)
 
@@ -206,13 +221,13 @@ This Act comes into force on 1 December 2009.
 
 **restrained property** means property that is the subject of a restraining order
 
-**restraining order** means an order made under [section 24](#DLM1451137), [25](#DLM1451139), or [26](#DLM1451141)
+**restraining order** means an order made under [section 24](#DLM1451137), [24A](#LMS877544), [25](#DLM1451139), or [26](#DLM1451141)
 
 **significant criminal activity** has the meaning given to it in [section 6](#DLM1451107)
 
 **significant foreign criminal activity** has the same meaning as in [section 2(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273063) of the Mutual Assistance in Criminal Matters Act 1992
 
-**specific property** means identifiable property in relation to which there may, but need not, be a person who is an identifiable owner
+**specific property** means identifiable property in relation to which there may, but need not, be a person who is an identifiable owner (subject to [section 13](#DLM1451121))
 
 **tainted property**—
 
@@ -220,6 +235,12 @@ This Act comes into force on 1 December 2009.
   - (i) acquired as a result of significant criminal activity; or
   - (ii) directly or indirectly derived from significant criminal activity; and
 - (b) includes any property that has been acquired as a result of, or directly or indirectly derived from, more than 1 activity if at least 1 of those activities is a significant criminal activity
+
+**threshold amount**, for the purposes of [sections 6(1)(b)](#DLM1451107), [24A(1)(d) and (e)](#LMS877544), and [50C(1)(d) and (e)](#LMS877603), means $30,000 or a prescribed amount that exceeds $30,000
+
+**type 1 assets forfeiture order** means an order made under [section 50](#DLM1451184)
+
+**type 2 assets forfeiture order** means an order made under [section 50C](#LMS877603)
 
 **unlawfully benefited from significant criminal activity** has the meaning given to it in [section 7](#DLM1451109).
 
@@ -230,12 +251,98 @@ This Act comes into force on 1 December 2009.
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **assets forfeiture order**: replaced, on 27 July 2023, by [section 4(1)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) **associate**: inserted, on 27 July 2023, by [section 4(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) **convertible legitimate property**: inserted, on 27 July 2023, by [section 4(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 5(1) **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 5(1) **disclosure of source order**: inserted, on 27 July 2023, by [section 4(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) **exempt proportion**: inserted, on 27 July 2023, by [section 4(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 5(1) **financial institution**: substituted, on 17 October 2009, by [section 161(2)](35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 5(1) **instrument of crime** paragraph (b): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 5(1) **lawyer**: replaced, on 25 February 2012, by [section 4](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014307) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 5(1) **legitimate property**: inserted, on 27 July 2023, by [section 4(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) **organised criminal group**: inserted, on 27 July 2023, by [section 4(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 5(1) **prosecutor** paragraph (b)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5(1) **prosecutor** paragraph (b)(iii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5(1) **restraining order**: amended, on 27 July 2023, by [section 4(3)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) **specific property**: amended, on 27 July 2023, by [section 4(4)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) **threshold amount**: inserted, on 27 July 2023, by [section 4(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) **type 1 assets forfeiture order**: inserted, on 27 July 2023, by [section 4(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 5(1) **type 2 assets forfeiture order**: inserted, on 27 July 2023, by [section 4(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789525) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS877344"></a>
+
+#### 5A Meanings of associate and organised criminal group
+
+**Meaning of associate**
+
+(1) In this Act, unless the context otherwise requires, **associate**, in relation to a member of or participant in an organised criminal group,—
+
+- (a) means a person who—
+  - (i) is associated with the member or participant; and
+  - (ii) is not a mere acquaintance of the member or participant; and
+- (b) includes another member of or participant in the organised criminal group (whether or not a mere acquaintance of the member or participant).
+
+(2) For the purposes of subsection (1), a person is capable of being a participant in an organised criminal group whether or not the person shares the objective or objectives described in subsection (3) of the persons comprising the group.
+
+**Meaning of organised criminal group**
+
+(3) In this Act, unless the context otherwise requires, **organised criminal group** means a group of 3 or more people who have as their objective, or one of their objectives, obtaining a material benefit from significant criminal activity.
+
+(4) In subsection (3), **obtaining a material benefit from significant criminal activity** means obtaining, directly or indirectly, any privilege, pecuniary advantage, property, or other valuable consideration of any kind for—
+
+- (a) engaging in that activity; or
+- (b) doing any thing that forms part of engaging in that activity.
+
+(5) For the purposes of subsection (3), a group of persons is capable of being an organised criminal group whether or not—
+
+- (a) some of the persons in the group are subordinates or employees of others in the group; or
+- (b) only some of the people involved in the group at a particular time are involved in the planning, arrangement, or execution at that time of any particular action, activity, or transaction; or
+- (c) the membership of the group changes from time to time.
+
+1961 No 43 [ss 2(1)](../1961/43-crimes-act-1961.md#DLM327394) (definition of obtain a material benefit), [98A](../1961/43-crimes-act-1961.md#DLM328596)
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 27 July 2023, by [section 5](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789536) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS877597"></a>
+
+#### 5B Meanings of legitimate property, convertible legitimate property, and exempt proportion
+
+**Meaning of legitimate property**
+
+(1) In this Act, unless the context otherwise requires, **legitimate property** of a respondent—
+
+- (a) means all property acquired by the respondent, including—
+  - (i) any property gifted or loaned to the respondent (including money available to the respondent by way of credit); and
+  - (ii) any property acquired by the respondent through another person acting for, on behalf of, or for the benefit of the respondent; but
+- (b) does not include any property acquired as a result of, or directly or indirectly derived from, an activity that is engaged in by the respondent or any other person and is an offence.
+
+(2) For the purposes of subsection (1)(b), a person **engages in an activity that is an offence** whether or not—
+
+- (a) they have been charged with or convicted of an offence in connection with the activity; or
+- (b) they have been acquitted of an offence in connection with the activity; or
+- (c) their conviction for an offence in connection with the activity has been quashed or set aside.
+
+**Meaning of convertible legitimate property**
+
+(3) In this Act, unless the context otherwise requires, a respondent’s **convertible legitimate property**, for their acquisition of specific property,—
+
+- (a) is property that, at the relevant time before the acquisition, was the respondent’s legitimate property that they were readily able to use for the acquisition; but
+- (b) excludes any of that legitimate property that they did not use for the acquisition.
+
+**Meaning of exempt proportion**
+
+(4) In this Act, unless the context otherwise requires, **exempt proportion**, in relation to specific property of a respondent, means the proportion of the value of the specific property that they would have been able to acquire for reasonable market value if they had used only their convertible legitimate property for that acquisition.
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 27 July 2023, by [section 5](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789536) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
 </details>
 
@@ -246,7 +353,7 @@ This Act comes into force on 1 December 2009.
 (1) In this Act, unless the context otherwise requires, **significant criminal activity** means an activity engaged in by a person that if proceeded against as a criminal offence would amount to offending—
 
 - (a) that consists of, or includes, 1 or more offences punishable by a maximum term of imprisonment of 5 years or more; or
-- (b) from which property, proceeds, or benefits of a value of $30,000 or more have, directly or indirectly, been acquired or derived.
+- (b) from which property, proceeds, or benefits of a value of the threshold amount or more have, directly or indirectly, been acquired or derived.
 
 (2) A person is undertaking an activity of the kind described in subsection (1) whether or not—
 
@@ -255,6 +362,12 @@ This Act comes into force on 1 December 2009.
 - (c) the person’s conviction for an offence in connection with the activity has been quashed or set aside.
 
 (3) Any expenses or outgoings used in connection with an activity of the kind described in subsection (1) must be disregarded for the purposes of calculating the value of any property, proceeds, or benefits under subsection (1)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1)(b): amended, on 27 July 2023, by [section 6](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789537) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451109"></a>
 
@@ -354,7 +467,16 @@ Property may, but need not, be restrained property or foreign restrained propert
 
 (1) In proceedings for a restraining order or an assets forfeiture order relating to specific property, an owner of that specific property need not be identified.
 
-(2) Subsection (1) does not apply to proceedings to register a foreign restraining order.
+(2) Subsection (1) does not apply to—
+
+- (a) proceedings for an order made under [section 24A](#LMS877544) or a type 2 assets forfeiture order; or
+- (b) proceedings to register a foreign restraining order.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): replaced, on 27 July 2023, by [section 8](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789541) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451122"></a>
 
@@ -366,7 +488,15 @@ If proceedings for a forfeiture order or to register a foreign forfeiture order 
 
 #### 15 No criminal proceedings required for civil forfeiture order or in registering foreign forfeiture order
 
-The significant criminal activity or significant foreign criminal activity on which a civil forfeiture order or registration of a foreign forfeiture order in New Zealand is based does not need to be, or to have been, the subject of any criminal proceedings in New Zealand or a foreign country.
+(1) The significant criminal activity or significant foreign criminal activity on which a civil forfeiture order or registration of a foreign forfeiture order in New Zealand is based does not need to be, or to have been, the subject of any criminal proceedings in New Zealand or a foreign country.
+
+(2) In this section, the significant criminal activity on which a type 2 assets forfeiture order is to be treated as being based is significant criminal activity in which any persons (as members of or participants in the organised criminal group that is referred to in [section 50C(1)(a)](#LMS877603)) have been involved at any time.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): inserted, on 27 July 2023, by [section 9](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789542) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451124"></a>
 
@@ -379,19 +509,66 @@ The significant criminal activity or significant foreign criminal activity on wh
 
 (2) If this subsection applies, the order or application is not affected by the criminal proceedings, even if any conviction entered in those proceedings is or has been quashed or set aside.
 
+(3) In this section, significant criminal activity is to be treated as the basis for a type 2 assets forfeiture order or an application for an order of that kind if it is significant criminal activity in which any persons (as members of or participants in the organised criminal group that is referred to in [section 50C(1)(a)](#LMS877603)) have been involved at any time.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3): inserted, on 27 July 2023, by [section 10](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789543) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
 <a id="DLM1451125"></a>
 
 #### 17 Multiple forfeiture orders and foreign forfeiture orders
 
 (1) Nothing in this Act restricts a court from making 1 or more of the following types of orders in relation to the same instance of significant criminal activity:
 
-- (a) assets forfeiture orders:
+- (a) type 1 assets forfeiture orders:
 - (b) instrument forfeiture orders:
 - (c) profit forfeiture orders.
 
 (2) Subsection (1) is subject to [section 54(1)(b)](#DLM1451190).
 
 (3) Nothing in this Act restricts a court from registering 1 or more foreign forfeiture orders in New Zealand in relation to the same instance of significant foreign criminal activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1)(a): amended, on 27 July 2023, by [section 11](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789544) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="DLM1451194"></a>
+
+#### 17A Court may treat effective control over property as interest in property
+
+(1) If the High Court is satisfied that a respondent has effective control over property, the Court may, on an application made by the Commissioner, order that the property is to be treated as though the respondent had an interest in the property specified by the Court.
+
+(2) An order under subsection (1) may—
+
+- (a) be made even if the respondent has no interest in the property; and
+- (b) specify an interest that differs from the interest that the respondent has in the property.
+
+(3) Without limiting the generality of subsections (1) and (2), the Court may have regard to—
+
+- (a) shareholdings in, debentures over, or directorships of, any company that has an interest (whether direct or indirect) in the property; and
+- (b) any trust that has a relationship to the property; and
+- (c) family, domestic, and business relationships between persons having an interest in the property or in companies of the kind referred to in paragraph (a) or in trusts of the kind referred to in paragraph (b), and any other persons.
+
+(4) Property that is subject to an order under subsection (1) may be included in any restraining order, any type 2 assets forfeiture order, or any profit forfeiture order that is made against the respondent.
+
+(5) If the Commissioner applies for an order under subsection (1),—
+
+- (a) the Commissioner must, so far as it is practicable to do so, serve notice of the application on the respondent and on any person who, to the knowledge of the Commissioner, has an interest in the property; and
+- (b) the respondent and any other person who claims an interest in the property are entitled to appear and to adduce evidence at the hearing of the application.
+
+1991 No 120 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 17A (former section 58): renumbered, on 27 July 2023, by [section 27(1)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789577) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 17A(4): amended, on 27 July 2023, by [section 27(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789577) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451126"></a>
 
@@ -405,10 +582,16 @@ The significant criminal activity or significant foreign criminal activity on wh
 
 The following persons may apply for a restraining order:
 
-- (a) the Commissioner may apply for a restraining order of the kind described in [section 24](#DLM1451137) or [25](#DLM1451139) (which relate to restraining specific property or all or part of a respondent’s property):
+- (a) the Commissioner may apply for a restraining order of the kind described in [section 24](#DLM1451137), [24A](#LMS877544), or [25](#DLM1451139) (which relate to restraining specific property or all or part of a respondent’s property):
 - (b) a prosecutor may apply for a restraining order of the kind described in [section 26](#DLM1451141) (which relates to restraining an instrument of crime).
 
 1991 No 120 [s 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 18(a): amended, on 27 July 2023, by [section 12](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789545) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451129"></a>
 
@@ -426,7 +609,7 @@ An application for a restraining order must identify the following:
 
 An application for a restraining order must be made to,—
 
-- (a) in the case of an application made under [section 24](#DLM1451137) or [25](#DLM1451139), the High Court; and
+- (a) in the case of an application made under [section 24](#DLM1451137), [24A](#LMS877544), or [25](#DLM1451139), the High Court; and
 - (b) in the case of an application made under [section 26](#DLM1451141),—
   - (i) the High Court, if the offence with which the instrument of crime is associated is for a category 4 offence, or if an order has been made under [section 68](../2011/81-criminal-procedure-act-2011.md#DLM3360130) or [70](../2011/81-criminal-procedure-act-2011.md#DLM3360133) of the Criminal Procedure Act 2011 transferring the proceedings in relation to the offence to the High Court:
   - (ii) the District Court, if subparagraph (i) does not apply.
@@ -435,6 +618,7 @@ An application for a restraining order must be made to,—
 
 <details><summary>Amendment history</summary>
 
+- Section 20(a): amended, on 27 July 2023, by [section 13](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789546) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 20(b): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -486,7 +670,7 @@ An application for a restraining order must be made to,—
 
 <a id="DLM1451137"></a>
 
-#### 24 Making restraining order relating to specific property
+#### 24 Making restraining order relating to specific property that is potentially tainted
 
 (1) A court hearing an application for a restraining order relating to specific property may, if the court is satisfied it has reasonable grounds to believe that any property is tainted property, make an order that the property (**restrained property**)—
 
@@ -494,6 +678,61 @@ An application for a restraining order must be made to,—
 - (b) is to be under the Official Assignee’s custody and control.
 
 (2) A restraining order may be made under subsection (1) whether or not there is a respondent in relation to whom the restraining order relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 24 heading: amended, on 27 July 2023, by [section 14](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS821202) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS877544"></a>
+
+#### 24A Making restraining order relating to specific property of associates of certain persons connected to organised criminal group
+
+**Grounds and making of order**
+
+(1) A court hearing an application for a restraining order relating to specific property of the respondent may make an order under this section if satisfied that it has reasonable grounds to believe each of the following:
+
+- (a) when the respondent acquired the specific property, the respondent was an associate of 1 or more members of or participants in an organised criminal group:
+- (b) all or any of those members or participants have, as members of or participants in the group,—
+  - (i) been involved in significant criminal activity at any time; or
+  - (ii) unlawfully benefited from significant criminal activity at any time:
+- (c) the respondent’s convertible legitimate property for their acquisition of the specific property would have been insufficient to enable them to acquire the specific property at or near reasonable market value:
+- (d) if the application relates to a single item of specific property, the amount calculated in accordance with the formula is at least the threshold amount:
+- (e) if the application relates to more than 1 item of specific property, the sum of the amounts calculated in accordance with the formula for each item of specific property is at least the threshold amount.
+
+(2) The **formula** is—
+
+x − y
+
+where—
+
+*x* is the reasonable market value of the specific property when the application was made
+
+*y* is the value represented by the exempt proportion of the specific property when the application was made.
+
+(3) The restraining order that the court may make is an order that the property to which it applies (the **restrained property**)—
+
+- (a) is not to be disposed of, or dealt with, other than as provided for in the restraining order; and
+- (b) is to be under the Official Assignee’s custody and control.
+
+**Formal valuation not required and estimate of relevant values sufficient**
+
+(4) In an application made for the purposes of this section, the Commissioner is not required to provide the court with any formal valuation, and may provide estimates, as evidence of any of the following (the **relevant property values**):
+
+- (a) the value of any property that the Commissioner alleges is the respondent’s convertible legitimate property for the respondent’s acquisition of the specific property to which the application relates:
+- (b) the value of any property, at the relevant time before the respondent acquired the specific property, that the Commissioner alleges is excluded by paragraph (b) of the definition of convertible legitimate property in [section 5B(3)](#LMS877597):
+- (c) the reasonable market value of specific property at the following dates:
+  - (i) the date on which it was acquired by the respondent:
+  - (ii) the date of the application.
+
+(5) For the purposes of this section, the court may rely on estimates provided by the Commissioner as evidence of the relevant property values.
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 27 July 2023, by [section 15](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789553) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451139"></a>
 
@@ -602,15 +841,23 @@ An application for a restraining order must be made to,—
 
 - (a) that the applicant has an interest in the property to which the restraining order relates; and
 - (b) if the order was or is to be made under [section 24](#DLM1451137) or [25](#DLM1451139), that the applicant has not unlawfully benefited from the significant criminal activity to which the restraining order relates; and
+- (ba) if the order was or is to be made under [section 24A](#LMS877544), that the applicant has not unlawfully benefited from significant criminal activity in which any persons (as members of or participants in the organised criminal group that is referred to in section 24A(1)(a)) have been involved at any time; and
 - (c) if the order was or is to be made under [section 26](#DLM1451141), that the applicant was not involved in the qualifying instrument forfeiture offence to which the restraining order relates.
 
 (3) The court may exclude a severable interest from proposed restrained property or restrained property at, or after, the time a restraining order is made if it considers that it is in the public interest to do so, having regard to all the circumstances, including, without limitation,—
 
 - (a) any undue hardship that is reasonably likely to be caused to any person by the severable interest in property being made or having been made restrained property:
-- (b) the gravity of the significant criminal activity or qualifying instrument forfeiture offence with which the property in which the person has a severable interest is associated:
+- (b) the gravity of any significant criminal activity or the qualifying instrument forfeiture offence with which the property in which the person has a severable interest is associated:
 - (c) the likelihood that the interest will become subject to a forfeiture order.
 
 1991 No 120 [s 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2)(ba): inserted, on 27 July 2023, by [section 16(1)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789554) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 30(3)(b): amended, on 27 July 2023, by [section 16(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789554) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451152"></a>
 
@@ -907,13 +1154,19 @@ The following persons are entitled to appear and to adduce evidence at the heari
 
 1991 No 120 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
-### Application for assets forfeiture order
+### Type 1 assets forfeiture order: application and making
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 27 July 2023, by [section 17](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789556) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451182"></a>
 
-#### 49 Application for assets forfeiture order to specify proposed forfeited property, grounds, respondent (if any), and persons with interests (if known)
+#### 49 Contents of application for type 1 assets forfeiture order
 
-The Commissioner must specify the following in an application for an assets forfeiture order:
+The Commissioner must specify the following in an application for a type 1 assets forfeiture order:
 
 - (a) the property that the Commissioner alleges is tainted property; and
 - (b) the grounds for the Commissioner's belief that the property is tainted property; and
@@ -922,30 +1175,194 @@ The Commissioner must specify the following in an application for an assets forf
 
 1991 No 120 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 49 heading: replaced, on 27 July 2023, by [section 18(1)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789557) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 49: amended, on 27 July 2023, by [section 18(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789557) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
 ### Making assets forfeiture order
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 19](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789558) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451184"></a>
 
-#### 50 Making assets forfeiture order
+#### 50 Making type 1 assets forfeiture order
 
-(1) If, on an application for an assets forfeiture order, the High Court is satisfied on the balance of probabilities that specific property is tainted property, the Court must make an assets forfeiture order in respect of that specific property.
+(1) If, on an application for a type 1 assets forfeiture order, the High Court is satisfied on the balance of probabilities that specific property is tainted property, the Court must make a type 1 assets forfeiture order in respect of that specific property.
 
 (2) Subsection (1) is subject to [section 51](#DLM1451185).
 
-(3) The Court must specify in an assets forfeiture order the property to which the order applies and that the property—
+(2A) The specific property is presumed to be tainted property if the Commissioner shows, on the balance of probabilities, that the respondent was served with a disclosure of source order in relation to that property and that the respondent—
+
+- (a) failed to comply with the order; or
+- (b) in purported compliance with the order, made a statement that is false or misleading in a material particular.
+
+(2B) The presumption may be rebutted if the respondent shows, on the balance of probabilities, that—
+
+- (a) the respondent had a reasonable excuse for failing to comply with the order or for making the false or misleading statement (as the case may be); or
+- (b) the specific property is not tainted property.
+
+(2C) The presumption applies (so long as it is not rebutted) whether or not the respondent has been convicted of an offence against [section 152](#DLM1451363).
+
+(2D) The presumption does not apply if the Court is satisfied that it would not be in the interests of justice for the presumption to apply.
+
+(3) The Court must specify in a type 1 assets forfeiture order the property to which the order applies and that the property—
 
 - (a) vests in the Crown absolutely; and
 - (b) is in the custody and control of the Official Assignee.
 
-(4) Despite subsection (1), the Court may not make an assets forfeiture order in relation to property that no person has claimed an interest in, unless the Court is satisfied, on the balance of probabilities, of the following additional matters:
+(4) Despite subsection (1), the Court may not make a type 1 assets forfeiture order in relation to property that no person has claimed an interest in, unless the Court is satisfied, on the balance of probabilities, of the following additional matters:
 
 - (a) that a restraining order was earlier made in relation to the same property; and
 - (b) that the restraining order has been in place for a period of at least 1 year; and
 - (c) that the Commissioner has contacted or made all reasonable efforts to contact any person the Commissioner believes may have an interest in the property.
 
-(5) If any property that is land is vested in the Crown absolutely as a consequence of an assets forfeiture order made under subsection (3), an interest recorded on the title to the land that is not affected by the assets forfeiture order is not extinguished.
+(5) If any property that is land is vested in the Crown absolutely as a consequence of a type 1 assets forfeiture order made under subsection (3), an interest recorded on the title to the land that is not affected by the type 1 assets forfeiture order is not extinguished.
 
 1991 No 120 [ss 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 50 heading: amended, on 27 July 2023, by [section 20(1)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789559) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 50(1): amended, on 27 July 2023, by [section 20(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789559) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 50(2A): inserted, on 27 July 2023, by [section 20(3)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789559) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 50(2B): inserted, on 27 July 2023, by [section 20(3)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789559) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 50(2C): inserted, on 27 July 2023, by [section 20(3)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789559) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 50(2D): inserted, on 27 July 2023, by [section 20(3)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789559) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 50(3): amended, on 27 July 2023, by [section 20(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789559) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 50(4): amended, on 27 July 2023, by [section 20(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789559) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 50(5): amended, on 27 July 2023, by [section 20(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789559) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 50(5): amended, on 27 July 2023, by [section 20(4)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789559) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+### Type 2 assets forfeiture order: application and making
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [section 21](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789569) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS877599"></a>
+
+#### 50A Contents of application for type 2 assets forfeiture order
+
+(1) The Commissioner must specify each of the following in an application for a type 2 assets forfeiture order:
+
+- (a) the respondent:
+- (b) the specific property of the respondent to which the application relates:
+- (c) the reasonable market value of the specific property, as determined by the Commissioner, at the following dates:
+  - (i) the date on which it was acquired by the respondent:
+  - (ii) the date of the application:
+- (d) the property that the Commissioner alleges was the respondent’s convertible legitimate property for the respondent’s acquisition of the specific property (*see* [section 50B](#LMS877600)):
+- (e) the value of the alleged convertible legitimate property, as determined by the Commissioner, at the relevant time before the respondent acquired the specific property:
+- (f) the property that the Commissioner alleges is excluded legitimate property:
+- (g) the value of the alleged excluded legitimate property, as determined by the Commissioner, at the relevant time before the respondent acquired the specific property:
+- (h) any persons other than the respondent who, to the knowledge of the Commissioner, have an interest in the specific property to which the application relates.
+
+(2) In this section, **excluded legitimate property** means property of the respondent that is excluded by paragraph (b) of the definition of convertible legitimate property in [section 5B(3)](#LMS877597).
+
+<details><summary>Amendment history</summary>
+
+- Section 50A: inserted, on 27 July 2023, by [section 21](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789569) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS877600"></a>
+
+#### 50B Convertible legitimate property presumed to be property stated in application
+
+(1) For the purposes of [section 50C](#LMS877603) (including when determining the exempt proportion of specific property of the respondent), the respondent’s convertible legitimate property for their acquisition of specific property is presumed to consist of the property that the application for the type 2 assets forfeiture order states is that convertible legitimate property.
+
+(2) However, that presumption may be rebutted by the respondent to the extent that the respondent satisfies the court, on the balance of probabilities, that the respondent’s convertible legitimate property for the acquisition consisted of—
+
+- (a) some or all of the property stated in the application and other property; or
+- (b) other property not stated in the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 50B: inserted, on 27 July 2023, by [section 21](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789569) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS877603"></a>
+
+#### 50C Making type 2 assets forfeiture order
+
+(1) The High Court must make a type 2 assets forfeiture order, in respect of specific property of a respondent to which an application for the order relates, if satisfied, on the balance of probabilities, that,—
+
+- (a) when the respondent acquired the specific property, the respondent was an associate of 1 or more members of or participants in an organised criminal group; and
+- (b) all or any of those members or participants have, as members of or participants in the group,—
+  - (i) been involved in significant criminal activity at any time; or
+  - (ii) unlawfully benefited from significant criminal activity at any time; and
+- (c) the respondent’s convertible legitimate property for their acquisition of the specific property would have been insufficient to enable them to acquire the specific property at or near reasonable market value; and
+- (d) if the application relates to a single item of specific property, the amount calculated in accordance with the formula is at least the threshold amount; and
+- (e) if the application relates to more than 1 item of specific property, the sum of the amounts calculated in accordance with the formula for each item of specific property is at least the threshold amount.
+
+(2) However, the Court must not make a type 2 assets forfeiture order in respect of specific property if—
+
+- (a) the respondent satisfies the Court, on the balance of probabilities, that the specific property is not tainted property; or
+- (b) the Court is satisfied that it would not be in the interests of justice to make the order.
+
+(3) *See also* [section 51](#DLM1451185) (exclusion of respondent’s property from assets forfeiture order because of undue hardship) and [sections 61 to 69](#DLM1451199) (which relate to relief from a civil forfeiture order for persons other than a respondent).
+
+(4) The **formula** is—
+
+x − y
+
+where—
+
+*x* is the reasonable market value of the specific property when the application was made
+
+*y* is the value represented by the exempt proportion of the specific property when the application was made.
+
+<details><summary>Amendment history</summary>
+
+- Section 50C: inserted, on 27 July 2023, by [section 21](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789569) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS877605"></a>
+
+#### 50D Matters to be specified in type 2 assets forfeiture order
+
+(1) The Court must specify in a type 2 assets forfeiture order the specific property to which the order applies (the **subject property**) and that the subject property—
+
+- (a) vests in the Crown absolutely to the extent of the interest specified in the order; and
+- (b) is in the custody and control of the Official Assignee.
+
+(2) The interest that vests in the Crown is to be expressed as a proportion of the value of the subject property that remains after excluding the exempt proportion (if any) of that property.
+
+(3) To the extent that the respondent satisfies the Court, on the balance of probabilities, that a proportion of the value of the subject property is not attributable to significant criminal activity,—
+
+- (a) that proportion is to be treated as the exempt proportion for the purpose of subsection (2); and
+- (b) the definition in [section 5B(4)](#LMS877597) does not apply for that purpose.
+
+(4) The proportion of the value that is not attributable to significant criminal activity is the proportion of that value that—
+
+- (a) was not acquired by the respondent as a result of significant criminal activity engaged in by any person; and
+- (b) was not directly or indirectly derived by the respondent from significant criminal activity engaged in by any person.
+
+<details><summary>Amendment history</summary>
+
+- Section 50D: inserted, on 27 July 2023, by [section 21](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789569) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+### Exclusion from type 1 or type 2 assets forfeiture order
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [section 22](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789571) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451185"></a>
 
@@ -957,9 +1374,21 @@ The Commissioner must specify the following in an application for an assets forf
 
 - (a) the use that is ordinarily made, or was intended to be made, of the property that is, or is proposed to be, the subject of the assets forfeiture order; and
 - (b) the nature and extent of the respondent’s interest in the property; and
-- (c) the circumstances of the significant criminal activity to which the order relates.
+- (c) in the case of a type 1 assets forfeiture order, the circumstances of the significant criminal activity to which the order relates.
 
-### Application for profit forfeiture order
+<details><summary>Amendment history</summary>
+
+- Section 51(2)(c): amended, on 27 July 2023, by [section 23](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789572) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+### Profit forfeiture order: application and making
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 27 July 2023, by [section 24](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789574) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451187"></a>
 
@@ -975,6 +1404,12 @@ An application for a profit forfeiture order must—
 1991 No 120 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 ### Making profit forfeiture order
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 25](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789575) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451189"></a>
 
@@ -994,11 +1429,19 @@ An application for a profit forfeiture order must—
 (1) Before the High Court makes a profit forfeiture order, the Court must determine the maximum recoverable amount by—
 
 - (a) taking the value of the benefit determined in accordance with [section 53](#DLM1451189); and
-- (b) deducting from that the value of any property forfeited to the Crown as a result of an assets forfeiture order made in relation to the same significant criminal activity to which the profit forfeiture order relates.
+- (b) deducting from that the value of any property forfeited to the Crown as a result of a type 1 assets forfeiture order made in relation to the same significant criminal activity to which the profit forfeiture order relates.
 
 (2) In determining the value of any property under subsection (1)(b), the Court may, at its own discretion or at the request of either party to the proceedings, seek an independent valuation as to the value of the property.
 
-(3) If an assets forfeiture order relating to a determination under this section is discharged on appeal, the Court may, on application by the Commissioner, vary the maximum recoverable amount in the profit forfeiture order to reflect that there is no longer a deduction to be made on account of the assets forfeiture order.
+(3) If a type 1 assets forfeiture order relating to a determination under this section is discharged on appeal, the Court may, on application by the Commissioner, vary the maximum recoverable amount in the profit forfeiture order to reflect that there is no longer a deduction to be made on account of the type 1 assets forfeiture order.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1)(b): amended, on 27 July 2023, by [section 26(1)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789576) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 54(3): amended, on 27 July 2023, by [section 26(1)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789576) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 54(3): amended, on 27 July 2023, by [section 26(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789576) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451191"></a>
 
@@ -1047,32 +1490,6 @@ An application for a profit forfeiture order must—
 - (a) is unable to be found; or
 - (b) by reason of being outside New Zealand, is not amenable to justice.
 
-<a id="DLM1451194"></a>
-
-#### 58 Court may treat effective control over property as interest in property
-
-(1) If the High Court is satisfied that a respondent has effective control over property, the Court may, on an application made by the Commissioner, order that the property is to be treated as though the respondent had an interest in the property specified by the Court.
-
-(2) An order under subsection (1) may—
-
-- (a) be made even if the respondent has no interest in the property; and
-- (b) specify an interest that differs from the interest that the respondent has in the property.
-
-(3) Without limiting the generality of subsections (1) and (2), the Court may have regard to—
-
-- (a) shareholdings in, debentures over, or directorships of, any company that has an interest (whether direct or indirect) in the property; and
-- (b) any trust that has a relationship to the property; and
-- (c) family, domestic, and business relationships between persons having an interest in the property or in companies of the kind referred to in paragraph (a) or in trusts of the kind referred to in paragraph (b), and any other persons.
-
-(4) Property that is subject to an order under subsection (1) may be included in any profit forfeiture order and in any restraining order that is made against the respondent.
-
-(5) If the Commissioner applies for an order under subsection (1),—
-
-- (a) the Commissioner must, so far as it is practicable to do so, serve notice of the application on the respondent and on any person who, to the knowledge of the Commissioner, has an interest in the property; and
-- (b) the respondent and any other person who claims an interest in the property are entitled to appear and to adduce evidence at the hearing of the application.
-
-1991 No 120 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
-
 ### Matters associated with making civil forfeiture order
 
 <a id="DLM1451196"></a>
@@ -1100,7 +1517,7 @@ An application for a profit forfeiture order must—
 
 #### 60 Civil forfeiture order relating to land
 
-(1) Nothing in [section 50 or 55](#DLM1451184) affects the operation of [section 89](../2017/30-land-transfer-act-2017.md#DLM6731230) of the Land Transfer Act 2017 in relation to a civil forfeiture order made in respect of an estate or interest in land under that Act.
+(1) Nothing in [section 50](#DLM1451184), [50C](#LMS877603), [50D](#LMS877605), or [55](#DLM1451191) affects the operation of [section 89](../2017/30-land-transfer-act-2017.md#DLM6731230) of the Land Transfer Act 2017 in relation to a civil forfeiture order made in respect of an estate or interest in land under that Act.
 
 (2) If the High Court makes a civil forfeiture order in respect of an estate or interest in land, the order must be transmitted by the Registrar of the Court to the Registrar-General of Land or the Registrar of Deeds, as the case may be, for the purposes of registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), as the case may require.
 
@@ -1108,6 +1525,7 @@ An application for a profit forfeiture order must—
 
 <details><summary>Amendment history</summary>
 
+- Section 60(1): amended, on 27 July 2023, by [section 28](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789578) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 60(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 60(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
@@ -1178,9 +1596,17 @@ The following persons are entitled to appear and to adduce evidence at the heari
 (1) On receipt of an application for an order for relief from a civil forfeiture order under [section 61 or 62](#DLM1451199), the High Court must grant the relief that the Court considers appropriate if the applicant proves on the balance of probabilities that the applicant—
 
 - (a) has an interest, or would but for any civil forfeiture order have an interest, in the property to which the application relates; and
-- (b) has not unlawfully benefited from the significant criminal activity to which the application relates.
+- (b) has not unlawfully benefited from the following significant criminal activity:
+  - (i) in the case of a type 2 assets forfeiture order or proposed type 2 assets forfeiture order, any significant criminal activity in which any persons (as members of or participants in the organised criminal group that is referred to in [section 50C(1)(a)](#LMS877603)) have been involved at any time:
+  - (ii) in any other case, the significant criminal activity to which the civil forfeiture order or proposed civil forfeiture order relates.
 
 (2) The High Court may make an order for relief under this section at or after the time the associated civil forfeiture order is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1)(b): replaced, on 27 July 2023, by [section 29](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789579) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451205"></a>
 
@@ -1192,8 +1618,15 @@ The following persons are entitled to appear and to adduce evidence at the heari
 
 - (a) the use that is ordinarily made, or was intended to be made, of the property that is, or is proposed to be, the subject of the civil forfeiture order; and
 - (b) the nature and extent of any person’s interest in the property; and
-- (c) the degree, if any, to which the person had knowledge of the significant criminal activity to which the property relates; and
-- (d) the circumstances of the significant criminal activity to which the property or order relates.
+- (c) the degree, if any, to which the person had knowledge of any significant criminal activity to which the civil forfeiture order or proposed civil forfeiture order relates; and
+- (d) the circumstances of any significant criminal activity to which the civil forfeiture order or proposed civil forfeiture order relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2)(c): amended, on 27 July 2023, by [section 30(1)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789580) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 67(2)(d): amended, on 27 July 2023, by [section 30(2)](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789580) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451206"></a>
 
@@ -1439,12 +1872,21 @@ If an appeal by any person against the making of an instrument forfeiture order 
 - (a) may realise any asset that makes up the property that is the subject of the assets forfeiture order; but
 - (b) must, if he or she does so, hold the proceeds of realising those assets until the expiry of the specified period.
 
+(4) If the assets forfeiture order is a type 2 assets forfeiture order, the property may be disposed of only to the extent of the interest specified in the order.
+
+(5) If that interest is not severable from the property to which it relates, that property may be wholly disposed of, but—
+
+- (a) the money resulting from the disposal that is to be applied under subsection (1) is limited to the proportion of the realised amount that is equal to the proportion referred to in [section 50D(2)](#LMS877605); and
+- (b) any remaining money must be paid to the former interest holder.
+
 1991 No 120 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 82(1)(b): amended, on 24 October 2019, by [section 34](../2019/56-statutes-amendment-act-2019.md#LMS58933) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 82(1)(c): replaced, on 1 August 2012, by [section 4](../2011/35-criminal-proceeds-recovery-amendment-act-2011.md#DLM3851200) of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
+- Section 82(4): inserted, on 27 July 2023, by [section 31](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789581) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+- Section 82(5): inserted, on 27 July 2023, by [section 31](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789581) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
 </details>
 
@@ -2108,6 +2550,61 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
 - (c) that person is otherwise under any obligation (whether arising by virtue of any enactment or any rule of law or otherwise) to maintain secrecy in relation to, or not to disclose, that information.
 
 (2) If this section applies, then despite the fact that the disclosure would otherwise constitute a breach of an obligation of secrecy or non-disclosure, the disclosure by that person, of that information in accordance with this Act is not a breach of that obligation of secrecy or non-disclosure or (where applicable) of any enactment by which that obligation is imposed.
+
+### Disclosure of source orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 July 2023, by [section 33](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789596) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS877847"></a>
+
+#### 109A High Court may make disclosure of source order
+
+(1) On application by the Commissioner, the High Court may make an order (a **disclosure of source order**) requiring a respondent to whom a section 24 restraining order relates to give the Commissioner, in the prescribed form and within the period specified in the order, the source information.
+
+(2) The Commissioner cannot apply for a disclosure of source order on or after applying for a type 1 assets forfeiture order relating to the same property to which the restraining order applies.
+
+(3) The Court may make a disclosure of source order only if satisfied that there are reasonable grounds to believe that the respondent—
+
+- (a) is residing outside New Zealand (whether temporarily or permanently) or is absent from New Zealand; or
+- (b) is a corporation that is incorporated outside New Zealand (other than an overseas company that is registered under [Part 18](../1993/105-companies-act-1993.md#DLM322860) of the Companies Act 1993).
+
+(4) The **source information** is the following information relating to the respondent’s property to which the restraining order applies:
+
+- (a) the name of each person who the respondent knows holds, or believes may hold, an interest in the property and the nature of that interest:
+- (b) the circumstances in which the respondent acquired the property, including—
+  - (i) how they acquired it; and
+  - (ii) the source of any funds or other property used for that acquisition:
+- (c) if the property is tangible and movable property that the respondent acquired outside New Zealand and, after that acquisition, was brought into New Zealand,—
+  - (i) the country or place in which they acquired the property; and
+  - (ii) any countries or places through which the property transited before being moved into New Zealand:
+- (d) any other information of a kind specified in the disclosure of source order:
+- (e) any documents of a kind specified in the order to substantiate the information referred to in any of paragraphs (a) to (d).
+
+(5) The period specified in the order must not exceed the period of 2 months after the order is made unless the Court is satisfied that special circumstances exist that make a longer period appropriate.
+
+(6) The Court may,—
+
+- (a) on application by the Commissioner, vary the period specified in the order by way of a further order; or
+- (b) on application by the respondent or on the Court’s own motion, extend the period specified in the order by way of a further order.
+
+(7) The order must inform the respondent of the effect of each of the following:
+
+- (a) [section 50(2A) to (2D)](#DLM1451184) (rebuttable presumption for type 1 assets forfeiture orders):
+- (b) [section 152](#DLM1451363) (offence relating to failure to comply with orders, etc):
+- (c) [section 163](#DLM1451386) (privilege against self-incrimination no excuse):
+- (d) [section 165A](#LMS877840) (admissibility of self-incriminating statement made in response to disclosure of source order).
+
+(8) In this section, **section 24 restraining order** means an order made under [section 24](#DLM1451137).
+
+<details><summary>Amendment history</summary>
+
+- Section 109A: inserted, on 27 July 2023, by [section 33](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789596) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 ### Official Assignee’s powers
 
@@ -2784,7 +3281,7 @@ A person who claims an interest in property sought to be forfeited under a forei
 
 #### 152 Failing to comply with orders and search warrants
 
-(1) Every person commits an offence who, being a person against whom an examination order or production order is made,—
+(1) Every person commits an offence who, being a person against whom an examination order, a production order, or a disclosure of source order is made,—
 
 - (a) fails, without reasonable excuse, to comply with that order; or
 - (b) in purported compliance with the order, produces or makes available to the Commissioner a document or makes a statement which the person knows is false or misleading in a material particular.
@@ -2800,6 +3297,7 @@ A person who claims an interest in property sought to be forfeited under a forei
 
 <details><summary>Amendment history</summary>
 
+- Section 152(1): amended, on 27 July 2023, by [section 35](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789603) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 152(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3004,9 +3502,15 @@ Nothing in [sections 105](#DLM1451299) and [107](#DLM1451302) requires any of th
 
 #### 163 Privilege against self-incrimination no excuse
 
-No person is excused from answering any question, supplying any information, producing any document, or providing any explanation under [section 105](#DLM1451299) or [107](#DLM1451302) on the ground that to do so would or might incriminate or tend to incriminate that person.
+No person is excused from answering any question, supplying any information, producing any document, or providing any explanation under [section 105](#DLM1451299), [107](#DLM1451302), or [109A](#LMS877847) on the ground that to do so would or might incriminate or tend to incriminate that person.
 
 1990 No 51 [s 27](../1990/51-serious-fraud-office-act-1990.md#DLM211460)
+
+<details><summary>Amendment history</summary>
+
+- Section 163: amended, on 27 July 2023, by [section 36](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789604) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 ### Admissibility of evidence
 
@@ -3014,11 +3518,17 @@ No person is excused from answering any question, supplying any information, pro
 
 #### 164 Admissibility of evidence
 
-(1) No evidence that is lawfully obtained under [section 105](#DLM1451299) or [107](#DLM1451302) is inadmissible by reason only of the fact that it was so obtained.
+(1) No evidence that is lawfully obtained under [section 105](#DLM1451299), [107](#DLM1451302), or [109A](#LMS877847) is inadmissible by reason only of the fact that it was so obtained.
 
 (2) This section is subject to [section 165](#DLM1451389).
 
 1990 No 51 [s 26](../1990/51-serious-fraud-office-act-1990.md#DLM211459)
+
+<details><summary>Amendment history</summary>
+
+- Section 164(1): amended, on 27 July 2023, by [section 37](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789605) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451389"></a>
 
@@ -3067,6 +3577,36 @@ No person is excused from answering any question, supplying any information, pro
 <details><summary>Amendment history</summary>
 
 - Section 165: replaced, on 1 April 2023, by [section 38](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789608) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS877840"></a>
+
+#### 165A Admissibility of self-incriminating statement made in response to disclosure of source order
+
+**General**
+
+(1) Any self-incriminating statement that a person makes in response to a disclosure of source order is not admissible against the person in any civil or criminal proceedings.
+
+(2) Subsections (3) to (5) set out exceptions to subsection (1).
+
+**Exception for civil proceedings**
+
+(3) Any statement that a person makes in response to a disclosure of source order may be used in evidence against them in any civil proceedings specified in [section 10(1)](#DLM1451116).
+
+**Exceptions for prosecution for offences against section 152**
+
+(4) Any statement that the person makes in relation to their failure to provide information that the order requires them to provide may be used in evidence against them in any prosecution for an offence against [section 152](#DLM1451363) arising from that failure.
+
+(5) Any false or misleading statement that the person makes in response to the order may be used in evidence against them in any prosecution for an offence against [section 152](#DLM1451363) arising from making that statement.
+
+**Definition of false or misleading statement**
+
+(6) In this section, **false or misleading statement** means a statement that is false or misleading in a material particular.
+
+<details><summary>Amendment history</summary>
+
+- Section 165A: inserted, on 27 July 2023, by [section 39](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789610) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
 </details>
 
@@ -3198,6 +3738,7 @@ Despite [section 171](#DLM1451400), the Proceeds of Crime Act 1991 continues in 
 
 - (a) prescribing applications, notices, and other documents for the purposes of this Act and requiring their use:
 - (b) prescribing forms for the purposes of this Act and requiring their use:
+- (ba) prescribing an amount for the purposes of the definition of threshold amount in [section 5(1)](#DLM1451012):
 - (c) providing for the service of notices and other documents under this Act to be dispensed with in such circumstances as are specified in the regulations:
 - (d) providing for the creation of charges in respect of property to which any profit forfeiture order applies, specifying the priority of any such charge in relation to any other encumbrances and the circumstances in which a charge ceases to have effect, and providing for any other related matters:
 - (e) prescribing or providing for the costs recoverable by the Official Assignee under [section 87](#DLM1451238):
@@ -3220,6 +3761,7 @@ Despite [section 171](#DLM1451400), the Proceeds of Crime Act 1991 continues in 
 
 <details><summary>Amendment history</summary>
 
+- Section 173(1)(ba): inserted, on 27 July 2023, by [section 41](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789611) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 - Section 173(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -3244,314 +3786,455 @@ Despite [section 171](#DLM1451400), the Proceeds of Crime Act 1991 continues in 
 
 ### Subpart 10 Consequential amendments to other enactments
 
+<details><summary>Amendment history</summary>
+
+- Subpart 10: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
 ### Amendments to Crimes Act 1961
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451408"></a>
 
 #### 175 Amendments to Crimes Act 1961
 
-[Sections 176 to 178](#DLM1451409) amend the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
-
 2009-12-01
 
 [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
+
+<details><summary>Amendment history</summary>
+
+- Section 175: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451409"></a>
 
 #### 176 Defence of enforcement of enactment
 
-[Section 244(b)](../1961/43-crimes-act-1961.md#DLM330403) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 176: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451410"></a>
 
 #### 177 Destruction of relevant records made by use of interception device
 
-[Section 312J](../1961/43-crimes-act-1961.md#DLM330985) is amended by inserting the following subsection after subsection (1):
+<details><summary>Amendment history</summary>
 
-> (1A) In subsection (1), **proceedings** includes proceedings under sections 142A to 142Q of the Sentencing Act 2002 and any proceedings under the Criminal Proceeds (Recovery) Act 2009.
+- Section 177: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451412"></a>
 
 #### 178 Restriction on admissibility of evidence of private communications lawfully intercepted
 
-[Section 312N](../1961/43-crimes-act-1961.md#DLM330998) is amended by repealing paragraph (i) and substituting the following paragraphs:
+<details><summary>Amendment history</summary>
 
-> - (i) offences of 2 or more of those kinds specified in paragraphs (a) to (h); or
-> - (j) an offence specified in paragraphs (a) to (h) and the evidence is relevant to a proceeding under the Criminal Proceeds (Recovery) Act 2009 or a proceeding under sections 142A to 142Q of the Sentencing Act 2002.
+- Section 178: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Customs and Excise Act 1996
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451414"></a>
 
 #### 179 Amendments to Customs and Excise Act 1996
 
-[Sections 180 to 182](#DLM1451415) amend the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
-
 2009-12-01
 
 [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 179: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451415"></a>
 
 #### 180 Detention of goods suspected to be tainted property
 
-(1) [Section 166A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is amended by omitting the heading and substituting the following heading: “**Detention of goods suspected to be instrument of crime or tainted property**”.
+<details><summary>Amendment history</summary>
 
-(2) [Section 166A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is amended by repealing paragraph (c) and substituting the following paragraph:
+- Section 180: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
-> - (c) he or she has good cause to suspect that the goods are an instrument of crime or tainted property (as those terms are defined in section 5(1) of the Criminal Proceeds (Recovery) Act 2009).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451416"></a>
 
 #### 181 Further provisions about detention under section 166A
 
-[Section 166C(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 181: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451417"></a>
 
 #### 182 Return of goods detained under section 166A
 
-[Section 166D(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is amended by repealing paragraph (a) and substituting the following paragraph:
+<details><summary>Amendment history</summary>
 
-> - (a) an information is laid in respect of the relevant qualifying instrument forfeiture offence (as defined in section 5(1) of the Criminal Proceeds (Recovery) Act 2009); or
+- Section 182: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Evidence Act 2006
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451422"></a>
 
 #### 183 Amendment to Evidence Act 2006
 
-[Section 184](#DLM1451423) amends the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462).
-
 2009-12-01
 
 [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462)
+
+<details><summary>Amendment history</summary>
+
+- Section 183: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451423"></a>
 
 #### 184 Undercover police officers
 
-[Section 108](../2006/69-evidence-act-2006.md#DLM393943) is amended by adding the following subsection:
+<details><summary>Amendment history</summary>
 
-> (6) This section also applies, with any necessary modifications, in any case where a person is being, or is to be, proceeded against under—
->
-> - (a) the Criminal Proceeds (Recovery) Act 2009; or
-> - (b) sections 142A to 142Q of the Sentencing Act 2002.
+- Section 184: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Financial Transactions Reporting Act 1996
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451425"></a>
 
 #### 185 Amendments to Financial Transactions Reporting Act 1996
 
-[Sections 186 to 195](#DLM1451426) amend the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
-
 2009-12-01
 
 [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 185: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451426"></a>
 
 #### 186 Title amended
 
-The Long Title is amended by omitting “**Proceeds of Crime Act 1991**” and substituting “**Criminal Proceeds (Recovery) Act 2009**”.
+<details><summary>Amendment history</summary>
+
+- Section 186: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451427"></a>
 
 #### 187 Verification of identity where money laundering or proceeds of crime suspected
 
-(1) The heading to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by omitting “**proceeds of crime**” and substituting “**proceeds of significant criminal activity**”.
+<details><summary>Amendment history</summary>
 
-(2) [Section 11(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+- Section 187: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451428"></a>
 
 #### 188 Offences
 
-[Section 13(1)(j)(ii)(B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 188: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451429"></a>
 
 #### 189 Financial institutions to report suspicious transactions
 
-[Section 15(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 189: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451430"></a>
 
 #### 190 Auditors may report suspicious transactions
 
-[Section 16(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 190: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451431"></a>
 
 #### 191 Protection of identity of persons making suspicious transaction reports
 
-(1) [Section 21(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
 
-(2) [Section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by repealing paragraphs (c) and (d) and substituting the following paragraphs:
+- Section 191: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
-> - (c) any activity relating to an application for a restraining order, assets forfeiture order, or profit forfeiture order under the Criminal Proceeds (Recovery) Act 2009:
-> - (d) any activity relating to the making of an instrument forfeiture order under section 142N of the Sentencing Act 2002:
-> - (e) the administration of the Mutual Assistance in Criminal Matters Act 1992.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451432"></a>
 
 #### 192 Offences
 
-[Section 22(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 192: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451433"></a>
 
 #### 193 Commissioner to issue guidelines relating to reporting of suspicious transactions
 
-[Section 24(1)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 193: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451434"></a>
 
 #### 194 Application of Privacy Act 1993
 
-(1) [Section 28(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
 
-(2) [Section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by repealing paragraphs (d) and (e) and substituting the following paragraphs:
+- Section 194: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
-> - (d) any activity relating to an application for a restraining order, assets forfeiture order, or profit forfeiture order under the Criminal Proceeds (Recovery) Act 2009:
-> - (e) any activity relating to the making of an instrument forfeiture order under section 142N of the Sentencing Act 2002:
-> - (f) the administration of the Mutual Assistance in Criminal Matters Act 1992.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451435"></a>
 
 #### 195 Application of Privacy Act 1993
 
-(1) [Section 43(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
 
-(2) [Section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) is amended by repealing paragraphs (c) and (d) and substituting the following paragraphs:
+- Section 195: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
-> - (c) any activity relating to an application for a restraining order, assets forfeiture order, or profit forfeiture order under the Criminal Proceeds (Recovery) Act 2009:
-> - (d) any activity relating to the making of an instrument forfeiture order under section 142N of the Sentencing Act 2002:
-> - (e) the administration of the Mutual Assistance in Criminal Matters Act 1992.
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to International Crimes and International Criminal Court Act 2000
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451437"></a>
 
 #### 196 Amendments to International Crimes and International Criminal Court Act 2000
 
-[Sections 197 to 201](#DLM1451438) amend the [International Crimes and International Criminal Court Act 2000](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63090).
-
 2009-12-01
 
 [International Crimes and International Criminal Court Act 2000](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63090)
+
+<details><summary>Amendment history</summary>
+
+- Section 196: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451438"></a>
 
 #### 197 Interpretation
 
-(1) Paragraph (b) of the definition of **forfeiture order** in [section 4](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63098) is amended by omitting “pecuniary penalty order” and substituting “profit forfeiture order”.
+<details><summary>Amendment history</summary>
 
-(2) The definition of **tainted property** in [section 4](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63098) is repealed and the following definition substituted:
+- Section 197: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
-> **tainted property**, in relation to an international crime, means any—
->
-> - (a) instrument of crime as defined in section 5(1) of the Criminal Proceeds (Recovery) Act 2009; or
-> - (b) tainted property as defined in section 5(1) of the Criminal Proceeds (Recovery) Act 2009.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451443"></a>
 
 #### 198 Attorney-General may authorise measures
 
-[Section 112(1)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64916) is repealed and the following subsection substituted:
+<details><summary>Amendment history</summary>
 
-> (1) If the Attorney-General gives authority for the request for assistance in identifying, tracing and freezing, or seizing tainted property to proceed, the Attorney-General may authorise the appropriate New Zealand authority to apply for 1 or more of the following orders or warrants:
->
-> - (a) a search warrant under section 101 or 102 of the Criminal Proceeds (Recovery) Act 2009:
-> - (b) any restraining order made under the Criminal Proceeds (Recovery) Act 2009:
-> - (c) a production order under section 104 of the Criminal Proceeds (Recovery) Act 2009.
+- Section 198: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451444"></a>
 
 #### 199 Method of registration of order
 
-[Section 128(3)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64941) and (4) are amended by omitting “Proceeds of Crimes Act 1991” and substituting in each case “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 199: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451445"></a>
 
 #### 200 New sections 130 and 131 substituted
 
-[Sections 130 and 131](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64943) are repealed and the following sections substituted:
+<details><summary>Amendment history</summary>
 
-> #### 130 Effect of registration of order
->
-> (1) A forfeiture order registered under section 128 has effect and may be enforced as if it were a profit forfeiture order—
->
-> - (a) made by the High Court under the Criminal Proceeds (Recovery) Act 2009; and
-> - (b) entered on the date of registration.
->
-> (2) Subsection (1) applies subject to sections 132 and 133.
->
-> (3) If a forfeiture order is registered under section 128,—
->
-> - (a) subpart 3 of Part 2 of the Criminal Proceeds (Recovery) Act 2009 so far as is applicable and with any necessary modifications, and except to the extent that this Act provides otherwise, applies in relation to the order; and
-> - (b) the property must be disposed of, or otherwise dealt with, in accordance with the order of, or directions given by, the ICC and the Attorney-General may give such directions as may be necessary to give effect to that order or those directions; and
-> - (c) if, for any reason, the Attorney-General is not able to dispose of the property in accordance with the ICC’s order or directions, the Attorney-General may, after consulting with the ICC, arrange for the property to be transferred to the person in whom it was vested immediately before the forfeiture order was made.
->
-> (4) A restraining order registered in accordance with section 112(2) has effect, and may be enforced, as if it were a restraining order—
->
-> - (a) made under the Criminal Proceeds (Recovery) Act 2009; and
-> - (b) entered on the date of registration.
->
-> #### 131 Forfeiture order may be treated as profit forfeiture order
->
-> (1) If the Attorney-General is unable to give effect to a forfeiture order, the Attorney-General must take measures to recover—
->
-> - (a) the value specified by the ICC as the value of the tainted property ordered by the ICC to be forfeited; or
-> - (b) if the ICC has not specified the value of the tainted property, the value that, in the opinion of the Attorney-General, is the value of the tainted property ordered by the ICC to be forfeited.
->
-> (2) In a case to which subsection (1) applies, the forfeiture order is to be treated as a profit forfeiture order for the equivalent amount and may be enforced accordingly as if it were a profit forfeiture order—
->
-> - (a) made by the High Court under the Criminal Proceeds (Recovery) Act 2009; and
-> - (b) entered on the date of registration.
+- Section 200: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451448"></a>
 
 #### 201 Cancellation of registration order
 
-[Section 134(4)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64947) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 201: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to International War Crimes Tribunals Act 1995
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451450"></a>
 
 #### 202 Amendments to International War Crimes Tribunals Act 1995
 
-[Sections 203 to 205](#DLM1451451) amend the [International War Crimes Tribunals Act 1995](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015).
-
 2009-12-01
 
 [International War Crimes Tribunals Act 1995](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015)
+
+<details><summary>Amendment history</summary>
+
+- Section 202: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451451"></a>
 
 #### 203 New section 43 substituted
 
-[Section 43](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365922) is repealed and the following section substituted:
+<details><summary>Amendment history</summary>
 
-> #### 43 Effect of registration of order
->
-> Subject to sections 44 to 47, a forfeiture order registered in accordance with section 42 has effect and may be enforced as if it were a profit forfeiture order made by the High Court under the Criminal Proceeds (Recovery) Act 2009 and entered on the date of registration.
+- Section 203: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451453"></a>
 
 #### 204 Registered forfeiture orders
 
-[Section 44](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365923) is amended by repealing paragraph (a) and substituting the following paragraph:
+<details><summary>Amendment history</summary>
 
-> - (a) subpart 3 of Part 2 of the Criminal Proceeds (Recovery) Act 2009 so far as is applicable and with any necessary modifications, and except to the extent that this Act provides otherwise, applies in relation to the order; and
+- Section 204: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451454"></a>
 
 #### 205 Cancellation of registration of forfeiture order
 
-[Section 47(4)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365926) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 205: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Judicature Act 1908
 
@@ -3591,200 +4274,279 @@ The Long Title is amended by omitting “**Proceeds of Crime Act 1991**” and s
 
 ### Amendments to Legal Services Act 2000
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
 <a id="DLM1451459"></a>
 
 #### 208 Amendments to Legal Services Act 2000
-
-[Sections 209 and 210](#DLM1451460) amend the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md).
 
 2009-12-01
 
 [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 208: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM1451460"></a>
 
 #### 209 When legal aid may be granted: civil matters
 
-[Section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) is amended by adding the following subsections:
+<details><summary>Amendment history</summary>
 
-> (11) The Agency may grant legal aid to an applicant in respect of a civil proceeding under the Criminal Proceeds (Recovery) Act 2009 if the Agency considers that the interests of justice require that the applicant be granted legal aid.
->
-> (12) In considering whether or not the interests of justice require that an applicant be granted legal aid under subsection (7), the Agency must have regard to—
->
-> - (a) whether there are any serious consequences for the applicant if legal aid is not granted; and
-> - (b) whether there are any complex factual, legal, or evidential matters in the proceeding that require the applicant to be legally represented.
->
-> (13) Subsections (3) and (4) do not apply to an application for legal aid in respect of a civil proceeding under the Criminal Proceeds (Recovery) Act 2009.
+- Section 209: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451461"></a>
 
 #### 210 Schedule 1 amended
 
-[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) is amended by repealing clause 3(1)(f) and substituting the following paragraphs:
+<details><summary>Amendment history</summary>
 
-> - (f) the value of the subject matter of the proceedings, unless the Agency determines a proportion of that value that should be included in the assessment of the person’s total assets:
-> - (g) the value of any property that is the subject of a restraining order under the Criminal Proceeds (Recovery) Act 2009.
+- Section 210: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Misuse of Drugs Act 1975
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451463"></a>
 
 #### 211 Amendment to Misuse of Drugs Act 1975
 
-[Section 212](#DLM1451464) amends the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
-
 2009-12-01
 
 [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)
+
+<details><summary>Amendment history</summary>
+
+- Section 211: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451464"></a>
 
 #### 212 Laundering proceeds of drug offences
 
-[Section 12B(6)(b)](../1975/116-misuse-of-drugs-act-1975.md#DLM436285) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 212: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Summary Proceedings Act 1957
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451466"></a>
 
 #### 213 Amendment to Summary Proceedings Act 1957
 
-[Section 214](#DLM1451467) amends the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
-
 2009-12-01
 
 [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+<details><summary>Amendment history</summary>
+
+- Section 213: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451467"></a>
 
 #### 214 Part 2 of Schedule 1 amended
 
-(1) Part 2 of [Schedule 1](../1957/87-summary-proceedings-act-1957.md#DLM314307) is amended by omitting the item relating to the Proceeds of Crime Act 1991.
+<details><summary>Amendment history</summary>
 
-(2) Part 2 of [Schedule 1](../1957/87-summary-proceedings-act-1957.md#DLM314307) is amended by inserting the following item after the item relating to the Criminal Investigations (Bodily Samples) Act 1995:
+- Section 214: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
-|  |  |  |
-| --- | --- | --- |
-| Criminal Proceeds (Recovery) Act 2009 | 150 | Contravention of restraining orders or foreign restraining orders |
-|  | 151 | Contravention of forfeiture orders or foreign forfeiture orders |
-|  | 152 | Failing to comply with orders and search warrants |
-|  | 154 | Offence to disclose existence or operation of search order |
-|  | 155 | Offence of obstruction |
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Tax Administration Act 1994
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451471"></a>
 
 #### 215 Amendments to Tax Administration Act 1994
 
-[Sections 216 and 217](#DLM1451473) amend the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
-
 2009-12-01
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+
+<details><summary>Amendment history</summary>
+
+- Section 215: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451473"></a>
 
 #### 216 Officers to maintain secrecy
 
-[Section 81(4)](../1994/166-tax-administration-act-1994.md#DLM352409) is amended by inserting the following paragraph after paragraph (gb):
+<details><summary>Amendment history</summary>
 
-> - (gc) communicating to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)(b) of that section:
+- Section 216: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451474"></a>
 
 #### 217 Further secrecy requirements
 
-(1) [Section 87(4)](../1994/166-tax-administration-act-1994.md#DLM353116) is amended by inserting the following paragraph after paragraph (db):
+<details><summary>Amendment history</summary>
 
-> - (dc) where it is given to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009), be kept by the Commissioner as a permanent record:
+- Section 217: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
 
-(2) [Section 87(5)(a)(i)](../1994/166-tax-administration-act-1994.md#DLM353116) is amended by inserting “(gc),” after “(gb),”.
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Terrorism Suppression Act 2002
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
 
 <a id="DLM1451476"></a>
 
 #### 218 Amendments to Terrorism Suppression Act 2002
 
-[Sections 219 to 225](#DLM1451477) amend the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490).
-
 2009-12-01
 
 [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490)
+
+<details><summary>Amendment history</summary>
+
+- Section 218: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451477"></a>
 
 #### 219 Prohibition on dealing with property of, or derived or generated from property of, terrorist and associated entities
 
-[Section 9(3)(b)](../2002/34-terrorism-suppression-act-2002.md#DLM152713) is amended by omitting “section 50 of the Proceeds of Crime Act 1991” and substituting “section 80 of the Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 219: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451478"></a>
 
 #### 220 Further provisions about detention under section 47A
 
-[Section 47C(5)(d)](../2002/34-terrorism-suppression-act-2002.md#DLM153305) is amended by omitting “Proceeds of Crime Act 1991”, and substituting “Criminal Proceeds (Recovery) Act 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 220: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451479"></a>
 
 #### 221 Variation, revocation, or expiry of direction
 
-[Section 50(3)(b)](../2002/34-terrorism-suppression-act-2002.md#DLM153318) is repealed and the following paragraph substituted:
+<details><summary>Amendment history</summary>
 
-> - (b) on a forfeiture order being made under section 55 in relation to the property concerned, in which case section 85 of the Criminal Proceeds (Recovery) Act 2009 (as modified and applied by section 57(b) of this Act) applies.
+- Section 221: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451480"></a>
 
 #### 222 New section 51 substituted
 
-[Section 51](../2002/34-terrorism-suppression-act-2002.md#DLM153319) is repealed and the following section substituted:
+<details><summary>Amendment history</summary>
 
-> #### 51 Further provisions on management of property subject to section 9
->
-> The following sections of the Criminal Proceeds (Recovery) Act 2009 apply, with the following (and any other necessary) modifications, to property that is the subject of a direction under section 48, as if the direction were a restraining order under that Act:
->
-> - (a) section 27 (which relates to the registration of restraining orders):
-> - (b) section 32 (which relates to applications for orders that certain dispositions or dealings be set aside, except that the applications must be made by the Attorney-General):
-> - (c) section 80 (which relates to powers of the Official Assignee to preserve the value of property):
-> - (d) section 81 (which relates to the Official Assignee’s liability for payment of rates, etc, on the property):
-> - (e) section 87 (which relates to costs recoverable by the Official Assignee, and any regulations made under that Act for the purposes of that section apply, with any necessary modifications, accordingly):
-> - (f) sections 88 to 90 (which relate to the Official Assignee making and revoking delegations, except that the delegations must relate only to functions and powers of the Official Assignee under this Act):
-> - (g) section 150 (which makes it an offence to dispose of or deal with the property in contravention of a restraining order, knowing that the restraining order has been made in respect of the property):
-> - (h) section 157 (which relates to an indemnity for enforcement officers, except that the indemnity must relate only to the exercise or performance, or purported exercise or performance, or omission to exercise or perform, functions and powers of the Official Assignee under this Act).
+- Section 222: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451482"></a>
 
 #### 223 New section 57 substituted
 
-[Section 57](../2002/34-terrorism-suppression-act-2002.md#DLM153326) is repealed and the following section substituted:
+<details><summary>Amendment history</summary>
 
-> #### 57 Further provisions relating to orders under section 55
->
-> The following sections of the Criminal Proceeds (Recovery) Act 2009 and the Sentencing Act 2002 apply, with the following (and all other necessary) modifications, to the making, effect, operation, and discharge of an order under section 55, as if the order were an instrument forfeiture order under section 142N of the Sentencing Act 2002:
->
-> - (a) sections 70, 72, and 73 of the Criminal Proceeds (Recovery) Act 2009 (which relate to the effect of the order) except that—
->   - (i) the reference in section 73(2) to the Official Assignee must be read as a reference to the Attorney-General, and the property may be disposed of or otherwise dealt with in accordance with any direction of the Attorney-General; and
->   - (ii) references in section 73 to an instrument forfeiture order must be read as reference to an order under section 35(2) or section 55 of this Act:
-> - (b) section 85 of the Criminal Proceeds (Recovery) Act 2009 (which relates to the Official Assignee discharging the order), except that the relevant appeal period in relation to the making of an order under section 35(2) or section 55 of this Act means the period ending—
->   - (i) when the time for bringing an appeal against the decision of the Court expires, if no such appeal has been brought; or
->   - (ii) if an appeal against the decision of the Court has been brought, when the appeal is finally determined or withdrawn, whichever occurs first:
-> - (c) section 142N(3)(a), (4), and (5) of the Sentencing Act 2002 (which relate to the terms of the order and to any directions that are necessary and convenient for giving effect to it).
+- Section 223: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451484"></a>
 
 #### 224 New section 71 substituted
 
-[Section 71](../2002/34-terrorism-suppression-act-2002.md#DLM153360) is repealed and the following section substituted:
+<details><summary>Amendment history</summary>
 
-> #### 71 Criminal Proceeds (Recovery) Act 2009 not affected
->
-> Nothing in this Act affects the Criminal Proceeds (Recovery) Act 2009.
+- Section 224: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451486"></a>
 
 #### 225 Section 81 repealed
 
-[Section 81](../2002/34-terrorism-suppression-act-2002.md#DLM2456111) is repealed.
+<details><summary>Amendment history</summary>
+
+- Section 225: repealed, on 27 July 2023, by [section 42](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789612) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS827708"></a>
 
