@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2023-07-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 July 2023
+**Version as at:** 27 July 2023
 
 Silvia Cartwright, Governor-General
 
@@ -595,37 +595,33 @@ In [regulations 13 to 25](#DLM341906), a reference to a numbered clause is a ref
 
 <a id="DLM341919"></a>
 
-#### 18 Cancellation of water areas acquisition notice
+#### 18 Manner of cancelling water areas acquisition notice
 
 **When regulation applies**
 
 (1) This regulation applies if a water areas acquisition notice for a fresh or seawater area—
 
-- (a) may be cancelled under [clause 15(1)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491), because the owner of the fresh or seawater interest receives from the Crown a notice, given under [clause 4](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623479)or [5](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623480), that the Crown has decided not to acquire the fresh or seawater area; or
+- (a) may be cancelled under [clause 15(1)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491), because the owner of the fresh or seawater interest receives from the Crown a notice, given under [clause 4](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623479) or [5](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623480), that the Crown has decided not to acquire the fresh or seawater area; or
 - (b) may be cancelled under [clause 15(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491), and the owner of the fresh or seawater interest receives from the Crown a notice that the water areas acquisition notice has expired under [clause 14](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623490); or
-- (c) may be cancelled under [clause 15(1)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491), and the owner of the land against which the water areas acquisition notice is registered receives from the Crown a notice that a record of title for that land does not contain any fresh or seawater areas.
+- (c) may be cancelled under [clause 15(1)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491), and the owner of the land against which the water areas acquisition notice is registered receives from the Crown a notice that a record of title for that land does not contain any fresh or seawater areas; or
+- (d) may be cancelled under [regulation 20(2A)](#DLM341922), because a water areas covenant has been registered on the fresh or seawater interest owner’s title.
 
-**Who must lodge instrument cancelling notice, when, and how**
+**Who must lodge instrument cancelling notice and how instrument must be lodged**
 
-(2) Lodging an instrument cancelling a water areas acquisition notice with the Registrar must be done, for the purposes of [clause 15(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491),—
+(2) Lodging an instrument cancelling a water areas acquisition notice with the Registrar must be done, for the purposes of [clause 15(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491), by—
 
-- (a) by an owner who receives a notice mentioned in subclause (1)(a), (b), or (c) of this regulation; and
-- (b) as soon as is reasonably practicable after the owner receives the notice mentioned in subclause (1)(a), (b), or (c) of this regulation.
+- (a) the owner mentioned in subclause (1)(a), (b), (c), or (d) of this regulation; or
+- (b) the Crown.
 
-(3) However, lodging an instrument cancelling a water areas acquisition notice with the Registrar must be done, for the purposes of [clause 15(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491), by the Crown, if the Crown is satisfied that—
+(3) The instrument must meet all requirements (for example, all applicable certification requirements) in the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) or [Land Transfer Regulations 2018](../2018/193-land-transfer-regulations-2018.md#LMS48705) for, and for lodging or registering, a discharge instrument.
 
-- (a) an owner has received a notice mentioned in subclause (1)(a), (b), or (c) of this regulation, but has not complied, and is unlikely to comply, with subclause (2) of this regulation; and
-- (b) it is in the public interest for the Crown to lodge an instrument cancelling the notice.
+**Regulation does not affect Registrar’s duty to cancel notice on vesting**
 
-(4) The instrument must meet all requirements (for example, all applicable certification requirements) in the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) or [Land Transfer Regulations 2018](../2018/193-land-transfer-regulations-2018.md#LMS48705) for, and for lodging or registering, a discharge instrument.
-
-**Regulation does not affect Registrar’s duty to cancel notice on acquisition**
-
-(5) This regulation does not affect [clause 7(5)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623482).
+(4) This regulation does not affect [clause 7(5)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623482).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Regulation 18: replaced, on 27 July 2023, by [regulation 4](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857154) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 
 </details>
 
@@ -659,6 +655,10 @@ In [regulations 13 to 25](#DLM341906), a reference to a numbered clause is a ref
 
 (2) Registration of a water areas covenant against the adjacent title, under [clause 20(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499), is done by the covenant being lodged, by the owner or the Crown, with the Registrar for registration.
 
+**Cancellation of water areas acquisition notice**
+
+(2A) Once a water areas covenant has been registered on the title, a water areas acquisition notice on that title may be cancelled (*see* [regulation 18](#DLM341919) for the manner of cancellation).
+
 **Cancellation of registration**
 
 (3) An instrument cancelling a water areas covenant granted to the Crown may be lodged, by the owner who granted the water areas covenant, with the Registrar for registration if—
@@ -675,6 +675,8 @@ In [regulations 13 to 25](#DLM341906), a reference to a numbered clause is a ref
 <details><summary>Amendment history</summary>
 
 - Regulation 20: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Regulation 20(2A) heading: inserted, on 27 July 2023, by [regulation 5](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857155) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Regulation 20(2A): inserted, on 27 July 2023, by [regulation 5](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857155) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 
 </details>
 
@@ -737,7 +739,14 @@ For the purposes of [clause 7(2)(a)](../../../act/public/2005/82-overseas-invest
 (5) Compensation claimed under this regulation must be determined—
 
 - (a) by or on behalf of the Minister for Land Information; and
-- (b) for the fresh or seawater interest, at 5% of the average rateable value of land in the vicinity of the fresh or seawater area; and
+- (b) for the fresh or seawater interest, by taking an amount equal to 5% of the average rateable value (per hectare) of land in the vicinity of the fresh or seawater area and multiplying that amount by the size of the fresh or seawater interest in hectares; and
+
+  **Example**
+
+  **Example**
+
+  A fresh or seawater interest comprises 5 hectares of a fresh or seawater area. The average rateable value of land in the vicinity of the fresh or seawater area is $2,000 per hectare. Compensation for the fresh or seawater interest is 5% of that value ($100) multiplied by the size of the interest in hectares (5 hectares). Therefore, compensation for the interest is $500.
+
 - (c) for an estate or interest in land to which subclause (1)(b) applies, based on the value of the loss caused by its extinguishment (in whole or in part).
 
 (6) In this regulation,—
@@ -759,7 +768,7 @@ For the purposes of [clause 7(2)(a)](../../../act/public/2005/82-overseas-invest
 - (b) in force at the start of 24 November 2021; and
 - (c) at that time, available via the following URL: http://www.linz.govt.nz/valuation/rules-and-regulations
 
-**rateable value**, of land, means the rateable value of the land under the [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393).
+**rateable value**, of land, means the rateable value of the land under [section 13(3)(a)(iii)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132218) of the Local Government (Rating) Act 2002.
 
 **Notice of determination**
 
@@ -771,6 +780,8 @@ For the purposes of [clause 7(2)(a)](../../../act/public/2005/82-overseas-invest
 <details><summary>Amendment history</summary>
 
 - Regulation 23: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Regulation 23(5)(b): replaced, on 27 July 2023, by [regulation 6(1)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857157) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Regulation 23(6) **rateable value**: amended, on 27 July 2023, by [regulation 6(2)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857157) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 
 </details>
 
@@ -856,42 +867,23 @@ For the purposes of [clause 7(2)(a)](../../../act/public/2005/82-overseas-invest
 
 ### Other factors for assessing benefit of overseas investment in sensitive land
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 27 July 2023, by [regulation 7](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857158) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+
+</details>
+
 <a id="DLM341936"></a>
 
 #### 28 Other factors for assessing benefit of overseas investment in sensitive land
 
-The other factors that are referred to in [section 17(2)(g)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358028) of the Act for assessing whether an overseas investment in sensitive land will, or is likely to, benefit New Zealand are as follows:
-
-- (a) whether the overseas investment will, or is likely to, result in other consequential benefits to New Zealand (whether tangible or intangible benefits (such as, for example, additional investments in New Zealand or sponsorship of community projects)):
-- (b) whether the relevant overseas person is a key person in a key industry of a country with which New Zealand will, or is likely to, benefit from having improved relations:
-- (c) whether refusing the application for consent will, or is likely to,—
-  - (i) adversely affect New Zealand’s image overseas or its trade or international relations:
-  - (ii) result in New Zealand breaching any of its international obligations:
-- (d) whether granting the application for consent will, or is likely to, result in the owner of the relevant land undertaking other significant investment in New Zealand:
-- (e) whether the relevant overseas person has previously undertaken investments that have been, or are, of benefit to New Zealand:
-- (f) whether the overseas investment will, or is likely to, give effect to or advance a significant Government policy or strategy:
-- (g) whether the overseas investment will, or is likely to, enhance the ongoing viability of other overseas investments undertaken by the relevant overseas person:
-- (h) whether the overseas investment will, or is likely to, assist New Zealand to maintain New Zealand control of strategically important infrastructure on sensitive land:
-- (i) whether New Zealand's economic interests will be adequately promoted by the overseas investment, including, for example, matters such as all or any of the following:
-  - (i) whether New Zealand will become a more reliable supplier of primary products in the future:
-  - (ii) whether New Zealand's ability to supply the global economy with a product that forms an important part of New Zealand's export earnings will be less likely to be controlled by a single overseas person or its associates:
-  - (iii) whether New Zealand's strategic and security interests are or will be enhanced:
-  - (iv) whether New Zealand's key economic capacity is or will be improved:
-- (j) the extent to which persons who are not overseas persons (**New Zealanders**) will be, or are likely to be, able to oversee, or participate in, the overseas investment and any relevant overseas person, including, for example, matters such as all or any of the following:
-  - (i) whether there is or will be any requirement that 1 or more New Zealanders must be part of a relevant overseas person's governing body:
-  - (ii) whether a relevant overseas person is or will be incorporated in New Zealand:
-  - (iii) whether a relevant overseas person has or will have its head office or principal place of business in New Zealand:
-  - (iv) whether a relevant overseas person is or will be a party to a listing agreement with NZX Limited or any other registered exchange that operates a securities market in New Zealand:
-  - (v) the extent to which New Zealanders have or will have any partial ownership or controlling stake in the overseas investment or in a relevant overseas person:
-  - (vi) the extent to which ownership or control of the overseas investment or of a relevant overseas person is or will be dispersed amongst a number of non-associated overseas persons.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28(h): added, on 4 March 2008, by [regulation 5](../2008/48-overseas-investment-amendment-regulations-2008.md#DLM1181208) of the Overseas Investment Amendment Regulations 2008 (SR 2008/48).
-- Regulation 28(i): added, on 13 January 2011, by [regulation 5](../2010/455-overseas-investment-amendment-regulations-2010.md#DLM3410108) of the Overseas Investment Amendment Regulations 2010 (SR 2010/455).
-- Regulation 28(j): added, on 13 January 2011, by [regulation 5](../2010/455-overseas-investment-amendment-regulations-2010.md#DLM3410108) of the Overseas Investment Amendment Regulations 2010 (SR 2010/455).
+- Regulation 28: revoked, on 27 July 2023, by [regulation 7](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857158) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 
 </details>
+
+*\[Revoked\]*
 
 ### Benefit test: special test relating to forestry activities
 
@@ -2304,16 +2296,38 @@ So, after the acquisition by Overseas Custodian A of the remaining 70% of shares
 
 #### 64 Requirements for application for exemption
 
+**General requirements**
+
 (1) An application for an exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions) must—
 
 - (a) be in writing; and
 - (b) be signed by each applicant; and
-- (c) contain the information specified by the Minister by notice in the *Gazette*; and
+- (c) contain the information set out in subclause (1A); and
 - (d) be accompanied by a statutory declaration verifying that the information contained in the application is true and correct, unless the regulator waives this requirement; and
 - (e) be sent to the regulator; and
 - (f) be accompanied by the relevant fee, unless this has already been paid.
 
+**Information application must contain**
+
+(1A) An application must contain the following information (unless the information is not relevant to the relevant application or it is not practicable for the applicant to provide the information):
+
+- (a) details of the investor as follows:
+  - (i) full ownership details, including information relating to all direct and indirect beneficial owners:
+  - (ii) full control details, including decision-making delegations and formal or informal management arrangements:
+- (b) details of the investment as follows:
+  - (i) full details of the transaction, person, interest, right, or assets for which an exemption is sought:
+  - (ii) advice commissioned by the applicant and prepared by third parties relating to the proposed exemption:
+  - (iii) vendor information, including the current operations and state of the investment:
+- (c) details of the land (if relevant) as follows:
+  - (i) a description of the relevant sensitivities of the land:
+  - (ii) a legal description of the relevant land:
+- (d) submissions addressing all of the relevant criteria for exemption (*see* [section 61E](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112020) of the Act).
+
+**Statutory declaration**
+
 (2) The statutory declaration must be made by each applicant or, if an applicant is a body corporate, by an officer of that applicant.
+
+**Regulator may, by notice in writing, require further information**
 
 (3) For the purpose of considering the application, the regulator may, by notice in writing, require the applicant or any other person with information relevant to the application to provide the information specified in the notice and in the form specified by the notice.
 
@@ -2321,6 +2335,12 @@ So, after the acquisition by Overseas Custodian A of the remaining 70% of shares
 
 - Regulation 64: replaced, on 22 October 2018 (immediately after being amended by [section 29](../../../act/public/2018/25-overseas-investment-amendment-act-2018.md#LMS40766) of the Overseas Investment Amendment Act 2018 (2018 No 25)), by [regulation 16](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77100) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
 - Regulation 64 regulation number: replaced, on 22 October 2018, by [regulation 16](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77100) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Regulation 64(1) heading: inserted, on 27 July 2023, by [regulation 8(1)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857159) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Regulation 64(1)(c): replaced, on 27 July 2023, by [regulation 8(2)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857159) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Regulation 64(1A) heading: inserted, on 27 July 2023, by [regulation 8(3)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857159) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Regulation 64(1A): inserted, on 27 July 2023, by [regulation 8(3)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857159) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Regulation 64(2) heading: inserted, on 27 July 2023, by [regulation 8(4)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857159) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Regulation 64(3) heading: inserted, on 27 July 2023, by [regulation 8(5)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857159) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 
 </details>
 
@@ -4650,6 +4670,73 @@ No person is entitled to a refund of any fee or charge paid to the regulator for
 
 </details>
 
+<a id="LMS875143"></a>
+
+## Part 10 Provisions relating to Overseas Investment Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 10: inserted, on 27 July 2023, by [regulation 9(a)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857160) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+
+</details>
+
+<a id="LMS875139"></a>
+
+#### 21 Definitions for this Part
+
+In this Part,—
+
+**amendment regulations** means the [Overseas Investment Amendment Regulations 2023](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857147)
+
+**commencement** means the commencement of the amendment regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 21: inserted, on 27 July 2023, by [regulation 9(a)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857160) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+
+</details>
+
+<a id="LMS875140"></a>
+
+#### 22 Regulation 18 applies after commencement to existing and future water areas acquisition notices
+
+[Regulation 18](#DLM341919) (as inserted by the amendment regulations) applies, after commencement, to a water areas acquisition notice whether or not—
+
+- (a) the notice is registered under [clause 12](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623488) of Schedule 5 of the Act before, on, or after commencement; and
+- (b) a water areas covenant is registered under [clause 20(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of Schedule 5 of the Act before, on, or after commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 22: inserted, on 27 July 2023, by [regulation 9(a)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857160) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+
+</details>
+
+<a id="LMS875141"></a>
+
+#### 23 Regulation 23 only applies to interests acquired as a result of transactions entered into on or after commencement
+
+(1) [Regulation 23](#DLM341928) (as amended by the amendment regulations) applies to compensation under [clause 9](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623484) or [10](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623485) of Schedule 5 of the Act for a fresh or seawater interest acquired as a result of an overseas investment transaction only if that transaction is entered into on or after commencement.
+
+(2) Subclause (1) applies even if the transaction is covered by a consent (including a standing consent) applied for or granted, or both, before commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 23: inserted, on 27 July 2023, by [regulation 9(a)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857160) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+
+</details>
+
+<a id="LMS875142"></a>
+
+#### 24 Regulation 64 only applies to exemption applications made on or after commencement
+
+[Regulation 64](#DLM341952) (as amended by the amendment regulations) applies to an application for an exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions) only if that application is made on or after commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 24: inserted, on 27 July 2023, by [regulation 9(a)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857160) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+
+</details>
+
 <a id="LMS619223"></a>
 
 ## Schedule 1 Prescribed terms of acquisition of fresh or seawater area, and prescribed terms and form of water areas covenant
@@ -4796,14 +4883,14 @@ The fees and charges in this Part apply to applications relating to transactions
 
 The fees and charges in this Part apply to applications relating to transactions that will result in an overseas investment in sensitive land only, where 1 or more of the following applies:
 
-- (a) the modified benefit to New Zealand test in [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies, for things described in section 16A(2) (forestry activities):
+- (a) *\[Revoked\]*
 - (b) the special test relating to forestry activities in [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies:
 - (c) the application is for a standing consent on the basis of [clause 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act (which relates to forestry activities):
 - (d) the [section 12](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) interest is 1 or more regulated *profits à prendre*.
 
 |  | **Matter for which fee or charge payable and when and how payable** | **($)** |
 | --- | --- | --- |
-| 8 | For consent for a transaction involving a land decision only, on the basis that—<br>- (a) [section 16A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act be applied (the benefit to New Zealand test), where the only section 12 interest is 1 or more regulated *profits à prendre* (other than forestry rights); or<br>- (b) [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act be applied (the modified benefit to New Zealand test for things described in section 16A(2) of the Act (forestry activities)),—<br>payable— |  |
+| 8 | For consent for a transaction involving a land decision only, on the basis that—<br>- (a) [section 16A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act be applied (the benefit to New Zealand test), where the only section 12 interest is 1 or more regulated *profits à prendre* (other than forestry rights); or<br>- (b) *\[Revoked\]*<br>payable— |  |
 |  | - (c) on making application | 13,300 |
 |  | - (d) after acceptance of application if the application is complex | 42,700 |
 |  | - (e) after acceptance of application if the application is not complex | 17,300 |
@@ -4817,6 +4904,13 @@ The fees and charges in this Part apply to applications relating to transactions
 |  | - (b) after acceptance of application | 38,500 |
 |  | - (c) for monitoring compliance | 3,000 |
 |  | - (d) for each transaction of which the regulator must be notified under a condition imposed under [clause 3(3)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act, payable when the transaction must be notified | 11,200 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 paragraph (a): revoked, on 27 July 2023, by [regulation 10(1)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857161) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Schedule 2 Part 2 item 8(b): revoked, on 27 July 2023, by [regulation 10(2)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857161) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+
+</details>
 
 <a id="LMS547120"></a>
 
@@ -4841,12 +4935,12 @@ In this Part, a matter is on the basis of the **modified benefit test for farm l
 |  | - (a) on making application | 13,300 |
 |  | - (b) after acceptance of application | 29,100 |
 |  | - (c) for monitoring compliance | 4,900 |
-| 12 | For consent for a transaction, on the basis of the benefit to New Zealand test (other than where [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies), where—<br>- (a) the application is not on the basis of the modified benefit test for farm land; and<br>- (b) the determination is made by the relevant Ministers—<br>(whether or not the transaction also results in an overseas investment in significant business assets), payable— |  |
+| 12 | For consent for a transaction, on the basis of the benefit to New Zealand test, where—<br>- (a) the application is not on the basis of the modified benefit test for farm land; and<br>- (b) the determination is made by the relevant Ministers—<br>(whether or not the transaction also results in an overseas investment in significant business assets), payable— |  |
 |  | - (c) on making application | 13,300 |
 |  | - (d) after acceptance of application if the application is complex | 114,600 |
 |  | - (e) after acceptance of application if the application is not complex | 49,000 |
 |  | - (f) for monitoring compliance | 11,700 |
-| 13 | For consent for a transaction, on the basis of the benefit to New Zealand test (other than where [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies), where—<br>- (a) the application is not on the basis of the modified benefit test for farm land; and<br>- (b) the determination is made by the regulator under delegation—<br>(whether or not the transaction also results in an overseas investment in significant business assets), payable— |  |
+| 13 | For consent for a transaction, on the basis of the benefit to New Zealand test, where—<br>- (a) the application is not on the basis of the modified benefit test for farm land; and<br>- (b) the determination is made by the regulator under delegation—<br>(whether or not the transaction also results in an overseas investment in significant business assets), payable— |  |
 |  | - (c) on making application | 13,300 |
 |  | - (d) after acceptance of application if the application is complex | 113,200 |
 |  | - (e) after acceptance of application if the application is not complex | 45,900 |
@@ -4874,6 +4968,13 @@ In this Part, a matter is on the basis of the **modified benefit test for farm l
 |  | - (a) on making application | 13,300 |
 |  | - (b) after acceptance of application | 22,100 |
 |  | - (c) for monitoring compliance | 3,400 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 12: amended, on 27 July 2023, by [regulation 10(3)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857161) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Schedule 2 Part 3 item 13: amended, on 27 July 2023, by [regulation 10(4)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857161) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+
+</details>
 
 <a id="LMS547122"></a>
 
@@ -5047,7 +5148,7 @@ Infratil Limited
 | --- | --- |
 | 200 working days | Application for consent relating to an overseas investment in fishing quota ([section 57D](../../../act/public/1996/88-fisheries-act-1996.md#DLM396304) of the Fisheries Act 1996) |
 | 100 working days | Application for consent where the modified benefit test for farm land applies ([section 16A(1C)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act)<br>Application for a standing consent ([section 23A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111133) of the Act) |
-| 70 working days | Application for consent where the benefit to New Zealand test applies (other than where [section 16A(1C), (3), or (4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies)<br>Application for consent where the modified benefit to New Zealand test in [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies, for things described in section 16A(2) (forestry activities)<br>Application for a variation of consent or a condition of consent, other than a variation for which the total time frame is 30 working days (*see below*) |
+| 70 working days | Application for consent where the benefit to New Zealand test applies (other than where [section 16A(1C) or (4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies)<br>Application for a variation of consent or a condition of consent, other than a variation for which the total time frame is 30 working days (*see below*) |
 | 55 working days | Application for consent where a test in [section 16(1)(b)(i)(B) to (D)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the increased housing test, the non-residential use test, and the incidental residential use test)<br>Application for consent relating to a transaction of national interest ([section 20A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) or [20B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act)<br>Application for consent where the special test relating to forestry activities in [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies<br>Application for exemption, exemption certificate, or waiver, other than under [section 20](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of the Act<br>Application for consent where [section 16(1)(c)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies |
 | 35 working days | Application for consent relating to an overseas investment in significant business assets ([section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623489) of the Act) |
 | 30 working days | Application for consent where [section 16(1)(d)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the commitment to reside in New Zealand test)<br>Application for exemption under [section 20](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of the Act (exemptions from farm land offer criterion)<br>Application for a variation of consent or a condition of consent, where the only variation is to extend the specified period within which a matter must occur or to extend the use-by date of the consent<br>Application for an assessment of whether a person meets the investor test ([section 29A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act) |
@@ -5058,6 +5159,8 @@ Infratil Limited
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 2: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Schedule 5 clause 2(1): amended, on 27 July 2023, by [regulation 11(1)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857162) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Schedule 5 clause 2(1): amended, on 27 July 2023, by [regulation 11(2)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857162) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 
 </details>
 
@@ -5518,6 +5621,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Overseas Investment Amendment Regulations 2023](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857147) (SL 2023/154)
+
 [Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853668) (SL 2023/127)
 
 [Overseas Investment (CPTPP—Chile) Amendment Regulations 2023](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812980) (SL 2023/4)
@@ -5563,8 +5668,6 @@ Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-l
 Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69): [section 13(2)](../../../act/public/2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036539)
 
 [Overseas Investment Amendment Regulations (No 2) 2008](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325800) (SR 2008/120)
-
-[Overseas Investment Amendment Regulations 2008](../2008/48-overseas-investment-amendment-regulations-2008.md#DLM1181200) (SR 2008/48)
 
 [Overseas Investment Amendment Regulations (No 2) 2006](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404346) (SR 2006/231)
 
