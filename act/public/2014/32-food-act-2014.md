@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 27 July 2023
 
 **Assent:** 6 June 2014
 
@@ -9754,7 +9754,7 @@ The chief executive must consult under [section 380](#DLM2996519) before issuing
 (3) However, despite the repeal of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md),—
 
 - (a) the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) and the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) continue in force until the end of this Act’s introductory period unless revoked earlier by regulations made under this Act; and
-- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until 1 March 2026 unless revoked earlier by regulations made under this Act.
+- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until [section 398](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) of the Therapeutic Products Act 2023 commences unless revoked earlier by regulations made under this Act.
 
 (4) Each food sector will have an authorised period to make the transition from the requirements of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) and the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) to the new requirements of this Act. That period will start on the relevant appointed date and end on a date that the Governor-General, by Order in Council, may specify by regulations made under this Act. The effect of allowing an authorised transition period for each food sector is intended to provide food businesses across the entire food industry with a staggered and orderly transition to the new requirements of this Act.
 
@@ -9777,16 +9777,16 @@ LI 2015/310 2019-03-02
 
 1 March 2016 appointed as start of “introductory period” (see s 415) by LI 2015/310, Schedule 1, cl 1(a). Regulations continue in force until close of 3 years after that date (see s 415(b)(i)).
 
-2026-03-01
+2026-09-01
 
 [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108)
 
-continue in force until 1 March 2026 unless revoked earlier by regulations made under this Act
+unless revoked earlier by regulations made under this Act, the regulations continue in force until section 398 of the Therapeutic Products Act 2023 commences (ie 1 September 2026 or earlier by OiC); note that as assented, section 398(2)(a) of the Therapeutic Products Act 2023 revokes the regulations
 
 <details><summary>Amendment history</summary>
 
 - Section 413(3): replaced, on 2 March 2018, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 413(3)(b): amended, on 23 February 2021, by [section 4](../2021/2-food-continuation-of-dietary-supplements-regulations-amendment-act-2021.md#LMS344405) of the Food (Continuation of Dietary Supplements Regulations) Amendment Act 2021 (2021 No 2).
+- Section 413(3)(b): amended, on 27 July 2023, by [section 401](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) of the Therapeutic Products Act 2023 (2023 No 37).
 
 </details>
 
@@ -9889,7 +9889,7 @@ In this subpart, **Act's introductory period** means the period that—
 (3) Despite subsection (2),—
 
 - (a) the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) and the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) continue in force until the end of this Act’s introductory period unless revoked earlier by regulations made under this Act; and
-- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until 1 March 2026 unless revoked earlier by regulations made under this Act; and
+- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until [section 398](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) of the Therapeutic Products Act 2023 commences unless revoked earlier by regulations made under this Act; and
 - (c) the regulations continued by paragraph (a) or (b) may be amended as if the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) had not been repealed.
 
 (4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
@@ -9915,11 +9915,11 @@ LI 2015/310 2019-03-02
 
 1 March 2016 appointed as start of “introductory period” (see s 415) by LI 2015/310, Schedule 1, cl 1(a). Regulations continue in force until close of 3 years after that date (see s 415(b)(i)).
 
-2026-03-01
+2026-09-01
 
 [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108)
 
-continue in force until 1 March 2026 unless revoked earlier by regulations made under this Act
+unless revoked earlier by regulations made under this Act, the regulations continue in force until section 398 of the Therapeutic Products Act 2023 commences (ie 1 September 2026 or earlier by OiC); note that as assented, section 398(2)(a) of the Therapeutic Products Act 2023 revokes the regulations
 
 **Example**
 
@@ -9935,7 +9935,7 @@ continue in force until 1 March 2026 unless revoked earlier by regulations made 
 
 - Section 420(2): 1 March 2016 appointed as the date for the purpose of commencing the repeals effected by that section, on 1 March 2016, by [clause 7](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md#DLM6684163) of Schedule 1 of the Food Regulations 2015 (LI 2015/310).
 - Section 420(3): replaced, on 2 March 2018, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 420(3)(b): amended, on 23 February 2021, by [section 5](../2021/2-food-continuation-of-dietary-supplements-regulations-amendment-act-2021.md#LMS344406) of the Food (Continuation of Dietary Supplements Regulations) Amendment Act 2021 (2021 No 2).
+- Section 420(3)(b): amended, on 27 July 2023, by [section 402](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) of the Therapeutic Products Act 2023 (2023 No 37).
 - Section 420(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -12583,7 +12583,7 @@ Despite [clause 4](#DLM2996853), [7](#DLM2996857), [10](#DLM5434040), [13](#DLM2
 
 ## Schedule 6 Material incorporated by reference
 
-[ss 3(12](#DLM2995818)), [444](#DLM2996616)
+[ss 3(12)](#DLM2995818), [444](#DLM2996616)
 
 <a id="DLM2996871"></a>
 
@@ -13391,6 +13391,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Therapeutic Products Act 2023 (2023 No 37): Part 11 [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md)
+
 Organic Products and Production Act 2023 (2023 No 14): [section 162](../2023/14-organic-products-and-production-act-2023.md#LMS522684)
 
 Severe Weather Emergency Legislation Act 2023 (2023 No 4): Part 2 [subpart 1](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822457)
@@ -13398,8 +13400,6 @@ Severe Weather Emergency Legislation Act 2023 (2023 No 4): Part 2 [subpart 1](..
 Statutes Amendment Act 2022 (2022 No 75): [Part 18](../2022/75-statutes-amendment-act-2022.md#LMS600140)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
-
-[Food (Continuation of Dietary Supplements Regulations) Amendment Act 2021](../2021/2-food-continuation-of-dietary-supplements-regulations-amendment-act-2021.md#LMS344396) (2021 No 2)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
