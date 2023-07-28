@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2023-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2023-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2023
+**Version as at:** 28 July 2023
 
 Catherine A Tizard, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the New Zealand Police.
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -95,6 +95,18 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 2 **major firearm part**: inserted, on 1 February 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 2 **ordinarily resident in New Zealand**: inserted, on 15 December 2022, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 - Regulation 2 **reclassified MSSA**: revoked, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+
+</details>
+
+<a id="LMS876686"></a>
+
+#### 2AA Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS876710) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2AA: inserted, on 28 July 2023, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/181-arms-amendment-regulations-no-2-2023.md) of the Arms Amendment Regulations (No 2) 2023 (SL 2023/181).
 
 </details>
 
@@ -1029,6 +1041,8 @@ A dealer’s licence is issued subject to the condition that the licensed dealer
 
 (5A) From the commencement of this subclause, all arms items possessed by firearms licence holders (other than those already marked in accordance with subclauses (1) to (4)) must have identification markings in accordance with the relevant guidance notice (if any) issued by the Commissioner under [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
 
+(5B) In subclause (5A), **arms items** does not include any firearm specified or described in or under [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act that a person may possess without holding a firearms licence.
+
 (6) A person who contravenes any of subclauses (1) to (4) commits an offence and is liable on conviction to a fine not exceeding $400.
 
 (7) A person who, without reasonable excuse, contravenes subclause (5A) commits an offence and is liable on conviction to a fine not exceeding $400.
@@ -1046,6 +1060,7 @@ A dealer’s licence is issued subject to the condition that the licensed dealer
 - Regulation 12(5): amended, on 24 June 2023, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 12(5): amended, on 24 June 2023, by [regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 - Regulation 12(5A): inserted, on 24 June 2023, by [regulation 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 12(5B): inserted, on 28 July 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/181-arms-amendment-regulations-no-2-2023.md) of the Arms Amendment Regulations (No 2) 2023 (SL 2023/181).
 - Regulation 12(6): amended, on 15 December 2022, by [regulation 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
 - Regulation 12(7): inserted, on 24 June 2023, by [regulation 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
 
@@ -4182,16 +4197,21 @@ The Arms Regulations 1984 (SR 1984/121) and the Arms Regulations 1984, Amendment
 
 #### 36 Interpretation
 
-(1) In this Part and [Schedule 1B](#LMS851297), **arms item**—
+(1) In this Part and [Schedule 1B](#LMS851297),—
+
+**arms item**—
 
 - (a) means any firearm (including a prohibited firearm), prohibited magazine, major firearm part, restricted weapon, or pistol carbine conversion kit; but
-- (b) does not include an antique firearm.
+- (b) does not include a specified firearm
+
+**specified firearm** means any firearm specified or described in or under [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act that a person may possess without holding a firearms licence.
 
 (2) In this Part and [Schedule 1B](#LMS851297), a dealer or an ammunition seller must be treated as an individual firearms licence holder in relation to any arms items or ammunition in their possession that are primarily for their personal use.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 36: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 36(1): replaced, on 28 July 2023, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/181-arms-amendment-regulations-no-2-2023.md) of the Arms Amendment Regulations (No 2) 2023 (SL 2023/181).
 
 </details>
 
@@ -4245,7 +4265,7 @@ A dealer’s licence holder must provide to the Police relevant details specifie
 
 (1) All arms items must be recorded in the registry.
 
-(2) Firearms licence holders who possess arms items, firearms licence holders who possess arms items on behalf of a shooting club or shooting range, and dealer’s licence holders who possess arms items must provide to the Police the relevant details specified in [Part 3](#LMS799184) of Schedule 1B.
+(2) Firearms licence holders who possess arms items, firearms licence holders who possess arms items on behalf of a shooting club or shooting range, and dealer’s licence holders who possess arms items must provide to the Police the relevant details specified in [Part 3](#LMS851302) of Schedule 1B.
 
 <details><summary>Amendment history</summary>
 
@@ -4389,6 +4409,88 @@ Records in the registry in respect of an individual firearms licence holder must
 
 </details>
 
+<a id="LMS876710"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 2AA](#LMS876686)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 28 July 2023, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/181-arms-amendment-regulations-no-2-2023.md) of the Arms Amendment Regulations (No 2) 2023 (SL 2023/181).
+
+</details>
+
+<a id="LMS876709"></a>
+
+## Part 1 Provisions relating to Arms Amendment Regulations (No 2) 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 28 July 2023, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/181-arms-amendment-regulations-no-2-2023.md) of the Arms Amendment Regulations (No 2) 2023 (SL 2023/181).
+
+</details>
+
+<a id="LMS876705"></a>
+
+#### 1 Interpretation for this Part
+
+For the purposes of this Part,—
+
+**Act** means the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
+
+**specified firearm** means any firearm specified or described in or under [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act that a person may possess without holding a firearms licence
+
+**specified period** means the period—
+
+- (a) beginning on 24 June 2023; and
+- (b) ending with the close of 27 July 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 28 July 2023, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/181-arms-amendment-regulations-no-2-2023.md) of the Arms Amendment Regulations (No 2) 2023 (SL 2023/181).
+
+</details>
+
+<a id="LMS876707"></a>
+
+#### 2 No proceedings may be brought against certain persons for failing to have identification marking on specified firearms during specified period
+
+(1) This clause applies to any holder of a firearms licence (a **licence holder**) who, during the specified period, contravenes [regulation 12(5A)](#DLM169114) by possessing a specified firearm that does not have an identification marking.
+
+(2) If this clause applies,—
+
+- (a) the licence holder is not required after the commencement of this clause to have an identification marking on the specified firearm; and
+- (b) no proceedings may be brought against the licence holder under [regulation 12(7)](#DLM169114) in respect of the contravention.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 28 July 2023, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/181-arms-amendment-regulations-no-2-2023.md) of the Arms Amendment Regulations (No 2) 2023 (SL 2023/181).
+
+</details>
+
+<a id="LMS876708"></a>
+
+#### 3 No proceedings may be brought against certain persons for failing to provide information for inclusion in registry during specified period
+
+(1) This clause applies to any person who, during the specified period, fails to provide the following information to the Police:
+
+- (a) the particulars of a specified firearm in their possession that are required to be provided by any of [regulations 40(2)](#LMS851203), [41](#LMS851206), [42](#LMS851280), [43](#LMS851288), and [44](#LMS851290); or
+- (b) any information required by [regulation 41(2)](#LMS851206) in the case of an activating circumstance described in regulation 41(1)(c) where the person has responsibility for an event relating only to—
+  - (i) the transfer, importation, exportation, or manufacture of a specified firearm; or
+  - (ii) the loss, theft, or destruction of a specified firearm.
+
+(2) If this clause applies,—
+
+- (a) the person is not required, after the commencement of this clause, to provide the information to the Police; and
+- (b) no proceedings may be brought against the person under [section 58A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act in respect of the failure.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 28 July 2023, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/181-arms-amendment-regulations-no-2-2023.md) of the Arms Amendment Regulations (No 2) 2023 (SL 2023/181).
+
+</details>
+
 <a id="DLM169157"></a>
 
 ## Schedule 1 Fees for licence applications and matters
@@ -4496,11 +4598,17 @@ Records in the registry in respect of an individual firearms licence holder must
 
 |  | **Arms item** | **Relevant details for registry** |
 | --- | --- | --- |
-| 1 | Firearm, including a prohibited firearm, but not an antique firearm | - (a) make and model:<br>- (b) identifying marking (for example, a serial number) in accordance with the relevant guidance notice (if any) issued by the Commissioner:<br>- (c) type:<br>- (d) action:<br>- (e) calibre or gauge:<br>- (f) whether the firearm has a non-detachable magazine and, if it does, its capacity:<br>- (g) if requested, a photograph of the firearm in accordance with the relevant guidance notice (if any) issued by the Commissioner. |
+| 1 | Firearm (including a prohibited firearm) other than a specified firearm | - (a) make and model:<br>- (b) identifying marking (for example, a serial number) in accordance with the relevant guidance notice (if any) issued by the Commissioner:<br>- (c) type:<br>- (d) action:<br>- (e) calibre or gauge:<br>- (f) whether the firearm has a non-detachable magazine and, if it does, its capacity:<br>- (g) if requested, a photograph of the firearm in accordance with the relevant guidance notice (if any) issued by the Commissioner. |
 | 2 | Restricted weapon | - (a) make and model:<br>- (b) identifying marking (for example, a serial number) in accordance with the relevant guidance notice (if any) issued by the Commissioner:<br>- (c) type:<br>- (d) action:<br>- (e) calibre or gauge (as appropriate):<br>- (f) if requested, a photograph of the restricted weapon in accordance with the relevant guidance notice (if any) issued by the Commissioner. |
 | 3 | Prohibited magazine | - (a) make and model:<br>- (b) identifying marking (for example, a serial number) in accordance with the relevant guidance notice (if any) issued by the Commissioner:<br>- (c) type:<br>- (d) calibre or gauge (as appropriate):<br>- (e) capacity:<br>- (f) if requested, a photograph of the prohibited magazine in accordance with the relevant guidance notice (if any) issued by the Commissioner. |
 | 4 | Major firearm part | - (a) make and model:<br>- (b) description of the part (the frame, receiver, or upper receiver or lower receiver of a firearm, the frame of a pistol, or the calibre conversion component or kit of a pistol):<br>- (c) identifying marking (for example, a serial number) in accordance with the relevant guidance notice (if any) issued by the Commissioner, unless it is incorporated or integrated into a firearm:<br>- (d) if requested, a photograph of the major firearm part in accordance with the relevant guidance notice (if any) issued by the Commissioner. |
 | 5 | Pistol carbine conversion kit | - (a) make and model:<br>- (b) identifying marking (for example, a serial number) in accordance with the relevant guidance notice (if any) issued by the Commissioner:<br>- (c) if requested, a photograph of the pistol carbine conversion kit in accordance with the relevant guidance notice (if any) issued by the Commissioner. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 3 item 1: amended, on 28 July 2023, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/181-arms-amendment-regulations-no-2-2023.md) of the Arms Amendment Regulations (No 2) 2023 (SL 2023/181).
+
+</details>
 
 <a id="LMS851304"></a>
 
@@ -5418,6 +5526,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Arms Amendment Regulations (No 2) 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/181-arms-amendment-regulations-no-2-2023.md) (SL 2023/181)
 
 [Arms Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) (SL 2023/74)
 
