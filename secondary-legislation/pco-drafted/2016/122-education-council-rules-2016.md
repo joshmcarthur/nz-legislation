@@ -10,13 +10,13 @@ gazetted: "2016-06-02"
 
 # Teaching Council Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/122/en/2021-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/122/en/2023-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2021
+**Version as at:** 29 July 2023
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Teaching Council of Aotearoa New Zealand.
 
@@ -66,6 +66,11 @@ These rules come into force on 1 July 2016.
 
 **Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
+**affected person**—
+
+- (a) means a person against whom it is alleged in a report, complaint, or other matter that misconduct or serious misconduct has been committed; and
+- (b) where that person is a child or young person, includes a parent or legal guardian of that person
+
 **chief executive** means the chief executive of the Teaching Council
 
 **child or young person** means a person—
@@ -87,7 +92,9 @@ These rules come into force on 1 July 2016.
 
 **Disciplinary Tribunal** means the Disciplinary Tribunal established under the Act and these rules
 
-**impairment** means an aspect of a teacher’s mental or physical health or disposition that may adversely affect the teacher’s ability to carry out his or her functions as a teacher competently and safely (for example, an addiction, a mental health condition, or a personality trait)
+**discloser** has the meaning given in [section 8](../../../act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310311) of the Protected Disclosures (Protection of Whistleblowers) Act 2022
+
+**impairment** means an aspect of a teacher’s mental or physical health or disposition that may adversely affect the teacher’s ability to carry out their functions as a teacher competently and safely (for example, an addiction, a mental health condition, or a personality trait)
 
 **impairment process** means a process established by the Teaching Council for assessment of, and assistance with, impairments
 
@@ -101,6 +108,8 @@ These rules come into force on 1 July 2016.
 
 **professional practice evaluator** means a person appointed by the Teaching Council to investigate and evaluate matters relating to competence
 
+**protected disclosure** has the meaning given in [section 9](../../../act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301318) of the Protected Disclosures (Protection of Whistleblowers) Act 2022
+
 **psychoactive substance** has the meaning given in [section 9](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013
 
 **register** means the register kept under [clause 8](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171852) of Schedule 3 of the Act
@@ -111,11 +120,14 @@ These rules come into force on 1 July 2016.
 
 **Teaching Council** means the Teaching Council of Aotearoa New Zealand continued by [section 474](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172209) of the Act.
 
+**Triage Committee** means the Triage Committee established under [rule 11B(1)](#LMS875862)
+
 (2) A term that is used in these rules and defined in the Act but not defined in these rules has the same meaning as in the Act.
 
 <details><summary>Amendment history</summary>
 
 - Rule 3(1) **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3(1) **affected person**: inserted, on 29 July 2023, by [rule 4(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863273) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 3(1) **chief executive**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 3(1) **child or young person** paragraph (b): amended, on 19 May 2018, by [rule 4(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 3(1) **Code of Professional Responsibility**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
@@ -124,7 +136,9 @@ These rules come into force on 1 July 2016.
 - Rule 3(1) **competence assessor**: revoked, on 19 May 2018, by [rule 4(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 3(1) **Competence Authority**: replaced, on 19 May 2018, by [rule 4(3)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 3(1) **controlled drug**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **discloser**: inserted, on 29 July 2023, by [rule 4(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863273) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 3(1) **Education Council**: revoked, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 3(1) **impairment**: amended, on 29 July 2023, by [rule 4(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863273) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 3(1) **impairment process**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 3(1) **initiator**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 3(1) **investigator**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
@@ -132,12 +146,14 @@ These rules come into force on 1 July 2016.
 - Rule 3(1) **panel**: amended, on 19 May 2018, by [rule 4(4)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 3(1) **professional practice evaluator**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 3(1) **professional practice evaluator**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 3(1) **protected discloser**: inserted, on 29 July 2023, by [rule 4(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863273) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 3(1) **psychoactive substance**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 3(1) **register**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 3(1) **Registration Panel**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 3(1) **Registration Panel**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 3(1) **Registration Panel**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 3(1) **Teaching Council**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3(1) **Triage Committee**: inserted, on 29 July 2023, by [rule 4(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863273) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -151,7 +167,7 @@ These rules come into force on 1 July 2016.
 - (b) set out how to make a mandatory report or a complaint to the Teaching Council about a teacher (*see* [Part 2](#DLM6851908)); and
 - (c) set out the criteria for reporting serious misconduct (*see* [Part 3](#DLM6851910)); and
 - (d) provide a procedure for the chief executive to deal with reports and complaints about teachers in the first instance (*see* [Part 4](#DLM6851912)); and
-- (e) provide for the practices and procedures of the disciplinary bodies when dealing with reports, complaints, and other matters (*see* [Parts 5](#DLM6851914) and [6](#DLM6851916)); and
+- (e) provide for the practices and procedures of the disciplinary bodies when dealing with reports, complaints, and other matters (*see* [Parts 5](#DLM6851914), [5A](#LMS875736), and [6](#DLM6851916)); and
 - (f) provide for the practices and procedures of professional practice evaluators and the Competence Authority when dealing with matters relating to competence (*see* [Part 7](#DLM6851918)); and
 - (fa) provide for certain applications for teacher registration to be referred to a Registration Panel for determination (*see* [Part 7A](#LMS44740)); and
 - (g) establish the disciplinary bodies and the Competence Authority and include provisions about their membership and operation, and the membership and operation of the Registration Panel (*see* [Part 8](#DLM6851920)); and
@@ -163,9 +179,28 @@ These rules come into force on 1 July 2016.
 <details><summary>Amendment history</summary>
 
 - Rule 4(1)(b): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 4(1)(e): amended, on 29 July 2023, by [rule 5](../2023/164-teaching-council-amendment-rules-2023.md#LMS863274) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 4(1)(f): amended, on 19 May 2018, by [rule 5(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22510) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 4(1)(fa): inserted, on 19 May 2018, by [rule 5(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22510) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 4(1)(g): amended, on 19 May 2018, by [rule 5(3)](../2018/59-education-council-amendment-rules-2018.md#LMS22510) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS875618"></a>
+
+#### 4A Interpretation of rules
+
+Any person or body exercising a power or discretion, or performing a function, under these rules must have regard to, as the case requires,—
+
+- (a) the personal circumstances of—
+  - (i) any teacher who is the subject of a report, complaint, or other matter; and
+  - (ii) any affected person; and
+  - (iii) any witness who gives evidence before the Disciplinary Tribunal; and
+- (b) the purpose in [section 4](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170680) of the Act, including, in particular, to regulate an education system that honours Te Tiriti o Waitangi and supports Māori-Crown relationships.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A: inserted, on 29 July 2023, by [rule 6](../2023/164-teaching-council-amendment-rules-2023.md#LMS863276) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -241,9 +276,17 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - (b) identify the initiator; and
 - (c) specify the matter that the report or complaint is about; and
 - (d) if possible, be accompanied by information that provides evidence of, or relates to, the matter that the report or complaint is about; and
-- (e) if possible, describe the outcome sought by the initiator, if any.
+- (e) if possible, be accompanied by information about any action taken in response to the matter that the report or complaint is about, including any restorative justice process undertaken; and
+- (f) if possible, state what action, if any, the initiator considers should be taken by the Teaching Council.
 
 (2) The chief executive may decline to take any action on a report or complaint that does not comply with the requirements in subclause (1)(a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Rule 8(1)(e): replaced, on 29 July 2023, by [rule 7](../2023/164-teaching-council-amendment-rules-2023.md#LMS863277) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 8(1)(f): inserted, on 29 July 2023, by [rule 7](../2023/164-teaching-council-amendment-rules-2023.md#LMS863277) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
 
 <a id="DLM6851910"></a>
 
@@ -253,15 +296,15 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 9 Criteria for reporting serious misconduct
 
-(1) A teacher’s employer must immediately report to the Teaching Council in accordance with [section 394](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act if the employer has reason to believe that the teacher has committed a serious breach of the Code of Professional Responsibility, including (but not limited to) 1 or more of the following:
+(1) A teacher’s employer must immediately report to the Teaching Council in accordance with [section 491](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172228) of the Act if the employer has reason to believe that the teacher has committed a serious breach of the Code of Professional Responsibility, including (but not limited to) 1 or more of the following:
 
 - (a) using unjustified or unreasonable physical force on a child or young person or encouraging another person to do so:
 - (b) emotional abuse that causes harm or is likely to cause harm to a child or young person:
 - (c) neglecting a child or young person:
 - (d) failing to protect a child or young person due to negligence or misconduct, not including accidental harm:
-- (e) breaching professional boundaries in respect of a child or young person with whom the teacher is or was in contact as a result of the teacher’s position as a teacher; for example,—
-  - (i) engaging in an inappropriate relationship with the child or young person:
-  - (ii) engaging in, directing, or encouraging behaviour or communication of a sexual nature with, or towards, the child or young person:
+- (e) breaching professional boundaries in respect of a child or young person with whom the teacher is or was in contact as a result of the teacher’s position as a teacher:
+  - (i) *\[Revoked\]*
+  - (ii) *\[Revoked\]*
 - (f) viewing, accessing, creating, sharing, or possessing pornographic material while at a school or an early childhood education service, or while engaging in business relating to a school or an early childhood education service:
 - (g) acting dishonestly in relation to the teacher’s professional role, or committing theft or fraud:
 - (h) being impaired by alcohol, a drug, or another substance while responsible for the care or welfare of a learner or a group of learners:
@@ -269,7 +312,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - (j) an act or omission that may be the subject of a prosecution for an offence punishable by imprisonment for a term of 3 months or more:
 - (k) an act or omission that brings, or is likely to bring, the teaching profession into disrepute.
 
-(2) Misconduct described in any of paragraphs (a) to (e) and (k) of subclause (1) may be—
+(2) The conduct described in any of paragraphs (a) to (e) and (k) of subclause (1) may be—
 
 - (a) a single act; or
 - (b) a number of acts forming part of a pattern of behaviour, even if some of the acts when viewed in isolation are minor or trivial.
@@ -277,7 +320,12 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 <details><summary>Amendment history</summary>
 
 - Rule 9: replaced, on 19 May 2018, by [rule 6](../2018/59-education-council-amendment-rules-2018.md#LMS22512) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 9(1): amended, on 29 July 2023, by [rule 8(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863278) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 9(1): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 9(1)(e): amended, on 29 July 2023, by [rule 8(2)(a)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863278) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 9(1)(e)(i): revoked, on 29 July 2023, by [rule 8(2)(b)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863278) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 9(1)(e)(ii): revoked, on 29 July 2023, by [rule 8(2)(b)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863278) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 9(2): amended, on 29 July 2023, by [rule 8(3)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863278) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -307,56 +355,153 @@ This Part applies to—
 
 <a id="DLM6851942"></a>
 
-#### 11 Investigation and referral of report or complaint by chief executive
+#### 11 Notification of teacher upon receipt of report or complaint
 
-(1) On receipt of a report or complaint, the chief executive may do any or all of the following:
+(1) This rule applies if the Teaching Council receives a report or complaint about a teacher.
 
-- (a) request further information from any person in order to assess what further action, if any, to take:
-- (b) appoint an investigator to make an initial investigation of the report or complaint:
-- (c) refer the report or complaint, or part of the report or complaint, to the Complaints Assessment Committee, a professional practice evaluator, the Teaching Council, or the teacher’s current employer, as applicable:
-- (d) take no further action.
+(2) The chief executive must, as soon as practicable,—
 
-(2) This rule does not limit the power of the Teaching Council (acting through the chief executive) to investigate and refer matters of its own motion in accordance with [sections 496(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172235) and [506(3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172248) of the Act.
+- (a) notify the teacher that the Teaching Council has received a report or complaint about them; and
+- (b) invite the teacher to respond to the report or complaint; and
+- (c) give the teacher a copy of the report or complaint.
 
-(3) When a matter is referred to the Complaints Assessment Committee or another body in accordance with [sections 496(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172235) and [506(3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172248) of the Act, it is to be treated as if a report or complaint had been made, subject to all necessary modifications in procedure.
+(3) However, subclause (2) does not apply if the chief executive considers that there is good reason to keep the report or complaint confidential from the teacher (for example, because the report or complaint is subject to police investigation).
 
 <details><summary>Amendment history</summary>
 
-- Rule 11(1)(c): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
-- Rule 11(1)(c): amended, on 19 May 2018, by [rule 7](../2018/59-education-council-amendment-rules-2018.md#LMS22513) of the Education Council Amendment Rules 2018 (LI 2018/59).
-- Rule 11(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Rule 11(2): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
-- Rule 11(3): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 11: replaced, on 29 July 2023, by [rule 9](../2023/164-teaching-council-amendment-rules-2023.md#LMS863284) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+<a id="LMS875639"></a>
+
+#### 11A Action by chief executive upon receipt of report or complaint
+
+(1) This rule applies if—
+
+- (a) the Teaching Council receives a report or complaint about a teacher; or
+- (b) a professional practice evaluator refers a report or complaint back to the chief executive for reconsideration under [rule 40(3)](#DLM6852069).
+
+(2) The chief executive may do any or all of the following in relation to the report or complaint:
+
+- (a) in order to assess what further action, if any, to take,—
+  - (i) request further information from any person; or
+  - (ii) appoint an investigator to make an initial investigation of the report or complaint:
+- (b) refer the report or complaint, or part of the report or complaint, to—
+  - (i) the teacher’s current employer; or
+  - (ii) the Complaints Assessment Committee; or
+  - (iii) a professional practice evaluator; or
+  - (iv) the Teaching Council:
+- (c) take any other action permitted under the Act:
+- (d) take no further action.
+
+(3) In deciding what step to take under subclause (2), the chief executive must have regard to all relevant circumstances, including (without limitation)—
+
+- (a) whether the person who is the subject of the report or complaint was registered or had authority to teach at the time of the events in question:
+- (b) whether the matter that the report or complaint is about is trivial:
+- (c) whether the report or complaint is frivolous or vexatious or is not made in good faith:
+- (d) whether the report or complaint relates to a discloser who has made a protected disclosure.
+
+(4) Instead of taking any step under subclause (2), the chief executive may refer a report or complaint to the Triage Committee (*see* [rule 11C](#LMS875863)).
+
+(5) If the chief executive refers a report or complaint to the Triage Committee, the referral must be accompanied by any relevant information that the chief executive has in relation to the report or complaint (including any response from the teacher).
+
+(6) This rule does not limit the power of the Teaching Council (acting through the chief executive) to investigate and refer matters of its own motion in accordance with [sections 496(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172235) and [506(3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172248) of the Act.
+
+(7) When a matter is referred to the Complaints Assessment Committee under [section 496(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172235) of the Act or to a professional practice evaluator for the purposes of an investigation under [section 506(3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172248) of the Act, it is to be treated as if a report or complaint had been made, subject to all necessary modifications in procedure.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11A: inserted, on 29 July 2023, by [rule 9](../2023/164-teaching-council-amendment-rules-2023.md#LMS863284) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+### Triage Committee
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 July 2023, by [rule 9](../2023/164-teaching-council-amendment-rules-2023.md#LMS863284) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+<a id="LMS875862"></a>
+
+#### 11B Establishment of Triage Committee
+
+(1) A Triage Committee is established.
+
+(2) The Teaching Council must appoint the members of the Triage Committee.
+
+(3) The Triage Committee must have at least 3 members.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11B: inserted, on 29 July 2023, by [rule 9](../2023/164-teaching-council-amendment-rules-2023.md#LMS863284) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+<a id="LMS875863"></a>
+
+#### 11C Referral to Triage Committee
+
+(1) This rule applies if—
+
+- (a) the chief executive refers a report or complaint to the Triage Committee under [rule 11A(4)](#LMS875639); or
+- (b) a professional practice evaluator refers a report or complaint back to the Triage Committee for reconsideration under [rule 40(3)](#DLM6852069).
+
+(2) The Triage Committee may do any or all of the following in relation to the report or complaint:
+
+- (a) in order to assess what further action, if any, to take,—
+  - (i) request further information from any person; or
+  - (ii) appoint an investigator to make an initial investigation of the report or complaint:
+- (b) refer the report or complaint, or part of the report or complaint, to—
+  - (i) the teacher’s current employer; or
+  - (ii) the Complaints Assessment Committee; or
+  - (iii) a professional practice evaluator; or
+  - (iv) the Teaching Council:
+- (c) take any other action that the chief executive would be permitted to take under the Act:
+- (d) take no further action.
+
+(3) In deciding what step to take under subclause (2), the Triage Committee must have regard to all relevant circumstances, including (without limitation)—
+
+- (a) whether the person who is the subject of the report or complaint was registered or had authority to teach at the time of the events in question:
+- (b) whether the matter that the report or complaint is about is trivial:
+- (c) whether the report or complaint is frivolous or vexatious or is not made in good faith:
+- (d) whether the report or complaint relates to a discloser who has made a protected disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11C: inserted, on 29 July 2023, by [rule 9](../2023/164-teaching-council-amendment-rules-2023.md#LMS863284) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
 <a id="DLM6852031"></a>
 
-#### 12 Notification to teacher and current employer of referral of report or complaint
+#### 12 Notification to teacher and current employer of referral of report, complaint, or other matter, or decision to take no further action
 
-(1) If a referral is made to the Complaints Assessment Committee, a professional practice evaluator, or the Teaching Council, the chief executive must notify the teacher concerned that a referral has been made.
+(1) The chief executive must notify the teacher concerned if—
 
-(2) The notice of referral to the teacher must—
+- (a) a report, complaint, or other matter is referred to the Complaints Assessment Committee or a professional practice evaluator; or
+- (b) a decision is made to take no further action in respect of the report, complaint, or other matter.
 
-- (a) include sufficient details so that the teacher understands the nature of the matter that the report or complaint is about (to the extent possible from the information received by the chief executive); and
+(2) For the purpose of subclause (1)(a), the notice of referral to the teacher must—
+
+- (a) include sufficient details so that the teacher understands the nature of the matter that the report, complaint, or other matter is about (to the extent possible from the information received by the chief executive); and
 - (b) inform the teacher—
   - (i) of the next steps in the process; and
-  - (ii) that the teacher may make submissions to the Complaints Assessment Committee, the professional practice evaluator, or the Teaching Council, as applicable; and
-  - (iii) that the teacher’s current employer is being notified of receipt of the report or complaint, if applicable.
+  - (ii) that the teacher may make submissions to the Complaints Assessment Committee, the professional practice evaluator, or any other person or body exercising any other power under the Act; and
+  - (iii) that the teacher’s current employer is being notified of the referral of the report, complaint, or other matter, if applicable.
 
-(3) The chief executive must notify the teacher’s current employer of the referral, unless the chief executive considers notification is not appropriate.
+(3) Unless the chief executive considers that notification is not appropriate, the chief executive must notify the teacher’s current employer and the initiator of the report, complaint, or other matter of—
 
-(4) A notice of referral to the teacher’s employer must describe the nature of the matter that the report or complaint is about.
+- (a) any referral to the Complaints Assessment Committee or a professional practice evaluator; or
+- (b) any decision to take no further action.
+
+(4) A notice of referral under subclause (3)(a) to the teacher’s current employer must describe the nature of the matter that the report, complaint, or other matter is about.
 
 <details><summary>Amendment history</summary>
 
-- Rule 12 heading: amended, on 19 May 2018, by [rule 8(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22514) of the Education Council Amendment Rules 2018 (LI 2018/59).
-- Rule 12(1): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
-- Rule 12(1): amended, on 19 May 2018, by [rule 8(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22514) of the Education Council Amendment Rules 2018 (LI 2018/59).
-- Rule 12(2)(b)(ii): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
-- Rule 12(2)(b)(ii): amended, on 19 May 2018, by [rule 8(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22514) of the Education Council Amendment Rules 2018 (LI 2018/59).
-- Rule 12(3): replaced, on 19 May 2018, by [rule 8(3)](../2018/59-education-council-amendment-rules-2018.md#LMS22514) of the Education Council Amendment Rules 2018 (LI 2018/59).
-- Rule 12(4): inserted, on 19 May 2018, by [rule 8(3)](../2018/59-education-council-amendment-rules-2018.md#LMS22514) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 12: replaced, on 29 July 2023, by [rule 10](../2023/164-teaching-council-amendment-rules-2023.md#LMS863286) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -376,34 +521,56 @@ This Part applies to reports and complaints about teacher conduct referred to th
 
 #### 14 Referring reports and complaints to Complaints Assessment Committee and allocation to investigator
 
-(1) If the chief executive refers a report or complaint to the Complaints Assessment Committee, the chief executive may—
+(1) If the chief executive refers a report, complaint, or other matter to the Complaints Assessment Committee, the chief executive may—
 
-- (a) allocate the report or complaint to an investigator, who must investigate the report or complaint on behalf of the Complaints Assessment Committee and report to the Complaints Assessment Committee for a decision; or
-- (b) refer the report or complaint to the Complaints Assessment Committee without first allocating it to an investigator.
+- (a) allocate the report, complaint, or other matter to an investigator, who must investigate the report, complaint, or other matter on behalf of the Complaints Assessment Committee and report to the Complaints Assessment Committee for a decision; or
+- (b) refer the report, complaint, or other matter to the Complaints Assessment Committee without first allocating it to an investigator.
 
 (2) The chief executive may allocate a report or complaint to an investigator who also conducted an initial investigation of the report or complaint under [rule 11](#DLM6851942).
 
 (3) The chief executive has the discretion to decide—
 
-- (a) which panel of the Complaints Assessment Committee to refer the report or complaint to; and
+- (a) which panel of the Complaints Assessment Committee to refer the report, complaint, or other matter to; and
 - (b) the composition of any particular panel of the Complaints Assessment Committee to consider a report or complaint, subject to [rule 51](#DLM6851944).
+
+(4) When exercising the discretion under subclause (3)(b), the chief executive must consider—
+
+- (a) the particular circumstances of the teacher concerned and the initiator; and
+- (b) whether the panel requires knowledge of, or experience with, Te Tiriti o Waitangi, te reo Māori, tikanga Māori, Māori medium education, or specific approaches to teaching and learning (for example, those set out in Te Aho Matua (*see* [section 202](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177838) of the Act)).
+
+<details><summary>Amendment history</summary>
+
+- Rule 14(1): amended, on 29 July 2023, by [rule 11(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863287) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 14(1)(a): amended, on 29 July 2023, by [rule 11(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863287) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 14(1)(b): amended, on 29 July 2023, by [rule 11(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863287) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 14(3)(a): amended, on 29 July 2023, by [rule 11(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863287) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 14(4): inserted, on 29 July 2023, by [rule 11(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863287) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
 
 <a id="DLM6852034"></a>
 
 #### 15 Investigator to carry out investigation
 
-(1) An investigator to whom a report or complaint has been allocated under [rule 14](#DLM6851946) must—
+(1) An investigator to whom a report, complaint, or other matter has been allocated under [rule 14](#DLM6851946) must—
 
-- (a) carry out an investigation of the report or complaint; and
-- (b) provide an opportunity for the teacher to comment on the report or complaint or provide evidence; and
-- (c) prepare an investigation report on the report or complaint for the Complaints Assessment Committee, and the report may include recommendations to the Complaints Assessment Committee as to the appropriate outcome.
+- (a) carry out an investigation of the report, complaint, or other matter; and
+- (b) provide an opportunity for the teacher to comment on the report, complaint, or other matter or provide evidence; and
+- (ba) consider whether a response or further information is required from the initiator or affected person; and
+- (c) prepare an investigation report on the report, complaint, or other matter for the Complaints Assessment Committee, and the report may include recommendations to the Complaints Assessment Committee as to the appropriate outcome.
 
 (2) An investigator is appointed by the chief executive to conduct investigations for the Complaints Assessment Committee and must not be a member of the Complaints Assessment Committee.
 
-(3) The investigator may require information to be provided to him or her under [sections 496(4)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172235) and [497(7)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172236) of the Act.
+(3) The investigator may require information to be provided to them under [sections 496(4)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172235) and [497(7)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172236) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Rule 15(1): amended, on 29 July 2023, by [rule 12(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863288) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 15(1)(a): amended, on 29 July 2023, by [rule 12(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863288) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 15(1)(b): amended, on 29 July 2023, by [rule 12(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863288) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 15(1)(ba): inserted, on 29 July 2023, by [rule 12(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863288) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 15(1)(c): amended, on 29 July 2023, by [rule 12(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863288) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 15(3): amended, on 29 July 2023, by [rule 12(3)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863288) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 15(3): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -426,8 +593,8 @@ This Part applies to reports and complaints about teacher conduct referred to th
 
 (1) At a meeting of the Complaints Assessment Committee, the Complaints Assessment Committee must consider—
 
-- (a) the matter that the report or complaint is about; and
-- (b) in the case of a report or complaint that was allocated to an investigator, the investigator’s report; and
+- (a) the matter that the report, complaint, or other matter is about; and
+- (b) in the case of a report, complaint, or other matter that was allocated to an investigator, the investigator’s report; and
 - (c) the teacher’s response, if any.
 
 (2) A request for a teacher to be heard in person must not be unreasonably refused.
@@ -442,27 +609,74 @@ This Part applies to reports and complaints about teacher conduct referred to th
 - (a) may be in person, by telephone conference or video link, by exchange of email, or by any other means that are necessary or convenient; and
 - (b) must proceed as hearings on the papers, unless the Complaints Assessment Committee directs otherwise.
 
-(5) If the Complaints Assessment Committee decides that it will hear from the teacher concerned or the initiator, or another person, it may hear from him or her by telephone conference or video link, or by any other means that are necessary or convenient.
+(5) If the Complaints Assessment Committee decides that it will hear from the teacher concerned or the initiator, or another person,—
 
-(6) In the case of a complaint of misconduct that the Complaints Assessment Committee is satisfied is not serious misconduct, the Complaints Assessment Committee must use reasonable efforts to reach agreement between the teacher and the initiator on the course of action to be taken.
+- (a) it may hear from them by telephone conference or video link, or by any other means that are necessary or convenient; and
+- (b) the person being heard—
+  - (i) may have 1 person near them at the meeting to give support; or
+  - (ii) with the agreement of the Complaints Assessment Committee, may have more than 1 person near them at the meeting to give support.
+
+(6) The Complaints Assessment Committee may, subject to the Act and these rules, regulate its own procedure in relation to meetings as it thinks fit.
 
 <details><summary>Amendment history</summary>
 
+- Rule 17(1)(a): amended, on 29 July 2023, by [rule 13(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863289) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 17(1)(b): amended, on 29 July 2023, by [rule 13(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863289) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 17(3): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 17(5): replaced, on 29 July 2023, by [rule 13(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863289) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 17(6): replaced, on 29 July 2023, by [rule 13(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863289) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
-### Notice of decision and referral to Disciplinary Tribunal
+### Notice of decision, conditions, and referral to Disciplinary Tribunal
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 29 July 2023, by [rule 14](../2023/164-teaching-council-amendment-rules-2023.md#LMS863290) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
 
 <a id="DLM6852039"></a>
 
 #### 18 Notice of Complaints Assessment Committee’s decision
 
-A notice of the Complaints Assessment Committee’s decision must be sent, as soon as practicable,—
+(1) A notice of the Complaints Assessment Committee’s decision must be sent, as soon as practicable,—
 
 - (a) to the teacher; and
 - (b) to the initiator; and
 - (c) to the teacher’s current employer, unless the Complaints Assessment Committee considers that sending the notice is inappropriate.
+
+(2) A decision made by the Complaints Assessment Committee must—
+
+- (a) be signed by, or on behalf of, the Complaints Assessment Committee; and
+- (b) include the reasons for the decision; and
+- (c) be sent to the teacher concerned, as soon as practicable.
+
+(3) If the person who made the complaint or report, or referred the matter to the Complaints Assessment Committee, wishes to request that the Disciplinary Tribunal review all or part of that decision under [section 499A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS875562) of the Act, the person may seek a copy of the decision from the Complaints Assessment Committee.
+
+(4) For the purpose of subclause (3), the Complaints Assessment Committee may provide a copy of its decision to the person if it considers it necessary to enable the person to determine whether to request a review of the decision.
+
+<details><summary>Amendment history</summary>
+
+- Rule 18(2): inserted, on 29 July 2023, by [rule 15](../2023/164-teaching-council-amendment-rules-2023.md#LMS863291) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 18(3): inserted, on 29 July 2023, by [rule 15](../2023/164-teaching-council-amendment-rules-2023.md#LMS863291) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 18(4): inserted, on 29 July 2023, by [rule 15](../2023/164-teaching-council-amendment-rules-2023.md#LMS863291) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+<a id="LMS875719"></a>
+
+#### 18A Conditions imposed
+
+(1) The Teaching Council must monitor whether the teacher complies with any conditions imposed by the Complaints Assessment Committee.
+
+(2) The Teaching Council may refer any failure to comply with a condition to the Complaints Assessment Committee of its own motion as it sees fit.
+
+<details><summary>Amendment history</summary>
+
+- Rule 18A: inserted, on 29 July 2023, by [rule 16](../2023/164-teaching-council-amendment-rules-2023.md#LMS863293) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
 
 <a id="DLM6852040"></a>
 
@@ -479,7 +693,7 @@ A notice of the Complaints Assessment Committee’s decision must be sent, as so
 
 #### 20 Notice of charge or referral
 
-(1) A charge of serious misconduct that is referred to the Disciplinary Tribunal must—
+(1) A charge that is referred to the Disciplinary Tribunal must—
 
 - (a) contain particulars that will clearly inform the teacher concerned of the substance of the grounds on which the Complaints Assessment Committee is referring the matter to the Disciplinary Tribunal; and
 - (b) specify the particulars of the charge.
@@ -491,6 +705,91 @@ A notice of the Complaints Assessment Committee’s decision must be sent, as so
 - (a) the teacher concerned; and
 - (b) the initiator; and
 - (c) the teacher’s current employer.
+
+<details><summary>Amendment history</summary>
+
+- Rule 20(1): amended, on 29 July 2023, by [rule 17](../2023/164-teaching-council-amendment-rules-2023.md#LMS863294) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+<a id="LMS875736"></a>
+
+## Part 5A Review of Complaints Assessment Committee decisions
+
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 29 July 2023, by [rule 18](../2023/164-teaching-council-amendment-rules-2023.md#LMS863300) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+<a id="LMS875732"></a>
+
+#### 20A Application of this Part
+
+This Part applies to a review under [section 499A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS875562) of the Act of any decision of the Complaints Assessment Committee.
+
+<details><summary>Amendment history</summary>
+
+- Rule 20A: inserted, on 29 July 2023, by [rule 18](../2023/164-teaching-council-amendment-rules-2023.md#LMS863300) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+<a id="LMS875733"></a>
+
+#### 20B Notice of review
+
+(1) Subclause (2) applies if the Disciplinary Tribunal receives a written notice of an intention to request a review under [section 499A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS875562) of the Act from—
+
+- (a) a teacher who is the subject of a decision by the Complaints Assessment Committee under [section 497(2) or (3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172236) of the Act; or
+- (b) the person who made the complaint or report or referred the matter to the Committee under [section 496](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172235) of the Act that led to the decision.
+
+(2) The Disciplinary Tribunal must send a copy of the notice, as soon as practicable, to—
+
+- (a) the teacher (if the notice was received from the person) or the person (if the notice was received from the teacher); and
+- (b) the teacher’s current employer, if notice of the Complaints Assessment Committee’s decision was sent to the employer under [rule 18(1)(c)](#DLM6852039); and
+- (c) the Complaints Assessment Committee.
+
+<details><summary>Amendment history</summary>
+
+- Rule 20B: inserted, on 29 July 2023, by [rule 18](../2023/164-teaching-council-amendment-rules-2023.md#LMS863300) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+<a id="LMS875734"></a>
+
+#### 20C Procedure on review
+
+(1) A review conducted under [section 499A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS875562) of the Act by the Disciplinary Tribunal is to be conducted on the papers, unless the Disciplinary Tribunal otherwise directs.
+
+(2) If the Disciplinary Tribunal decides that it will hear from the teacher concerned or the person who made the complaint or report, or referred the matter to the Complaints Assessment Committee,—
+
+- (a) the Disciplinary Tribunal may hear from them in person, by telephone conference or video link, or by any other means that are necessary or convenient; and
+- (b) the person being heard—
+  - (i) may have 1 person near them at the hearing to give support; or
+  - (ii) with the agreement of the Disciplinary Tribunal, may have more than 1 person near them at the hearing to give support.
+
+<details><summary>Amendment history</summary>
+
+- Rule 20C: inserted, on 29 July 2023, by [rule 18](../2023/164-teaching-council-amendment-rules-2023.md#LMS863300) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+<a id="LMS875735"></a>
+
+#### 20D Notice of decision
+
+The Disciplinary Tribunal must send notice of its decision on review, as soon as practicable, to—
+
+- (a) the teacher concerned; and
+- (b) the person who made the complaint or report, or referred the matter to the Complaints Assessment Committee; and
+- (c) the teacher’s current employer, if notice of the Complaints Assessment Committee’s decision was sent to the employer under [rule 18(1)(c)](#DLM6852039); and
+- (d) the Complaints Assessment Committee.
+
+<details><summary>Amendment history</summary>
+
+- Rule 20D: inserted, on 29 July 2023, by [rule 18](../2023/164-teaching-council-amendment-rules-2023.md#LMS863300) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
 
 <a id="DLM6851916"></a>
 
@@ -542,8 +841,15 @@ A charge laid with, or matter referred for hearing to, the Disciplinary Tribunal
 - (c) determine the place at which a hearing may be held; and
 - (d) determine whether a hearing is to be in person, by telephone conference or video link, or by any other means that is necessary or convenient; and
 - (e) determine who may attend a particular hearing; and
+- (ea) regulate its procedures in relation to hearings in a way that recognises tikanga Māori; and
 - (f) determine that a person attending a hearing may do so by way of telephone conference or video link, or by any other means that is necessary or convenient; and
 - (g) prescribe or approve any forms for the purposes of hearings.
+
+<details><summary>Amendment history</summary>
+
+- Rule 24(2)(ea): inserted, on 29 July 2023, by [rule 19](../2023/164-teaching-council-amendment-rules-2023.md#LMS863301) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
 
 <a id="DLM6852048"></a>
 
@@ -557,13 +863,36 @@ The chairperson of the Disciplinary Tribunal, or a chairperson of a panel, may m
 - (d) an order relating to the way in which a witness may give evidence:
 - (e) an order by consent of the parties.
 
+<a id="LMS875767"></a>
+
+#### 25A Leave to withdraw proceedings
+
+(1) No charge laid with, or matter referred for hearing to, the Disciplinary Tribunal may be withdrawn except with leave of the Disciplinary Tribunal.
+
+(2) On any application for leave to withdraw a charge, the Disciplinary Tribunal may—
+
+- (a) grant leave on any terms and subject to any conditions it thinks fit; or
+- (b) dismiss the application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 25A: inserted, on 29 July 2023, by [rule 20](../2023/164-teaching-council-amendment-rules-2023.md#LMS863303) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
 <a id="DLM6852049"></a>
 
 #### 26 Power to amend charge or notice of referral
 
 (1) The Disciplinary Tribunal may, before or during the hearing of a charge or notice of referral, amend the charge or notice of referral in any way.
 
-(2) However, the Disciplinary Tribunal may, at the request of the teacher concerned, adjourn the hearing if it is of the opinion that the teacher would be disadvantaged in his or her defence by reason of an amendment made or proposed to be made under subclause (1).
+(2) However, the Disciplinary Tribunal may, at the request of the teacher concerned, adjourn the hearing if it is of the opinion that the teacher would be disadvantaged in their defence by reason of an amendment made or proposed to be made under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Rule 26(2): amended, on 29 July 2023, by [rule 21](../2023/164-teaching-council-amendment-rules-2023.md#LMS863304) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
 
 <a id="DLM6852050"></a>
 
@@ -586,9 +915,13 @@ The chairperson of the Disciplinary Tribunal, or a chairperson of a panel, may m
 
 #### 28 Replacement of member if conflict of interest
 
-(1) A party may, by notice in writing sent within 5 days after receiving notice of the hearing, object to a member of the Disciplinary Tribunal who is assigned to conduct the hearing on the grounds that the member made the complaint or otherwise has a conflict of interest.
+<details><summary>Amendment history</summary>
 
-(2) The chairperson of the Disciplinary Tribunal, or a chairperson of a panel, must determine whether the grounds of objection are valid and, if they are, must replace the member objected to with another member in accordance with [rule 63](#DLM6851951).
+- Rule 28: revoked, on 29 July 2023, by [rule 22](../2023/164-teaching-council-amendment-rules-2023.md#LMS863305) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+*\[Revoked\]*
 
 ### Restrictions on who may be present when hearing held in private
 
@@ -602,12 +935,13 @@ If a hearing or part of a hearing is held in private in accordance with [section
 - (b) any administrative officers that the chairperson considers are necessary; and
 - (c) the parties and their representatives; and
 - (d) the initiator (if any); and
-- (e) the witness presenting evidence, and the witness’s support person; and
+- (e) any witness presenting evidence, and any support person of the witness; and
 - (f) any other person expressly authorised by the Disciplinary Tribunal to be present.
 
 <details><summary>Amendment history</summary>
 
 - Rule 29: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 29(e): replaced, on 29 July 2023, by [rule 23](../2023/164-teaching-council-amendment-rules-2023.md#LMS863306) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -633,7 +967,15 @@ If a hearing or part of a hearing is held in private in accordance with [section
 
 #### 31 Evidence
 
-At a hearing, the Disciplinary Tribunal may receive as evidence any document, record, or other information that may in its opinion assist it to deal with the matter before it, whether or not the document, record, or information would be admissible in a court of law.
+(1) At a hearing, the Disciplinary Tribunal may receive as evidence any document, record, or other information that may in its opinion assist it to deal with the matter before it, whether or not the document, record, or information would be admissible in a court of law.
+
+(2) Subject to subclause (1), the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) applies to the Disciplinary Tribunal, subject to all necessary modifications, in the same manner as if the Disciplinary Tribunal were a court within the meaning of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 31(2): inserted, on 29 July 2023, by [rule 24](../2023/164-teaching-council-amendment-rules-2023.md#LMS863307) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
 
 <a id="DLM6852058"></a>
 
@@ -677,18 +1019,23 @@ At a hearing, the Disciplinary Tribunal may receive as evidence any document, re
 
 (2) Before a person described in subclause (1) begins to give evidence in the Disciplinary Tribunal,—
 
-- (a) the person must be advised that he or she has the right to give evidence in private; and
-- (b) the person must be asked whether he or she would like to give evidence in private; and
+- (a) the person must be advised that they have the right to give evidence in private; and
+- (b) the person must be asked whether they would like to give evidence in private; and
 - (c) the Tribunal must consider whether it is proper to make an order, in accordance with [section 501(6)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172240) of the Act, prohibiting publication of the name or particulars of the affairs of the person.
 
 (3) The Disciplinary Tribunal, in its discretion, may arrange for a person described in subclause (1) to give evidence by way of video link or any other alternative means.
 
 (4) If evidence before the Disciplinary Tribunal includes details relating to a person described in subclause (1), the Tribunal must consider whether it is proper to make an order, in accordance with [section 501(6)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172240) of the Act, prohibiting publication of the name or particulars of the affairs of the person.
 
+(5) When considering whether to make an order under [section 501(6)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172240) of the Act in respect of a person to whom this rule applies, the Disciplinary Tribunal may have regard to whether the person would be entitled to suppression under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), if that Act applied.
+
 <details><summary>Amendment history</summary>
 
+- Rule 34(2)(a): amended, on 29 July 2023, by [rule 25(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863308) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 34(2)(b): amended, on 29 July 2023, by [rule 25(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863308) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 34(2)(c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 34(4): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 34(5): inserted, on 29 July 2023, by [rule 25(3)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863308) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -717,6 +1064,20 @@ At a hearing, the Disciplinary Tribunal may receive as evidence any document, re
 <details><summary>Amendment history</summary>
 
 - Rule 35(2)(d): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
+
+<a id="LMS875781"></a>
+
+#### 35A Conditions imposed
+
+(1) The Teaching Council must monitor whether a teacher complies with any conditions imposed by the Disciplinary Tribunal.
+
+(2) The Teaching Council may refer any failure to comply with a condition to the Complaints Assessment Committee of its own motion as it sees fit.
+
+<details><summary>Amendment history</summary>
+
+- Rule 35A: inserted, on 29 July 2023, by [rule 26](../2023/164-teaching-council-amendment-rules-2023.md#LMS863310) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -766,12 +1127,11 @@ On receipt of an application for interim suspension under [section 498](../../..
 
 #### 38 Application of this Part
 
-This Part applies to a matter concerning a teacher’s competence that has been referred by the chief executive to a professional practice evaluator or directly to the Teaching Council.
+This Part applies to a report, complaint, or other matter concerning a teacher’s competence.
 
 <details><summary>Amendment history</summary>
 
-- Rule 38: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
-- Rule 38: amended, on 19 May 2018, by [rule 9](../2018/59-education-council-amendment-rules-2018.md#LMS22515) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 38: replaced, on 29 July 2023, by [rule 27](../2023/164-teaching-council-amendment-rules-2023.md#LMS863312) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -781,28 +1141,43 @@ This Part applies to a matter concerning a teacher’s competence that has been 
 
 #### 39 Process before investigation
 
-A matter concerning a teacher’s competence must be investigated only if it cannot, or appears unlikely to be able to, be dealt with satisfactorily by the teacher’s current employer.
+<details><summary>Amendment history</summary>
+
+- Rule 39: revoked, on 29 July 2023, by [rule 28](../2023/164-teaching-council-amendment-rules-2023.md#LMS863313) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6852069"></a>
 
 #### 40 Investigation by professional practice evaluator
 
-(1) When investigating a report or complaint referred to him or her, a professional practice evaluator must determine whether he or she is satisfied that the teacher concerned has not attained the required level of competence, and, in doing so, the professional practice evaluator may take any of the actions in subclause (2).
+(1) *\[Revoked\]*
 
-(2) The professional practice evaluator may take any steps that the professional practice evaluator considers are necessary, including 1 or more of the following:
+(2) When investigating a report, complaint or other matter referred to them by the chief executive or the Triage Committee, a professional practice evaluator may take any steps that the professional practice evaluator considers are necessary, including 1 or more of the following:
 
-- (a) conducting, or arranging for, an evaluation or assessment of the teacher’s competence:
+- (a) conducting, or arranging for, an evaluation or assessment of the teacher’s competence, having regard to any applicable standards established under [section 479](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172214) of the Act:
 - (b) arranging and, if necessary, attending meetings between the teacher and other people:
 - (c) seeking further information from the teacher or the initiator:
-- (d) referring the teacher to an impairment process:
+- (d) *\[Revoked\]*
 - (e) requiring the teacher’s employer or former employer to provide information in addition to information that has already been provided under [section 507](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172249) of the Act.
+
+(3) A professional practice evaluator may refer a report or complaint back to the chief executive or Triage Committee (as the case may be) for reconsideration.
+
+(4) The chief executive or Triage Committee (as the case may be) must take into account relevant findings of any investigation already undertaken by the professional practice evaluator when reconsidering the report or complaint.
 
 <details><summary>Amendment history</summary>
 
 - Rule 40 heading: amended, on 19 May 2018, by [rule 10(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22516) of the Education Council Amendment Rules 2018 (LI 2018/59).
-- Rule 40(1): amended, on 19 May 2018, by [rule 10(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22516) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 40(1): revoked, on 29 July 2023, by [rule 29(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863314) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 40(2): amended, on 29 July 2023, by [rule 29(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863314) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 40(2): amended, on 19 May 2018, by [rule 10(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22516) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 40(2)(a): amended, on 29 July 2023, by [rule 29(3)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863314) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 40(2)(d): revoked, on 29 July 2023, by [rule 29(4)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863314) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 40(2)(e): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 40(3): inserted, on 29 July 2023, by [rule 29(5)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863314) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 40(4): inserted, on 29 July 2023, by [rule 29(5)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863314) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -816,6 +1191,11 @@ A matter concerning a teacher’s competence must be investigated only if it can
 
 (3) If the assessment is that the teacher has not attained the required level of competence, then the report may recommend an appropriate outcome (as set out in [section 508](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172250) of the Act).
 
+(3A) Before finalising the report, the professional practice evaluator must—
+
+- (a) provide an opportunity for the teacher to comment on the report and provide evidence that may be relevant to the assessment under subclause (2); and
+- (b) include in the report any comment or evidence provided by the teacher under paragraph (a).
+
 (4) A copy of the report must be provided to the teacher.
 
 <details><summary>Amendment history</summary>
@@ -824,6 +1204,7 @@ A matter concerning a teacher’s competence must be investigated only if it can
 - Rule 41(1): amended, on 19 May 2018, by [rule 11(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22517) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 41(2): amended, on 19 May 2018, by [rule 11(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22517) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 41(3): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 41(3A): inserted, on 29 July 2023, by [rule 30](../2023/164-teaching-council-amendment-rules-2023.md#LMS863315) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -839,43 +1220,31 @@ A matter concerning a teacher’s competence must be investigated only if it can
 
 #### 42 Actions following report prepared by professional practice evaluator that recommends conditions be imposed
 
-(1) This rule applies if a report prepared under [rule 41](#DLM6851960) recommends that—
-
-- (a) conditions be imposed on—
-  - (i) the teacher’s practising certificate or authority to teach; or
-  - (ii) any subsequent practising certificate or authority to teach issued to the teacher; or
-- (b) conditions be imposed under paragraph (a)(i) and the register or list of authorised persons be annotated in a specified manner in relation to the conditions imposed.
-
-(2) The professional practice evaluator must use reasonable efforts to reach agreement with the teacher in order to impose conditions (and annotate the register or list of authorised persons, if applicable).
-
-(3) If the professional practice evaluator is unable to reach agreement with the teacher, the professional practice evaluator may refer the report to the Competence Authority.
-
 <details><summary>Amendment history</summary>
 
-- Rule 42 heading: amended, on 19 May 2018, by [rule 13(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22519) of the Education Council Amendment Rules 2018 (LI 2018/59).
-- Rule 42(2): amended, on 19 May 2018, by [rule 13(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22519) of the Education Council Amendment Rules 2018 (LI 2018/59).
-- Rule 42(3): amended, on 19 May 2018, by [rule 13(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22519) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 42: revoked, on 29 July 2023, by [rule 31](../2023/164-teaching-council-amendment-rules-2023.md#LMS863316) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM6852072"></a>
 
-#### 43 Actions following report prepared by professional practice evaluator that makes other recommendations
+#### 43 Actions following report prepared by professional practice evaluator
 
-(1) If a report prepared under [rule 41](#DLM6851960) recommends that—
+(1) If a professional practice evaluator prepares a report under [rule 41](#DLM6851960) that includes—
 
-- (a) the teacher be referred to an impairment process, the professional practice evaluator may refer the teacher to an impairment process; or
-- (b) the teacher’s practising certificate, authority to teach, or registration be cancelled, the professional practice evaluator may refer the report to the Competence Authority; or
-- (c) there be no further action, the professional practice evaluator may refer the report to the chief executive for a decision.
+- (a) an assessment that the teacher has attained the required level of competence, then the professional practice evaluator must refer the report to the chief executive; or
+- (b) an assessment that the teacher has not attained the required level of competence, then the professional practice evaluator must refer the report to the Competence Authority.
 
-(2) In any case, and instead of taking an action specified in subclause (1), the Chief Executive may refer the teacher directly to the Competence Authority.
+(2) If the chief executive receives a referral under subclause (1)(a), the chief executive may only—
+
+- (a) decide to take no further action; or
+- (b) refer the report to the Competence Authority.
 
 <details><summary>Amendment history</summary>
 
-- Rule 43 heading: amended, on 19 May 2018, by [rule 14(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22520) of the Education Council Amendment Rules 2018 (LI 2018/59).
-- Rule 43(1)(a): amended, on 19 May 2018, by [rule 14(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22520) of the Education Council Amendment Rules 2018 (LI 2018/59).
-- Rule 43(1)(b): replaced, on 19 May 2018, by [rule 14(3)](../2018/59-education-council-amendment-rules-2018.md#LMS22520) of the Education Council Amendment Rules 2018 (LI 2018/59).
-- Rule 43(1)(c): amended, on 19 May 2018, by [rule 14(4)](../2018/59-education-council-amendment-rules-2018.md#LMS22520) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 43: replaced, on 29 July 2023, by [rule 32](../2023/164-teaching-council-amendment-rules-2023.md#LMS863318) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -902,7 +1271,7 @@ A matter concerning a teacher’s competence must be investigated only if it can
 
 #### 45 Meeting of Competence Authority
 
-(1) On receiving a report from a professional practice evaluator, the Competence Authority must consider the report at a meeting of the Competence Authority.
+(1) On receiving a report from a professional practice evaluator or the chief executive (*see* [rule 43](#DLM6852072)), the Competence Authority must consider the report at a meeting of the Competence Authority.
 
 (2) A meeting of the Competence Authority must include at least 3 members, and at least 1 of the members present must be from the same sector as the teacher (that is, early childhood, primary, or secondary).
 
@@ -915,10 +1284,37 @@ A matter concerning a teacher’s competence must be investigated only if it can
 
 (4) A meeting of the Competence Authority may be in person, by telephone conference or video link, by exchange of email, or by any means that are necessary or convenient.
 
+(5) The following people may be present at a meeting of the Competence Authority:
+
+- (a) members of the Competence Authority:
+- (b) any administrative officers that the Competence Authority considers are necessary:
+- (c) the teacher and their counsel or another representative, if any:
+- (d) any support person of the teacher (*see* subclause (9)):
+- (e) the teacher’s current employer, if the Competence Authority considers that their attendance is desirable:
+- (f) any legal advisor to the Competence Authority:
+- (g) any other person expressly authorised by the Competence Authority to be present.
+
+(6) If the Competence Authority considers that the attendance of the teacher’s current employer is desirable, it must notify the teacher of its intention to contact the employer for the purpose of requesting the employer’s attendance.
+
+(7) The teacher may request to be heard by any means that would be permitted under subclause (4).
+
+(8) A request under subclause (7) must not be unreasonably refused.
+
+(9) The teacher—
+
+- (a) may have 1 person near them at the meeting to give support; or
+- (b) with the agreement of the Competence Authority, may have more than 1 person near them at the meeting to give support.
+
 <details><summary>Amendment history</summary>
 
+- Rule 45(1): amended, on 29 July 2023, by [rule 33(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863319) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 45(1): amended, on 19 May 2018, by [rule 16(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22522) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 45(3): replaced, on 19 May 2018, by [rule 16(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22522) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 45(5): inserted, on 29 July 2023, by [rule 33(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863319) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 45(6): inserted, on 29 July 2023, by [rule 33(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863319) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 45(7): inserted, on 29 July 2023, by [rule 33(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863319) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 45(8): inserted, on 29 July 2023, by [rule 33(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863319) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 45(9): inserted, on 29 July 2023, by [rule 33(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863319) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -926,34 +1322,25 @@ A matter concerning a teacher’s competence must be investigated only if it can
 
 #### 46 Replacement of member if conflict of interest
 
-(1) A party may, by notice in writing sent within 5 days after receiving notice of the hearing, object to the assigning of a member of the Competence Authority to participate in the hearing on the grounds that the member was the initiator or otherwise has a conflict of interest.
-
-(2) The chief executive must determine whether the grounds of objection are valid and, if they are, must replace the member with another member in accordance with [rule 63](#DLM6851951).
-
 <details><summary>Amendment history</summary>
 
-- Rule 46: replaced, on 19 May 2018, by [rule 17](../2018/59-education-council-amendment-rules-2018.md#LMS22524) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 46: revoked, on 29 July 2023, by [rule 34](../2023/164-teaching-council-amendment-rules-2023.md#LMS863320) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6852076"></a>
 
 #### 47 Conditions imposed
 
-(1) Any conditions imposed in accordance with the Act and these rules may include conditions designed—
+(1) The Teaching Council must monitor whether a teacher complies with any conditions imposed by the Competence Authority.
 
-- (a) to improve the teacher’s competence; and
-- (b) to restrict the teacher’s practice.
-
-(2) The chief executive must monitor whether the teacher complies with the conditions and the chief executive may refer the teacher to a professional practice evaluator if it appears that the teacher is not complying with or meeting the conditions.
-
-(3) If the chief executive is satisfied that a teacher has satisfactorily complied with the conditions imposed, the chief executive may release the teacher from the conditions.
-
-(4) The chief executive may approve the removal of any annotation on the register or list of authorised persons.
+(2) The Teaching Council may refer any failure to comply with a condition to the Complaints Assessment Committee of its own motion as it sees fit.
 
 <details><summary>Amendment history</summary>
 
-- Rule 47(2): amended, on 19 May 2018, by [rule 18](../2018/59-education-council-amendment-rules-2018.md#LMS22525) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 47: replaced, on 29 July 2023, by [rule 35](../2023/164-teaching-council-amendment-rules-2023.md#LMS863322) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -1085,15 +1472,13 @@ The chief executive must, as soon as practicable, give written notice of the dec
 
 #### 48D Replacement of members if conflict of interest
 
-(1) A party may, by notice in writing sent within 5 days after receiving notice of the hearing, object to the assigning of a member of the Registration Panel to participate in the hearing on the grounds that the member has a conflict of interest.
-
-(2) The chief executive must determine whether the grounds of objection are valid and, if they are, must replace the member with another member.
-
 <details><summary>Amendment history</summary>
 
-- Rule 48D: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 48D: revoked, on 29 July 2023, by [rule 36](../2023/164-teaching-council-amendment-rules-2023.md#LMS863323) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
+
+*\[Revoked\]*
 
 ### Notice of decision of Registration Panel
 
@@ -1173,12 +1558,13 @@ A notice of the Registration Panel’s decision must be sent to the applicant as
 
 #### 52 Validity of proceedings
 
-(1) The validity of proceedings or a decision of the Complaints Assessment Committee is not affected by—
+<details><summary>Amendment history</summary>
 
-- (a) a defect or deficiency in the appointment of a member of the Committee or a panel; or
-- (b) the temporary absence from a hearing of a member who is conducting the hearing.
+- Rule 52: revoked, on 29 July 2023, by [rule 37](../2023/164-teaching-council-amendment-rules-2023.md#LMS863324) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
-(2) However, all members must be present during the deliberations.
+</details>
+
+*\[Revoked\]*
 
 ### Disciplinary Tribunal
 
@@ -1247,12 +1633,13 @@ A notice of the Registration Panel’s decision must be sent to the applicant as
 
 #### 56 Validity of proceedings
 
-(1) The validity of proceedings or a decision of the Disciplinary Tribunal is not affected by—
+<details><summary>Amendment history</summary>
 
-- (a) a defect or deficiency in the appointment of a member of the Tribunal or a panel; or
-- (b) the temporary absence from a hearing of a member who is conducting the hearing.
+- Rule 56: revoked, on 29 July 2023, by [rule 38](../2023/164-teaching-council-amendment-rules-2023.md#LMS863325) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
-(2) However, all members must be present during the deliberations.
+</details>
+
+*\[Revoked\]*
 
 ### Competence Authority
 
@@ -1317,18 +1704,13 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 #### 58C Validity of proceedings
 
-(1) The validity of proceedings or a decision of the Competence Authority is not affected by—
-
-- (a) a defect or deficiency in the appointment of a member of the Competence Authority or a panel; or
-- (b) the temporary absence from a hearing of a member who is participating in the hearing.
-
-(2) However, all members must be present during the deliberations.
-
 <details><summary>Amendment history</summary>
 
-- Rule 58C: inserted, on 19 May 2018, by [rule 23](../2018/59-education-council-amendment-rules-2018.md#LMS22545) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 58C: revoked, on 29 July 2023, by [rule 39](../2023/164-teaching-council-amendment-rules-2023.md#LMS863326) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
+
+*\[Revoked\]*
 
 ### Investigators and professional practice evaluators
 
@@ -1340,7 +1722,7 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 <a id="DLM6852092"></a>
 
-#### 59 Powers of investigators and competence assessors
+#### 59 Powers of investigators and professional practice evaluators
 
 (1) An investigator or a professional practice evaluator may exercise any or all of the functions and powers of the Teaching Council necessary for the investigator or professional practice evaluator to deal with matters under these rules.
 
@@ -1348,6 +1730,7 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 <details><summary>Amendment history</summary>
 
+- Rule 59 heading: amended, on 29 July 2023, by [rule 40](../2023/164-teaching-council-amendment-rules-2023.md#LMS863327) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 59(1): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 59(1): amended, on 19 May 2018, by [rule 25](../2018/59-education-council-amendment-rules-2018.md#LMS22547) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 59(2): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
@@ -1358,14 +1741,16 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 #### 60 Investigators and professional practice evaluators not personally liable and indemnity
 
-(1) An investigator or a professional practice evaluator is not personally liable for an act or omission of the investigator or the professional practice evaluator acting in his or her capacity as an investigator or a professional practice evaluator and in good faith.
+(1) An investigator or a professional practice evaluator is not personally liable for an act or omission of the investigator or the professional practice evaluator acting in their capacity as an investigator or a professional practice evaluator and in good faith.
 
-(2) The Teaching Council must indemnify an investigator or professional practice evaluator for acts or omissions done in his or her capacity as an investigator or a professional practice evaluator and in good faith.
+(2) The Teaching Council must indemnify an investigator or professional practice evaluator for acts or omissions done in their capacity as an investigator or a professional practice evaluator and in good faith.
 
 <details><summary>Amendment history</summary>
 
 - Rule 60 heading: amended, on 19 May 2018, by [rule 26(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22548) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 60(1): amended, on 29 July 2023, by [rule 41](../2023/164-teaching-council-amendment-rules-2023.md#LMS863328) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 60(1): amended, on 19 May 2018, by [rule 26(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22548) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 60(2): amended, on 29 July 2023, by [rule 41](../2023/164-teaching-council-amendment-rules-2023.md#LMS863328) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 60(2): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 60(2): amended, on 19 May 2018, by [rule 26(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22548) of the Education Council Amendment Rules 2018 (LI 2018/59).
 
@@ -1414,7 +1799,13 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 </details>
 
-### Appointments to disciplinary bodies and Competence Authority
+### Appointments to disciplinary bodies, Competence Authority, or Registration Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 29 July 2023, by [rule 42](../2023/164-teaching-council-amendment-rules-2023.md#LMS863329) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
 
 <a id="DLM6852095"></a>
 
@@ -1422,13 +1813,14 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 (1) A term of appointment to a disciplinary body, the Competence Authority, or the Registration Panel must be no longer than 3 years.
 
-(2) Before appointing a person to a disciplinary body or the Competence Authority, the Teaching Council must—
+(2) Before appointing a person to a disciplinary body, the Competence Authority, or the Registration Panel, the Teaching Council must—
 
 - (a) consult with interested representative groups and persons; and
 - (b) consider the person’s personal attributes, including—
-  - (i) his or her knowledge of, and experience in, the matters likely to come before him or her; and
-  - (ii) his or her knowledge of, and experience in, the type of work that he or she is likely to engage in if appointed; and
-- (c) consider the extent to which the person’s appointment ensures a spread of experience and a balance of skills on the disciplinary body or the Competence Authority, as the case may be.
+  - (i) their knowledge of, and experience in, the matters likely to come before them; and
+  - (ia) their knowledge of, or experience with, Te Tiriti o Waitangi, te reo Māori, tikanga Māori, Māori medium education, or specific approaches to teaching and learning (for example, those set out in Te Aho Matua (*see* [section 202](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177838) of the Act)); and
+  - (ii) their knowledge of, and experience in, the type of work that they are likely to engage in if appointed; and
+- (c) consider the extent to which the person’s appointment ensures a spread of experience and a balance of skills on the disciplinary body, the Competence Authority, or the Registration Panel, as the case may be.
 
 (3) A person who is a member of a disciplinary body, the Competence Authority, or the Registration Panel may be reappointed as a member of that body.
 
@@ -1438,7 +1830,14 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 - Rule 61 heading: amended, on 19 May 2018, by [rule 28(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22553) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 61(1): amended, on 19 May 2018, by [rule 28(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22553) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 61(2): amended, on 29 July 2023, by [rule 43(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863330) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 61(2): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 61(2)(b)(i): amended, on 29 July 2023, by [rule 43(2)(a)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863330) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 61(2)(b)(i): amended, on 29 July 2023, by [rule 43(2)(b)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863330) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 61(2)(b)(ia): inserted, on 29 July 2023, by [rule 43(3)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863330) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 61(2)(b)(ii): amended, on 29 July 2023, by [rule 43(4)(a)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863330) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 61(2)(b)(ii): amended, on 29 July 2023, by [rule 43(4)(b)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863330) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 61(2)(c): amended, on 29 July 2023, by [rule 43(5)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863330) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 61(3): amended, on 19 May 2018, by [rule 28(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22553) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 61(4): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
@@ -1446,9 +1845,9 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 <a id="DLM6852096"></a>
 
-#### 62 Ceasing to hold position on disciplinary body or Competence Authority
+#### 62 Ceasing to hold position on disciplinary body, Competence Authority, or Registration Panel
 
-(1) The Teaching Council may notify a member of a disciplinary body or the Competence Authority that, subject to the procedure in subclauses (2) and (3) being followed, he or she is to cease to hold office as a member on the date specified in the notice.
+(1) The Teaching Council may notify a member of a disciplinary body, the Competence Authority, or the Registration Panel that, subject to the procedure in subclauses (2) and (3) being followed, they are to cease to hold office as a member on the date specified in the notice.
 
 (2) The notice to the member must state—
 
@@ -1458,39 +1857,81 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 (3) A person who has been notified in accordance with subclauses (1) and (2) ceases to be a member only after the person has had an opportunity to respond to the proposal and the Teaching Council has considered the person’s response before deciding whether to proceed with the proposal.
 
-(4) Subclause (5) applies if a person who is a member of a disciplinary body or the Competence Authority ceases to hold office (whether in accordance with subclauses (1) to (3), or because he or she has resigned, or because his or her term or appointment has expired).
+(4) Subclause (5) applies if a person who is a member of a disciplinary body, the Competence Authority, or the Registration Panel ceases to hold office (whether in accordance with subclauses (1) to (3), or because they have resigned, or because their term or appointment has expired).
 
 (5) With the written agreement of the chairperson of the Teaching Council,—
 
 - (a) the person remains in office until a successor is appointed; and
 - (b) even after a successor is appointed, the person may continue to serve as a member, for the purpose of completing a matter or thing that the member was involved in before ceasing to hold office.
 
-(6) A person who ceases to be a member of a disciplinary body or the Competence Authority is not entitled to any compensation or other payment or benefit relating to the person’s removal from office, irrespective of the reason for that removal.
+(6) A person who ceases to be a member of a disciplinary body, the Competence Authority, or the Registration Panel is not entitled to any compensation or other payment or benefit relating to the person’s removal from office, irrespective of the reason for that removal.
 
 <details><summary>Amendment history</summary>
 
+- Rule 62 heading: amended, on 29 July 2023, by [rule 44(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863331) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 62(1): amended, on 29 July 2023, by [rule 44(2)(a)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863331) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 62(1): amended, on 29 July 2023, by [rule 44(2)(b)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863331) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 62(1): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 62(2)(c): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 62(3): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 62(4): amended, on 29 July 2023, by [rule 44(3)(a)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863331) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 62(4): amended, on 29 July 2023, by [rule 44(3)(b)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863331) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 62(4): amended, on 29 July 2023, by [rule 44(3)(c)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863331) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 62(5): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 62(6): amended, on 29 July 2023, by [rule 44(4)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863331) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
-### Conflicts of interest and confidentiality
+### Conflicts of interest, validity of proceedings, and confidentiality
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 29 July 2023, by [rule 45](../2023/164-teaching-council-amendment-rules-2023.md#LMS863332) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
 
 <a id="DLM6851951"></a>
 
 #### 63 Conflict of interest
 
-(1) A member of a disciplinary body, the Competence Authority, or the Teaching Council must not be involved in a matter if the member was the initiator.
+(1) The rule applies if a matter is allocated to a relevant panel under these rules or the Act.
 
-(2) Subclause (3) applies if a matter has been allocated to a panel of a disciplinary body or to the Competence Authority in which a member was the initiator or has a conflict of interest.
+(2) A person must not be a member of the relevant panel if—
 
-(3) The chief executive must provide a replacement member if necessary to ensure that the panel or Authority consists of the required number of members.
+- (a) the person was an initiator of the matter; or
+- (b) the person otherwise has a conflict of interest.
+
+(3) If the chief executive considers that a person is a member of a relevant panel in breach of subclause (2), the chief executive must—
+
+- (a) remove the person from the panel; and
+- (b) provide a replacement member if necessary to ensure the panel consists of the required number of members.
+
+(4) In this rule, **relevant panel** means—
+
+- (a) a panel of a disciplinary body; or
+- (b) a panel of the Competence Authority; or
+- (c) the Registration Panel.
 
 <details><summary>Amendment history</summary>
 
-- Rule 63(1): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 63: replaced, on 29 July 2023, by [rule 46](../2023/164-teaching-council-amendment-rules-2023.md#LMS863335) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+<a id="LMS875847"></a>
+
+#### 63A Validity of proceedings
+
+(1) The validity of proceedings or a decision of the Complaints Assessment Committee, Disciplinary Tribunal, Competence Authority, Registration Panel, or a panel of any of the preceding bodies is not affected by—
+
+- (a) a defect or deficiency in the appointment of a member; or
+- (b) the temporary absence from a hearing or meeting, as the case may be, of a member who is conducting the hearing or meeting.
+
+(2) However, all members must be present during any deliberations.
+
+<details><summary>Amendment history</summary>
+
+- Rule 63A: inserted, on 29 July 2023, by [rule 47](../2023/164-teaching-council-amendment-rules-2023.md#LMS863337) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 
 </details>
 
@@ -1498,15 +1939,17 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 #### 64 Confidentiality
 
-(1) Information disclosed to, or held by, a competence assessor, the Competence Authority, or the Complaints Assessment Committee in respect of a report or complaint or other matter is confidential.
+(1) Information disclosed to, or held by, a professional practice evaluator, the Competence Authority, or the Complaints Assessment Committee in respect of a report or complaint or other matter is confidential.
 
 (2) Despite subclause (1),—
 
-- (a) the Teaching Council may advise that a person is before the Complaints Assessment Committee or is subject to an investigation into his or her competence; and
+- (a) the Teaching Council may advise that a person is before the Complaints Assessment Committee or is subject to an investigation into their competence; and
 - (b) the Teaching Council may publish anonymised decisions of the Competence Authority and the Complaints Assessment Committee.
 
 <details><summary>Amendment history</summary>
 
+- Rule 64(1): amended, on 29 July 2023, by [rule 48(1)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863338) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 64(2)(a): amended, on 29 July 2023, by [rule 48(2)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863338) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 64(2)(a): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 64(2)(b): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
@@ -1528,10 +1971,10 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 (2) The Teaching Council must, in relation to an applicant for whom a Police vet is required,—
 
-- (a) advise the applicant that his or her application will not be considered unless a Police vet is obtained; and
+- (a) advise the applicant that their application will not be considered unless a Police vet is obtained; and
 - (b) request from the applicant the information necessary for the Police vet to be carried out.
 
-(3) If an applicant does not consent to a Police vet or does not provide the information necessary for a Police vet to be carried out, the Teaching Council must not take any further steps in relation to his or her application, including obtaining a Police vet.
+(3) If an applicant does not consent to a Police vet or does not provide the information necessary for a Police vet to be carried out, the Teaching Council must not take any further steps in relation to their application, including obtaining a Police vet.
 
 (4) The Teaching Council must establish and maintain with the Police secure information-sharing processes that relate to Police vets.
 
@@ -1539,6 +1982,8 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 - Rule 65(1): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 65(2): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 65(2)(a): amended, on 29 July 2023, by [rule 49](../2023/164-teaching-council-amendment-rules-2023.md#LMS863339) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+- Rule 65(3): amended, on 29 July 2023, by [rule 49](../2023/164-teaching-council-amendment-rules-2023.md#LMS863339) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
 - Rule 65(3): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 65(4): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
@@ -1744,7 +2189,7 @@ The following rules are revoked:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2 clause 3(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 1 clause 3(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -1754,29 +2199,60 @@ The following rules are revoked:
 
 Only applications for registration as a teacher received by the Education Council on or after 19 May 2018 may be considered by the Registration Panel.
 
+<a id="LMS875857"></a>
+
+## Part 3 Provisions relating to Teaching Council Amendment Rules 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 29 July 2023, by [rule 50(a)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863340) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
+<a id="LMS875858"></a>
+
+#### 5 Reports, complaints or matters before 29 July 2023
+
+(1) This clause applies to a report, complaint, or other matter under the rules that—
+
+- (a) was begun before 29 July 2023; and
+- (b) is yet to be determined or completed on 29 July 2023.
+
+(2) The report, complaint, or other matter must be determined or completed in accordance with the rules in force immediately before 29 July 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 29 July 2023, by [rule 50(a)](../2023/164-teaching-council-amendment-rules-2023.md#LMS863340) of the Teaching Council Amendment Rules 2023 (SL 2023/164).
+
+</details>
+
 Dated at Wellington this 25th day of May 2016.
 
 Barbara Ala’alatoa,<br>Chairperson of the Education Council of Aotearoa New Zealand.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 2 June 2016.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Teaching Council Rules 2016 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the Teaching Council Rules 2016 that incorporates the amendments made to the rules so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Teaching Council Amendment Rules 2023](../2023/164-teaching-council-amendment-rules-2023.md#LMS863258) (SL 2023/164)
 
 [Teaching Council Amendment Rules 2021](../2021/322-teaching-council-amendment-rules-2021.md#LMS567510) (LI 2021/322)
 
