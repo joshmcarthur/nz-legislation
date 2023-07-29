@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2023-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 29 July 2023
 
 **Assent:** 31 July 2020
 
@@ -11953,7 +11953,9 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 #### 497 Powers of Complaints Assessment Committee
 
-(1) The Complaints Assessment Committee may investigate any report, complaint, or matter referred to it under [section 496](#LMS172235).
+(1) The Complaints Assessment Committee may investigate any report, complaint, or matter referred to it under [section 496](#LMS172235) and, for this purpose, may conduct a hearing.
+
+(1A) A hearing is to be a hearing on the papers, unless the Complaints Assessment Committee otherwise directs.
 
 (2) Following an investigation, the Complaints Assessment Committee may do 1 or more of the following:
 
@@ -11963,23 +11965,36 @@ The Teaching Council may establish advisory committees for specific aspects of i
   - (i) assessment of an impairment:
   - (ii) assistance with an impairment.
 
-(3) If the Complaints Assessment Committee makes a finding of misconduct that is not serious misconduct, by agreement with the teacher and the person who made the complaint or report or referred the matter, it may do 1 or more of the following:
+(3) If the Complaints Assessment Committee makes a finding of misconduct or serious misconduct, with the agreement of the teacher concerned, it may do 1 or more of the following:
 
 - (a) censure the teacher:
 - (b) impose conditions on the teacher’s practising certificate or authority, including (without limitation) requiring the teacher to undergo supervision or professional development:
-- (c) suspend the teacher’s practising certificate or authority for a specified period, or until specified conditions are met:
+- (c) *\[Repealed\]*
 - (d) annotate the register or the list of authorised persons in a specified manner:
 - (e) direct the Teaching Council to impose conditions on any subsequent practising certificate issued to the teacher.
 
 (4) The Complaints Assessment Committee may, at any time, refer a matter to the Disciplinary Tribunal for a hearing.
 
-(5) The Complaints Assessment Committee must refer to the Disciplinary Tribunal any matter that the Committee considers may possibly constitute serious misconduct.
+(5) The Complaints Assessment Committee must refer to the Disciplinary Tribunal any matter if the Committee considers that either of the following powers is likely to be considered in order to address the matter:
+
+- (a) the power to suspend a teacher’s practising certificate or authority under [section 500(1)(d)](#LMS172239):
+- (b) the power to cancel a teacher’s registration or authority or practising certificate under [section 500(1)(g)](#LMS172239).
 
 (6) When a matter is referred to the Disciplinary Tribunal under subsection (5), a notice must be sent to the teacher concerned setting out the charge of misconduct against the teacher.
 
 (7) Any person authorised by the Complaints Assessment Committee may require an employer, a former employer, or a government agency to provide information that the person considers necessary for the purposes of an investigation.
 
 1989 No 80 [s 401](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 497(1): amended, on 29 July 2023, by [section 44(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608050) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 497(1A): inserted, on 29 July 2023, by [section 44(2)](../2022/38-education-and-training-amendment-act-2022.md#LMS608050) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 497(3): amended, on 29 July 2023, by [section 44(3)](../2022/38-education-and-training-amendment-act-2022.md#LMS608050) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 497(3)(c): repealed, on 29 July 2023, by [section 44(4)](../2022/38-education-and-training-amendment-act-2022.md#LMS608050) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 497(5): replaced, on 29 July 2023, by [section 44(5)](../2022/38-education-and-training-amendment-act-2022.md#LMS608050) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
 
 <a id="LMS172237"></a>
 
@@ -12022,6 +12037,36 @@ The Teaching Council may establish advisory committees for specific aspects of i
 - (b) the Disciplinary Tribunal has carried out whatever action it decides to take under section 500(1), if the Complaints Assessment Committee has referred the matter to the Disciplinary Tribunal under [section 497(4) or (5)](#LMS172236).
 
 1989 No 80 [s 403](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<a id="LMS875562"></a>
+
+#### 499A Review of Complaints Assessment Committee decisions
+
+(1) A teacher who is the subject of a decision by the Complaints Assessment Committee under [section 497(2) or (3)](#LMS172236), or the person who made the complaint or report or referred the matter to the Committee under [section 496](#LMS172235) that led to the decision, may request that the Disciplinary Tribunal review all or part of that decision.
+
+(2) A request for a review under this section must be made within 28 days after receipt of written notice of the decision, or any longer period that the Disciplinary Tribunal allows.
+
+(3) The review is by way of written notice to the Disciplinary Tribunal of the teacher’s or person’s intention to request a review, accompanied by—
+
+- (a) a copy of the written notice of the decision; and
+- (b) the fee prescribed by notice made under [section 480](#LMS172216), if any; and
+- (c) any other information that the teacher or person wishes the Disciplinary Tribunal to consider in relation to the review.
+
+(4) The review is by way of rehearing.
+
+(5) The Disciplinary Tribunal must consider the review as soon as practicable, and may confirm, reverse, or modify the decision in accordance with its powers under [section 500](#LMS172239), or refer the matter back to the Complaints Assessment Committee.
+
+(6) Nothing in this section gives the Disciplinary Tribunal power to review any part of the Complaint Assessment Committee’s decision to which the request does not relate.
+
+(7) A decision of the Complaints Assessment Committee continues in force and has effect pending the determination of the review.
+
+(8) The Disciplinary Tribunal may order a party to pay the costs incurred by the other party in respect of the review.
+
+<details><summary>Amendment history</summary>
+
+- Section 499A: inserted, on 29 July 2023, by [section 45](../2022/38-education-and-training-amendment-act-2022.md#LMS608052) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
 
 <a id="LMS172239"></a>
 
