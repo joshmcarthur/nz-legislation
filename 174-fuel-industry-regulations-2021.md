@@ -10,9 +10,9 @@ gazetted: "2021-07-08"
 
 # Fuel Industry Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/174/en/2022-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/174/en/2023-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2022
+**Version as at:** 30 July 2023
 
 Patsy Reddy, Governor-General
 
@@ -633,7 +633,7 @@ A fuel importer must, by no later than 1 September of each year, provide or disc
 
 <details><summary>Amendment history</summary>
 
-- Part 3B: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+- Part 3B: revoked, on the close of 29 July 2023, by [regulation 17Q](#LMS671713).
 
 </details>
 
@@ -641,111 +641,53 @@ A fuel importer must, by no later than 1 September of each year, provide or disc
 
 #### 17M Which engine fuels information disclosure requirements in this Part apply to
 
-For the purpose of [section 27(2)(a)](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS324297) of the Act, this Part applies to the following engine fuels:
-
-- (a) regular grade petrol:
-- (b) diesel:
-- (c) premium grade petrol with a research octane number of 95:
-- (d) premium grade petrol with a research octane number of 98.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 17M: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+- Regulation 17M: revoked, on the close of 29 July 2023, by [regulation 17Q](#LMS671713).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS671710"></a>
 
 #### 17N Interpretation
 
-In this Part,—
-
-**ETS costs** means New Zealand emissions trading scheme costs under the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
-
-**own** has the same meaning as in [regulation 17B](#LMS671645)
-
-**taxes** includes, where relevant,—
-
-- (a) excise duty and excise-equivalent duty on motor spirits under the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920):
-- (b) goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034):
-- (c) fuel levy under [sections 213(2)(c) and (3)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817) and [214(4)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102821) of the Accident Compensation Act 2001:
-- (d) local authorities fuel tax under the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531):
-- (e) petroleum or engine fuel monitoring levy under the [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753):
-- (f) regional fuel tax under the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229).
-
-**week** means the period beginning at 12.00 am on a Monday and ending at 11.59 pm on the following Sunday.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 17N: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+- Regulation 17N: revoked, on the close of 29 July 2023, by [regulation 17Q](#LMS671713).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS671711"></a>
 
 #### 17O Daily disclosures relating to engine fuel prices
 
-(1) A fuel importer must record and retain the following information in relation to each engine fuel to which this Part applies:
-
-- (a) the total volume of engine fuel sold to resellers on each day:
-- (b) the total revenue (before tax) earned from engine fuel sold to resellers on each day:
-- (c) the cost to replace the engine fuel sold to resellers on each day, including international shipping and wharfage costs:
-- (d) the taxes and ETS costs accrued in relation to the engine fuel sold to resellers on each day.
-
-(2) A fuel importer must record and retain the following information in respect of all retail fuel sites owned by the fuel importer and in relation to each engine fuel to which this Part applies:
-
-- (a) the total volume of engine fuel sold from those retail fuel sites on each day:
-- (b) the total revenue (before tax) earned from engine fuel sold on each day:
-- (c) the cost to replace the engine fuel sold on each day, including international shipping and wharfage costs:
-- (d) the taxes and ETS costs accrued in relation to the engine fuel sold on each day.
-
-(3) The fuel importer must disclose all information recorded and retained under subclause (1) or (2) to the chief executive on an indicative basis no later than 5.00 pm on the second working day after the close of the week to which the information relates.
-
-(4) The fuel importer must provide any corrections to the information disclosed under subclause (3) to the extent necessary to ensure that, no later than the 21st day of the calendar month after the close of the week to which disclosure relates, full and correct information has been disclosed to the chief executive in respect of all the matters referred to in subclauses (1) and (2).
-
-(5) The fuel importer must retain the information disclosed to the chief executive under subclauses (3) and (4) for a period of 7 years after the date of the disclosure.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 17O: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+- Regulation 17O: revoked, on the close of 29 July 2023, by [regulation 17Q](#LMS671713).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS671712"></a>
 
 #### 17P Weekly disclosures relating to engine fuel prices
 
-(1) A wholesale supplier or distributor (other than a fuel importer) must record and retain the following information in relation to each engine fuel type to which this Part applies:
-
-- (a) the total volume of engine fuel sold to resellers during each week:
-- (b) the total revenue (before tax) earned from engine fuel sold to resellers during each week:
-- (c) the actual price paid by the wholesale supplier or distributor for the engine fuel sold during each week:
-- (d) the taxes and ETS costs accrued in relation to the engine fuel sold during each week.
-
-(2) A wholesale supplier or distributor (other than a fuel importer) must record and retain the following information in respect of retail fuel sites owned by the wholesale supplier or distributor and in relation to each engine fuel type to which this Part applies:
-
-- (a) the total volume of engine fuel sold during each week:
-- (b) the total revenue (before tax) earned from engine fuel sales during each week:
-- (c) the actual price paid by the wholesale supplier or distributor for the engine fuel sold during each week:
-- (d) the taxes and ETS costs accrued in relation to the engine fuel sold during each week.
-
-(3) The wholesale supplier or distributor must disclose all information recorded and retained under subclauses (1) and (2) to the chief executive on an indicative basis no later than 5.00 pm on the second working day after the close of the week to which the information relates.
-
-(4) The wholesale supplier or distributor must provide any corrections to the information disclosed under subclause (3) to the extent necessary to ensure that, no later than the 21st day of the calendar month after the close of the week to which disclosure relates, full and correct information has been disclosed to the chief executive in respect of all the matters referred to in subclauses (1) and (2).
-
-(5) The wholesale supplier or distributor must retain the information disclosed to the chief executive under subclauses (3) and (4) for a period of 7 years after the date of the disclosure.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 17P: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+- Regulation 17P: revoked, on the close of 29 July 2023, by [regulation 17Q](#LMS671713).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS671713"></a>
 
 #### 17Q Revocation of Part
-
-This Part is revoked on the expiry of the date that is 28 days after the date specified in [regulation 2(2)](../2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS659511) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022.
 
 2023-07-30
 
@@ -755,10 +697,11 @@ Part 3B is revoked on close of 29 July 2023 unless reinstatement date is renewed
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17Q: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
-- Regulation 17Q: amended, on 14 July 2022, by [regulation 4](../2022/183-fuel-industry-amendment-regulations-no-2-2022.md#LMS698781) of the Fuel Industry Amendment Regulations (No 2) 2022 (SL 2022/183).
+- Regulation 17Q: revoked, on the close of 29 July 2023, by regulation 17Q.
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS511749"></a>
 
@@ -990,8 +933,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Fuel Industry Amendment Regulations (No 2) 2022](../2022/183-fuel-industry-amendment-regulations-no-2-2022.md#LMS698775) (SL 2022/183)
-
 [Fuel Industry Amendment Regulations 2022](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668382) (SL 2022/86)
 
 [Fuel Industry Amendment Regulations 2021](432-fuel-industry-amendment-regulations-2021.md#LMS615540) (SL 2021/432)
+
+Fuel Industry Regulations 2021 (LI 2021/174): [regulation 17Q](#LMS671713)
