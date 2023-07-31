@@ -10,9 +10,9 @@ gazetted: "2010-10-07"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2022-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2023-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2022
+**Version as at:** 31 July 2023
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -144,6 +144,24 @@ A cash report must contain the information set out in the [Schedule](#LMS520287)
 </details>
 
 *\[Revoked\]*
+
+<a id="LMS876773"></a>
+
+#### 7A Exemption from providing cash report: cash carried on craft
+
+(1) The movement of accompanied cash into or out of New Zealand on a craft is exempt from the requirement in [section 68(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140933) of the Act for a cash report in respect of the cash if the cash—
+
+- (a) is being carried on the craft for craft-related purposes; and
+- (b) does not leave the craft while it is in New Zealand territorial waters; and
+- (c) is stored securely on the craft by means of a safe or other secure housing while it is in New Zealand territorial waters.
+
+(2) In subclause (1), **craft** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 31 July 2023, by [regulation 4](../2023/157-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS859254) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2023 (SL 2023/157).
+
+</details>
 
 <a id="DLM3160914"></a>
 
@@ -428,6 +446,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2023](../2023/157-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS859246) (SL 2023/157)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723896) (SL 2022/226)
 
