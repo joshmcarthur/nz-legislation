@@ -10,9 +10,9 @@ gazetted: "2016-11-10"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Prescribed Transactions Reporting) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/258/en/2022-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/258/en/2023-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2022
+**Version as at:** 31 July 2023
 
 Patsy Reddy, Governor-General
 
@@ -97,6 +97,23 @@ For the purposes of [section 48A](../../../act/public/2009/35-anti-money-launder
 #### 7 Information to be included in section 48A(1) report
 
 The information to be included in a section 48A(1) report is the information set out in [Schedule 2](#DLM6960559).
+
+<a id="LMS876820"></a>
+
+#### 8 Prescribed transaction report to be submitted when making or receiving prescribed transaction through another reporting entity
+
+(1) This regulation applies to a designated non-financial business or profession that makes or receives a prescribed transaction on behalf of a customer from or into its trust account held with another reporting entity.
+
+(2) The designated non-financial business or profession must—
+
+- (a) submit a prescribed transaction report under [section 48A(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325023) of the Act containing the relevant information set out in [section 48B(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325024) of the Act and [Part 1](#DLM6960585) of Schedule 2 that it holds in relation to the transfer; and
+- (b) include in that report any unique identifier it receives in relation to the transfer for the purpose of enabling the Commissioner to match complementary reports made by other reporting entities under [section 48A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325023).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: inserted, on 31 July 2023, by [regulation 4](../2023/160-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md#LMS859513) of the Anti-Money Laundering and Countering Financing of Terrorism (Prescribed Transactions Reporting) Amendment Regulations 2023 (SL 2023/160).
+
+</details>
 
 <a id="DLM6960557"></a>
 
@@ -288,6 +305,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Prescribed Transactions Reporting) Amendment Regulations 2023](../2023/160-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md#LMS859506) (SL 2023/160)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Prescribed Transactions Reporting) Amendment Regulations 2022](../2022/265-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md#LMS755800) (SL 2022/265)
 
