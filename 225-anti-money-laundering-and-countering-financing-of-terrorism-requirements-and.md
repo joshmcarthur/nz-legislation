@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2021-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2023-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 July 2021
+**Version as at:** 31 July 2023
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 27th day of June 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -52,18 +52,25 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
 
-**nominee director** means an individual who is a director of a company within the meaning of [section 126](../../../act/public/1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993 and who is required to carry out or accustomed to carrying out the role of director in accordance with the directions or instructions of another person who is not a director of the company
+**nominee director** means—
+
+- (a) an individual who is a director of a company within the meaning of [section 126(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993 and who is required to carry out or accustomed to carrying out the role of director in accordance with the directions or instructions of another person who is not a director of the company; but
+- (b) does not include an individual who is a director of a company (**A**) within the meaning of [section 126(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993 and who is required to follow, or accustomed to following, the directions or instructions of a holding company of A or an appointing shareholder
 
 **nominee general partner** means a person who is a general partner of a limited partnership within the meaning of [section 19](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139160) of the Limited Partnerships Act 2008 and who is required to carry out or accustomed to carrying out the role of general partner in accordance with the directions or instructions of another person who is not a general partner of the limited partnership
 
 **nominee shareholder** means a person who is a shareholder of a company within the meaning of [section 96](../../../act/public/1993/105-companies-act-1993.md#DLM320461) of the Companies Act 1993 and who is required to carry out or accustomed to carrying out the role of shareholder in accordance with the directions or instructions of another person who is not a shareholder of the company, but does not include—
 
 - (a) a shareholder of a customer listed in [section 18(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612) of the Act; or
-- (b) a shareholder who is a trustee of an employee share purchase scheme within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+- (b) a shareholder who is a trustee of an employee share purchase scheme within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**relevant service** has the same meaning as in [regulation 4](223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM3844347) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3: replaced, on 9 July 2021, by [regulation 4](../2021/147-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS499132) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2021 (LI 2021/147).
+- Regulation 3 **nominee director**: replaced, on 31 July 2023, by [regulation 4(1)](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861824) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+- Regulation 3 **relevant service**: inserted, on 31 July 2023, by [regulation 4(2)](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861824) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
 
 </details>
 
@@ -243,6 +250,48 @@ A reporting entity must conduct enhanced customer due diligence in accordance wi
 
 </details>
 
+<a id="LMS876838"></a>
+
+#### 12A Customer due diligence requirements for when relevant service not initially provided
+
+(1) This regulation applies to a designated non-financial business or profession that—
+
+- (a) has previously provided a service to a customer that is not a relevant service; and
+- (b) is subsequently engaged by that customer to provide a relevant service.
+
+(2) The designated non-financial business or profession must conduct customer due diligence on the customer in the circumstances described in [sections 14](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852), [18](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612), and [22](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act.
+
+(3) However, the designated non-financial business or profession may carry out verification of identity after it is engaged to provide the relevant service if—
+
+- (a) it is essential not to interrupt normal business practice; and
+- (b) money laundering and financing of terrorism risks are effectively managed through appropriate risk management procedures; and
+- (c) verification of identity is completed as soon as is practicable after the designated non-financial business or profession is engaged to provide the relevant service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12A: inserted, on 31 July 2023, by [regulation 5](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861827) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS876840"></a>
+
+#### 12B Customer due diligence requirements where designated non-financial business or profession provides relevant service to repeat customer outside of ongoing business relationship
+
+(1) This regulation applies to a designated non-financial business or profession that repeatedly provides 1 or more relevant services to the same customer in circumstances outside of an ongoing business relationship.
+
+(2) The designated non-financial business or profession is not required to obtain or verify any documents, data, or information that it has previously obtained and verified relating to a customer that it has conducted customer due diligence on in the circumstances described in [sections 14](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852), [18](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612), and [22](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act, unless—
+
+- (a) there are reasonable grounds to doubt the adequacy or veracity of the documents, data, or information previously obtained; or
+- (b) the level of risk involved otherwise requires it.
+
+(3) To avoid doubt, subclause (2) does not exempt the designated non-financial business or profession from the requirements to conduct ongoing customer due diligence and account monitoring in accordance with [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12B: inserted, on 31 July 2023, by [regulation 5](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861827) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
 <a id="LMS521742"></a>
 
 #### 13 Time period for audit of risk assessment and AML/CFT programme
@@ -255,6 +304,89 @@ For the purposes of [section 59(2)](../../../act/public/2009/35-anti-money-laund
 <details><summary>Amendment history</summary>
 
 - Regulation 13: inserted, on 9 July 2021, by [regulation 5](../2021/147-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS499136) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2021 (LI 2021/147).
+
+</details>
+
+<a id="LMS876843"></a>
+
+#### 14 Verification information
+
+For the purposes of [sections 32(1)(a)(ii)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140877) and [33(2)(c)(ii)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140880) of the Act, relevant **verification information** means a copy of the records used by the person being relied on to verify the customer’s identity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: inserted, on 31 July 2023, by [regulation 6](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861842) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS876846"></a>
+
+#### 15 Countries with insufficient anti-money laundering and countering financing of terrorism systems or measures
+
+For the purposes of [sections 22(1)(a)(ii) and (b)(ii)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) and [57(1)(h)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914) of the Act, a **country that has insufficient anti-money laundering and countering financing of terrorism systems or measures in place** includes a country identified by the Financial Action Task Force as being a high-risk jurisdiction subject to a call for action.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: inserted, on 31 July 2023, by [regulation 6](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861842) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS876855"></a>
+
+#### 16 Time at which real estate agents must conduct customer due diligence
+
+(1) For the purpose of [sections 14(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852), [18(3A)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612), and [22(6)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act, a real estate agent must conduct customer due diligence,—
+
+- (a) in relation to a commercial lease transaction, before the real estate agent presents a lease agreement to the landlord:
+- (b) in relation to an assignment to lease transaction, before the real estate agent presents an assignment of lease to the assignee:
+- (c) in relation to a sublease transaction, before the real estate agent presents a sublease agreement to the outgoing tenant:
+- (d) in relation to any other real estate transaction, once there is a fully signed agency agreement and before carrying out any further real estate agency work for the customer.
+
+(2) Nothing in subclause (1) applies to an agent who is a conjunctional agent.
+
+(3) For the purposes of this regulation,—
+
+**agency agreement** has the same meaning as in [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008
+
+**commercial lease transaction** means a transaction specified in paragraph (b) of the definition of transaction in [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008
+
+**conjuctional agent** means a real estate agent who is under a written conjunctional agency agreement with a listing agent to introduce a purchaser, and who also acts for a client who is the vendor in a real estate transaction
+
+**real estate agency work** has the same meaning as in [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: inserted, on 31 July 2023, by [regulation 6](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861842) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS876856"></a>
+
+#### 17 Prescribed enactments for purposes of section 140 of Act
+
+The following enactments are prescribed for the purposes of [section 140](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141044) of the Act:
+
+- (a) the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
+- (b) the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501):
+- (c) the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622):
+- (d) the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
+- (e) the [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md#DLM87622):
+- (f) the [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md#DLM294848):
+- (g) the [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md#DLM204972):
+- (h) the [Environment Act 1986](../../../act/public/1986/127-environment-act-1986.md#DLM98974):
+- (i) the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191):
+- (j) the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802):
+- (k) the [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md#DLM255625):
+- (l) the [Gaming Duties Act 1971](../../../act/public/1971/34-gaming-duties-act-1971.md#DLM398477):
+- (m) the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300):
+- (n) the [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md#DLM1102100):
+- (o) the [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179903):
+- (p) the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802):
+- (q) the [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md#DLM222446).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: inserted, on 31 July 2023, by [regulation 6](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861842) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
 
 </details>
 
@@ -1825,25 +1957,29 @@ Signature:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 June 2011.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861812) (SL 2023/161)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2021](../2021/147-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS499117) (LI 2021/147)
 
