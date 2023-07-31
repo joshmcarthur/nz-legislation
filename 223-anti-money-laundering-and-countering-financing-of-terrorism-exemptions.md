@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2021-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2023-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 July 2021
+**Version as at:** 31 July 2023
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 27th day of June 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -67,6 +67,8 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
 
+**Entain New Zealand Limited** means the company that has entered into partnering arrangement with TAB NZ in accordance with [section 54(4)](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292103) of the Racing Industry Act 2020
+
 **financial activity** means any financial activity referred to in paragraph (a)(i) to (xiii) of the definition of financial institution in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act
 
 **pre-transition KiwiSaver scheme** means a KiwiSaver scheme that continues to be registered in the KiwiSaver schemes register under [clause 18(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702396) of Schedule 4 of the Financial Markets Conduct Act 2013
@@ -85,6 +87,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4 **Entain New Zealand Limited**: inserted, on 31 July 2023, by [regulation 4](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859604) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 - Regulation 4 **pre-transition KiwiSaver scheme**: inserted, on 1 December 2014, by [regulation 4](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287228) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
 - Regulation 4 **pre-transition superannuation scheme**: inserted, on 1 December 2014, by [regulation 4](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287228) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
 - Regulation 4 **superannuation scheme**: inserted, on 1 December 2014, by [regulation 4](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287228) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
@@ -132,13 +135,15 @@ A reporting entity that is an intermediary institution is exempt from making a p
 
 <a id="LMS237454"></a>
 
-#### 6AB Exemption of TAB NZ from some duties under section 31 of Act
+#### 6AB Exemption of TAB NZ and Entain New Zealand Limited from some duties under section 31 of Act
 
-TAB NZ, in carrying out its duties under [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) of the Act, is not required to link a cash transaction between a person and TAB NZ involving less than $10,000.
+(1) TAB NZ, in carrying out its duties under [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) of the Act, is not required to link a cash transaction between a person and TAB NZ involving less than $10,000.
+
+(2) Entain New Zealand Limited, in carrying out its duties under [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) of the Act, is not required to link a cash transaction between a person and Entain New Zealand Limited involving less than $10,000.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6AB: replaced, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Regulation 6AB: replaced, on 31 July 2023, by [regulation 5](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859606) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 
 </details>
 
@@ -167,9 +172,9 @@ TAB NZ, in carrying out its duties under [section 31](../../../act/public/2009/3
 
 <a id="LMS237457"></a>
 
-#### 7A Certain transactions with TAB NZ exempt from section 49(2) of Act
+#### 7A Certain transactions with TAB NZ or Entain New Zealand Limited exempt from section 49(2) of Act
 
-(1) This regulation applies to 1 or more of the following transactions that take place between a person and TAB NZ:
+(1) This regulation applies to 1 or more of the following transactions that take place between a person and TAB NZ or a person and Entain New Zealand Limited:
 
 - (a) the purchase of vouchers below $10,000:
 - (b) the redemption of vouchers below $10,000:
@@ -185,7 +190,9 @@ TAB NZ, in carrying out its duties under [section 31](../../../act/public/2009/3
 <details><summary>Amendment history</summary>
 
 - Regulation 7A: inserted, on 1 August 2019, by [regulation 5](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95111) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
+- Regulation 7A heading: amended, on 31 July 2023, by [regulation 6(1)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859607) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 - Regulation 7A heading: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Regulation 7A(1): amended, on 31 July 2023, by [regulation 6(2)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859607) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 - Regulation 7A(1): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Regulation 7A(3): revoked, on 9 July 2021, by [regulation 5](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499393) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021 (LI 2021/146).
 
@@ -213,10 +220,7 @@ TAB NZ, in carrying out its duties under [section 31](../../../act/public/2009/3
 
 #### 9 Certain currency exchange transactions in hotels, etc
 
-(1) This regulation applies to a currency exchange transaction that—
-
-- (a) does not exceed $1,000; and
-- (b) is undertaken by a provider of hotel accommodation or any other accommodation.
+(1) This regulation applies to a currency exchange transaction undertaken by a provider of hotel accommodation or any other accommodation where the provider only undertakes currency exchange transactions (or a series of related currency exchange transactions) that do not exceed $1,000.
 
 (2) A transaction to which this regulation applies is exempt from the provisions of the Act except—
 
@@ -226,6 +230,7 @@ TAB NZ, in carrying out its duties under [section 31](../../../act/public/2009/3
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9(1): replaced, on 31 July 2023, by [regulation 7](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859608) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 - Regulation 9(2)(b): amended, on 1 July 2018, by [regulation 6](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498404) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
 
 </details>
@@ -383,13 +388,18 @@ TAB NZ, in carrying out its duties under [section 31](../../../act/public/2009/3
 - (a) has a maximum possible value at any one time of less than,—
   - (i) if the stored value instrument is redeemable for cash, $1,000:
   - (ii) if the stored value instrument is not redeemable for cash, $5,000:
-  - (iii) if the stored value instrument is a voucher issued by TAB NZ, $10,000; and
+  - (iii) if the stored value instrument is a voucher issued by TAB NZ or Entain New Zealand Limited, $10,000; and
 - (b) is not capable of being reloaded with $10,000 or more in any consecutive 12-month period; and
 - (c) is not capable of being reloaded directly through transfer from an account held at a financial institution that is—
   - (i) unregulated for AML/CFT purposes; or
   - (ii) located in a country with insufficient money laundering and countering financing of terrorism systems and measures.
 
 (1A) Where the relevant service under subclause (1) involves several operations that appear to be linked, the maximum possible value thresholds in subclause (1)(a) and (b) apply to the combined total maximum value of all of the stored value instruments issued that are of the same kind (for example, all of the instruments are redeemable for cash or all of the instruments are not redeemable for cash).
+
+(1B) However, nothing in subclause (1A) applies to a relevant service that involves several operations that appear to be linked where—
+
+- (a) each stored value instrument is below the maximum possible value thresholds in subclause (1)(a) and (b); and
+- (b) each stored value instrument appears to be for a different final recipient.
 
 (2) A relevant service to which this regulation applies is exempt from all of the provisions of the Act.
 
@@ -403,13 +413,17 @@ TAB NZ, in carrying out its duties under [section 31](../../../act/public/2009/3
 
 **stored value instrument**—
 
-- (a) means a portable device, including a gift facility or voucher, that is capable of storing monetary value in a form that is not physical currency, regardless of whether the device is reloadable or able to be redeemed for cash; and
+- (a) means an instrument (whether tangible or intangible), including a gift facility or voucher, that is capable of storing monetary value in a form that is not physical currency or of giving access to monetary value stored in a form that is not physical currency, regardless of whether the instrument is reloadable or able to be redeemed for cash; and
 - (b) includes—
-  - (i) a portable device whose value, or associated value, is transferable to a third party or able to be remitted; and
-  - (ii) any account or other arrangement associated with the value stored on the device; but
-- (c) does not include a credit card or a debit card
+  - (i) a portable instrument (whether tangible or intangible) whose value, or associated value, is transferable to a third party or able to be remitted; and
+  - (ii) any account or other arrangement associated with the value stored on the instrument; but
+- (c) does not include—
+  - (i) a credit card or a debit card; or
+  - (ii) an instrument that stores a virtual asset
 
-**voucher** includes any document or other instrument issued by TAB NZ to a person that has a monetary value and can be used to facilitate or carry out a transaction (for example to place a bet) irrespective of whether—
+**virtual asset** has the same meaning as in [regulation 4](222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845871) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
+
+**voucher** includes any document or other instrument issued by TAB NZ or Entain New Zealand Limited to a person that has a monetary value and can be used to facilitate or carry out a transaction (for example to place a bet) irrespective of whether—
 
 - (a) it can be redeemed for cash:
 - (b) it can be split or consolidated for use in 2 or more transactions.
@@ -419,12 +433,16 @@ TAB NZ, in carrying out its duties under [section 31](../../../act/public/2009/3
 - Regulation 15: replaced, on 30 June 2013, by [regulation 8](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211141) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
 - Regulation 15(1): amended, on 9 July 2021, by [regulation 8(1)](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499398) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021 (LI 2021/146).
 - Regulation 15(1)(a)(iii): inserted, on 1 August 2019, by [regulation 6(1)](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95115) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
+- Regulation 15(1)(a)(iii): amended, on 31 July 2023, by [regulation 8(1)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859615) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 - Regulation 15(1)(a)(iii): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Regulation 15(1A): inserted, on 9 July 2021, by [regulation 8(2)](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499398) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021 (LI 2021/146).
+- Regulation 15(1B): inserted, on 31 July 2023, by [regulation 8(2)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859615) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 - Regulation 15(3) **debit card**: amended, on 9 July 2021, by [regulation 8(3)](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499398) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021 (LI 2021/146).
 - Regulation 15(3) **non-finance business**: inserted, on 9 July 2021, by [regulation 8(4)](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499398) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021 (LI 2021/146).
-- Regulation 15(3) **stored value instrument** paragraph (a): amended, on 1 August 2019, by [regulation 6(2)](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95115) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
+- Regulation 15(3) **stored value instrument**: replaced, on 31 July 2023, by [regulation 8(3)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859615) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
+- Regulation 15(3) **virtual asset**: inserted, on 31 July 2023, by [regulation 8(4)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859615) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 - Regulation 15(3) **voucher**: inserted, on 1 August 2019, by [regulation 6(3)](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95115) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
+- Regulation 15(3) **voucher**: amended, on 31 July 2023, by [regulation 8(5)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859615) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 - Regulation 15(3) **voucher**: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
@@ -626,11 +644,12 @@ TAB NZ, in carrying out its duties under [section 31](../../../act/public/2009/3
 - (b) where the transaction is relevant to a suspicious activity report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
 - (c) [sections 92 to 100](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140973).
 
-(2) For the purposes of this regulation, **debt collection services** means the collection of debt by a person other than the creditor to whom it is owed or, where it has been assigned, to whom it was originally owed.
+(2) For the purposes of this regulation, **debt collection services** means the collection of unpaid debt by a person other than the creditor to whom it is owed or, where it has been assigned, to whom it was originally owed.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22(1)(b): amended, on 1 July 2018, by [regulation 11](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498410) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+- Regulation 22(2): amended, on 31 July 2023, by [regulation 9](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859616) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 
 </details>
 
@@ -650,30 +669,22 @@ A relevant service provided in respect of a special bank account within the mean
 
 #### 24 Relevant services provided in respect of trust accounts or client funds accounts
 
-(1) This regulation applies to the provision by a reporting entity (**A**) of an account that is used as a trust account or client funds account in respect of which all of the following apply:
-
-- (a) the account is held by a customer (**B**) who is another reporting entity or a person subject to the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
-- (b) A has taken reasonable steps to satisfy itself that the account is being operated for legitimate and professional purposes and not to obscure the beneficial ownership of the account:
-- (c) A has a written agreement with B that B will, on request, produce to A the information relating to the names and dates of birth of the clients whose funds are held in the trust account or client funds account (the **clients**) and the means of verifying that information.
-
-(2) A is, in relation to those clients, exempt from [sections 11(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) and [16(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) of the Act.
-
-(3) For the purposes of this regulation, **trust account or client funds account** means an account or other arrangement for the purpose of holding funds that belong to more than 1 client of a reporting entity or person subject to the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 24 heading: amended, on 30 June 2013, by [regulation 12(1)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211151) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
-- Regulation 24(1): amended, on 30 June 2013, by [regulation 12(2)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211151) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
-- Regulation 24(1)(c): amended, on 30 June 2013, by [regulation 12(3)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211151) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
-- Regulation 24(3): amended, on 30 June 2013, by [regulation 12(4)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211151) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+- Regulation 24: revoked, on 31 July 2023, by [regulation 10](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859617) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS521631"></a>
 
 #### 24AA Relevant services provided by court-appointed liquidator
 
-(1) This regulation applies to a relevant service provided by a liquidator in respect of the liquidation of a company where the liquidator of the company is appointed by the court under [section 241(2)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321678) of the Companies Act 1993.
+(1) This regulation applies to a relevant service provided by a liquidator in respect of—
+
+- (a) the liquidation of a company where the liquidator is appointed by the court under [section 241(2)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321678) of the Companies Act 1993:
+- (b) the liquidation of a limited partnership where the liquidator is appointed by the court under [section 89](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139253) of the Limited Partnerships Act 2008.
 
 (2) A relevant service to which this regulation applies is exempt from the following sections of the Act:
 
@@ -683,14 +694,52 @@ A relevant service provided in respect of a special bank account within the mean
 - (d) [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875):
 - (e) [section 37](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140885).
 
-(3) However, the reporting entity must comply with the following provisions of the Act in relation to the relevant services specified:
+(3) However, the reporting entity must comply with the following provisions in relation to the relevant services specified:
 
-- (a) if the relevant service to which this regulation applies relates to the provision of an international wire transfer by the liquidator, [sections 22(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613), [27](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140866), and [28](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140868):
-- (b) if the relevant service to which this regulation applies relates to the disbursement of funds to the beneficial owner of the customer, [section 16(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) (*see* [regulation 5B(2)(a)](222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS152437) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011 in relation to the meaning of **customer**).
+- (a) if the relevant service to which this regulation applies relates to the provision of an international wire transfer by the liquidator,—
+  - (i) [regulation 8](../2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md#LMS876820) of the Anti-Money Laundering and Countering Financing of Terrorism (Prescribed Transactions Reporting) Regulations 2016; and
+  - (ii) [subpart 2A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325022) of Part 2 of the Act:
+- (b) if the relevant service relates to the disbursement of funds to a beneficial owner of the customer that has not previously been subject to customer due diligence, [section 16(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24AA: inserted, on 9 July 2021, by [regulation 12](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499420) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021 (LI 2021/146).
+- Regulation 24AA(1): replaced, on 31 July 2023, by [regulation 11(1)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859618) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
+- Regulation 24AA(3): replaced, on 31 July 2023, by [regulation 11(2)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859618) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
+
+</details>
+
+<a id="LMS879297"></a>
+
+#### 24AAB Relevant services provided by non-court-appointed liquidators
+
+(1) This regulation applies to a relevant service provided by a liquidator in respect of—
+
+- (a) the liquidation of a company where the liquidator is appointed under [section 241(2)(a), (b), or (d)](../../../act/public/1993/105-companies-act-1993.md#DLM321678) of the Companies Act 1993:
+- (b) the liquidation of a limited partnership where the liquidator is appointed under [section 88](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139252) of the Limited Partnerships Act 2008.
+
+(2) A relevant service to which this regulation applies is exempt from the following sections of the Act:
+
+- (a) [sections 22(1)(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) to (c) and (2) to (6) and [22A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350):
+- (b) [sections 27](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140866) and [28](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140868):
+- (c) [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875):
+- (d) [section 37(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140885).
+
+(3) However,—
+
+- (a) if the relevant service relates to the provision of an international wire transfer by the liquidator, the reporting entity must comply with—
+  - (i) [regulation 8](../2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md#LMS876820) of the Anti-Money Laundering and Countering Financing of Terrorism (Prescribed Transactions Reporting) Regulations 2016; and
+  - (ii) [subpart 2A of Part 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325022) of the Act:
+- (b) if the relevant service relates to the disbursement of funds to a beneficial owner of the customer that has not previously been subject to customer due diligence, the reporting entity must comply with [section 16(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) of the Act.
+
+(4) In this regulation, **non-court-appointed liquidator**,—
+
+- (a) in relation to a company, means a liquidator appointed under [section 241(2)(a), (b), or (d)](../../../act/public/1993/105-companies-act-1993.md#DLM321678) of the Companies Act 1993; and
+- (b) in relation to a limited partnership, means a liquidator appointed under [section 88](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139252) of the Limited Partnerships Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24AAB: inserted, on 31 July 2023, by [regulation 12](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859621) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 
 </details>
 
@@ -718,13 +767,16 @@ A relevant service provided in respect of a special bank account within the mean
 
 <a id="LMS521639"></a>
 
-#### 24AC Relevant services provided to subject of Commissioner of Police’s order and production order
+#### 24AC Relevant services provided to person subject to certain orders or requirements
 
-(1) This regulation applies to a relevant service provided by a reporting entity to a person, where the person is the subject of a Commissioner’s order or a production order.
+(1) This regulation applies to a relevant service provided by a reporting entity to a person where the person—
+
+- (a) is the subject of a Commissioner’s order, a production order, or a chief executive of Customs requirement; or
+- (b) is an associate of the person referred to in paragraph (a).
 
 (2) A relevant service to which this regulation applies is exempt from [sections 22 to 26](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613), [31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875), and [37](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140885) of the Act—
 
-- (a) for 30 days from the date on which the reporting entity was notified of the Commissioner’s order or production order; and
+- (a) for 30 days from the date on which the reporting entity was notified of the Commissioner’s order, the production order, or the chief executive of Customs requirement (as the case may be); and
 - (b) if a qualified Police employee issues a notice under subclause (3), for the duration of the additional period specified in the notice.
 
 (3) A qualified Police employee may issue 1 or more notices directing that the period of exemption for the relevant service is extended for an additional period of 6 months or less if,—
@@ -738,6 +790,8 @@ A relevant service provided in respect of a special bank account within the mean
 
 **production order** means a production order made under [section 74](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136749) of the Search and Surveillance Act 2012
 
+**chief executive of Customs requirement** means a requirement imposed under [section 252(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039555) of the Customs and Excise Act 2018
+
 **qualified Police employee** means—
 
 - (a) a constable who is of or above the level of position of sergeant; or
@@ -746,6 +800,10 @@ A relevant service provided in respect of a special bank account within the mean
 <details><summary>Amendment history</summary>
 
 - Regulation 24AC: inserted, on 9 July 2021, by [regulation 12](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499420) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021 (LI 2021/146).
+- Regulation 24AC heading: replaced, on 31 July 2023, by [regulation 13(1)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859625) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
+- Regulation 24AC(1): replaced, on 31 July 2023, by [regulation 13(2)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859625) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
+- Regulation 24AC(2)(a): amended, on 31 July 2023, by [regulation 13(3)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859625) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
+- Regulation 24AC(4) **chief executive of Customs requirement**: inserted, on 31 July 2023, by [regulation 13(4)](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859625) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 
 </details>
 
@@ -783,6 +841,66 @@ A relevant service provided in respect of a special bank account within the mean
 <details><summary>Amendment history</summary>
 
 - Regulation 24AE: inserted, on 9 July 2021, by [regulation 12](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499420) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021 (LI 2021/146).
+
+</details>
+
+<a id="LMS879464"></a>
+
+#### 24AF Relevant services provided by company that is corporate trustee or nominee company
+
+(1) This regulation applies to a relevant service provided by a company that is a corporate trustee or a nominee company—
+
+- (a) that is a subsidiary of, is controlled by, and delivers services on behalf of a reporting entity in New Zealand (a **parent entity**); and
+- (b) that undertakes activities as a trustee or nominee on behalf of that parent entity; and
+- (c) in respect of which the parent entity has established, and implements and maintains, an AML/CFT programme.
+
+(2) The relevant service to which this regulation applies is exempt from all of the provisions of the Act.
+
+(3) In subclause (1)(a), **subsidiary** means—
+
+- (a) a wholly owned subsidiary; or
+- (b) a company owned by—
+  - (i) 2 or more accountants in public practice, and practising in partnership, who are partners; or
+  - (ii) 2 or more solicitors in public practice, and practising in partnership, who are partners; or
+  - (iii) a solicitor in sole practice; or
+  - (iv) an accountant in sole practice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24AF: inserted, on 31 July 2023, by [regulation 14](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859632) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
+
+</details>
+
+<a id="LMS879568"></a>
+
+#### 24AG Relevant services provided by Crown entity
+
+(1) This regulation applies to a relevant service provided by a Crown entity (as defined in [section 7](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004) where the level of risk of money laundering and the financing of terrorism has been assessed by its AML/CFT supervisor to be low.
+
+(2) A relevant service to which this regulation applies is exempt from all of the provisions of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24AG: inserted, on 31 July 2023, by [regulation 14](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859632) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
+
+</details>
+
+<a id="LMS879570"></a>
+
+#### 24AH Relevant services in relation to certain loans made by charitable entity
+
+(1) This regulation applies to a relevant service provided in respect of a loan or loans made to a borrower by a charitable entity that—
+
+- (a) do not exceed a total of $6,000 at any time; and
+- (b) prohibit the borrower from repaying the loan in cash.
+
+(2) A relevant service to which this regulation applies is exempt from all of the provisions of the Act, except [subpart 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140891) of Part 2.
+
+(3) In subclause (1)(a), **charitable entity** has the same meaning as in [section 4(1)](../../../act/public/2005/39-charities-act-2005.md#DLM344376) of the Charities Act 2005.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24AH: inserted, on 31 July 2023, by [regulation 14](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859632) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 
 </details>
 
@@ -847,25 +965,29 @@ The following regulations are revoked:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 June 2011.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011 that incorporates the amendments made to the regulations so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859596) (SL 2023/159)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499386) (LI 2021/146)
 
