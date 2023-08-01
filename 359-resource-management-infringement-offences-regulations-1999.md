@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Resource Management (Infringement Offences) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2020-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2023-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2020
+**Version as at:** 1 August 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 11th day of October 1999
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for the Environment.
 
@@ -48,9 +48,12 @@ Pursuant to [section 360(1)(ba) and (bb)](../../../act/public/1991/69-resource-m
 
 (2) Non-compliance with a provision of the [Resource Management (Stock Exclusion) Regulations 2020](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379868) listed in [Schedule 1A](#LMS412570) is an infringement offence for the purposes of [sections 343A to 343D](../../../act/public/1991/69-resource-management-act-1991.md#DLM239067) of the Resource Management Act 1991.
 
+(3) Non-compliance with a provision of [Part 9A](../../../act/public/1991/69-resource-management-act-1991.md#LMS375840) of the Resource Management Act 1991 (the **Act**) or the [Resource Management (Freshwater Farm Plans) Regulations 2023](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849085) listed in [Schedule 1B](#LMS876171) is an infringement offence for the purposes of [sections 343A to 343D](../../../act/public/1991/69-resource-management-act-1991.md#DLM239067) of the Act.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 2(2): inserted, on 3 September 2020, by [regulation 20(2)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
+- Regulation 2(3): inserted, on 1 August 2023, by [regulation 48](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849187) of the Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113).
 
 </details>
 
@@ -58,11 +61,11 @@ Pursuant to [section 360(1)(ba) and (bb)](../../../act/public/1991/69-resource-m
 
 #### 3 Infringement fees
 
-The fee specified in [Schedules 1](#DLM300060) and [1A](#LMS412570) for each offence is the infringement fee for that offence.
+The fee specified in [Schedules 1](#DLM300060), [1A](#LMS412570), and [1B](#LMS876171) for each offence is the infringement fee for that offence.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3: amended, on 3 September 2020, by [regulation 20(3)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
+- Regulation 3: amended, on 1 August 2023, by [regulation 49](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849188) of the Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113).
 
 </details>
 
@@ -154,6 +157,53 @@ Every infringement offence reminder notice issued under [section 343C(4)](../../
 | --- |
 | \*The infringement fee of $100 for each animal to which the non-compliance relates must not exceed $2,000 in any case. |
 
+<a id="LMS876171"></a>
+
+## Schedule 1B Infringement offences and fees under Part 9A of Resource Management Act 1991 and Resource Management (Freshwater Farm Plans) Regulations 2023
+
+[rr 2(3), 3](#DLM300054)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B: inserted, on 1 August 2023, by [regulation 50](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849189) of the Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113).
+
+</details>
+
+<a id="LMS876168"></a>
+
+### Part 1 Infringement offences and fees under Part 9A of Resource Management Act 1991
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 1: inserted, on 1 August 2023, by [regulation 50](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849189) of the Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113).
+
+</details>
+
+| **Infringement offence provision** | **General description of offence** | **Infringement fee for offence ($)** |
+| --- | --- | --- |
+| [Section 217D](../../../act/public/1991/69-resource-management-act-1991.md#LMS375849) of the Act | Failure to have a certified freshwater farm plan | 1,500 |
+
+<a id="LMS876170"></a>
+
+### Part 2 Infringement offences and fees under Resource Management (Freshwater Farm Plans) Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 2: inserted, on 1 August 2023, by [regulation 50](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849189) of the Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113).
+
+</details>
+
+| **Infringement offence provision** | **General description of offence** | **Infringement fee for offence ($)** |
+| --- | --- | --- |
+| [Regulation 17](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849142) | Failure to submit, within the time frame specified in [regulation 17](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849142), a freshwater farm plan to a certifier | 1,500 |
+| [Regulation 27(1)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849153) | Failure to submit, within 5 years after the last certification, a certified freshwater farm plan to a certifier | 1,500 |
+| [Regulation 27(2)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849153) | Failure to submit, within 12 months after an event specified in [regulation 27(2)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849153), a certified freshwater farm plan, or part of a certified freshwater farm plan, to a certifier | 1,500 |
+| [Regulation 30](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849159) | Failure to implement 1 or more actions in the action plan contained in a certified freshwater farm plan within the time frames required under the action plan | 1,500 |
+| [Regulation 32](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849161) | Failure to arrange, within 12 months after initial certification of a certified freshwater farm plan, for an auditor to audit the farm for compliance with the plan | 1,500 |
+| [Regulation 33(1)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849162) | Failure to arrange, within 12 months after recertification of a certified freshwater farm plan, for an auditor to audit the farm for compliance with the plan | 1,500 |
+| [Regulation 34(1)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849163) | Failure to arrange, within the time frame specified by the audit grade, for an auditor to audit the farm for compliance with the certified freshwater farm plan | 1,500 |
+| [Regulation 35(1)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849164) | Failure to arrange, within 12 months after taking over a farm and adopting the previous operator’s certified freshwater farm plan, for an auditor to audit the farm for compliance with the plan | 1,500 |
+
 <a id="DLM300063"></a>
 
 ## Schedule 2 Form of infringement notice
@@ -177,7 +227,7 @@ You are alleged to have committed an infringement offence against the [Resource 
 
 ###### Details of alleged infringement offence
 
-Section of [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) contravened or provision of [Resource Management (Stock Exclusion) Regulations 2020](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379868) not complied with:  \_\_\_\_
+Section of [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) contravened or provision of [Resource Management (Stock Exclusion) Regulations 2020](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379868) or [Resource Management (Freshwater Farm Plans) Regulations 2023](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849085) not complied with:  \_\_\_\_
 
 Nature of infringement:
 
@@ -297,6 +347,7 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 August 2023, by [regulation 51](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849190) of the Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113).
 - Schedule 2: amended, on 3 September 2020, by [regulation 20(5)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
 - Schedule 2: amended, on 30 September 2010, by [regulation 5(2)(a)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
 - Schedule 2: amended, on 30 September 2010, by [regulation 5(2)(b)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
@@ -357,7 +408,7 @@ You are alleged to have committed an infringement offence against the [Resource 
 
 ###### Details of alleged infringement offence
 
-Section of [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) contravened or provision of [Resource Management (Stock Exclusion) Regulations 2020](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379868) not complied with:  \_\_\_\_
+Section of [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) contravened or provision of [Resource Management (Stock Exclusion) Regulations 2020](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379868) or [Resource Management (Freshwater Farm Plans) Regulations 2023](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849085) not complied with:  \_\_\_\_
 
 Nature of infringement:
 
@@ -474,6 +525,7 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 August 2023, by [regulation 52](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849191) of the Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113).
 - Schedule 3: amended, on 3 September 2020, by [regulation 20(6)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
 - Schedule 3: amended, on 30 September 2010, by [regulation 6(2)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
 - Schedule 3: amended, on 30 September 2010, by [regulation 6(3)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
@@ -487,25 +539,29 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 October 1999.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Resource Management (Infringement Offences) Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Resource Management (Infringement Offences) Regulations 1999 that incorporates the amendments made to the regulations so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113): [Part 6](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849192)
 
 Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175): [regulation 20](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927)
 
