@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2022-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2023-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2022
+**Version as at:** 3 August 2023
 
 Silvia Cartwright, Governor-General
 
@@ -329,6 +329,12 @@ In these regulations, unless the context otherwise requires,—
 
 **static fishing gear** means fishing gear not drawn through the water by mechanical means or by hand
 
+**surface longlining** means the use of a line—
+
+- (a) to which hooks (whether baited or not) are attached; and
+- (b) that is suspended by floats; and
+- (c) that is not attached to the sea floor
+
 **tailing** means the process of removing the 6 abdominal segments and the tail fan from the cephalothorax or head or body of a rock lobster
 
 **tarakihi** means a fish of the species *Nemadactylus macropterus* and *Nemadactylus* sp (also known as king tarakihi)
@@ -387,6 +393,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **shark**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **shark finning**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **shark line**: inserted, on 20 December 2015, by [regulation 4](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646028) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
+- Regulation 3 **surface longlining**: inserted, on 3 August 2023, by [regulation 4](../2023/171-fisheries-commercial-fishing-amendment-regulations-2023.md#LMS860849) of the Fisheries (Commercial Fishing) Amendment Regulations 2023 (SL 2023/171).
 - Regulation 3 **trawl net**: amended, on 1 October 2017, by [regulation 4(1)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331908) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 3 **trawl net** paragraph (a): amended, on 1 October 2017, by [regulation 4(2)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331908) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 3 **wet**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
@@ -2204,6 +2211,56 @@ SR 1986/215 r 55
 
 </details>
 
+### Surface longlining hooks
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2023, by [regulation 5](../2023/171-fisheries-commercial-fishing-amendment-regulations-2023.md#LMS860853) of the Fisheries (Commercial Fishing) Amendment Regulations 2023 (SL 2023/171).
+
+</details>
+
+<a id="LMS877375"></a>
+
+#### 80B Use of circular or oval hooks required when surface longlining
+
+Commercial fishers who are surface longlining in New Zealand fisheries waters must use a hook or hooks that—
+
+- (a) are circular or oval in shape; and
+- (b) have the point turned perpendicularly back to the shank; and
+- (c) comply with the requirements set out in a circular (if any) issued under [regulation 80C](#LMS877376).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80B: inserted, on 3 August 2023, by [regulation 5](../2023/171-fisheries-commercial-fishing-amendment-regulations-2023.md#LMS860853) of the Fisheries (Commercial Fishing) Amendment Regulations 2023 (SL 2023/171).
+
+</details>
+
+<a id="LMS877376"></a>
+
+#### 80C Circulars relating to surface longlining hooks
+
+(1) The chief executive may issue, amend, or revoke a circular specifying the requirements relating to hooks that commercial fishers must comply with when surface longlining in New Zealand fisheries waters.
+
+(2) Before issuing, amending, or revoking a circular, the chief executive must consult, to the extent that is practicable in the circumstances, with any persons or organisations considered by the chief executive to be representative of the classes of persons or organisations likely to be substantially affected by the circular.
+
+(3) A circular issued under subclause (1) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80C: inserted, on 3 August 2023, by [regulation 5](../2023/171-fisheries-commercial-fishing-amendment-regulations-2023.md#LMS860853) of the Fisheries (Commercial Fishing) Amendment Regulations 2023 (SL 2023/171).
+
+</details>
+
 <a id="DLM78059"></a>
 
 ## Part 5 Authorised stocks
@@ -2274,12 +2331,13 @@ SR 1986/215 r 56A
 
 (1) A person commits an offence who contravenes or fails to comply with [regulation 6](#DLM77026).
 
-(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [71A(6)](#DLM7459338), [76](#DLM78047), [77](#DLM78051), [80](#DLM78058), or [80A](#DLM6700827).
+(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [71A(6)](#DLM7459338), [76](#DLM78047), [77](#DLM78051), [80](#DLM78058), [80A](#DLM6700827), or [80B](#LMS877375).
 
 (3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [51(1) or (2)](#DLM77096), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [58C(1) and (2)](#LMS643211), [58D](#LMS416732), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 84(2): amended, on 3 August 2023, by [regulation 6](../2023/171-fisheries-commercial-fishing-amendment-regulations-2023.md#LMS860854) of the Fisheries (Commercial Fishing) Amendment Regulations 2023 (SL 2023/171).
 - Regulation 84(2): amended, on 10 January 2019, by [regulation 5](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141225) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
 - Regulation 84(2): amended, on 20 December 2015, by [regulation 8(1)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646040) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 84(2): amended, on 1 October 2013, by [regulation 7](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548031) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
@@ -2954,6 +3012,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Commercial Fishing) Amendment Regulations 2023](../2023/171-fisheries-commercial-fishing-amendment-regulations-2023.md#LMS860841) (SL 2023/171)
 
 Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314): [Part 2](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785808)
 
