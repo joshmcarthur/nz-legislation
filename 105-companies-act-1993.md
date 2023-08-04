@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2023-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 4 August 2023
 
 **Assent:** 28 September 1993
 
@@ -3214,9 +3214,12 @@ In this Act, the terms **board** and **board of directors**, in relation to a co
 
 (4) A director of a company that is carrying out a joint venture between the shareholders may, when exercising powers or performing duties as a director in connection with the carrying out of the joint venture, if expressly permitted to do so by the constitution of the company, act in a manner which he or she believes is in the best interests of a shareholder or shareholders, even though it may not be in the best interests of the company.
 
+(5) To avoid doubt, in considering the best interests of a company or holding company for the purposes of this section, a director may consider matters other than the maximisation of profit (for example, environmental, social, and governance matters).
+
 <details><summary>Amendment history</summary>
 
 - Section 131(4): amended, on 30 June 1997, by [section 11](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409549) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 131(5): inserted, on 4 August 2023, by [section 4](../2023/43-companies-directors-duties-amendment-act-2023.md#LMS554183) of the Companies (Directors’ Duties) Amendment Act 2023 (2023 No 43).
 
 </details>
 
@@ -18979,6 +18982,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Companies (Directors’ Duties) Amendment Act 2023](../2023/43-companies-directors-duties-amendment-act-2023.md#LMS554174) (2023 No 43)
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [section 222](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749976)
 
