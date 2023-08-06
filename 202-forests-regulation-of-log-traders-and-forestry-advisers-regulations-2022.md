@@ -10,9 +10,9 @@ gazetted: "2022-06-30"
 
 # Forests (Regulation of Log Traders and Forestry Advisers) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/202-forests-regulation-of-log-traders-and-forestry-advisers-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/202-forests-regulation-of-log-traders-and-forestry-advisers-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/202-forests-regulation-of-log-traders-and-forestry-advisers-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/202/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/202-forests-regulation-of-log-traders-and-forestry-advisers-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/202-forests-regulation-of-log-traders-and-forestry-advisers-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/202-forests-regulation-of-log-traders-and-forestry-advisers-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/202/en/2023-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2022
+**Version as at:** 6 August 2023
 
 Cindy Kiro, Governor-General
 
@@ -93,8 +93,6 @@ In these regulations, unless the context otherwise requires,—
 
 **registered person** means a registered log trader or a registered forestry adviser, as the case may be
 
-**relevant civil liabilities** means a class of civil liability that the Forestry Authority has publicly notified is relevant to the consideration of whether an applicant or a decision maker is a fit and proper person
-
 **retrievable format**, in relation to a record, means accessible by the registered person who keeps the record, a client of the registered person, the Forestry Authority, or a complaints panel
 
 **Secretary** has the meaning given in [section 2(1)](../../../act/public/1949/19-forests-act-1949.md#DLM255632) of the Act
@@ -107,6 +105,12 @@ In these regulations, unless the context otherwise requires,—
 - (b) to export New Zealand logs
 
 **transfer** means to transfer the ownership of New Zealand logs to or from a related company, whether the transfer relates to logs after harvest or in the form of trees to be harvested at an agreed time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **relevant civil liabilities**: revoked, on 6 August 2023, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+
+</details>
 
 <a id="LMS706784"></a>
 
@@ -128,12 +132,18 @@ The Forestry Authority must take into account the following matters in determini
 - (b) whether the applicant has been placed in receivership or liquidation, or is subject to any other insolvency proceeding or process:
 - (c) whether the applicant or a decision maker has—
   - (i) a criminal conviction that the Authority considers is relevant to the application; or
-  - (ii) a relevant civil liability:
+  - (ii) a civil liability that the Authority considers is relevant to the application:
 - (d) the record of non-compliance (if any) of the applicant or a decision maker:
 - (e) whether the applicant or a decision maker has been or is—
   - (i) disqualified from being appointed or holding office as a director of a company under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or
   - (ii) banned from being a director or promoter of an incorporated or unincorporated body under the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508) or the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
   - (iii) disqualified from being appointed as a trustee under the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(c)(ii): replaced, on 6 August 2023, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+
+</details>
 
 <a id="LMS706786"></a>
 
@@ -148,20 +158,50 @@ The Forestry Authority must take into account the following matters in determini
 - (e) details of the activities described in [section 63I(1)](../../../act/public/1949/19-forests-act-1949.md#LMS727496) of the Act that the applicant undertakes or intends to undertake:
 - (f) details of any previous suspension or revocation of registration of the applicant or a decision maker as a log trader or forestry adviser:
 - (g) a declaration that the applicant is not in receivership or liquidation and is not subject to any other insolvency proceeding or process:
-- (h) if the applicant is an entity,—
-  - (i) the name and contact details of the individual who is the contact person of the entity; and
-  - (ii) the name and contact details of every decision maker; and
-  - (iii) evidence of the legal status of the entity (for example, the New Zealand Business Number or company number of the entity); and
-  - (iv) for each decision maker,—
-    - (A) the results of a criminal record check that comply with subclause (2); and
-    - (B) a declaration that the decision maker has no relevant civil liabilities; and
-  - (v) if a decision maker has a record of non-compliance, an explanation of the non-compliance and how it has been remedied:
-- (i) if the applicant is an individual,—
-  - (i) the results of a criminal record check that comply with subclause (2); and
-  - (ii) a declaration that the applicant has no relevant civil liabilities; and
-  - (iii) if the applicant has a record of non-compliance, an explanation of the non-compliance and how it has been remedied.
+- (h) if the applicant is an entity, the further information specified in subclause (2):
+- (i) if the applicant is an individual, the further information specified in subclause (3).
 
-(2) The results of a criminal record check required by this regulation must be a record obtained from the Ministry of Justice that is dated no earlier than 3 months before the date of the application.
+(2) If the applicant is an entity, the application must also include the following information:
+
+- (a) the name and contact details of the individual who is the contact person of the entity:
+- (b) the name and contact details of every decision maker:
+- (c) evidence of the legal status of the entity (for example, the New Zealand Business Number or company number of the entity):
+- (d) a declaration that the applicant has no criminal convictions that may be relevant to the application (or, if applicable, an explanation of any such convictions):
+- (e) a declaration that the applicant has no civil liabilities that may be relevant to the application (or, if applicable, an explanation of any such liabilities):
+- (f) if the applicant has a record of non-compliance, an explanation of the non-compliance and how it has been remedied:
+- (g) for each decision maker,—
+  - (i) the results of a criminal record check that comply with subclause (4); and
+  - (ii) a declaration that the decision maker has no civil liabilities that may be relevant to the application (or, if applicable, an explanation of any such liabilities); and
+  - (iii) if the decision maker has a record of non-compliance, an explanation of the non-compliance and how it has been remedied; and
+  - (iv) details of whether the decision maker has been or is—
+    - (A) disqualified from being appointed or holding office as a director of a company under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or
+    - (B) banned from being a director or promoter of an incorporated or unincorporated body under the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508) or the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
+    - (C) disqualified from being appointed as a trustee under the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802).
+
+(3) If the applicant is an individual, the application must also include the following information:
+
+- (a) the results of a criminal record check that comply with subclause (4):
+- (b) a declaration that the applicant has no civil liabilities that may be relevant to the application (or, if applicable, an explanation of any such liabilities):
+- (c) if the applicant has a record of non-compliance, an explanation of the non-compliance and how it has been remedied:
+- (d) details of whether the applicant has been or is—
+  - (i) disqualified from being appointed or holding office as a director of a company under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or
+  - (ii) banned from being a director or promoter of an incorporated or unincorporated body under the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508) or the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
+  - (iii) disqualified from being appointed as a trustee under the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802):
+- (e) if the applicant is a sole trader,—
+  - (i) the New Zealand Business Number for the applicant, if registered; or
+  - (ii) proof of identity of the applicant (for example, a copy of the applicant’s passport).
+
+(4) The results of a criminal record check required by this regulation must be a record obtained from the Ministry of Justice that is dated no earlier than 3 months before the date of the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(h): replaced, on 6 August 2023, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+- Regulation 6(1)(i): replaced, on 6 August 2023, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+- Regulation 6(2): replaced, on 6 August 2023, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+- Regulation 6(3): inserted, on 6 August 2023, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+- Regulation 6(4): inserted, on 6 August 2023, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+
+</details>
 
 <a id="LMS706787"></a>
 
@@ -182,14 +222,22 @@ The registration period for a log trader is 5 years, starting on the date on whi
 - (c) if the applicant is an entity,—
   - (i) for each decision maker,—
     - (A) the results of a criminal record check that comply with subclause (2); and
-    - (B) a declaration that the decision maker has no relevant civil liabilities; and
-  - (ii) confirmation that the information provided under [regulation 6(1)(h)(i) to (iii)](#LMS706786) is current; and
+    - (B) a declaration that the decision maker has no civil liabilities that may be relevant to the application (or, if applicable, an explanation of any such liabilities); and
+  - (ii) confirmation that the information provided under [regulation 6(2)(a) to (c)](#LMS706786) is current; and
 - (d) if the applicant is an individual,—
   - (i) the results of a criminal record check that comply with subclause (2); and
-  - (ii) a declaration that the applicant has no relevant civil liabilities; and
+  - (ii) a declaration that the applicant has no civil liabilities that may be relevant to the application (or, if applicable, an explanation of any such liabilities); and
 - (e) if the log trader has a record of non-compliance occurring during the registration period, an explanation of the non-compliance and how it has been remedied.
 
 (2) The results of a criminal record check required by this regulation must be a record obtained from the Ministry of Justice that is dated no earlier than 3 months before the date of the application for renewal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1)(c)(i)(B): replaced, on 6 August 2023, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+- Regulation 8(1)(c)(ii): amended, on 6 August 2023, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+- Regulation 8(1)(d)(ii): replaced, on 6 August 2023, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+
+</details>
 
 <a id="LMS706789"></a>
 
@@ -244,8 +292,14 @@ The Forestry Authority must include the following information on the register of
 
 - (a) details of the activities described in [section 63I(1)](../../../act/public/1949/19-forests-act-1949.md#LMS727496) of the Act that the log trader carries out:
 - (b) the region or regions of New Zealand in which the log trader operates:
-- (c) the category of registration:
+- (c) *\[Revoked\]*
 - (d) the status of the registration (for example, whether the registration is suspended).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(c): revoked, on 6 August 2023, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+
+</details>
 
 <a id="LMS706805"></a>
 
@@ -292,12 +346,18 @@ The Forestry Authority must take into account the following matters in determini
 
 - (a) whether the applicant has—
   - (i) a criminal conviction that the Authority considers is relevant to the application; or
-  - (ii) a relevant civil liability:
+  - (ii) a civil liability that the Authority considers is relevant to the application:
 - (b) the record of non-compliance (if any) of the applicant, both as a forestry adviser and a decision maker of a registered log trader:
 - (c) whether the applicant has been or is—
   - (i) disqualified from being appointed or holding office as a director of a company under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or
   - (ii) banned from being a director or promoter of an incorporated or unincorporated body under the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508); or
   - (iii) disqualified from being appointed as a trustee under the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(a)(ii): replaced, on 6 August 2023, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+
+</details>
 
 <a id="LMS706798"></a>
 
@@ -317,10 +377,16 @@ The Forestry Authority must take into account the following matters in determini
 - (j) evidence of any experience relied on by the applicant:
 - (k) evidence of any professional membership relied on by the applicant:
 - (l) a declaration that the applicant undertakes, or intends to undertake, some or all of the forestry adviser services described in [section 63M](../../../act/public/1949/19-forests-act-1949.md#LMS727503) of the Act:
-- (m) a declaration that the applicant has no relevant civil liabilities:
+- (m) a declaration that the applicant has no civil liabilities that may be relevant to the application (or, if applicable, an explanation of any such liabilities):
 - (n) the results of a criminal record check that comply with subclause (2).
 
 (2) The results of a criminal record check required by this regulation must be a record obtained from the Ministry of Justice that is dated no earlier than 3 months before the date of the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1)(m): replaced, on 6 August 2023, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+
+</details>
 
 <a id="LMS706799"></a>
 
@@ -666,7 +732,37 @@ The maximum rate of the levy and any amounts referred to in this Part are exclus
 
 ## Part 1 Provisions relating to these regulations as made
 
-There are no transitional, savings, or related provisions in these regulations as made.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: amended, on 6 August 2023, by [regulation 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+
+</details>
+
+<a id="LMS877971"></a>
+
+#### 1 No annual report required in respect of financial year ending 30 June 2023
+
+Despite [regulation 11](#LMS706791), a registered log trader is not required to provide an annual report to the Forestry Authority by 1 December 2023 that covers the financial year ending on 30 June 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 6 August 2023, by [regulation 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+
+</details>
+
+<a id="LMS877981"></a>
+
+#### 2 Partial annual report required in respect of financial year ending 30 June 2024
+
+(1) This clause applies to the annual report that [regulation 11](#LMS706791) requires a registered log trader to provide to the Forestry Authority by 1 December 2024.
+
+(2) Despite [regulation 11(1)(b)](#LMS706791), the annual report need only cover the period that begins on 6 August 2023 and ends on 30 June 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 6 August 2023, by [regulation 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023 (SL 2023/170).
+
+</details>
 
 <a id="LMS706851"></a>
 
@@ -680,35 +776,6 @@ There are no transitional, savings, or related provisions in these regulations a
 | 2 | Criminal conviction check (provided by Ministry) | $40 per check |
 
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="LMS706852"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 6 August 2022, arise from amendments to the [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md#DLM255625) (the **principal Act**) made by the [Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020](../../../act/public/2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324326) (the **Amendment Act**). The Amendment Act inserts into the principal Act a new Part 2A that establishes a regulatory system for log traders and forestry advisers, including the establishment of the Forestry Authority (the **Authority).** The regulatory system includes obligations on log traders and forestry advisers to be registered on the forestry register and provides for a process to resolve complaints and disputes relating to registered persons.
-
-*Part 1* sets out the requirements for registration as a log trader and ongoing requirements for registered log traders.
-
-*Part 2* sets out the requirements for registration as a forestry adviser and ongoing requirements for registered forestry advisers.
-
-*Part 3* establishes a process to resolve complaints and disputes relating to registered persons. Under *Part 3*, the Authority is required to maintain a list of individuals from which a complaints panel may be convened. The Authority must refer any unsatisfactory conduct or misconduct complaints that it receives or initiates to a complaints panel. The complaints panel must notify the Authority of its findings in relation to the complaint and any recommendations, together with reasons for those recommendations, in respect of actions that the Authority should consider taking under the principal Act. A procedure for resolving disputes is established by *[regulation 28](#LMS706818)*.
-
-*Part 4* sets out the fees that may be charged for the purposes of [Part 2A](../../../act/public/1949/19-forests-act-1949.md#LMS727591) of the principal Act. Provision is made for the chief executive of the Ministry for Primary Industries (the **Secretary**) to grant an exemption, a waiver, or a refund of a fee in any particular case or class of case if the Secretary is satisfied that it would be unreasonable or unfair to require payment of the fee.
-
-*Part 5* imposes an annual levy on all registered persons. The annual levy is set at $320 per person for the 2023–24 levy year. Provision is made for the Secretary to grant a registered person an exemption, a waiver, or a refund of a levy in any particular case or class of case if the Secretary is satisfied that it would be unreasonable or unfair to require payment of the levy.
-
-These regulations must be confirmed by an Act before the close of 30 June 2023. If they are not confirmed, they will be revoked on the close of that date. *See* [subpart 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 1 March 2022 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mpi.govt.nz/dmsdocument/51037-Registration-for-log-traders-and-Forestry-Advisers-under-the-Forests-Regulation-of-Log-Traders-and-Forestry-Advisers-Amendment-Act-2020
-- https://www.treasury.govt.nz/publications/risa/regulatory-impact-statement-registration-log-traders-forestry-advisers-under-forests-amendment-act-2020
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
@@ -731,5 +798,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Forests (Regulation of Log Traders and Forestry Advisers) Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/170-forests-regulation-of-log-traders-and-forestry-advisers-amendment-regulations.md) (SL 2023/170)
 
 Secondary Legislation Confirmation Act 2022 (2022 No 82): [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md)
