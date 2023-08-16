@@ -9,9 +9,9 @@ assent: "2013-09-24"
 
 # Family Dispute Resolution Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/79-family-dispute-resolution-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/79/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/79-family-dispute-resolution-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/79/en/2023-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 16 August 2023
 
 **Assent:** 24 September 2013
 
@@ -177,7 +177,14 @@ This Act binds the Crown.
 
 - (a) identify the matters in issue between the parties; and
 - (b) facilitate discussion between the parties in respect of those matters; and
+- (ba) ensure that the children who are the subject of the dispute are given any reasonable opportunities to participate in the decisions affecting them that the FDR provider considers appropriate; and
 - (c) assist the parties to reach an agreement on the resolution of those matters that best serves the welfare and best interests of all children involved in the dispute.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2)(ba): inserted, on 16 August 2023, by [section 11](../2021/33-family-court-supporting-children-in-court-legislation-act-2021.md#LMS384300) of the Family Court (Supporting Children in Court) Legislation Act 2021 (2021 No 33).
+
+</details>
 
 ### Family dispute resolution forms
 
@@ -306,6 +313,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Family Court (Supporting Children in Court) Legislation Act 2021 (2021 No 33): [section 11](../2021/33-family-court-supporting-children-in-court-legislation-act-2021.md#LMS384300)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
